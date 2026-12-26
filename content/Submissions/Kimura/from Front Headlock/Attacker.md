@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from front headlock position. Step-by-step grip transitions, rotation mechanics, and counters to common defenses for BJJ practitioners."
+description: "The Kimura from Front Headlock takes the near arm when they defend the neck. Grip the wrist, lock the figure four, pin the elbow and turn the shoulder."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
     {
       "@type": "HowToStep",
       "name": "Complete the finish and release on tap",
-      "text": "Continue the controlled rotation until the opponent signals submission. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "name": "What anatomical structures does the Kimura from front headlock primarily target?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation behind the back stresses these structures beyond their normal range of motion. The labrum is also at risk, particularly when rotation is combined with abduction. The submission works by exceeding the shoulder's rotational capacity while the opponent's bent-forward posture limits their available range of motion."
+        "text": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation behind the back takes these structures to the end of their range of motion. The labrum is also at risk, particularly when rotation is combined with abduction. The submission works because the shoulder soon reaches the end of its turn while the opponent's bent-forward posture limits their available range of motion."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "name": "You have the front headlock Kimura locked and they roll toward you — how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish position. As they roll, maintain your grip and let their rotation actually tighten the submission rather than fighting to keep them flat. You can also step over to mount while keeping the Kimura grip, which gives you gravity assistance for the finish. The key principle is not resisting their roll but adapting your body position to maintain and increase the rotational pressure throughout their movement."
+        "text": "Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish position. As they roll, keep your grip and move with them rather than fighting to keep them flat; their own turn can load the shoulder, so add no rotation during the roll. You can also step over to mount while keeping the Kimura grip, which gives you gravity assistance for the finish. The key principle is not resisting their roll but adapting your body position, and finishing slowly once they stop."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "name": "What indicators show the shoulder is nearing its rotational limit during the Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, you should feel a firm mechanical stop as the shoulder reaches its anatomical limit. Slow down and wait for the tap at this point rather than forcing through the barrier."
+        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. Stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "name": "They grab their own wrist to block the front headlock Kimura — what grip adjustments work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Insert your top hand deeper into the crook of their elbow and use a prying motion to break the defensive grip apart. Alternatively, maintain the figure-four and step over to mount position, which changes the leverage angle and adds gravitational force to your advantage, often breaking their defensive grip. You can also create a pumping motion by quickly pulling the wrist away then driving it back toward their hip to shock the grip open. Never try to muscle through their clasped defense with a static sustained pull."
+        "text": "Insert your top hand deeper into the crook of their elbow and use a prying motion to break the defensive grip apart. Alternatively, maintain the figure-four and step over to mount position, which changes the leverage angle and adds gravitational force to your advantage, often opening their defensive grip. Never pump or jerk the wrist to shock the grip open, and stop the moment it opens: otherwise the arm shoots into the lock. Never try to muscle through their clasped defense with a static sustained pull."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock Attacker",
-  "description": "Learn to attack the Kimura from front headlock position. Step-by-step grip transitions, rotation mechanics, and counters to common defenses for BJJ practitioners.",
+  "description": "The Kimura from Front Headlock takes the near arm when they defend the neck. Grip the wrist, lock the figure four, pin the elbow and turn the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Front-Headlock/Attacker"
     }
   ]
 }
@@ -295,8 +295,8 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 3. **Secure the wrist with paint brush grip**: Release your far-side hand from the opponent's shoulder and reach across to grip their near wrist with a palm-down paint brush grip. Maintain head control and chest pressure through your body weight alone during this transition to prevent escape. (Timing: Grip change should be swift and decisive, under 1 second)
 4. **Thread the figure-four lock**: Slide your head-control arm under the opponent's near arm from the outside, threading your hand between their arm and body. Connect your hands in a figure-four grip by clasping the wrist of your threading hand with the hand already gripping their wrist. (Timing: 1-2 seconds to thread and lock the grip securely)
 5. **Eliminate slack and pin the elbow**: Squeeze your elbows together to remove all slack from the figure-four grip. Pin their elbow tight against their ribs using your forearm as a wedge. Your chest remains heavy on their upper back throughout the locking sequence to maintain positional control. (Timing: Tighten grip over 1-2 seconds before initiating rotation)
-6. **Initiate controlled shoulder rotation**: Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping their elbow pinned against their body. Use your body weight and hip drive rather than arm strength alone to generate smooth torque through the shoulder joint. (Timing: Slow and progressive, minimum 3-5 seconds in training)
-7. **Complete the finish and release on tap**: Continue the controlled rotation until the opponent signals submission. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal. (Timing: Release within 1 second of tap signal)
+6. **Initiate controlled shoulder rotation**: Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping their elbow pinned against their body. Use your body weight and hip drive rather than arm strength alone to generate smooth torque through the shoulder joint. (Timing: Slow and progressive, minimum 3-5 seconds)
+7. **Complete the finish and release on tap**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal. (Timing: Release within 1 second of tap signal)
 
 
 </section>
@@ -321,9 +321,9 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 <p class="section-subtitle">How might your opponent defend against Kimura from Front Headlock?</p>
 
 - **Opponent straightens their arm to prevent figure-four lock from being secured** (Effectiveness: High) - Your Response: Push their wrist toward their hip to force the elbow to bend, or switch back to a choke threat since their straight arm is no longer protecting their neck, forcing them to bend it defensively → Leads to [[Positions/Front Headlock]]
-- **Opponent grabs their own wrist or shorts to block shoulder rotation after figure-four is locked** (Effectiveness: Medium) - Your Response: Insert your top hand deeper into the crook of their elbow with a prying motion, or step over to mount while maintaining the Kimura grip to change the leverage angle and break their defensive hold → Leads to [[Positions/Front Headlock]]
-- **Opponent rolls toward you during the rotation to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish, or step to mount while keeping the grip intact to gain gravity-assisted leverage → Leads to [[Positions/Front Headlock]]
-- **Opponent shoots hips forward and sits through while you are transitioning grips** (Effectiveness: Medium) - Your Response: If they sit through before the figure-four is locked, follow them down and re-establish top control; if the grip is already secured, maintain the Kimura and finish from the new angle as their movement extends the shoulder further → Leads to [[Positions/Closed Guard]]
+- **Opponent grabs their own wrist or shorts to block shoulder rotation after figure-four is locked** (Effectiveness: Medium) - Your Response: Insert your top hand deeper into the crook of their elbow with a prying motion, or step over to mount while maintaining the Kimura grip to change the leverage angle and open their defensive hold; stop the moment it opens → Leads to [[Positions/Front Headlock]]
+- **Opponent rolls toward you during the rotation to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Without turning the arm while they roll, follow by stepping over with your far leg and transitioning to a belly-down Kimura finish, or step to mount while keeping the grip intact to gain gravity-assisted leverage → Leads to [[Positions/Front Headlock]]
+- **Opponent shoots hips forward and sits through while you are transitioning grips** (Effectiveness: Medium) - Your Response: If they sit through before the figure-four is locked, follow them down and re-establish top control; if the grip is already secured, hold the Kimura still while they move, because their movement already turns the shoulder, and finish slowly from the new angle → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -354,7 +354,7 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 - **Consequence**: Opponent stands up or shoots away during the transition window, escaping both the submission attempt and the front headlock position entirely
 - **Correction**: Keep your chest glued to their upper back throughout the entire sequence; the grip change happens beneath your maintained body pressure without lifting
 
-### 5. Rotating the shoulder too quickly in training
+### 5. Rotating the shoulder too quickly
 
 - **Consequence**: Risk of serious shoulder injury to training partner including rotator cuff tears and labral damage before they can recognize danger and tap
 - **Correction**: Apply rotation gradually over a minimum of 3-5 seconds, monitoring partner's reactions and maintaining sensitivity to any tap signals throughout the finish

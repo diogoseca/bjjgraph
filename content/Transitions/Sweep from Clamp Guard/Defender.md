@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Clamp Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Sweep from Clamp Guard. Recognition cues, base maintenance strategies, and counter-attack options for the top player caught in clamp."
+description: "Facing a Sweep from Clamp Guard with your arm caught, save the free hand for posting. Widen your base, stay low and do not drive into the clamp."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Sweep from Clamp Guard. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Clamp Guard Defender",
-  "description": "Learn to defend and counter the Sweep from Clamp Guard. Recognition cues, base maintenance strategies, and counter-attack options for the top player caught in clamp.",
+  "description": "Facing a Sweep from Clamp Guard with your arm caught, save the free hand for posting. Widen your base, stay low and do not drive into the clamp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the Sweep from Clamp Guard. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR Backstep Counter | BJJ Technique | BJJ Graph"
-description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed guide covering backstep mechanics, hook neutralization, and Headquarters establishment."
+description: "The RDLR Backstep Counter beats the hook on your leg by stepping it back in an arc. Strip the ankle grip, load your other leg and settle into Headquarters."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR Backstep Counter",
-  "description": "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed guide covering backstep mechanics, hook neutralization, and Headquarters establishment.",
+  "description": "The RDLR Backstep Counter beats the hook on your leg by stepping it back in an arc. Strip the ankle grip, load your other leg and settle into Headquarters.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "RDLR Backstep Counter", "item": "https://bjjgraph.org/Transitions/RDLR-Backstep-Counter" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed gu
   "@type": "DefinedTerm",
   "name": "RDLR Backstep Counter",
   "description": "The RDLR Backstep Counter is a guard pass where the top player arcs the hooked leg backward to clear the Reverse De La Riva hook, removing its rotational control and establishing Headquarters Position for systematic passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle to Back in BJJ. Attacking perspective with setup, execution steps, timing cues, and counter responses."
+description: "Triangle to Back follows them as they turn away from your triangle. Take a grip on the far shoulder, swing your leg over, add hooks and close a seat belt."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle to Back in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Back Attacker",
-  "description": "How to execute Triangle to Back in BJJ. Attacking perspective with setup, execution steps, timing cues, and counter responses.",
+  "description": "Triangle to Back follows them as they turn away from your triangle. Take a grip on the far shoulder, swing your leg over, add hooks and close a seat belt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Triangle to Back in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

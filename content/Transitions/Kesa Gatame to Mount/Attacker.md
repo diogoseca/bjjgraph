@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive mechanics of transitioning from Kesa Gatame to Mount. Learn step-over timing, hip pressure maintenance, and submission-to-transition chains for converting kesa gatame into full mount control."
+description: "Kesa Gatame to Mount is your step from the scarf hold to sitting on top. Press your hip in, control the far hip before you free the head, then step over."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive mechanics of transitioning from Kesa Gatame t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Mount Attacker",
-  "description": "Master the offensive mechanics of transitioning from Kesa Gatame to Mount. Learn step-over timing, hip pressure maintenance, and submission-to-transition chains for converting kesa gatame into full mount control.",
+  "description": "Kesa Gatame to Mount is your step from the scarf hold to sitting on top. Press your hip in, control the far hip before you free the head, then step over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the offensive mechanics of transitioning from Kesa Gatame t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

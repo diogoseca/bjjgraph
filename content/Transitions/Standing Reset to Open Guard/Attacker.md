@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Reset to Open Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Standing Reset to Open Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Standing Reset to Open Guard posts your free leg, stands you up, strips other controls, unwinds the lapel in both hands and sets up passing grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Standing Reset to Open Guard in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Reset to Open Guard Attacker",
-  "description": "How to execute Standing Reset to Open Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Standing Reset to Open Guard posts your free leg, stands you up, strips other controls, unwinds the lapel in both hands and sets up passing grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Standing Reset to Open Guard in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

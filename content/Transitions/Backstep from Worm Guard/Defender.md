@@ -121,7 +121,7 @@ description: "Defend against the Backstep from Worm Guard. Recognition cues, tim
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

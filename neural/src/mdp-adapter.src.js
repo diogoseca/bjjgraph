@@ -290,7 +290,8 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
       const an = node(a.techniqueId), bn = node(b.techniqueId), name = an.t < bn.t ? -1 : an.t > bn.t ? 1 : 0;
       if (a.relaxed || b.relaxed) return value(bn, s.role) - value(an, s.role) || name;
       if ((a.order == null) !== (b.order == null)) return a.order == null ? 1 : -1;
-      return (a.order != null ? b.order - a.order : 0) || b.chance - a.chance || ((b.ev && b.ev.att) || 0) - ((a.ev && a.ev.att) || 0) || name;
+      const by = (x, y) => Math.abs(x - y) > 1e-9 ? x - y : 0;   // equal to a billionth is equal (`_cmpDealt`)
+      return (a.order != null ? by(b.order, a.order) : 0) || by(b.chance, a.chance) || ((b.ev && b.ev.att) || 0) - ((a.ev && a.ev.att) || 0) || name;
     });
     handCache.set(cacheKey,result);return result;
   }
@@ -378,9 +379,10 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
       }
       const options = hand(s, flip(s.role), request), challenge = request.state.challenge || request.state.snapshot && request.state.snapshot.challenge;
       const poolAllows = a => !challenge || challenge.names.includes(node(a.techniqueId).poolName);
-      const subs = options.filter(a => node(a.techniqueId).ty === 'submissions' && poolAllows(a));
-      let trans = options.filter(a => node(a.techniqueId).ty !== 'submissions');
+      const held = options.filter(a => node(a.techniqueId).ty === 'submissions');
+      let subs = held.filter(poolAllows), trans = options.filter(a => node(a.techniqueId).ty !== 'submissions');
       if (challenge) { const eligible = trans.filter(poolAllows); if (eligible.length) trans = eligible; }
+      if (!subs.length && !trans.length) subs = held;   // the pool leaves nothing: what they hold (v1.425.4, as `_oppOptions`)
       if (!subs.length && !trans.length) {
         add(endpoint(ratOf(1), null, ['terminal'], classify(s, 'reset', 'no-action-reset', request))); return out;
       }

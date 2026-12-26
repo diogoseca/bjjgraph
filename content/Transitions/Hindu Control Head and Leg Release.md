@@ -4,7 +4,7 @@
 
 ---
 title: "Hindu Control Head and Leg Release | BJJ Technique | BJJ Graph"
-description: "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass."
+description: "Hindu Control Head and Leg Release frees a top player from a leg hold around the head. Done early, with no twist of the neck, it ends in Closed or Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindu Control Head and Leg Release",
-  "description": "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass.",
+  "description": "Hindu Control Head and Leg Release frees a top player from a leg hold around the head. Done early, with no twist of the neck, it ends in Closed or Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hindu Control Head and Leg Release", "item": "https://bjjgraph.org/Transitions/Hindu-Control-Head-and-Leg-Release" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
   "@type": "DefinedTerm",
   "name": "Hindu Control Head and Leg Release",
   "description": "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

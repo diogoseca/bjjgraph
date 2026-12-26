@@ -69,7 +69,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
       "name": "Breadcutter Choke from Side Control: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot effectively strip either collar grip. Blood chokes can cause unconsciousness in as few as four to six seconds once fully locked. Do not wait to see if you can tough it out. Use verbal tap, hand tap on opponent or mat, or foot tap on mat. Tap early and tap often in training."
+        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot effectively strip either collar grip. Blood chokes can cause unconsciousness in as few as four to six seconds once fully locked. Do not wait to see if you can tough it out. Use verbal tap, hand tap on opponent or mat, or foot tap on mat. Tap early."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Breadcutter Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Side-Control/Defender"
     }
   ]
 }
@@ -183,7 +183,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
 
 <section id="overview" class="content-section">
 
-Defending the Breadcutter Choke from Side Control requires early recognition of collar grip attempts before the attacker establishes the behind-the-neck grip. Once both collar grips are secured and the attacker begins the finishing sprawl, escape becomes extremely difficult due to the combined weight and collar pressure. The defensive priority hierarchy is clear: first prevent the initial deep collar feed by keeping elbows tight and controlling the attacker's wrists, second strip any partial collar grips before the cross grip is established, and third work guard recovery before the finishing sprawl pins you flat. When caught in the choke, immediate collar grip stripping combined with aggressive hip movement toward the attacker offers the best survival chance.
+Defending the Breadcutter Choke from Side Control requires early recognition of collar grip attempts before the attacker establishes the behind-the-neck grip. Once both collar grips are secured and the attacker begins the finishing sprawl, escape becomes extremely difficult due to the combined weight and collar pressure. The defensive priority hierarchy is clear: first prevent the initial deep collar feed by keeping elbows tight and controlling the attacker's wrists, second strip any partial collar grips before the cross grip is established, and third work guard recovery before the finishing sprawl pins you flat. As the choke begins, make one try: strip the grip and move your hips toward the attacker at once. If both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -271,14 +271,14 @@ Defending the Breadcutter Choke from Side Control requires early recognition of 
 - **When to use**: When the attacker removes a controlling hand from your hip to establish collar grips, creating momentary hip freedom
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You recover guard and neutralize the choke threat entirely by breaking the perpendicular alignment needed for the finish
-- **Risk**: If the collar grip is already deep, turning in may tighten the choke rather than alleviate it
+- **Risk**: If the collar grip is already deep, turning in may tighten the choke rather than alleviate it; if both sides of your neck are pressed, tap
 
 ### 3. Frame against the choking forearm with both hands and bridge toward the attacker to create space
 
 - **When to use**: When the cross-collar grip is established and the attacker begins the finishing sprawl with forearm across your throat
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Creates enough space to push the forearm off your throat and strip the cross grip, forcing the attacker back to positional control
-- **Risk**: Bridging toward the attacker may help them advance to mount if the choke fails and they capitalize on the space you create
+- **Risk**: Bridging toward the attacker may help them advance to mount if the choke fails and they capitalize on the space you create; if both sides of your neck are pressed, tap
 
 
 
@@ -339,7 +339,7 @@ Successfully strip all collar grips and re-establish defensive frames, forcing t
 ### 4. Waiting too long to address the choke, hoping it will not be tight enough to finish
 
 - **Consequence**: Once both grips are secured and the sprawl begins, defensive options diminish rapidly and unconsciousness can occur within seconds
-- **Correction**: Defend the choke aggressively at the earliest possible stage. Every second of delay reduces your defensive options and increases the attacker's finishing power
+- **Correction**: Defend the choke aggressively at the earliest possible stage. Every second of delay reduces your defensive options and increases the attacker's finishing power. Once both sides of your neck are pressed, tap.
 
 
 
@@ -361,7 +361,7 @@ Partner attempts the lapel feed at moderate speed. Practice two-handed wrist con
 Partner applies the full breadcutter setup with moderate resistance. Practice stripping grips and immediately transitioning to hip escape and guard recovery. Develop the habit of using defensive moments as escape opportunities rather than simply resetting to survival position under side control.
 
 **Phase 4: Live Positional Defense** - Full resistance defensive application
-Start under side control with partner attacking the breadcutter at full speed and intent. Practice the complete defensive sequence from recognition through grip stripping to guard recovery against full resistance. Develop comfort with the choke pressure and confidence in your defensive timing.
+Start under side control with partner attacking the breadcutter at full speed up to the grips and closing the choke slowly. Practice the complete defensive sequence from recognition through grip stripping to guard recovery against full resistance. Tap as soon as both sides of your neck are pressed: there is no pressure to get used to. Build confidence in your defensive timing.
 
 
 

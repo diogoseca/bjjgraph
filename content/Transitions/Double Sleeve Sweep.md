@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve Sweep in BJJ. Complete guide to executing and defending this high-percentage guard sweep from bilateral sleeve control to mount."
+description: "The Double Sleeve Sweep grips both sleeves with your feet on their hips. Pull one sleeve across you, push the opposite hip and tip them sideways into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve Sweep in BJJ. Complete guide to executing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Sweep",
-  "description": "Master the Double Sleeve Sweep in BJJ. Complete guide to executing and defending this high-percentage guard sweep from bilateral sleeve control to mount.",
+  "description": "The Double Sleeve Sweep grips both sleeves with your feet on their hips. Pull one sleeve across you, push the opposite hip and tip them sideways into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Double Sleeve Sweep in BJJ. Complete guide to executing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve Sweep", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Double Sleeve Sweep in BJJ. Complete guide to executing
   "@type": "DefinedTerm",
   "name": "Double Sleeve Sweep",
   "description": "The Double Sleeve Sweep is a gi open-guard reversal that uses bilateral sleeve control and feet-on-hips frames to off-balance the top player with asymmetric push-pull force, toppling them sideways into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Darce Control maintenance in BJJ. Complete guide to grip retention, pressure adjustments, and systematic position management to prevent escapes."
+description: "Darce Control Maintenance holds the choke position as they fight it. Keep the arm deep, your shoulder on their head and your hips at a right angle to the spine."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Darce Control maintenance in BJJ. Complete guide to grip re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control Maintenance",
-  "description": "Master Darce Control maintenance in BJJ. Complete guide to grip retention, pressure adjustments, and systematic position management to prevent escapes.",
+  "description": "Darce Control Maintenance holds the choke position as they fight it. Keep the arm deep, your shoulder on their head and your hips at a right angle to the spine.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Darce Control maintenance in BJJ. Complete guide to grip re
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Control Maintenance", "item": "https://bjjgraph.org/Transitions/Darce-Control-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Darce Control maintenance in BJJ. Complete guide to grip re
   "@type": "DefinedTerm",
   "name": "Darce Control Maintenance",
   "description": "Darce Control Maintenance is the systematic retention of the arm-in darce grip and top position—through grip-depth management, shoulder-to-head pressure, and perpendicular hip angles—while the trapped opponent works to extract their arm and escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Pocket Half Pass in BJJ. Recognition cues, defensive options, and recovery techniques to prevent guard passing from pocket half guard bottom."
+description: "Under the Pocket Half Pass, do not let them flatten you. When their weight shifts to free the leg, bridge, slide to Deep Half or put your shin across."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Pocket Half Pass in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Pass Defender",
-  "description": "Master defending the Pocket Half Pass in BJJ. Recognition cues, defensive options, and recovery techniques to prevent guard passing from pocket half guard bottom.",
+  "description": "Under the Pocket Half Pass, do not let them flatten you. When their weight shifts to free the leg, bridge, slide to Deep Half or put your shin across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending the Pocket Half Pass in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

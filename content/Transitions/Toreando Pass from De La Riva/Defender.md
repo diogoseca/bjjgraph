@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Toreando Pass from De La Riva. Master retention techniques, counter-transitions, and sweep timing to neutralize speed passing."
+description: "Keeping De La Riva against the Toreando Pass, hold the ankle and hook tight. If the hook goes, take Single Leg X or X-Guard, or insert a knee shield."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Toreando Pass from De La Riva
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from De La Riva Defender",
-  "description": "Complete defensive guide against the Toreando Pass from De La Riva. Master retention techniques, counter-transitions, and sweep timing to neutralize speed passing.",
+  "description": "Keeping De La Riva against the Toreando Pass, hold the ankle and hook tight. If the hook goes, take Single Leg X or X-Guard, or insert a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against the Toreando Pass from De La Riva
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

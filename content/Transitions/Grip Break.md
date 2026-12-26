@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break | BJJ Technique | BJJ Graph"
-description: "Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-one control, directional force, and grip chains for guard play."
+description: "A Grip Break puts both your hands on one of theirs and pushes toward the thumb side, then you take a grip of your own before they grab again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master grip breaking in BJJ with systematic hand fighting methods.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break",
-  "description": "Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-one control, directional force, and grip chains for guard play.",
+  "description": "A Grip Break puts both your hands on one of theirs and pushes toward the thumb side, then you take a grip of your own before they grab again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master grip breaking in BJJ with systematic hand fighting methods.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Break", "item": "https://bjjgraph.org/Transitions/Grip-Break" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master grip breaking in BJJ with systematic hand fighting methods.
   "@type": "DefinedTerm",
   "name": "Grip Break",
   "description": "A grip break is the systematic stripping of an opponent's collar, sleeve, or pant grip using two-on-one control and directional force, freeing your movement to retain guard, pass, or launch attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

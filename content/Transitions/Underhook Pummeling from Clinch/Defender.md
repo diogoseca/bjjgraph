@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pummeling from Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against underhook pummeling in the clinch. Recognition cues, counter-pummeling, overhook defense, and capitalizing on failed pummel attempts."
+description: "Facing Underhook Pummeling from Clinch, hold your advantage: elbows tight, weight down on the swimming arm. Whizzer it or counter pummel at the first thread."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against underhook pummeling in the clinch. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pummeling from Clinch Defender",
-  "description": "Learn to defend against underhook pummeling in the clinch. Recognition cues, counter-pummeling, overhook defense, and capitalizing on failed pummel attempts.",
+  "description": "Facing Underhook Pummeling from Clinch, hold your advantage: elbows tight, weight down on the swimming arm. Whizzer it or counter pummel at the first thread.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend against underhook pummeling in the clinch. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

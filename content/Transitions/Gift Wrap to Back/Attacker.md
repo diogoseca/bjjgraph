@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective with setup from S Mount, execution steps, grip mechanics, and counter responses."
+description: "In Gift Wrap to Back you hold their near wrist, reach under their neck to take it over, then walk around their head past the far shoulder and hook in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Back Attacker",
-  "description": "How to execute Gift Wrap to Back in BJJ. Attacking perspective with setup from S Mount, execution steps, grip mechanics, and counter responses.",
+  "description": "In Gift Wrap to Back you hold their near wrist, reach under their neck to take it over, then walk around their head past the far shoulder and hook in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

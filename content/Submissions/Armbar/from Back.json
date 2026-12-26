@@ -1,6 +1,6 @@
 {
   "name": "Armbar from Back",
-  "description": "Master the Armbar from Back Control in BJJ. Complete safety guide with setup, execution, and finish. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Armbar from Back starts with a rear naked choke threat. When the hand comes up to defend, isolate that arm and move your legs around it.",
   "tags": [
     "bjj",
     "submission",
@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "from Back Attacker",
-    "description": "How to execute Armbar from Back in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Armbar from Back grows out of choke defense. Take the arm they grip you with, swing your top leg over their head, pinch your knees and extend your hips.",
     "overview": "The Armbar from Back Control represents one of the most devastating finishing sequences in Brazilian Jiu-Jitsu, combining positional dominance with precise joint manipulation. From the back mount position, where you already control the most advantageous position in grappling, the armbar becomes available when the opponent defends the rear naked choke by gripping their hands together or tucking their chin. This submission targets the elbow joint through hip extension and leg control, creating a mechanical advantage that makes escape nearly impossible once properly locked. The transition from back control to armbar requires careful weight distribution and timing, as abandoning the back position prematurely can result in losing dominant control. Elite grapplers use this technique as part of a systematic attack chain, forcing opponents into defensive dilemmas where defending the choke opens the arm, and protecting the arm exposes the neck. The armbar from back is particularly effective in competition because it maintains control throughout the transition, preventing opponents from improving position even if they defend the initial submission attempt.",
     "key_principles": [
       "Control the back position completely before attempting arm isolation",
@@ -208,7 +208,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with hip extension",
-        "description": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly and progressively until opponent taps.",
+        "description": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight or gives no more before that, hold there and wait for the tap.",
         "timing": "3-5 seconds minimum for safe application"
       }
     ],
@@ -240,7 +240,7 @@
       {
         "counter": "Opponent grabs their own collar or gi to create a frame",
         "effectiveness": "Low",
-        "your_response": "This defense actually helps you by keeping their arm extended. Simply control the wrist and proceed with the armbar. Their grip on the collar won't prevent the elbow from hyperextending once you establish proper position.",
+        "your_response": "This defense often keeps their arm half extended for you. Control the wrist, keep your hips still and peel the grip first: if it breaks under your hips, the arm shoots straight. Then extend slowly, until the arm is straight or gives no more.",
         "targets_outcome": "game-over"
       }
     ],
@@ -263,7 +263,7 @@
       {
         "error": "Jerking or spiking the armbar explosively in training",
         "consequence": "CRITICAL INJURY RISK: Can cause immediate elbow dislocation, ligament rupture, or permanent joint damage to training partner",
-        "correction": "ALWAYS apply armbars slowly and progressively in training, taking minimum 3-5 seconds to reach full extension. Save explosive finishes for competition only. Your training partner's safety is paramount."
+        "correction": "ALWAYS apply armbars slowly and progressively in training, taking minimum 3-5 seconds to reach full extension. In competition too, extend steadily and never with a jerk. Your training partner's safety is paramount."
       },
       {
         "error": "Knees too far apart, allowing opponent to pull arm free",
@@ -321,7 +321,7 @@
       },
       {
         "question": "What is the minimum time you should take to apply an armbar from back in training?",
-        "answer": "You should take a minimum of 3-5 seconds to apply the armbar progressively in training. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive or fast armbars should only be used in competition, never in training, as they dramatically increase injury risk and violate training safety protocols.",
+        "answer": "You should take a minimum of 3-5 seconds to apply the armbar progressively, in training and in competition. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk.",
         "safety_critical": true,
         "answer_line": "At least 3-5 seconds, gradual",
         "distractors": {
@@ -411,7 +411,7 @@
       },
       {
         "question": "Which joint does the armbar from back target, and what shows the breaking point is near?",
-        "answer": "The armbar targets the elbow joint, specifically hyperextending the humeroulnar joint where the ulna articulates with the humerus. The breaking point is indicated when the arm is fully straightened with no bend remaining at the elbow, opponent's resistance suddenly decreases as they can no longer muscularly defend, and you feel the arm beginning to hyperextend beyond its natural range of motion. At this point, any additional hip lift creates immediate injury risk.",
+        "answer": "The armbar targets the elbow joint, specifically hyperextending the humeroulnar joint where the ulna articulates with the humerus. The breaking point is reached when the arm is fully straight with no bend remaining at the elbow: lift no further, hold and wait for the tap. If the resistance suddenly goes or the arm bends past straight, it is already too far: let go at once.",
         "safety_critical": true,
         "answer_line": "Elbow joint, fully straight",
         "distractors": {
@@ -471,7 +471,7 @@
       },
       {
         "question": "Armbar from back in competition: how do you finish if your first attempt is defended?",
-        "answer": "Apply steady, incrementally increasing hip pressure rather than explosive bursts, which allows you to feel opponent's defensive reactions and adjust accordingly. If they bend the arm, maintain position and wait for fatigue to straighten it. If they attempt to roll, follow with your hips connected. Always maintain the option to transition to rear triangle if they successfully defend with bent arm, or return to back control with hooks if the armbar position becomes compromised. Never abandon control entirely - cycling between threats from the same position exhausts defenders faster than committing fully to escapes.",
+        "answer": "Raise your hips slowly rather than in explosive bursts, stop when the arm is straight or gives no more, and wait there for the tap. If they bend the arm, maintain position and wait for fatigue to straighten it. If they attempt to roll, follow with your hips connected. Always maintain the option to transition to rear triangle if they successfully defend with bent arm, or return to back control with hooks if the armbar position becomes compromised. Never abandon control entirely - cycling between threats from the same position exhausts defenders faster than committing fully to escapes.",
         "safety_critical": false,
         "answer_line": "Steady pressure, cycle threats",
         "distractors": {
@@ -515,7 +515,7 @@
   },
   "defender": {
     "name": "from Back Defender",
-    "description": "How to defend against Armbar from Back in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Armbar from Back Control hits when you are already in a bad spot. Keep your hands joined by your chin, and if a leg swings over, turn and stack them.",
     "overview": "Defending the armbar from back control is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu because you are already in the worst positional disadvantage when the attack begins. The opponent has established back control and is now transitioning to isolate your arm for a joint lock, meaning you must simultaneously address the positional threat and the submission threat. Your defensive priorities shift through distinct phases: first, prevent arm isolation by maintaining tight defensive posture with elbows connected to your body and hands protecting your neck; second, if the arm is partially isolated, fight to keep the elbow bent and prevent full extension; third, if the leg swings over your head, address the finishing position by turning into your opponent and creating space to extract the arm before hips extend. Understanding these phases and recognizing when each defense applies is the difference between successful escape and a tap. The defender who recognizes the armbar transition early enough can often prevent the attack entirely by maintaining disciplined hand position and denying the initial arm isolation, forcing the attacker to abandon the armbar and return to choke attempts.",
     "key_principles": [
       "Keep elbows tight to your body and hands connected near your chin to deny arm isolation opportunities",
@@ -557,7 +557,7 @@
       },
       {
         "action": "Bridge explosively and roll toward the trapped arm to invert the position",
-        "when_to_use": "When the attacker has committed to the armbar finish with both legs over and hips beginning to extend, as a last-resort emergency escape",
+        "when_to_use": "When both legs are over but your elbow is still clearly bent; once the hips press and the arm straightens, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You roll over the attacker and end up in their guard or scramble to top position, completely escaping the armbar",
         "risk": "High risk if arm is already near full extension - the rolling motion can accelerate the hyperextension. Only viable when you still have significant bend in the elbow."
@@ -641,7 +641,7 @@
       },
       {
         "question": "Armbar from back, arm isolated, leg over your head: how do you escape?",
-        "answer": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails, bridge explosively toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury.",
+        "answer": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails and the elbow is still clearly bent, bridge toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury.",
         "safety_critical": true,
         "answer_line": "Bend elbow, turn in, stack them",
         "distractors": {
@@ -673,7 +673,7 @@
       },
       {
         "question": "Armbar from Back, defending: when do you tap instead of fighting?",
-        "answer": "You should tap immediately when you feel your arm approaching full extension and you cannot maintain the bend despite maximum effort, when the attacker's hips begin to rise and you feel increasing pressure on your elbow joint, or when you are in a compromised position where continued resistance would require your arm to straighten. In training, tap early and tap often. The elbow joint has no gradual failure point - it goes from resistance to catastrophic injury very quickly. There is no shame in tapping to a well-executed armbar, but there is significant consequence in refusing to tap and suffering a preventable injury.",
+        "answer": "You should tap immediately when you feel your arm approaching full extension and you cannot maintain the bend despite maximum effort, when the attacker's hips begin to rise and you feel increasing pressure on your elbow joint, or when you are in a compromised position where continued resistance would require your arm to straighten. Tap early and tap often. The elbow joint has no gradual failure point - it goes from resistance to catastrophic injury very quickly. There is no shame in tapping to a well-executed armbar, but there is significant consequence in refusing to tap and suffering a preventable injury.",
         "safety_critical": true,
         "answer_line": "Tap early, before it straightens",
         "distractors": {
@@ -702,7 +702,7 @@
       {
         "phase": "Phase 3: Bent Arm Defense and Extraction",
         "focus": "Maintaining bent arm defense when isolation occurs and working arm extraction",
-        "description": "Partner achieves full armbar position with leg over head. Defender practices maintaining maximum elbow bend, turning toward attacker, stacking hips, and extracting the arm. Partner applies progressive finishing pressure (30-60% intensity), allowing defender to work the escape under realistic but controlled conditions. Emphasize knowing when to tap versus when to continue fighting."
+        "description": "Partner achieves full armbar position with leg over head. Defender practices maintaining maximum elbow bend, turning toward attacker, stacking hips, and extracting the arm. Partner straightens the arm slowly and stops the moment it is straight. Tap as soon as you cannot bend it again; until then work the escape."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

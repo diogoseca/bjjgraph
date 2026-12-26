@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Backstep Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Lasso Guard Backstep Pass. Complete guide covering rotational mechanics, grip management, timing, and follow-up consolidation for defeating lasso guard."
+description: "The Lasso Guard Backstep Pass gets out by rotation. Pin their free leg, step your own free leg behind you in a deep arc, then drop chest first to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Lasso Guard Backstep Pass. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Backstep Pass Attacker",
-  "description": "Learn to execute the Lasso Guard Backstep Pass. Complete guide covering rotational mechanics, grip management, timing, and follow-up consolidation for defeating lasso guard.",
+  "description": "The Lasso Guard Backstep Pass gets out by rotation. Pin their free leg, step your own free leg behind you in a deep arc, then drop chest first to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Lasso Guard Backstep Pass. Complete guide cov
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Suplex from Rear Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Suplex from Rear Clinch. Covers recognition, base defense, grip breaks, and counter techniques to prevent high-amplitude takedowns."
+description: "Stopping the Suplex from Rear Clinch starts before the lift: drop your hips, widen your feet, hook a leg and break the body lock around your midsection."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Suplex from Rear Clinch Defender",
-  "description": "Complete defensive guide against the Suplex from Rear Clinch. Covers recognition, base defense, grip breaks, and counter techniques to prevent high-amplitude takedowns.",
+  "description": "Stopping the Suplex from Rear Clinch starts before the lift: drop your hips, widen your feet, hook a leg and break the body lock around your midsection.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

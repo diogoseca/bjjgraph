@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Back Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the rear naked choke from back control. Step-by-step hand fighting, grip transitions, choking mechanics, and competition finishing tactics."
+description: "The Rear Naked Choke from Back Control needs both hooks and the harness set first. Clear their hands, lock the figure four and press your hand behind the head."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
     {
       "@type": "HowToStep",
       "name": "Finish with chest expansion squeeze",
-      "text": "Complete the choke by expanding your chest outward, pulling your elbows toward your ribs, and generating a slight backward arch. The pressure should come from your torso expanding into the opponent rather than your arms squeezing inward. Apply progressively in training, allowing your partner clear opportunity to tap before unconsciousness.",
+      "text": "Complete the choke by expanding your chest outward, pulling your elbows toward your ribs, and generating a slight backward arch. The pressure should come from your torso expanding into the opponent rather than your arms squeezing inward. Apply progressively, allowing your partner clear opportunity to tap before unconsciousness. When your arm is tight on both sides of the neck, hold your chest as wide as it is and arch no further. Open the figure-four at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Back Control Attacker",
-  "description": "Learn to finish the rear naked choke from back control. Step-by-step hand fighting, grip transitions, choking mechanics, and competition finishing tactics.",
+  "description": "The Rear Naked Choke from Back Control needs both hooks and the harness set first. Clear their hands, lock the figure four and press your hand behind the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control/Attacker"
     }
   ]
 }
@@ -316,7 +316,7 @@ Attacking with the rear naked choke from back control requires systematic progre
 4. **Secure the figure-four lock**: Place the hand of the choking arm onto the bicep of your supporting arm, then bring the supporting hand behind the opponent's head with the palm pressing against the back of the skull. This creates the sealed figure-four configuration that compresses both carotid arteries simultaneously when pressure is applied. (Timing: 1-2 seconds to lock the configuration)
 5. **Seal the space behind the head**: Press the supporting hand forward against the back of the opponent's skull, eliminating any gap between your bicep and their neck. This prevents the chin tuck from creating space and ensures that the choking chamber is fully sealed on all sides, maximizing the efficiency of the blood restriction. (Timing: Simultaneous with figure-four lock)
 6. **Adjust hooks for finishing stability**: Before committing to the squeeze, ensure your hooks are actively pressing inward or your body triangle is locked tight. Shift your hips slightly to one side to prevent the opponent from bridging over you during the finish. This stable base is essential for maintaining the choke through defensive thrashing. (Timing: 1-2 seconds for position check)
-7. **Finish with chest expansion squeeze**: Complete the choke by expanding your chest outward, pulling your elbows toward your ribs, and generating a slight backward arch. The pressure should come from your torso expanding into the opponent rather than your arms squeezing inward. Apply progressively in training, allowing your partner clear opportunity to tap before unconsciousness. (Timing: 3-5 seconds progressive application in training)
+7. **Finish with chest expansion squeeze**: Complete the choke by expanding your chest outward, pulling your elbows toward your ribs, and generating a slight backward arch. The pressure should come from your torso expanding into the opponent rather than your arms squeezing inward. Apply progressively, allowing your partner clear opportunity to tap before unconsciousness. When your arm is tight on both sides of the neck, hold your chest as wide as it is and arch no further. Open the figure-four at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds progressive application)
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Turn | BJJ Technique | BJJ Graph"
-description: "Learn Frame and Turn escape from Twister Control. Step-by-step technique to reduce spinal rotation and recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Frame and Turn escapes Twister Control. Build the frames before you move, guard the neck, work the trapped leg free and turn through to reach Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Frame and Turn escape from Twister Control. Step-by-step tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Turn",
-  "description": "Learn Frame and Turn escape from Twister Control. Step-by-step technique to reduce spinal rotation and recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Frame and Turn escapes Twister Control. Build the frames before you move, guard the neck, work the trapped leg free and turn through to reach Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Frame and Turn escape from Twister Control. Step-by-step tec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Turn", "item": "https://bjjgraph.org/Transitions/Frame-and-Turn" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Frame and Turn escape from Twister Control. Step-by-step tec
   "@type": "DefinedTerm",
   "name": "Frame and Turn",
   "description": "Frame and Turn is the primary escape from Twister Control bottom, using arm frames and an inward hip turn to systematically reduce spinal rotation and recover Turtle or Half Guard before the twister can be finished.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

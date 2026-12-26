@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Torque Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Knee Torque Sweep from half guard bottom. Step-by-step mechanics for applying rotational knee pressure, timing the sweep, and finishing to mount."
+description: "The Knee Torque Sweep puts you on your side with an underhook. As their weight comes over the trapped leg, squeeze your legs to twist the knee and bridge."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Knee Torque Sweep from half guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Torque Sweep Attacker",
-  "description": "Complete guide to executing the Knee Torque Sweep from half guard bottom. Step-by-step mechanics for applying rotational knee pressure, timing the sweep, and finishing to mount.",
+  "description": "The Knee Torque Sweep puts you on your side with an underhook. As their weight comes over the trapped leg, squeeze your legs to twist the knee and bridge.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Knee Torque Sweep from half guard 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

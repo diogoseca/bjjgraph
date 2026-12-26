@@ -121,7 +121,7 @@ description: "Defend the Toreando pass from Double Sleeve Guard. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

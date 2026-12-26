@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction from Leg Knot in BJJ. Systematic technique for disengaging from complex leg entanglements to establish dominant Half Guard Top position."
+description: "Leg Extraction from Leg Knot holds their upper body down while you peel their hooks off your leg, ankle first and then knee, to settle in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction from Leg Knot in BJJ. Systematic technique f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Leg Knot",
-  "description": "Master Leg Extraction from Leg Knot in BJJ. Systematic technique for disengaging from complex leg entanglements to establish dominant Half Guard Top position.",
+  "description": "Leg Extraction from Leg Knot holds their upper body down while you peel their hooks off your leg, ankle first and then knee, to settle in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Extraction from Leg Knot in BJJ. Systematic technique f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Leg Knot", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Leg Extraction from Leg Knot in BJJ. Systematic technique f
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Leg Knot",
   "description": "Leg Extraction from Leg Knot is the conservative top-game disengagement in which the top player systematically peels the opponent's hooks off their trapped leg — ankle then knee — to exit the leg entanglement and consolidate dominant Half Guard Top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 ---
 title: "Change the rhythm | BJJ Learning | BJJ Graph"
-description: "Use a measured pause, a direction change, or a different entry to test a familiar response. Keep your position sound and judge the change by what it actually opens."
+description: "Pattern Interrupts change the rhythm or order of a familiar entry to expose an opening. Surprise is only useful if the new position gives you something."
 tags: ["bjj", "strategy", "pattern-breaking", "tempo", "unpredictability", "grips", "angles", "adaptation"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "pattern-breaking", "tempo", "unpredictability", "grip
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Change the rhythm",
-  "description": "Use a measured pause, a direction change, or a different entry to test a familiar response. Keep your position sound and judge the change by what it actually opens.",
+  "description": "Pattern Interrupts change the rhythm or order of a familiar entry to expose an opening. Surprise is only useful if the new position gives you something.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Pattern-Interrupts",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "pattern-breaking", "tempo", "unpredictability", "grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Change the rhythm", "item": "https://bjjgraph.org/Learning/Pattern-Interrupts"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "pattern-breaking", "tempo", "unpredictability", "grip
   "@type": "DefinedTerm",
   "name": "Change the rhythm",
   "description": "Changing the rhythm or order of a familiar exchange can expose an opening, provided the new movement still has a technical purpose.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

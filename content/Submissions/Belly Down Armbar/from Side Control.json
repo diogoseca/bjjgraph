@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Side Control",
-  "description": "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position.",
+  "description": "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack.",
   "tags": [
     "bjj",
     "submission",
@@ -145,15 +145,15 @@
   ],
   "attacker": {
     "name": "from Side Control Attacker",
-    "description": "Learn to attack the belly down armbar from side control. Step-by-step guide covering arm isolation, rotation mechanics, and prone finishing technique from top.",
-    "overview": "Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight dropping directly onto the hyperextension line makes this one of the most mechanically efficient armbar finishes in the entire art.",
+    "description": "Your crossface and underhook set up the Belly Down Armbar from Side Control. Commit only once the arm is isolated, and pin their face as you step over.",
+    "overview": "Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight lies directly on the line of the elbow, so press slowly and never drop onto it.",
     "key_principles": [
       "Isolate the arm completely before initiating the rotation - premature commitment to the belly down position without secure wrist control results in the opponent pulling free",
       "Maintain constant wrist control through every phase of the transition using a two-on-one grip, kimura grip, or palm-to-palm clasp",
       "Step over the head with purpose and weight, pinning the opponent's face to the mat to prevent them from following your rotation",
       "Squeeze knees together tightly around the upper arm once belly down, creating a vice that prevents the opponent from extracting the elbow",
       "Apply extension by arching your hips into the mat and pulling the wrist toward your chest simultaneously, using your entire body as a unified lever",
-      "Keep hips heavy on the opponent's arm throughout the finish, never allowing space between your pelvis and their triceps"
+      "Keep hips in contact with the opponent's arm throughout the finish, without dropping your weight on it, never allowing space between your pelvis and their triceps"
     ],
     "setup_requirements": [
       "Established side control with heavy chest pressure and crossface control preventing the opponent from turning",
@@ -196,13 +196,13 @@
       {
         "step_number": 6,
         "action": "Secure the prone control",
-        "description": "Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction.",
+        "description": "Settle with your hips against the trapped arm, your weight on your knees and feet, and your chest low toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 7,
         "action": "Apply controlled extension for the finish",
-        "description": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure gradually and progressively, giving your training partner time to tap. Never jerk or spike the extension.",
+        "description": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike the extension.",
         "timing": "2-5 seconds, slow and controlled"
       }
     ],
@@ -228,7 +228,7 @@
       {
         "counter": "Opponent rolls toward you to relieve pressure once belly down",
         "effectiveness": "Low",
-        "your_response": "Follow the roll while maintaining your knee squeeze and wrist grip. Their roll actually assists the hyperextension if you maintain control. Stay chest-to-mat and let their movement work against them.",
+        "your_response": "Follow the roll while maintaining your knee squeeze and wrist grip. Their roll loads the elbow by itself, so take your hips off the arm while they move. Stay chest-to-mat and press again slowly once they lie still.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -261,7 +261,7 @@
       {
         "error": "Lifting hips off the trapped arm during the finish to generate more force",
         "consequence": "Creates space for the opponent to extract the elbow or rotate the arm, losing the submission and potentially the position entirely",
-        "correction": "Keep hips heavy and in constant contact with the trapped arm throughout the finish. The force comes from pulling the wrist while pressing hips down, not from lifting and dropping."
+        "correction": "Keep hips in constant contact with the trapped arm throughout the finish. The force comes from pulling the wrist while pressing hips down, not from lifting and dropping."
       }
     ],
     "training_progressions": [
@@ -294,7 +294,7 @@
     "flashcards": [
       {
         "question": "Belly down armbar from side control: which joint does it attack?",
-        "answer": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, generating extension force that exceeds the joint's physiological range of motion.",
+        "answer": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, which straightens the arm; past straight the joint is hyperextended.",
         "safety_critical": false,
         "answer_line": "Elbow hyperextension",
         "distractors": {
@@ -390,7 +390,7 @@
       },
       {
         "question": "Belly Down Armbar, they clasp their hands: how do you break the clasp?",
-        "answer": "Attack the grip connection directly using a kimura grip to pry the hands apart, drive your knee into the gap between their clasped hands as a wedge, or switch your attack to the other arm which is now less defended because both hands are committed to the clasp. You can also threaten a different submission like an americana to force them to release the clasp defensively.",
+        "answer": "Attack the grip connection directly using a kimura grip to pry the hands apart, drive your knee into the gap between their clasped hands as a wedge, or switch your attack to the other arm which is now less defended because both hands are committed to the clasp. You can also threaten a different submission like an americana to force them to release the clasp defensively. The moment the hands come apart, stop: the arm must not shoot straight.",
         "safety_critical": false,
         "answer_line": "Kimura grip or knee wedge",
         "distractors": {
@@ -406,7 +406,7 @@
       },
       {
         "question": "Belly Down Armbar: what tells you the elbow is locked to finish?",
-        "answer": "The decisive indicator is when the opponent's thumb points toward the ceiling with the elbow crease facing your hips and no slack remains anywhere in the arm. When the wrist is pinned to your chest, the upper arm is vised between your knees, and your hips are flush against the triceps with zero space, the joint is on its end range. From here even a few degrees of hip arch reaches the breaking point, so this is the moment to slow down and apply gradually rather than accelerate.",
+        "answer": "The decisive indicator is when the opponent's thumb points toward the ceiling with the elbow crease facing your hips and no slack remains anywhere in the arm. When the wrist is pinned to your chest, the upper arm is vised between your knees, and your hips are flush against the triceps with zero space, the joint is on its end range. From here even a few degrees of hip arch injure the elbow, so arch no further: hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Thumb up, zero slack left",
         "distractors": {
@@ -514,7 +514,7 @@
   },
   "defender": {
     "name": "from Side Control Defender",
-    "description": "Learn to defend the belly down armbar from side control. Recognition cues, early prevention, grip defense, and escape techniques to survive this high-finish submission.",
+    "description": "Pinned in Side Control, clasp your hands to stop the Belly Down Armbar. During the step over, turn into them and slide a knee in to recover guard.",
     "overview": "Defending the belly down armbar from side control requires recognizing the attack in its earliest stages, ideally during the arm isolation phase before the attacker commits to the step-over rotation. Once the attacker achieves the belly down position with full wrist control and knee squeeze, defensive options become extremely limited and the tap is often the safest choice. The defensive priority hierarchy is: first, prevent arm isolation by maintaining strong grip connections and keeping elbows tight to the body; second, if the arm is isolated, prevent the step-over by turning into the attacker and recovering guard; third, if the attacker achieves belly down, recognize when the submission is locked and tap before injury occurs. Understanding this hierarchy is essential because attempting late-stage escapes against an established belly down armbar carries significant risk of elbow hyperextension injury.",
     "key_principles": [
       "Keep elbows tight to your body and hands clasped together to prevent arm isolation from side control",
@@ -556,7 +556,7 @@
     "escape_paths": [
       "Turn into the attacker during the step-over phase by bridging toward them and inserting a knee to recover half guard or closed guard",
       "Grip fight to break the two-on-one wrist control and retract the isolated arm back to your body before the rotation completes",
-      "If the attacker has achieved belly down but has not yet secured knee squeeze, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally"
+      "If the attacker has achieved belly down but has not yet secured knee squeeze, and your elbow is still bent, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally"
     ],
     "favorable_outcomes": [
       {
@@ -615,7 +615,7 @@
         "distractors": {
           "plausible": [
             "After your escapes have failed",
-            "When his knees clamp your head"
+            "When your arm goes numb"
           ],
           "trap": [
             "Only once you feel real pain"

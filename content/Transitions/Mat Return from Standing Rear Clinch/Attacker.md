@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return from Standing Rear Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the mat return from standing rear clinch. Step-by-step guide covering grip configuration, hip mechanics, controlled descent, and hook insertion for establishing ground back control."
+description: "The Mat Return from Standing Rear Clinch lands with your chest on their back. Lock a bodylock or seatbelt, bend them forward and put the bottom hook in first."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return from Standing Rear Clinch Attacker",
-  "description": "Learn to execute the mat return from standing rear clinch. Step-by-step guide covering grip configuration, hip mechanics, controlled descent, and hook insertion for establishing ground back control.",
+  "description": "The Mat Return from Standing Rear Clinch lands with your chest on their back. Lock a bodylock or seatbelt, bend them forward and put the bottom hook in first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

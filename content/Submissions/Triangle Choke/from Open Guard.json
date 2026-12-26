@@ -1,6 +1,6 @@
 {
   "name": "Triangle Choke from Open Guard",
-  "description": "Master the Triangle Choke from Open Guard in BJJ. Expert guide covering setup, angle creation, finishing mechanics, defensive escapes, and safety protocols.",
+  "description": "The Triangle Choke from Open Guard starts with collar and sleeve grips. Pull them down and angle off, draw one arm across and shoot a leg over their shoulder.",
   "summary": "The Triangle Choke from Open Guard is a blood choke that traps one of the opponent's arms and their neck inside a figure-four leg configuration, compressing both carotid arteries with the legs and the opponent's own trapped shoulder.",
   "tags": [
     "bjj",
@@ -134,7 +134,7 @@
   ],
   "attacker": {
     "name": "from Open Guard Attacker",
-    "description": "Learn to execute the Triangle Choke from Open Guard. Step-by-step guide covering grip setup, angle creation, leg shooting mechanics, and finishing details for BJJ.",
+    "description": "The Triangle Choke from Open Guard needs the angle before the lock. Tuck your foot to close the figure four, turn further and squeeze your knees together.",
     "overview": "The Triangle from Open Guard Attacker position focuses on systematically isolating one of the opponent's arms, creating a perpendicular angle with hip movement, and threading the legs into a figure-four configuration around the opponent's neck and trapped arm. Success requires precise grip sequencing from open guard control points—collar grip to break posture, sleeve grip to isolate the arm—followed by explosive leg shooting when the angle is established. The finishing mechanics demand constant angle adjustment and progressive squeeze pressure rather than explosive force, making this a technique that rewards technical precision over raw athleticism. The open guard starting point provides superior hip mobility for angle creation compared to closed guard entries, but requires more active setup work to create the arm isolation needed for a clean triangle lock.",
     "key_principles": [
       "Angle before lock: create a perpendicular hip angle before shooting the triangle leg, as a square-on triangle has minimal finishing pressure regardless of squeeze strength",
@@ -190,8 +190,8 @@
       {
         "step_number": 7,
         "action": "Apply finishing squeeze pressure",
-        "description": "Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing—the blood choke takes effect within 4-6 seconds of full bilateral compression on the carotids.",
-        "timing": "4-8 seconds of sustained progressive pressure for the tap"
+        "description": "Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, hold and add nothing: from there a few seconds are enough to pass out. Open your legs at once at the tap, or if they go limp or quiet.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -377,7 +377,7 @@
         "safety_critical": true,
         "distractors": {
           "plausible": [
-            "Release when they grunt in pain",
+            "Their grip on your leg tightens",
             "Only when the coach calls time"
           ],
           "trap": [
@@ -389,7 +389,7 @@
       },
       {
         "question": "Triangle, strong posture: which submissions can you chain to?",
-        "answer": "From the failed triangle attempt, several high-percentage transitions are available. First, the armbar: if one leg is already over the opponent's shoulder, swing the other leg over their face and extend their arm for an armbar. Second, the omoplata: pivot your hips and thread your leg over their shoulder to attack the shoulder joint. Third, the gogoplata: if you have very high guard with shin across their throat, flex your foot into their neck. Fourth, if they pull the arm out, you can transition to a triangle on the other side. Each defense they use opens a different submission path.",
+        "answer": "From the failed triangle attempt, several high-percentage transitions are available. First, the armbar: if one leg is already over the opponent's shoulder, swing the other leg over their face and extend their arm for an armbar. Second, the omoplata: pivot your hips and thread your leg over their shoulder to attack the shoulder joint. Third, the gogoplata: if you have very high guard with the shin under their chin, bring their head down slowly and stop as soon as it touches the throat. Fourth, if they pull the arm out, you can transition to a triangle on the other side. Each defense they use opens a different submission path.",
         "safety_critical": false,
         "answer_line": "Armbar, omoplata, or gogoplata",
         "distractors": {
@@ -607,7 +607,7 @@
       },
       {
         "question": "Triangle, you feel lightheaded in training: what do you do right away?",
-        "answer": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke in training—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness.",
+        "answer": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {

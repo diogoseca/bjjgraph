@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Entry from Rubber Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Mission Control entry from Rubber Guard. Learn recognition cues, timing windows, and escape techniques to prevent this 10th Planet control lock."
+description: "Stop the Mission Control Entry from Rubber Guard while they change grips. Keep your head above your hips, pull your trapped arm out, or stack forward on them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and counter the Mission Control entry from Rubber Guard. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Entry from Rubber Guard Defender",
-  "description": "Defend and counter the Mission Control entry from Rubber Guard. Learn recognition cues, timing windows, and escape techniques to prevent this 10th Planet control lock.",
+  "description": "Stop the Mission Control Entry from Rubber Guard while they change grips. Keep your head above your hips, pull your trapped arm out, or stack forward on them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend and counter the Mission Control entry from Rubber Guard. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

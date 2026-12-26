@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-by-step technique breakdown with timing cues, chain attack variations, and progressive drilling methods."
+description: "Your Double Sleeve Sweep starts with both sleeves gripped and your feet on their hips. Pull and push unevenly until they topple sideways and you reach Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Sweep Attacker",
-  "description": "Learn to execute the Double Sleeve Sweep from bottom guard. Step-by-step technique breakdown with timing cues, chain attack variations, and progressive drilling methods.",
+  "description": "Your Double Sleeve Sweep starts with both sleeves gripped and your feet on their hips. Pull and push unevenly until they topple sideways and you reach Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

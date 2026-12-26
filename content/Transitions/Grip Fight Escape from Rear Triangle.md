@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Fight Escape from Rear Triangle | BJJ Technique | BJJ Graph"
-description: "Master the grip fight escape from rear triangle in BJJ. Systematic hand fighting and arm extraction techniques to break free and recover to turtle position."
+description: "The Grip Fight Escape from Rear Triangle uses your free hand on their ankle where it hooks under the knee, opens the lock and draws your arm out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the grip fight escape from rear triangle in BJJ. Systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Fight Escape from Rear Triangle",
-  "description": "Master the grip fight escape from rear triangle in BJJ. Systematic hand fighting and arm extraction techniques to break free and recover to turtle position.",
+  "description": "The Grip Fight Escape from Rear Triangle uses your free hand on their ankle where it hooks under the knee, opens the lock and draws your arm out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the grip fight escape from rear triangle in BJJ. Systematic
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Fight Escape from Rear Triangle", "item": "https://bjjgraph.org/Transitions/Grip-Fight-Escape-from-Rear-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the grip fight escape from rear triangle in BJJ. Systematic
   "@type": "DefinedTerm",
   "name": "Grip Fight Escape from Rear Triangle",
   "description": "The Grip Fight Escape from Rear Triangle is a methodical bottom escape that uses the free hand to dismantle the figure-four's ankle-knee connection grip by grip, freeing the trapped arm and recovering to turtle position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

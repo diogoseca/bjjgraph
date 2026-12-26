@@ -4,7 +4,7 @@
 
 ---
 title: "New York to Invisible Collar Defender | BJJ Defense Guide | BJJ Graph"
-description: "New York to Invisible Collar (defender): The free leg moving behind your head is an attempt to reinforce posture control, even without a collar grip. Keep the head aligned and the captured elbow compact rather than twisting against the enclosure."
+description: "New York to Invisible Collar can hold your posture down without any collar grip. When the free leg goes behind your head, do not twist or lean your weight in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "New York to Invisible Collar (defender): The free leg moving behin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York to Invisible Collar Defender",
-  "description": "New York to Invisible Collar (defender): The free leg moving behind your head is an attempt to reinforce posture control, even without a collar grip. Keep the head aligned and the captured elbow compact rather than twisting against the enclosure.",
+  "description": "New York to Invisible Collar can hold your posture down without any collar grip. When the free leg goes behind your head, do not twist or lean your weight in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "New York to Invisible Collar (defender): The free leg moving behin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

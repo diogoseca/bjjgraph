@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Modified Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Modified Mount. Learn grip mechanics, rotational finishing details, and defensive strategies for this high-percentage submission."
+description: "The Kimura from Modified Mount leaves your posted leg to hold balance while both hands work. Take the near wrist, lock a figure four and rotate the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Modified Mount. Learn grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Modified Mount",
-  "description": "Master the Kimura shoulder lock from Modified Mount. Learn grip mechanics, rotational finishing details, and defensive strategies for this high-percentage submission.",
+  "description": "The Kimura from Modified Mount leaves your posted leg to hold balance while both hands work. Take the near wrist, lock a figure four and rotate the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from Modified Mount. Learn grip me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Modified Mount", "item": "https://bjjgraph.org/Submissions/Kimura-from-Modified-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Modified Mount", "item": "https://bjjgraph.org/Submissions/Kimura/from-Modified-Mount" }
   ]
 }
 </script>
@@ -76,8 +76,8 @@ description: "Master the Kimura shoulder lock from Modified Mount. Learn grip me
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Modified Mount",
-  "description": "The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and force internal shoulder rotation until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and turn the shoulder inward to firm resistance, held there for the tap.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -86,7 +86,7 @@ description: "Master the Kimura shoulder lock from Modified Mount. Learn grip me
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and force internal shoulder rotation until the opponent taps.**
+**The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and turn the shoulder inward to firm resistance, held there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -183,7 +183,7 @@ Strategically, this submission chains effectively with armbars and americanas fr
 
 - Finish with hip rotation and body mechanics, not arm strength — the rotation comes from turning your torso
 
-- Pin the opponent's wrist to the mat beside their head before applying rotational pressure for maximum mechanical advantage
+- Pin the opponent's wrist to the mat beside their hip before applying rotational pressure for maximum mechanical advantage
 
 - Chain the Kimura with the armbar and americana to create a three-way dilemma where each defense opens another attack
 
@@ -201,9 +201,9 @@ Strategically, this submission chains effectively with armbars and americanas fr
 
 - **Detach the arm from the body**: With the figure-four secured, use combined hip pressure and grip strength to peel the opponent's elb...
 
-- **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their head using a painting motion. The wrist shoul...
+- **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their hip using a painting motion. The wrist should...
 
-- **Generate rotational finish**: With the wrist pinned to the mat, rotate the opponent's forearm toward their feet by lifting their e...
+- **Generate rotational finish**: From that pin, rotate the opponent's hand toward their lower back while lifting their elbow. The rot...
 
 - **Maintain control through the finish**: Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body...
 
@@ -259,7 +259,7 @@ Strategically, this submission chains effectively with armbars and americanas fr
 
 - You feel the figure-four grip lock around your arm — your wrist controlled by one hand and the attacker's other hand gripping their own wrist under your elbow
 
-- Attacker drives your wrist toward the mat beside your head while increasing chest pressure to prevent you from turning
+- Attacker drives your wrist toward the mat beside your hip while increasing chest pressure to prevent you from turning
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)
@@ -285,7 +285,7 @@ Strategically, this submission chains effectively with armbars and americanas fr
 **Standard wrist control entry**: From Modified Mount with across-body knee pressure, use your top hand to strip the opponent's near-side wrist away from their body while maintaining chest-to-chest pressure. Thread the figure-four grip under their elbow once the wrist is isolated. This is the highest-percentage entry because the modified mount structure naturally angles your body toward the near-side arm. (When to use: When opponent keeps arms relatively loose or frames on your chest, exposing the wrist for direct control)
 
 
-**Paint brush wrist walk**: Instead of directly isolating the wrist, use incremental hand-over-hand walking to drag the opponent's wrist toward the mat beside their head. Each small movement peels the arm further from the body while the across-body knee prevents them from turning to follow. Once the wrist touches the mat, secure the figure-four and begin rotation. This bypasses the opponent's initial grip defense by using smaller movements that are harder to resist individually. (When to use: When opponent grips their own belt, shorts, or opposite hand to prevent direct wrist isolation)
+**Paint brush wrist walk**: Instead of directly isolating the wrist, use incremental hand-over-hand walking to drag the opponent's wrist toward the mat beside their hip. Each small movement peels the arm further from the body while the across-body knee prevents them from turning to follow. Once the wrist touches the mat, secure the figure-four and begin rotation. This bypasses the opponent's initial grip defense by using smaller movements that are harder to resist individually. (When to use: When opponent grips their own belt, shorts, or opposite hand to prevent direct wrist isolation)
 
 
 **Americana-to-Kimura switch**: Begin attacking the americana on the near-side arm, driving the wrist toward the mat. As the opponent straightens their arm to defend the americana, immediately transition to the Kimura figure-four grip by switching your hand position under the elbow. The americana threat forces the arm movement that exposes the Kimura entry. This works because the defensive reaction to one submission directly creates the opening for the other. (When to use: When opponent is defending the americana effectively by keeping elbow tight, use the switch to catch them during the defensive transition)

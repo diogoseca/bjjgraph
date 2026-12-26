@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard to Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Rubber Guard to Closed Guard transition from the top position. Learn to recognize transition cues, exploit the control gap, and prevent closed guard establishment."
+description: "Rubber Guard to Closed Guard loosens their control for a moment. Lift your head and chest as the high leg slides, and strip the new collar and head grips."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Rubber Guard to Closed Guard transition from th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard to Closed Guard Defender",
-  "description": "Defend against the Rubber Guard to Closed Guard transition from the top position. Learn to recognize transition cues, exploit the control gap, and prevent closed guard establishment.",
+  "description": "Rubber Guard to Closed Guard loosens their control for a moment. Lift your head and chest as the high leg slides, and strip the new collar and head grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Rubber Guard to Closed Guard transition from th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

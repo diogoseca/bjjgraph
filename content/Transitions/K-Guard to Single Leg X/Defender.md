@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard to Single Leg X Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the K-Guard to Single Leg X transition from the top position. Recognition cues, prevention strategies, and counter-techniques for stopping guard evolution before SLX is established."
+description: "Against K-Guard to Single Leg X, backstep your trapped leg out before the ankle wrap is set. Press forward to deny the scoot, or hold their inside knee."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the K-Guard to Single Leg X transition from the top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard to Single Leg X Defender",
-  "description": "Defend against the K-Guard to Single Leg X transition from the top position. Recognition cues, prevention strategies, and counter-techniques for stopping guard evolution before SLX is established.",
+  "description": "Against K-Guard to Single Leg X, backstep your trapped leg out before the ankle wrap is set. Press forward to deny the scoot, or hold their inside knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the K-Guard to Single Leg X transition from the top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

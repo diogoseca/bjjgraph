@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps and back takes. Complete guide to this advanced gi position with techniques from both perspectives."
+description: "Worm Guard is a gi lapel guard: your partner's own lapel goes under their leg and around your shin, holding that leg in place for sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard",
-  "description": "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps and back takes. Complete guide to this advanced gi position with techniques from both perspectives.",
+  "description": "Worm Guard is a gi lapel guard: your partner\u0027s own lapel goes under their leg and around your shin, holding that leg in place for sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard", "item": "https://bjjgraph.org/Positions/Worm-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
   "@type": "DefinedTerm",
   "name": "Worm Guard",
   "description": "Worm Guard is a gi-only lapel guard in which you thread the opponent's own lapel under their leg and wrap it around your shin, immobilizing that leg to create high-percentage sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -96,7 +96,7 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
 
 **Worm Guard is a gi-only lapel guard in which you thread the opponent's own lapel under their leg and wrap it around your shin, immobilizing that leg to create high-percentage sweeps and back takes.**
 
-Pioneered during the mid-2010s competition scene, Worm Guard represents a modern evolution in gi-based grappling that weaponizes the lapel itself as an extension of your limbs. The configuration feeds the opponent's lapel behind their back and around their leg, creating a lasso-like web that immobilizes their movement, and the name derives from the serpentine path the lapel takes around their body. This control and leverage would be impossible in no-gi grappling, and the position excels at neutralizing larger, stronger opponents through technical manipulation rather than physical force.
+Pioneered during the mid-2010s competition scene, Worm Guard represents a modern evolution in gi-based grappling that weaponizes the lapel itself as an extension of your limbs. The configuration feeds the opponent's lapel under their leg and around your shin, creating a lasso-like web that immobilizes their movement, and the name derives from the serpentine path the lapel takes around their leg. This control and leverage would be impossible in no-gi grappling, and the position excels at neutralizing larger, stronger opponents through technical manipulation rather than physical force.
 
 The Worm Guard is particularly effective because it simultaneously controls the opponent's posture, limits their base, and creates offensive opportunities. By wrapping the lapel around the opponent's leg and maintaining a firm grip, you create a mechanical disadvantage for your opponent that makes passing extremely difficult. The position allows for seamless transitions to other lapel guards like Squid Guard and Ringworm, as well as traditional positions like De La Riva and X-Guard. Understanding the Worm Guard system opens up an entire universe of lapel-based techniques that can dominate gi competition.
 

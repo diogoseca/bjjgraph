@@ -121,7 +121,7 @@ description: "Defend against Shin-to-Shin entry from Headquarters top. Learn to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

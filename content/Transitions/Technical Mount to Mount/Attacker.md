@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to consolidate from Technical Mount to full Mount in BJJ. Step-by-step guide covering leg retraction mechanics, pressure maintenance, and counter-prevention strategies."
+description: "Use Technical Mount to Mount when the submission chance is gone. Crossface first, keep the sliding foot on the mat and settle both knees into Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to consolidate from Technical Mount to full Mount in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Mount Attacker",
-  "description": "Learn to consolidate from Technical Mount to full Mount in BJJ. Step-by-step guide covering leg retraction mechanics, pressure maintenance, and counter-prevention strategies.",
+  "description": "Use Technical Mount to Mount when the submission chance is gone. Crossface first, keep the sliding foot on the mat and settle both knees into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to consolidate from Technical Mount to full Mount in BJJ. St
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "Crackhead Control Entry (defender): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem."
+description: "Stop Crackhead Control Entry before the second leg climbs behind your head. Keep your elbows compact, hold a steady base and frame on their hip early."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Crackhead Control Entry (defender): Avoid extending an arm between
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control Entry Defender",
-  "description": "Crackhead Control Entry (defender): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+  "description": "Stop Crackhead Control Entry before the second leg climbs behind your head. Keep your elbows compact, hold a steady base and frame on their hip early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Crackhead Control Entry (defender): Avoid extending an arm between
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

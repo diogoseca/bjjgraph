@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Guard | BJJ Position Guide | BJJ Graph"
-description: "Master feet on hips guard in BJJ. Strategic guide covering distance management, sweep mechanics, and guard retention with complete bottom and top perspective analysis."
+description: "Feet on Hips Guard is an open guard with both feet planted on the hip bones. The extended legs set the distance, stop the pass and load sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master feet on hips guard in BJJ. Strategic guide covering distanc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Guard",
-  "description": "Master feet on hips guard in BJJ. Strategic guide covering distance management, sweep mechanics, and guard retention with complete bottom and top perspective analysis.",
+  "description": "Feet on Hips Guard is an open guard with both feet planted on the hip bones. The extended legs set the distance, stop the pass and load sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master feet on hips guard in BJJ. Strategic guide covering distanc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Feet on Hips Guard", "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master feet on hips guard in BJJ. Strategic guide covering distanc
   "@type": "DefinedTerm",
   "name": "Feet on Hips Guard",
   "description": "Feet on Hips Guard is an open guard where the bottom player plants both feet on the opponent's hip bones, using extended leg frames to manage distance, deny passing, and load off-balancing sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

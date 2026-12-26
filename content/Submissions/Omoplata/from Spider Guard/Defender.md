@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ."
+description: "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve."
 ---
 
 
@@ -33,13 +33,13 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
     {
       "@type": "HowToStep",
       "name": "Stack and drive weight forward to compress the attacker and create space for arm extraction",
-      "text": "Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely If successful: Extract your arm from the omoplata and recover to guard top position",
+      "text": "Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely; once your shoulder is loaded, tap If successful: Extract your arm from the omoplata and recover to guard top position",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Clasp hands together to prevent arm extension and buy time for escape",
-      "text": "Late stage - omoplata is established and you need to delay the finish while working an escape If successful: Prevents immediate tap and creates time window for other escape attempts or grip breaks",
+      "text": "Late stage - omoplata is established but there is no pressure on your shoulder yet; once there is and you cannot relieve it, tap If successful: Prevents immediate tap and creates time window for other escape attempts or grip breaks",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
       "name": "When should you tap to the omoplata rather than continuing to fight the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel sharp pain in the shoulder, if you feel a grinding or popping sensation in the joint, if your torso is completely flattened and the attacker has full hip control with no remaining escape options, or if the attacker begins applying finishing pressure and you cannot initiate any escape within 2-3 seconds. The shoulder joint can sustain permanent damage before you fully register the severity of the pressure. When in doubt, tap early - the position can be restarted in training but a damaged shoulder cannot."
+        "text": "Tap immediately if you feel pressure on the shoulder joint that you cannot relieve, if your torso is completely flattened and the attacker has full hip control, or if the attacker begins applying finishing pressure and you cannot start an escape at once. Sharp pain, grinding or popping in the joint means you are late: tap. The shoulder joint can sustain permanent damage before you fully register the severity of the pressure. When in doubt, tap early - the position can be restarted in training but a damaged shoulder cannot."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Spider Guard Defender",
-  "description": "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ.",
+  "description": "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard/Defender"
     }
   ]
 }
@@ -254,14 +254,14 @@ Defending the Omoplata from Spider Guard requires understanding both early preve
 
 ### 3. Stack and drive weight forward to compress the attacker and create space for arm extraction
 
-- **When to use**: Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely
+- **When to use**: Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely; once your shoulder is loaded, tap
 - **Targets**: [[Positions/Spider Guard]]
 - **If successful**: Extract your arm from the omoplata and recover to guard top position
 - **Risk**: Medium-high - if you cannot extract the arm, the stacking motion can actually accelerate the shoulder lock
 
 ### 4. Clasp hands together to prevent arm extension and buy time for escape
 
-- **When to use**: Late stage - omoplata is established and you need to delay the finish while working an escape
+- **When to use**: Late stage - omoplata is established but there is no pressure on your shoulder yet; once there is and you cannot relieve it, tap
 - **Targets**: [[Positions/Omoplata Control]]
 - **If successful**: Prevents immediate tap and creates time window for other escape attempts or grip breaks
 - **Risk**: High - this is a stalling defense only, and skilled attackers will break the clasp through wrist locks or leverage
@@ -278,7 +278,7 @@ Defending the Omoplata from Spider Guard requires understanding both early preve
 
 - Forward roll escape: Tuck chin, base with free hand, and roll forward over the trapped shoulder before the attacker establishes full hip control and flattening pressure
 - Posture and arm extraction: Drive hips forward, straighten your spine, and work the trapped arm back through the opponent's legs by circling your elbow toward their hip
-- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm
+- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm; only before the shoulder is loaded, after that tap
 - Clasped hands to sweep defense: Clasp hands together to prevent arm extension, then use your base to drive into the opponent and create a scramble
 
 
@@ -321,7 +321,7 @@ Disrupt the entry early by posturing aggressively and stripping the sleeve grip 
 ### 3. Allowing the torso to be flattened chest-down on the mat without fighting the pressure
 
 - **Consequence**: Once flattened, all escape options are eliminated and the omoplata finish becomes nearly inevitable
-- **Correction**: Fight the flattening pressure by keeping your knees under you and driving your hips upward. If you feel yourself being flattened, immediately initiate the forward roll before it is too late.
+- **Correction**: Fight the flattening pressure by keeping your knees under you and driving your hips upward. While they do not hold your far hip yet, roll forward at once. Once you are flattened and the shoulder is loaded, do not roll: tap.
 
 ### 4. Ignoring the early warning signs in spider guard and not addressing the asymmetric pull before the entry develops
 
@@ -347,8 +347,8 @@ Partner attempts the omoplata setup at moderate speed. Practice disrupting the e
 **Phase 3: Forward Roll Escape** - Executing the primary escape under controlled conditions
 Partner completes the leg swing over the shoulder but does not yet secure hip control. Practice the forward roll escape with proper chin tuck, arm positioning, and base. Partner provides light resistance. Focus on speed of initiation and clean rolling mechanics.
 
-**Phase 4: Late-Stage Survival and Safety Judgment** - Surviving established omoplata and knowing when to tap
-Partner establishes full omoplata control with hip grip. Practice clasped hand defense, posture driving, and back step escape under increasing resistance. Develop sensitivity for when to tap versus when escape is still viable. This phase emphasizes survival awareness and safety judgment.
+**Phase 4: Late-Stage Defense and Safety Judgment** - Defending the established omoplata and knowing when to tap
+Partner establishes full omoplata control with hip grip, holds it still and does not lean forward. Practice clasped hand defense, posture driving, and back step escape under increasing resistance. Then the partner leans forward slowly: tap as soon as your shoulder is loaded. This phase trains the early tap, not holding out.
 
 
 

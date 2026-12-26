@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Crackhead Control | BJJ Submission | BJJ Graph"
-description: "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap."
+description: "The high legs of Crackhead Control are not yet a Triangle Choke. The bottom player moves one opposing arm out, then locks head and arm in a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Crackhead Control",
-  "description": "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap.",
+  "description": "The high legs of Crackhead Control are not yet a Triangle Choke. The bottom player moves one opposing arm out, then locks head and arm in a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Crackhead Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Crackhead-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Crackhead Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Crackhead-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Crackhead Control",
   "description": "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

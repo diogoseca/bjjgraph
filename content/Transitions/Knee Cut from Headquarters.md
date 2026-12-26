@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Knee Cut from Headquarters in BJJ. A high-percentage guard pass combining knee pressure and crossface control to slice through into side control."
+description: "The Knee Cut from Headquarters starts with a leg already trapped. Take the upper body, read their hips and drop yours as the knee crosses the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Cut from Headquarters in BJJ. A high-percentage gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Headquarters",
-  "description": "Master the Knee Cut from Headquarters in BJJ. A high-percentage guard pass combining knee pressure and crossface control to slice through into side control.",
+  "description": "The Knee Cut from Headquarters starts with a leg already trapped. Take the upper body, read their hips and drop yours as the knee crosses the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Cut from Headquarters in BJJ. A high-percentage gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Cut from Headquarters", "item": "https://bjjgraph.org/Transitions/Knee-Cut-from-Headquarters" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Knee Cut from Headquarters in BJJ. A high-percentage gu
   "@type": "DefinedTerm",
   "name": "Knee Cut from Headquarters",
   "description": "The Knee Cut from Headquarters is a top guard pass in which the passer drives a knee diagonally across the trapped opponent's thigh, slicing through to side control while crossface and hip pressure block guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

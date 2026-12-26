@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Butterfly Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the reguard from butterfly half guard. Learn to prevent full butterfly guard recovery by maintaining pressure, controlling the trapped leg, and timing counter-passes."
+description: "On top against Reguard from Butterfly Half Guard, squeeze the trapped leg with your knees. Crossface to limit the shrimp, and slide your knee through any gap."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the reguard from butterfly half guard. Learn to pre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Butterfly Half Guard Defender",
-  "description": "Defend against the reguard from butterfly half guard. Learn to prevent full butterfly guard recovery by maintaining pressure, controlling the trapped leg, and timing counter-passes.",
+  "description": "On top against Reguard from Butterfly Half Guard, squeeze the trapped leg with your knees. Crossface to limit the shrimp, and slide your knee through any gap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the reguard from butterfly half guard. Learn to pre
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

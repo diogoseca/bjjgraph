@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip sequences, timing, and hook insertion for pulling directly into butterfly guard from standing."
+description: "With the Butterfly Guard Pull you grip first, then sit between their feet and slide both hooks under their thighs on the way down, ready to sweep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard Pull",
-  "description": "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip sequences, timing, and hook insertion for pulling directly into butterfly guard from standing.",
+  "description": "With the Butterfly Guard Pull you grip first, then sit between their feet and slide both hooks under their thighs on the way down, ready to sweep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard Pull", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-Pull" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip
   "@type": "DefinedTerm",
   "name": "Butterfly Guard Pull",
   "description": "The Butterfly Guard Pull is a standing-to-ground transition where the bottom player sits directly into butterfly guard, inserting both hooks under the opponent's thighs during the descent to land in an immediate offensive sweeping platform rather than a passive guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Truck Entry in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position."
+description: "The Truck Entry, from Turtle Top, builds a butterfly hook on their far thigh and takes upper body control. Your hooked leg then drives the roll to the Truck."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Truck Entry in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Entry Attacker",
-  "description": "How to execute Truck Entry in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position.",
+  "description": "The Truck Entry, from Turtle Top, builds a butterfly hook on their far thigh and takes upper body control. Your hooked leg then drives the roll to the Truck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Truck Entry in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

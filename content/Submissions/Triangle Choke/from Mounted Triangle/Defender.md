@@ -27,7 +27,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
     {
       "@type": "HowToStep",
       "name": "Explosive bridge toward the triangle lock side to sweep the attacker",
-      "text": "When the attacker commits weight forward to finish the choke and their base leg lifts or shifts, creating a momentary balance vulnerability If successful: Sweeps the attacker, reverses the position, and recovers to top position inside their closed guard",
+      "text": "When the attacker leans forward to close the lock and their base leg lifts or shifts: one try, before both sides of your neck are pressed; after that, tap If successful: Sweeps the attacker, reverses the position, and recovers to top position inside their closed guard",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "name": "Mounted triangle choke: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and repeatedly using whatever limb has the most freedom of movement. Your free arm should tap the attacker's body, leg, or the mat with firm, unmistakable multiple taps. If both hands are trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Do not wait until you feel lightheaded to tap — blood chokes can cause unconsciousness within seconds of full bilateral compression. Tap as soon as you recognize you cannot escape and the choke is tightening. There is no advantage to waiting in training; early tapping protects your brain and builds trust with training partners."
+        "text": "Tap clearly and repeatedly using whatever limb has the most freedom of movement. Your free arm should tap the attacker's body, leg, or the mat with firm, unmistakable multiple taps. If both hands are trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Do not wait until you feel lightheaded to tap — blood chokes can cause unconsciousness within seconds of full bilateral compression. Tap as soon as you recognize you cannot escape and the choke is tightening. There is no advantage to waiting; early tapping protects your brain and builds trust with training partners."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "name": "Mounted triangle defense: which defense fits each stage, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three primary defenses are: (1) Frame and shrimp — use immediately when the triangle is being set up or loosely locked, creating lateral space to disrupt the angle. (2) Arm extraction — attempt when there is space between the thigh and your neck, keeping the elbow bent throughout to avoid armbar. (3) Bridge and roll — save for the moment the attacker commits weight forward to finish, exploiting their reduced base. Each defense has a timing window; framing works early, arm extraction works in mid-stage, and bridging works when the attacker overcommits to the finish."
+        "text": "The three primary defenses are: (1) Frame and shrimp — use immediately when the triangle is being set up or loosely locked, creating lateral space to disrupt the angle. (2) Arm extraction — attempt when there is space between the thigh and your neck, keeping the elbow bent throughout to avoid armbar. (3) Bridge and roll — one try, when the attacker leans forward to close the lock and their base is reduced. Once both sides of your neck are pressed, tap. Each defense has a timing window; framing works early, arm extraction works in mid-stage, and bridging works once, just before the choke closes."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "name": "Mounted triangle, stuck: how do you manage breathing and energy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathe deliberately through your nose in controlled rhythm — nasal breathing triggers parasympathetic response and prevents panic. Between escape attempts, maintain your defensive structure (chin tuck, bent trapped arm, frame) using skeletal alignment rather than muscular effort. Do not continuously push or squeeze; hold frames statically and save explosive effort for genuine escape windows. Accept that survival may require enduring discomfort for 15-30 seconds while waiting for the attacker to shift weight or adjust. One well-timed escape attempt is worth more than five desperate ones."
+        "text": "Breathe deliberately through your nose in controlled rhythm — nasal breathing triggers parasympathetic response and prevents panic. Between escape attempts, maintain your defensive structure (chin tuck, bent trapped arm, frame) using skeletal alignment rather than muscular effort. Do not continuously push or squeeze; hold frames statically and save explosive effort for genuine escape windows. Endure the weight and the discomfort, never the choke: once it presses on both sides of your neck and you cannot relieve it, tap. One well-timed escape attempt is worth more than five desperate ones."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Mounted Triangle",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle/Defender"
     }
   ]
 }
@@ -200,7 +200,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
 
 <section id="overview" class="content-section">
 
-Defending the triangle choke from mounted triangle is among the most challenging defensive situations in grappling, combining the weight disadvantage of bottom mount with active blood choke mechanics. The defender must prioritize chin protection and trapped arm management while creating frames to generate space. Unlike defending triangles from guard, stacking and posturing are not available. Survival depends on lateral hip movement, precise timing of bridge escapes, and exploiting the attacker's positional instability when they commit to finishing.
+Defending the triangle choke from mounted triangle is among the most challenging defensive situations in grappling, combining the weight disadvantage of bottom mount with active blood choke mechanics. The defender must prioritize chin protection and trapped arm management while creating frames to generate space. Unlike defending triangles from guard, stacking and posturing are not available. Survival depends on lateral hip movement, and one well-timed bridge before the lock is closed. Once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
@@ -268,7 +268,7 @@ Defending the triangle choke from mounted triangle is among the most challenging
 - Chin tuck is your first and most urgent priority — drive your chin toward your chest and turn your head toward the trapped arm to reduce carotid exposure
 - Protect the trapped arm by keeping it bent and gripped to your own body to prevent both armbar extension and shoulder compression
 - Use your free arm to create structural frames against the attacker's hip rather than pushing on their legs, which wastes energy
-- Time explosive escape attempts for moments when the attacker shifts weight forward to finish, which compromises their base
+- Bridge when the attacker shifts weight forward to close the lock, which compromises their base: one try, before both sides of your neck are pressed, then tap
 - Move laterally through hip escapes rather than trying to lift or push the attacker vertically — you cannot out-muscle gravity from bottom
 - Stay calm and breathe deliberately through your nose to manage energy and avoid panic-driven thrashing that accelerates the submission
 
@@ -288,11 +288,11 @@ Defending the triangle choke from mounted triangle is among the most challenging
 - **When to use**: As soon as you feel the triangle configuration forming, before the attacker establishes the full lock and angle
 - **Targets**: [[Positions/Mount/Mounted Triangle]]
 - **If successful**: Prevents the attacker from establishing the finishing angle, buying time and potentially opening space for further escape
-- **Risk**: If the frame is weak or poorly placed, the attacker can re-settle and tighten. Energy expenditure is moderate.
+- **Risk**: If the frame is weak or poorly placed, the attacker can re-settle and tighten; if both sides of your neck are pressed, tap. Energy expenditure is moderate.
 
 ### 2. Explosive bridge toward the triangle lock side to sweep the attacker
 
-- **When to use**: When the attacker commits weight forward to finish the choke and their base leg lifts or shifts, creating a momentary balance vulnerability
+- **When to use**: When the attacker leans forward to close the lock and their base leg lifts or shifts: one try, before both sides of your neck are pressed; after that, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Sweeps the attacker, reverses the position, and recovers to top position inside their closed guard
 - **Risk**: Failed bridge expends significant energy and may tighten the triangle if the attacker maintains base. Timing is critical.
@@ -321,7 +321,7 @@ Defending the triangle choke from mounted triangle is among the most challenging
 
 <p class="section-subtitle">How do you escape Triangle Choke from Mounted Triangle?</p>
 
-- Bridge and roll toward the triangle lock side when attacker overcommits weight forward, sweeping to top position inside their closed guard
+- Bridge and roll toward the triangle lock side when the attacker overcommits weight forward, before the choke is closed, sweeping to top position inside their closed guard
 - Frame on hip, shrimp laterally, extract trapped arm, and recover to half guard or closed guard through systematic space creation
 
 
@@ -335,7 +335,7 @@ Defending the triangle choke from mounted triangle is among the most challenging
 
 ### → [[Positions/Closed Guard]]
 
-Time an explosive bridge when the attacker commits weight forward to finish the choke. Bridge at 45 degrees toward the side where their base is weakest, following through into top position inside their guard. The attacker's triangle commitment elevates their hips and reduces base stability, creating the sweep opportunity.
+Bridge once, when the attacker commits weight forward to close the lock and before both sides of your neck are pressed. Bridge at 45 degrees toward the side where their base is weakest, following through into top position inside their guard. The attacker's triangle commitment elevates their hips and reduces base stability, creating the sweep opportunity.
 
 
 
@@ -350,7 +350,7 @@ Time an explosive bridge when the attacker commits weight forward to finish the 
 ### 1. Panicking and thrashing wildly when caught in the mounted triangle
 
 - **Consequence**: Rapid energy depletion within 15-20 seconds, tightening of the triangle as random movement helps the attacker adjust angle, and accelerated path to submission
-- **Correction**: Stay calm, breathe deliberately through your nose, and execute the defensive sequence methodically: chin tuck first, protect trapped arm second, create frames third, then time your escape.
+- **Correction**: Stay calm, breathe deliberately through your nose, and execute the defensive sequence methodically: chin tuck first, protect trapped arm second, create frames third, then time your escape. If both sides of your neck are pressed and one try does not ease it, tap.
 
 ### 2. Extending the trapped arm while trying to push the attacker's leg off the neck
 
@@ -360,7 +360,7 @@ Time an explosive bridge when the attacker commits weight forward to finish the 
 ### 3. Attempting to posture up or bench press the attacker off from bottom position
 
 - **Consequence**: Plays directly into the attacker's gravity advantage, wastes energy on an ineffective vertical escape, and may tighten the triangle by driving your shoulder deeper into your own neck
-- **Correction**: Focus on lateral movement through hip escapes and shrimping. You cannot out-muscle gravity from this position — space creation comes from hip movement, not vertical lifting.
+- **Correction**: Focus on lateral movement through hip escapes and shrimping. You cannot out-muscle gravity from this position — space creation comes from hip movement, not vertical lifting. Once both sides of your neck are pressed, tap.
 
 ### 4. Forgetting chin tuck and allowing head to drift into the optimal choking angle
 
@@ -386,13 +386,13 @@ Time an explosive bridge when the attacker commits weight forward to finish the 
 Partner establishes mounted triangle with no finishing pressure. Practice the defensive posture sequence: chin tuck, trapped arm protection, free arm frame placement. Hold for 30 seconds and reset. Builds comfort and automatic defensive responses in the position without submission threat.
 
 **Phase 2: Escape Technique Drilling** - Individual escape mechanics
-Drill each escape technique separately against light resistance: bridge and roll at 45 degrees, frame-and-shrimp lateral escape, and arm extraction with elbow-tight technique. Partner provides enough resistance to require correct mechanics but allows successful escapes. 8 repetitions per escape per side.
+Drill each escape technique separately, with the legs around your neck closed only loosely and never squeezed while you bridge: bridge and roll at 45 degrees, frame-and-shrimp lateral escape, and arm extraction with elbow-tight technique. Partner provides enough resistance to require correct mechanics but allows successful escapes. 8 repetitions per escape per side.
 
 **Phase 3: Reaction-Based Defense** - Reading attacker's movements and choosing correct defense
 Partner varies between finishing the triangle, transitioning to armbar, and adjusting angle. Defender practices reading these movements and selecting the appropriate defensive response in real time. Moderate resistance. Develops the decision-making skills needed for live defense.
 
 **Phase 4: Timed Survival and Escape** - Defense under pressure
-Start in fully locked mounted triangle with partner applying progressive finishing pressure. Goal is to survive 60 seconds and escape at least once. Gradually increase partner's resistance level across sessions from 70% to full competition intensity. Builds mental toughness and validates defensive technique against committed attackers.
+Start in fully locked mounted triangle with partner applying progressive finishing pressure. Goal is to escape at least once in 60 seconds; tap as soon as the choke presses on both sides of your neck and you cannot relieve it, and start again. Gradually increase partner's resistance level across sessions from 70% to full competition intensity. Validates defensive technique against committed attackers.
 
 
 

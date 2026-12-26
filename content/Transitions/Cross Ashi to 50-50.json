@@ -1,6 +1,6 @@
 {
   "name": "Cross Ashi to 50-50",
-  "description": "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg repositioning mechanics, grip transfers, and timing for strategic leg entanglement changes.",
+  "description": "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into the mirror position. You give up twisting pressure for even, steadier control.",
   "summary": "Cross Ashi to 50-50 is a leg-lock transition where the top player uncrosses their outside leg from cross ashi-garami and threads it into the mirrored 50-50 entanglement, trading rotational heel-hook pressure for symmetric control and fresh attack angles.",
   "tags": [
     "bjj",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "Cross Ashi to 50-50 Attacker",
-    "description": "Master the attacking mechanics of Cross Ashi to 50-50. Complete guide covering leg repositioning, grip management, and transitional timing for strategic entanglement changes in leg lock systems.",
+    "description": "Cross Ashi to 50-50 is made in one smooth move: cup their heel, uncross, slide your hips sideways, triangle your legs and drive your hips down.",
     "overview": "As the attacker executing the Cross Ashi to 50-50 transition, your primary objective is to change the geometric relationship between your legs and the opponent's trapped leg from an asymmetric crossed configuration to a symmetric mirror entanglement, all while maintaining continuous control over the opponent's heel and preventing leg extraction. This transition is a calculated positional adjustment rather than an explosive movement, requiring precise timing, smooth leg repositioning, and immediate establishment of top pressure in the new 50-50 configuration. The transition is most effective when initiated during the opponent's defensive reactions to heel hook attempts, as their focus on heel defense creates a window where they are less likely to recognize and counter the entanglement change.",
     "key_principles": [
       "Maintain at least one hand on the opponent's heel throughout the entire transition to prevent leg extraction during the vulnerable repositioning window",
@@ -395,7 +395,7 @@
   },
   "defender": {
     "name": "Cross Ashi to 50-50 Defender",
-    "description": "Master defensive responses to the Cross Ashi to 50-50 transition. Learn recognition cues, escape timing, and counter-entanglement strategies to prevent strategic position changes.",
+    "description": "Against Cross Ashi to 50-50, use the moment their outside leg uncrosses: pull your knee in, sit up to frame on their hips or strip the heel grip.",
     "overview": "As the defender against the Cross Ashi to 50-50 transition, your primary objective is to recognize the transition attempt early and exploit the brief vulnerability window created when the attacker uncrosses their outside leg. The transition from cross ashi to 50-50 necessarily reduces the attacker's control for one to three seconds as they reposition their legs from the crossed configuration to the mirror entanglement. This window represents your best opportunity to either extract your trapped leg entirely or disrupt the transition to prevent the attacker from establishing a new offensive angle. Understanding the mechanical requirements of this transition allows you to identify the earliest possible moment to counter and choose the most effective defensive response based on the attacker's grip status and leg positioning.",
     "key_principles": [
       "Recognize the transition attempt at its earliest stage by feeling the reduction in outside cross pressure on your trapped leg before the attacker completes the repositioning",

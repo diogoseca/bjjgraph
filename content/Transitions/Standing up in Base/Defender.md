@@ -4,7 +4,7 @@
 
 ---
 title: "Standing up in Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent and counter the technical standup from turtle top in BJJ. Recognition cues, pressure maintenance, and back take opportunities."
+description: "Against Standing up in Base, you are on top of their Turtle. Attack the hand they post, hold at least one hip and keep your chest heavy on their back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent and counter the technical standup from turtle top i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing up in Base Defender",
-  "description": "How to prevent and counter the technical standup from turtle top in BJJ. Recognition cues, pressure maintenance, and back take opportunities.",
+  "description": "Against Standing up in Base, you are on top of their Turtle. Attack the hand they post, hold at least one hip and keep your chest heavy on their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to prevent and counter the technical standup from turtle top i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

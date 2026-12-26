@@ -1,7 +1,7 @@
 {
   "name": "Grip Break",
   "summary": "A grip break is the systematic stripping of an opponent's collar, sleeve, or pant grip using two-on-one control and directional force, freeing your movement to retain guard, pass, or launch attacks.",
-  "description": "Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-one control, directional force, and grip chains for guard play.",
+  "description": "A Grip Break puts both your hands on one of theirs and pushes toward the thumb side, then you take a grip of your own before they grab again.",
   "tags": [
     "bjj",
     "transition",
@@ -88,7 +88,7 @@
   ],
   "attacker": {
     "name": "Grip Break Attacker",
-    "description": "How to execute Grip Break in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "A Grip Break starts by picking the most dangerous grip. Put two hands on that one, set an angle, push against the thumb and grip back right away.",
     "overview": "Grip breaking from the attacker's perspective means you are the one actively stripping your opponent's grips to regain freedom of movement, establish your own control, or create openings for sweeps, passes, and submissions. As the grip breaker, your objective is to systematically dismantle each of your opponent's connection points using biomechanical advantages rather than brute strength. The two-on-one principle is your primary weapon, allowing you to isolate a single gripping hand with both of yours and apply directional force along the weakest axis of their grip structure.\n\nEffective grip breaking requires reading which grips pose the greatest tactical threat and addressing them in order of priority. A collar grip threatening your posture demands immediate attention, while a loose pant grip may be tolerable while you address more pressing concerns. The grip break itself is only half the battle; what you do in the 1-2 second window after the break determines whether you gain a lasting advantage or simply reset to neutral. Advanced practitioners chain grip breaks with immediate counter-grips or offensive entries, turning every successful strip into a tactical escalation.",
     "key_principles": [
       "Use two hands against one whenever possible to create mechanical advantage",
@@ -384,7 +384,7 @@
   },
   "defender": {
     "name": "Grip Break Defender",
-    "description": "How to defend against Grip Break in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "When they attempt a Grip Break on you, dig your grip deeper, switch to another control point, or drive into your pass while both of their hands are busy.",
     "overview": "Defending against grip breaks means you are the person whose grips are being attacked. Your objective is to maintain the grips you have established because those grips represent tactical control - they enable your passes, prevent opponent's sweeps, or set up your submissions. Losing a key grip without being prepared to re-establish or transition means surrendering the initiative and allowing your opponent to dictate the exchange.\n\nEffective grip retention is not simply squeezing harder. It requires understanding grip reinforcement mechanics, anticipating which grips your opponent will target, and having contingency plans for when grips are inevitably broken. The best defenders maintain multiple connection points simultaneously so that losing any single grip does not collapse their entire control structure. They also recognize that certain grips are worth fighting to maintain while others can be sacrificed strategically to bait opponents into positions where new, more advantageous grips can be established. Grip defense is fundamentally about maintaining the positional advantages your grips create, not about holding on for its own sake.",
     "key_principles": [
       "Maintain multiple connection points so losing one grip does not collapse your entire control structure",

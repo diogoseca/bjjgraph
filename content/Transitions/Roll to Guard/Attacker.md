@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Roll to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping back control."
+description: "Roll to Guard out of Harness begins by pushing their choking arm toward your far hip. Push their hooks down, drive off your feet and face them in guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Roll to Guard in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard Attacker",
-  "description": "How to execute Roll to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping back control.",
+  "description": "Roll to Guard out of Harness begins by pushing their choking arm toward your far hip. Push their hooks down, drive off your feet and face them in guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Roll to Guard in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

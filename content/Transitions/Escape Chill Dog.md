@@ -27,7 +27,7 @@ description: "Leaving Chill Dog from bottom opens the neck-cleared rubber-guard 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Chill Dog", "item": "https://bjjgraph.org/Transitions/Escape-Chill-Dog" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Leaving Chill Dog from bottom opens the neck-cleared rubber-guard 
   "@type": "DefinedTerm",
   "name": "Escape Chill Dog",
   "description": "Leaving Chill Dog from the bottom is a controlled guard reset: release the neck-cleared high-leg connection and restore inside frames.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

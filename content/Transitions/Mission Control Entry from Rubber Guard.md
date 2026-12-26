@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip transitions, hip elevation mechanics, and timing to secure this dominant 10th Planet position."
+description: "Mission Control Entry from Rubber Guard breaks posture, then threads your arm under your own raised shin and locks it against their trapped shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Entry from Rubber Guard",
-  "description": "Master Mission Control entry from Rubber Guard in BJJ. Learn grip transitions, hip elevation mechanics, and timing to secure this dominant 10th Planet position.",
+  "description": "Mission Control Entry from Rubber Guard breaks posture, then threads your arm under your own raised shin and locks it against their trapped shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mission Control Entry from Rubber Guard", "item": "https://bjjgraph.org/Transitions/Mission-Control-Entry-from-Rubber-Guard" }
   ]
 }
@@ -65,8 +65,8 @@ description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Mission Control Entry from Rubber Guard",
-  "description": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control position.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -83,7 +83,7 @@ description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip 
 
 <section id="overview" class="content-section">
 
-**Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control control position.**
+**Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control position.**
 
 Within the 10th Planet rubber guard hierarchy, this entry is the structural lock that separates a player merely holding high guard from one operating a full submission platform. The transition occurs when the bottom player, having already established rubber guard with their leg threaded high across the opponent's back, secures their own shin or ankle with the same-side hand while maintaining aggressive posture control. The resulting Mission Control position creates severe shoulder isolation and opens systematic submission chains including triangles, omoplatas, and gogoplatas.
 

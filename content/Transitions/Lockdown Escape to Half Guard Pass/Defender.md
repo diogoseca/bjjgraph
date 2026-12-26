@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Escape to Half Guard Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lockdown Escape to Half Guard Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Lockdown Escape to Half Guard Pass, stretch your hips and hunt the underhook, dive to Deep Half Guard or recatch the ankle before the heel slips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lockdown Escape to Half Guard Pass in BJJ. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Escape to Half Guard Pass Defender",
-  "description": "How to defend against Lockdown Escape to Half Guard Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Lockdown Escape to Half Guard Pass, stretch your hips and hunt the underhook, dive to Deep Half Guard or recatch the ankle before the heel slips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Lockdown Escape to Half Guard Pass in BJJ. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

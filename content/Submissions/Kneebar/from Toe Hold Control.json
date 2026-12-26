@@ -1,7 +1,7 @@
 {
   "name": "Kneebar from Toe Hold Control",
-  "description": "Master the kneebar from toe hold control in BJJ. Complete guide to reading defensive reactions, transitioning attacks, and finishing the knee hyperextension.",
-  "summary": "The kneebar from toe hold control is a chain submission that exploits an opponent's toe hold defense — straightening or rotating the trapped leg — by repositioning the hips against the back of the knee to force a hyperextension finish.",
+  "description": "The Kneebar from Toe Hold Control follows their defense of the toe hold. Clamp the thigh, let go of the foot, set your hips tight to the knee and bridge.",
+  "summary": "The kneebar from toe hold control is a chain submission that exploits an opponent's toe hold defense — straightening or rotating the trapped leg — by repositioning the hips just above the kneecap to force a hyperextension finish.",
   "tags": [
     "bjj",
     "submission",
@@ -23,7 +23,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "overview": "This technique sits at a critical junction in the leg lock hierarchy, weaponizing the predictable defensive reactions that a genuine toe hold threat produces. When an opponent defends the toe hold by straightening their leg, rotating their knee inward, or creating distance, these movements expose the posterior aspect of the knee to attack. The attacker releases their figure-four toe hold grip and repositions their hips against the popliteal fossa while securing the opponent's thigh between their knees, converting the existing leg entanglement into a kneebar finishing position.\n\nThis technique embodies dilemma-based leg lock strategy at its core. The toe hold threat forces defensive reactions that open kneebar opportunities, creating a tactical problem with no clean solution: defend the ankle and expose the knee, or protect the knee and remain vulnerable to the toe hold. This two-attack dynamic makes the combination far more dangerous than either submission alone, as each defense feeds directly into the complementary attack.\n\nThe positional advantage is substantial because the leg is already isolated within the entanglement before the transition begins. Unlike kneebar entries from passing or scrambles, the attacker starts with established leg control. The primary technical challenge is the grip transition window — the brief moment between releasing the toe hold and securing the kneebar. Maintaining continuous leg control through this window separates successful application from positional loss.",
+  "overview": "This technique sits at a critical junction in the leg lock hierarchy, weaponizing the predictable defensive reactions that a genuine toe hold threat produces. When an opponent defends the toe hold by straightening their leg, rotating their knee inward, or creating distance, these movements expose the knee to attack. The attacker releases their figure-four toe hold grip and repositions their hips on the front of the leg, just above the kneecap, while securing the opponent's thigh between their knees, converting the existing leg entanglement into a kneebar finishing position.\n\nThis technique embodies dilemma-based leg lock strategy at its core. The toe hold threat forces defensive reactions that open kneebar opportunities, creating a tactical problem with no clean solution: defend the ankle and expose the knee, or protect the knee and remain vulnerable to the toe hold. This two-attack dynamic makes the combination far more dangerous than either submission alone, as each defense feeds directly into the complementary attack.\n\nThe positional advantage is substantial because the leg is already isolated within the entanglement before the transition begins. Unlike kneebar entries from passing or scrambles, the attacker starts with established leg control. The primary technical challenge is the grip transition window — the brief moment between releasing the toe hold and securing the kneebar. Maintaining continuous leg control through this window separates successful application from positional loss.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -47,7 +47,7 @@
         "recovery_time": "3-6 months, may require surgery"
       }
     ],
-    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure to finish in training",
+    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure until the leg is straight or gives no more",
     "tap_signals": [
       "Verbal tap or verbal signal",
       "Physical hand tap on opponent or mat",
@@ -131,19 +131,19 @@
   ],
   "attacker": {
     "name": "from Toe Hold Control Attacker",
-    "description": "Learn to attack the kneebar from toe hold control. Step-by-step guide covering grip transitions, hip placement, and progressive finishing mechanics for knee hyperextension.",
-    "overview": "Executing the kneebar from toe hold control requires reading your opponent's defensive reactions and smoothly transitioning from ankle rotation to knee hyperextension. The key tactical advantage is that your opponent is already managing the toe hold threat, meaning their defensive bandwidth is consumed. When they straighten their leg, rotate their knee, or push away to relieve ankle pressure, you exploit these movements by repositioning your hips against the back of their knee and converting to the kneebar finish. The grip transition from toe hold configuration to kneebar control represents the critical moment — maintaining continuous pressure throughout this switch prevents escape and allows progressive finishing pressure.",
+    "description": "The Kneebar from Toe Hold Control opens when they straighten or turn the trapped leg to defend. Hold their thigh with your knees before you drop the foot.",
+    "overview": "Executing the kneebar from toe hold control requires reading your opponent's defensive reactions and smoothly transitioning from ankle rotation to knee hyperextension. The key tactical advantage is that your opponent is already managing the toe hold threat, meaning their defensive bandwidth is consumed. When they straighten their leg, rotate their knee, or push away to relieve ankle pressure, you exploit these movements by repositioning your hips just above their kneecap and converting to the kneebar finish. The grip transition from toe hold configuration to kneebar control represents the critical moment — maintaining continuous pressure throughout this switch prevents escape and allows progressive finishing pressure.",
     "key_principles": [
       "Read opponent's toe hold defense to identify the optimal moment for transitioning to kneebar — straightened legs and inward knee rotation are primary triggers",
       "Maintain continuous leg control throughout the grip transition by clamping knees around the thigh before releasing the toe hold figure-four",
-      "Position hips flush against the popliteal fossa with zero gap to maximize hyperextension leverage and prevent the opponent from bending their knee",
+      "Position hips flush against the front of the leg, just above the kneecap, with zero gap to maximize hyperextension leverage and prevent the opponent from bending their knee",
       "Apply progressive hip extension rather than explosive bridging to allow training partners time to tap and prevent catastrophic knee injury",
       "Control the opponent's free leg positioning to prevent push-kick frames that create distance and disrupt hip placement",
       "Use the toe hold threat as a setup tool — the submission itself forces reactions that feed the kneebar, making the combination greater than either attack alone"
     ],
     "setup_requirements": [
       "Established toe hold control position with the opponent's leg isolated in the entanglement and your chest over their lower leg",
-      "Opponent exhibiting defensive reaction to the toe hold — leg straightening, knee rotation, or distance creation — that exposes the posterior knee",
+      "Opponent exhibiting defensive reaction to the toe hold — leg straightening, knee rotation, or distance creation — that exposes the knee",
       "Secondary thigh control through knee pinch established before releasing the figure-four toe hold grip to prevent leg extraction during transition",
       "Free leg awareness confirmed — opponent's non-trapped leg is accounted for and cannot generate effective push-kick frames against your hips"
     ],
@@ -151,7 +151,7 @@
       {
         "step_number": 1,
         "action": "Read the defensive reaction",
-        "description": "Monitor your opponent's response to the toe hold pressure. The kneebar transition becomes available when they straighten their leg to relieve ankle rotation, rotate their knee inward to limit torque, or push against your hips to create distance. Any of these reactions exposes the posterior knee to hyperextension attack.",
+        "description": "Monitor your opponent's response to the toe hold pressure. The kneebar transition becomes available when they straighten their leg to relieve ankle rotation, rotate their knee inward to limit torque, or push against your hips to create distance. Any of these reactions exposes the knee to hyperextension attack.",
         "timing": "Continuous monitoring during toe hold application"
       },
       {
@@ -163,13 +163,13 @@
       {
         "step_number": 3,
         "action": "Release toe hold and redirect the leg",
-        "description": "Open your figure-four toe hold grip and immediately redirect your hands to the opponent's shin and lower leg. Pull their lower leg across your centerline toward your far hip, positioning the leg so the back of their knee faces directly into your hip crease. This redirection must be smooth and continuous, never releasing contact with the leg.",
+        "description": "Open your figure-four toe hold grip and immediately redirect your hands to the opponent's shin and lower leg. Pull their lower leg across your centerline toward your far hip, positioning the leg so that their kneecap faces your hips. This redirection must be smooth and continuous, never releasing contact with the leg.",
         "timing": "Under 1 second — this is the critical vulnerability window"
       },
       {
         "step_number": 4,
-        "action": "Drive hips into the popliteal fossa",
-        "description": "Thrust your hips forward until your hip bones press firmly against the back of the opponent's knee joint with zero gap. The closer your hips sit to the joint line, the greater your mechanical advantage for hyperextension. Angle your body so the pressure drives straight through the knee's axis of resistance rather than sliding off laterally.",
+        "action": "Drive hips in just above the kneecap",
+        "description": "Thrust your hips forward until your hip bones press firmly just above the opponent's kneecap with zero gap. The closer your hips sit to the joint line, the greater your mechanical advantage for hyperextension. Angle your body so the pressure drives straight through the knee's axis of resistance rather than sliding off laterally.",
         "timing": "Immediate after grip redirect, 1 second"
       },
       {
@@ -181,27 +181,27 @@
       {
         "step_number": 6,
         "action": "Consolidate control before finishing",
-        "description": "Verify all control points are locked: knees pinching the thigh, hips flush against the popliteal fossa, hands secured on the shin, and opponent's free leg neutralized. Tighten any gaps by pulling your elbows in and squeezing your knees together. This consolidation phase ensures the finish is inescapable before applying pressure.",
+        "description": "Verify all control points are locked: knees pinching the thigh, hips flush just above the kneecap, hands secured on the shin, and opponent's free leg neutralized. Tighten any gaps by pulling your elbows in and squeezing your knees together. This consolidation phase ensures the finish is inescapable before applying pressure.",
         "timing": "1-2 seconds for final adjustments"
       },
       {
         "step_number": 7,
         "action": "Bridge progressively to finish",
-        "description": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure progressively over 3-5 seconds in training, allowing your partner clear opportunity to tap before reaching the breaking threshold.",
-        "timing": "3-5 seconds progressive pressure in training"
+        "description": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
+        "timing": "Slowly until the leg is straight, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Knee curl defense — opponent bends knee deeply to prevent hyperextension by pulling heel toward buttock",
         "effectiveness": "High",
-        "your_response": "Maintain hip pressure against the back of the knee and wait for leg fatigue. Alternatively, if the curl is deep enough, transition back to the toe hold by re-establishing your figure-four on the now-accessible foot, recreating the original dilemma",
+        "your_response": "Maintain hip pressure just above the kneecap and wait for leg fatigue. Alternatively, if the curl is deep enough, transition back to the toe hold by re-establishing your figure-four on the now-accessible foot, recreating the original dilemma",
         "targets_outcome": "Toe Hold Control/Top"
       },
       {
         "counter": "Rolling escape — opponent rolls toward the trapped leg to relieve hyperextension angle and create scramble",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by maintaining hip contact against the knee throughout the rotation. Keep your knees pinching the thigh and ride the roll, re-establishing your finishing angle on the other side. The roll often exposes the leg to deeper control if you stay connected",
+        "your_response": "Follow the roll with your knees pinching the thigh and your hips off the knee: the roll loads it by itself. Take your angle again on the other side and press slowly only once they lie still. The roll often exposes the leg to deeper control if you stay connected",
         "targets_outcome": "Toe Hold Control/Top"
       },
       {
@@ -211,7 +211,7 @@
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
-        "counter": "Push-kick frame — opponent uses free leg to push against your hips, creating distance that separates your hips from the popliteal fossa",
+        "counter": "Push-kick frame — opponent uses free leg to push against your hips, creating distance that separates your hips from the knee",
         "effectiveness": "Low",
         "your_response": "Trap the pushing foot against your body with your elbow or hook it with your arm. The push-kick often leaves the free leg exposed to secondary entanglement, and the pushing force alone rarely generates enough distance to escape the kneebar if your knees maintain thigh control",
         "targets_outcome": "Toe Hold Control/Top"
@@ -224,9 +224,9 @@
         "correction": "Always clamp knees around the thigh as a secondary control before opening the figure-four. The thigh pinch must be locked before the hands release the foot"
       },
       {
-        "error": "Leaving a gap between hips and the back of the opponent's knee",
+        "error": "Leaving a gap between hips and the front of the opponent's knee",
         "consequence": "Opponent bends their knee into the gap, defeating the hyperextension mechanics entirely and making the finish impossible regardless of grip strength",
-        "correction": "Drive hips forward until hip bones press flush against the popliteal fossa with zero space. Think of welding your hips to their knee crease"
+        "correction": "Drive hips forward until hip bones press flush just above the kneecap with zero space. Think of welding your hips to the front of their knee"
       },
       {
         "error": "Failing to pinch knees tightly around the opponent's thigh during the finish",
@@ -236,7 +236,7 @@
       {
         "error": "Bridging explosively rather than applying progressive pressure",
         "consequence": "Severe knee injury to training partner because ligaments fail before the brain can process pain and signal a tap. This can end careers",
-        "correction": "Build hip extension pressure over 3-5 seconds minimum in training. The bridge should be a slow controlled push, not a violent thrust. Monitor your partner's response continuously"
+        "correction": "Build hip extension pressure over 3-5 seconds minimum, in competition too, and stop when the leg is straight or gives no more. The bridge should be a slow controlled push, not a violent thrust. Monitor your partner's response continuously"
       },
       {
         "error": "Attempting the kneebar transition when the opponent has not committed to a toe hold defense",
@@ -257,8 +257,8 @@
       },
       {
         "phase": "Phase 2: Hip Placement Drilling",
-        "focus": "Achieving flush hip contact with the popliteal fossa from various angles",
-        "description": "From established thigh control, practice driving hips into the back of the knee from different starting angles. Partner provides light positional resistance by shifting their leg orientation. Focus on eliminating any gap between hips and knee crease. Drill 10 reps per side, then partner provides feedback on pressure quality and placement accuracy."
+        "focus": "Achieving flush hip contact just above the kneecap from various angles",
+        "description": "From established thigh control, practice driving hips in just above the kneecap from different starting angles. Partner provides light positional resistance by shifting their leg orientation. Focus on eliminating any gap between hips and knee. Drill 10 reps per side, then partner provides feedback on pressure quality and placement accuracy."
       },
       {
         "phase": "Phase 3: Reaction-Based Transition",
@@ -279,7 +279,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the kneebar from toe hold control primarily attack?",
-        "answer": "The kneebar attacks the posterior cruciate ligament, medial collateral ligament, and joint capsule of the knee through hyperextension pressure. The hips drive into the popliteal fossa (back of the knee) while the hands pull the shin in the opposite direction, creating a fulcrum that forces the knee beyond its natural extension range. Secondary stress is placed on the menisci and surrounding connective tissue.",
+        "answer": "The kneebar attacks the posterior cruciate ligament, medial collateral ligament, and joint capsule of the knee through hyperextension pressure. The hips drive into the front of the leg, just above the kneecap, while the hands pull the shin in the opposite direction, creating a fulcrum that straightens the knee; past straight it is hyperextended. Secondary stress is placed on the menisci and surrounding connective tissue.",
         "safety_critical": false,
         "answer_line": "PCL, MCL, joint capsule",
         "distractors": {
@@ -294,7 +294,7 @@
       },
       {
         "question": "Which defensive reaction to your toe hold signals that the kneebar is available?",
-        "answer": "The kneebar becomes available when your opponent straightens their leg to relieve toe hold ankle rotation, rotates their knee inward to limit rotational torque on the ankle, or pushes away to create distance from the toe hold grip. All three reactions expose the posterior knee to hyperextension by either straightening the leg line or creating space for hip repositioning against the popliteal fossa.",
+        "answer": "The kneebar becomes available when your opponent straightens their leg to relieve toe hold ankle rotation, rotates their knee inward to limit rotational torque on the ankle, or pushes away to create distance from the toe hold grip. All three reactions expose the knee to hyperextension by either straightening the leg line or creating space for hip repositioning just above the kneecap.",
         "safety_critical": false,
         "answer_line": "Leg straightens or knee rotates in",
         "distractors": {
@@ -324,7 +324,7 @@
       },
       {
         "question": "What indicates your opponent has reached the point of no escape in the kneebar?",
-        "answer": "The point of no escape occurs when your hips are flush against the popliteal fossa with zero gap, knees are pinching the thigh preventing lateral escape, hands are secured on the shin in a closed grip, and the opponent's free leg is neutralized. Once all four control points are locked simultaneously, the opponent cannot bend their knee, rotate out, or create distance — only the tap remains.",
+        "answer": "The point of no escape occurs when your hips are flush just above the kneecap with zero gap, knees are pinching the thigh preventing lateral escape, hands are secured on the shin in a closed grip, and the opponent's free leg is neutralized. Once all four control points are locked simultaneously, the opponent cannot bend their knee, rotate out, or create distance — only the tap remains.",
         "safety_critical": false,
         "answer_line": "Hips flush, knees pinch, grip set",
         "distractors": {
@@ -339,7 +339,7 @@
       },
       {
         "question": "Your opponent begins curling their knee to prevent hyperextension — how do you adjust?",
-        "answer": "Maintain constant hip pressure against the back of the knee and wait for their leg to fatigue from the isometric hold. If the curl persists and you cannot overcome it, transition back to the toe hold by re-establishing your figure-four on their now-accessible foot. This recreates the original dilemma and forces them to choose which submission to defend. The ability to cycle between both attacks is what makes this chain so effective.",
+        "answer": "Keep your hips in contact just above the kneecap and wait for their leg to tire. When the curl opens, do not drop into it: follow slowly, or the leg shoots straight. If the curl persists and you cannot overcome it, transition back to the toe hold by re-establishing your figure-four on their now-accessible foot. This recreates the original dilemma and forces them to choose which submission to defend. The ability to cycle between both attacks is what makes this chain so effective.",
         "safety_critical": false,
         "answer_line": "Hold pressure, recycle toe hold",
         "distractors": {
@@ -354,7 +354,7 @@
       },
       {
         "question": "What is the most dangerous finishing error when applying the kneebar from toe hold control?",
-        "answer": "The most dangerous error is bridging explosively rather than applying progressive pressure. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and explosive application does not give the training partner time to process pain and tap. In training, hip extension must build over a minimum of 3-5 seconds with continuous monitoring of your partner's response. This single error accounts for the majority of serious knee injuries from kneebars.",
+        "answer": "The most dangerous error is bridging explosively rather than applying progressive pressure. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and explosive application does not give the training partner time to process pain and tap. Hip extension must build over a minimum of 3-5 seconds with continuous monitoring of your partner's response. This single error accounts for the majority of serious knee injuries from kneebars.",
         "safety_critical": true,
         "answer_line": "Explosive bridge, not gradual",
         "distractors": {
@@ -399,7 +399,7 @@
       },
       {
         "question": "What competition strategy maximizes the success rate of this chain submission?",
-        "answer": "In competition, commit fully to the toe hold first — apply genuine finishing pressure that forces a real defensive reaction rather than a half-hearted setup. Opponents who believe the toe hold is the primary attack commit harder to their defense, creating wider openings for the kneebar transition. Time the transition when the opponent is mid-defense and their mental focus is locked on the ankle. The element of surprise during the switch is amplified under competition stress where cognitive bandwidth is already limited.",
+        "answer": "In competition, commit fully to the toe hold first — it must be a real threat and not a half-hearted setup. Turn the foot slowly and stop at the first resistance: that is enough to force a real reaction. Opponents who believe the toe hold is the primary attack commit harder to their defense, creating wider openings for the kneebar transition. Time the transition when the opponent is mid-defense and their mental focus is locked on the ankle. The element of surprise during the switch is amplified under competition stress where cognitive bandwidth is already limited.",
         "safety_critical": false,
         "answer_line": "Commit fully to toe hold first",
         "distractors": {
@@ -451,26 +451,26 @@
   },
   "defender": {
     "name": "from Toe Hold Control Defender",
-    "description": "Learn to defend the kneebar from toe hold control. Recognition cues, defensive timing, knee curl mechanics, and escape pathways to recover guard position safely.",
+    "description": "Defending the Kneebar from Toe Hold Control starts as they release the foot. Bend your knee hard, pull your heel in and strip their hands from your shin.",
     "overview": "Defending the kneebar from toe hold control demands recognition of the transition moment when your opponent shifts from ankle attack to knee hyperextension. The critical defensive window occurs during the grip change — when the attacker releases their toe hold figure-four to reposition for the kneebar. Your primary defensive tools are immediate knee curling to prevent full hyperextension, aggressive grip fighting on your opponent's hands during the transition, and using your free leg to create frames that disrupt their hip placement. Understanding that this attack chains from the toe hold defense means you must balance ankle protection with knee protection simultaneously, avoiding overcommitting to either defense in a way that exposes the other target.",
     "key_principles": [
       "Recognize the grip transition moment as your primary escape window — the instant the attacker releases the toe hold figure-four is when their control is weakest",
       "Maintain a deep knee bend throughout any toe hold defense to deny the straight-leg position that enables kneebar transition",
       "Fight grips aggressively on the shin during the transition rather than pulling the leg straight back, which often accelerates the hyperextension",
-      "Use your free leg actively to frame on the attacker's hips, preventing them from achieving flush contact with the popliteal fossa",
+      "Use your free leg actively to frame on the attacker's hips, preventing them from achieving flush contact just above your kneecap",
       "Develop a tap-early mentality for kneebars — knee ligament damage occurs rapidly once the breaking threshold is reached and is often career-altering",
       "Balance toe hold and kneebar defense simultaneously rather than fully committing to defending one attack, which exposes the other"
     ],
     "recognition_cues": [
       "Attacker releases their figure-four toe hold grip on your foot and redirects their hands toward your shin or lower leg",
-      "Attacker's hips begin shifting forward toward the back of your knee rather than maintaining their original toe hold control angle",
-      "You feel increasing pressure behind your knee joint combined with decreasing rotational pressure on your ankle",
+      "Attacker's hips begin shifting forward onto the front of your knee rather than maintaining their original toe hold control angle",
+      "You feel increasing pressure just above your kneecap combined with decreasing rotational pressure on your ankle",
       "Attacker's knees squeeze tighter around your upper thigh while their upper body repositions from ankle-focus to knee-focus orientation"
     ],
     "defensive_options": [
       {
         "action": "Immediate knee curl — bend your trapped knee as deeply as possible, pulling your heel toward your buttock to prevent hyperextension",
-        "when_to_use": "The moment you feel the attacker's hips shifting toward the back of your knee or when you recognize the grip transition from ankle to shin",
+        "when_to_use": "The moment you feel the attacker's hips shifting onto the front of your knee or when you recognize the grip transition from ankle to shin",
         "targets_outcome": "Toe Hold Control/Top",
         "if_successful": "Attacker cannot achieve hyperextension and is forced to either maintain a stalled kneebar or transition back to toe hold, resetting to the original position",
         "risk": "Deep knee curl may re-expose your foot to the toe hold if the attacker switches back, requiring you to manage both threats simultaneously"
@@ -484,14 +484,14 @@
       },
       {
         "action": "Hip escape and leg extraction — execute a strong hip escape away from the attacker while pushing their hips off your knee with your free leg",
-        "when_to_use": "When you successfully disrupt the attacker's hip placement and create a gap between their hips and your popliteal fossa",
+        "when_to_use": "When you successfully disrupt the attacker's hip placement and create a gap between their hips and your knee",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Full leg extraction combined with hip escape recovers to closed guard or half guard, completely escaping the leg entanglement",
         "risk": "If extraction fails mid-attempt, the movement may straighten your leg further and improve the attacker's kneebar angle"
       },
       {
         "action": "Roll toward trapped leg — roll in the direction of your trapped leg to relieve hyperextension angle and create a scramble",
-        "when_to_use": "When the kneebar is partially locked and knee curl alone is insufficient to prevent hyperextension pressure from building",
+        "when_to_use": "When the kneebar is partially locked and your knee is still bent; once the leg straightens, do not roll: tap",
         "targets_outcome": "Toe Hold Control/Top",
         "if_successful": "The roll disrupts the attacker's hip positioning and may allow you to extract your leg or reach a neutral position during the scramble",
         "risk": "If the attacker follows the roll and maintains hip contact, you may end up in a worse position with the kneebar still applied from a different angle"
@@ -510,19 +510,19 @@
     ],
     "common_errors": [
       {
-        "error": "Straightening the leg while the attacker has hip contact against the back of the knee",
+        "error": "Straightening the leg while the attacker's hips press on the front of the knee",
         "consequence": "Creates the exact hyperextension angle the attacker needs, dramatically accelerating the kneebar finish and potentially causing immediate ligament damage",
-        "correction": "Maintain a constant deep knee bend throughout the defense. Never allow your trapped leg to straighten while the attacker's hips are near your knee crease"
+        "correction": "Maintain a constant deep knee bend throughout the defense. Never allow your trapped leg to straighten while the attacker's hips are on your knee"
       },
       {
         "error": "Pulling the leg straight backward in a tug-of-war rather than using angular movement to escape",
         "consequence": "Straight pulling plays directly into the attacker's leverage system and often results in the leg straightening under load, making the kneebar easier to finish",
-        "correction": "Use angular hip escapes and rotational leg extraction rather than linear pulling. Circle your knee toward your chest while internally rotating to extract at an angle the kneebar mechanics cannot follow"
+        "correction": "Use angular hip escapes and rotational leg extraction rather than linear pulling. While the knee is still bent, circle it toward your chest while internally rotating to extract at an angle the kneebar mechanics cannot follow. Once the leg is straight, do not twist: tap"
       },
       {
         "error": "Waiting too long to tap when hyperextension pressure builds progressively",
         "consequence": "Knee ligament damage including PCL and MCL tears that require surgery and 6-12 months recovery, potentially ending competitive careers",
-        "correction": "Tap immediately when you feel hyperextension pressure building and your defensive options are exhausted. No training round is worth a knee reconstruction. Develop the habit of early tapping for all hyperextension attacks"
+        "correction": "Tap as soon as the leg begins to straighten against your curl, before anything hurts. No training round is worth a knee reconstruction. Develop the habit of early tapping for all hyperextension attacks"
       },
       {
         "error": "Focusing entirely on defending the kneebar while ignoring the toe hold threat that may return",
@@ -533,7 +533,7 @@
     "flashcards": [
       {
         "question": "How do you recognize that your opponent is transitioning from a toe hold to a kneebar?",
-        "answer": "The key recognition cues are: the attacker releases their figure-four grip on your foot and redirects hands toward your shin, their hips begin shifting forward toward the back of your knee, you feel increasing pressure behind the knee rather than rotational ankle pressure, and their knees squeeze tighter around your thigh. Recognizing these cues during the grip transition provides the best defensive window.",
+        "answer": "The key recognition cues are: the attacker releases their figure-four grip on your foot and redirects hands toward your shin, their hips begin shifting forward onto the front of your knee, you feel increasing pressure just above the kneecap rather than rotational ankle pressure, and their knees squeeze tighter around your thigh. Recognizing these cues during the grip transition provides the best defensive window.",
         "safety_critical": false,
         "answer_line": "Grip releases, hips shift forward",
         "distractors": {
@@ -548,9 +548,9 @@
       },
       {
         "question": "When should you tap to a kneebar rather than continuing to fight the submission?",
-        "answer": "Tap immediately when you feel progressive hyperextension pressure building and your defensive options are exhausted — meaning your knee curl is being overcome, grip fighting has failed, and you cannot create distance with your free leg. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and the injury timeline is far shorter than your brain's ability to evaluate options. No training round justifies risking knee reconstruction surgery.",
+        "answer": "Tap as soon as your knee curl is being overcome and the leg begins to straighten. Do not try every other option first: grip fighting and pushing with the free leg belong before that. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and the injury timeline is far shorter than your brain's ability to evaluate options. No training round justifies risking knee reconstruction surgery.",
         "safety_critical": true,
-        "answer_line": "Tap when options run out",
+        "answer_line": "Tap once the knee curl gives way",
         "distractors": {
           "plausible": [
             "Tap only at sharp pain",
@@ -563,7 +563,7 @@
       },
       {
         "question": "What are your best defenses once you recognise the kneebar transition from toe hold control?",
-        "answer": "Four primary defenses exist: immediate knee curl to deny hyperextension, grip fighting on the attacker's hands during the transition window before they establish a closed hold, hip escape combined with free leg framing to extract the trapped leg, and rolling toward the trapped leg to disrupt hip placement. The most effective approach combines knee curl with grip fighting during the transition, as this addresses both the immediate threat and the attacker's ability to establish control.",
+        "answer": "Four primary defenses exist: immediate knee curl to deny hyperextension, grip fighting on the attacker's hands during the transition window before they establish a closed hold, hip escape combined with free leg framing to extract the trapped leg, and rolling toward the trapped leg to disrupt hip placement. The most effective approach combines knee curl with grip fighting during the transition. All four work only while the knee is still bent; once the leg straightens, tap.",
         "safety_critical": false,
         "answer_line": "Curl knee and fight grips",
         "distractors": {
@@ -593,7 +593,7 @@
       },
       {
         "question": "What is the safest body mechanic for extracting your leg from a partially locked kneebar?",
-        "answer": "Use angular hip escape with internal leg rotation rather than straight pulling. Circle your knee toward your chest while rotating your foot inward, extracting the leg at an angle the kneebar mechanics cannot follow. Straight backward pulling actually improves the attacker's leverage and risks straightening the leg under load. Combine the angular extraction with free leg framing against the attacker's hips to create the space needed for the escape.",
+        "answer": "Use angular hip escape with internal leg rotation rather than straight pulling. Circle your knee toward your chest while turning the knee inward, extracting the leg at an angle the kneebar mechanics cannot follow. Straight backward pulling actually improves the attacker's leverage and risks straightening the leg under load. Combine the angular extraction with free leg framing against the attacker's hips to create the space needed for the escape.",
         "safety_critical": true,
         "answer_line": "Angular escape, knee rotates in",
         "distractors": {

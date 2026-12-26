@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering underhook mechanics, angle creation, and finishing on top from half guard position."
+description: "The Sweep from Knee Shield pairs a deep underhook with a grip on their far side. Your shield leg turns into a lever as you drive forward and come on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Knee Shield",
-  "description": "Master the Sweep from Knee Shield in BJJ. Complete guide covering underhook mechanics, angle creation, and finishing on top from half guard position.",
+  "description": "The Sweep from Knee Shield pairs a deep underhook with a grip on their far side. Your shield leg turns into a lever as you drive forward and come on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Knee Shield", "item": "https://bjjgraph.org/Transitions/Sweep-from-Knee-Shield" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering 
   "@type": "DefinedTerm",
   "name": "Sweep from Knee Shield",
   "description": "Sweep from Knee Shield is a half-guard bottom reversal that turns the knee-shield frame and a deep underhook into a push-pull lever, off-balancing a forward-pressuring top passer and carrying the bottom player up to a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

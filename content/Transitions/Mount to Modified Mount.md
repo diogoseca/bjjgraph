@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Modified Mount | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Modified Mount transition in BJJ. Post one leg, climb the hips high, and convert symmetric mount into a bridge-resistant armbar platform."
+description: "Mount to Modified Mount climbs your hips high, posts one leg out wide and keeps the other knee across their torso, ready for an attack on the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Modified Mount transition in BJJ. Post one leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Modified Mount",
-  "description": "Master the Mount to Modified Mount transition in BJJ. Post one leg, climb the hips high, and convert symmetric mount into a bridge-resistant armbar platform.",
+  "description": "Mount to Modified Mount climbs your hips high, posts one leg out wide and keeps the other knee across their torso, ready for an attack on the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Mount to Modified Mount transition in BJJ. Post one leg
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Modified Mount", "item": "https://bjjgraph.org/Transitions/Mount-to-Modified-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Mount to Modified Mount transition in BJJ. Post one leg
   "@type": "DefinedTerm",
   "name": "Mount to Modified Mount",
   "description": "Mount to Modified Mount is a deliberate positional adjustment where the top player posts one leg wide and shifts the hips high, converting symmetric mount into an asymmetric, bridge-resistant platform optimized for armbars and triangles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

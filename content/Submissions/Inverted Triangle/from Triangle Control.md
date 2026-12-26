@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Master the Inverted Triangle from Triangle Control. Learn setup mechanics, finishing details, and defensive counters for this advanced blood choke variation."
+description: "The Inverted Triangle from Triangle Control answers a defended triangle. Swing your hips to the opposite side, switch the choking leg and lock it again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Triangle from Triangle Control. Learn setup me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle from Triangle Control",
-  "description": "Master the Inverted Triangle from Triangle Control. Learn setup mechanics, finishing details, and defensive counters for this advanced blood choke variation.",
+  "description": "The Inverted Triangle from Triangle Control answers a defended triangle. Swing your hips to the opposite side, switch the choking leg and lock it again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Inverted Triangle from Triangle Control. Learn setup me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inverted Triangle from Triangle Control", "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Inverted Triangle from Triangle Control", "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Inverted Triangle from Triangle Control. Learn setup me
   "@type": "DefinedTerm",
   "name": "Inverted Triangle from Triangle Control",
   "description": "The inverted triangle from triangle control is a blood-choke variation reached by swinging the hips to the opposite side and switching the choking leg, attacking the carotids from the reverse angle to punish a defended standard triangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -214,13 +214,13 @@ Strategically, the inverted triangle adds a critical dimension to the triangle s
 
 - **Assess opponent's defensive commitment**: From established triangle control, evaluate where your opponent is directing their defensive effort....
 
-- **Secure head control and release ankle lock**: Reinforce your grip pulling the opponent's head down firmly, then uncross your ankles from the stand...
+- **Secure head control and release ankle lock**: Reinforce your grip pulling the opponent's head down firmly, then open the figure-four of the standa...
 
 - **Swing hips to the opposite side**: Drive your hips laterally to the side opposite your current triangle angle, using your shoulder and ...
 
 - **Reconfigure leg position for inverted lock**: As your hips reach the new angle, swing the leg that was across the back of the neck to the opposite...
 
-- **Secure the inverted figure-four lock**: Cross your ankles behind the opponent's neck in the new inverted configuration, ensuring the lock si...
+- **Secure the inverted figure-four lock**: Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ens...
 
 - **Pull trapped arm across and refine angle**: Grip the opponent's trapped wrist or sleeve and pull their arm diagonally across their own throat to...
 
@@ -268,7 +268,7 @@ Strategically, the inverted triangle adds a critical dimension to the triangle s
 ### Recognition Cues
 
 
-- Attacker begins uncrossing their ankles from the standard triangle configuration while maintaining head control grip
+- Attacker begins opening the figure-four of the standard triangle while maintaining head control grip
 
 - Hip movement initiating toward the opposite side from the current standard triangle angle, visible as a lateral shift in the attacker's lower body
 

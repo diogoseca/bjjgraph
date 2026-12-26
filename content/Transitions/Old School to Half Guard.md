@@ -4,7 +4,7 @@
 
 ---
 title: "Old School to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Old School to Half Guard transition in BJJ. Recover from a stalled lockdown to standard half guard with improved framing and sweep options."
+description: "Old School to Half Guard gives up a stalled Lockdown. You set a forearm frame, let go of the head, unhook your bottom foot and bring in a knee shield."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School to Half Guard transition in BJJ. Recover fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School to Half Guard",
-  "description": "Master the Old School to Half Guard transition in BJJ. Recover from a stalled lockdown to standard half guard with improved framing and sweep options.",
+  "description": "Old School to Half Guard gives up a stalled Lockdown. You set a forearm frame, let go of the head, unhook your bottom foot and bring in a knee shield.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Old School to Half Guard transition in BJJ. Recover fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School to Half Guard", "item": "https://bjjgraph.org/Transitions/Old-School-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Old School to Half Guard transition in BJJ. Recover fro
   "@type": "DefinedTerm",
   "name": "Old School to Half Guard",
   "description": "Old School to Half Guard is a positional reset where the bottom player releases a stalled lockdown and re-establishes standard half guard frames, trading lockdown-specific sweeps for the broader offensive toolkit of knee shield, deep half, and underhook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

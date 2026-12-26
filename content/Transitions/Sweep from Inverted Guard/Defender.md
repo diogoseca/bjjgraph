@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inverted Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Sweep from Inverted Guard. Recognition cues, base adjustments, grip stripping, and counter-passing strategies to shut down inverted sweeps effectively."
+description: "Facing the Sweep from Inverted Guard from the top, deny grips on your pants and belt. Sprawl, backstep from the hook or stack them to finish a pass."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Sweep from Inverted Guard. Recognition cues, b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inverted Guard Defender",
-  "description": "Learn to defend the Sweep from Inverted Guard. Recognition cues, base adjustments, grip stripping, and counter-passing strategies to shut down inverted sweeps effectively.",
+  "description": "Facing the Sweep from Inverted Guard from the top, deny grips on your pants and belt. Sprawl, backstep from the hook or stack them to finish a pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend the Sweep from Inverted Guard. Recognition cues, b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

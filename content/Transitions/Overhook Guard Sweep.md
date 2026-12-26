@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to executing this high-percentage closed guard sweep to mount using deep overhook arm control."
+description: "The Overhook Guard Sweep takes away one of their posts with a deep overhook. You control the free wrist, escape your hips to that side and roll them to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard Sweep",
-  "description": "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to executing this high-percentage closed guard sweep to mount using deep overhook arm control.",
+  "description": "The Overhook Guard Sweep takes away one of their posts with a deep overhook. You control the free wrist, escape your hips to that side and roll them to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to exec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Guard Sweep", "item": "https://bjjgraph.org/Transitions/Overhook-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to exec
   "@type": "DefinedTerm",
   "name": "Overhook Guard Sweep",
   "description": "The Overhook Guard Sweep reverses a top opponent to mount by trapping one of their arms with a deep overhook, removing that side's post and rolling them over the immobilized limb while controlling the free arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Seat Belt Control Back | BJJ Technique | BJJ Graph"
-description: "Learn to transition from back control to seat belt configuration in BJJ. Complete guide covering grip establishment, hook maintenance, and submission setup."
+description: "Back Control to Seat Belt Control Back upgrades your grip. One arm goes over the shoulder and the other under the far armpit, then your hands join."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to transition from back control to seat belt configuration i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Seat Belt Control Back",
-  "description": "Learn to transition from back control to seat belt configuration in BJJ. Complete guide covering grip establishment, hook maintenance, and submission setup.",
+  "description": "Back Control to Seat Belt Control Back upgrades your grip. One arm goes over the shoulder and the other under the far armpit, then your hands join.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn to transition from back control to seat belt configuration i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control to Seat Belt Control Back", "item": "https://bjjgraph.org/Transitions/Back-Control-to-Seat-Belt-Control-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn to transition from back control to seat belt configuration i
   "@type": "DefinedTerm",
   "name": "Back Control to Seat Belt Control Back",
   "description": "Back Control to Seat Belt is the grip upgrade from general back control to the over-under harness—one arm over the shoulder, the other under the far armpit, hands joined—that locks the opponent's torso against rotation and unlocks the systematic back-attack system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

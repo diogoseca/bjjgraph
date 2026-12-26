@@ -4,7 +4,7 @@
 
 ---
 title: "Deashi Harai Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Deashi Harai in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Deashi Harai is yours to time: as their lead foot takes weight, you brush it away while your grips pull them up and back, then follow them to the mat."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Deashi Harai in BJJ. Attacking perspective with set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deashi Harai Attacker",
-  "description": "How to execute Deashi Harai in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Deashi Harai is yours to time: as their lead foot takes weight, you brush it away while your grips pull them up and back, then follow them to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute Deashi Harai in BJJ. Attacking perspective with set
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

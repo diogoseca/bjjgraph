@@ -1,6 +1,6 @@
 {
   "name": "De La Riva to X-Guard Transition",
-  "description": "Master the De La Riva to X-Guard transition in BJJ. Convert DLR hook control into powerful X-Guard elevation and sweeping position with systematic entries.",
+  "description": "De La Riva to X-Guard Transition is for a passer standing upright: swap the single hook for two hooks under them and lift instead of pulling forward.",
   "tags": [
     "bjj",
     "transition",
@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "De La Riva to X-Guard Transition Attacker",
-    "description": "How to execute De La Riva to X-Guard Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "De La Riva to X-Guard Transition starts underneath: turn your hips square across, take an underhook, insert the other leg and then move the first hook.",
     "overview": "The De La Riva to X-Guard Transition represents the systematic framework for converting the controlling mechanics of De La Riva Guard into the elevating and sweeping power of X-Guard position. Unlike isolated techniques, this concept encompasses the biomechanical principles, timing considerations, and strategic decision-making that enable seamless positional flow between these two fundamental guard systems. This transition serves as both an offensive adaptation when initial De La Riva attacks are defended and a proactive entry strategy that leverages opponent's posture and base positioning to create superior sweeping opportunities. The ability to flow between these positions transforms static guard retention into dynamic offensive pressure, making it one of the most powerful conceptual frameworks in modern guard play. Understanding this transition requires mastery of hook mechanics, grip control transitions, and the ability to read opponent weight distribution in real-time.",
     "key_principles": [
       "Maintain continuous control throughout transition using complementary hook and grip configurations",
@@ -395,7 +395,7 @@
   },
   "defender": {
     "name": "De La Riva to X-Guard Transition Defender",
-    "description": "How to defend against De La Riva to X-Guard Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "From on top, you stop De La Riva to X-Guard Transition while the hook is moving: drop your hips, stay square to them and strip the underhook.",
     "overview": "Defending the De La Riva to X-Guard transition requires the top player to recognize the early stages of the guard player's reconfiguration and disrupt it before both X-Guard hooks are established. The critical defensive window occurs during the hook transition phase, when the bottom player must release their DLR hook and replace it with X-Guard hooks. This brief vulnerability is where the top player's intervention is most effective. Once full X-Guard is established with proper elevation, defensive options become significantly more limited and energy-intensive.\n\nThe fundamental defensive strategy centers on denying the bottom player the conditions they need for the transition: perpendicular hip angle, space for hook insertion, and upper body connection. By maintaining low hips, controlling distance, and disrupting grip sequences, the top player forces the guard player to either abandon the transition attempt or execute it from a compromised position that lacks sweeping power. Proactive grip fighting and base management are far more effective than reactive responses to an already-committed transition.",
     "key_principles": [
       "Deny perpendicular hip angle by circling and forcing the guard player to face you squarely, which removes their transition geometry",

@@ -1,7 +1,7 @@
 {
   "name": "Carni to Gogoplata Setup",
   "summary": "A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-under-chin choke setup, requiring a new leg angle and safe release of the captured arm.",
-  "description": "A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-under-chin choke setup, requiring a new leg angle and safe release of the captured arm.",
+  "description": "Carni to Gogoplata Setup turns a shoulder lock into a choke position. The captured arm is let go, the leg finds a new angle and the shin goes under the chin.",
   "tags": [
     "bjj",
     "transition",
@@ -73,7 +73,7 @@
   ],
   "attacker": {
     "name": "Carni to Gogoplata Setup Attacker",
-    "description": "Carni to Gogoplata Setup (attacker): Remove wrist and triceps finishing pressure before changing the leg angle. Keep a comfortable knee hug and hip connection as the opponent's arm is released.",
+    "description": "For Carni to Gogoplata Setup, ease pressure on wrist and triceps and hug your knee. Frame, turn your hip and bring the foot under the chin, or reset to guard.",
     "overview": "The bottom player has a Carni shoulder connection and must reorganize the high leg while keeping posture close. The shin must actually pass under the chin. Carni shoulder pressure alone is not a Gogoplata, and a blocked chin is a reason to reset rather than grind the face.\n\nRemove wrist and triceps finishing pressure before changing the leg angle. Keep a comfortable knee hug and hip connection as the opponent's arm is released. Use a forearm frame and hip turn to make room for the high leg.\n\nUse the available path without hauling the foot against a fixed knee. Stop at a controlled shin-under-chin enclosure; do not substitute jaw pressure. Return to guard if the opponent recovers posture or the shin cannot enter comfortably.\n\nMove through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.\n\nRelease the Carni rotational lock before placing the shin under the chin. The neck frame and supported hip turn change the target from shoulder to throat; maintaining the old triceps tension while moving the leg would load two different structures at once.\n\nAs the shoulder clamp opens, keep the inside forearm between the bodies to manage incoming chest pressure while the shin changes position. The cited demonstration shows this barrier preventing the top player from crushing the space needed for the shin-under-chin enclosure.",
     "key_principles": [
       "Ease the shoulder lock: Remove wrist and triceps finishing pressure before changing the leg angle.",
@@ -360,7 +360,7 @@
   },
   "defender": {
     "name": "Carni to Gogoplata Setup Defender",
-    "description": "Carni to Gogoplata Setup (defender): Use an inside forearm frame before the shin enters under the chin. Do not jerk the head upward while the high leg remains fixed.",
+    "description": "Against Carni to Gogoplata Setup, get a forearm inside before the shin slides under your chin. Draw the elbow back as the lock opens. Never jerk your head up.",
     "overview": "The bottom player has a Carni shoulder connection and must reorganize the high leg while keeping posture close. The shin must actually pass under the chin. Carni shoulder pressure alone is not a Gogoplata, and a blocked chin is a reason to reset rather than grind the face.\n\nUse an inside forearm frame before the shin enters under the chin. Do not jerk the head upward while the high leg remains fixed. Recover the elbow as the shoulder lock opens, without yanking against remaining control.\n\nAvoid driving the partner into a neck stack during the leg change. Stop if the shin and head control already close the neck space. Rebuild upright posture once the head-side leg and arm connection have opened.\n\nMove through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.\n\nMake the early escape during the release of the shoulder clamp, before the shin and hand form the new neck enclosure. Keep a balanced posture and deny the space under the chin without driving the partner's high knee sideways.",
     "key_principles": [
       "Protect the chin line early: Use an inside forearm frame before the shin enters under the chin.",

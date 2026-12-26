@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Torque Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Knee Torque Sweep from half guard bottom. Learn rotational knee mechanics to off-balance opponents and sweep to mount with step-by-step technique."
+description: "The Knee Torque Sweep from Half Guard twists their trapped knee inward with your legs while you drive on the underhook and bridge, then follow them to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Torque Sweep from half guard bottom. Learn rotatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Torque Sweep",
-  "description": "Master the Knee Torque Sweep from half guard bottom. Learn rotational knee mechanics to off-balance opponents and sweep to mount with step-by-step technique.",
+  "description": "The Knee Torque Sweep from Half Guard twists their trapped knee inward with your legs while you drive on the underhook and bridge, then follow them to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Torque Sweep from half guard bottom. Learn rotatio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Torque Sweep", "item": "https://bjjgraph.org/Transitions/Knee-Torque-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Knee Torque Sweep from half guard bottom. Learn rotatio
   "@type": "DefinedTerm",
   "name": "Knee Torque Sweep",
   "description": "The Knee Torque Sweep is a half guard bottom sweep that twists the opponent's trapped knee inward to break their base, then uses an underhook drive and hip bridge to topple them and land in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

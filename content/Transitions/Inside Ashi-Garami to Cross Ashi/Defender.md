@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Cross Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inside Ashi-Garami to Cross Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Inside Ashi-Garami to Cross Ashi, you move when their outside hook lets go. Drive your knee to your chest, or sit up and frame on their shoulders."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inside Ashi-Garami to Cross Ashi in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Cross Ashi Defender",
-  "description": "How to defend against Inside Ashi-Garami to Cross Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Inside Ashi-Garami to Cross Ashi, you move when their outside hook lets go. Drive your knee to your chest, or sit up and frame on their shoulders.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Inside Ashi-Garami to Cross Ashi in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

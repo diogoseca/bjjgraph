@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl | BJJ Technique | BJJ Graph"
-description: "Master the Sprawl takedown defense in BJJ. Essential defensive technique against single and double leg attacks with front headlock follow-ups and submissions."
+description: "The Sprawl meets a takedown shot by throwing your hips back and down with your chest on their shoulders, then moves you to a front headlock as the shot stalls."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sprawl takedown defense in BJJ. Essential defensive tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl",
-  "description": "Master the Sprawl takedown defense in BJJ. Essential defensive technique against single and double leg attacks with front headlock follow-ups and submissions.",
+  "description": "The Sprawl meets a takedown shot by throwing your hips back and down with your chest on their shoulders, then moves you to a front headlock as the shot stalls.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sprawl takedown defense in BJJ. Essential defensive tec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sprawl", "item": "https://bjjgraph.org/Transitions/Sprawl" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Sprawl takedown defense in BJJ. Essential defensive tec
   "@type": "DefinedTerm",
   "name": "Sprawl",
   "description": "The Sprawl is a takedown defense where you explosively drive your hips back and down while dropping chest weight onto a shooting opponent's shoulders, stuffing single- and double-leg attacks and transitioning to front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Overhook Guard in BJJ. Strategic guide covering control mechanics, sweeps, and back takes with complete bottom/top perspective analysis."
+description: "Overhook Guard is a guard built around one deep overhook. Holding a single arm this way breaks posture and leads to sweeps, the back and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Overhook Guard in BJJ. Strategic guide covering control mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard",
-  "description": "Master Overhook Guard in BJJ. Strategic guide covering control mechanics, sweeps, and back takes with complete bottom/top perspective analysis.",
+  "description": "Overhook Guard is a guard built around one deep overhook. Holding a single arm this way breaks posture and leads to sweeps, the back and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Overhook Guard in BJJ. Strategic guide covering control mec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Guard", "item": "https://bjjgraph.org/Positions/Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Overhook Guard in BJJ. Strategic guide covering control mec
   "@type": "DefinedTerm",
   "name": "Overhook Guard",
   "description": "Overhook Guard traps one of the opponent's arms with a deep overhook (whizzer) from a guard structure, using that asymmetric control to break posture and open direct routes to sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -39,7 +39,7 @@ description: "Defend the toe hold from cross ashi-garami with early recognition 
     {
       "@type": "HowToStep",
       "name": "Counter-entangle into inside ashi-garami when attacker's inside leg becomes exposed during grip work",
-      "text": "When the attacker loosens their leg control to focus on hand positioning for the toe hold, creating space for you to thread your legs around their exposed inside leg If successful: You establish your own leg entanglement and shift the exchange from pure defense to a mutual leg attack scenario where both players have submission threats",
+      "text": "When the attacker loosens their leg control to focus on hand positioning for the toe hold, creating space for you to thread your legs around their exposed inside leg; only before their figure-four is closed If successful: You establish your own leg entanglement and shift the exchange from pure defense to a mutual leg attack scenario where both players have submission threats",
       "position": 4
     }
   ],
@@ -121,19 +121,19 @@ description: "Defend the toe hold from cross ashi-garami with early recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }
@@ -260,7 +260,7 @@ Defending the toe hold from cross ashi-garami demands early recognition and imme
 
 ### 4. Counter-entangle into inside ashi-garami when attacker's inside leg becomes exposed during grip work
 
-- **When to use**: When the attacker loosens their leg control to focus on hand positioning for the toe hold, creating space for you to thread your legs around their exposed inside leg
+- **When to use**: When the attacker loosens their leg control to focus on hand positioning for the toe hold, creating space for you to thread your legs around their exposed inside leg; only before their figure-four is closed
 - **Targets**: [[Positions/Ashi Garami/Cross Ashi-Garami]]
 - **If successful**: You establish your own leg entanglement and shift the exchange from pure defense to a mutual leg attack scenario where both players have submission threats
 - **Risk**: Attempting counter-entanglement while a toe hold grip is partially established can leave you vulnerable to the finish if your timing is wrong
@@ -277,7 +277,7 @@ Defending the toe hold from cross ashi-garami demands early recognition and imme
 
 - Strip the figure-four grip at the wrist connection with both hands, then retract your foot and work a hip escape to recover closed guard or half guard
 - Use the attacker's grip transition moment to extract your leg from the entanglement by hip escaping away and threading your foot free while their leg control is reduced
-- Roll with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip
+- Before the foot turns, roll once with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip
 
 
 </section>
@@ -339,7 +339,7 @@ Partner establishes cross ashi and slowly transitions from heel hook grip to toe
 Partner attempts to establish the toe hold grip from cross ashi while you practice boot defense and hand fighting to prevent the figure-four from locking. Focus on foot flexion, toe curling, and using both hands to redirect the attacker's grip attempts. No escapes attempted, purely defensive hand and foot fighting.
 
 **Phase 3: Grip Stripping and Escape Integration** - Breaking established grips and combining with positional escapes
-Partner establishes the toe hold grip at various depths (light, moderate, deep). Practice stripping the grip at the wrist connection while simultaneously executing hip escapes to extract the leg. Develop the timing to combine grip defense with positional escape so each grip strip creates an escape opportunity.
+Partner establishes the toe hold grip at various depths (light, moderate, deep) and never turns the foot. Practice stripping the grip at the wrist connection while simultaneously executing hip escapes to extract the leg. Develop the timing to combine grip defense with positional escape so each grip strip creates an escape opportunity.
 
 **Phase 4: Live Defense with Submission Chains** - Defending against realistic attack sequences with chained submissions
 Partner attacks with full toe hold to heel hook to ankle lock chains from cross ashi at progressive resistance levels. Practice defending the entire chain by recognizing transitions, applying the correct defense for each submission, and finding escape windows between attacks. Develop the composure to defend multiple threats sequentially without panicking.

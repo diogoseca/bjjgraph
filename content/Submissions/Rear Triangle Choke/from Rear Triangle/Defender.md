@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Rear Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Essential defensive guide against the rear triangle choke finish. Learn recognition cues, arm extraction, escape timing, and survival techniques for BJJ competition."
+description: "In the Rear Triangle Choke, your own trapped shoulder closes one side of the neck. Tuck your chin, peel their locking ankle and work that arm free."
 ---
 
 
@@ -33,13 +33,13 @@ description: "Essential defensive guide against the rear triangle choke finish. 
     {
       "@type": "HowToStep",
       "name": "Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble",
-      "text": "When the attacker extends their hips for the finish and creates momentary space between their chest and your back If successful: The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position",
+      "text": "As the legs close, before the triangle is sealed and while there is space between their chest and your back: one try. Once it is sealed, tap If successful: The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Insert free hand between attacker's knees to wedge open the compression and create space in the triangle structure",
-      "text": "When knee compression is the primary source of choking pressure and you need to buy time for arm extraction If successful: Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path",
+      "text": "As the knees begin to close, before the choke is sealed. Once both sides of your neck are pressed, tap If successful: Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "name": "What are your defensive options at each stage of a rear triangle attack from the back?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: wedge the free hand between the knees to create space and attempt an emergency roll to disrupt the angle. At every stage, chin protection and controlled breathing extend the survival window."
+        "text": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: one try to wedge the free hand between the knees and create space. Do not roll with your neck between their legs. At every stage keep your chin tucked. If the squeeze is on and you cannot relieve it at once, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "name": "How do you manage breathing and oxygen conservation when caught in a tightening rear triangle choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Accept that your airway is partially compromised and focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If you feel lightheadedness or visual changes, tap immediately."
+        "text": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If the choke tightens and you cannot relieve it at once, tap immediately; do not wait for lightheadedness or visual changes."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "name": "On recognizing the rear triangle locking, what body adjustments extend your survival window?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately tuck your chin tightly to your chest and turn your face toward the non-choking leg side to protect the carotid arteries from full compression. Simultaneously clamp your soon-to-be-trapped elbow tight against your ribs to prevent the arm from being fully isolated inside the triangle. Drop your weight and sink your hips low to resist the attacker's posture-breaking efforts. These three adjustments performed within the first two seconds of recognition can extend your defensive window from mere seconds to thirty seconds or more, providing critical time for systematic escape execution."
+        "text": "Immediately tuck your chin tightly to your chest and turn your face toward the non-choking leg side to protect the carotid arteries from full compression. Simultaneously clamp your soon-to-be-trapped elbow tight against your ribs to prevent the arm from being fully isolated inside the triangle. Drop your weight and sink your hips low to resist the attacker's posture-breaking efforts. Made at once, before the triangle is locked, these three adjustments give you the time for a systematic escape. Once it is locked and you cannot relieve it, tap."
       }
     }
   ]
@@ -112,7 +112,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Rear Triangle Defender",
-  "description": "Essential defensive guide against the rear triangle choke finish. Learn recognition cues, arm extraction, escape timing, and survival techniques for BJJ competition.",
+  "description": "In the Rear Triangle Choke, your own trapped shoulder closes one side of the neck. Tuck your chin, peel their locking ankle and work that arm free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Triangle Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Rear-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Rear-Triangle/Defender"
     }
   ]
 }
@@ -260,28 +260,28 @@ Defending the rear triangle choke from the rear triangle position demands immedi
 - **When to use**: Early in the choke setup before the triangle is fully locked and the attacker has established full compression
 - **Targets**: [[Positions/Triangle Control/Rear Triangle]]
 - **If successful**: The triangle structure collapses, reducing the choke threat and creating space for arm extraction or positional escape back to standard back defense
-- **Risk**: If the attacker has already locked the triangle tightly, peeling the ankle requires significant grip strength and exposes your free hand to wrist control
+- **Risk**: If the attacker has already locked the triangle tightly, peeling the ankle requires significant grip strength and exposes your free hand to wrist control; if both sides of your neck are pressed, tap
 
 ### 2. Extract the trapped arm by pulling the elbow tight to your ribs and threading the forearm across your centerline and out of the triangle
 
 - **When to use**: When the triangle is locked but the attacker has not yet fully engaged the finishing squeeze—highest priority escape at any stage
 - **Targets**: [[Positions/Triangle Control/Rear Triangle]]
 - **If successful**: Removing the trapped arm eliminates the choking mechanism entirely, converting the position from submission danger to a back control escape scenario
-- **Risk**: If extraction is attempted without first creating space in the triangle, the movement can tighten the choke as the arm shifts against the carotid
+- **Risk**: If extraction is attempted without first creating space in the triangle, the movement can tighten the choke as the arm shifts against the carotid; if both sides of your neck are pressed, tap
 
 ### 3. Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble
 
-- **When to use**: When the attacker extends their hips for the finish and creates momentary space between their chest and your back
+- **When to use**: As the legs close, before the triangle is sealed and while there is space between their chest and your back: one try. Once it is sealed, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position
 - **Risk**: If the rotation is incomplete, it can expose the neck at a worse angle and accelerate the choke. Commit fully to the turn or do not attempt it
 
 ### 4. Insert free hand between attacker's knees to wedge open the compression and create space in the triangle structure
 
-- **When to use**: When knee compression is the primary source of choking pressure and you need to buy time for arm extraction
+- **When to use**: As the knees begin to close, before the choke is sealed. Once both sides of your neck are pressed, tap
 - **Targets**: [[Positions/Triangle Control/Rear Triangle]]
 - **If successful**: Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path
-- **Risk**: Committing the free hand between the knees sacrifices your ability to grip fight or control the attacker's legs simultaneously
+- **Risk**: Committing the free hand between the knees sacrifices your ability to grip fight or control the attacker's legs simultaneously; if both sides of your neck are pressed, tap
 
 
 
@@ -295,7 +295,7 @@ Defending the rear triangle choke from the rear triangle position demands immedi
 
 - Extract trapped arm from the triangle, then shrimp hips away and work to turtle position before recovering guard
 - Break the figure-four by peeling the locking ankle, then fight back to standard back defense positioning
-- Roll toward the non-choking leg side during the attacker's hip extension to collapse the triangle and scramble to guard
+- Roll toward the non-choking leg side before the attacker's hips extend, to collapse the triangle and scramble to guard
 
 
 </section>
@@ -312,7 +312,7 @@ Successfully extract the trapped arm or break the figure-four ankle lock, neutra
 
 ### → [[Positions/Closed Guard]]
 
-Execute a committed roll toward the non-choking leg side during the finishing attempt, collapsing the triangle structure and recovering to a guard position
+Execute a committed roll toward the non-choking leg side before the triangle is sealed, collapsing the triangle structure and recovering to a guard position
 
 
 
@@ -332,7 +332,7 @@ Execute a committed roll toward the non-choking leg side during the finishing at
 ### 2. Panicking and making explosive, undirected escape attempts that waste energy
 
 - **Consequence**: Rapid energy depletion, accelerated oxygen consumption, and erratic movement that the attacker capitalizes on to tighten the triangle further
-- **Correction**: Stay calm, breathe through the nose in controlled patterns, and execute deliberate sequential escape movements. Composure directly extends your survival window
+- **Correction**: Stay calm, breathe through the nose in controlled patterns, and execute deliberate sequential escape movements. Once both sides of your neck are pressed, tap
 
 ### 3. Reaching behind the head to fight the attacker's hands instead of addressing the leg structure
 
@@ -355,16 +355,16 @@ Execute a committed roll toward the non-choking leg side during the finishing at
 <p class="section-subtitle">How do you train defense against Rear Triangle Choke from Rear Triangle?</p>
 
 **Phase 1: Recognition and Survival** - Identifying the rear triangle setup and practicing chin protection under pressure
-Partner applies rear triangle at low intensity while defender practices recognizing the position, tucking the chin, and maintaining composure for 30-60 second intervals. Build comfort with the pressure sensation before adding escape techniques.
+Partner closes the legs without squeezing while defender practices recognizing the position, tucking the chin, and staying calm for 30-60 second intervals. Then partner closes slowly, and defender taps as soon as both sides of the neck are pressed.
 
 **Phase 2: Arm Extraction Mechanics** - Trapped arm extraction technique drilling with progressive resistance
-Start from locked rear triangle and drill the arm extraction pathway: elbow to ribs, forearm across centerline, thread out. Partner provides progressive resistance levels. Aim for 30 successful extractions per side before moving to live resistance.
+Start from locked rear triangle, legs closed but not squeezed, and drill the arm extraction pathway: elbow to ribs, forearm across centerline, thread out. Partner provides progressive resistance levels. Aim for 30 successful extractions per side before moving to live resistance.
 
 **Phase 3: Integrated Escape Sequences** - Combining arm extraction with positional escape to turtle or guard
-Chain arm extraction into full escape sequences. After extracting the arm, immediately shrimp and recover to turtle or roll to guard. Partner applies 60-70% resistance and transitions between choke and armbar threats to build the complete defensive chain.
+Chain arm extraction into full escape sequences. After extracting the arm, immediately shrimp and recover to turtle or roll to guard. Partner gives 60-70% resistance to the escape, without squeezing the neck, and transitions between choke and armbar threats to build the complete defensive chain.
 
 **Phase 4: Live Positional Sparring** - Full resistance escape attempts under competitive conditions
-Positional rounds starting from locked rear triangle with full resistance. Defender earns points for arm extraction and escape; attacker earns points for submission or maintained control. Builds the ability to execute escapes under fatigue and adrenaline.
+Positional rounds starting from locked rear triangle with full resistance, the choke itself always closed slowly. Defender earns points for arm extraction and escape; attacker earns points for submission or maintained control. Builds the ability to execute escapes under fatigue and adrenaline.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Deep Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive transition using momentum to enter Deep Half Guard with sweep opportunities and leg attacks."
+description: "Roll to Deep Half Guard escapes a buggy choke by rolling toward their near leg. Catch that leg with your far arm, then slide your hooks in underneath them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Deep Half Guard",
-  "description": "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive transition using momentum to enter Deep Half Guard with sweep opportunities and leg attacks.",
+  "description": "Roll to Deep Half Guard escapes a buggy choke by rolling toward their near leg. Catch that leg with your far arm, then slide your hooks in underneath them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Deep Half Guard", "item": "https://bjjgraph.org/Transitions/Roll-to-Deep-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive t
   "@type": "DefinedTerm",
   "name": "Roll to Deep Half Guard",
   "description": "Roll to Deep Half Guard is a counterattacking escape from the bottom of a buggy choke, using rotational momentum toward the attacker's near leg to burrow into deep half guard with immediate sweep and back-take options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

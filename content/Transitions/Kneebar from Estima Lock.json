@@ -1,7 +1,7 @@
 {
   "name": "Kneebar from Estima Lock",
   "summary": "Kneebar from Estima Lock is a leg-lock chain attack that converts a defended inverted footlock into a knee hyperextension by switching the hips from the ankle to across the opponent's knee while maintaining continuous leg isolation.",
-  "description": "Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts into devastating kneebar attacks through hip repositioning and chain attacks.",
+  "description": "Kneebar from Estima Lock starts when they defend the footlock. You let go of the foot, hold the thigh and swing your hips across their knee for the kneebar.",
   "tags": [
     "bjj",
     "transition",
@@ -54,7 +54,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Rolling Kneebar Entry",
-      "description": "When the opponent creates significant distance during their Estima Lock defense, the attacker rolls through while maintaining leg control, using momentum to clear the opponent's defensive frames and land in kneebar position on the far side. The roll maintains continuous leg contact and arrives at a belly-down kneebar finish position.",
+      "description": "When the opponent creates significant distance during their Estima Lock defense, the attacker rolls through while maintaining leg control, using momentum to clear the opponent's defensive frames and land in kneebar position on the far side. The roll maintains continuous leg contact and arrives at a belly-down kneebar position. Keep your hips off the knee during the roll; extend slowly only after you have arrived.",
       "when_to_use": "When the opponent pushes hard with their free leg creating space that makes a static hip switch difficult, or when the opponent begins sitting up aggressively and the attacker needs to use momentum to overcome their defensive frames."
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "variant_name": "Calf Slicer Combination",
-      "description": "During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression.",
+      "description": "During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression. Press slowly, only until the slack is gone, and hold there for the tap.",
       "when_to_use": "When the opponent successfully defends the kneebar by bending their knee deeply, creating a secondary submission threat that forces them back into kneebar vulnerability."
     }
   ],
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Kneebar from Estima Lock Attacker",
-    "description": "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-step guide to converting defended footlock attempts into kneebar control through hip repositioning, grip changes, and continuous leg isolation.",
+    "description": "The Kneebar from Estima Lock moves your attack from ankle to knee. Pin their free leg first, switch your hips, clamp your legs and squeeze your knees together.",
     "overview": "As the attacker executing the Kneebar from Estima Lock, your objective is to capitalize on the opponent's footlock defense by redirecting your attack from the ankle to the knee joint. The transition requires recognizing specific defensive patterns—counter-rotation of the foot, leg straightening for extraction, or frame creation with the free leg—and responding with a decisive hip switch that repositions your body perpendicular to the opponent's thigh. The key mechanical insight is that you never fully release leg control during the transition; instead, you slide your control point from the foot up to the knee while maintaining continuous pressure that prevents the opponent from recovering guard or creating distance. Success depends on timing the transition to coincide with the opponent's defensive commitment, precise hip placement across the front of the knee joint, and rapid consolidation of kneebar control before the opponent can adjust their defense to address the new threat vector.",
     "key_principles": [
       "Maintain continuous leg control throughout the entire transition—never create a gap where the opponent can extract their leg completely",
@@ -154,7 +154,7 @@
       {
         "step_number": 4,
         "action": "Execute the hip switch",
-        "description": "Swing your hips from their position against the opponent's calf to a perpendicular angle across the front of their knee joint. Your hip bone should land directly on the crease of their knee. Drive your hips forward into the knee while keeping the thigh hugged tightly to your chest. Your body should form a T-shape relative to the opponent's trapped leg."
+        "description": "Swing your hips from their position against the opponent's calf to a perpendicular angle across the front of their knee joint. Your hip bone should land just above their kneecap. Drive your hips forward into the knee while keeping the thigh hugged tightly to your chest. Your body should form a T-shape relative to the opponent's trapped leg."
       },
       {
         "step_number": 5,
@@ -164,12 +164,12 @@
       {
         "step_number": 6,
         "action": "Consolidate kneebar control position",
-        "description": "Squeeze your knees together tightly, pinching the opponent's leg between your thighs. Ensure the opponent's kneecap faces your hips and their foot points toward your head. Adjust your hip placement so maximum pressure falls directly across the knee joint rather than above or below it. Pull their foot toward your chest to verify the hyperextension angle is correct."
+        "description": "Squeeze your knees together tightly, pinching the opponent's leg between your thighs. Ensure the opponent's kneecap faces your hips and their foot points toward your head. Adjust your hip placement so it stays just above the kneecap, not up on the thigh or down on the shin. Pull their foot toward your chest to verify the hyperextension angle is correct."
       },
       {
         "step_number": 7,
         "action": "Apply controlled hyperextension pressure",
-        "description": "With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure."
+        "description": "With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Stop when the leg is straight or gives no more, hold there, wait for the tap and let go at once. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure."
       }
     ],
     "common_counters": [
@@ -194,7 +194,7 @@
       {
         "counter": "Opponent rolls toward you during the transition to alleviate kneebar angle",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll and maintain leg control throughout, using their rotational momentum to arrive in a belly-down kneebar position which is actually stronger than the standard position. Keep your grip locked on the thigh regardless of the rolling direction.",
+        "your_response": "Follow their roll with the thigh hugged and no pressure on the knee, and arrive in a belly-down kneebar position which is actually stronger than the standard position. Extend slowly only once both of you are still; if you cannot turn as fast as they do, let go.",
         "targets_outcome": "Kneebar Control/Top"
       }
     ],
@@ -205,9 +205,9 @@
         "correction": "Execute the grip change as one fluid motion—begin wrapping the thigh before fully releasing the foot, overlapping control points so there is never a moment without leg contact"
       },
       {
-        "error": "Placing hips too high on the thigh instead of directly across the knee joint",
+        "error": "Placing hips too high on the thigh instead of just above the kneecap",
         "consequence": "No hyperextension leverage on the knee because the fulcrum point is above the joint, allowing the opponent to bend their knee freely and escape or create defensive frames",
-        "correction": "Ensure your hip bone lands directly on the crease of the opponent's knee so that your bridge creates direct hyperextension pressure through the joint itself"
+        "correction": "Ensure your hip bone lands just above the opponent's kneecap so that your bridge creates direct hyperextension pressure through the joint itself"
       },
       {
         "error": "Failing to control the opponent's free leg before committing to the hip switch",
@@ -244,7 +244,7 @@
       {
         "phase": "Phase 2: Hip Switch Drilling",
         "focus": "Body repositioning from ankle-level to knee-level position",
-        "description": "Starting with thigh control already established, drill the hip switch motion repeatedly until the movement becomes automatic. Practice landing your hips precisely on the knee crease, clamping your legs, and arriving in proper kneebar alignment. Partner provides positional reference but no resistance."
+        "description": "Starting with thigh control already established, drill the hip switch motion repeatedly until the movement becomes automatic. Practice landing your hips just above the kneecap, clamping your legs, and arriving in proper kneebar alignment. Partner provides positional reference but no resistance."
       },
       {
         "phase": "Phase 3: Combined Flow with Light Defense",
@@ -279,8 +279,8 @@
       },
       {
         "question": "Where must your hip land for the kneebar, and why does a few inches too high kill it?",
-        "answer": "Your hip bone must land directly on the crease of the opponent's knee joint—the exact point where the femur meets the tibia. If you position even a few inches too high on the thigh, your hip acts as a fulcrum above the joint rather than across it, which means your bridging motion compresses the thigh muscle rather than hyperextending the knee. The opponent can freely bend their knee when the fulcrum is above the joint, completely eliminating any submission threat. Precise hip-to-knee alignment is non-negotiable for a functional kneebar.",
-        "answer_line": "Hip bone on the knee crease",
+        "answer": "Your hip bone must land just above the opponent's kneecap, on the front of the leg. If you position even a few inches too high on the thigh, your hip acts as a fulcrum too far from the joint, which means your bridging motion compresses the thigh muscle rather than hyperextending the knee. The opponent can freely bend their knee when the fulcrum sits up on the thigh, completely eliminating any submission threat. Precise hip-to-knee alignment is non-negotiable for a functional kneebar.",
+        "answer_line": "Hip bone just above the kneecap",
         "distractors": {
           "plausible": [
             "Sit on the mid-thigh muscle",
@@ -321,7 +321,7 @@
       },
       {
         "question": "They push your hips with their free leg during the hip switch; what adjustment saves it?",
-        "answer": "If the free leg push catches you mid-transition, you have two primary options depending on the push direction. If they push your hips directly away, switch to a rolling kneebar entry that uses the momentum of their push to roll through to the far side while maintaining thigh control—their push actually assists the roll. If they push laterally, underhook their free leg with your nearside arm to pin it before re-attempting the hip switch. The fundamental lesson is that the free leg must be addressed before committing to the transition; if you are already mid-switch when the push lands, convert to the rolling variant rather than fighting the push statically.",
+        "answer": "If the free leg push catches you mid-transition, you have two primary options depending on the push direction. If they push your hips directly away, switch to a rolling kneebar entry that uses the momentum of their push to roll through to the far side while maintaining thigh control and without pressure on the knee—their push actually assists the roll. If they push laterally, underhook their free leg with your nearside arm to pin it before re-attempting the hip switch. The fundamental lesson is that the free leg must be addressed before committing to the transition; if you are already mid-switch when the push lands, convert to the rolling variant rather than fighting the push statically.",
         "answer_line": "Roll with push or underhook leg",
         "distractors": {
           "plausible": [
@@ -363,7 +363,7 @@
       },
       {
         "question": "How does force direction differ between the Estima Lock finish and the kneebar?",
-        "answer": "The Estima Lock applies rotational force to the ankle joint—twisting the inverted foot toward the opponent's body while the forearm acts as a fulcrum across the top of the foot. The force vector is primarily rotational around the ankle's axis. The kneebar applies linear hyperextension force to the knee joint—bridging your hips forward into the knee crease while pulling the foot and ankle toward your chest. The force vector is perpendicular to the leg's natural bending direction. This fundamental difference in force direction is what makes the chain attack effective: defending the rotation exposes the leg to hyperextension, and defending the hyperextension may re-expose the ankle to rotation.",
+        "answer": "The Estima Lock applies rotational force to the ankle joint—twisting the inverted foot toward the opponent's body while the forearm acts as a fulcrum across the top of the foot. The force vector is primarily rotational around the ankle's axis. The kneebar applies linear hyperextension force to the knee joint—bridging your hips forward just above the kneecap while pulling the foot and ankle toward your chest. The force vector is perpendicular to the leg's natural bending direction. This fundamental difference in force direction is what makes the chain attack effective: defending the rotation exposes the leg to hyperextension, and defending the hyperextension may re-expose the ankle to rotation.",
         "answer_line": "Rotation on ankle, linear on knee",
         "distractors": {
           "plausible": [
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "Kneebar from Estima Lock Defender",
-    "description": "Defend the Kneebar from Estima Lock transition in BJJ. Recognition cues, escape sequences, and defensive strategies to prevent kneebar consolidation when your opponent redirects from footlock to knee attack.",
+    "description": "To stop the Kneebar from Estima Lock, act the moment they release your foot. Post your free leg on their hip, bend your knee and turn toward them.",
     "overview": "As the defender against the Kneebar from Estima Lock, you are already in a compromised leg entanglement position and must now address a threat vector change from your ankle to your knee. The critical defensive window occurs during the attacker's transition—the grip change and hip switch—when their control is momentarily less consolidated than in either the Estima Lock or the completed kneebar. Your primary objective is to prevent the attacker from establishing their hips across your knee joint by using your free leg, hip movement, and grip fighting to disrupt the transition before consolidation. If the attacker completes the kneebar entry, your defensive options narrow significantly and the focus shifts to preventing hyperextension through knee bending, rotation, and systematic escape. Understanding the transition mechanics from the attacker's perspective allows you to identify precise windows where defensive actions are most effective and where attempting to defend is futile—requiring immediate tap to preserve joint health.",
     "key_principles": [
       "Recognize the transition initiation immediately—the moment the attacker releases your foot, they are switching to kneebar and your defensive response must begin instantly",
@@ -419,7 +419,7 @@
         "when_to_use": "When the attacker has established kneebar position but their leg clamp is not yet fully consolidated",
         "targets_outcome": "Open Guard/Top",
         "if_successful": "Breaking the leg clamp removes the primary control mechanism and allows you to extract your leg from the kneebar position entirely",
-        "risk": "Focusing on the leg clamp while the attacker bridges may result in taking hyperextension pressure before completing the escape"
+        "risk": "Focusing on the leg clamp while the attacker bridges may let them pull your leg straight before you complete the escape; if it will not bend again at once, tap"
       },
       {
         "action": "Sit up and establish grips on the attacker's body during the transition window",
@@ -463,7 +463,7 @@
       {
         "error": "Failing to tap when the kneebar is fully locked with hips on knee and legs clamped",
         "consequence": "Catastrophic knee injury including ACL, PCL, or meniscus damage requiring months of recovery and potentially career-ending consequences",
-        "correction": "Recognize the point of no return—when the attacker has hips directly on your knee crease, legs clamped tight, and begins bridging. Tap immediately and decisively. Joint preservation is always the priority."
+        "correction": "Recognize the point of no return—when the attacker has hips just above your kneecap, legs clamped tight, and your knee will not bend again. Tap at once, before they begin bridging. Joint preservation is always the priority."
       }
     ],
     "flashcards": [
@@ -497,7 +497,7 @@
       },
       {
         "question": "They release your foot and wrap your thigh, your free leg is flat; what is the sequence?",
-        "answer": "First, bend the trapped knee immediately to prevent hyperextension. Second, activate your free leg by driving it up to post on the attacker's hip, shoulder, or face to create distance and disrupt their hip switch. Third, turn your body toward the attacker rather than away to reduce the hyperextension angle. Fourth, if they complete the position despite your defense, focus on breaking the leg clamp by prying their top leg over your hip while maintaining your knee bend. If you cannot break free and they begin bridging, tap immediately.",
+        "answer": "First, bend the trapped knee immediately to prevent hyperextension. Second, activate your free leg by driving it up to post on the attacker's hip, shoulder, or face to create distance and disrupt their hip switch. Third, turn your body toward the attacker rather than away to reduce the hyperextension angle. Fourth, if they complete the position despite your defense, focus on breaking the leg clamp by prying their top leg over your hip while maintaining your knee bend. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
         "answer_line": "Bend knee, post leg, rotate in",
         "distractors": {
           "plausible": [
@@ -525,12 +525,12 @@
       },
       {
         "question": "At what point should you abandon escape attempts and tap to the kneebar?",
-        "answer": "Tap when the attacker has their hips directly across your knee crease, their legs clamped tightly around your isolated leg preventing knee bending, and they begin bridging or extending their hips. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Additional signals include sharp pain in the knee, inability to bend your knee despite maximum effort, and the sensation of your knee being pushed past its natural extension range. Tap early and decisively—no match or training round is worth a knee reconstruction.",
-        "answer_line": "Hips on knee crease, then extending",
+        "answer": "Tap when the attacker has their hips set just above your kneecap, and their legs clamped tightly around your isolated leg, so that you cannot bend the knee. Do not wait for their hips to lift. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Do not wait for sharp pain either: the ligaments can tear before you feel it. Tap early and decisively—no match or training round is worth a knee reconstruction.",
+        "answer_line": "Hips on knee, it will not bend",
         "distractors": {
           "plausible": [
-            "As soon as they isolate the leg",
-            "When they twist your foot"
+            "When the knee starts to hurt",
+            "After one more pull on the leg"
           ],
           "trap": [
             "Hold out until the pain spikes"

@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Feet on Hips Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the transition to feet on hips guard in BJJ. Counter strategies, timing windows, and passing entries to prevent guard establishment."
+description: "As the top player against Open Guard to Feet on Hips Guard, grip their ankles or pants early. Circle so only one foot can land, or drive in before they frame."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Feet on Hips Guard Defender",
-  "description": "How to defend against the transition to feet on hips guard in BJJ. Counter strategies, timing windows, and passing entries to prevent guard establishment.",
+  "description": "As the top player against Open Guard to Feet on Hips Guard, grip their ankles or pants early. Circle so only one foot can land, or drive in before they frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

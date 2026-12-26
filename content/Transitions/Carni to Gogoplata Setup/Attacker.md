@@ -4,7 +4,7 @@
 
 ---
 title: "Carni to Gogoplata Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Carni to Gogoplata Setup (attacker): Remove wrist and triceps finishing pressure before changing the leg angle. Keep a comfortable knee hug and hip connection as the opponent's arm is released."
+description: "For Carni to Gogoplata Setup, ease pressure on wrist and triceps and hug your knee. Frame, turn your hip and bring the foot under the chin, or reset to guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Carni to Gogoplata Setup (attacker): Remove wrist and triceps fini
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni to Gogoplata Setup Attacker",
-  "description": "Carni to Gogoplata Setup (attacker): Remove wrist and triceps finishing pressure before changing the leg angle. Keep a comfortable knee hug and hip connection as the opponent's arm is released.",
+  "description": "For Carni to Gogoplata Setup, ease pressure on wrist and triceps and hug your knee. Frame, turn your hip and bring the foot under the chin, or reset to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Carni to Gogoplata Setup (attacker): Remove wrist and triceps fini
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master Leg Drag to Knee on Belly transition in BJJ. Execute from Leg Drag Control to dominant pressure. Success rates: Beginner 50%, Intermediate 70%, Advanced 85%."
+description: "From Leg Drag Control to Knee on Belly: hold the shoulder or the head so they cannot sit up, let go of the leg and drive your knee onto the belly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Drag to Knee on Belly transition in BJJ. Execute from L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Knee on Belly",
-  "description": "Master Leg Drag to Knee on Belly transition in BJJ. Execute from Leg Drag Control to dominant pressure. Success rates: Beginner 50%, Intermediate 70%, Advanced 85%.",
+  "description": "From Leg Drag Control to Knee on Belly: hold the shoulder or the head so they cannot sit up, let go of the leg and drive your knee onto the belly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Drag to Knee on Belly transition in BJJ. Execute from L
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Knee on Belly", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Knee-on-Belly" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Leg Drag to Knee on Belly transition in BJJ. Execute from L
   "@type": "DefinedTerm",
   "name": "Leg Drag to Knee on Belly",
   "description": "Leg Drag to Knee on Belly is a guard-passing transition where the top player abandons the dragged leg to drive a knee across the opponent's torso, converting hip control into immediate knee-on-belly pressure and scoring.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

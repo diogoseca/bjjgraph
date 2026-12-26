@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master the Estima Lock Bottom Position in BJJ. Defensive leg entanglement requiring counter-rotation, framing, and systematic escape sequences from this dangerous submission threat."
+description: "Estima Lock Control Bottom has your foot turned and caught. Rotate your ankle against the strain, frame on their hips or shoulders and free the leg calmly."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Master the Estima Lock Bottom Position in BJJ. Defensive leg entan
       "name": "What happens if you waiting too long to tap when lock is fully secured and deepening?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency The correct approach is: Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training"
+        "text": "Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency The correct approach is: Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training"
       }
     }
   ]
@@ -103,7 +103,7 @@ description: "Master the Estima Lock Bottom Position in BJJ. Defensive leg entan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Control Bottom",
-  "description": "Master the Estima Lock Bottom Position in BJJ. Defensive leg entanglement requiring counter-rotation, framing, and systematic escape sequences from this dangerous submission threat.",
+  "description": "Estima Lock Control Bottom has your foot turned and caught. Rotate your ankle against the strain, frame on their hips or shoulders and free the leg calmly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -128,13 +128,13 @@ description: "Master the Estima Lock Bottom Position in BJJ. Defensive leg entan
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Estima-Lock-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Estima-Lock-Control/Bottom"
     }
   ]
 }
@@ -265,7 +265,7 @@ From bottom, the primary concern is preventing the completion of the submission 
 ### 5. Waiting too long to tap when lock is fully secured and deepening
 
 - ❌ **Consequence**: Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency
-- ✅ **Correction**: Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training
+- ✅ **Correction**: Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training
 
 ### 6. Focusing only on the trapped leg while neglecting upper body positioning
 

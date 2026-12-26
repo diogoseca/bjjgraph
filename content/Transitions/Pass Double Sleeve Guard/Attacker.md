@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Double Sleeve Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for passing Double Sleeve Guard. Step-by-step grip breaking mechanics, angle creation, and pass completion techniques for the top player."
+description: "Pass Double Sleeve Guard stands on a wide base and turns a wrist free. Take a leg at once, step to that side, break the other grip and pass their legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for passing Double Sleeve Guard. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Double Sleeve Guard Attacker",
-  "description": "Complete attacking guide for passing Double Sleeve Guard. Step-by-step grip breaking mechanics, angle creation, and pass completion techniques for the top player.",
+  "description": "Pass Double Sleeve Guard stands on a wide base and turns a wrist free. Take a leg at once, step to that side, break the other grip and pass their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for passing Double Sleeve Guard. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

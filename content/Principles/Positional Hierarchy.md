@@ -79,7 +79,7 @@ description: "Compare control and available attacks when choosing whether to hol
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Positional Hierarchy", "item": "https://bjjgraph.org/Principles/Positional-Hierarchy"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Compare control and available attacks when choosing whether to hol
   "@type": "DefinedTerm",
   "name": "Positional Hierarchy",
   "description": "Positional hierarchy compares positions by the control, attack opportunities, and escape options they give each player, helping you choose where to move next.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

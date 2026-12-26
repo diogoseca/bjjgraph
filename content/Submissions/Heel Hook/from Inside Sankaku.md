@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols."
+description: "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku",
-  "description": "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols.",
+  "description": "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inside Sankaku",
   "description": "The heel hook from Inside Sankaku is a high-percentage rotational knee submission that traps the leg in a figure-four entanglement, clamps the exposed inside heel, and rotates the tibia to attack the ACL and collateral ligaments.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -210,7 +210,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 
 - **Clamp foot in armpit and begin rotation**: Tuck the opponent's foot deep into your armpit on the side of your blade hand, clamping it firmly be...
 
-- **Complete the finish with controlled pressure**: Continue steady rotational pressure through your torso while maintaining hip drive and entanglement ...
+- **Complete the finish with controlled pressure**: Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs...
 
 
 ### Common Mistakes
@@ -274,7 +274,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 
 - Hip escape backward to create distance then extract trapped leg to recover open guard or half guard
 
-- Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
+- Before the heel is held, Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
 
 - Counter leg entanglement transitioning to 50-50 Guard where positional advantage is neutralized
 
@@ -290,7 +290,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 **Standard Blade Grip Heel Hook**: The primary finishing method using the wrist blade positioned against the Achilles tendon with a two-on-one reinforced grip. The foot is clamped in the armpit with elbows tight to the body, and slow rotational pressure is applied by turning the entire torso. (When to use: When heel is fully exposed and you have established all four control layers with unobstructed access to the Achilles tendon.)
 
 
-**Twisting Body Heel Hook**: A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. Particularly effective against flexible opponents who can absorb standard pressure. (When to use: When the standard grip pressure is insufficient due to opponent's flexibility or when you need additional leverage against a strong defensive boot.)
+**Twisting Body Heel Hook**: A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. The whole body is behind the turn, so turn even more slowly, stop as soon as the slack is gone, and hold there. (When to use: When your arms alone cannot take up the slack. If the heel already resists, turn no further: hold and wait for the tap.)
 
 
 **Heel Hook to Toe Hold Chain**: A transitional setup where the initial heel hook threat forces the opponent to hide their heel, exposing the foot for a toe hold attack. The attacker switches grip from heel to forefoot and applies the toe hold as the opponent defends the primary threat. (When to use: When the opponent successfully hides their heel against their hip and you cannot expose it through positional pressure alone.)

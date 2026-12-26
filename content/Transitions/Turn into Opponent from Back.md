@@ -4,7 +4,7 @@
 
 ---
 title: "Turn into Opponent from Back | BJJ Technique | BJJ Graph"
-description: "Master turning into your opponent from back control in BJJ. Complete guide to rotation mechanics, hand fighting, and closed guard recovery techniques."
+description: "Turn into Opponent from Back protects your neck, holds their choking arm with both hands and clears the bottom hook before you rotate to face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master turning into your opponent from back control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn into Opponent from Back",
-  "description": "Master turning into your opponent from back control in BJJ. Complete guide to rotation mechanics, hand fighting, and closed guard recovery techniques.",
+  "description": "Turn into Opponent from Back protects your neck, holds their choking arm with both hands and clears the bottom hook before you rotate to face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master turning into your opponent from back control in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn into Opponent from Back", "item": "https://bjjgraph.org/Transitions/Turn-into-Opponent-from-Back" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master turning into your opponent from back control in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Turn into Opponent from Back",
   "description": "Turn into Opponent from Back is a back-control escape where the bottom player strips the seatbelt, clears the bottom hook, and rotates toward the underhook side to face the opponent and recover closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

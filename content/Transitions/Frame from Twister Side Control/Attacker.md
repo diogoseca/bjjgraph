@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Twister Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to escape twister side control using systematic framing techniques. Step-by-step guide covering frame creation, leg extraction, and half guard recovery from bottom."
+description: "Frame from Twister Side Control works in layers: guard your spine, frame their shoulder and hip, shrimp, free the trapped leg and lock up Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to escape twister side control using systematic framing tech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Twister Side Control Attacker",
-  "description": "Learn to escape twister side control using systematic framing techniques. Step-by-step guide covering frame creation, leg extraction, and half guard recovery from bottom.",
+  "description": "Frame from Twister Side Control works in layers: guard your spine, frame their shoulder and hip, shrimp, free the trapped leg and lock up Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to escape twister side control using systematic framing tech
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

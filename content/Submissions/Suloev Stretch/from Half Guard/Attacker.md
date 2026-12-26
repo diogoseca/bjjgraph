@@ -4,7 +4,7 @@
 
 ---
 title: "Suloev Stretch from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Suloev Stretch from Rear Tripod (attacker): Control the torso from behind before reaching below the hips. Work only when the opponent's raised hips expose an ankle without sacrificing your balance."
+description: "Hold the torso from behind before you try the Suloev Stretch. When their hips rise, take the ankle with the opposite hand and extend the leg without a twist."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Suloev Stretch from Rear Tripod (attacker): Control the torso from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Suloev Stretch from Half Guard Attacker",
-  "description": "Suloev Stretch from Rear Tripod (attacker): Control the torso from behind before reaching below the hips. Work only when the opponent's raised hips expose an ankle without sacrificing your balance.",
+  "description": "Hold the torso from behind before you try the Suloev Stretch. When their hips rise, take the ankle with the opposite hand and extend the leg without a twist.",
   "alternateName": ["Suloev Stretch from Rear Tripod"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,19 +150,19 @@ description: "Suloev Stretch from Rear Tripod (attacker): Control the torso from
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Suloev Stretch from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Kimura from Standing Position Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Reverse Kimura in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Reverse Kimura from Standing Position grips your wrist in front of their arm, not behind. Take wrist control first, then rotate the shoulder inward, slowly."
 ---
 
 
@@ -45,7 +45,7 @@ description: "How to execute Reverse Kimura in BJJ. Attacking perspective with s
     {
       "@type": "HowToStep",
       "name": "Increase rotational pressure progressively",
-      "text": "As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. In training, stop well before the finish point. In competition, you may continue to completion but always respect the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively.",
+      "text": "As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. At firm resistance stop, in training and in competition, and hold there for the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively.",
       "position": 5
     },
     {
@@ -71,7 +71,7 @@ description: "How to execute Reverse Kimura in BJJ. Attacking perspective with s
       "name": "What is the minimum application time for the Reverse Kimura in training, and why is it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Minimum 4-6 seconds with progressive pressure and constant communication. The Reverse Kimura is particularly dangerous because the reversed grip angle can cause the submission to complete more suddenly than standard Kimura, potentially injuring the opponent before they can tap. The internal rotation of the shoulder happens rapidly once the joint reaches its limit, creating high injury risk if applied too quickly. Always stop well before the finish point in training."
+        "text": "Minimum 4-6 seconds with progressive pressure and constant communication. The Reverse Kimura is particularly dangerous because the reversed grip angle can cause the submission to complete more suddenly than standard Kimura, potentially injuring the opponent before they can tap. The internal rotation of the shoulder happens rapidly once the joint reaches its limit, creating high injury risk if applied too quickly. Always stop at the first firm resistance, well before the joint's limit."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "How to execute Reverse Kimura in BJJ. Attacking perspective with s
       "name": "Your opponent turns into your Reverse Kimura from front headlock: what adjustment do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent turns into the lock, this is your best opportunity for a back take rather than forcing the finish. Maintain your reverse Kimura grip and follow their rotation, using the grip as a steering mechanism. As they turn, their back becomes exposed - step over with your near leg and begin inserting hooks while keeping the grip. If they stop turning mid-rotation, they are now in an even worse position with their shoulder compromised and their back partially exposed. The critical error would be trying to resist their turn and force the finish from the original angle, which often results in losing the grip entirely. Flow with their movement and convert their defensive rotation into positional advancement to back control."
+        "text": "When the opponent turns into the lock, this is your best opportunity for a back take rather than forcing the finish. Keep your reverse Kimura grip closed but do not turn the arm, and follow their rotation with your feet. As they turn, their back becomes exposed - step over with your near leg and begin inserting hooks while keeping the grip. If they stop turning mid-rotation, they are now in an even worse position with their shoulder compromised and their back partially exposed. The critical error would be trying to resist their turn and force the finish from the original angle, which often results in losing the grip entirely. Flow with their movement and convert their defensive rotation into positional advancement to back control."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "How to execute Reverse Kimura in BJJ. Attacking perspective with s
       "name": "What determines that a standing Reverse Kimura has passed the defender's point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape for the Reverse Kimura occurs when three conditions converge: the reverse figure-four grip is fully locked with deep wrist-on-wrist connection, the shoulder has been rotated past approximately 70-80 degrees of internal rotation where muscular resistance alone cannot overcome the mechanical advantage, and your body position prevents the defender from turning into or away from the lock. At this point, the only options for the defender are to tap or sustain injury. In training, you should never reach this point - stop at 45-60 degrees and wait for the tap. The defender's flexibility and grip strength may extend this window slightly in competition, but once all three conditions are met, the submission is mechanically inevitable."
+        "text": "The point of no escape for the Reverse Kimura occurs when three conditions converge: the reverse figure-four grip is fully locked with deep wrist-on-wrist connection, the shoulder has been rotated past approximately 70-80 degrees of internal rotation where muscular resistance alone cannot overcome the mechanical advantage, and your body position prevents the defender from turning into or away from the lock. At this point, the only options for the defender are to tap or sustain injury. You should never reach this point - stop at the first firm resistance, often at 45-60 degrees, and wait for the tap. The defender's flexibility and grip strength may move this window slightly, but once all three conditions are met, the submission is mechanically inevitable."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Reverse Kimura in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Kimura from Standing Position Attacker",
-  "description": "How to execute Reverse Kimura in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Reverse Kimura from Standing Position grips your wrist in front of their arm, not behind. Take wrist control first, then rotate the shoulder inward, slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Reverse Kimura in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Kimura from Standing Position",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position"
+      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position/Attacker"
     }
   ]
 }
@@ -258,7 +258,7 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 - Hip positioning and body angle are critical for generating safe, progressive rotational force
 - The free hand controls the opponent's body or head preventing escape and maintaining position
 - Standing applications require exceptional balance and base to safely control descent
-- The submission can be applied progressively from control position or explosively in scrambles (training vs competition distinction)
+- Apply the submission progressively from a controlled position; in a scramble keep the grip and settle first, in competition too
 
 
 </section>
@@ -292,7 +292,7 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 2. **Thread arm through for reverse grip**: Thread your controlling arm through the space between your opponent's arm and their body, positioning your hand to grab your own wrist on the opposite side of their arm. This creates the reverse figure-four configuration. The key difference from standard Kimura is that your grabbing hand reaches in front of their arm rather than behind it. This grip reversal changes the leverage angle and often provides tighter control. Ensure the grip is deep and secure before proceeding—a shallow grip will slip under pressure. (Timing: Grip transition, 1-2 seconds)
 3. **Establish body position and angle**: With the reverse Kimura grip secured, adjust your body position to create the optimal angle for shoulder rotation. If standing, maintain a strong base with your weight distributed properly. If from front headlock, ensure your chest pressure controls their head and prevents forward movement. Your hips should be positioned to allow you to rotate their shoulder without forcing your own body into awkward positions. The angle should feel natural—if you have to contort yourself, adjust your position before applying pressure. (Timing: Position optimization, 1-2 seconds)
 4. **Begin controlled shoulder rotation**: Initiate the submission by slowly rotating the opponent's shoulder toward their back. The reverse grip naturally drives internal rotation when you pull your grips toward your own body. Move progressively—you should feel increasing resistance as the shoulder reaches its limit. Use your body weight and positioning rather than pure arm strength. Your free hand should maintain control of their head or body preventing them from turning into the submission to relieve pressure. Maintain constant awareness of their tap signals. (Timing: Initial rotation phase, 2-3 seconds minimum)
-5. **Increase rotational pressure progressively**: As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. In training, stop well before the finish point. In competition, you may continue to completion but always respect the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively. (Timing: Finishing phase, 2-3 seconds with progressive increase)
+5. **Increase rotational pressure progressively**: As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. At firm resistance stop, in training and in competition, and hold there for the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively. (Timing: Finishing phase, 2-3 seconds with progressive increase)
 6. **Transition or release based on situation**: If the opponent taps, release immediately following safety protocols. If they defend successfully by turning into the lock or gripping their own gi/body, you have several options: transition to back take by following their rotation, switch to standard Kimura if the angle changes, or release and reset to maintain control without injury risk. The reverse Kimura often opens up back exposure as opponents try to relieve shoulder pressure by turning, making it an excellent setup position even if the submission itself doesn't finish. (Timing: Completion or transition, 1-2 seconds)
 
 
@@ -318,10 +318,10 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 <p class="section-subtitle">How might your opponent defend against Reverse Kimura from Standing Position?</p>
 
 - **Straightening the trapped arm aggressively** (Effectiveness: Medium) - Your Response: Maintain elbow control and use your body weight to prevent full extension. If they succeed in straightening, transition to other attacks like front headlock chokes or re-establish the grip from a different angle. → Leads to [[Positions/Standing Position]]
-- **Turning into the lock to relieve shoulder pressure** (Effectiveness: High) - Your Response: Follow their rotation and transition to back take. The reverse Kimura naturally leads to back exposure when opponents rotate to defend. Maintain your grip and use it to control their movement as you establish hooks or body lock. → Leads to [[Positions/Front Headlock]]
-- **Grabbing their own gi, belt, or body to create a defensive frame** (Effectiveness: Medium) - Your Response: In no-gi this defense is less effective. In gi, you may need to break the grip by increasing rotational pressure or by using your free hand to strip their defensive grip. Alternatively, use the control to transition to other positions. → Leads to [[Positions/Standing Position]]
+- **Turning into the lock to relieve shoulder pressure** (Effectiveness: High) - Your Response: Follow their rotation and transition to back take. The reverse Kimura naturally leads to back exposure when opponents rotate to defend. Keep your grip closed without turning the arm while you establish hooks or body lock. → Leads to [[Positions/Front Headlock]]
+- **Grabbing their own gi, belt, or body to create a defensive frame** (Effectiveness: Medium) - Your Response: In no-gi this defense is less effective. In gi, hold the lock still and strip their defensive grip with your free hand; do not turn the arm harder against it, because the arm shoots into the lock when the grip opens. Alternatively, use the control to transition to other positions. → Leads to [[Positions/Standing Position]]
 - **Dropping weight or sitting to remove your standing leverage** (Effectiveness: Low) - Your Response: Follow them to the ground maintaining your grip and superior position. The reverse Kimura transitions well from standing to ground positions. Establish side control or north-south as you bring them down, keeping the submission threat active. → Leads to [[Positions/Standing Position]]
-- **Rolling forward or granby rolling to escape** (Effectiveness: Low) - Your Response: The reverse Kimura grip prevents most rolling escapes if maintained properly. Stay heavy on their upper body and use the grip to control their movement. If they do manage to roll, you often end up in superior position with back access or mounted position. → Leads to [[Positions/Front Headlock]]
+- **Rolling forward or granby rolling to escape** (Effectiveness: Low) - Your Response: The reverse Kimura grip prevents most rolling escapes if maintained properly. Stay heavy on their upper body and hold the grip without turning the arm: a roll turns the shoulder by itself. If they do manage to roll, you often end up in superior position with back access or mounted position. → Leads to [[Positions/Front Headlock]]
 
 
 </section>
@@ -335,7 +335,7 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 ### 1. Applying rotational pressure too quickly or explosively
 
 - **Consequence**: Immediate shoulder injury, torn rotator cuff, or dislocation
-- **Correction**: Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. Save explosive applications only for competition if necessary.
+- **Correction**: Always apply pressure slowly and progressively over 4-6 seconds minimum. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk.
 
 ### 2. Shallow or incomplete reverse grip allowing slippage
 
@@ -352,10 +352,10 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 - **Consequence**: Opponent escapes by turning into lock, scrambling away, or countering position
 - **Correction**: Your free hand must always maintain control. From standing, control the head with your free arm. From ground positions, use body weight and positioning to prevent movement. Never focus solely on the arm lock.
 
-### 5. Continuing rotation past 90 degrees in training
+### 5. Continuing the rotation after the first firm resistance
 
 - **Consequence**: Serious injury even if partner cannot tap in time due to rapid progression
-- **Correction**: In training, stop rotation at approximately 45-60 degrees and wait for tap. The submission can complete very suddenly with the reverse grip angle, so conservative stopping points are essential for safety.
+- **Correction**: Stop the rotation at the first firm resistance, often at 45-60 degrees, and wait for the tap. The submission can complete very suddenly with the reverse grip angle, so conservative stopping points are essential for safety.
 
 ### 6. Failing to maintain base when applying from standing
 

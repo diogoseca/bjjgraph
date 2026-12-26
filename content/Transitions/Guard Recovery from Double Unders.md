@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from double unders in BJJ. Learn frame creation, hip escape mechanics, and guard retention techniques to escape crushing pressure passes."
+description: "Guard Recovery from Double Unders answers a stack with both legs trapped. Frame, shrimp to one side, push their arm off one leg, then pull the other out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from double unders in BJJ. Learn frame creat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Unders",
-  "description": "Master guard recovery from double unders in BJJ. Learn frame creation, hip escape mechanics, and guard retention techniques to escape crushing pressure passes.",
+  "description": "Guard Recovery from Double Unders answers a stack with both legs trapped. Frame, shrimp to one side, push their arm off one leg, then pull the other out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from double unders in BJJ. Learn frame creat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Double Unders", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Double-Unders" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master guard recovery from double unders in BJJ. Learn frame creat
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Double Unders",
   "description": "Guard Recovery from Double Unders is the bottom player's defensive sequence of framing, hip-escaping, and sequentially extracting both trapped legs to break the bilateral-underhook stack and reclaim closed or open guard before the pass completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

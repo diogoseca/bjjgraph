@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock from Aoki Lock Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock. Hand fight and recover foot position before the attacker connects around the foot."
+description: "The Aoki Lock from Aoki Lock Control is no ordinary ankle lock: your caught foot is turned outward. Fight the hands and do not spin your body against it."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock from Aoki Lock Control Defender",
-  "description": "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock. Hand fight and recover foot position before the attacker connects around the foot.",
+  "description": "The Aoki Lock from Aoki Lock Control is no ordinary ankle lock: your caught foot is turned outward. Fight the hands and do not spin your body against it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aoki Lock from Aoki Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Aoki-Lock-from-Aoki-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Aoki-Lock/from-Aoki-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Aoki-Lock-from-Aoki-Lock-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Aoki-Lock/from-Aoki-Lock-Control/Defender"
     }
   ]
 }

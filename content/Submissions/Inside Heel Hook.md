@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook | BJJ Submission Family | BJJ Graph"
-description: "Master Inside Heel Hook in BJJ. Complete guide with safety protocols, entry mechanics, and leg entanglement control. Success rates: Beginner 20%, Intermediate 40%, Advanced 65%."
+description: "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami or the Saddle. The knee ligaments take the load with little warning: go slow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Inside Heel Hook",
-  "description": "Master Inside Heel Hook in BJJ. Complete guide with safety protocols, entry mechanics, and leg entanglement control. Success rates: Beginner 20%, Intermediate 40%, Advanced 65%.",
+  "description": "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami or the Saddle. The knee ligaments take the load with little warning: go slow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook",
   "description": "The Inside Heel Hook is a rotational leg lock applied from inside leg entanglements like Inside Ashi-Garami and the Saddle, twisting the heel inward to torque the knee's ligaments (ACL, MCL, LCL) for a fast, low-warning finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

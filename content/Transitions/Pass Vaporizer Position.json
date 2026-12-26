@@ -1,6 +1,6 @@
 {
   "name": "Pass Vaporizer Position",
-  "description": "Master passing the Vaporizer position in BJJ. Step-by-step guide to clearing the lockdown, countering whip-up pressure, and establishing side control top.",
+  "description": "Pass Vaporizer Position fights the underhook and the lockdown together. Set a deep whizzer, point your trapped knee to the mat and work your heel free to pass.",
   "tags": [
     "guard-pass",
     "vaporizer-escape",
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Pass Vaporizer Position Attacker",
-    "description": "Complete guide to passing the Vaporizer position from top. Learn lockdown clearing mechanics, whip-up neutralization, and systematic extraction to establish side control.",
+    "description": "Pass Vaporizer Position takes you out of the Vaporizer from on top. Widen your free leg for base, loosen the lockdown and drive your knee across them.",
     "overview": "Passing the Vaporizer from top requires a methodical approach that prioritizes base stability and systematic lockdown clearance over speed. The attacker must first neutralize the whip-up pressure through base widening and shoulder pressure, then address the lockdown through controlled leg circulation movements that gradually degrade the figure-four configuration. Rushing the pass creates opportunities for the bottom player to sweep or advance to more dangerous positions like the Electric Chair or Truck. The successful passer treats this as a multi-phase operation: stabilize, neutralize upper body control, clear the lockdown, then advance to side control.",
     "key_principles": [
       "Address lockdown and upper body control simultaneously rather than isolating one control point at a time",
@@ -181,7 +181,7 @@
       {
         "counter": "Bottom player executes Old School sweep during weight shift, using posted hand as fulcrum",
         "effectiveness": "Medium",
-        "your_response": "Widen base in the opposite direction of their sweep and drive crossface pressure harder. If sweep begins completing, post your free hand wide and work to re-establish top position in half guard rather than fighting the full sweep.",
+        "your_response": "Widen base on the side they sweep you toward and drive crossface pressure harder. If sweep begins completing, post your free hand wide and work to re-establish top position in half guard rather than fighting the full sweep.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -352,7 +352,7 @@
       },
       {
         "question": "Vaporizer top: they post the outside hand as you shift weight. What does it signal and how react?",
-        "answer": "The outside hand post signals an Old School sweep setup. They need this post as a fulcrum to drive the rolling sweep. Immediately widen your base in the direction opposite to their intended roll and increase crossface pressure to limit their bridging power. Do not post your own hand near their hip as this gives them an additional leverage point. If you sense the sweep momentum beginning, reset your base completely rather than fighting through it.",
+        "answer": "The outside hand post signals an Old School sweep setup. They need this post as a fulcrum to drive the rolling sweep. Immediately widen your base on the side they want to roll you toward and increase crossface pressure to limit their bridging power. Do not post your own hand near their hip as this gives them an additional leverage point. If you sense the sweep momentum beginning, reset your base completely rather than fighting through it.",
         "answer_line": "Old School sweep setup - widen base",
         "distractors": {
           "plausible": [
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Pass Vaporizer Position Defender",
-    "description": "Complete guide to defending the Vaporizer pass in BJJ. Learn to maintain lockdown control, counter extraction attempts, and capitalize on pass failures with sweeps and transitions.",
+    "description": "Defending Pass Vaporizer Position means keeping the lockdown and underhook. Stretch the trapped leg, win the underhook back and sweep as their weight shifts.",
     "overview": "Defending against the Vaporizer pass means maintaining the integrity of both control mechanisms—the lockdown and the underhook—while actively threatening sweeps and transitions that punish pass attempts. The defender's goal is to make every extraction attempt costly by increasing lockdown pressure, re-establishing controls when loosened, and capitalizing on the weight shifts inherent in passing mechanics to execute sweeps or advance to dominant attacking positions like the Electric Chair or Truck. The best defense is an aggressive offense that forces the top player to abandon their pass and focus on surviving your attacks instead.",
     "key_principles": [
       "Maintain constant lockdown pressure by extending the trapped leg away from your body whenever you feel extraction attempts beginning",

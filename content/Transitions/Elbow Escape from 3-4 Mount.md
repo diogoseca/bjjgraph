@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from 3-4 Mount | BJJ Technique | BJJ Graph"
-description: "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to hip escape mechanics, frame creation, and half guard recovery from asymmetric mount."
+description: "The Elbow Escape from 3-4 Mount bridges toward the mounted knee, then shrimps to the lighter posted leg side so your knee slips in for Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from 3-4 Mount",
-  "description": "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to hip escape mechanics, frame creation, and half guard recovery from asymmetric mount.",
+  "description": "The Elbow Escape from 3-4 Mount bridges toward the mounted knee, then shrimps to the lighter posted leg side so your knee slips in for Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elbow Escape from 3-4 Mount", "item": "https://bjjgraph.org/Transitions/Elbow-Escape-from-3-4-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to h
   "@type": "DefinedTerm",
   "name": "Elbow Escape from 3-4 Mount",
   "description": "The Elbow Escape from 3-4 Mount is a bottom-player hip escape that frames against the mounted knee, bridges to disrupt base, then shrimps toward the lighter posted-leg side to insert a knee and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

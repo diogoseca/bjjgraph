@@ -155,7 +155,7 @@ description: "Execute the Shoulder of Justice to Mount transition with precision
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

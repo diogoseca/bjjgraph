@@ -4,7 +4,7 @@
 
 ---
 title: "New York to Invisible Collar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "New York to Invisible Collar (attacker): Keep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher."
+description: "In New York to Invisible Collar your second leg joins the high clinch. Watch their free arm for frames, and open up to rebuild your guard if the hold slips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "New York to Invisible Collar (attacker): Keep the elbow separated 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York to Invisible Collar Attacker",
-  "description": "New York to Invisible Collar (attacker): Keep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher.",
+  "description": "In New York to Invisible Collar your second leg joins the high clinch. Watch their free arm for frames, and open up to rebuild your guard if the hold slips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "New York to Invisible Collar (attacker): Keep the elbow separated 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

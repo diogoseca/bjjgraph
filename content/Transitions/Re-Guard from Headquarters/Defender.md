@@ -4,7 +4,7 @@
 
 ---
 title: "Re-Guard from Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent guard recovery from Headquarters in BJJ. Consolidation techniques, pressure maintenance, and pass completion from the top passer's perspective."
+description: "From Headquarters, you block Re-Guard from Headquarters by crossfacing early, pinning their near knee to the mat and following each shrimp with your hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent guard recovery from Headquarters in BJJ. Consolidat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-Guard from Headquarters Defender",
-  "description": "How to prevent guard recovery from Headquarters in BJJ. Consolidation techniques, pressure maintenance, and pass completion from the top passer's perspective.",
+  "description": "From Headquarters, you block Re-Guard from Headquarters by crossfacing early, pinning their near knee to the mat and following each shrimp with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to prevent guard recovery from Headquarters in BJJ. Consolidat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

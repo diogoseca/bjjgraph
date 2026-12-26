@@ -1,6 +1,6 @@
 {
   "name": "Knee Slide from Jailbreak",
-  "description": "Master the Knee Slide from Jailbreak in BJJ. Complete passing guide with execution steps, defensive counters, and training drills for this advanced technique.",
+  "description": "The Knee Slide from Jailbreak passes by driving your angled knee across the thigh line of their extended leg, pinning with your hips and ending in Side Control.",
   "tags": [
     "guard-pass",
     "knee-slide",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Knee Slide from Jailbreak Attacker",
-    "description": "Execute the Knee Slide from Jailbreak pass in BJJ. Step-by-step guide covering crossface control, knee positioning, hip pressure mechanics, and passing completion to side control.",
+    "description": "The Knee Slide from Jailbreak needs a heavy crossface from start to end. Once your knee is past the thigh, push their far leg away and swing your own leg free.",
     "overview": "From the attacker's perspective, the Knee Slide from Jailbreak capitalizes on the momentary vulnerability created when the bottom player's legs are extended away from their torso in the Jailbreak configuration. The passer must read the leg extension, maintain heavy upper body control through crossface or collar tie, and drive the knee diagonally across the thigh line before the bottom player can retract and re-establish defensive frames. Success requires combining precise timing with committed forward pressure, as the passing window is brief and half-measures result in the bottom player recovering half guard or worse.",
     "key_principles": [
       "Maintain heavy crossface throughout the entire slide to turn opponent's head away and prevent them from facing into the pass",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Knee Slide from Jailbreak Defender",
-    "description": "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, defensive options, and counter-strategies for preventing this advanced half guard pass from completing.",
+    "description": "Facing the Knee Slide from Jailbreak, pull your extended legs back before the knee crosses your thigh. Rebuild the knee shield or fight for the underhook.",
     "overview": "Defending the Knee Slide from Jailbreak requires the bottom player to recognize the pass attempt early and act decisively before the passer's knee clears the thigh line. The extended leg configuration of the Jailbreak position creates vulnerability to the knee slide, so the defender must either retract legs quickly to re-establish frames, secure an underhook to prevent the crossface from controlling their head, or redirect into deep half guard before the passing lane opens completely. Once the knee has crossed the thigh line with hip pressure applied, defensive options diminish rapidly, making early recognition the most critical defensive skill.",
     "key_principles": [
       "Recognize the knee slide initiation before the knee crosses your thigh line, as defensive success drops dramatically once the slide is in motion",

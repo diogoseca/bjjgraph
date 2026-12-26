@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps, entries, and guard retention from both perspectives. Advanced position for all levels."
+description: "X-Guard places both of your legs in an X around one leg of a standing opponent. Without that post their balance goes, opening sweeps and leg locks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard",
-  "description": "Master X-Guard in BJJ with comprehensive analysis covering sweeps, entries, and guard retention from both perspectives. Advanced position for all levels.",
+  "description": "X-Guard places both of your legs in an X around one leg of a standing opponent. Without that post their balance goes, opening sweeps and leg locks.",
   "alternateName": ["X Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard", "item": "https://bjjgraph.org/Positions/X-Guard" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps,
   "@type": "DefinedTerm",
   "name": "X-Guard",
   "description": "X-Guard is a bottom open-guard position where you trap one of a standing opponent's legs between both of your own in an X-shaped configuration, removing a posting base to power high-percentage elevation sweeps and leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

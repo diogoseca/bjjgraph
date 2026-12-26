@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Seated | BJJ Technique | BJJ Graph"
-description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure-based passing technique for driving through opponent's legs to achieve side control."
+description: "A Bull Pass from Seated grips both of their legs at the knees or shins and pushes them to one side while your hips and chest drive past into control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Seated",
-  "description": "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure-based passing technique for driving through opponent\u0027s legs to achieve side control.",
+  "description": "A Bull Pass from Seated grips both of their legs at the knees or shins and pushes them to one side while your hips and chest drive past into control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bull Pass from Seated", "item": "https://bjjgraph.org/Transitions/Bull-Pass-from-Seated" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure
   "@type": "DefinedTerm",
   "name": "Bull Pass from Seated",
   "description": "The Bull Pass from Seated is a pressure-based guard pass where the top player grips both of a seated opponent's legs and drives them forcefully to one side while advancing the hips and chest past the leg line into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

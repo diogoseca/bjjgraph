@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, back takes, and defensive counters with complete bottom and top perspective analysis."
+description: "Deep Half Guard puts the bottom player's head and shoulder under the hips with an underhook on the far leg, so the top player's own weight feeds the sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, ba
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Guard",
-  "description": "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, back takes, and defensive counters with complete bottom and top perspective analysis.",
+  "description": "Deep Half Guard puts the bottom player\u0027s head and shoulder under the hips with an underhook on the far leg, so the top player\u0027s own weight feeds the sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, ba
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Deep Half Guard", "item": "https://bjjgraph.org/Positions/Deep-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Deep Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, ba
   "@type": "DefinedTerm",
   "name": "Deep Half Guard",
   "description": "Deep Half Guard is a bottom half-guard position where the player burrows their shoulder and head beneath the opponent's hips with a deep underhook on the far leg, turning the top player's own weight into leverage for sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

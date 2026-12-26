@@ -1,6 +1,6 @@
 {
   "name": "Arm in Guillotine Variation",
-  "description": "Master the arm-in guillotine variation from top control in BJJ. Detailed guide to grip mechanics, trapped-arm finishing details, and escape strategies.",
+  "description": "The Arm in Guillotine Variation keeps the choke when their near arm ends up inside. Their own shoulder presses one side of the neck and your forearm the other.",
   "tags": [
     "bjj",
     "transition",
@@ -47,23 +47,23 @@
   "conditions": [
     "Opponent's near-side arm trapped inside the guillotine choking loop between attacker's forearm and opponent's own neck",
     "Guillotine control established from top position with opponent's posture broken forward",
-    "Attacker's choking arm achieves sufficient depth around opponent's neck to threaten trachea and carotid arteries",
+    "Attacker's choking arm achieves sufficient depth around opponent's neck for the wrist to pass the windpipe",
     "Hands securable in gable grip or palm-to-palm configuration around both neck and trapped arm"
   ],
   "variants_and_adaptations": [
     {
       "variant_name": "High Elbow Arm-In Finish",
-      "description": "Modified finishing mechanic where the choking elbow is driven aggressively toward the ceiling while curling the wrist inward. This creates a scissoring action that emphasizes carotid artery compression over trachea pressure, producing a cleaner blood choke. The trapped arm's shoulder acts as a fulcrum point, amplifying the bilateral pressure on both sides of the neck simultaneously.",
-      "when_to_use": "When the opponent has a strong chin tuck defense or thick neck muscles that resist standard forearm-across-throat pressure. Also preferred in training for safety since blood chokes produce cleaner submissions without the pain compliance of trachea compression."
+      "description": "Modified finishing mechanic where the choking elbow is brought slowly toward the ceiling while curling the wrist inward. This creates a scissoring action that emphasizes carotid artery compression over trachea pressure, producing a cleaner blood choke. The trapped arm's shoulder acts as a fulcrum point, amplifying the bilateral pressure on both sides of the neck simultaneously.",
+      "when_to_use": "When the opponent has a strong chin tuck defense or thick neck muscles that resist standard forearm pressure. It is also the safer finish, because the pressure goes to the sides of the neck and not to the windpipe."
     },
     {
       "variant_name": "Short Choke Arm-In",
-      "description": "Compact finishing variation used when the choking arm cannot achieve full depth around the opponent's neck. Instead of wrapping deep, the attacker uses the blade of the wrist against the front of the throat with a tight gable grip, relying on body positioning and hip pressure to generate compression. The shorter grip creates intense localized pressure rather than distributed compression.",
+      "description": "Compact finishing variation used when the choking arm cannot achieve full depth around the opponent's neck. The wrist still goes under the chin to the side of the neck, never against the front of the throat; a tight gable grip, body positioning and hip pressure close the rest. If the wrist reaches no further than the windpipe, go deeper or change to another attack.",
       "when_to_use": "Against larger opponents where full arm wrap is difficult, or when the arm-in configuration was secured quickly during a scramble without time to achieve optimal depth. Effective when combined with heavy chest-to-head pressure from top position."
     },
     {
       "variant_name": "Marcelotine Arm-In",
-      "description": "This variation uses a palm-to-palm grip with the choking hand positioned so the blade of the wrist crosses the throat at a steep angle. The non-choking hand pulls the choking wrist while the attacker arches their back and extends their hips, creating immense structural pressure. The trapped arm serves as a wedge that prevents the opponent from rotating out.",
+      "description": "This variation uses a palm-to-palm grip with the choking hand positioned so the wrist passes under the chin at a steep angle to the far side of the neck. The non-choking hand pulls the choking wrist while the attacker keeps the chest tall and extends their hips slowly. The trapped arm serves as a wedge that prevents the opponent from rotating out.",
       "when_to_use": "When the attacker has established deep grip penetration and can commit to a dedicated finishing sequence. Works particularly well from top position when the attacker can sprawl their hips back for maximum body extension and leverage."
     }
   ],
@@ -108,11 +108,11 @@
   ],
   "attacker": {
     "name": "Arm in Guillotine Variation Attacker",
-    "description": "How to execute the arm-in guillotine variation from top guillotine control. Setup recognition, grip mechanics, finishing details, and counter management.",
-    "overview": "Executing the arm-in guillotine from top position requires recognizing the trapped-arm configuration and making immediate mechanical adjustments. The key distinction from standard guillotine finishing is the grip angle and wrist positioning—the choking arm must be adjusted to drive the blade of the wrist across the front of the throat while the trapped arm compresses the lateral neck structures. Success depends on maintaining heavy top pressure to prevent the opponent from creating the space needed to extract their arm or posture up, while simultaneously driving the elbow toward the ceiling to maximize bilateral compression through the opponent's own trapped shoulder. The arm-in variation rewards technical precision over brute force—when positioned correctly, the finish requires surprisingly little effort because the opponent's own anatomy does half the work.",
+    "description": "The Arm in Guillotine Variation changes your wrist angle once their arm is inside. Thread deeper, clasp, sprawl and lift your elbow toward the ceiling.",
+    "overview": "Executing the arm-in guillotine from top position requires recognizing the trapped-arm configuration and making immediate mechanical adjustments. The key distinction from standard guillotine finishing is the grip angle and wrist positioning—the choking arm must be adjusted so that the wrist passes the windpipe and the forearm presses on one side of the neck while the trapped arm presses on the other. Success depends on maintaining heavy top pressure to prevent the opponent from creating the space needed to extract their arm or posture up, while simultaneously driving the elbow toward the ceiling to maximize bilateral compression through the opponent's own trapped shoulder. The arm-in variation rewards technical precision over brute force—when positioned correctly, the finish requires surprisingly little effort because the opponent's own anatomy does half the work.",
     "key_principles": [
       "Recognize the trapped arm immediately and commit to arm-in finishing mechanics rather than fighting to remove the arm for a standard guillotine",
-      "Drive the blade of the wrist across the front of the throat while the opponent's own trapped shoulder compresses the opposite carotid artery",
+      "Take the wrist past the windpipe so that your forearm compresses one side of the neck while the opponent's own trapped shoulder compresses the other",
       "Maintain heavy hip pressure and sprawled legs to prevent the opponent from creating space or closing guard during the finishing sequence",
       "Keep your head tight against the opponent's far shoulder to prevent head extraction and maintain optimal choking angle",
       "Generate finishing pressure through hip extension and chest elevation rather than squeezing with arms, using skeletal structure for sustainable compression",
@@ -122,7 +122,7 @@
     "setup_requirements": [
       "Guillotine control established from top position with opponent's posture fully broken forward",
       "Opponent's near-side arm committed inside the choking loop through underhook attempt, frame, or defensive posting",
-      "Choking arm achieves sufficient depth around the opponent's neck with the wrist blade crossing the front of the throat",
+      "Choking arm achieves sufficient depth around the opponent's neck with the wrist past the windpipe",
       "Hands secured or immediately securable in gable grip or palm-to-palm configuration creating a closed loop around neck and trapped arm",
       "Attacker's hips mobile and positioned to sprawl back or shift angle for pressure generation",
       "Opponent's far arm controlled or accounted for to prevent frame-based escapes"
@@ -136,7 +136,7 @@
       {
         "step_number": 2,
         "action": "Adjust Choking Arm Depth and Angle",
-        "description": "Thread your choking arm deeper around the opponent's neck, ensuring the blade of your wrist (thumb side of the forearm) crosses the front of their throat. Their trapped arm should be positioned between your forearm and the lateral side of their neck. Adjust your angle slightly toward the trapped-arm side to create maximum compression surface area across both carotid arteries."
+        "description": "Thread your choking arm deeper around the opponent's neck, ensuring that your wrist passes their windpipe and lies under the jaw on the far side. Their trapped arm should be positioned between your forearm and the lateral side of their neck. Adjust your angle slightly toward the trapped-arm side to create maximum compression surface area across both carotid arteries."
       },
       {
         "step_number": 3,
@@ -151,17 +151,17 @@
       {
         "step_number": 5,
         "action": "Drive Elbow Toward Ceiling",
-        "description": "Lift your choking-side elbow aggressively toward the ceiling while keeping the wrist curled inward against the throat. This creates a scissoring action where your forearm blade drives into the trachea and one carotid while the opponent's own trapped shoulder compresses the opposite carotid. The elbow elevation is the critical finishing detail that separates effective arm-in guillotines from stalled attempts."
+        "description": "Lift your choking-side elbow slowly toward the ceiling while keeping the wrist curled inward under the jaw. This creates a scissoring action where your forearm compresses one carotid while the opponent's own trapped shoulder compresses the opposite carotid. The elbow elevation is the critical finishing detail that separates effective arm-in guillotines from stalled attempts."
       },
       {
         "step_number": 6,
         "action": "Apply Progressive Finishing Pressure",
-        "description": "Extend your hips forward while simultaneously arching your back and lifting your chest, generating full-body compression through the choking structure. Apply pressure smoothly and progressively over three to five seconds—never jerk or spike the submission. The finish should feel structural rather than muscular; if you are squeezing hard with your arms, your body positioning needs adjustment."
+        "description": "Extend your hips forward while simultaneously lifting your chest, generating full-body compression through the choking structure. Apply pressure smoothly and progressively over three to five seconds—never jerk or spike the submission. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. The finish should feel structural rather than muscular; if you are squeezing hard with your arms, your body positioning needs adjustment."
       },
       {
         "step_number": 7,
         "action": "Follow and Maintain Through Defensive Movement",
-        "description": "As the opponent attempts to escape by bridging, turning, or creating space, follow their movement with your hips and maintain all connection points. Adjust your angle and pressure in response to their reactions rather than trying to hold a static position. If they begin extracting the trapped arm, immediately decide whether to increase torque to prevent extraction or transition to standard guillotine mechanics before the arm clears."
+        "description": "As the opponent attempts to escape by bridging, turning, or creating space, follow their movement with your hips and maintain all connection points. Adjust your angle and pressure in response to their reactions rather than trying to hold a static position. If they begin extracting the trapped arm, immediately decide whether to hold it in place with your hips and elbow or transition to standard guillotine mechanics before the arm clears."
       }
     ],
     "common_counters": [
@@ -174,19 +174,19 @@
       {
         "counter": "Opponent attempts to extract the trapped arm by turning toward the choking arm and circling their hips",
         "effectiveness": "High",
-        "your_response": "Increase hip pressure on the trapped-arm side while elevating your choking elbow higher. If the arm begins sliding out, immediately decide: increase torque to re-trap it, or let the arm clear and transition to a standard high-elbow guillotine. Do not chase a half-trapped arm—commit to one configuration.",
+        "your_response": "Increase hip pressure on the trapped-arm side while elevating your choking elbow higher. If the arm begins sliding out, immediately decide: re-trap it with your hips and elbow, or let the arm clear and transition to a standard high-elbow guillotine. Do not chase a half-trapped arm—commit to one configuration.",
         "targets_outcome": "Guillotine Control/Top"
       },
       {
         "counter": "Opponent drives forward aggressively to stack and walks to the choking-arm side to reduce compression angle",
         "effectiveness": "Medium",
-        "your_response": "Use their forward pressure against them by sitting to your hip on the non-choking side and pulling to closed guard while maintaining the grip. The transition to guard often tightens the choke as their forward momentum feeds into your body extension. Alternatively, backstep and re-establish top position with adjusted angle.",
+        "your_response": "Use their forward pressure against them by sitting to your hip on the non-choking side and pulling to closed guard while maintaining the grip. Keep the choke loose while you sit, because their drive would go straight into the neck, and close it slowly once your guard is closed. Alternatively, backstep and re-establish top position with adjusted angle.",
         "targets_outcome": "Guillotine Control/Top"
       },
       {
-        "counter": "Opponent pulls you into closed guard while tucking chin and applying Von Flue shoulder pressure",
+        "counter": "Opponent pulls you into closed guard while tucking chin",
         "effectiveness": "High",
-        "your_response": "If they pull you into guard, immediately elevate your elbow higher and adjust your wrist angle to attack behind their chin tuck. Walk your hips away from the Von Flue pressure side. If the Von Flue pressure becomes significant, release the guillotine and posture up to address the guard position rather than risk losing consciousness to the counter-choke.",
+        "your_response": "If they pull you into guard, immediately elevate your elbow higher and adjust your wrist angle to attack behind their chin tuck. If the choke does not tighten, release the guillotine and posture up to address the guard position.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -198,7 +198,7 @@
       },
       {
         "error": "Keeping the choking elbow low against the body instead of driving it toward the ceiling",
-        "consequence": "Forearm pressure sits across the opponent's face or chin rather than the throat, producing discomfort but no actual choking compression on the carotid arteries",
+        "consequence": "Forearm pressure sits across the opponent's face or chin rather than the sides of the neck, producing discomfort but no actual choking compression on the carotid arteries",
         "correction": "Actively drive the choking elbow upward while curling the wrist inward. The elbow elevation creates the scissoring action that compresses both sides of the neck. Think of pointing your elbow at the ceiling rather than keeping it pinned to your ribs."
       },
       {
@@ -213,7 +213,7 @@
       },
       {
         "error": "Neglecting hip pressure and allowing the opponent to close guard around you during the finishing attempt",
-        "consequence": "Opponent uses closed guard to control your posture, break your body alignment, and set up Von Flue counter or stacking escape. Your top position advantage is neutralized.",
+        "consequence": "Opponent uses closed guard to control your posture, break your body alignment, and work their head free. Your top position advantage is neutralized.",
         "correction": "Keep your hips sprawled back with legs wide throughout the finishing sequence from top. Actively prevent guard closure by stepping your legs wide and keeping your hips lower than the opponent's. If they do close guard, immediately address it by backstopping or adjusting before they establish control."
       },
       {
@@ -247,7 +247,7 @@
     "flashcards": [
       {
         "question": "What distinguishes the arm-in guillotine grip mechanics from a standard guillotine grip?",
-        "answer": "The arm-in guillotine traps the opponent's near-side arm inside the choking loop, creating bilateral neck compression where the attacker's forearm pressures one side of the throat while the opponent's own trapped shoulder and bicep compress the opposite carotid artery. This is structurally different from the standard guillotine where both arms remain outside and the choking pressure comes primarily from the attacker's forearm across the throat. The arm-in configuration requires adjusting the grip angle to accommodate the trapped arm's volume and typically uses a higher elbow position to create the scissoring action needed for effective compression.",
+        "answer": "The arm-in guillotine traps the opponent's near-side arm inside the choking loop, creating bilateral neck compression where the attacker's forearm pressures one side of the neck while the opponent's own trapped shoulder and bicep compress the opposite carotid artery. This is structurally different from the standard guillotine where both arms remain outside and the choking pressure comes from the attacker's own arm on both sides of the neck. The arm-in configuration requires adjusting the grip angle to accommodate the trapped arm's volume and typically uses a higher elbow position to create the scissoring action needed for effective compression.",
         "answer_line": "Trapped arm compresses far carotid",
         "distractors": {
           "plausible": [
@@ -317,7 +317,7 @@
       },
       {
         "question": "They turn toward your choking arm to free the trapped arm; how do you respond?",
-        "answer": "When the opponent turns toward the choking arm, immediately elevate your elbow higher and increase hip pressure on the trapped-arm side to prevent the extraction. Follow their rotation with your hips so they cannot create the extraction angle. If they continue turning despite your adjustment, you have two options: increase torque and drive your shoulder into their back to reverse their rotation, or recognize the turn as a transition opportunity and switch to an anaconda or darce configuration while their arm and head are still controlled. Never let them complete the full rotation without either re-trapping or transitioning to an alternative attack.",
+        "answer": "When the opponent turns toward the choking arm, immediately elevate your elbow higher and increase hip pressure on the trapped-arm side to prevent the extraction. Follow their rotation with your hips so they cannot create the extraction angle. If they continue turning despite your adjustment, you have two options: drive your shoulder and hips into their back to stop their rotation, without adding to the choke, or recognize the turn as a transition opportunity and switch to an anaconda or darce configuration while their arm and head are still controlled. Never let them complete the full rotation without either re-trapping or transitioning to an alternative attack.",
         "answer_line": "Elevate elbow, follow with hips",
         "distractors": {
           "plausible": [
@@ -373,15 +373,15 @@
   },
   "defender": {
     "name": "Arm in Guillotine Variation Defender",
-    "description": "How to defend and escape the arm-in guillotine from bottom position. Recognition cues, defensive sequences, and counter strategies for BJJ.",
-    "overview": "Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is.",
+    "description": "Defending the Arm in Guillotine Variation, tuck your chin and turn it to the choking arm. Free your trapped arm, or post your free hand and posture up.",
+    "overview": "Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is. If your first try does not ease the neck at once, tap.",
     "key_principles": [
       "Recognize the arm-in configuration immediately by feeling your arm trapped between the attacker's forearm and your own neck—this changes your entire defensive approach",
       "Tuck your chin tightly and turn your head toward the choking arm side as the first defensive action to reduce carotid compression and buy time for escape",
       "Prioritize extracting the trapped arm above all else—the trapped arm is what makes this variation dangerous and removing it converts it to a more defensible standard guillotine",
       "Circle your hips toward the choking-arm side to reduce the compression angle rather than pulling straight backward which tightens the choke",
       "Address the choke grip before attempting to change levels or stand up, since standing into a locked arm-in guillotine dramatically increases finishing pressure",
-      "Consider the Von Flue counter-choke when the attacker pulls guard with the arm-in locked, driving your shoulder into their neck to reverse the choking pressure"
+      "When the attacker pulls guard with the arm-in locked, consider the Von Flue counter-choke only after you have passed their legs: from side control your shoulder in their neck reverses the choking pressure"
     ],
     "recognition_cues": [
       "Your near-side arm is trapped between the attacker's forearm and your own neck with no ability to frame or hand fight on that side",
@@ -405,11 +405,11 @@
         "risk": "If the attacker jumps to guard during your posture attempt, the momentum change can tighten the choke during the transition. Only attempt when you have solid base and the grip is not fully locked."
       },
       {
-        "action": "Apply Von Flue counter-choke by driving your free shoulder into the attacker's neck while stacking your weight forward and walking hips to the choking-arm side",
-        "when_to_use": "When the attacker has pulled closed guard with the arm-in guillotine and you are in their guard with the choke applied but not yet producing unconsciousness. Requires being in their closed guard.",
+        "action": "Pass the attacker's legs to the side away from the choking arm, then apply the Von Flue counter-choke by driving your free shoulder into their neck",
+        "when_to_use": "When the attacker has pulled guard with the arm-in guillotine, the choke is not yet tight and their legs are open or can be opened. Requires getting past the legs first.",
         "targets_outcome": "Guillotine Control/Top",
-        "if_successful": "The Von Flue pressure forces the attacker to release the guillotine to defend their own neck, returning you to top position in their open guard where you can disengage and recover.",
-        "risk": "If the attacker has the choke locked deep before you can generate sufficient Von Flue pressure, you may lose consciousness before the counter takes effect. Requires accurate assessment of choke depth."
+        "if_successful": "The Von Flue pressure forces the attacker to release the guillotine to defend their own neck, leaving you in top position where you can disengage and recover.",
+        "risk": "If the attacker has the choke locked deep before you can generate sufficient Von Flue pressure, you may lose consciousness before the counter takes effect. If it is closed on both sides of your neck, tap instead."
       },
       {
         "action": "Stack and drive forward aggressively while walking to the choking-arm side to break the attacker's body alignment and create guard passing angles",
@@ -422,7 +422,7 @@
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Top",
-        "how": "Survive the initial finishing attempt through chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized."
+        "how": "Answer the attempt before the choke is closed, with chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized."
       },
       {
         "outcome": "Guillotine Control/Top",
@@ -448,7 +448,7 @@
       {
         "error": "Neglecting chin protection while focusing exclusively on extracting the trapped arm",
         "consequence": "The blood choke takes effect while you work on freeing your arm, potentially causing unconsciousness before the arm extraction is complete. The arm-in choke can render you unconscious in three to five seconds under full compression.",
-        "correction": "Tuck your chin tightly as the absolute first action, then work arm extraction. Chin protection buys the additional seconds needed to execute the escape sequence. Without chin protection, you may have an extremely narrow window before losing consciousness."
+        "correction": "Tuck your chin tightly as the absolute first action, then work arm extraction. Chin protection buys the additional seconds needed to execute the escape sequence. Without chin protection, the choke can close within seconds; then tap."
       }
     ],
     "flashcards": [
@@ -482,7 +482,7 @@
       },
       {
         "question": "They start driving the choking elbow up in the arm-in guillotine; what do you do right away?",
-        "answer": "The elbow elevation signals the beginning of the finishing sequence and represents your most urgent defensive moment. Immediately tuck your chin as tightly as possible while simultaneously circling your hips hard toward the choking-arm side to reduce the compression angle. Use your free hand to post on the mat and drive your shoulder into the attacker's chest to resist the scissoring action. If the attacker is on top, try to pull them into closed guard to establish Von Flue counter-pressure potential. If you cannot meaningfully reduce the choke pressure within two to three seconds, tap immediately—the elbow elevation with arm-in configuration can produce unconsciousness very rapidly.",
+        "answer": "The elbow elevation signals the beginning of the finishing sequence and represents your most urgent defensive moment. Immediately tuck your chin as tightly as possible while simultaneously circling your hips hard toward the choking-arm side to reduce the compression angle. Use your free hand to post on the mat and drive your shoulder into the attacker's chest to resist the scissoring action. If the attacker is on top, try to pull them into closed guard so they cannot sprawl their weight onto you. If you cannot reduce the choke pressure at once, tap immediately—the elbow elevation with arm-in configuration can produce unconsciousness very rapidly.",
         "answer_line": "Tuck chin, circle to choke side",
         "distractors": {
           "plausible": [
@@ -501,7 +501,7 @@
         "distractors": {
           "plausible": [
             "Same escape, just turn harder",
-            "Tap earlier, no defense exists"
+            "The arm inside makes it harmless"
           ],
           "trap": [
             "Turn into the choke like normal"
@@ -537,12 +537,12 @@
       {
         "phase": "Phase 3: Counter-Attacks and Stacking Defense",
         "focus": "Von Flue counter-choke and pressure-based defensive sequences",
-        "description": "Train the Von Flue shoulder choke counter from opponent's closed guard with the arm-in guillotine applied. Develop sensitivity for when Von Flue is available versus when stacking or arm extraction is the better option. Practice walking hips to the choking-arm side while driving shoulder pressure into the attacker's neck. Partner provides feedback on counter-pressure quality and timing."
+        "description": "Train the pass from the opponent's guard to side control with the arm-in guillotine held but not squeezed, and the Von Flue shoulder choke counter from there. Develop sensitivity for when Von Flue is available versus when stacking or arm extraction is the better option. Practice walking hips to the side away from the choking arm while driving shoulder pressure into the attacker's neck. Partner provides feedback on counter-pressure quality and timing."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full resistance defense and decision-making under choke pressure",
-        "description": "Positional sparring where partner starts with arm-in guillotine locked from various positions at full resistance. Defend by choosing between arm extraction, Von Flue counter, stacking, or tapping based on the depth and timing of the choke. Develop the decision tree for which defense applies in which scenario. Build the habit of tapping early when defenses fail rather than fighting through dangerous choke positions."
+        "description": "Positional sparring where partner starts with the arm-in guillotine grip closed but not squeezed, from various positions. Defend by choosing between arm extraction, Von Flue counter, stacking, or tapping based on the depth and timing of the choke. Develop the decision tree for which defense applies in which scenario. Build the habit of tapping early when defenses fail rather than fighting through dangerous choke positions."
       }
     ],
     "clips": [

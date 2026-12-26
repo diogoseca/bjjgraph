@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the arm drag from clinch with precise grip mechanics, lateral stepping, and hip rotation for effective standing back takes in BJJ."
+description: "The Arm Drag from Clinch hides the grips inside hand fighting. Step past their shoulder rather than backward, then lock a seatbelt in the rear clinch."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the arm drag from clinch with precise grip mechan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch Attacker",
-  "description": "Learn to execute the arm drag from clinch with precise grip mechanics, lateral stepping, and hip rotation for effective standing back takes in BJJ.",
+  "description": "The Arm Drag from Clinch hides the grips inside hand fighting. Step past their shoulder rather than backward, then lock a seatbelt in the rear clinch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the arm drag from clinch with precise grip mechan
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

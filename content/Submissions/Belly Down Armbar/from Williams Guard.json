@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Williams Guard",
-  "description": "Master the belly down armbar from Williams Guard. Learn prone rotation mechanics that convert shoulder lock control into a stack-proof armbar finish in BJJ.",
+  "description": "The Belly Down Armbar from Williams Guard grows out of your figure four grip. Angle your hips, swing the far leg over their head and turn onto your front.",
   "tags": [
     "bjj",
     "submission",
@@ -131,7 +131,7 @@
   ],
   "attacker": {
     "name": "Belly Down Armbar from Williams Guard Attacker",
-    "description": "Learn to attack with the belly down armbar from Williams Guard. Step-by-step rotation mechanics, grip transitions, and finishing details for this prone armbar technique.",
+    "description": "Your shoulder lock grip in Williams Guard feeds straight into the Belly Down Armbar. Hip out, pass your leg over the face and swap to the wrist.",
     "overview": "Attacking with the belly down armbar from Williams Guard capitalizes on the arm isolation already established by the shoulder lock grip. The figure-four control provides a direct pathway to armbar mechanics without needing to fight for initial arm control, which is the most difficult phase of any armbar attempt. The key technical challenge lies in executing the belly down rotation smoothly while maintaining continuous wrist control throughout the transition. Unlike supine armbar attempts from guard, the belly down finish eliminates the stacking defense entirely and places the attacker in a dominant prone position where hip extension generates enormous finishing pressure with minimal effort.",
     "key_principles": [
       "Maintain unbroken arm control throughout the entire rotation from Williams Guard grip to belly down wrist control",
@@ -188,7 +188,7 @@
       {
         "step_number": 7,
         "action": "Extend hips to finish",
-        "description": "With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly and progressively, giving the opponent time to recognize the position and tap. Never jerk or spike—the mechanical advantage in belly down is enormous.",
+        "description": "With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous.",
         "timing": "2-4 seconds, progressive"
       }
     ],
@@ -196,7 +196,7 @@
       {
         "counter": "Opponent clasps hands together in a prayer grip or hitchhiker defense to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Maintain belly down position and squeeze knees tighter. Use both hands to peel the clasped grip by attacking the top hand fingers. Alternatively, rotate slightly toward their thumb side to break the grip structure using angular pressure rather than straight pulling force.",
+        "your_response": "Maintain belly down position and squeeze knees tighter. Use both hands to peel the clasped grip by attacking the top hand fingers. Alternatively, rotate slightly toward their thumb side to break the grip structure using angular pressure rather than straight pulling force. The moment the grip opens, stop: the arm must not shoot straight.",
         "targets_outcome": "Williams Guard/Bottom"
       },
       {
@@ -208,7 +208,7 @@
       {
         "counter": "Opponent rolls through the rotation to end up on top and extract their arm during the scramble",
         "effectiveness": "Medium",
-        "your_response": "If they begin rolling, follow their momentum and maintain wrist control. You can transition to a standard armbar position from the roll or switch to omoplata if the arm angle changes. The key is never releasing the wrist during any scramble.",
+        "your_response": "If they begin rolling, follow their momentum and maintain wrist control. You can transition to a standard armbar position from the roll or switch to omoplata if the arm angle changes. Hold the wrist through the scramble but let the arm bend, and extend slowly only once you both lie still.",
         "targets_outcome": "Side Control/Bottom"
       },
       {
@@ -320,7 +320,7 @@
       },
       {
         "question": "From Williams Guard they clasp a prayer grip to resist extension—what adjustment do you make?",
-        "answer": "Maintain the belly down position and tighten your knee squeeze around their upper arm. Attack the prayer grip by peeling the top hand's fingers, or rotate your body slightly toward their thumb side to break the grip structure through angular pressure rather than pulling straight. You can also walk your hips slightly higher on the arm to increase leverage. The belly down position gives you time and stability to systematically break the grip without losing position.",
+        "answer": "Maintain the belly down position and tighten your knee squeeze around their upper arm. Attack the prayer grip by peeling the top hand's fingers, or rotate your body slightly toward their thumb side to break the grip structure through angular pressure rather than pulling straight. The moment the grip opens, stop: the arm must not shoot straight. You can also walk your hips slightly higher on the arm to increase leverage. The belly down position gives you time and stability to systematically break the grip without losing position.",
         "safety_critical": false,
         "answer_line": "Peel top hand toward thumb side",
         "distractors": {
@@ -442,7 +442,7 @@
       },
       {
         "action": "Roll through the belly down rotation to create a scramble and extract the arm during transition",
-        "when_to_use": "When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense",
+        "when_to_use": "When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense, while your elbow is still bent",
         "targets_outcome": "Side Control/Bottom",
         "if_successful": "The roll disrupts the attacker's position and creates a scramble where arm extraction becomes possible during the chaotic transition",
         "risk": "If the attacker maintains wrist control through the roll, you may end up in a worse position or a different armbar angle"
@@ -451,7 +451,7 @@
     "escape_paths": [
       "Posture up and stack forward to prevent the far leg from crossing your face, then extract your arm using circular motion toward your centerline while maintaining heavy pressure",
       "Clasp hands in prayer grip to prevent extension, then rotate your trapped arm in small circles toward your own hip to create extraction angle while walking your base backward",
-      "Roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base"
+      "While your elbow is still bent, roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base"
     ],
     "favorable_outcomes": [
       {
@@ -533,7 +533,7 @@
       },
       {
         "question": "What defensive options are available when the belly down rotation is already in progress?",
-        "answer": "When the rotation is in progress, your primary options are clasping your hands together in a prayer grip to prevent arm extension, and rolling through in the same direction as the attacker's rotation to create a scramble. The prayer grip buys time for arm extraction using circular movements toward your centerline. Rolling through disrupts the attacker's positioning during their most vulnerable moment—mid-rotation—and can create opportunities to free your arm during the resulting chaos.",
+        "answer": "When the rotation is in progress, your primary options are clasping your hands together in a prayer grip to prevent arm extension, and rolling through in the same direction as the attacker's rotation to create a scramble. The prayer grip buys time for arm extraction using circular movements toward your centerline. Rolling through disrupts the attacker's positioning during their most vulnerable moment—mid-rotation—and can create opportunities to free your arm during the resulting chaos. All of this holds only while your elbow is bent; once the arm is straight, tap.",
         "safety_critical": false,
         "answer_line": "Prayer grip or roll with them",
         "distractors": {
@@ -576,7 +576,7 @@
       {
         "phase": "Phase 3: Escape Under Pressure",
         "focus": "Defending and escaping when the rotation is in progress or complete",
-        "description": "Partner completes the belly down rotation at moderate intensity. Practice prayer grip defense, circular arm extraction, and roll-through escape from the compromised position. Build comfort defending from disadvantage and learn when to tap versus when escape is still viable. 3-minute rounds with graduated resistance from 50% to 80%."
+        "description": "Partner completes the belly down rotation at moderate intensity. Practice prayer grip defense, circular arm extraction, and roll-through escape from the compromised position. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap. 3-minute rounds."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",

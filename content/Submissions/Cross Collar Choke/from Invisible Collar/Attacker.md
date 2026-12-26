@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Invisible Collar Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Cross Collar Choke from Invisible Collar (attacker): Keep the opponent close enough to reach the collar without extending both arms unsupported. Take a secure collar grip beside the neck rather than a shallow handful of cloth."
+description: "Your Cross Collar Choke from Invisible Collar starts by letting go of the high leg clinch. Keep them close, grip beside the neck, then cross the other hand."
 ---
 
 
@@ -45,7 +45,7 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
     {
       "@type": "HowToStep",
       "name": "Remove collar slack",
-      "text": "Bring the elbows and torso into a connected position with gradual tension.",
+      "text": "Bring the elbows and torso into a connected position with gradual tension. Once the collar is closed on both sides of the neck, keep that tension and add none.",
       "position": 5
     },
     {
@@ -124,7 +124,7 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Invisible Collar Attacker",
-  "description": "Cross Collar Choke from Invisible Collar (attacker): Keep the opponent close enough to reach the collar without extending both arms unsupported. Take a secure collar grip beside the neck rather than a shallow handful of cloth.",
+  "description": "Your Cross Collar Choke from Invisible Collar starts by letting go of the high leg clinch. Keep them close, grip beside the neck, then cross the other hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Invisible Collar",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Invisible-Collar"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Invisible-Collar/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Invisible-Collar/Attacker"
     }
   ]
 }
@@ -313,7 +313,7 @@ The collar must be used as a controlled choking surface, never to grind the face
 2. **Establish the first grip**: Take a secure collar grip beside the neck rather than a shallow handful of cloth.
 3. **Add the crossing grip**: Bring the second hand to the opposite collar using the grip orientation taught for the chosen variation.
 4. **Align the forearms**: Place the forearms beside the neck without dragging across the jaw or bending the wrists painfully.
-5. **Remove collar slack**: Bring the elbows and torso into a connected position with gradual tension.
+5. **Remove collar slack**: Bring the elbows and torso into a connected position with gradual tension. Once the collar is closed on both sides of the neck, keep that tension and add none.
 6. **Release both grips**: Open the hands at the first tap or change in normal responsiveness.
 
 

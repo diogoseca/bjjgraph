@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook | BJJ Position Guide | BJJ Graph"
-description: "Master the Meathook position in BJJ. Strategic Rubber Guard control that isolates the opponent's arm while breaking posture for high-percentage attacks."
+description: "Meathook is a Rubber Guard control where a shin hooks over one trapped arm. For the person caught, freeing that arm is the only path out, so act early."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Meathook position in BJJ. Strategic Rubber Guard contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook",
-  "description": "Master the Meathook position in BJJ. Strategic Rubber Guard control that isolates the opponent\u0027s arm while breaking posture for high-percentage attacks.",
+  "description": "Meathook is a Rubber Guard control where a shin hooks over one trapped arm. For the person caught, freeing that arm is the only path out, so act early.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Meathook position in BJJ. Strategic Rubber Guard contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Meathook", "item": "https://bjjgraph.org/Positions/Meathook" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Meathook", "item": "https://bjjgraph.org/Positions/Rubber-Guard/Meathook" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master the Meathook position in BJJ. Strategic Rubber Guard contro
   "@type": "DefinedTerm",
   "name": "Meathook",
   "description": "Meathook is a 10th Planet Rubber Guard control where the bottom player hooks a shin over the opponent's trapped arm to isolate it and break posture, opening gogoplata, triangle, and omoplata attack chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

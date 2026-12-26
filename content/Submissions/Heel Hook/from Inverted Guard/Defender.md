@@ -27,7 +27,7 @@ description: "Defend the heel hook from inverted guard. Recognition cues, escape
     {
       "@type": "HowToStep",
       "name": "Rotation matching - turn your body in the same direction as the attacker's torque to neutralize rotational differential",
-      "text": "Mid to late stage when the attacker has grip but before full rotation is applied If successful: Nullifies the submission pressure and may create opening to extract the leg as the attacker readjusts",
+      "text": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once If successful: Nullifies the submission pressure and may create opening to extract the leg as the attacker readjusts",
       "position": 2
     },
     {
@@ -123,19 +123,19 @@ description: "Defend the heel hook from inverted guard. Recognition cues, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inverted Guard",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard/Defender"
     }
   ]
 }
@@ -225,7 +225,7 @@ Defending the heel hook from inverted guard demands early recognition and immedi
 - Recognize the heel hook setup before the heel grip is established - prevention is far more effective than late escape
 - Keep your lead leg straight and your base wide to prevent leg threading from the inverted position
 - Never attempt explosive extraction once the attacker has secured heel grip and locked their leg triangle
-- Match the direction of rotation rather than fighting against it when caught in the finishing position
+- Turn with the rotation, not against it, before the grip is locked; once the heel turns, tap
 - Tap early and decisively - knee ligament damage occurs before pain signals arrive and is often career-altering
 - Maintain awareness of your knee alignment relative to the attacker's body to gauge escape viability
 
@@ -249,7 +249,7 @@ Defending the heel hook from inverted guard demands early recognition and immedi
 
 ### 2. Rotation matching - turn your body in the same direction as the attacker's torque to neutralize rotational differential
 
-- **When to use**: Mid to late stage when the attacker has grip but before full rotation is applied
+- **When to use**: As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Inverted Guard]]
 - **If successful**: Nullifies the submission pressure and may create opening to extract the leg as the attacker readjusts
 - **Risk**: Requires precise directional awareness and may lead to positional scramble
@@ -272,7 +272,7 @@ Defending the heel hook from inverted guard demands early recognition and immedi
 <p class="section-subtitle">How do you escape Heel Hook from Inverted Guard?</p>
 
 - Straighten the trapped leg and step backward to extract from the entanglement before heel grip is secured
-- Rotate your entire body in the direction of applied torque to neutralize the rotational differential on the knee
+- As soon as the grip closes and before the heel turns, rotate your entire body with the hold: one try. Once the heel turns, tap at once
 - Drive forward to flatten the opponent's inversion and close guard around their torso to eliminate attack angles
 
 

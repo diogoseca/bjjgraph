@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Overhook Sweep in BJJ. Recognition cues, posture recovery, arm extraction, and counter-strategies from top closed guard."
+description: "Against the Overhook Sweep, keep your elbows in and posture tall. If caught, circle your elbow down and out, drive your hips in or stand to strip it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Overhook Sweep in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Sweep Defender",
-  "description": "How to defend against the Overhook Sweep in BJJ. Recognition cues, posture recovery, arm extraction, and counter-strategies from top closed guard.",
+  "description": "Against the Overhook Sweep, keep your elbows in and posture tall. If caught, circle your elbow down and out, drive your hips in or stand to strip it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Overhook Sweep in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle to S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the mounted triangle to S mount transition. Learn to recognize the transition window, exploit leg repositioning gaps, and escape to half guard or prevent the position change."
+description: "Your chance in Mounted Triangle to S Mount comes when they unlock their legs. Bridge at that moment, pull the trapped arm free, or frame on their hip."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the mounted triangle to S mount transition. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle to S Mount Defender",
-  "description": "Defend against the mounted triangle to S mount transition. Learn to recognize the transition window, exploit leg repositioning gaps, and escape to half guard or prevent the position change.",
+  "description": "Your chance in Mounted Triangle to S Mount comes when they unlock their legs. Bridge at that moment, pull the trapped arm free, or frame on their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Defend against the mounted triangle to S mount transition. Learn t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

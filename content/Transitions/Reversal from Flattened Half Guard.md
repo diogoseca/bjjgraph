@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Flattened Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the reversal from flattened half guard in BJJ. Learn underhook-based sweeps, bridge mechanics, and timing to escape bottom and achieve top position."
+description: "The Reversal from Flattened Half Guard needs the far underhook first. Then bridge diagonally to that side, using your leg hook as a lever, and follow them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the reversal from flattened half guard in BJJ. Learn underh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Flattened Half Guard",
-  "description": "Master the reversal from flattened half guard in BJJ. Learn underhook-based sweeps, bridge mechanics, and timing to escape bottom and achieve top position.",
+  "description": "The Reversal from Flattened Half Guard needs the far underhook first. Then bridge diagonally to that side, using your leg hook as a lever, and follow them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the reversal from flattened half guard in BJJ. Learn underh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Flattened Half Guard", "item": "https://bjjgraph.org/Transitions/Reversal-from-Flattened-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the reversal from flattened half guard in BJJ. Learn underh
   "@type": "DefinedTerm",
   "name": "Reversal from Flattened Half Guard",
   "description": "The Reversal from Flattened Half Guard is a bottom-game sweep in which the pinned half guard player wins a deep far-side underhook, then bridges diagonally off the trapped-leg hook to overturn the top player and land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

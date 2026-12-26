@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Reverse Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the backstep to reverse half guard from back control. Recognition cues, prevention tactics, and recovery strategies for when your escape is intercepted."
+description: "Back Control to Reverse Half Guard can catch you mid escape. Rotate to face them before the leg threads through, or block it with a knee shield."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the backstep to reverse half guard from back contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Reverse Half Guard Defender",
-  "description": "Learn to defend the backstep to reverse half guard from back control. Recognition cues, prevention tactics, and recovery strategies for when your escape is intercepted.",
+  "description": "Back Control to Reverse Half Guard can catch you mid escape. Rotate to face them before the leg threads through, or block it with a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend the backstep to reverse half guard from back contr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

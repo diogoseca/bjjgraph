@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from combat base in BJJ. Step-by-step guide to reestablishing closed guard using frames, hip escapes, and leg reattachment."
+description: "Guard Recovery from Combat Base frames on their collarbone, shrimps to open an angle, slips a shin inside and swings the far leg around their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from combat base in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Combat Base",
-  "description": "Master guard recovery from combat base in BJJ. Step-by-step guide to reestablishing closed guard using frames, hip escapes, and leg reattachment.",
+  "description": "Guard Recovery from Combat Base frames on their collarbone, shrimps to open an angle, slips a shin inside and swings the far leg around their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from combat base in BJJ. Step-by-step guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Combat Base", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master guard recovery from combat base in BJJ. Step-by-step guide 
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Combat Base",
   "description": "Guard Recovery from Combat Base is a defensive transition where the bottom player chains frames, hip escapes, and leg reattachment to rebuild closed guard against a passer kneeling in combat base inside their legs.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Knee Shield",
   "summary": "Sweep from Knee Shield is a half-guard bottom reversal that turns the knee-shield frame and a deep underhook into a push-pull lever, off-balancing a forward-pressuring top passer and carrying the bottom player up to a dominant top position.",
-  "description": "Master the Sweep from Knee Shield in BJJ. Complete guide covering underhook mechanics, angle creation, and finishing on top from half guard position.",
+  "description": "The Sweep from Knee Shield pairs a deep underhook with a grip on their far side. Your shield leg turns into a lever as you drive forward and come on top.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Sweep from Knee Shield Attacker",
-    "description": "Master executing the Sweep from Knee Shield in BJJ. Learn underhook mechanics, angle creation, timing windows, and follow-through techniques for finishing on top from half guard.",
+    "description": "To start the Sweep from Knee Shield, set your top shin across their body and hip escape into an angle. Underhook depth decides how much power you get.",
     "overview": "As the attacker executing the Sweep from Knee Shield, your objective is to transform the knee shield from a defensive barrier into an offensive lever that topples the top player. The sweep requires coordinating multiple elements simultaneously: maintaining the knee shield frame for distance management, securing a deep underhook for driving force, creating an off-angle through hip movement, and controlling the far side to prevent posting. The technique rewards patience in setup followed by explosive commitment during execution, and understanding the mechanical interplay between the push of the shield and pull of the underhook is essential for consistent success against resisting opponents.",
     "key_principles": [
       "Underhook depth determines sweep power—fight for a grip that reaches the opponent's lat or back, not just their armpit",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Sweep from Knee Shield Defender",
-    "description": "Learn to defend and counter the Sweep from Knee Shield in BJJ. Recognition cues, base management, and counter-passing strategies for the top player.",
+    "description": "Against the Sweep from Knee Shield, the underhook is the thing to stop. Whizzer it, post your far hand wide or flatten them with a heavy crossface.",
     "overview": "As the defender against the Sweep from Knee Shield, your primary objective is to maintain your top position while systematically dismantling the bottom player's sweep prerequisites. The sweep requires several elements working together—underhook, angle, far side control, and knee shield leverage—and your defensive strategy targets removing any one of these elements to neutralize the threat. Understanding the sweep mechanics from the top perspective allows you to recognize the setup before it develops, maintain your base against off-balancing attempts, and potentially counter the sweep into a guard pass. The best defense creates a dynamic where the bottom player's sweep attempts actually open passing opportunities for you.",
     "key_principles": [
       "Prevent the underhook—without it, the sweep has no driving engine and becomes a low-percentage pushing attempt",

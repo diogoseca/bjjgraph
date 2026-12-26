@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition from side control to Kesa Gatame in BJJ. Complete attacker guide with setup, execution, and troubleshooting."
+description: "For Side Control to Kesa Gatame, slide your crossface into a head wrap and pin their arm under your armpit before you turn, then sink your shoulder in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the transition from side control to Kesa Gatame in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kesa Gatame Attacker",
-  "description": "How to execute the transition from side control to Kesa Gatame in BJJ. Complete attacker guide with setup, execution, and troubleshooting.",
+  "description": "For Side Control to Kesa Gatame, slide your crossface into a head wrap and pin their arm under your armpit before you turn, then sink your shoulder in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the transition from side control to Kesa Gatame in 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

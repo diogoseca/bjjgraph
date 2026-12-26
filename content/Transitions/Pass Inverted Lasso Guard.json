@@ -1,7 +1,7 @@
 {
   "name": "Pass Inverted Lasso Guard",
   "summary": "Passing the Inverted Lasso Guard is a top-game sequence that neutralizes the bottom player's inversion by controlling the free leg, weakening the lasso, then extracting the trapped arm or stacking the hips to clear the legs and reach side control.",
-  "description": "Master passing the inverted lasso guard in BJJ. Complete guide to arm extraction, stack passes, and counter-inversion techniques for defeating advanced sport guard systems.",
+  "description": "Pass Inverted Lasso Guard begins by holding their free leg. You break the sleeve grip, press to flatten them, pull your arm out of the lasso and clear the legs.",
   "tags": [
     "guard passing",
     "inverted lasso",
@@ -125,7 +125,7 @@
   ],
   "attacker": {
     "name": "Pass Inverted Lasso Guard Attacker",
-    "description": "Master executing the inverted lasso guard pass from top. Step-by-step arm extraction, stack pressure, and counter-inversion techniques for completing the pass to side control.",
+    "description": "To Pass Inverted Lasso Guard, react as soon as they invert and keep your weight neutral. Control the free leg first, then flatten them and draw your arm out.",
     "overview": "Passing the inverted lasso guard from top position requires dismantling a mechanically sophisticated guard structure that converts your forward pressure into sweep momentum. As the passer, your primary challenge is that conventional guard passing responses become counterproductive against an inverted opponent: driving forward feeds sweeps, backing away opens berimbolo, and remaining static allows the guard player to generate angles at will. Success demands early recognition of the inversion, immediate control of the free leg to eliminate berimbolo threats, systematic weakening of the lasso structure through grip fighting and directional pressure, then decisive extraction of the trapped arm followed by immediate transition to a completed pass before the guard can be re-established. The entire sequence must flow without hesitation, as pauses in the passing chain allow the guard player to reload their offensive threats.",
     "key_principles": [
       "Recognize the inversion within one to two seconds and respond immediately before the sweep angle is fully established and offensive momentum begins",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Pass Inverted Lasso Guard Defender",
-    "description": "Defend your inverted lasso guard against passing attempts. Recognition cues, guard retention strategies, berimbolo counters, and recovery options for maintaining bottom position.",
+    "description": "If they try to Pass Inverted Lasso Guard, keep your lasso hook tight and your free leg busy. When the lasso is cleared, bring a knee shield in for half guard.",
     "overview": "Defending your inverted lasso guard against a skilled passer requires maintaining the structural integrity of your lasso hook and sleeve grip while using the position's geometric advantages to counter every passing approach. As the guard player, your primary weapons are the rotational momentum created by the inversion, your free leg's ability to initiate berimbolo and sweep sequences, and the fundamental dilemma you impose on the passer: defending the overhead sweep by retreating weight opens berimbolo, while driving forward to prevent berimbolo feeds the sweep. Successful defense means either retaining your inverted guard, converting the pass attempt into a back take through well-timed berimbolo, or at minimum inserting a knee to recover half guard rather than conceding the full pass to side control. The key is recognizing which passing approach the opponent commits to and selecting the appropriate counter before they progress past the point of no return.",
     "key_principles": [
       "Maintain continuous tension on the lasso hook throughout all defensive movements because any slack allows arm extraction that eliminates the position entirely",

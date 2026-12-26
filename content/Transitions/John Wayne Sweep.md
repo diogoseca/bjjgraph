@@ -4,7 +4,7 @@
 
 ---
 title: "John Wayne Sweep | BJJ Technique | BJJ Graph"
-description: "The John Wayne Sweep is a half-guard knee-lever reversal that anchors the opponent's lower leg and tips the hips while the bottom player controls the upper-body posts."
+description: "The John Wayne Sweep is a knee lever from half guard. A foot anchors the lower leg, a knee tips the hips, and the bottom player comes up on top in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The John Wayne Sweep is a half-guard knee-lever reversal that anch
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "John Wayne Sweep",
-  "description": "The John Wayne Sweep is a half-guard knee-lever reversal that anchors the opponent\u0027s lower leg and tips the hips while the bottom player controls the upper-body posts.",
+  "description": "The John Wayne Sweep is a knee lever from half guard. A foot anchors the lower leg, a knee tips the hips, and the bottom player comes up on top in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The John Wayne Sweep is a half-guard knee-lever reversal that anch
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "John Wayne Sweep", "item": "https://bjjgraph.org/Transitions/John-Wayne-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The John Wayne Sweep is a half-guard knee-lever reversal that anch
   "@type": "DefinedTerm",
   "name": "John Wayne Sweep",
   "description": "The John Wayne Sweep is a half-guard knee-lever reversal that anchors the opponent's lower leg and tips the hips while the bottom player controls the upper-body posts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

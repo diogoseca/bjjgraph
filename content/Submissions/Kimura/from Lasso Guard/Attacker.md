@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Complete guide covering grip setup, arm isolation, finishing mechanics, and counter responses."
+description: "The Kimura from Lasso Guard takes the arm they are not using for the lasso. Press your chest down, thread a figure four and turn the arm behind their back."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Continue the rotational pressure smoothly and progressively until you feel the shoulder reaching its anatomical limit. Monitor the opponent's verbal and physical responses for tap signals throughout the entire finishing phase. The finish comes from steady incremental rotation combined with constant chest pressure that prevents any defensive hip escape or bridge attempt.",
+      "text": "Continue the rotation smoothly and slowly to the first firm resistance in the shoulder: stop there, hold and wait for the tap, verbal or physical. Constant chest pressure prevents any defensive hip escape or bridge attempt while you wait.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
       "name": "What anatomical structures does the Kimura from Lasso Guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip exceeds the shoulder's range of internal rotation, creating simultaneous pressure on all of these structures."
+        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip takes the shoulder to the end of its internal rotation, creating simultaneous pressure on all of these structures."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
       "name": "What is the proper speed for applying rotational pressure during the Kimura finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The rotation must be slow and progressive, taking a minimum of three to five seconds in training. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery."
+        "text": "The rotation must be slow and progressive, taking a minimum of three to five seconds. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
       "name": "Lasso guard top Kimura: they bridge and roll toward the Kimura side—how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the roll while maintaining the figure-four grip, allowing the momentum to carry you into a mounted or side control Kimura position. Keep your grip locked and elbows tight as you transition through the roll. The opponent's bridge actually improves your finishing position by removing the ground as a brace for their shoulder, often making the submission tighter after the position change."
+        "text": "Follow the roll while maintaining the figure-four grip, allowing the momentum to carry you into a mounted or side control Kimura position. Keep your grip locked and elbows tight as you transition through the roll. Do not turn the arm while they roll: the roll loads the shoulder by itself. The lock is often tighter after the roll, so go on slowly."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard Attacker",
-  "description": "Learn to execute the Kimura shoulder lock from Lasso Guard top. Complete guide covering grip setup, arm isolation, finishing mechanics, and counter responses.",
+  "description": "The Kimura from Lasso Guard takes the arm they are not using for the lasso. Press your chest down, thread a figure four and turn the arm behind their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard/Attacker"
     }
   ]
 }
@@ -271,7 +271,7 @@ Attacking with the Kimura from Lasso Guard top requires recognizing the moment w
 3. **Thread the figure-four grip**: Slide your arm under the opponent's controlled arm from the elbow side, threading between their bicep and torso. Grip your own wrist to complete the figure-four configuration. The grip should lock with their elbow pinched against your ribs—any space between their arm and your body significantly reduces the leverage available for the finishing rotation. (Timing: 2-3 seconds while maintaining chest pressure)
 4. **Clear remaining lasso entanglement**: If your arm remains partially lassoed, use the downward pressure of the Kimura grip to push through the opponent's shin contact. The figure-four grip provides sufficient structural support to work your arm free while maintaining the submission threat. Many opponents release the lasso voluntarily at this stage to free their hips for Kimura defense. (Timing: 2-4 seconds of controlled clearing)
 5. **Rotate the arm behind their back**: Keep your elbows tight to your torso and begin rotating the opponent's wrist in an arc toward the mat behind their hip. Use your entire upper body to generate rotation rather than isolated arm strength. The rotation should travel in a paint-brush arc—their hand sweeps from their centerline toward the space behind their far hip in a smooth, continuous motion. (Timing: 3-5 seconds of progressive rotation)
-6. **Apply controlled finishing pressure**: Continue the rotational pressure smoothly and progressively until you feel the shoulder reaching its anatomical limit. Monitor the opponent's verbal and physical responses for tap signals throughout the entire finishing phase. The finish comes from steady incremental rotation combined with constant chest pressure that prevents any defensive hip escape or bridge attempt. (Timing: 3-5 seconds minimum, never rush)
+6. **Apply controlled finishing pressure**: Continue the rotation smoothly and slowly to the first firm resistance in the shoulder: stop there, hold and wait for the tap, verbal or physical. Constant chest pressure prevents any defensive hip escape or bridge attempt while you wait. (Timing: 3-5 seconds minimum, never rush)
 
 
 </section>
@@ -296,7 +296,7 @@ Attacking with the Kimura from Lasso Guard top requires recognizing the moment w
 <p class="section-subtitle">How might your opponent defend against Kimura from Lasso Guard?</p>
 
 - **Straightening the captured arm and pulling elbow tight to the body to prevent figure-four establishment** (Effectiveness: High) - Your Response: Switch to an Americana by redirecting the wrist pressure toward the mat instead of rotating behind the back, or use the grip disruption to advance your passing position since the defense weakens the lasso → Leads to [[Positions/Lasso Guard]]
-- **Bridging and rolling toward the Kimura side to relieve rotational pressure and create a scramble** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining the figure-four grip, transitioning to a mounted or side control Kimura position where the submission often becomes tighter due to the loss of ground support for the defender's shoulder → Leads to [[Positions/Lasso Guard]]
+- **Bridging and rolling toward the Kimura side to relieve rotational pressure and create a scramble** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining the figure-four grip, without turning the arm, transitioning to a mounted or side control Kimura position where the submission often becomes tighter due to the loss of ground support for the defender's shoulder → Leads to [[Positions/Lasso Guard]]
 - **Releasing lasso grips entirely and pulling to closed guard to create defensive distance and remove the arm exposure** (Effectiveness: Medium) - Your Response: Accept the guard change as a tactical win—the lasso obstacle is removed. Either maintain the Kimura grip through the transition or release to pass the weakened closed guard → Leads to [[Positions/Closed Guard]]
 - **Using the free leg to push on your hip and create frames to prevent the chest pressure needed for finishing** (Effectiveness: Low) - Your Response: Drive your weight through the frames using the Kimura grip as an anchor point. The opponent's lasso leg commitment limits their ability to generate effective pushing force with the remaining leg → Leads to [[Positions/Lasso Guard]]
 

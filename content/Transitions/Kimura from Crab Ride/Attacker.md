@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crab Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step execution for isolating the far arm, securing the figure-four, and transitioning to Kimura Trap control position."
+description: "On a turtled opponent, the Kimura from Crab Ride keeps your hook and chest pressure on while you let go of one upper body grip to catch the far wrist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step exe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crab Ride Attacker",
-  "description": "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step execution for isolating the far arm, securing the figure-four, and transitioning to Kimura Trap control position.",
+  "description": "On a turtled opponent, the Kimura from Crab Ride keeps your hook and chest pressure on while you let go of one upper body grip to catch the far wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step exe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -261,7 +261,7 @@ From the attacker's perspective, the Kimura from Crab Ride is a calculated explo
 
 - **Opponent tucks elbow tight to body and refuses to extend the far arm** (Effectiveness: High) - Your Response: Increase chest pressure to flatten them and use your knee or shin to wedge behind the elbow crease, prying the arm away from the body. Alternatively, switch to back take since the tucked elbow actually facilitates hook insertion by removing the posting arm from defense. → Leads to [[Positions/Crab Ride]]
 - **Opponent grabs their own shorts, belt, or clasps both hands together to prevent arm isolation** (Effectiveness: Medium) - Your Response: Use two-on-one grip breaking by peeling fingers individually or by driving your hip into their grip connection point to break it mechanically. Apply steady peeling pressure rather than jerking. If grip persists, use their locked arms to advance to back control since they cannot post or frame. → Leads to [[Positions/Crab Ride]]
-- **Opponent rolls away explosively to relieve kimura pressure and escape the ride** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining the figure-four grip. As they roll, transition your body to stay connected and advance to side control or north-south kimura position. Their rolling momentum actually helps you achieve a better finishing angle than you had from crab ride. → Leads to [[Positions/Half Guard]]
+- **Opponent rolls away explosively to relieve kimura pressure and escape the ride** (Effectiveness: Medium) - Your Response: Follow the roll with the figure-four grip closed but without turning the arm. As they roll, transition your body to stay connected and advance to side control or north-south kimura position. Their rolling momentum actually helps you achieve a better finishing angle than you had from crab ride. → Leads to [[Positions/Half Guard]]
 - **Opponent drives forward explosively and posts far arm straight to break base and create distance** (Effectiveness: Medium) - Your Response: Maintain hook depth and drop your weight low. If the kimura grip is partially established, use it to redirect their forward motion. A straight posted arm is actually more vulnerable to the kimura than a tucked one, so time a quick wrist grab during the post extension. → Leads to [[Positions/Crab Ride]]
 
 

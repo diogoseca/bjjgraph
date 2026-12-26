@@ -1,6 +1,6 @@
 {
   "name": "Back Take from Kesa Gatame",
-  "description": "Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the scarf hold's inherent back exposure for high-percentage reversals from bottom.",
+  "description": "The Back Take from Kesa Gatame works from underneath, as the pin leaves the top player's back exposed. Frame, hold their far arm, bridge and turn into them.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Back Take from Kesa Gatame Attacker",
-    "description": "Execute the Back Take from Kesa Gatame. Step-by-step guide for bottom players to exploit scarf hold back exposure, including timing, rotation mechanics, and hook insertion.",
+    "description": "Time the Back Take from Kesa Gatame for when the top player sits back or leans. After the turn in, thread behind them, set the bottom hook and take a seatbelt.",
     "overview": "As the bottom player in Kesa Gatame, you hold a counterintuitive advantage: your opponent's perpendicular positioning exposes their back in a way that standard side control does not. The Back Take from Kesa Gatame is your highest-value escape option, converting one of the worst defensive positions directly into the most dominant offensive position in BJJ. Executing this technique requires understanding that the escape direction is toward the opponent rather than away. While your instinct may be to shrimp and create distance, the optimal path exploits the geometric weakness of Kesa Gatame by turning into the opponent, threading past their body, and establishing back control with hooks and harness grip. The technique demands precise timing—attacking when the opponent's weight shifts either forward for submissions or backward for consolidation—and full commitment to the rotation once initiated.",
     "key_principles": [
       "Turn INTO the opponent rather than away—the escape direction is counterintuitive but exploits Kesa Gatame's inherent geometric weakness",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Back Take from Kesa Gatame Defender",
-    "description": "Defend against the Back Take from Kesa Gatame. Guide for top players to recognize back take attempts, maintain scarf hold control, and counter-transition to mount or North-South.",
+    "description": "The Back Take from Kesa Gatame aims at the back you leave open on top. Control their far arm, sprawl your hips back or step over to mount as they turn in.",
     "overview": "As the top player in Kesa Gatame, defending against the back take is a fundamental skill because your perpendicular positioning inherently exposes your back to attack. The bottom player's highest-reward escape option targets this structural vulnerability, making back take awareness essential for maintaining effective scarf hold control. Your defensive strategy combines proactive positional adjustments—keeping your hips low and chest pressure forward—with reactive counter-transitions to mount or North-South when the bottom player initiates their turn. The back take attempt typically begins with the bottom player framing against your face and attempting to turn their hips toward you, and early recognition of these cues allows you to shut down the escape before it develops momentum. When executed well, your defense converts their escape attempt into a worse position for them through mount advancement.",
     "key_principles": [
       "Maintain low hip position with weight distributed forward through your chest to prevent the bottom player from generating rotation underneath you",

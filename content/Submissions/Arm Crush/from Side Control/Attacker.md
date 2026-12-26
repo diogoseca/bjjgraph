@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Crush from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Arm Crush in BJJ. Attacking perspective with setup, execution, and finishing mechanics from side control."
+description: "The Arm Crush uses your weight to press their shoulder while it turns. Set a cross face, catch the tucked near arm and walk your hips toward their head."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
     {
       "@type": "HowToStep",
       "name": "Add rotational torque for the finish",
-      "text": "While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. This final adjustment typically forces an immediate tap as the shoulder joint is simultaneously compressed and twisted.",
+      "text": "While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. The shoulder joint is compressed and twisted at the same time, so stop at the first firm resistance, even short of those 2-3 inches, hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -111,7 +111,7 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
       "name": "Which structures does the Arm Crush attack, and why is that combination so effective?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Arm Crush primarily attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral joint capsule, and the labrum. The effectiveness comes from attacking these structures through two vectors simultaneously - vertical compression crushing the joint surfaces together and rotational torque stressing the rotator cuff tendons. This multi-directional stress overwhelms the joint's structural integrity faster than single-vector attacks like a standard Americana."
+        "text": "The Arm Crush primarily attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral joint capsule, and the labrum. The effectiveness comes from attacking these structures through two vectors simultaneously - vertical compression crushing the joint surfaces together and rotational torque stressing the rotator cuff tendons. This combination injures the joint sooner than single-vector attacks like a standard Americana."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Crush from Side Control Attacker",
-  "description": "How to execute Arm Crush in BJJ. Attacking perspective with setup, execution, and finishing mechanics from side control.",
+  "description": "The Arm Crush uses your weight to press their shoulder while it turns. Set a cross face, catch the tucked near arm and walk your hips toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Crush from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control/Attacker"
     }
   ]
 }
@@ -292,7 +292,7 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 3. **Establish the grip configuration**: With your far arm wedged under their elbow, reach across with your near hand to grip your own wrist or forearm, creating a figure-four configuration around their trapped arm. Your grip should be tight and your elbows should be squeezed together. This creates the frame that will apply the crushing pressure. Ensure your chest remains heavy on their torso throughout this adjustment. (Timing: 1-2 seconds)
 4. **Position your hips for maximum pressure**: Walk your hips slightly toward opponent's head while maintaining chest pressure. This hip movement changes the angle of your torso relative to their trapped arm, increasing the crushing pressure on their shoulder. Your body should form approximately a 45-degree angle to their torso. Keep your weight consolidated and avoid lifting your chest. (Timing: 1-2 seconds)
 5. **Apply the crushing pressure**: Drive your chest down and forward toward the mat while simultaneously squeezing your elbows together. This creates intense crushing pressure on opponent's shoulder joint, compressing it between your chest weight and their own body. The pressure should be applied progressively over 2-3 seconds. Watch for the tap - opponent cannot verbally tap if you have a tight cross-face. (Timing: 2-3 seconds progressive pressure)
-6. **Add rotational torque for the finish**: While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. This final adjustment typically forces an immediate tap as the shoulder joint is simultaneously compressed and twisted. (Timing: 1-2 seconds)
+6. **Add rotational torque for the finish**: While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. The shoulder joint is compressed and twisted at the same time, so stop at the first firm resistance, even short of those 2-3 inches, hold there and wait for the tap. (Timing: 1-2 seconds)
 
 
 </section>
@@ -317,7 +317,7 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 <p class="section-subtitle">How might your opponent defend against Arm Crush from Side Control?</p>
 
 - **Pulling trapped elbow out and away from body** (Effectiveness: Medium) - Your Response: Increase chest pressure immediately and use your near-side cross-face to drive opponent's head away, which makes pulling the elbow out biomechanically difficult. If they begin to extract the arm, quickly transition to Americana or Kimura. → Leads to [[Positions/Side Control]]
-- **Bridging explosively to create space** (Effectiveness: Medium) - Your Response: Anticipate the bridge by keeping your base wide and hips low. As they bridge, maintain your grip and ride the movement, then increase pressure as they return to the mat. The bridge often makes their arm more vulnerable by straightening it slightly. → Leads to [[Positions/Side Control]]
+- **Bridging explosively to create space** (Effectiveness: Medium) - Your Response: Anticipate the bridge by keeping your base wide and hips low. As they bridge, maintain your grip and ride the movement, then settle your weight again slowly once they are back on the mat; do not twist while they move. → Leads to [[Positions/Side Control]]
 - **Turning toward you to escape side control** (Effectiveness: High) - Your Response: This is the most effective defense. Counter by using your far arm control on their far shoulder to prevent the turn. If they begin turning successfully, abandon the Arm Crush and transition to taking their back or moving to north-south position. → Leads to [[Positions/Half Guard]]
 - **Straightening the trapped arm completely** (Effectiveness: Low) - Your Response: If they straighten their arm, this actually opens up the Americana finish. Simply adjust your figure-four grip to control their wrist instead of their elbow, then apply the Americana by rotating their forearm toward their head while maintaining chest pressure. → Leads to [[game-over]]
 
@@ -374,13 +374,13 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 Partner places their arm in the trapped position cooperatively. Practice establishing the figure-four grip, positioning your chest, and walking your hips to the correct angle. Zero resistance. Focus entirely on body mechanics and understanding where the pressure originates. Drill the release protocol after every repetition.
 
 **Phase 2: Controlled Pressure** - Progressive pressure and tap recognition
-From the established grip position, practice applying crushing pressure at 30-50% intensity over 5-6 seconds. Partner taps at the first sensation of shoulder discomfort. Develop sensitivity to the breaking point by feeling how small changes in chest angle and hip position dramatically alter pressure. Practice reading tap signals including foot taps and verbal distress.
+From the established grip position, practice applying crushing pressure at 30-50% intensity over 5-6 seconds. Partner taps at the first sensation of shoulder discomfort. Learn to feel the first firm resistance and stop there, and feel how small changes in chest angle and hip position dramatically alter pressure. Practice reading tap signals including foot taps and verbal distress.
 
 **Phase 3: Entry and Setup Integration** - Transitioning from side control to submission
 Begin from standard side control with partner defending naturally. Practice recognizing when opponent's elbow is tight enough to initiate the Arm Crush, wedging your arm underneath, and establishing the grip while maintaining positional control. Partner provides moderate resistance to the arm trap but allows the submission to be set. Chain with Americana and Kimura when Arm Crush setup fails.
 
 **Phase 4: Live Positional Sparring** - Full resistance application and transition decisions
-Start from side control with partner using full defensive effort. Recognize when the Arm Crush is available versus when to pursue Americana, Kimura, or positional advancement instead. Practice abandoning the submission when the position deteriorates and transitioning to back take or north-south. Apply finishing pressure at competition-appropriate intensity while maintaining safety awareness.
+Start from side control with partner using full defensive effort. Recognize when the Arm Crush is available versus when to pursue Americana, Kimura, or positional advancement instead. Practice abandoning the submission when the position deteriorates and transitioning to back take or north-south. Apply finishing pressure slowly every time, stop at the first firm resistance and wait for the tap.
 
 
 

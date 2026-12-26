@@ -140,13 +140,13 @@ description: "Defend and escape New York control from top position. Master postu
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "New York Top",
-      "item": "https://bjjgraph.org/Positions/New-York-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York/Top"
     }
   ]
 }
@@ -171,7 +171,7 @@ Energy expenditure in New York Top is significantly higher than in most guard po
 
 Strategically, the most effective approach to New York Top involves systematic dismantling of the position's control elements in a specific sequence: establish base first, then address posture, then extract the trapped arm, and finally pass the guard. Attempting to skip steps or address elements out of sequence typically results in the bottom player countering and either reestablishing control or advancing to more dominant positions.
 
-Defensively, New York Top requires constant awareness of submission threats. The position offers the bottom player easy access to triangles, omoplatas, armbars, and various choke attempts. Each escape attempt opens different submission pathways, making defensive movement a calculated risk rather than a simple technical execution. Competition data shows that 65% of submissions from rubber guard positions occur during the top player's escape attempts rather than from static positions.
+Defensively, New York Top requires constant awareness of submission threats. The position offers the bottom player easy access to triangles, omoplatas, armbars, and various choke attempts. Each escape attempt opens different submission pathways, making defensive movement a calculated risk rather than a simple technical execution. Many submissions from rubber guard positions occur during the top player's escape attempts rather than from static positions.
 
 The psychological element of New York Top is significant. Many top players become frustrated or panicked when trapped in rubber guard positions, leading to explosive escape attempts that often result in sweeps or submissions. Effective defense requires patience, systematic execution, and acceptance that escape may take 30-60 seconds of methodical work rather than a single explosive movement.
 

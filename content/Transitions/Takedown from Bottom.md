@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown from Bottom | BJJ Technique | BJJ Graph"
-description: "Master takedown techniques from disadvantaged standing positions in BJJ. Complete guide covering level changes, penetration steps, and finishing details."
+description: "Takedown from Bottom is for when you are losing the grip fight on your feet. Change level, step in deep and drive through them until you land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master takedown techniques from disadvantaged standing positions i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown from Bottom",
-  "description": "Master takedown techniques from disadvantaged standing positions in BJJ. Complete guide covering level changes, penetration steps, and finishing details.",
+  "description": "Takedown from Bottom is for when you are losing the grip fight on your feet. Change level, step in deep and drive through them until you land in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master takedown techniques from disadvantaged standing positions i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Takedown from Bottom", "item": "https://bjjgraph.org/Transitions/Takedown-from-Bottom" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master takedown techniques from disadvantaged standing positions i
   "@type": "DefinedTerm",
   "name": "Takedown from Bottom",
   "description": "Takedown from Bottom is an offensive standing transition where a grappler at a grip or positional disadvantage commits to a level change and penetration step, converting the deficit into a takedown that lands them in dominant top side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

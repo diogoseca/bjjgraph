@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inverted Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Sweep from Inverted Guard as the attacker. Complete guide covering setup grips, hip rotation mechanics, hook placement, and systematic techniques for sweeping to back control."
+description: "With the Sweep from Inverted Guard, you roll onto your shoulders and grip the far leg and belt. Finish behind them with a seatbelt and Back Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Sweep from Inverted Guard as the attacker. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inverted Guard Attacker",
-  "description": "Learn to execute the Sweep from Inverted Guard as the attacker. Complete guide covering setup grips, hip rotation mechanics, hook placement, and systematic techniques for sweeping to back control.",
+  "description": "With the Sweep from Inverted Guard, you roll onto your shoulders and grip the far leg and belt. Finish behind them with a seatbelt and Back Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Sweep from Inverted Guard as the attacker. Co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

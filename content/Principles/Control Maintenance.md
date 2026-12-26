@@ -79,7 +79,7 @@ description: "Control maintenance means following an opponent’s escapes with c
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Control Maintenance", "item": "https://bjjgraph.org/Principles/Control-Maintenance"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Control maintenance means following an opponent’s escapes with c
   "@type": "DefinedTerm",
   "name": "Control Maintenance",
   "description": "Control maintenance is keeping a useful position by adjusting your base, pressure, and connections as the opponent tries to escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

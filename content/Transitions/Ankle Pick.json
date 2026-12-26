@@ -1,6 +1,6 @@
 {
   "name": "Ankle Pick",
-  "description": "Learn the Ankle Pick takedown in BJJ. Step-by-step execution from standing position to top control with setup, grip details, and defensive strategies.",
+  "description": "The Ankle Pick takes a standing opponent down. A collar tie draws their head forward, you drop, cup the lead heel and pull it while pushing them back.",
   "tags": [
     "bjj",
     "technique",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Ankle Pick Attacker",
-    "description": "How to execute the Ankle Pick takedown in BJJ. Attacking perspective with collar tie setup, level change mechanics, heel cup grip, and chain attacks.",
+    "description": "The Ankle Pick is a standing takedown. With a collar tie on, drop at an angle past their sprawl, pull the lead heel away and follow them down to land on top.",
     "overview": "The Ankle Pick from the attacker's perspective is a calculated, low-risk takedown that rewards precise timing and proper upper body control over raw athleticism. Your objective is to manipulate your opponent's weight distribution through collar tie pressure, create a 45-degree angle that bypasses their sprawl defense, then execute a coordinated level change where you simultaneously pull their lead ankle forward while driving their upper body backward. The opposing rotational forces create a structural collapse that is extremely difficult to defend once initiated correctly.\n\nThe technique's strategic value extends beyond the takedown itself. Every ankle pick attempt forces your opponent into defensive reactions that open other attacks. A sprawl defense creates snap down opportunities, stepping back opens double leg entries, and posting a hand exposes their arm to drags. This makes the ankle pick a cornerstone forcing move in standing exchanges, creating a decision tree where every defensive choice leads to a new offensive opportunity for you.",
     "key_principles": [
       "Create forward pressure from opponent through grip fighting and posture manipulation before any level change attempt",
@@ -468,7 +468,7 @@
   },
   "defender": {
     "name": "Ankle Pick Defender",
-    "description": "How to defend against the Ankle Pick takedown in BJJ. Recognition cues, sprawl timing, defensive counter-options, and recovery strategies for standing defense.",
+    "description": "Defending the Ankle Pick, keep your weight off your lead leg and fight the collar tie. Sprawl, pull the foot back and circle, or catch a guillotine.",
     "overview": "Defending the Ankle Pick requires early recognition and decisive response before the attacker establishes their heel cup grip and opposing forces. As the defender, your primary advantage is that the ankle pick has a narrow execution window that depends on your weight being committed to your lead leg. By managing your weight distribution, maintaining active hand fighting, and developing automatic defensive responses to collar tie pressure and level changes, you can make the ankle pick a consistently low-percentage attack against you.\n\nThe defensive hierarchy against the ankle pick follows three stages: prevention through posture and grip denial, reaction through sprawl or foot retraction when the attack initiates, and recovery through guard pull or scramble if the attacker establishes their grip. Understanding which stage you are in determines your optimal response. Attempting a sprawl when the attacker already has a locked heel cup is far less effective than pulling guard to neutralize the takedown threat. Conversely, pulling guard preemptively when you could simply deny the collar tie wastes a positional opportunity. Reading the attack's progression accurately is the foundation of effective ankle pick defense.",
     "key_principles": [
       "Deny the collar tie and wrist control that precede every ankle pick attempt through proactive grip fighting",

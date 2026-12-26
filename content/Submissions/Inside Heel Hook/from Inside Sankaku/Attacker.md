@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the heel hook from Inside Sankaku with systematic grip establishment, rotational pressure mechanics, and competition-proven finishing sequences for advanced no-gi practitioners."
+description: "The Inside Heel Hook from Inside Sankaku comes after hip and knee control. Peel their hands off the foot, grip the heel, then add your hips if needed."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotation",
-      "text": "Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. In training, this is catch-and-release only - never apply full rotational force.",
+      "text": "Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. This is catch-and-release only - never apply full rotational force, in competition either.",
       "position": 6
     },
     {
       "@type": "HowToStep",
-      "name": "Hip extension for finishing pressure",
-      "text": "If controlled rotation alone does not produce the tap, add hip extension by arching your hips forward while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, dramatically increasing submission pressure. This is the final pressure escalation and should only be applied with extreme control in training situations.",
+      "name": "Take up the last slack with your hips, then hold",
+      "text": "If the leg still turns freely, there is slack left: bring your hips forward slowly while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, so very little is needed. When the slack is gone, add nothing: hold there and wait for the tap, or let go.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
       "name": "What does the inside heel hook from Inside Sankaku attack, and why is it so dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside heel hook primarily attacks the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee through rotational force applied via the heel. It also threatens the meniscus through combined rotational compression. This submission is exceptionally dangerous because these ligaments provide virtually no pain feedback before catastrophic failure - unlike joint locks that produce progressive pain, the knee can transition from feeling minimal pressure to suffering a complete ligament tear in less than one second."
+        "text": "The inside heel hook primarily attacks the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee through rotational force applied via the heel. It also threatens the meniscus through combined rotational compression. This submission is exceptionally dangerous because these ligaments provide virtually no pain feedback before catastrophic failure: the knee can transition from feeling minimal pressure to suffering a complete ligament tear in less than one second."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
       "name": "You have the blade grip but they pull your hands off two-on-one: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Strip their defensive grips one hand at a time using your free hand while maintaining wrist blade contact with the Achilles. If their two-on-one is too strong to strip directly, transition to the belly-down finish position by rolling away from them while maintaining your heel grip - the belly-down position makes their two-on-one grip fighting mechanically disadvantaged because they must fight against gravity. Alternatively, use the false grip approach on their toes first to strip their heel-hiding posture, then transition to the true heel grip once their defense is disrupted."
+        "text": "Strip their defensive grips one hand at a time using your free hand while maintaining wrist blade contact with the Achilles. If their two-on-one is too strong to strip directly, transition to the belly-down finish position by rolling away from them with the heel held still, without turning it while you roll - the belly-down position makes their two-on-one grip fighting mechanically disadvantaged because they must fight against gravity. Alternatively, use the false grip approach on their toes first to strip their heel-hiding posture, then transition to the true heel grip once their defense is disrupted."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Inside Sankaku Attacker",
-  "description": "Learn to finish the heel hook from Inside Sankaku with systematic grip establishment, rotational pressure mechanics, and competition-proven finishing sequences for advanced no-gi practitioners.",
+  "description": "The Inside Heel Hook from Inside Sankaku comes after hip and knee control. Peel their hands off the foot, grip the heel, then add your hips if needed.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku/Attacker"
     }
   ]
 }
@@ -243,7 +243,7 @@ Attacking the heel hook from Inside Sankaku requires methodical control establis
 - Use wrist blade positioning against the Achilles tendon as the primary contact point for maximum rotational leverage with minimal grip strength required
 - Generate rotation through torso turning and hip engagement rather than arm strength alone - the finish is a whole-body movement, not an arm crank
 - Keep elbows pinched tight to your torso throughout the finishing sequence to prevent the opponent from inserting defensive frames between your arms and body
-- Apply pressure progressively in training - millimeters of rotation, never inches - because knee ligaments provide zero pain warning before catastrophic failure
+- Apply pressure progressively - millimeters of rotation, never inches - because knee ligaments provide zero pain warning before catastrophic failure
 - Maintain the figure-four leg configuration throughout the finish to prevent last-second knee line clearance that would neutralize the rotational attack
 
 
@@ -278,8 +278,8 @@ Attacking the heel hook from Inside Sankaku requires methodical control establis
 3. **Establish blade grip on heel**: Position the blade of your wrist (the bony edge of your forearm near the wrist) directly against the opponent's Achilles tendon, wrapping your hand around the heel cup. Your fingers should curl around the heel with the primary pressure coming from the wrist blade, not finger strength. This grip placement creates maximum rotational leverage. (Timing: 1-3 seconds)
 4. **Reinforce with secondary hand**: Bring your second hand to grab your own wrist or forearm, creating a reinforced two-on-one grip structure. The secondary hand adds structural integrity and prevents the opponent from peeling your primary grip. Keep both elbows pinched tightly against your ribs to create a unified structure. (Timing: 1-2 seconds)
 5. **Secure foot to armpit**: Tuck the opponent's foot tightly into your armpit on the same side as your blade hand. Clamp your elbow down to trap the foot and prevent the opponent from pulling their foot free. This connection point is essential - without it, the opponent can extract their foot during the rotation phase and escape the submission entirely. (Timing: 1-2 seconds)
-6. **Apply controlled rotation**: Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. In training, this is catch-and-release only - never apply full rotational force. (Timing: 2-5 seconds)
-7. **Hip extension for finishing pressure**: If controlled rotation alone does not produce the tap, add hip extension by arching your hips forward while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, dramatically increasing submission pressure. This is the final pressure escalation and should only be applied with extreme control in training situations. (Timing: 1-3 seconds)
+6. **Apply controlled rotation**: Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. This is catch-and-release only - never apply full rotational force, in competition either. (Timing: 2-5 seconds)
+7. **Take up the last slack with your hips, then hold**: If the leg still turns freely, there is slack left: bring your hips forward slowly while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, so very little is needed. When the slack is gone, add nothing: hold there and wait for the tap, or let go. (Timing: 1-3 seconds)
 
 
 </section>
@@ -306,7 +306,7 @@ Attacking the heel hook from Inside Sankaku requires methodical control establis
 - **Heel hiding - opponent presses heel tightly against their own hip and turns toes inward** (Effectiveness: High) - Your Response: Apply steady hip pressure forward to fatigue their hip flexor, then transition to false grip on the toes to strip the heel-hiding posture. Alternatively, switch to a toe hold attack that works regardless of heel positioning. → Leads to [[Positions/Inside Sankaku]]
 - **Knee line clearing - opponent rotates away attempting to turn their knee past your leg barrier** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your outside leg to maintain the knee line barrier. If they commit fully to the rotation, transition to Outside Ashi-Garami where the opposite heel becomes exposed. Their escape from one heel hook opens the other. → Leads to [[Positions/Inside Sankaku]]
 - **Two-on-one grip defense - opponent uses both hands to fight your finishing grip on the heel** (Effectiveness: Medium) - Your Response: Use a sequential stripping approach, breaking one grip at a time while maintaining hip pressure. When they commit both hands to grip defense, their upper body becomes vulnerable to transitions or sweeps. Alternatively, switch to belly-down finish position where their grip fighting becomes less effective due to gravity. → Leads to [[Positions/Inside Sankaku]]
-- **Rolling escape - opponent initiates a forward roll to invert and extract their leg from the entanglement** (Effectiveness: Low) - Your Response: Drive your weight down into the entanglement and pull their trapped knee tight to your body to prevent the roll. If they commit to the roll, follow with them and transition to Saddle control or maintain the heel grip throughout the scramble. The rolling escape rarely succeeds against a tight Inside Sankaku because the figure-four blocks the rotation needed. → Leads to [[Positions/Closed Guard]]
+- **Rolling escape - opponent initiates a forward roll to invert and extract their leg from the entanglement** (Effectiveness: Low) - Your Response: Drive your weight down into the entanglement and pull their trapped knee tight to your body to prevent the roll. If they commit to the roll, follow with them and transition to Saddle control or keep the heel grip still, without turning, and let go if you cannot keep up with the roll. The rolling escape rarely succeeds against a tight Inside Sankaku because the figure-four blocks the rotation needed. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -340,7 +340,7 @@ Attacking the heel hook from Inside Sankaku requires methodical control establis
 ### 5. Applying explosive or jerking rotational force
 
 - **Consequence**: Catastrophic knee ligament damage to training partner including MCL tear, ACL tear, or meniscus damage requiring surgery and months of rehabilitation
-- **Correction**: Apply rotation in millimeters with progressive slow pressure. In training, always catch and release. The inside heel hook provides zero pain warning before ligament failure - there is no margin for explosive application.
+- **Correction**: Apply rotation in millimeters with progressive slow pressure. Always catch and release, in competition too. The inside heel hook provides zero pain warning before ligament failure - there is no margin for explosive application.
 
 ### 6. Crossing ankles incorrectly in the figure-four, weakening entanglement structure
 

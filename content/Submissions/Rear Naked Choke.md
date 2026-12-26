@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Rear Naked Choke in BJJ. Complete safety guide with proper execution, defense patterns, and training progressions. Beginner 35%, Intermediate 55%, Advanced 75%."
+description: "The Rear Naked Choke comes from behind, with the forearm around the neck pressing both carotid arteries. It is a blood choke and works within seconds."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Rear Naked Choke",
-  "description": "Master the Rear Naked Choke in BJJ. Complete safety guide with proper execution, defense patterns, and training progressions. Beginner 35%, Intermediate 55%, Advanced 75%.",
+  "description": "The Rear Naked Choke comes from behind, with the forearm around the neck pressing both carotid arteries. It is a blood choke and works within seconds.",
   "alternateName": ["Mata Le\u00e3o", "Mata Leao", "Hadaka Jime", "RNC", "Sleeper Hold"],
   "sameAs": ["https://en.wikipedia.org/wiki/Rear_naked_choke", "https://www.wikidata.org/wiki/Q4845233"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
@@ -29,7 +29,7 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke" }
   ]
 }
@@ -101,7 +101,7 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke",
   "description": "The Rear Naked Choke is a blood choke applied from behind that wraps a forearm across the throat to compress both carotid arteries, cutting blood flow to the brain and forcing a tap or unconsciousness within seconds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -138,7 +138,7 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
 </aside>
 <section id="overview" class="content-section">
 
-The Rear Naked Choke (RNC) is widely considered the highest-percentage submission in Brazilian Jiu-Jitsu and mixed martial arts. This blood choke targets the carotid arteries on both sides of the neck, cutting off blood flow to the brain and causing unconsciousness in 6-10 seconds if not released. Unlike air chokes that can take 30+ seconds and cause panic, the RNC is efficient and relatively safe when applied correctly with proper training protocols. The position's effectiveness stems from the back control position itself - the opponent cannot see you, cannot effectively defend with their arms, and must deal with your body weight and control while their breathing and circulation are compromised. The RNC is the most common submission finish in high-level competition, with statistics showing it accounts for approximately 25-30% of all submission victories in professional MMA and 15-20% in gi BJJ competition. The technique's universality across gi and no-gi contexts, combined with its mechanical simplicity and high success rate even against larger opponents, makes it an essential technique for all practitioners regardless of style or body type.
+The Rear Naked Choke (RNC) is widely considered the highest-percentage submission in Brazilian Jiu-Jitsu and mixed martial arts. This blood choke targets the carotid arteries on both sides of the neck, cutting off blood flow to the brain and causing unconsciousness in 6-10 seconds if not released. Unlike air chokes that can take 30+ seconds and cause panic, the RNC is efficient and relatively safe when applied correctly with proper training protocols. The position's effectiveness stems from the back control position itself - the opponent cannot see you, cannot effectively defend with their arms, and must deal with your body weight and control while their breathing and circulation are compromised. The RNC is one of the most common submission finishes in high-level competition. The technique's universality across gi and no-gi contexts, combined with its mechanical simplicity and high success rate even against larger opponents, makes it an essential technique for all practitioners regardless of style or body type.
 
 </section>
 

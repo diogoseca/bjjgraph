@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Armbar from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Flying Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Flying Armbar from Closed Guard is timed to their base. Secure the arm before you jump, land on your shoulders and lift your hips to finish it."
 ---
 
 
@@ -45,7 +45,7 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
     {
       "@type": "HowToStep",
       "name": "Control the landing",
-      "text": "Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. As you land, immediately squeeze your knees together and pull the controlled arm tight to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently.",
+      "text": "Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. Neither the fall nor your hips may straighten the arm: keep their elbow bent until you both lie still. Then squeeze your knees together and hold the controlled arm to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently.",
       "position": 5
     },
     {
@@ -56,8 +56,8 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
     },
     {
       "@type": "HowToStep",
-      "name": "Apply finishing pressure (SLOWLY in training)",
-      "text": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. The elbow joint is bent backward over your hip bones. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition, pressure is applied more quickly but still controlled. Stop immediately upon feeling tap or any resistance that suggests joint stress.",
+      "name": "Apply finishing pressure slowly",
+      "text": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. Apply this pressure extremely slowly over 3-5 seconds minimum, in training and in competition, giving partner ample time to tap. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
       "name": "What does the flying armbar attack, and what signs show the breaking point is being reached?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm beyond its natural range. In training, you must recognize these signs and apply pressure slowly enough that your partner can tap before injury occurs."
+        "text": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm. Do not wait for the later signs: stop when the arm is straight or gives no more before that, hold and wait for the tap."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Armbar from Closed Guard Attacker",
-  "description": "How to execute Flying Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Flying Armbar from Closed Guard is timed to their base. Secure the arm before you jump, land on your shoulders and lift your hips to finish it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flying Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard/Attacker"
     }
   ]
 }
@@ -283,11 +283,11 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - Timing and opponent reaction: Success depends on reading opponent's base and timing your jump when they're extended or off-balance
 - Arm isolation before flight: Secure sleeve and wrist control before initiating the jumping motion to ensure proper arm capture
-- Hip placement is critical: Your hips must land across opponent's chest/shoulder line to create proper breaking angle
+- Hip placement is critical: Your hips must land across opponent's chest/shoulder line to create the right angle for the finish
 - Leg configuration controls posture: Top leg over face, bottom leg under armpit creates the frame that prevents opponent escape
 - Commitment to the technique: Half-committed attempts fail and create dangerous positions - once initiated, follow through completely
 - Falling mechanics protect both practitioners: Proper breakfall technique prevents injury to yourself and allows controlled descent
-- Immediate arm extension: Once airborne, pull the arm across your centerline and extend hips to create finishing pressure
+- Arm held, not extended: Once airborne, hold the arm across your centerline with the elbow bent; raise your hips slowly only after you have both landed
 
 
 </section>
@@ -322,9 +322,9 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 2. **Break opponent's posture and create extension**: While maintaining grip control, use your legs to push against opponent's hips or knees to create distance and force them to extend forward to maintain balance. This extension is critical - you want their arm reaching forward and their base compromised. Their weight should shift slightly forward as they try to stabilize. This creates the window for your entry. (Timing: 1-2 seconds of posture disruption)
 3. **Initiate jumping motion**: Explosively swing your hips up and toward the controlled arm while maintaining your two-on-one grip. Your body should rotate 90-180 degrees as you elevate. The jumping motion is more of a swing than a vertical jump - think of swinging your legs up and around their arm rather than jumping straight up. Your head should pass close to their hip on the same side as the controlled arm. (Timing: Explosive 1-second movement)
 4. **Secure leg position mid-flight**: As your body rotates through the air, thread your top leg (furthest from opponent's body) across their face and neck area. Your bottom leg swings under their armpit on the trapped arm side. This creates the armbar frame before you land. Keep your knees pinched together throughout the rotation to maintain arm isolation. The trapped arm should be pulled tightly across your pelvis. (Timing: Simultaneous with jump, less than 1 second airborne)
-5. **Control the landing**: Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. As you land, immediately squeeze your knees together and pull the controlled arm tight to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently. (Timing: Controlled landing over 1-2 seconds in training)
+5. **Control the landing**: Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. Neither the fall nor your hips may straighten the arm: keep their elbow bent until you both lie still. Then squeeze your knees together and hold the controlled arm to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently. (Timing: Controlled landing over 1-2 seconds)
 6. **Establish armbar control position**: Once on the ground, adjust your hips perpendicular to opponent's body. Ensure their thumb is pointing up (arm internally rotated) and their elbow is centered on your hips. Top leg presses across their face to control head movement, bottom leg wraps under their armpit to prevent them turning into you. Knees remain pinched together. This is standard armbar position achieved through aerial entry. (Timing: 1-2 seconds of position adjustment)
-7. **Apply finishing pressure (SLOWLY in training)**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. The elbow joint is bent backward over your hip bones. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition, pressure is applied more quickly but still controlled. Stop immediately upon feeling tap or any resistance that suggests joint stress. (Timing: 5-7 seconds minimum application in training)
+7. **Apply finishing pressure slowly**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. Apply this pressure extremely slowly over 3-5 seconds minimum, in training and in competition, giving partner ample time to tap. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes. (Timing: 5-7 seconds minimum)
 
 
 </section>
@@ -371,7 +371,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 ### 2. Landing with excessive force or spiking onto opponent's arm
 
 - **Consequence**: Immediate elbow injury to training partner, catastrophic joint damage possible
-- **Correction**: In training, control your descent and allow partner to base with free hand. Think 'land gently' not 'slam down'. This is absolute priority over securing the submission.
+- **Correction**: Control your descent and allow partner to base with free hand. Think 'land gently' not 'slam down'. This is absolute priority over securing the submission.
 
 ### 3. Poor breakfall technique resulting in neck/spine compression
 

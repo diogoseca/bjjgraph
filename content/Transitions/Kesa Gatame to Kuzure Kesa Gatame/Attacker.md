@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Kuzure Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Step-by-step guide to transitioning from Kesa Gatame to Kuzure Kesa Gatame. Master hip walking, pressure transfer, and continuous control for positional upgrade."
+description: "In Kesa Gatame to Kuzure Kesa Gatame, keep the head wrap until your chest is on their sternum. Then change it for a crossface and get up on your toes."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Step-by-step guide to transitioning from Kesa Gatame to Kuzure Kes
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Kuzure Kesa Gatame Attacker",
-  "description": "Step-by-step guide to transitioning from Kesa Gatame to Kuzure Kesa Gatame. Master hip walking, pressure transfer, and continuous control for positional upgrade.",
+  "description": "In Kesa Gatame to Kuzure Kesa Gatame, keep the head wrap until your chest is on their sternum. Then change it for a crossface and get up on your toes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Step-by-step guide to transitioning from Kesa Gatame to Kuzure Kes
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

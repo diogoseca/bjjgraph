@@ -79,7 +79,7 @@ description: "Connections are the grips, frames, hooks, and body contacts that l
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Connection Principles", "item": "https://bjjgraph.org/Principles/Connection-Principles"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Connections are the grips, frames, hooks, and body contacts that l
   "@type": "DefinedTerm",
   "name": "Connection Principles",
   "description": "Connection is useful contact through grips, frames, hooks, or body position that lets you influence the opponent’s movement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kneebar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, defensive options, and escape strategies when opponent rolls for kneebar from Inverted Guard."
+description: "Stopping the Rolling Kneebar starts when their hips shift sideways. Post a hand and sprawl, step your free leg over them or drive in to flatten the guard."
 ---
 
 
@@ -26,7 +26,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
     },
     {
       "@type": "HowToStep",
-      "name": "Step over the rolling body with your free leg while pulling the trapped leg backward",
+      "name": "Step over the rolling body with your free leg while bending the trapped knee and circling the leg out",
       "text": "Mid-stage - when the roll has begun but not yet completed, stepping over allows you to clear the entanglement before the figure-four locks If successful: You extract your leg from the rolling entanglement and establish passing position or reset to standing over the guard",
       "position": 2
     },
@@ -39,7 +39,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
     {
       "@type": "HowToStep",
       "name": "Bend the trapped knee maximally and rotate your hip toward the attacker to deny extension angle",
-      "text": "Late stage - when the roll is complete and the attacker has established belly-down position, this prevents the finish while you work to extract If successful: The kneebar cannot be finished because your bent knee denies the hyperextension angle, buying time to work your leg free or counter-attack",
+      "text": "Late stage - when the roll is complete and the attacker has established belly-down position, and your knee is still bent, this prevents the finish while you work to extract If successful: The kneebar cannot be finished because your bent knee denies the hyperextension angle, buying time to work your leg free or counter-attack",
       "position": 4
     }
   ],
@@ -59,7 +59,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
       "name": "What is the single most important timing element when defending the Rolling Kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Reacting before the roll completes is the most critical timing element. Once the attacker achieves belly-down position with your leg trapped in figure-four, defensive options narrow to surviving the finish rather than preventing the position. The sprawl or step-over must happen during or before the rotation, not after the attacker settles."
+        "text": "Reacting before the roll completes is the most critical timing element. Once the attacker achieves belly-down position with your leg trapped in figure-four, you have one try left while the knee is bent, and then the tap. The sprawl or step-over must happen during or before the rotation, not after the attacker settles."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
       "name": "They finish the rolling kneebar roll belly-down on your leg; what dilemma do you face?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You face a kneebar-versus-calf-slicer dilemma. Keeping your leg straight allows the kneebar finish through hip bridge hyperextension. Bending your knee maximally defends the kneebar but exposes you to calf slicer attacks if the attacker threads their leg through. You must balance knee bend with active hip rotation toward the attacker while working to extract your foot from their grip."
+        "text": "You face a kneebar-versus-calf-slicer dilemma. Keeping your leg straight allows the kneebar finish through hip bridge hyperextension. Bending your knee maximally defends the kneebar but exposes you to calf slicer attacks if the attacker threads their leg through. You must balance knee bend with active hip rotation toward the attacker while working to extract your foot from their grip. If the leg is pulled straight and will not bend again at once, or a shin is locked behind the knee, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kneebar Defender",
-  "description": "How to defend against Rolling Kneebar in BJJ. Recognition cues, defensive options, and escape strategies when opponent rolls for kneebar from Inverted Guard.",
+  "description": "Stopping the Rolling Kneebar starts when their hips shift sideways. Post a hand and sprawl, step your free leg over them or drive in to flatten the guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -180,7 +180,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
 
 Defending the Rolling Kneebar requires recognizing the attack before the roll completes, because once the attacker achieves belly-down position with your leg trapped, escape options narrow dramatically. The rolling motion generates significant momentum that compounds with each fraction of a second you delay your response, making early intervention the single most important defensive principle.
 
-The defender's strategic framework operates on a timeline: before the roll begins, you can prevent it entirely through posture and base management; during the roll, you can disrupt it with sprawling or stepping mechanics; after the roll completes, you must address the kneebar control position directly. Each phase demands different responses, and the defender who can accurately read which phase they are in will choose the most effective counter. The fundamental defensive dilemma is that bending your knee to defend the kneebar extension can expose you to calf slicer attacks, while keeping the leg straight makes the kneebar finish easier. Navigating this tension requires understanding when to prioritize each response based on the attacker's grip quality and hip position.
+The defender's strategic framework operates on a timeline: before the roll begins, you can prevent it entirely through posture and base management; during the roll, you can disrupt it with sprawling or stepping mechanics; after the roll completes, you have one try while your knee is still bent, and you tap when the leg is pulled straight and will not bend again at once. Each phase demands different responses, and the defender who can accurately read which phase they are in will choose the most effective counter. The fundamental defensive dilemma is that bending your knee to defend the kneebar extension can expose you to calf slicer attacks, while keeping the leg straight makes the kneebar finish easier. Navigating this tension requires understanding when to prioritize each response based on the attacker's grip quality and hip position.
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
@@ -253,7 +253,7 @@ The defender's strategic framework operates on a timeline: before the roll begin
 - **If successful**: Roll is completely stopped, attacker remains on their back in inverted with disrupted positioning, you can begin passing or disengage
 - **Risk**: If you sprawl too late after rotation has begun, your posted hand may get trapped under the rolling body
 
-### 2. Step over the rolling body with your free leg while pulling the trapped leg backward
+### 2. Step over the rolling body with your free leg while bending the trapped knee and circling the leg out
 
 - **When to use**: Mid-stage - when the roll has begun but not yet completed, stepping over allows you to clear the entanglement before the figure-four locks
 - **Targets**: [[Positions/Inverted Guard]]
@@ -269,10 +269,10 @@ The defender's strategic framework operates on a timeline: before the roll begin
 
 ### 4. Bend the trapped knee maximally and rotate your hip toward the attacker to deny extension angle
 
-- **When to use**: Late stage - when the roll is complete and the attacker has established belly-down position, this prevents the finish while you work to extract
+- **When to use**: Late stage - when the roll is complete and the attacker has established belly-down position, and your knee is still bent, this prevents the finish while you work to extract
 - **Targets**: [[Positions/Kneebar Control]]
 - **If successful**: The kneebar cannot be finished because your bent knee denies the hyperextension angle, buying time to work your leg free or counter-attack
-- **Risk**: Sustained bent-knee defense against a tight figure-four exposes you to calf slicer transition
+- **Risk**: Sustained bent-knee defense against a tight figure-four exposes you to calf slicer transition. If the leg is pulled straight and will not bend again at once, tap
 
 
 
@@ -286,7 +286,7 @@ The defender's strategic framework operates on a timeline: before the roll begin
 
 ### → [[Positions/Inverted Guard]]
 
-Stop the roll before it develops by sprawling with your hips back and posting your hand on the mat when you detect the lateral hip shift. Alternatively, step over the rolling body with your free leg while pulling the trapped leg backward to extract it from the entanglement.
+Stop the roll before it develops by sprawling with your hips back and posting your hand on the mat when you detect the lateral hip shift. Alternatively, step over the rolling body with your free leg while bending the trapped knee and circling the leg out of the entanglement.
 
 ### → [[Positions/Side Control]]
 
@@ -341,10 +341,10 @@ Drive forward aggressively before the roll initiates to collapse the opponent's 
 Partner establishes inverted guard and slowly initiates rolling kneebar entries at 25% speed. Focus entirely on recognizing the hip shift cue and triggering the sprawl response. No resistance from partner during your defense. Build automatic recognition of the attack initiation.
 
 **Week 3-4** - Defensive mechanics under pressure
-Partner increases roll speed to 50-75% and you practice the full defensive sequence: recognition, sprawl or step-over, leg extraction. Partner begins adding basic follow-ups when first defense is late. Develop fluency in choosing between sprawl, step-over, and forward drive based on timing.
+Partner rolls faster, without any pressure on the knee, and you practice the full defensive sequence: recognition, sprawl or step-over, leg extraction. Partner begins adding basic follow-ups when first defense is late. Develop fluency in choosing between sprawl, step-over, and forward drive based on timing.
 
 **Week 5-6** - Late-stage defense and counter-attacks
-Begin from the worst-case scenario with partner already in belly-down kneebar position. Practice bent-knee defense, hip rotation, and systematic leg extraction. Include calf slicer defense when partner transitions. Build comfort defending from disadvantageous positions.
+Begin with partner already in belly-down kneebar position, hips still and your knee bent. Practice bent-knee defense, hip rotation, and systematic leg extraction. Include calf slicer defense when partner transitions. Then partner pulls the leg straight slowly, and you tap as soon as it will not bend again.
 
 **Week 7+** - Live integration with inverted passing
 Full resistance sparring starting with partner in inverted guard. Integrate rolling kneebar defense into your complete guard passing strategy. Develop the ability to recognize and defend rolling kneebar attempts while maintaining offensive passing pressure.

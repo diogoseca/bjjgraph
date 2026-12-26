@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke from Harness",
   "summary": "The Rear Naked Choke from Harness is a blood choke finished from back control, threading the seatbelt's over-the-shoulder arm under the opponent's chin to compress both carotid arteries and force the tap.",
-  "description": "Master the Rear Naked Choke from Harness in BJJ. Complete guide to grip transitions, choking mechanics, defense strategies, and safety protocols.",
+  "description": "The Rear Naked Choke from Harness walks your choking arm toward the neck bit by bit. Clear the hands on your wrist, slide under the chin and lock a figure four.",
   "tags": [
     "bjj",
     "submission",
@@ -156,7 +156,7 @@
   ],
   "attacker": {
     "name": "from Harness Attacker",
-    "description": "Learn to execute the Rear Naked Choke from Harness. Step-by-step guide covering grip transitions, finishing mechanics, and responses to common defensive counters.",
+    "description": "The Rear Naked Choke from Harness must beat two hands on your wrist and a tucked chin. Keep your chest on their back and use the underhook to stop a turn.",
     "overview": "Executing the Rear Naked Choke from Harness requires patience and systematic grip advancement. The primary challenge is transitioning from the controlling seatbelt configuration to the figure-four choking position while the opponent actively defends with two-on-one grip control, chin tucking, and shoulder shrugging. Success depends on creating dilemmas that force the opponent to choose between defending the choke and maintaining positional integrity, then capitalizing on the resulting openings with decisive arm placement and proper squeeze mechanics. The harness provides the ideal launching platform because the choking arm is already positioned over the shoulder, requiring only forward advancement rather than a full arm insertion from scratch.",
     "key_principles": [
       "Maintain chest-to-back connection throughout the entire choke transition to prevent the opponent from creating the space needed to turn or escape",
@@ -195,7 +195,7 @@
       {
         "step_number": 4,
         "action": "Clear the chin barrier and slide the forearm under",
-        "description": "Once grip control is established on the wrist defense, work the blade of your wrist along the jawline and under the chin. If the opponent tucks their chin hard, use your free hand to cup their forehead and tilt the head back slightly, or walk your choking arm across the face from ear to chin. The forearm should slide under the chin with the blade of the wrist centered on the throat, angled so the radius bone contacts the carotid arteries rather than the trachea.",
+        "description": "Once grip control is established on the wrist defense, work the blade of your wrist along the jawline and under the chin. If the opponent tucks their chin hard, use your free hand to cup their forehead and tilt the head back slightly, or walk your choking arm across the face from ear to chin. The forearm should slide under the chin and the blade of the wrist should go past the windpipe to the side of the neck, so that the radius bone lies on the carotid artery and not on the trachea.",
         "timing": "2-5 seconds for chin clearing"
       },
       {
@@ -208,12 +208,12 @@
         "step_number": 6,
         "action": "Apply the squeeze with proper body mechanics",
         "description": "Generate choking pressure by expanding your chest forward while pulling your elbows back and together. Think of squeezing your shoulder blades together behind the opponent's head. Use your hooks to prevent any last-second escape by pulling your heels into their thighs. The squeeze should be steady and progressive, not a sudden jerk. Your chest expansion creates the primary compression force while your arms maintain the structural frame around the neck.",
-        "timing": "3-5 seconds progressive squeeze in training"
+        "timing": "3-5 seconds progressive squeeze"
       },
       {
         "step_number": 7,
-        "action": "Adjust angle and maintain pressure until tap",
-        "description": "If the initial squeeze does not produce a tap, micro-adjust by angling your body slightly to one side to increase unilateral carotid pressure. Pull the opponent's body tighter against yours by engaging your hooks and arching your back slightly. Monitor for tap signals constantly. If the opponent's defense creates space in the figure-four, re-tighten by pulling elbows closer together and re-expanding the chest. Release immediately upon any tap signal.",
+        "action": "Adjust the angle, then hold for the tap",
+        "description": "If they are still fighting after the first squeeze, one side of the neck is not closed: micro-adjust by angling your body slightly to that side. Pull the opponent's body tighter against yours by engaging your hooks and arching your back slightly. Monitor for tap signals constantly. If the opponent's defense creates space in the figure-four, re-tighten by pulling elbows closer together and re-expanding the chest. Once both sides are closed, hold the squeeze and add nothing. Release immediately upon any tap signal, and at once if they go limp or quiet.",
         "timing": "Continuous until tap or release"
       }
     ],
@@ -289,7 +289,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics Under Resistance",
         "focus": "Applying proper squeeze mechanics against progressively increasing defensive intensity",
-        "description": "Start with the choking arm already under the chin and practice locking the figure-four and applying the squeeze at controlled intensity. Partner defends by fighting the lock hand and turning. Focus on chest expansion mechanics, shoulder blade squeeze, and hook engagement during the finish."
+        "description": "Start with the choking arm already under the chin and practice locking the figure-four and closing the squeeze slowly. Partner defends by fighting the lock hand, lies still once it is locked, and taps as soon as both sides of the neck are pressed. Focus on chest expansion mechanics, shoulder blade squeeze, and hook engagement during the finish."
       },
       {
         "phase": "Phase 4: Full Sequence Live Application",
@@ -299,7 +299,7 @@
       {
         "phase": "Phase 5: Competition Simulation",
         "focus": "Applying the choke under fatigue and time pressure simulating competition conditions",
-        "description": "After 3-4 minutes of hard sparring, partner gives up the back intentionally. Practice executing the full RNC sequence while fatigued with competition-level resistance. Emphasize efficiency over power and pattern recognition for defensive tendencies. Include referee awareness and scoring considerations."
+        "description": "After 3-4 minutes of hard sparring, partner gives up the back intentionally. Practice executing the full RNC sequence while fatigued with competition-level resistance. The squeeze closes as slowly as ever. Emphasize efficiency over power and pattern recognition for defensive tendencies. Include referee awareness and scoring considerations."
       }
     ],
     "flashcards": [
@@ -396,7 +396,7 @@
       },
       {
         "question": "How fast should you apply the rear naked choke in training, and what are the risks of rushing?",
-        "answer": "Apply the squeeze slowly and progressively over 3-5 seconds minimum in training. Never snap or jerk the choke tight. Rapid application risks carotid artery injury, trachea damage if alignment is imperfect, and cervical spine strain from sudden force. The partner must have full awareness of building pressure to respond with a timely tap. In training, treat every choke as if the partner might not feel it immediately and always prioritize their safety over the finish.",
+        "answer": "Apply the squeeze slowly and progressively over 3-5 seconds minimum. Never snap or jerk the choke tight. Rapid application risks carotid artery injury, trachea damage if alignment is imperfect, and cervical spine strain from sudden force. The partner must have full awareness of building pressure to respond with a timely tap. Treat every choke as if the partner might not feel it immediately and always prioritize their safety over the finish.",
         "safety_critical": true,
         "answer_line": "Squeeze slow, 3-5 seconds",
         "distractors": {
@@ -417,7 +417,7 @@
         "distractors": {
           "plausible": [
             "Ease off slowly, then release",
-            "Release grip, let them sit up"
+            "Loosen one arm, keep the other"
           ],
           "trap": [
             "Hold a beat to confirm the tap"
@@ -426,7 +426,7 @@
       },
       {
         "question": "From harness, they turn toward your choking arm side — how do you adjust?",
-        "answer": "Follow the turn by adjusting your hook position and maintaining chest-to-back contact. Use the underhook arm to block their hip rotation by pulling their far hip toward you. Drive your top hook deeper to prevent further rotation. If they commit fully to the turn, capitalize by advancing the choking arm during the movement since their defensive hands may shift to assist the turn. Alternatively, transition to mounted triangle or crucifix if the turn exposes their arm.",
+        "answer": "Follow the turn by adjusting your hook position and maintaining chest-to-back contact. Use the underhook arm to block their hip rotation by pulling their far hip toward you. Drive your top hook deeper to prevent further rotation. If they commit fully to the turn, advance the choking arm during the movement, since their defensive hands may shift to assist the turn, but do not squeeze until they lie still. Alternatively, transition to mounted triangle or crucifix if the turn exposes their arm.",
         "safety_critical": false,
         "answer_line": "Follow turn, block hip, deepen hook",
         "distractors": {
@@ -441,7 +441,7 @@
       },
       {
         "question": "What distinguishes the point of no escape in the RNC finishing sequence?",
-        "answer": "The point of no escape occurs when the figure-four lock is fully secured with the choking forearm under the chin, the free hand grabbing the bicep, and the lock hand behind the head. Once all three connection points are established and the elbows begin closing together, the bilateral carotid compression makes escape virtually impossible through hand fighting alone. Before this point, the opponent can still strip grips or create space. After the lock, only a dramatic positional escape like a forward roll has any chance of success.",
+        "answer": "The point of no escape occurs when the figure-four lock is fully secured with the choking forearm under the chin, the free hand grabbing the bicep, and the lock hand behind the head. Once all three connection points are established and the elbows begin closing together, the bilateral carotid compression makes escape virtually impossible through hand fighting alone. Before this point, the opponent can still strip grips or create space. After the lock there is only the tap: a roll with the neck locked can hurt the spine.",
         "safety_critical": false,
         "answer_line": "Figure-four locked, elbows closing",
         "distractors": {
@@ -516,7 +516,7 @@
         "when_to_use": "When you have successfully controlled the choking arm and created space from hooks, or when the position has become untenable and you need a dramatic positional change",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escape to closed guard eliminates the back exposure and resets to a neutral guard position where the choke threat is removed",
-        "risk": "If the turn is attempted without first neutralizing the choking arm, the rotation can accelerate the arm's path under the chin and result in an immediate choke"
+        "risk": "If the turn is attempted without first neutralizing the choking arm, the rotation can accelerate the arm's path under the chin and result in an immediate choke; if it locks, tap"
       },
       {
         "action": "Strip one hook and hip escape to create angle before turning to face the opponent",
@@ -614,7 +614,7 @@
       },
       {
         "question": "Rear Naked Choke, arm under your chin: what do you do to escape?",
-        "answer": "Immediately grab the choking wrist with both hands and pull it below your chin while simultaneously tucking your chin hard to trap the forearm against your jawline. Turn your chin toward the inside of the choking elbow to create space and reduce compression. If the arm continues advancing, fight the lock hand by preventing it from connecting to the bicep. As a last resort, attempt an explosive turn toward the underhook side to create enough rotational force to dislodge the choking arm before the figure-four locks.",
+        "answer": "Immediately grab the choking wrist with both hands and pull it below your chin while simultaneously tucking your chin hard to trap the forearm against your jawline. Turn your chin toward the inside of the choking elbow to create space and reduce compression. If the arm continues advancing, fight the lock hand by preventing it from connecting to the bicep. As a last resort, attempt an explosive turn toward the underhook side to create enough rotational force to dislodge the choking arm before the figure-four locks. Once it is locked, tap.",
         "safety_critical": false,
         "answer_line": "Pull wrist down, tuck chin hard",
         "distractors": {
@@ -659,12 +659,12 @@
       {
         "phase": "Phase 3: Escape Sequencing Under Resistance",
         "focus": "Executing the full escape from harness defense through guard recovery",
-        "description": "Partner has harness with at least one hook and attacks with the choke at 70% resistance. Defender works the complete sequence: control choking arm, protect neck, strip one hook, hip escape, turn toward underhook, and recover to guard. Reset if choke is locked. Focus on smooth transitions between defensive stages rather than explosive movements."
+        "description": "Partner has harness with at least one hook and attacks with the choke at 70% speed, closing it slowly. Defender works the complete sequence: control choking arm, protect neck, strip one hook, hip escape, turn toward underhook, and recover to guard. Reset if choke is locked. Focus on smooth transitions between defensive stages rather than explosive movements."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Applying all defensive skills under full resistance with competition-level intensity",
-        "description": "Positional sparring starting from full harness with both hooks. Attacker works submissions at full intensity while defender applies all defensive tools. Rounds last until escape or submission. Track escape success rate and identify which stage of defense breaks down most frequently for targeted drilling."
+        "description": "Positional sparring starting from full harness with both hooks. Attacker works at full speed up to the grip and closes submissions slowly, while defender applies all defensive tools. Rounds last until escape or submission. Track escape success rate and identify which stage of defense breaks down most frequently for targeted drilling."
       }
     ],
     "clips": [

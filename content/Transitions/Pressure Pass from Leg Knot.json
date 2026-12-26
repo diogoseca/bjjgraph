@@ -1,6 +1,6 @@
 {
   "name": "Pressure Pass from Leg Knot",
-  "description": "Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to disengaging leg entanglements and advancing to half guard through pressure-based passing.",
+  "description": "The Pressure Pass from Leg Knot gives up the leg locks to pass. You set a crossface, put your chest weight forward and slide the trapped knee across to get out.",
   "tags": [
     "pressure passing",
     "leg knot",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Pressure Pass from Leg Knot Attacker",
-    "description": "Execute the Pressure Pass from Leg Knot as the top player. Step-by-step guide covering upper body control, systematic leg extraction, and pressure mechanics to advance past leg entanglements.",
+    "description": "With the Pressure Pass from Leg Knot you win the upper body before moving your leg. Press through chest and hips, not your arms, and slide instead of pulling.",
     "overview": "As the attacker executing the Pressure Pass from Leg Knot, your objective is to transition from a contested leg entanglement into a dominant passing position through methodical pressure application and systematic leg extraction. This requires abandoning the leg lock exchange in favor of upper body dominance, establishing crushing forward pressure that flattens your opponent and eliminates their ability to re-entangle or attack your legs. The pass succeeds through patience and sequential progression: control the upper body first, isolate and extract the trapped leg second, complete the pass third. Rushing any phase exposes you to sweeps, re-entanglement, or submission counters that punish premature commitment.",
     "key_principles": [
       "Establish upper body control before attempting any leg extraction, as the crossface or head control anchors the entire passing sequence",
@@ -373,7 +373,7 @@
   },
   "defender": {
     "name": "Pressure Pass from Leg Knot Defender",
-    "description": "Defend against the Pressure Pass from Leg Knot in BJJ. Recognition cues, defensive options, and counter-strategies to prevent positional advancement from leg entanglements.",
+    "description": "The Pressure Pass from Leg Knot needs a crossface, so frame on their shoulder to deny it. Hook the leg again as it slides out, and shrimp for a knee shield.",
     "overview": "As the defender against the Pressure Pass from Leg Knot, your primary objective is to prevent the top player from transitioning out of the leg entanglement and into a dominant passing position. You occupy Leg Knot Bottom, where your legs maintain entanglement control that gives you both defensive anchoring and offensive leg lock potential. The pressure pass threatens to nullify your entire leg entanglement game by establishing upper body dominance and systematically extracting the trapped leg, so your defense must address both the upper body control attempt and the leg extraction mechanics simultaneously.\n\nSuccessful defense requires reading the attacker's intention early and responding before they consolidate the crossface. The moment you recognize the opponent is transitioning from leg lock attacks to a pressure passing strategy, your defensive priorities shift from heel protection to frame establishment and re-entanglement. The defender who maintains active legs and prevents the crossface from settling can force the attacker back into the leg lock exchange where the bottom player retains offensive capability.",
     "key_principles": [
       "Deny the crossface by framing against the opponent's shoulder or bicep before they can drive their shoulder into your jaw and flatten your posture",

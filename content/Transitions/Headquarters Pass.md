@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Pass | BJJ Technique | BJJ Graph"
-description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headquarters position to side control. Success: Beginner 45%, Intermediate 65%, Advanced 80%."
+description: "The Headquarters Pass goes from Headquarters Position to Side Control. The crossface stops the head, then you clear the far leg and free your own."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Pass",
-  "description": "Learn Headquarters Pass in BJJ. Step-by-step execution from headquarters position to side control. Success: Beginner 45%, Intermediate 65%, Advanced 80%.",
+  "description": "The Headquarters Pass goes from Headquarters Position to Side Control. The crossface stops the head, then you clear the far leg and free your own.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Headquarters Pass", "item": "https://bjjgraph.org/Transitions/Headquarters-Pass" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
   "@type": "DefinedTerm",
   "name": "Headquarters Pass",
   "description": "The Headquarters Pass is a half-guard passing sequence in which the top player consolidates crossface and near-leg control from the headquarters platform, clears both legs, and advances to side control while shutting down knee shield and deep half retention.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

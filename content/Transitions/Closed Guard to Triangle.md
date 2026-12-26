@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Triangle | BJJ Technique | BJJ Graph"
-description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execution sequence with grip control, arm isolation, and angle creation for high-percentage finishes."
+description: "From Closed Guard to Triangle, pull one of their arms across your body, angle your hips, throw a leg over the back of their neck and lock a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Triangle",
-  "description": "Learn the Triangle setup from Closed Guard in BJJ. Complete execution sequence with grip control, arm isolation, and angle creation for high-percentage finishes.",
+  "description": "From Closed Guard to Triangle, pull one of their arms across your body, angle your hips, throw a leg over the back of their neck and lock a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execut
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard to Triangle", "item": "https://bjjgraph.org/Transitions/Closed-Guard-to-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execut
   "@type": "DefinedTerm",
   "name": "Closed Guard to Triangle",
   "description": "Closed Guard to Triangle is a high-percentage guard attack where the bottom player isolates one of the opponent's arms across the centerline, creates a 45-degree angle, and threads a leg over the shoulder to lock the triangle choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Body Lock Pass in BJJ. Attacking perspective with setup, execution steps, pressure mechanics, and counter responses."
+description: "For the Body Lock Pass, plant your head opposite your stuck leg, press them flat and walk your hips until the knee clears. Then free the foot."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Body Lock Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Pass Attacker",
-  "description": "How to execute Body Lock Pass in BJJ. Attacking perspective with setup, execution steps, pressure mechanics, and counter responses.",
+  "description": "For the Body Lock Pass, plant your head opposite your stuck leg, press them flat and walk your hips until the knee clears. Then free the foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Body Lock Pass in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

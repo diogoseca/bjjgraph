@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Deep Half Entry | BJJ Technique | BJJ Graph"
-description: "Master the Jailbreak to Deep Half Entry in BJJ. Transition from compromised half guard to powerful sweeping position using underhook redirection."
+description: "Jailbreak to Deep Half Entry reads a wide base that stalls your roll. Keep the underhook, drop your hips, dive beneath them and hug the far leg tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak to Deep Half Entry in BJJ. Transition from co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Deep Half Entry",
-  "description": "Master the Jailbreak to Deep Half Entry in BJJ. Transition from compromised half guard to powerful sweeping position using underhook redirection.",
+  "description": "Jailbreak to Deep Half Entry reads a wide base that stalls your roll. Keep the underhook, drop your hips, dive beneath them and hug the far leg tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Jailbreak to Deep Half Entry in BJJ. Transition from co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak to Deep Half Entry", "item": "https://bjjgraph.org/Transitions/Jailbreak-to-Deep-Half-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Jailbreak to Deep Half Entry in BJJ. Transition from co
   "@type": "DefinedTerm",
   "name": "Jailbreak to Deep Half Entry",
   "description": "Jailbreak to Deep Half Entry is a bottom half-guard transition where, when the top player bases wide to stuff the jailbreak roll, you redirect your underhook and dive your hips beneath their base to establish deep half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

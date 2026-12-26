@@ -1,6 +1,6 @@
 {
   "name": "Double Leg Entry",
-  "description": "Learn Double Leg Entry in BJJ. Step-by-step execution from standing position to dominant takedown setup with level change and penetration mechanics.",
+  "description": "The Double Leg Entry changes level, steps deep between their feet and wraps both legs with your head on their body, turning standing into a clinch.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Double Leg Entry Attacker",
-    "description": "How to execute Double Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters for wrestling-based takedowns.",
+    "description": "The Double Leg Entry opens with hand fighting to busy their arms. You drop your hips, step between their feet, set your head and shoot both arms to the legs.",
     "overview": "The Double Leg Entry from the attacker's perspective is about creating the conditions for an overwhelming positional advantage through explosive level change, deep penetration, and simultaneous leg capture. The attacker must orchestrate a sequence of deceptive upper body engagement, explosive hip drop, and committed forward drive that bypasses the opponent's defensive posture before they can react. This requires understanding that the entry is a single continuous chain of movements rather than discrete steps - the level change flows into penetration which flows into leg capture without pause or hesitation.\n\nSuccessful attackers develop an acute sense of timing that allows them to recognize the micro-windows when an opponent's weight shifts forward, their hands are occupied, or their attention is directed elsewhere. These windows are often created deliberately through grip fighting, feints, and upper body attacks that force defensive reactions. The attacker who can manufacture these openings rather than waiting for them becomes dangerous from any standing engagement.",
     "key_principles": [
       "Level change must precede forward penetration to avoid telegraphing the attack",
@@ -435,7 +435,7 @@
   },
   "defender": {
     "name": "Double Leg Entry Defender",
-    "description": "How to defend against Double Leg Entry in BJJ. Recognition cues, defensive options, and escape strategies for sprawl defense and counter-attacks.",
+    "description": "Defending the Double Leg Entry, you watch for the level change, then sprawl your hips back and down. A guillotine or a guard pull can answer the shot too.",
     "overview": "Defending the double leg entry requires a layered defensive system that begins well before the opponent's penetration step reaches your legs. The defender must develop anticipatory recognition skills that detect level change intention from subtle postural shifts, weight transfers, and grip pattern changes. Effective double leg defense is built on the principle that early detection multiplied by correct body positioning creates an exponentially stronger defensive response than late reaction with even the best technique. Your defensive structure starts with proper standing posture that naturally resists penetration, maintains distance management that denies shooting range, and employs active hand fighting that disrupts the attacker's setup sequences before they can execute the level change.\n\nOnce the shot is initiated, the defender's response must be immediate and mechanically sound. The sprawl remains the highest-percentage defensive response, but it must be complemented by hand positioning that controls the attacker's head and shoulders, denying them the structural connection needed to complete the entry. The defender who understands that the double leg requires continuous forward momentum can exploit this commitment by redirecting the attacker's energy rather than simply resisting it. Counter-offensive opportunities arise naturally from successful defense - the sprawl creates front headlock positioning, the guillotine threatens during poor head placement, and guard pulling converts a failed defense into a controlled ground position. Understanding these counter-pathways transforms defense from survival into strategic advantage.",
     "key_principles": [
       "Early recognition of level change indicators allows pre-emptive defensive positioning before penetration begins",

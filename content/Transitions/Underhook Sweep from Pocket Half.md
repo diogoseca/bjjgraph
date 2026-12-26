@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Pocket Half | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step guide covering deep underhook mechanics, timing windows, and counter defense for BJJ practitioners."
+description: "From Pocket Half, this Underhook Sweep comes up in stages: onto your elbow, then your hand, then your knees, driving through them as they push in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Pocket Half",
-  "description": "Master the Underhook Sweep from Pocket Half Guard. Step-by-step guide covering deep underhook mechanics, timing windows, and counter defense for BJJ practitioners.",
+  "description": "From Pocket Half, this Underhook Sweep comes up in stages: onto your elbow, then your hand, then your knees, driving through them as they push in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep from Pocket Half", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Pocket-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step gu
   "@type": "DefinedTerm",
   "name": "Underhook Sweep from Pocket Half",
   "description": "The Underhook Sweep from Pocket Half is a come-up reversal from pocket half guard bottom that converts a deep cross-back underhook plus the passer's forward pressure into a drive that lands you in side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

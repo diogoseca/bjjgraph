@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Mounted Crucifix | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from mounted crucifix in BJJ. Learn explosive bridging mechanics, arm extraction timing, and systematic guard recovery methods."
+description: "In a Bridge Escape from Mounted Crucifix you protect your neck, bridge toward the side of your trapped arm, free it and get a knee in for Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from mounted crucifix in BJJ. Learn explo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Mounted Crucifix",
-  "description": "Master the bridge escape from mounted crucifix in BJJ. Learn explosive bridging mechanics, arm extraction timing, and systematic guard recovery methods.",
+  "description": "In a Bridge Escape from Mounted Crucifix you protect your neck, bridge toward the side of your trapped arm, free it and get a knee in for Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the bridge escape from mounted crucifix in BJJ. Learn explo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Mounted Crucifix", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Mounted-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the bridge escape from mounted crucifix in BJJ. Learn explo
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Mounted Crucifix",
   "description": "The Bridge Escape from Mounted Crucifix is an emergency bottom escape that uses an explosive directional bridge toward the trapped-arm side to disrupt the opponent's leg-based arm control, free the trapped arm, and recover to half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

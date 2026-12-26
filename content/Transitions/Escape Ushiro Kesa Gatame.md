@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from Ushiro Kesa Gatame in BJJ. Systematic guide covering frame establishment, shrimping mechanics, and half guard recovery."
+description: "The Escape Ushiro Kesa Gatame frames with your far arm, turns you onto your far hip and chains shrimps until your near knee slides between your bodies."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from Ushiro Kesa Gatame in BJJ. Systematic g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Ushiro Kesa Gatame",
-  "description": "Master the hip escape from Ushiro Kesa Gatame in BJJ. Systematic guide covering frame establishment, shrimping mechanics, and half guard recovery.",
+  "description": "The Escape Ushiro Kesa Gatame frames with your far arm, turns you onto your far hip and chains shrimps until your near knee slides between your bodies.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip escape from Ushiro Kesa Gatame in BJJ. Systematic g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Escape-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the hip escape from Ushiro Kesa Gatame in BJJ. Systematic g
   "@type": "DefinedTerm",
   "name": "Escape Ushiro Kesa Gatame",
   "description": "The Escape from Ushiro Kesa Gatame is an incremental hip-escape sequence that frames against the pin, chains shrimps to create space, and inserts the near knee to recover half guard from the reverse scarf-hold position where face frames are unavailable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

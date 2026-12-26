@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Ten Finger Guillotine Variation. Recognition cues, escape timing during grip transition, and survival strategies when the interlaced grip locks."
+description: "Your chance against the Ten Finger Guillotine Variation is the moment they change grips. Tuck your chin and pull their fingers apart before they lock."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "name": "What happens if you fail to defend before the ten finger grip is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the interlaced grip locks past the second knuckle, breaking the grip through hand fighting becomes extremely difficult because the structure strengthens under load. Your defense must shift from grip prevention to pressure mitigation—tuck your chin deeply, create frames against the opponent's hips, and work to close your guard to limit their ability to arch and apply finishing pressure. Survival becomes the priority while working for incremental improvements."
+        "text": "Once the interlaced grip locks past the second knuckle, breaking the grip through hand fighting becomes extremely difficult because the structure strengthens under load. You have one quick try: tuck your chin, frame against the opponent's hips and turn your neck out of the grip. If the pressure on both sides does not ease at once, tap. Do not wait until you feel dizzy."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "name": "How should you prioritize your defensive responses when caught in a ten finger guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First priority is chin tuck to protect the trachea and reduce choking surface area. Second, frame against the opponent's hips to prevent full compression and create space. Third, work hand fighting to separate the interlaced fingers, targeting the weakest connection points. Fourth, use hip movement to change your angle relative to the choke. Layer these defenses in sequence rather than attempting all four simultaneously."
+        "text": "First priority is chin tuck to protect the trachea and reduce choking surface area. Second, frame against the opponent's hips to prevent full compression and create space. Third, work hand fighting to separate the interlaced fingers, targeting the weakest connection points. Fourth, use hip movement to change your angle relative to the choke. Work in this order rather than attempting all four simultaneously, and only until the fingers are locked: once the choke is closed, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "name": "Why is panicking particularly dangerous when caught in this choke variation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Panicked movement increases oxygen consumption and heart rate, accelerating the effect of any blood flow restriction to the brain from carotid compression. Explosive undirected escape attempts also tend to tighten the opponent's interlaced grip rather than create escape opportunities, as sudden movement causes the meshed fingers to cinch tighter. Calm, technical responses preserve energy and allow you to identify genuine openings."
+        "text": "Panicked movement increases oxygen consumption and heart rate, accelerating the effect of any blood flow restriction to the brain from carotid compression. Explosive undirected escape attempts also tend to tighten the opponent's interlaced grip rather than create escape opportunities, as sudden movement causes the meshed fingers to cinch tighter. Calm, technical responses preserve energy, allow you to identify genuine openings, and leave you time to tap."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation Defender",
-  "description": "Complete defensive guide against the Ten Finger Guillotine Variation. Recognition cues, escape timing during grip transition, and survival strategies when the interlaced grip locks.",
+  "description": "Your chance against the Ten Finger Guillotine Variation is the moment they change grips. Tuck your chin and pull their fingers apart before they lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -189,7 +189,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
 
 <section id="overview" class="content-section">
 
-Defending the Ten Finger Guillotine Variation requires early recognition and precise timing. The defender's best opportunity comes during the grip transition—the brief one-to-two-second window when the attacker releases their original grip and reconfigures to the interlaced finger position. During this window, the attacker's control is at its weakest because neither grip is fully secured, and explosive posture recovery can break the submission threat entirely. If the interlaced grip locks before the defender responds, defense shifts from escape to survival, using chin tuck, framing, and incremental position improvement to prevent the finish while working toward guard closure or grip separation. Understanding the mechanical differences between this grip and standard guillotine configurations is essential for developing effective defensive responses.
+Defending the Ten Finger Guillotine Variation requires early recognition and precise timing. The defender's best opportunity comes during the grip transition—the brief one-to-two-second window when the attacker releases their original grip and reconfigures to the interlaced finger position. During this window, the attacker's control is at its weakest because neither grip is fully secured, and explosive posture recovery can break the submission threat entirely. If the interlaced grip locks before the defender responds, there is one quick try left: chin tucked, frames on the hips, neck turned out of the grip. If the pressure on both sides of the neck does not ease at once, tap. Understanding the mechanical differences between this grip and standard guillotine configurations is essential for developing effective defensive responses.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
@@ -249,7 +249,7 @@ Defending the Ten Finger Guillotine Variation requires early recognition and pre
 - Create frames against the opponent's hips to generate space and prevent full compression of the interlaced cage
 - Focus hand fighting on separating the interlaced fingers before the grip fully locks past the second knuckle
 - Use hip movement and guard retention to prevent opponent from establishing a stable finishing platform
-- Maintain breathing composure and avoid panic, which increases oxygen consumption and accelerates the submission effect
+- Maintain breathing composure and avoid panic, and tap once the grip is closed on both sides of your neck; do not wait until you feel dizzy
 - Time escape attempts to the moment of grip transition when the attacker's control is at its weakest
 
 
@@ -266,7 +266,7 @@ Defending the Ten Finger Guillotine Variation requires early recognition and pre
 - **When to use**: The moment you feel the original grip release and before the new interlace locks—this one-to-two-second window is your highest-percentage escape opportunity
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Head extracts from the choke entirely, opponent falls into your closed guard without submission threat
-- **Risk**: If posture attempt fails, you burn energy and may end up in a worse position with the ten finger grip now locked
+- **Risk**: If posture attempt fails, you burn energy and may end up in a worse position with the ten finger grip now locked: if it closes on both sides of your neck, tap
 
 ### 2. Hand fight to prevent finger interlace completion
 
@@ -287,7 +287,7 @@ Defending the Ten Finger Guillotine Variation requires early recognition and pre
 - **When to use**: During the grip release moment when the forearm is held in place by pressure alone without a reinforcing hand grip
 - **Targets**: [[Positions/Guillotine Control]]
 - **If successful**: Forearm displacement eliminates the choking structure entirely, forcing opponent to re-establish the guillotine from scratch
-- **Risk**: If peel attempt is too slow, opponent completes the interlace around your hands, trapping them against your own neck
+- **Risk**: If peel attempt is too slow, opponent completes the interlace around your hands, trapping them against your own neck; then tap with a foot or say it
 
 
 
@@ -330,7 +330,7 @@ Prevent the finish through chin tuck and active hand fighting against the interl
 ### 3. Panicking and using explosive undirected energy against the locked grip
 
 - **Consequence**: Burns oxygen rapidly and increases heart rate, accelerating blood flow restriction effects. Undirected movement often tightens the interlaced grip rather than loosening it.
-- **Correction**: Maintain breathing composure and apply calm, technical responses. Focus on one defensive action at a time—chin tuck, then frame, then hand fight—rather than trying everything simultaneously in a burst of panic.
+- **Correction**: Maintain breathing composure and apply calm, technical responses. Focus on one defensive action at a time—chin tuck, then frame, then hand fight—rather than trying everything simultaneously in a burst of panic. If the first one does not ease your neck at once, tap.
 
 ### 4. Ignoring guard retention while focusing exclusively on hand fighting the grip
 
@@ -353,11 +353,11 @@ Partner switches between standard guillotine grips and the ten finger interlace 
 **Phase 2: Window Defense** - Exploiting the transition gap for escape
 Partner attempts slow ten finger switches while you practice posturing up and escaping during the grip transition window. Gradually increase switching speed and add hip pressure. Focus on timing your defensive burst to the exact moment of grip release.
 
-**Phase 3: Locked Grip Survival** - Defending against a fully established ten finger grip
-Start with the ten finger grip already locked. Practice chin tuck, framing, and incremental escape sequences under gradually increasing compression pressure. Develop comfort and composure under maximum choking pressure without panicking.
+**Phase 3: Locked Grip, Tap in Time** - Defending against a fully established ten finger grip
+Start with the ten finger grip closed but not squeezed. Practice chin tuck, framing, and one quick escape. Then your partner closes the choke slowly, and you practice tapping as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defense Integration** - Full resistance defense in realistic scenarios
-Positional sparring starting from guillotine control with opponent free to use any guillotine variation including ten finger. Develop real-time decision-making about when to escape during transition versus when to survive and work incremental defense against the locked grip.
+Positional sparring starting from guillotine control with opponent free to use any guillotine variation including ten finger. Develop real-time decision-making about when to escape during transition versus when to tap to the locked grip.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Ushiro Ashi-Garami Escape takes patience: flex your foot, grip their inside knee with both hands, frame with your free leg and clear one leg at a time."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami Escape Attacker",
-  "description": "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Ushiro Ashi-Garami Escape takes patience: flex your foot, grip their inside knee with both hands, frame with your free leg and clear one leg at a time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -337,7 +337,7 @@ Full resistance positional sparring starting from ushiro ashi-garami bottom. Tra
 
 <p class="section-subtitle">What are the safety concerns for Ushiro Ashi-Garami Escape?</p>
 
-Ushiro ashi-garami escape involves significant knee and ankle joint risk due to the reversed leg entanglement configuration. The primary injury danger is heel hook submission during extraction attempts—momentary loss of dorsiflexion can expose the heel to finishing grips that attack the knee's rotational ligaments (MCL, LCL, meniscus). Always tap immediately if a heel hook grip is secured and you cannot strip it within one to two seconds. During training, practice at controlled speed with trusted partners who understand the mechanics. Never attempt explosive escapes against training partners applying heel hooks at full resistance. Beginners should drill the sequence without any submission threat until the movement pattern is automatic. The inverted hip position also creates potential neck strain during Granby roll variants—ensure adequate neck conditioning before training rolling escapes.
+Ushiro ashi-garami escape involves significant knee and ankle joint risk due to the reversed leg entanglement configuration. The primary injury danger is heel hook submission during extraction attempts—momentary loss of dorsiflexion can expose the heel to finishing grips that attack the knee's rotational ligaments (MCL, LCL, meniscus). Always tap immediately if a heel hook grip is secured and you cannot strip it at once. During training, practice at controlled speed with trusted partners who understand the mechanics. Never attempt explosive escapes against training partners applying heel hooks at full resistance. Beginners should drill the sequence without any submission threat until the movement pattern is automatic. The inverted hip position also creates potential neck strain during Granby roll variants—ensure adequate neck conditioning before training rolling escapes.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, finishing mechanics, and defense from this dominant leg entanglement position."
+description: "The Kneebar from Backside 50-50 swaps the heel threat for the straight leg. Hold the heel, swing your hips across, triangle the leg and extend slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50",
-  "description": "Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, finishing mechanics, and defense from this dominant leg entanglement position.",
+  "description": "The Kneebar from Backside 50-50 swaps the heel threat for the straight leg. Hold the heel, swing your hips across, triangle the leg and extend slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@type": "DefinedTerm",
   "name": "Kneebar from Backside 50-50",
   "description": "The kneebar from Backside 50-50 is a leg-lock submission where the top player isolates the opponent's trapped leg, pivots perpendicular, and hyperextends the knee against the hips as a fulcrum to attack the cruciate ligaments.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -264,10 +264,10 @@ This technique functions as a critical secondary attack within the Backside 50-5
 **Kneebar from Defended Heel Hook**: When the bottom player hides their heel to defend the primary heel hook threat from Backside 50-50 top, their defensive posture often straightens the knee and exposes it to hyperextension attack. Release the heel hook grip, immediately secure the ankle area, and pivot your hips perpendicular to transition to the kneebar. The opponent's focus on heel defense creates a momentary gap in knee protection. (When to use: When opponent consistently hides their heel making heel hook finishes difficult. The kneebar becomes the punishment for over-committing to heel defense and creates a submission chain that makes both attacks more dangerous.)
 
 
-**Kneebar During Escape Attempt**: When the bottom player attempts to escape Backside 50-50 by extending their legs and pushing away, their leg extension creates the ideal alignment for kneebar attack. As they straighten to push, capture the extending leg's heel and pivot perpendicular. Their own escape force drives their knee into your hip fulcrum, making the transition nearly effortless. (When to use: When opponent is actively trying to disengage from the leg entanglement by pushing or straightening. Their escape momentum provides the energy for your kneebar entry.)
+**Kneebar During Escape Attempt**: When the bottom player attempts to escape Backside 50-50 by extending their legs and pushing away, their leg extension creates the ideal alignment for kneebar attack. As they straighten to push, capture the extending leg's heel and pivot perpendicular. Take only the position while they push, with your hips still: a leg that kicks straight against your hips loads its own knee. Press slowly once they stop. (When to use: When opponent is actively trying to disengage from the leg entanglement by pushing or straightening. Their escape momentum provides the energy for your kneebar entry.)
 
 
-**Rolling Kneebar from Backside 50-50**: When the bottom player begins to turn to face you and re-establish standard 50-50 orientation, use their rotation as energy for a rolling kneebar entry. As they rotate, roll over your inside shoulder in the same direction while maintaining heel control on their near leg. The roll ends with you in a strong perpendicular kneebar position with their leg already isolated. (When to use: Effective when the bottom player is actively working to turn and face you. Their rotational momentum aids your entry and the rolling motion catches them mid-transition when their defensive structure is weakest.)
+**Rolling Kneebar from Backside 50-50**: When the bottom player begins to turn to face you and re-establish standard 50-50 orientation, use their rotation as energy for a rolling kneebar entry. As they rotate, roll over your inside shoulder in the same direction while maintaining heel control on their near leg. The roll ends with you in a strong perpendicular kneebar position with their leg already isolated. Press only then, slowly, when you both lie still. (When to use: Effective when the bottom player is actively working to turn and face you. Their rotational momentum aids your entry and the rolling motion catches them mid-transition when their defensive structure is weakest.)
 
 
 **Kneebar from 50-50 to Backside 50-50 Transition**: During the transition from standard 50-50 Guard to Backside 50-50, there is a brief moment when the opponent's near leg is exposed as you rotate behind them. Instead of fully establishing Backside 50-50 backside leg control, intercept the near leg mid-rotation, secure heel control, and immediately pivot to the perpendicular kneebar angle. This catches the opponent during positional adjustment when their defensive awareness is lowest. (When to use: When transitioning from standard 50-50 and you recognize the opponent's near leg is vulnerable during the rotation. Best used against opponents who are focused on preventing back exposure rather than defending their legs.)

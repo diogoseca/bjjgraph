@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "training", "training-intensity"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Choose the right pace", "item": "https://bjjgraph.org/Learning/Training-Intensity"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "training", "training-intensity"]
   "@type": "DefinedTerm",
   "name": "Choose the right pace",
   "description": "Choose training intensity by the job of the round: learning a movement, solving a position, or rehearsing a match.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

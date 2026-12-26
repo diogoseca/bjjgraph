@@ -33,7 +33,7 @@ description: "Finish the Rear Naked Choke from Body Triangle with systematic han
     {
       "@type": "HowToStep",
       "name": "Thread the choking arm under the chin",
-      "text": "Slide your choking forearm under their chin at a slight angle from the side rather than attacking straight through the center. The blade of your forearm should cross the front of the throat with the crook of your elbow centered directly under the chin. Keep your elbow tight against their chest to prevent them from pulling the arm down.",
+      "text": "Slide your choking forearm under their chin at a slight angle from the side rather than attacking straight through the center. Your forearm should pass under the chin to the far side of the neck, with the crook of your elbow centered directly under the chin, so that nothing presses the windpipe. Keep your elbow tight against their chest to prevent them from pulling the arm down.",
       "position": 3
     },
     {
@@ -51,13 +51,13 @@ description: "Finish the Rear Naked Choke from Body Triangle with systematic han
     {
       "@type": "HowToStep",
       "name": "Finish the choke with coordinated squeeze",
-      "text": "Squeeze your elbows together while expanding your chest behind their head. Simultaneously pulse your body triangle squeeze to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Maintain steady progressive pressure without jerking or cranking.",
+      "text": "Squeeze your elbows together while expanding your chest behind their head. Simultaneously keep your body triangle closed to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Build the pressure without jerking or cranking, and once both sides of the neck are closed, keep arms and legs as they are.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Release upon tap and ensure partner safety",
-      "text": "The instant you feel or hear a tap signal, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason.",
+      "text": "The instant you feel or hear a tap signal, or feel them go limp or quiet, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason.",
       "position": 7
     }
   ],
@@ -155,19 +155,19 @@ description: "Finish the Rear Naked Choke from Body Triangle with systematic han
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle/Attacker"
     }
   ]
 }
@@ -274,11 +274,11 @@ Attacking with the Rear Naked Choke from Body Triangle represents the convergenc
 
 1. **Establish dominant hand position from seatbelt**: From body triangle with seatbelt control, use your choking-side hand to begin stripping opponent's defensive grip on your controlling arm. Pulse your leg squeeze to split their attention between defending the choke and managing breathing restriction, creating windows for grip advancement. (Timing: 10-20 seconds of patient hand fighting)
 2. **Clear the chin defense with head frame**: With your non-choking hand, create a frame against opponent's forehead or jaw to tilt their head away from the choking side. Combine forearm pressure across the forehead with a squeeze pulse from the triangle to force them to choose between protecting chin or addressing breathing restriction. (Timing: 5-10 seconds)
-3. **Thread the choking arm under the chin**: Slide your choking forearm under their chin at a slight angle from the side rather than attacking straight through the center. The blade of your forearm should cross the front of the throat with the crook of your elbow centered directly under the chin. Keep your elbow tight against their chest to prevent them from pulling the arm down. (Timing: 2-4 seconds — commit decisively once the window opens)
+3. **Thread the choking arm under the chin**: Slide your choking forearm under their chin at a slight angle from the side rather than attacking straight through the center. Your forearm should pass under the chin to the far side of the neck, with the crook of your elbow centered directly under the chin, so that nothing presses the windpipe. Keep your elbow tight against their chest to prevent them from pulling the arm down. (Timing: 2-4 seconds — commit decisively once the window opens)
 4. **Secure the rear hand connection on bicep**: Bring your non-choking hand behind their head and connect it to the bicep of your choking arm. Your palm should cup your own bicep while your choking hand grabs your opposite shoulder or bicep, creating the classic figure-four choking configuration that compresses both carotid arteries simultaneously. (Timing: 1-2 seconds — fast transition once forearm is seated)
 5. **Set the head trap behind the skull**: Place the back of your non-choking hand against the back of their skull, pushing their head forward into the choke. This eliminates the space they need to tuck their chin and creates forward pressure that increases the arterial compression on both carotid arteries. (Timing: 1 second — immediate after grip connection)
-6. **Finish the choke with coordinated squeeze**: Squeeze your elbows together while expanding your chest behind their head. Simultaneously pulse your body triangle squeeze to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Maintain steady progressive pressure without jerking or cranking. (Timing: 3-5 seconds to tap with proper lock)
-7. **Release upon tap and ensure partner safety**: The instant you feel or hear a tap signal, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason. (Timing: Immediate release — zero delay)
+6. **Finish the choke with coordinated squeeze**: Squeeze your elbows together while expanding your chest behind their head. Simultaneously keep your body triangle closed to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Build the pressure without jerking or cranking, and once both sides of the neck are closed, keep arms and legs as they are. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
+7. **Release upon tap and ensure partner safety**: The instant you feel or hear a tap signal, or feel them go limp or quiet, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason. (Timing: Immediate release — zero delay)
 
 
 </section>
@@ -305,7 +305,7 @@ Attacking with the Rear Naked Choke from Body Triangle represents the convergenc
 - **Two-on-one wrist control — opponent grabs choking wrist with both hands to stall advancement** (Effectiveness: High) - Your Response: Pulse body triangle squeeze to force them to release one hand for breathing management, or switch attack angle to opposite side. Use your free hand to peel their grip finger by finger rather than fighting the full two-on-one directly. → Leads to [[Positions/Back Control/Body Triangle]]
 - **Deep chin tuck with shoulder shrug — opponent buries chin to chest and raises shoulders to block forearm entry** (Effectiveness: Medium) - Your Response: Use forehead frame with non-choking hand to tilt their head and open the chin angle. Alternatively, transition to short choke variation where forearm pressure across the jaw acts as a lever. The body triangle squeeze limits the power they can generate to maintain chin tuck. → Leads to [[Positions/Back Control/Body Triangle]]
 - **Triangle clearing attempt — opponent redirects both hands to attack the figure-four leg lock at the ankle** (Effectiveness: Medium) - Your Response: Immediately advance choking arm as their hands leave neck defense. Their triangle clearing attempt creates an undefended window for the choke. Increase squeeze pressure while committing the choking arm under the now-exposed chin. → Leads to [[Positions/Closed Guard]]
-- **Turn and face escape — opponent tries to rotate their body toward you to escape back exposure** (Effectiveness: Low) - Your Response: Follow the turn with your hips while maintaining chest connection. The body triangle prevents full rotation, and the turning motion often creates better choking angles. Use the momentum of their turn to advance the choking arm along their jawline. → Leads to [[Positions/Closed Guard]]
+- **Turn and face escape — opponent tries to rotate their body toward you to escape back exposure** (Effectiveness: Low) - Your Response: Follow the turn with your hips while maintaining chest connection. The body triangle prevents full rotation, and the turning motion often creates better choking angles. Do not squeeze while they turn. Use the momentum of their turn to advance the choking arm along their jawline. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -365,7 +365,7 @@ Partner holds defensive grips at 50% resistance. Practice clearing two-on-one de
 **Phase 3: Coordinated Finishing** - Leg squeeze and arm attack coordination
 From established body triangle, practice timing triangle squeeze pulses with arm advancement. Partner defends at 70% resistance. Focus on using leg pressure to create choking windows and splitting the defender's attention between upper and lower body threats.
 
-**Phase 4: Live Finishing Rounds** - Competition-speed application against full resistance
+**Phase 4: Live Finishing Rounds** - Application against full resistance, with a slow squeeze
 Start from body triangle with partner defending at full resistance. Three-minute rounds focused exclusively on finishing the RNC. Track success rate, identify patterns in failed attempts, and develop ability to chain between grip variations when primary attack is defended.
 
 

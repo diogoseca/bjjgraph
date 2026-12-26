@@ -1,7 +1,7 @@
 {
   "name": "Leg Pummeling from Saddle",
   "summary": "Leg pummeling from the saddle is a defensive leg-entanglement technique in which the trapped player threads their free leg inside the opponent's figure-four to break the perpendicular lock and downgrade the dangerous saddle into the safer inside ashi-garami.",
-  "description": "Master leg pummeling from saddle position in BJJ. Step-by-step escape technique for downgrading dangerous entanglements to inside ashi-garami safely.",
+  "description": "Leg Pummeling from Saddle works your free leg inside their figure four. You guard your heel, make room with your hips and end in Inside Ashi-Garami.",
   "tags": [
     "bjj",
     "transition",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Leg Pummeling from Saddle Attacker",
-    "description": "Complete guide to executing leg pummeling escapes from saddle position. Step-by-step mechanics for replacing opponent's controlling hooks with defensive positioning to reach inside ashi-garami.",
+    "description": "Leg Pummeling from Saddle goes after their inside leg first. Post on their knees or shins, thread your free leg in and break the figure four apart.",
     "overview": "As the attacker executing leg pummeling from saddle, you are the practitioner whose leg is trapped in the opponent's saddle configuration. Your objective is not to fully escape the entanglement in a single motion but to systematically downgrade the position by replacing the opponent's dominant controlling legs with your own hooks, converting saddle into the less dangerous inside ashi-garami. This requires a precise combination of hip movement, timing, and incremental leg insertion while maintaining continuous heel protection throughout the sequence. The technique demands patience—rushing the pummel typically results in the opponent either re-locking their configuration or attacking during the transition. Successful execution depends on reading micro-movements in the opponent's leg tension and exploiting the brief windows when their controlling hooks shift weight or adjust position.",
     "key_principles": [
       "Protect the heel throughout the entire pummeling sequence—never sacrifice heel safety for positional advancement",
@@ -406,7 +406,7 @@
   },
   "defender": {
     "name": "Leg Pummeling from Saddle Defender",
-    "description": "Comprehensive guide to preventing and countering leg pummeling escapes while maintaining saddle control. Techniques for recognizing escape attempts and converting them into submission opportunities.",
+    "description": "Against Leg Pummeling from Saddle, you press your hips into the trapped leg and lock the figure four again, attack the heel hook or leave to pass.",
     "overview": "As the defender against leg pummeling from saddle, you are the practitioner who has established the dominant saddle position and must prevent the opponent from downgrading your control to inside ashi-garami through leg replacement. Your primary objective is to maintain the figure-four or triangle configuration that defines saddle dominance while exploiting the opponent's pummeling movements as opportunities for submission or positional advancement. The defender's role requires constant vigilance for the subtle hip movements and leg insertions that signal pummeling attempts, combined with the tactical discipline to choose between re-locking control, attacking during the transition, or strategically disengaging when the position becomes compromised. Understanding the pummeling mechanics from the defender's perspective enables preemptive adjustments that deny the escape before it gains momentum.",
     "key_principles": [
       "Maintain constant hip pressure into the trapped leg to deny the space needed for pummeling insertion",

@@ -4,7 +4,7 @@
 
 ---
 title: "Recover Full Guard from Quarter Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master guard recovery from quarter guard bottom. Learn frame creation, hip escape timing, and leg replacement techniques to recover half guard from compromised positions."
+description: "Recover Full Guard from Quarter Guard brings you back to Half Guard. Frame first, shrimp when their weight shifts and fill the space with your inside knee."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master guard recovery from quarter guard bottom. Learn frame creat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recover Full Guard from Quarter Guard Attacker",
-  "description": "Master guard recovery from quarter guard bottom. Learn frame creation, hip escape timing, and leg replacement techniques to recover half guard from compromised positions.",
+  "description": "Recover Full Guard from Quarter Guard brings you back to Half Guard. Frame first, shrimp when their weight shifts and fill the space with your inside knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master guard recovery from quarter guard bottom. Learn frame creat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

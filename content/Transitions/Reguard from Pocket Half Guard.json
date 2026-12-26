@@ -1,6 +1,6 @@
 {
   "name": "Reguard from Pocket Half Guard",
-  "description": "Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing.",
+  "description": "Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in.",
   "tags": [
     "bjj",
     "guard-recovery",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Reguard from Pocket Half Guard Attacker",
-    "description": "Learn to execute the Reguard from Pocket Half Guard as the bottom player. Step-by-step guide to recovering standard half guard through frame creation, hip escapes, and knee shield insertion.",
+    "description": "Reguard from Pocket Half Guard is a planned step back. Swap the underhook for frames without a gap, shrimp, and thread your top knee across their middle.",
     "overview": "Executing the reguard from pocket half guard requires the bottom player to make a critical tactical decision: abandon the deep underhook that defines pocket half guard in exchange for frame-based distance management and knee shield structure. This is not a retreat born of panic but a calculated positional reset that preserves guard integrity when the pocket configuration is being systematically dismantled. The bottom player must coordinate underhook release, frame establishment, hip escape, and knee shield insertion as one continuous sequence. Any gap between releasing the underhook and establishing the replacement frame creates a window where the top player can drive crossface and flatten the position. Success depends on recognizing the right moment to transition—early enough that hip mobility remains available for the shrimp, but not so prematurely that a viable offensive pocket half guard position is abandoned.",
     "key_principles": [
       "Recognize early when pocket half guard is compromised rather than fighting to maintain a deteriorating underhook that the opponent is systematically stripping",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Reguard from Pocket Half Guard Defender",
-    "description": "Defend against the Reguard from Pocket Half Guard as the top player. Recognition cues, prevention strategies, and counter-passing techniques to stop standard half guard recovery.",
+    "description": "When the deep underhook lets go in Reguard from Pocket Half Guard, that is your moment. Stay chest to chest so no knee shield fits, and press the crossface.",
     "overview": "Defending the reguard from pocket half guard requires the top player to capitalize on the moment the bottom player releases their defining underhook—the very grip that made pocket half guard dangerous. The underhook release is simultaneously the bottom player's most vulnerable moment and the top player's greatest opportunity. The primary defensive strategy focuses on maintaining forward pressure to prevent the frame from establishing, driving crossface to flatten the bottom player's hip escape, and timing passing movements through the space created during the transition. When the bottom player initiates a reguard attempt, the defender should recognize this as a confession that their offensive position is failing and respond by accelerating the pass rather than allowing a defensive reset. Understanding that the bottom player must exchange underhook control for frame-based control reveals the critical window: attack during the exchange when neither control mechanism is fully active.",
     "key_principles": [
       "Recognize the underhook release as your primary attacking window—the moment between underhook and frame is the bottom player's weakest point in the transition",

@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard to Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the Spider Guard to Omoplata transition in BJJ. Complete guide covering sleeve control setup, leg swing execution, and defensive counters for both roles."
+description: "Spider Guard to Omoplata controls a sleeve, uses your feet to stretch the arm and swings a leg over that shoulder, attacking it as you sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider Guard to Omoplata transition in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard to Omoplata",
-  "description": "Master the Spider Guard to Omoplata transition in BJJ. Complete guide covering sleeve control setup, leg swing execution, and defensive counters for both roles.",
+  "description": "Spider Guard to Omoplata controls a sleeve, uses your feet to stretch the arm and swings a leg over that shoulder, attacking it as you sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Spider Guard to Omoplata transition in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Guard to Omoplata", "item": "https://bjjgraph.org/Transitions/Spider-Guard-to-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Spider Guard to Omoplata transition in BJJ. Complete gu
   "@type": "DefinedTerm",
   "name": "Spider Guard to Omoplata",
   "description": "Spider Guard to Omoplata is a gi attacking transition where the bottom player uses sleeve and bicep control to isolate an extended arm, then swings a leg over the opponent's shoulder into omoplata control to threaten the shoulder lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

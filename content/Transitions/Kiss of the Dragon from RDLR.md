@@ -4,7 +4,7 @@
 
 ---
 title: "Kiss of the Dragon from RDLR | BJJ Technique | BJJ Graph"
-description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Complete guide to this inversion-based back take with execution steps and defensive counters."
+description: "Kiss of the Dragon from RDLR inverts you under a standing opponent. Duck between their legs, keep the hook working and come up behind to take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kiss of the Dragon from RDLR",
-  "description": "Master the Kiss of the Dragon from Reverse De La Riva Guard. Complete guide to this inversion-based back take with execution steps and defensive counters.",
+  "description": "Kiss of the Dragon from RDLR inverts you under a standing opponent. Duck between their legs, keep the hook working and come up behind to take the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kiss of the Dragon from RDLR", "item": "https://bjjgraph.org/Transitions/Kiss-of-the-Dragon-from-RDLR" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
   "@type": "DefinedTerm",
   "name": "Kiss of the Dragon from RDLR",
   "description": "Kiss of the Dragon from RDLR is an inversion-based back take in which the bottom player rotates underneath a standing opponent from the Reverse De La Riva hook, threading through their legs to emerge behind them and secure back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

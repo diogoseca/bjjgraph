@@ -1,7 +1,7 @@
 {
   "name": "Belly Down Armbar from Turtle",
   "summary": "The belly down armbar from turtle is a prone elbow lock where the top player isolates a turtled opponent's exposed arm, steps over their back, and settles belly-down to hyperextend the trapped elbow under body weight.",
-  "description": "Learn to execute and defend the belly down armbar from turtle in BJJ. Covers arm isolation, step-over transition, prone finishing, and escape paths.",
+  "description": "From Turtle top, the Belly Down Armbar catches a posted or reaching arm. Hold its wrist with both hands, step over their back and flatten your chest.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "from Turtle Attacker",
-    "description": "Execute the belly down armbar from turtle top. Master arm isolation from turtle, step-over transition mechanics, prone weight distribution, and controlled finishing technique.",
+    "description": "Chest pressure on the back comes first in the Belly Down Armbar from Turtle. Secure the exposed arm, step your far leg over, lie flat and arch slowly.",
     "overview": "Attacking with the belly down armbar from turtle requires a fundamentally different approach than the armbar control variant. Rather than transitioning from an already-established supine armbar position, you must first create arm isolation against a turtled opponent whose primary defense is keeping elbows glued to knees. The attack begins with recognizing arm exposure opportunities — a posted hand during a stand-up attempt, an extended arm reaching to fight grips, or an elbow successfully pried from the knee. Once arm isolation is achieved and wrist control is secured, the step-over transition must be executed decisively: stepping your far leg over the opponent's back while pulling the trapped arm through, then settling into the belly-down finishing position. The prone position generates overwhelming pressure through body weight and gravity, requiring minimal muscular effort for the finish. The strategic complexity lies in timing the arm isolation against an opponent who has strong rolling, sitting, and standing escape options available throughout the sequence.",
     "key_principles": [
       "Create arm isolation before committing to the step-over — never step over without secure two-on-one wrist control on the isolated arm",
@@ -154,7 +154,7 @@
       "Step over decisively and settle weight immediately — hesitation during the transition creates escape windows for granby rolls and sit-throughs",
       "Maintain hip-to-elbow connection in the prone position to create the fulcrum needed for effective hyperextension pressure",
       "Pinch knees together in belly-down position to create a vice that prevents arm extraction even against strong retraction attempts",
-      "Finish with controlled back arching and wrist pull rather than explosive jerking — body weight provides the primary force vector"
+      "Finish with controlled back arching and wrist pull rather than explosive jerking — the arch gives all the force you need, not your weight on the arm"
     ],
     "setup_requirements": [
       "Established turtle top control with chest pressure on opponent's upper back limiting their mobility",
@@ -191,7 +191,7 @@
       {
         "step_number": 5,
         "action": "Settle into belly-down position",
-        "description": "As both legs clear the opponent's body, flatten your chest toward the mat and settle your entire body weight directly onto the trapped arm. Position your hips so the back of the opponent's elbow rests against your hip crease or lower abdomen. Pinch your knees together tightly around the arm, creating a vice that prevents extraction. Walk your toes inward toward your hips to stabilize your base.",
+        "description": "As both legs clear the opponent's body, flatten your chest toward the mat and carry your weight on your knees and toes, not on the trapped arm. Position your hips so the back of the opponent's elbow rests against your hip crease or lower abdomen. Pinch your knees together tightly around the arm, creating a vice that prevents extraction. Walk your toes inward toward your hips to stabilize your base.",
         "timing": "1-2 seconds"
       },
       {
@@ -203,7 +203,7 @@
       {
         "step_number": 7,
         "action": "Execute controlled extension finish",
-        "description": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply gradually over several seconds, giving your partner time to recognize the submission and tap before reaching end range.",
+        "description": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Keep your weight on your knees and toes: the arch alone creates all the force you need. Apply it gradually over several seconds, and when the arm is straight or gives no more before that, hold there and wait for the tap.",
         "timing": "2-4 seconds (progressive application)"
       }
     ],
@@ -211,7 +211,7 @@
       {
         "counter": "Granby rolling during the step-over transition to escape arm isolation and recover turtle or guard",
         "effectiveness": "High",
-        "your_response": "The granby roll is most effective during the step-over when your weight momentarily lifts off their back. Counter by maintaining heavy chest pressure until the last moment before stepping, and completing the step-over quickly. If they initiate a granby, follow their roll while maintaining wrist control and look to establish belly-down from the new angle. If grip is lost, disengage and return to turtle top control.",
+        "your_response": "The granby roll is most effective during the step-over when your weight momentarily lifts off their back. Counter by maintaining heavy chest pressure until the last moment before stepping, and completing the step-over quickly. If they initiate a granby, follow their roll with wrist control, let the arm bend, and look to establish belly-down from the new angle. If grip is lost, disengage and return to turtle top control.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -223,13 +223,13 @@
       {
         "counter": "Clasping hands together in gable grip or S-grip to prevent arm extension once belly-down is established",
         "effectiveness": "Medium",
-        "your_response": "Walk your hips closer to their elbow to shorten the lever arm and increase breaking pressure on the grip. Use your legs to pry at their clasped hands by inserting a foot between their arms. Alternatively, rotate their wrist to attack the grip at its weakest angle, or threaten a wristlock on the gripping hand to force release.",
+        "your_response": "Walk your hips closer to their elbow and keep them still there. Use your legs to pry at their clasped hands by inserting a foot between their arms. Alternatively, rotate their wrist to attack the grip at its weakest angle, or threaten a wristlock on the gripping hand to force release. The moment the grip opens, stop: the arm must not shoot straight.",
         "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Turning toward the trapped arm and bridging into the attacker to disrupt prone base and recover guard",
         "effectiveness": "Medium",
-        "your_response": "The belly-down position makes bridging less effective because your body weight drives directly downward through the arm. Maintain heavy hips, squeeze knees tightly, and continue controlled extension. If they generate enough rotation to partially turn, adjust your hip position to maintain the elbow fulcrum against the new angle rather than fighting their rotation.",
+        "your_response": "Keep your knees closed and your base wide, and stop pressing while they turn or bridge: their own movement loads the elbow. Follow with your hips, and press again slowly only once you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -262,7 +262,7 @@
       {
         "error": "Using explosive jerking motions to finish rather than controlled body-weight mechanics",
         "consequence": "High injury risk to training partner from unpredictable force, rapid fatigue without sufficient finishing pressure, and compromised knee pinch as explosive movement destabilizes your prone base",
-        "correction": "Use controlled back arching as the primary force generator while hands maintain wrist position against your chest. The finish comes from body weight and spinal extension, not arm strength. Apply progressively over several seconds."
+        "correction": "Use controlled back arching as the primary force generator while hands maintain wrist position against your chest. The finish comes from the slow arch of your back, not from arm strength and not from your weight on the arm. Apply progressively over several seconds."
       }
     ],
     "training_progressions": [
@@ -279,7 +279,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics",
         "focus": "Prone body positioning and controlled extension from belly-down",
-        "description": "From an already-established belly-down position, practice the finishing mechanics: knee pinch, hip-to-elbow proximity, wrist-to-chest pull, and controlled back arch. Partner taps early. Focus on generating maximum pressure with minimum effort through correct body alignment. Perform 15 repetitions per side with emphasis on progressive application speed."
+        "description": "From an already-established belly-down position, practice the finishing mechanics: knee pinch, hip-to-elbow proximity, wrist-to-chest pull, and controlled back arch. Partner taps early. Focus on correct body alignment, and stop the moment the arm is straight. Perform 15 repetitions per side with emphasis on progressive application speed."
       },
       {
         "phase": "Phase 4: Full Sequence with Graduated Resistance",
@@ -340,7 +340,7 @@
       },
       {
         "question": "What tells you the belly-down position is properly set before you attempt the finish?",
-        "answer": "Your hip crease should be in direct contact with the back of the opponent's elbow or upper arm with zero gap — no daylight visible between your body and their arm. Your knees should be pinched tightly together around the trapped arm creating a secure vice. The opponent's wrist should be pulled tight to your chest centerline with their thumb oriented upward. Your chest should be flat toward the mat with body weight settled through the arm. If any of these elements are missing, adjust before committing to the extension.",
+        "answer": "Your hip crease should be in direct contact with the back of the opponent's elbow or upper arm with zero gap — no daylight visible between your body and their arm. Your knees should be pinched tightly together around the trapped arm creating a secure vice. The opponent's wrist should be pulled tight to your chest centerline with their thumb oriented upward. Your chest should be flat toward the mat with your weight on your knees and toes. If any of these elements are missing, adjust before committing to the extension.",
         "safety_critical": false,
         "answer_line": "Hip crease tight, no gap at elbow",
         "distractors": {
@@ -355,7 +355,7 @@
       },
       {
         "question": "Your opponent granby rolls during your step-over from turtle—what is the correct response?",
-        "answer": "If you have secure wrist control, follow the roll while maintaining your grip and adjust your step-over to match their new angle. Their rotation often actually facilitates completing the belly-down position from the new orientation. If the granby begins before your wrist control is secure, immediately abort the step-over attempt, drive your chest weight back down onto their shoulders to halt the roll, and return to standard turtle top control. Never chase a granby with a loose grip — you will lose both the arm and the position.",
+        "answer": "If you have secure wrist control, follow the roll with your grip closed, let the arm bend, and adjust your step-over to match their new angle. Their rotation often actually facilitates completing the belly-down position from the new orientation. If the granby begins before your wrist control is secure, immediately abort the step-over attempt, drive your chest weight back down onto their shoulders to halt the roll, and return to standard turtle top control. Never chase a granby with a loose grip — you will lose both the arm and the position.",
         "safety_critical": false,
         "answer_line": "If grip secure, follow the roll",
         "distractors": {
@@ -415,7 +415,7 @@
       },
       {
         "question": "They clasp their hands during your belly-down finish from turtle—how do you break the grip?",
-        "answer": "First, walk your hips closer to their elbow to shorten the lever arm, which dramatically increases breaking pressure on the clasped grip. Second, try inserting a foot between their arms to mechanically pry the grip apart using leg strength rather than arm strength. Third, rotate their wrist slightly to attack the grip at its weakest rotational angle. You can also threaten a wristlock on the free hand to force them to release voluntarily. Never attempt to simply overpower the grip by pulling harder with your arms — your legs and body positioning are far stronger grip-breaking tools.",
+        "answer": "First, walk your hips closer to their elbow and keep them still there, so that the arm has little room to move. Second, try inserting a foot between their arms to mechanically pry the grip apart using leg strength rather than arm strength. Third, rotate their wrist slightly to attack the grip at its weakest rotational angle. You can also threaten a wristlock on the free hand to force them to release voluntarily. Never attempt to simply overpower the grip by pulling harder with your arms — your legs and body positioning are far stronger grip-breaking tools. The moment the grip opens, stop: the arm must not shoot straight.",
         "safety_critical": false,
         "answer_line": "Walk hips in, insert foot to pry",
         "distractors": {
@@ -458,7 +458,7 @@
   },
   "defender": {
     "name": "from Turtle Defender",
-    "description": "Defend the belly down armbar from turtle position. Learn recognition cues for the step-over, arm protection techniques, prevention timing, and escape strategies.",
+    "description": "Two hands on your wrist in Turtle warn of the Belly Down Armbar. Keep elbows to knees, and pull the arm back or turn toward it as they step over.",
     "overview": "Defending the belly down armbar from turtle requires maintaining the fundamental turtle defensive structure — elbows tight to knees, chin tucked, rounded back — while recognizing the specific cues that indicate your opponent is transitioning from standard turtle top attacks to the armbar isolation. Your primary defense is prevention: keeping arms tucked in the defensive shell denies the isolation needed to initiate the attack. If an arm becomes exposed and your opponent secures wrist control, the defense shifts to disrupting the step-over transition through explosive movement before the belly-down position establishes. Once the prone position is fully locked in with weight settled on the arm, defensive options narrow dramatically to last-resort scrambles. Understanding the progression from prevention to disruption to escape is critical, as the correct defensive response depends entirely on which phase of the attack you are facing.",
     "key_principles": [
       "Maintain elbows-to-knees defensive structure at all times — arm isolation cannot happen if your elbows stay tight against your knees",
@@ -491,7 +491,7 @@
       },
       {
         "action": "Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble",
-        "when_to_use": "When the belly-down position is already established and prevention is no longer possible — this is the last-resort escape",
+        "when_to_use": "When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
         "risk": "The turn can expose your arm to additional extension pressure if not executed with proper timing and commitment"
@@ -509,7 +509,7 @@
       },
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "If caught in the belly-down position, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard"
+        "how": "If caught in the belly-down position with your elbow still bent, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard"
       }
     ],
     "common_errors": [
@@ -558,7 +558,7 @@
         "distractors": {
           "plausible": [
             "Slap the mat, stay silent",
-            "Signal late, once it locks"
+            "Signal late, once it hurts"
           ],
           "trap": [
             "Roll forward to free the arm"
@@ -597,7 +597,7 @@
       },
       {
         "question": "Why does stacking fail against the belly down armbar, and what should you do instead?",
-        "answer": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. The effective defensive movement is rotational, aimed at breaking the angle between their hips and your elbow, not linear forward pressure.",
+        "answer": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. This works only while your elbow is still bent. Once the arm is straight, do not turn or bridge against it: tap.",
         "safety_critical": false,
         "answer_line": "Turn and bridge toward the arm",
         "distractors": {
@@ -625,7 +625,7 @@
       {
         "phase": "Phase 3: Established Position Escapes",
         "focus": "Escaping after belly-down position is already established",
-        "description": "Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Partner applies progressive finishing pressure at 30-70% to create urgency. Perform 8 escape attempts per side with increasing resistance."
+        "description": "Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Work only while the elbow is bent. Partner adds light pressure and stops the moment the arm is straight; then tap. Perform 8 escape attempts per side."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",

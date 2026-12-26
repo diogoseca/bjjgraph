@@ -4,7 +4,7 @@
 
 ---
 title: "Sasae Tsurikomi Ashi | BJJ Technique | BJJ Graph"
-description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo foot sweep with kuzushi setup, timing, foot placement, and combination attacks from standing."
+description: "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepping ankle while your sleeve and collar grips lift and turn them over it to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sasae Tsurikomi Ashi",
-  "description": "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo foot sweep with kuzushi setup, timing, foot placement, and combination attacks from standing.",
+  "description": "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepping ankle while your sleeve and collar grips lift and turn them over it to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sasae Tsurikomi Ashi", "item": "https://bjjgraph.org/Transitions/Sasae-Tsurikomi-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo f
   "@type": "DefinedTerm",
   "name": "Sasae Tsurikomi Ashi",
   "description": "Sasae Tsurikomi Ashi is a judo propping-drawing ankle throw adapted for BJJ in which the attacker blocks the opponent's advancing ankle with the foot sole while lifting and rotating their upper body, toppling them over that fixed point into top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

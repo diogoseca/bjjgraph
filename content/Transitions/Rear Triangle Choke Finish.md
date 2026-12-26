@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke Finish | BJJ Technique | BJJ Graph"
-description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechanics, angle optimization, and defensive counters for this high-percentage back submission."
+description: "The Rear Triangle Choke Finish squeezes with the legs, not the hands. Walk your hips toward their trapped arm, break their posture and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke Finish",
-  "description": "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechanics, angle optimization, and defensive counters for this high-percentage back submission.",
+  "description": "The Rear Triangle Choke Finish squeezes with the legs, not the hands. Walk your hips toward their trapped arm, break their posture and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechan
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke Finish", "item": "https://bjjgraph.org/Transitions/Rear-Triangle-Choke-Finish" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechan
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke Finish",
   "description": "The Rear Triangle Choke Finish is the culminating blood choke from the rear triangle position, where the attacker squeezes a figure-four leg lock and angles the hips toward the trapped arm to compress both carotid arteries simultaneously.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

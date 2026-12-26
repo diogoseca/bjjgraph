@@ -4,7 +4,7 @@
 
 ---
 title: "Return to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Learn Return to Outside Ashi transition from Ushiro. Recapture standard leg entanglement after opponent's inversion. Success: Beginner 30%, Advanced 65%."
+description: "Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. Pin the free leg, then drive the trapped knee back until they face you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Return to Outside Ashi transition from Ushiro. Recapture sta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Return to Outside Ashi",
-  "description": "Learn Return to Outside Ashi transition from Ushiro. Recapture standard leg entanglement after opponent\u0027s inversion. Success: Beginner 30%, Advanced 65%.",
+  "description": "Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. Pin the free leg, then drive the trapped knee back until they face you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Return to Outside Ashi transition from Ushiro. Recapture sta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Return to Outside Ashi", "item": "https://bjjgraph.org/Transitions/Return-to-Outside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Return to Outside Ashi transition from Ushiro. Recapture sta
   "@type": "DefinedTerm",
   "name": "Return to Outside Ashi",
   "description": "Return to Outside Ashi is a positional recapture transition in which the top leg-locker reverses an opponent's inversion out of ushiro ashi-garami, driving the trapped knee back to re-establish the mechanically superior outside ashi-garami for heel hook finishing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

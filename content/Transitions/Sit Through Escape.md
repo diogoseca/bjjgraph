@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through Escape | BJJ Technique | BJJ Graph"
-description: "Master Sit Through Escape from Crab Ride. Wrestling-based hip rotation technique to recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Sit Through Escape leaves Crab Ride. Put your weight on the hands and the far knee, clear the hook, then swing the leg through and face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Sit Through Escape from Crab Ride. Wrestling-based hip rota
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through Escape",
-  "description": "Master Sit Through Escape from Crab Ride. Wrestling-based hip rotation technique to recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Sit Through Escape leaves Crab Ride. Put your weight on the hands and the far knee, clear the hook, then swing the leg through and face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Sit Through Escape from Crab Ride. Wrestling-based hip rota
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Through Escape", "item": "https://bjjgraph.org/Transitions/Sit-Through-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Sit Through Escape from Crab Ride. Wrestling-based hip rota
   "@type": "DefinedTerm",
   "name": "Sit Through Escape",
   "description": "The Sit Through Escape is a wrestling-based guard recovery from Crab Ride bottom where you load your base, drop the near-side hip, and swing the trapped leg through the opponent's hook to arrive face-to-face in open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

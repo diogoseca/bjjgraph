@@ -1,7 +1,7 @@
 {
   "name": "Shin-to-Shin from Headquarters",
   "summary": "Shin-to-Shin from Headquarters is a guard-recovery transition where the bottom player, pinned under headquarters passing pressure, inserts their free shin across the passer's lead shin to arrest forward momentum and rebuild an offensive open guard.",
-  "description": "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-by-step guide to inserting shin connection, disrupting passing pressure, and establishing guard.",
+  "description": "Shin-to-Shin from Headquarters lets you stop their pass from underneath. You hip escape as their weight shifts and set your shin across their lead shin.",
   "tags": [
     "bjj",
     "transition",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "Shin-to-Shin from Headquarters Attacker",
-    "description": "Master the Shin-to-Shin entry from Headquarters bottom. Learn timing, shin insertion mechanics, grip sequences, and follow-up transitions to escape systematic passing pressure.",
+    "description": "Shin-to-Shin from Headquarters breaks their chain of knee cuts and leg drags. Grip first, escape your hips toward the posted leg and push up with your shin.",
     "overview": "As the attacker executing Shin-to-Shin from Headquarters, you are the bottom player trapped in a systematically disadvantageous position. The top player's headquarters structure is designed to funnel you into progressively worse positions through knee cuts, leg drags, and toreando passes. Your objective is to break this cycle by proactively inserting your free shin across their posting leg's shin, establishing a perpendicular connection that arrests their passing system and creates an entirely new positional dynamic in your favor. This requires precise timing, efficient hip movement, and coordinated grip work to exploit the brief windows that appear when the top player adjusts weight distribution to initiate specific passes. The transition demands patience to wait for the correct moment rather than forcing insertion against full pressure, combined with explosive execution once the window appears.",
     "key_principles": [
       "Wait for weight shifts rather than forcing insertion against full headquarters pressure - the timing window appears when opponent initiates a passing direction",

@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over from X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Step Over pass from X-Guard. Recognition cues, defensive responses, and counter-attack strategies for retaining guard or reversing position."
+description: "During the Step Over from X-Guard they balance on one foot. Lift and sweep then, keep your grip on the trapped ankle, or change to Single Leg X-Guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over from X-Guard Defender",
-  "description": "Defend and counter the Step Over pass from X-Guard. Recognition cues, defensive responses, and counter-attack strategies for retaining guard or reversing position.",
+  "description": "During the Step Over from X-Guard they balance on one foot. Lift and sweep then, keep your grip on the trapped ankle, or change to Single Leg X-Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

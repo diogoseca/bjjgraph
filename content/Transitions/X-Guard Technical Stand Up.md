@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Technical Stand Up | BJJ Technique | BJJ Graph"
-description: "Master the X-Guard Technical Stand Up in BJJ. Complete guide covering posting mechanics, hip drive timing, and progressions for standing from X-Guard."
+description: "The X-Guard Technical Stand Up freezes their base with your hooks, posts a hand behind your hip and brings you to your feet still holding their leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the X-Guard Technical Stand Up in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Technical Stand Up",
-  "description": "Master the X-Guard Technical Stand Up in BJJ. Complete guide covering posting mechanics, hip drive timing, and progressions for standing from X-Guard.",
+  "description": "The X-Guard Technical Stand Up freezes their base with your hooks, posts a hand behind your hip and brings you to your feet still holding their leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the X-Guard Technical Stand Up in BJJ. Complete guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard Technical Stand Up", "item": "https://bjjgraph.org/Transitions/X-Guard-Technical-Stand-Up" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the X-Guard Technical Stand Up in BJJ. Complete guide cover
   "@type": "DefinedTerm",
   "name": "X-Guard Technical Stand Up",
   "description": "The X-Guard Technical Stand Up is a low-risk transition where the bottom player uses X-Guard leg control to momentarily freeze a standing opponent's base, posts a hand, and drives the hips up to standing while retaining single-leg control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

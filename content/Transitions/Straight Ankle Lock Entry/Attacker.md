@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Straight Ankle Lock Entry, your outside leg first crosses their hip line to block retreat. The inside leg then threads behind their far knee."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Entry Attacker",
-  "description": "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Straight Ankle Lock Entry, your outside leg first crosses their hip line to block retreat. The inside leg then threads behind their far knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -347,7 +347,7 @@ Expand entry beyond inverted guard by starting from De La Riva, Single Leg X, an
 
 <p class="section-subtitle">What are the safety concerns for Straight Ankle Lock Entry?</p>
 
-The straight ankle lock targets the Achilles tendon and ankle joint, which are vulnerable to acute injury if excessive force is applied or if the technique is executed with poor alignment. Always apply finishing pressure gradually during training, allowing your partner time to tap before the joint reaches its end range. Avoid explosive cranking motions that can cause ligament damage faster than your partner can signal submission. Partners with pre-existing ankle, foot, or Achilles tendon injuries should communicate these before drilling. The inverted inverted position also carries neck and cervical spine risk if you are stacked while inverted - tap immediately if your neck is compressed during a failed entry rather than fighting through the stack. Release all pressure instantly when your partner taps and reset cleanly before the next repetition.
+The straight ankle lock targets the Achilles tendon and ankle joint, which are vulnerable to acute injury if excessive force is applied or if the technique is executed with poor alignment. Always apply finishing pressure gradually during training, allowing your partner time to tap before the joint reaches its end range. Avoid explosive cranking motions that can cause ligament damage faster than your partner can signal submission. Partners with pre-existing ankle, foot, or Achilles tendon injuries should communicate these before drilling. The inverted position also carries neck and cervical spine risk if you are stacked while inverted - tap immediately if your neck is compressed during a failed entry rather than fighting through the stack. Release all pressure instantly when your partner taps and reset cleanly before the next repetition.
 
 </section>
 

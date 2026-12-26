@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Mount to Technical Mount transition in BJJ. Learn recognition cues, defensive timing, and techniques to prevent positional advancement or recover guard."
+description: "Against Mount to Technical Mount, react as their weight shifts. Clamp your knees together to block the hook, or frame on the hip and escape to half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Technical Mount Defender",
-  "description": "Defend against the Mount to Technical Mount transition in BJJ. Learn recognition cues, defensive timing, and techniques to prevent positional advancement or recover guard.",
+  "description": "Against Mount to Technical Mount, react as their weight shifts. Clamp your knees together to block the hook, or frame on the hip and escape to half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

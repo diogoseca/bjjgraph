@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Entry from Inverted Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "From Inverted Guard, the Kneebar Entry sends your outside leg behind their lead leg. Catch heel and ankle, squeeze the thigh and only then extend."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
     {
       "@type": "HowToStep",
       "name": "Hip rotation entry",
-      "text": "Explosively rotate your hips so that your hip crease positions directly behind their knee joint. Your body should turn perpendicular to their leg, with your belly facing toward their hip. This rotation is the critical moment - it must be fast and committed.",
+      "text": "Explosively rotate your hips so that your hip crease lands just above their kneecap. Your body should turn perpendicular to their leg, with your belly facing toward their foot. This rotation is the critical moment - it must be fast and committed.",
       "position": 3
     },
     {
@@ -51,7 +51,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
     {
       "@type": "HowToStep",
       "name": "Bridge hips for extension",
-      "text": "With heel secured and knees pinched, bridge your hips upward while pulling their foot toward your chest. The extension pressure comes from your hip driving against the back of their knee. Apply pressure gradually, allowing time for tap.",
+      "text": "With heel secured and knees pinched, bridge your hips upward while pulling their foot toward your chest. The extension pressure comes from your hip driving in just above their kneecap. Apply pressure gradually, allowing time for tap.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
       "name": "What is the most critical mechanical detail during the hip rotation phase?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The rotation must position your hip crease directly behind their knee joint with your belly facing toward their hip. This creates the fulcrum necessary for hyperextension. The rotation must be both explosive and complete - partial rotation leaves your hips at a wrong angle where extension pressure goes sideways rather than directly against the knee joint, making the finish impossible."
+        "text": "The rotation must set your hip crease just above their kneecap with your belly facing toward their foot. This creates the fulcrum necessary for hyperextension. The rotation must be both explosive and complete - partial rotation leaves your hips at a wrong angle where extension pressure goes sideways rather than directly against the knee joint, making the finish impossible."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
       "name": "Which direction should force be applied during the finishing extension?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Force is applied perpendicular to the long axis of their femur, driving your hips upward and forward against the back of their knee while simultaneously pulling their heel and ankle toward your chest. The combined vector creates hyperextension at the knee joint. The force comes primarily from hip bridge and back arch - not from arm pulling alone - making it a full-body mechanical advantage."
+        "text": "Force is applied perpendicular to the long axis of their femur, driving your hips upward and forward just above their kneecap while simultaneously pulling their heel and ankle toward your chest. The combined vector creates hyperextension at the knee joint. The force comes primarily from hip bridge and back arch - not from arm pulling alone - making it a full-body mechanical advantage."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Entry from Inverted Guard Attacker",
-  "description": "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "From Inverted Guard, the Kneebar Entry sends your outside leg behind their lead leg. Catch heel and ankle, squeeze the thigh and only then extend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -198,9 +198,9 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
 
 <section id="overview" class="content-section">
 
-The Kneebar Entry from Inverted Guard Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.
+The Kneebar Entry from Inverted Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.
 
-This technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to position the back of their knee directly against your hip crease - the optimal fulcrum point for kneebar mechanics.
+This technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to set your hip crease just above their kneecap - the optimal fulcrum point for kneebar mechanics.
 
 From a systematic perspective, the Kneebar Entry from Inverted Guard functions as both a submission threat and a sweep setup. Even if the opponent defends the kneebar by straightening their leg or stepping back, your position often converts directly into X-Guard or Single Leg X entries. This chain-attack potential makes the technique valuable beyond just the submission itself - it forces defensive reactions that open other attacking pathways.
 
@@ -238,7 +238,7 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 
 <p class="section-subtitle">What are the key principles for executing Kneebar Entry from Inverted Guard?</p>
 
-- Hip positioning beneath opponent's knee creates the fulcrum for hyperextension - your hip crease contacts the back of their knee
+- Hip positioning at opponent's knee creates the fulcrum for hyperextension - your hip crease sits just above their kneecap
 - Control the heel and ankle first before attempting to extend - grip security determines finishing success
 - The inversion must be committed and explosive - half-measures allow opponent to step away or sprawl
 - Pinch your knees together to prevent them from pulling their leg free during the finish
@@ -273,10 +273,10 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 
 1. **Identify target leg**: From inverted guard with hips elevated, identify which of opponent's legs is weight-bearing and will remain stationary. This is typically their lead leg when they're preparing to pass or engage. Your attack will be directed at this leg specifically.
 2. **Thread outside leg**: Shoot your outside leg (the leg furthest from their target leg) behind their knee, hooking the back of their leg with your calf or ankle. This threading motion initiates your entry and prevents them from simply stepping away from your attack.
-3. **Hip rotation entry**: Explosively rotate your hips so that your hip crease positions directly behind their knee joint. Your body should turn perpendicular to their leg, with your belly facing toward their hip. This rotation is the critical moment - it must be fast and committed.
+3. **Hip rotation entry**: Explosively rotate your hips so that your hip crease lands just above their kneecap. Your body should turn perpendicular to their leg, with your belly facing toward their foot. This rotation is the critical moment - it must be fast and committed.
 4. **Secure heel control**: As your hips rotate into position, your hands grip their heel and ankle, pulling their foot tight to your chest. Use a figure-four grip or clasped hands around the heel. Without heel control, they will extract their leg before you can finish.
 5. **Pinch knees together**: Squeeze your knees together around their thigh to prevent leg extraction and to keep their knee joint aligned with your hip crease. The thigh should be trapped between your legs with their knee positioned at your hip bone level.
-6. **Bridge hips for extension**: With heel secured and knees pinched, bridge your hips upward while pulling their foot toward your chest. The extension pressure comes from your hip driving against the back of their knee. Apply pressure gradually, allowing time for tap.
+6. **Bridge hips for extension**: With heel secured and knees pinched, bridge your hips upward while pulling their foot toward your chest. The extension pressure comes from your hip driving in just above their kneecap. Apply pressure gradually, allowing time for tap.
 
 
 </section>
@@ -301,7 +301,7 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 <p class="section-subtitle">How might your opponent counter Kneebar Entry from Inverted Guard?</p>
 
 - **Step back and disengage before entry completes** (Effectiveness: High) - Your Response: Follow with rolling motion to maintain leg contact, or convert to Single Leg X or X-Guard entry as they retreat → Leads to [[Positions/Inverted Guard]]
-- **Straighten leg and pull foot toward their hips to prevent heel control** (Effectiveness: Medium) - Your Response: Maintain hip pressure and transition to calf slicer if they straighten, or adjust angle to recapture heel control → Leads to [[Positions/Inverted Guard]]
+- **Straighten leg and pull foot toward their hips to prevent heel control** (Effectiveness: Medium) - Your Response: Maintain hip pressure and finish the kneebar slowly if they straighten, or adjust angle to recapture heel control → Leads to [[Positions/Inverted Guard]]
 - **Sprawl heavily to flatten your inverted position** (Effectiveness: Medium) - Your Response: If you sense the sprawl coming, abort entry and Granby roll to guard recovery before being flattened → Leads to [[Positions/Side Control]]
 - **Turn toward you and drive knee to mat to kill the angle** (Effectiveness: Medium) - Your Response: Use their turn to transition to inside ashi garami on the same leg - their rotation often exposes better entanglement → Leads to [[Positions/Inverted Guard]]
 
@@ -355,7 +355,7 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 <p class="section-subtitle">How do you train Kneebar Entry from Inverted Guard (Attacker)?</p>
 
 **Week 1-2** - Entry mechanics
-Practice the hip rotation and leg threading motion with a cooperative partner standing stationary. Focus on achieving correct body positioning with hip crease behind knee. No resistance, no finishing - purely positional drilling.
+Practice the hip rotation and leg threading motion with a cooperative partner standing stationary. Focus on achieving correct body positioning with the hip crease just above the kneecap. No resistance, no finishing - purely positional drilling.
 
 **Week 3-4** - Grip security and timing
 Add heel control sequence to entry drill. Partner provides light resistance by attempting to pull foot free. Work on timing entries to partner's weight shifts. Introduction of correct extension mechanics with controlled pressure.

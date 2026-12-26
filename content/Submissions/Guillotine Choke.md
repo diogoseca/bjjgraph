@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Guillotine Choke in BJJ with step-by-step execution, safety protocols, and variations. Complete guide for attacking and defending this versatile choke."
+description: "The Guillotine Choke wraps your forearm under their chin to press on the neck and windpipe. You can use it from guard, standing or when their posture breaks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Guillotine Choke",
-  "description": "Master the Guillotine Choke in BJJ with step-by-step execution, safety protocols, and variations. Complete guide for attacking and defending this versatile choke.",
+  "description": "The Guillotine Choke wraps your forearm under their chin to press on the neck and windpipe. You can use it from guard, standing or when their posture breaks.",
   "alternateName": ["Mae Hadaka Jime"],
   "sameAs": ["https://en.wikipedia.org/wiki/Guillotine_choke", "https://www.wikidata.org/wiki/Q2889695"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
@@ -29,7 +29,7 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Choke", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke" }
   ]
 }
@@ -101,7 +101,7 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
   "@type": "DefinedTerm",
   "name": "Guillotine Choke",
   "description": "The Guillotine Choke is a front-headlock blood choke that wraps the attacker's forearm under the opponent's chin to compress the carotid arteries and windpipe, finishable from guard, standing, the clinch, or broken-posture scrambles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

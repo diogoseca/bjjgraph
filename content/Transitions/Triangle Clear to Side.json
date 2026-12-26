@@ -1,6 +1,6 @@
 {
   "name": "Triangle Clear to Side",
-  "description": "Learn Triangle Clear to Side escape in BJJ. Step-by-step body triangle clearing from Back Control defense to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Triangle Clear to Side opens a Body Triangle. Attack the foot locked behind the knee, not the squeeze of the thighs, then turn to face them.",
   "tags": [
     "bjj",
     "transition",
@@ -83,7 +83,7 @@
   ],
   "attacker": {
     "name": "Triangle Clear to Side Attacker",
-    "description": "How to execute Triangle Clear to Side in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "From the bottom of a Body Triangle, Triangle Clear to Side guards your neck first. Then find which leg crosses, bridge and use a hand on the lock.",
     "overview": "Triangle Clear to Side is a critical defensive escape from the body triangle position where you systematically dismantle the figure-four leg lock and transition laterally to achieve side position relative to your opponent. Unlike explosive scramble-based escapes, this technique uses precise mechanical attacks against the triangle lock structure itself, targeting the foot tucked behind the opponent's knee to break the configuration and allow you to rotate your hips toward the mat and establish a side-facing position.\n\nThe technique is most effective when the opponent's triangle is positioned on the lower ribs, creating breathing restriction that demands a methodical but urgent response. By turning toward the triangle leg side, you reduce the effective squeezing angle while simultaneously positioning your hands to attack the lock. The lateral escape direction is critical because it avoids the common trap of trying to back out or roll, both of which play into the body triangle holder's control structure.\n\nStrategically, this escape pairs with neck defense as a dual-priority system. You must protect your neck from rear naked choke and collar attacks throughout the clearing process while simultaneously working the leg configuration. Successful execution lands you in side-facing position where you can establish frames, recover guard, or work to a more neutral engagement. The technique is a high-value skill for anyone competing against back-attack specialists who favor the body triangle over traditional hooks.",
     "key_principles": [
       "Attack the lock mechanics rather than fighting the squeeze: target the foot behind the knee, not the thigh pressure, to dismantle the figure-four structure efficiently",
@@ -364,7 +364,7 @@
   },
   "defender": {
     "name": "Triangle Clear to Side Defender",
-    "description": "How to defend against Triangle Clear to Side in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Keeping your Body Triangle means pulling the ankle deeper behind your knee. When their hand leaves the throat to work the lock, attack the choke.",
     "overview": "As the defender in Triangle Clear to Side, you are the back control player maintaining the body triangle who must prevent your opponent from dismantling the figure-four leg lock and escaping to side position. Your body triangle represents one of the most dominant control configurations in BJJ, and your goal is to maintain this control while continuing to threaten submissions. The challenge is that your opponent is systematically attacking the structural weakness of the lock at the ankle, and you must counter their clearing attempts while simultaneously hunting for finishes.\n\nYour defensive methodology operates on two parallel tracks: lock maintenance and submission pressure. Every time your opponent redirects a hand from neck defense to attack your triangle, they create a window for choke entries. Conversely, every time they bridge to create space for the clearing attempt, they momentarily reduce their defensive structure. The key insight is that their escape attempts are not purely defensive actions but rather create offensive opportunities for you if you read the timing correctly.\n\nSuccessful defense requires understanding when to prioritize re-locking the triangle versus capitalizing on the exposed neck. If your opponent is methodical and patient, focus on tightening the lock and adjusting your angle to make their clearing attempts fail. If they are desperate and rushing, exploit the defensive gaps their urgency creates. The body triangle defender who can seamlessly alternate between positional maintenance and submission attacks forces the escaping player into an impossible dual-priority problem that compounds with fatigue and breathing restriction.",
     "key_principles": [
       "Maintain chest-to-back connection throughout their escape attempts to limit the space they can generate with bridging and to preserve your upper body control for submission threats",

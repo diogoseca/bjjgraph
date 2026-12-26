@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering grip mechanics, off-balancing principles, and timing for this high-percentage guard sweep."
+description: "The Collar Sleeve Sweep pairs a cross collar grip with their sleeve. With a foot on the hip and a hook behind the far leg, tip them over into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve Sweep",
-  "description": "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering grip mechanics, off-balancing principles, and timing for this high-percentage guard sweep.",
+  "description": "The Collar Sleeve Sweep pairs a cross collar grip with their sleeve. With a foot on the hip and a hook behind the far leg, tip them over into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Sleeve Sweep", "item": "https://bjjgraph.org/Transitions/Collar-Sleeve-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering
   "@type": "DefinedTerm",
   "name": "Collar Sleeve Sweep",
   "description": "The Collar Sleeve Sweep is a high-percentage gi guard sweep where the bottom player pairs a cross-collar grip with a same-side sleeve grip to generate rotational off-balancing that topples the opponent and lets the sweeper come up to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Break Clinch",
-  "description": "Master the clinch break in BJJ. Complete guide to grip fighting, frame creation, and separation techniques to escape clinch control and return to standing.",
+  "description": "To Break Clinch, win inside position, strip their strongest grip and wedge both forearms into their chest, then push off and circle out to an angle.",
   "tags": [
     "bjj",
     "transition",
@@ -122,7 +122,7 @@
   ],
   "attacker": {
     "name": "Break Clinch Attacker",
-    "description": "Complete guide to executing the clinch break in BJJ. Learn frame creation, grip stripping, explosive separation, and lateral movement to escape clinch control and return to standing.",
+    "description": "When you Break Clinch, pummel inside and deal with their main grip first. Sink your base, shove off their collarbones with both forearms and step off line.",
     "overview": "Executing the clinch break requires a systematic approach that combines grip fighting, structural framing, and explosive separation into one coordinated sequence. As the person initiating the break from the disadvantaged clinch position, your primary objective is to neutralize your opponent's controlling grips, establish inside frames that prevent them from maintaining chest-to-chest proximity, and then create enough distance through a decisive push-off and footwork combination that the opponent cannot immediately re-engage. The break must be treated as an active offensive technique with specific mechanical steps rather than a panicked retreat, because undisciplined separation creates vulnerability to snap-downs, level changes, and follow-up takedown entries. Success depends on reading when the opponent's weight is committed and timing the separation to exploit moments of overextension or grip transition.",
     "key_principles": [
       "Address the opponent's dominant grip before attempting separation, as pushing against an anchored opponent wastes energy and exposes you to counters",
@@ -396,7 +396,7 @@
   },
   "defender": {
     "name": "Break Clinch Defender",
-    "description": "Complete guide to preventing clinch breaks in BJJ. Learn grip maintenance, re-engagement timing, snap-down counters, and pressure techniques to maintain clinch control against separation attempts.",
+    "description": "When they try to Break Clinch on you, keep an anchor grip and step after them. Pummel back inside or snap them down while their arms reach to push off.",
     "overview": "Defending against the clinch break means maintaining your clinch control when your opponent attempts to create separation and disengage to standing distance. As the clinch controller, your objective is to keep the engagement at close range where your superior grips, head position, and body pressure give you access to takedowns, throws, and other offensive transitions. The defender must read the precursors to a break attempt, including grip stripping, frame creation, and backward weight shifts, and preemptively counter these actions before full separation occurs. Successful defense relies on maintaining at least one strong anchor point on the opponent at all times, following their movement with immediate forward pressure, and having counter-attacks ready that capitalize on the mechanical vulnerabilities inherent in the break attempt. The best clinch defenders turn their opponent's escape attempts into offensive opportunities through well-timed snap-downs, level changes, and grip transitions.",
     "key_principles": [
       "Maintain at least one strong anchor grip at all times so the opponent cannot create complete separation regardless of their frame strength",

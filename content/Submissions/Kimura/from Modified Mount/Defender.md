@@ -39,7 +39,7 @@ description: "Defend the Kimura from Modified Mount effectively. Recognize grip 
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker to close the shoulder angle and reduce rotational pressure",
-      "text": "Late stage — if the figure-four is locked and the wrist is being driven toward the mat. Turn your body to face the attacker to reduce the effective rotation angle. If successful: Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble",
+      "text": "Late stage — the figure-four is locked but the wrist is not yet pinned; once it is pinned and the turn begins, tap. Turn your body to face the attacker to reduce the effective rotation angle. If successful: Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble",
       "position": 4
     }
   ],
@@ -137,19 +137,19 @@ description: "Defend the Kimura from Modified Mount effectively. Recognize grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Modified Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Modified-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Modified-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Modified-Mount/Defender"
     }
   ]
 }
@@ -244,7 +244,7 @@ Defending the Kimura from Modified Mount requires understanding that the opponen
 - You feel the attacker's second hand sliding under your elbow or tricep area, attempting to thread the figure-four grip
 - Attacker begins incrementally walking your wrist away from your body using small hand-over-hand movements (paint brush technique)
 - You feel the figure-four grip lock around your arm — your wrist controlled by one hand and the attacker's other hand gripping their own wrist under your elbow
-- Attacker drives your wrist toward the mat beside your head while increasing chest pressure to prevent you from turning
+- Attacker drives your wrist toward the mat beside your hip while increasing chest pressure to prevent you from turning
 
 
 </section>
@@ -296,7 +296,7 @@ Defending the Kimura from Modified Mount requires understanding that the opponen
 
 ### 4. Turn into the attacker to close the shoulder angle and reduce rotational pressure
 
-- **When to use**: Late stage — if the figure-four is locked and the wrist is being driven toward the mat. Turn your body to face the attacker to reduce the effective rotation angle.
+- **When to use**: Late stage — the figure-four is locked but the wrist is not yet pinned; once it is pinned and the turn begins, tap. Turn your body to face the attacker to reduce the effective rotation angle.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble
 - **Risk**: The across-body knee may prevent effective turning. If only partially successful, you may end up in a worse position with the Kimura still locked.
@@ -356,7 +356,7 @@ Bridge explosively toward the posted leg when both of the attacker's hands are c
 ### 4. Waiting too long to tap once the wrist is pinned to the mat and rotation begins
 
 - **Consequence**: The shoulder joint can suffer partial rotator cuff tears or labral damage in less than one second of aggressive rotation. Pain signals often arrive after the damage is already done.
-- **Correction**: Once the wrist is pinned and rotation pressure begins, tap immediately if you cannot turn into the attacker within the first second. Training longevity depends on recognizing this point of no return.
+- **Correction**: Once the wrist is pinned and rotation pressure begins, tap immediately; the time to turn into the attacker is before that. Training longevity depends on recognizing this point of no return.
 
 
 

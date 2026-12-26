@@ -139,7 +139,7 @@ Each role object (top or bottom) contains these keys:
 | # | Key | Description |
 |---|-----|-------------|
 | 1 | `name` | Role name (e.g., "Mount Top") |
-| 2 | `description` | SEO meta description (140-180 chars) |
+| 2 | `description` | SEO meta description (140-160 chars) |
 | 3 | `overview` | 400+ word narrative |
 | 4 | `state_properties` | Point value, position type, risk level, energy cost |
 | 5 | `state_invariants` | 3+ anatomical/positional conditions that must hold |

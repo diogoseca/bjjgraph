@@ -1,7 +1,7 @@
 {
   "name": "Triangle Escape Position",
   "slug": "triangle-escape-position",
-  "description": "Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender's posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels.",
+  "description": "The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out.",
   "variant_uniqueness": "Finisher versus escaper triangle exchange",
   "summary": "Triangle Escape Position is the live triangle exchange where the bottom-role guard player finishes the choke or chains to armbar, omoplata, and back control, while the top-role caught player postures, stacks, and works arm extraction to survive and pass the guard.",
   "overview": "Triangle Escape Position represents one of the most critical defensive scenarios in Brazilian Jiu-Jitsu, where a practitioner finds themselves caught in an opponent's triangle choke configuration and must execute immediate, systematic defensive techniques to prevent submission while creating opportunities for positional recovery. This position demands mastery of defensive hierarchy: first maintaining consciousness through breathing space preservation, then establishing posture to reduce choking pressure, then systematically dismantling the triangle structure through proper mechanical understanding. Unlike many defensive positions where time can work in the defender's favor, the triangle escape scenario becomes progressively more dangerous as the attacking practitioner refines their angle and tightness, making decisive technical action essential within a narrow window of opportunity.\n\nThe position is genuinely two-sided: the bottom role is the triangle attacker - the guard player on their back with legs locked, finishing the choke or chaining to armbar, omoplata, and the back - while the top role is the caught defender, postured up and stacking to survive the choke and pass the legs. The two perspectives are mirror images of the same exchange, sharing the same triangle mechanics but pursuing opposite goals, so understanding one sharpens execution of the other. Success requires deep understanding of the triangle's structural mechanics - how the legs create a closed loop that combines blood restriction with structural control, how angle optimization dramatically increases finishing probability, and how the trapped arm serves as both a fulcrum for the choke and a potential target for armbar transitions.\n\nThe escape methodology follows a strict hierarchy that cannot be shortcut without dramatically reducing success probability: emergency space creation to maintain blood flow and consciousness, postural recovery to establish defensive structure and reduce immediate danger, hip control to prevent angle optimization that perfects the submission, systematic weakening of the triangle lock through proper pressure application, arm extraction only after sufficient space is created, and finally transition to improved position or guard passing to convert defense into offense. Each phase must be executed with technical precision, as attempting to skip phases or rush the escape typically results in either submission or exposure to secondary attacks including armbars and omoplatas.\n\nTriangle escape training serves broader pedagogical purposes beyond the specific technique, teaching practitioners critical lessons about remaining calm under extreme submission pressure, executing systematic defensive sequences when panic would be the natural response, understanding biomechanical principles that apply across multiple submission escapes, and developing the mental toughness required for high-level competition where defensive competence often determines match outcomes. The position also teaches the importance of prevention over cure, as escaping triangles from fully locked positions against skilled opponents remains among the lowest percentage defensive scenarios in BJJ.",
@@ -362,7 +362,7 @@
       }
     ],
     "name": "Triangle Escape Position Top",
-    "description": "Master escaping the triangle from top position. Complete guide covering posture recovery, arm extraction, and stack passes with 40-70% success rates across skill levels.",
+    "description": "Triangle Escape Position Top is the caught side. Straighten up, make space at the neck first, keep the elbow tight and only then pull the arm out.",
     "tags": [
       "bjj",
       "position",
@@ -790,7 +790,7 @@
       }
     ],
     "name": "Triangle Escape Position Bottom",
-    "description": "Master finishing the triangle from the attacking guard position in BJJ. Complete guide covering angle, posture control, the choke finish, and chaining to armbar, omoplata, and the back with 50-75% success rates across skill levels.",
+    "description": "Triangle Escape Position Bottom is the side with the legs locked. Win the angle before you squeeze, pull the head down and pin the wrist to your chest.",
     "tags": [
       "bjj",
       "position",

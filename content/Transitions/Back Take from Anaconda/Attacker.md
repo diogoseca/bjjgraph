@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking strategy for Back Take from Anaconda. Learn grip transition timing, hook insertion sequences, and systematic conversion from choke threat to dominant back control."
+description: "For the Back Take from Anaconda, keep your chest on their back while you open the choke. Take the seat belt at once and follow their turn hook by hook."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacking strategy for Back Take from Anaconda. Learn g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Anaconda Attacker",
-  "description": "Master the attacking strategy for Back Take from Anaconda. Learn grip transition timing, hook insertion sequences, and systematic conversion from choke threat to dominant back control.",
+  "description": "For the Back Take from Anaconda, keep your chest on their back while you open the choke. Take the seat belt at once and follow their turn hook by hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the attacking strategy for Back Take from Anaconda. Learn g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

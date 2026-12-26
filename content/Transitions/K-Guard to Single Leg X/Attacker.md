@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard to Single Leg X Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the K-Guard to Single Leg X transition as the attacking guard player. Complete guide covering hook mechanics, timing windows, execution steps, and chain attacks for converting K-Guard into a dominant sweeping and leg attack platform."
+description: "In K-Guard to Single Leg X, you trade the inverted hook for an ankle wrap, get your hips under them and then take upper body grips to start sweeping."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the K-Guard to Single Leg X transition as the attacking gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard to Single Leg X Attacker",
-  "description": "Master the K-Guard to Single Leg X transition as the attacking guard player. Complete guide covering hook mechanics, timing windows, execution steps, and chain attacks for converting K-Guard into a dominant sweeping and leg attack platform.",
+  "description": "In K-Guard to Single Leg X, you trade the inverted hook for an ankle wrap, get your hips under them and then take upper body grips to start sweeping.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the K-Guard to Single Leg X transition as the attacking gua
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

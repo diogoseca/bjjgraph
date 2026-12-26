@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Harness Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Short Choke from Harness in BJJ. Recognition cues, hand fighting sequences, and escape paths from back control."
+description: "Defending the Short Choke from Harness is urgent before their hand finds the sleeve. Keep two hands on that arm, or peel the fingers off the cloth in time."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Learn to defend and escape the Short Choke from Harness in BJJ. Re
       "name": "What defensive options are available against the Short Choke at different stages of completion?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if pressure increases, tap immediately."
+        "text": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if it does not open at once, tap immediately."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Short Choke from Harness in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Harness Defender",
-  "description": "Learn to defend and escape the Short Choke from Harness in BJJ. Recognition cues, hand fighting sequences, and escape paths from back control.",
+  "description": "Defending the Short Choke from Harness is urgent before their hand finds the sleeve. Keep two hands on that arm, or peel the fingers off the cloth in time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Learn to defend and escape the Short Choke from Harness in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Harness",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness/Defender"
     }
   ]
 }
@@ -216,7 +216,7 @@ Defending the Short Choke from Harness requires early recognition and systematic
 - **When to use**: When the choking arm is partially across but not yet locked with the sleeve grip, and you have enough hip mobility to initiate rotation
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escapes back control entirely and recovers to a neutral guard position where the choke threat is eliminated
-- **Risk**: Incomplete rotation may allow the opponent to secure a deeper choke or follow the turn to maintain back control
+- **Risk**: Incomplete rotation may allow the opponent to secure a deeper choke or follow the turn to maintain back control; if the sleeve grip locks and does not open at one try, tap
 
 ### 4. Hip escape and clear hooks to create distance and disrupt the choking angle
 
@@ -280,7 +280,7 @@ Successfully strip the choking arm using two-on-one control and rotate toward th
 ### 4. Ignoring the sleeve grip once established and only fighting against the forearm pressure on the neck
 
 - **Consequence**: The sleeve anchor prevents the arm from being stripped even with strong two-handed fighting, allowing the choke to progressively tighten with each squeeze
-- **Correction**: If the hand reaches the sleeve, immediately redirect both hands to breaking the sleeve grip connection before attempting to address the forearm position on the neck
+- **Correction**: If the hand reaches the sleeve, immediately put both hands on the sleeve grip, not on the forearm: one try. If it does not open and both sides of your neck are pressed, tap
 
 
 
@@ -296,10 +296,10 @@ Successfully strip the choking arm using two-on-one control and rotate toward th
 Partner slowly sets up the Short Choke while the defender practices recognizing the arm movement patterns and maintaining two-on-one grip control. No resistance from the defender on escapes. Focus entirely on hand positioning, chin tuck timing, and identifying the moment the sleeve feed begins.
 
 **Phase 2: Grip Stripping and Escape Timing** - Breaking the choke grip at each stage of completion
-Partner establishes the choke to varying degrees of completion while the defender practices stripping at each stage: before crossing, after crossing but before sleeve insertion, and after sleeve grip is secured. Practice the turn and hip escape at each defensive checkpoint.
+Partner sets the choke to varying degrees of completion, without squeezing, while the defender practices stripping at each stage: before crossing, after crossing but before sleeve insertion, and after sleeve grip is secured. Practice the turn and hip escape at each defensive checkpoint.
 
 **Phase 3: Live Defensive Sparring** - Full resistance defense and escape under pressure
-Start from harness bottom against a partner actively attacking with the Short Choke at full intensity. Defend and escape under realistic resistance. Track success rates at each defensive stage to identify where your defense breaks down and focus future training on those specific checkpoints.
+Start from harness bottom against a partner actively attacking with the Short Choke at full speed up to the sleeve grip, closing it slowly. Defend and escape under realistic resistance. Track success rates at each defensive stage to identify where your defense breaks down and focus future training on those specific checkpoints.
 
 
 

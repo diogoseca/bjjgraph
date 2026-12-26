@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Step Over to Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Step Over to Mount starts from the top of Inverted Guard. Pin the near leg, lift your lead leg high over their hips and then bring the trailing leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Step Over to Mount in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over to Mount Attacker",
-  "description": "How to execute Step Over to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Step Over to Mount starts from the top of Inverted Guard. Pin the near leg, lift your lead leg high over their hips and then bring the trailing leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Step Over to Mount in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

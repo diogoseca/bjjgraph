@@ -4,7 +4,7 @@
 
 ---
 title: "Clamp Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi."
+description: "Clamp Guard Bottom keeps your shin across their bicep and both hands free. Angle your hips away and pick the armbar, triangle or omoplata from how they pull."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clamp Guard Bottom",
-  "description": "Master Clamp Guard in BJJ. Complete guide to trapping opponent's arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi.",
+  "description": "Clamp Guard Bottom keeps your shin across their bicep and both hands free. Angle your hips away and pick the armbar, triangle or omoplata from how they pull.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Clamp Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Clamp-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Clamp-Guard/Bottom"
     }
   ]
 }

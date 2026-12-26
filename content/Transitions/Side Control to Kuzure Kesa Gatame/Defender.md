@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and prevent the side control to Kuzure Kesa Gatame transition in BJJ. Recognition cues, arm-protection timing, and escape strategies."
+description: "Side Control to Kuzure Kesa Gatame hunts your near arm. Pin that elbow to your ribs, frame on their hip as they shift or turn in and reach for their back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kuzure Kesa Gatame Defender",
-  "description": "How to defend and prevent the side control to Kuzure Kesa Gatame transition in BJJ. Recognition cues, arm-protection timing, and escape strategies.",
+  "description": "Side Control to Kuzure Kesa Gatame hunts your near arm. Pin that elbow to your ribs, frame on their hip as they shift or turn in and reach for their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

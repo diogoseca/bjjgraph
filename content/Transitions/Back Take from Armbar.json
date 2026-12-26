@@ -1,6 +1,6 @@
 {
   "name": "Back Take from Armbar",
-  "description": "Master the back take from armbar control in BJJ. Learn to convert failed armbar attempts into dominant back control using systematic grip and hook transitions.",
+  "description": "The Back Take from Armbar is for when they turn into you to save the arm. Free the leg over their face, hook as they rotate and wrap a seat belt grip.",
   "summary": "Back Take from Armbar is a chain-attack transition where the attacker abandons a well-defended armbar and exploits the opponent's defensive rotation to thread hooks and secure dominant back control.",
   "tags": [
     "bjj",
@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Back Take from Armbar Attacker",
-    "description": "Learn to execute the back take from armbar control in BJJ. Step-by-step guide covering grip transitions, hook threading, and timing for converting armbar defense into dominant back control.",
+    "description": "The Back Take from Armbar gives up a well defended arm. Change your wrist grip, lift the leg off their face and slide a hook in as they roll toward you.",
     "overview": "The attacker's role in the Back Take from Armbar centers on recognizing when the armbar finish is no longer the highest-percentage option and capitalizing on the opponent's defensive rotation to secure the most dominant position in grappling. This requires abandoning a partially successful submission attempt in favor of positional advancement, which demands both technical precision and tactical discipline. The attacker must manage a complex grip transition from armbar control to back control grips while simultaneously threading hooks and maintaining enough contact to prevent the opponent from escaping during the position change.\n\nSuccess depends on reading the opponent's defensive commitment accurately. The attacker who waits too long loses the transition window as the opponent settles into a stable defensive position, while the attacker who moves too early gives up a viable armbar attempt. The optimal timing occurs when the opponent has committed to turning but has not yet completed their rotation to a safe position, creating a brief window where the back is accessible and the opponent's defensive momentum can be redirected into your positional control.",
     "key_principles": [
       "Recognize defensive turning as opportunity for positional advancement rather than a frustrating obstacle to the armbar finish",
@@ -421,7 +421,7 @@
   },
   "defender": {
     "name": "Back Take from Armbar Defender",
-    "description": "Learn to defend the back take from armbar position in BJJ. Recognize transition cues, block hook insertion, and exploit the grip change window to escape or prevent back exposure.",
+    "description": "Defending the Back Take from Armbar, do not turn too far as you save your arm. Lie back flat, hip away during their grip change or pinch elbows to hips.",
     "overview": "The defender's role in the Back Take from Armbar requires recognizing when the attacker is shifting from arm isolation to back control and responding before the transition is complete. This is a critical defensive skill because the back take from armbar capitalizes on the defender's own turning motion, meaning the very movements used to defend the armbar create the vulnerability the attacker exploits. The defender must balance armbar defense with back take prevention, understanding that excessive turning without awareness gives up the back, while insufficient turning fails to address the armbar threat.\n\nThe transition window between armbar control and back control represents a brief moment of reduced control where the attacker is between grip configurations. An alert defender can exploit this gap to create distance, block hooks, or reverse the positional exchange entirely. The key is recognizing the attacker's intent shift through tactile and visual cues, then applying the appropriate defensive response before the attacker can establish the seatbelt grip and hooks that make back control escape significantly more difficult.",
     "key_principles": [
       "Recognize grip changes and weight shifts that signal the attacker is transitioning from armbar to back take",

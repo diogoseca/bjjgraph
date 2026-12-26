@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the escape from twister side control in BJJ. Complete guide covering frame creation, leg extraction, and systematic escape mechanics for bottom players."
+description: "Escape Twister Side Control deals with your spine first: grab your own knee or thigh to stop the twist, then frame and start to free the trapped leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the escape from twister side control in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Twister Side Control",
-  "description": "Master the escape from twister side control in BJJ. Complete guide covering frame creation, leg extraction, and systematic escape mechanics for bottom players.",
+  "description": "Escape Twister Side Control deals with your spine first: grab your own knee or thigh to stop the twist, then frame and start to free the trapped leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the escape from twister side control in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Twister Side Control", "item": "https://bjjgraph.org/Transitions/Escape-Twister-Side-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the escape from twister side control in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Escape Twister Side Control",
   "description": "Escape Twister Side Control is a systematic bottom-player escape from the 10th Planet twister side pin that prioritizes spinal protection, then upper-body frames, then leg extraction to reach turtle or recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -231,10 +231,10 @@ byte ratchet at once; `--set-floors --reason` moves one, `--update` never touche
 `validate:build-shape` the committed build census + bundle hashes + the distinct-value collapse
 detector (PR only, via `e2e-full.yml`: a content edit legitimately moves it, so re-seed in the same
 PR with `validate:build-shape:update`) · `validate:seo`
-crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: none after the
-built commit or the clock, ≥5 UTC days, ≥99% dated; and `sitemap-index.xml`'s files, one per family
+crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: its
+source's date in Git, none after HEAD or the clock, ≥99% dated; and `sitemap-index.xml`'s files, one per family
 (`regenerate:sitemaps`), add up to `sitemap.xml` (both deploys, e2e-full) ·
-`validate:internal-links` every internal link of the built site reaches a page it emitted, 0 dead
+`validate:internal-links` every link and JSON-LD address of the built site reaches its page, 0 dead
 (both deploys, e2e-full) ·
 `validate:headers` cache/security headers · `validate:redirect-limits` the built `_redirects`
 through an exact port of Cloudflare's parser (it loads 100 wildcard rules, and every rule after
@@ -511,8 +511,8 @@ content are inputs to what the bots write, and a change here changes their outpu
 | workflow | trigger | what it does |
 |---|---|---|
 | `ci-validate.yml` | PR, push to dev | schemas, units, ordinals, MC viability, graph ratchet, **this file's budget + refs** |
-| `e2e-full.yml` | PR, push to dev, weekly, manual | five core shards, `e2e:gen` vs its ledger, `@curated` keyed |
-| `e2e-gen.yml` | weekly, manual | `e2e:gen` on dev vs its ledger; all win chances |
+| `e2e-full.yml` | PR, push to dev, weekly, manual | ten core shards, `e2e:gen` vs its ledger, `@curated` keyed |
+| `e2e-gen.yml` | weekly, manual | `e2e:gen` on dev vs its ledger; win chances |
 | `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time; production adds Lighthouse and IndexNow |
 | `share-pictures.yml` | push to dev | draws both deploys' share pictures |
 | `content-improvement-bot.yml` † | Sat 18:00 UTC | improves 2 content files: select by git age → validate → Claude fills TODOs → revalidate (3 tries) → regenerate → PR |

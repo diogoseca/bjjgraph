@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Tripod Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, execution, timing, and counter strategies for this foundational high-percentage open guard sweep."
+description: "The Feet on Hips Tripod Sweep pushes their hip with one foot, hooks the near ankle with the other and pulls the far ankle so they fall backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, executio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Tripod Sweep",
-  "description": "Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, execution, timing, and counter strategies for this foundational high-percentage open guard sweep.",
+  "description": "The Feet on Hips Tripod Sweep pushes their hip with one foot, hooks the near ankle with the other and pulls the far ankle so they fall backward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, executio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Feet on Hips Tripod Sweep", "item": "https://bjjgraph.org/Transitions/Feet-on-Hips-Tripod-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, executio
   "@type": "DefinedTerm",
   "name": "Feet on Hips Tripod Sweep",
   "description": "The Feet on Hips Tripod Sweep is an open-guard sweep where the bottom player pushes one hip with a foot, hooks the near ankle, and pulls the far ankle to collapse the standing opponent's base backward.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Twister in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Twister Entry turns Cross Body Ride into Twister Control. Deepen the seatbelt, thread your near leg, pull the heel back and close a figure four."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Twister in BJJ. Attacking perspective with setup, e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Entry Attacker",
-  "description": "How to execute Twister in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Twister Entry turns Cross Body Ride into Twister Control. Deepen the seatbelt, thread your near leg, pull the heel back and close a figure four.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Twister in BJJ. Attacking perspective with setup, e
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

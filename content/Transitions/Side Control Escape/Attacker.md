@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Side Control Escape in BJJ. Systematic frame-based escape with bridge-shrimp mechanics, hip rotation, and guard recovery sequences."
+description: "For a Side Control Escape, set your bottom forearm on their hip and keep your chin tucked. Bridge off your feet, shrimp out and rebuild guard in stages."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control Escape Attacker",
-  "description": "How to execute Side Control Escape in BJJ. Systematic frame-based escape with bridge-shrimp mechanics, hip rotation, and guard recovery sequences.",
+  "description": "For a Side Control Escape, set your bottom forearm on their hip and keep your chin tucked. Bridge off your feet, shrimp out and rebuild guard in stages.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

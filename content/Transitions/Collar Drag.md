@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag | BJJ Technique | BJJ Graph"
-description: "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation."
+description: "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag",
-  "description": "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation.",
+  "description": "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Drag", "item": "https://bjjgraph.org/Transitions/Collar-Drag" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@type": "DefinedTerm",
   "name": "Collar Drag",
   "description": "The Collar Drag is a standing BJJ technique where you pull an opponent's collar or neck across their centerline while controlling their opposite arm, rotating them off-balance to open a path to back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -172,7 +172,7 @@ Strategically, the Collar Drag occupies a central role in standing exchanges bec
 
 - **Create tension and load the grips**: Pull both grips slightly toward you to create tension in their upper body. This loading phase disgui...
 
-- **Explosive collar pull across centerline**: Violently pull the collar grip across their body toward your left hip while simultaneously pushing o...
+- **Explosive collar pull across centerline**: Violently pull the collar grip across their body toward your right hip while simultaneously pushing ...
 
 - **Step offline at 45-degree angle**: As you pull the collar, step your left foot outside and past their right foot at a 45-degree angle, ...
 
@@ -190,7 +190,7 @@ Strategically, the Collar Drag occupies a central role in standing exchanges bec
 
 - **Failing to step offline at proper 45-degree angle, instead pulling straight back**
   - Consequence: Opponent maintains ability to face you and counter; you end up in neutral position or worse, exposing yourself to their takedown attempts
-  - Correction: Drill footwork separately: as you pull collar to your left, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward.
+  - Correction: Drill footwork separately: as you pull collar to your right, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward.
 
 - **Releasing grips too early before securing back position or follow-up control**
   - Consequence: Opponent easily spins back to face you; loses the advantage created by the initial drag

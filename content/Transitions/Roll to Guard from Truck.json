@@ -1,7 +1,7 @@
 {
   "name": "Roll to Guard from Truck",
   "summary": "Roll to Guard from Truck is a forward rolling escape from truck bottom that converts the opponent's forward attacking pressure into rotational momentum to free the trapped leg and recover half guard or open guard.",
-  "description": "Master the Roll to Guard escape from Truck position in BJJ. Complete guide covering timing, rolling mechanics, leg extraction, and guard recovery.",
+  "description": "Roll to Guard from Truck leaves before the attack is set. Push their boot off your hip, roll forward as they lean in and pull your trapped leg free on the way.",
   "tags": [
     "bjj",
     "truck escape",
@@ -125,7 +125,7 @@
   ],
   "attacker": {
     "name": "Roll to Guard from Truck Attacker",
-    "description": "Complete guide to executing the Roll to Guard escape from Truck bottom. Master the timing, rolling mechanics, leg extraction, and guard recovery to escape this dangerous position.",
+    "description": "Roll to Guard from Truck asks you to tuck your chin, push their boot away and post a hand. Then roll over your shoulder and face them with your frames.",
     "overview": "As the attacker executing the Roll to Guard, you are the bottom player in the truck position working to escape a highly dangerous leg entanglement. Your primary objective is to use a controlled forward rolling motion to extract your trapped leg from the opponent's figure-four configuration and recover an established guard position. Success requires reading your opponent's weight distribution, timing the roll to their forward commitment, and maintaining defensive awareness throughout the transition. The technique converts defensive survival energy into offensive guard recovery by channeling the opponent's rotational pressure into escape momentum.",
     "key_principles": [
       "Time the roll to the opponent's forward weight shift during attack setups rather than fighting against their base",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Roll to Guard from Truck Defender",
-    "description": "Defend against the Roll to Guard escape from Truck top position. Recognize escape attempts early, maintain boot pressure, and counter with back control transitions.",
+    "description": "The Roll to Guard from Truck needs a posting hand. From the top, keep your boot heavy on their hip, take the far arm and sprawl back to flatten them.",
     "overview": "As the defender in the Roll to Guard from Truck, you are the top player maintaining the truck position and working to prevent the bottom player from escaping via a forward roll to guard recovery. Your primary objectives are maintaining boot pressure that locks the leg entanglement, recognizing the rolling escape attempt before it develops momentum, and either preventing the roll entirely or following it to transition into back control. Understanding the timing and mechanics of this escape allows you to shut it down at multiple stages or convert the escape attempt into an even more dominant position.",
     "key_principles": [
       "Maintain constant boot pressure on the hip as the primary mechanism preventing the roll from loosening the leg entanglement",

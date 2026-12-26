@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap to Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Learn hip rotation mechanics, arm control retention, and pressure transfer for dominant pinning control."
+description: "Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk your feet in an arc until you face their legs and settle into a heavy reverse scarf hold."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap to Ushiro Kesa Gatame",
-  "description": "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Learn hip rotation mechanics, arm control retention, and pressure transfer for dominant pinning control.",
+  "description": "Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk your feet in an arc until you face their legs and settle into a heavy reverse scarf hold.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Trap to Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kimura-Trap-to-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Le
   "@type": "DefinedTerm",
   "name": "Kimura Trap to Ushiro Kesa Gatame",
   "description": "Kimura Trap to Ushiro Kesa Gatame is a top-position transition that converts a defended figure-four arm lock into the chest-crushing Ushiro Kesa Gatame pin by pivoting the hips 180 degrees around the grip while retaining arm control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

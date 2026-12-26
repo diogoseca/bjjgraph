@@ -1,7 +1,7 @@
 {
   "name": "Escape from Russian Cowboy",
   "summary": "The Escape from Russian Cowboy is a single-hook back-defense sequence in which the bottom player protects the neck, strips the leg hook, and frames to recover guard or reverse to side control top rather than feeding the opponent's truck entry.",
-  "description": "Master escaping Russian Cowboy in BJJ. Complete guide covering frame creation, hook removal, guard recovery, and reversal techniques from back control.",
+  "description": "Escape from Russian Cowboy protects the neck first, then peels the seatbelt grip, clears the single hook and turns in, to come out on top in Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Escape from Russian Cowboy Attacker",
-    "description": "Step-by-step guide to escaping Russian Cowboy position in BJJ. Learn frame creation, hook extraction, hip escape mechanics, and reversal techniques from this back control variant.",
+    "description": "The Escape from Russian Cowboy posts your near elbow as a frame once the seatbelt is stripped. Push the hooking ankle off, shrimp away and turn to face them.",
     "overview": "As the bottom player executing the Escape from Russian Cowboy, your objective is to systematically dismantle the top player's asymmetric control structure. The escape begins with immediate neck defense and hand fighting to prevent submission, followed by creating frames that generate the space needed for hip movement. Your key advantage is the single-hook configuration—unlike full back control, you only need to address one leg hook, which allows you to direct your escape efforts more efficiently. The critical decision point is choosing between turning into the opponent's free leg side for a guard recovery or executing a roll underneath for a full reversal to side control top. Both pathways require the same initial sequence of neck defense, grip stripping, and frame establishment before diverging at the execution phase.",
     "key_principles": [
       "Address the neck first—protect against chokes through chin tuck and two-on-one hand fighting before any positional escape movement",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Escape from Russian Cowboy Defender",
-    "description": "Defensive guide to maintaining Russian Cowboy against escape attempts. Learn retention techniques, escape recognition, and counter-strategies from the top position.",
+    "description": "Against the Escape from Russian Cowboy, keep your chest on their back and fix the seatbelt at once when it slips. Let your hook move with their hips.",
     "overview": "As the Russian Cowboy top player defending against the escape, your objective is to maintain your asymmetric control structure while preventing the bottom player from creating the frames and space needed to turn or roll out of position. Your primary defensive tools are chest pressure maintenance, seatbelt grip retention, and hook depth management. When the escape begins, you must decide between re-consolidating Russian Cowboy control or advancing to full back control by inserting the second hook. The key is following the bottom player's movement rather than fighting it statically—use their escape momentum to either maintain position or transition to an even more dominant control configuration. Recognizing escape attempts early through tactile and visual cues allows you to preemptively adjust before the escape gains momentum.",
     "key_principles": [
       "Maintain constant chest-to-back pressure as the primary control mechanism that prevents the bottom player from creating escape frames",

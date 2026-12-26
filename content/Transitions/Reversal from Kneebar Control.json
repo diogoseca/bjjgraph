@@ -1,6 +1,6 @@
 {
   "name": "Reversal from Kneebar Control",
-  "description": "Master the reversal from kneebar control in BJJ. Step-by-step guide covering escape mechanics, timing, and transitions to dominant side control position.",
+  "description": "The reversal from kneebar control uses your grip on their leg as a sweep handle. Threaten the finish, watch how they defend and drive up into Side Control.",
   "summary": "The reversal from kneebar control is a bottom-position sweep where the leg-entangled player redirects their kneebar grips and hooks into off-balancing leverage, coming on top to establish side control instead of forcing the finish.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Reversal from Kneebar Control Attacker",
-    "description": "Learn to execute the reversal from kneebar control bottom in BJJ. Complete guide covering sweep mechanics, timing windows, and transitions to side control top.",
+    "description": "A reversal from kneebar control starts with a real threat to their knee. When they post to defend, change your leg hooks and drive forward to come up.",
     "overview": "The reversal from kneebar control requires the bottom player to redirect their leg entanglement from a submission-seeking tool into a positional advancement platform. Rather than fighting exclusively for the kneebar finish, the attacker uses existing grips and leg hooks to create sweeping leverage against the opponent's base. The key insight is recognizing when the kneebar finish probability drops below an acceptable threshold and immediately redirecting energy into the sweep. This demands strong proprioceptive awareness of the opponent's weight distribution and defensive reactions, combined with the mechanical ability to generate forward or rotational momentum from the bottom position while maintaining control of the entangled leg.",
     "key_principles": [
       "Maintain leg grip control throughout the reversal - the kneebar grip becomes your sweep handle",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Reversal from Kneebar Control Defender",
-    "description": "Learn to defend against the reversal from kneebar control in BJJ. Recognition cues, defensive options, and strategies for maintaining position against sweep attempts from leg entanglements.",
+    "description": "On top in a kneebar, watch their hips for the reversal from kneebar control. Scoot back on your hands, pull your leg out as grips change or flatten them.",
     "overview": "Defending the reversal from kneebar control requires the top player to recognize when the bottom player transitions from a kneebar submission attempt to a sweeping motion. The defender must maintain base and positional integrity while simultaneously managing the kneebar threat and preventing the sweep. The key challenge is that both threats demand different defensive responses: kneebar defense involves bending the knee and resisting extension, while sweep defense requires maintaining a strong posting base with forward weight distribution. Recognizing the moment of transition allows the defender to shift from kneebar defense to base maintenance before the sweep gains momentum, turning the attacker's positional gambit into an opportunity for leg extraction and top position consolidation.",
     "key_principles": [
       "Recognize the transition from kneebar attack to sweep attempt by reading changes in hip movement and grip pressure",

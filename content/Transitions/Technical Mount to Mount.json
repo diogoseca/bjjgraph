@@ -1,6 +1,6 @@
 {
   "name": "Technical Mount to Mount",
-  "description": "Master Technical Mount to Mount consolidation in BJJ. Learn leg retraction mechanics, pressure maintenance, and escape prevention for dominant mount cycling.",
+  "description": "Technical Mount to Mount brings your posted leg back once the armbar or back take has passed. Drive your weight forward first, then slide the foot back.",
   "summary": "Technical Mount to Mount is a positional consolidation that retracts the posted leg back into a symmetric full-mount base, preserving top dominance when armbar and back-take threats from the asymmetric technical mount have been defended.",
   "tags": [
     "bjj",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Technical Mount to Mount Attacker",
-    "description": "Learn to consolidate from Technical Mount to full Mount in BJJ. Step-by-step guide covering leg retraction mechanics, pressure maintenance, and counter-prevention strategies.",
+    "description": "Use Technical Mount to Mount when the submission chance is gone. Crossface first, keep the sliding foot on the mat and settle both knees into Mount.",
     "overview": "From the attacker's perspective, the Technical Mount to Mount transition is a strategic positional reset that preserves dominant control when submission opportunities have been successfully defended. The transition requires retracting the posted leg from its asymmetric Technical Mount position back to standard bilateral mount base while maintaining constant pressure on the opponent's torso. The primary challenge is executing the leg movement without creating exploitable windows—the weight redistribution during retraction briefly reduces downward pressure, and experienced defenders will time their hip escapes to this exact moment.\n\nSuccessful execution depends on three sequential priorities: establishing upper body control before moving the legs, committing forward hip pressure to pin the opponent's torso during the retraction, and immediately settling into a consolidated mount base upon completion. The entire transition should take less than two seconds, with the period of reduced control compressed to a fraction of that time. The attacker must read the defender's energy and defensive posture before initiating—if the defender is actively fighting, a slower pressure-based retraction is safer, while a passive or exhausted defender permits a quicker switch.",
     "key_principles": [
       "Control before movement: Establish dominant upper body grips and crossface pressure before initiating any leg retraction to prevent the defender from capitalizing on the transition",

@@ -1,7 +1,7 @@
 {
   "name": "Wrist Lock",
-  "summary": "The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard top against an opponent's posting, planted hands.",
-  "description": "Finish the Wrist Lock (mão de vaca) from closed guard top: flexion mechanics on planted hands, finishing steps, and defense. Success: 30/45/60%.",
+  "summary": "The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard bottom against an opponent's posting, planted hands.",
+  "description": "The Wrist Lock, or mão de vaca, bends a planted hand toward the forearm. Pin the palm flat, trap the elbow and fold slowly: the joint is small.",
   "tags": [
     "bjj",
     "submission",
@@ -153,7 +153,7 @@
   ],
   "attacker": {
     "name": "Wrist Lock Attacker",
-    "description": "Finish the Wrist Lock (mão de vaca) from closed guard: trap the planted hand, fold the palm into flexion against the forearm, and finish safely with minimal motion.",
+    "description": "Your Wrist Lock from Closed Guard punishes a straight, planted hand. Clamp its palm to your sternum or hip, block the elbow and fold the wrist slowly.",
     "overview": "As the attacker, your job is to recognize a straight, planted, or gripping hand and convert it into a wrist lock with as little movement as possible. The wrist lock is a flexion attack: you bend the opponent's palm down toward the inside of their own forearm until the carpal joint reaches its end range. The single most important detail is that you must control the elbow line so the opponent cannot relieve the lock by bending their arm or rotating their shoulder. Pin their palm flat against a solid surface — most often your own sternum or the mat — then drive their fingertips toward their wrist crease while keeping their forearm from following. Because the wrist has almost no range, success is about precision and stability rather than power, and a posturing opponent who is pushing hard into you is actually feeding their own wrist into the lock.",
     "key_principles": [
       "The wrist lock is flexion: bend the opponent's palm toward the inside of their forearm, not away from it",
@@ -204,14 +204,14 @@
       },
       {
         "step_number": 6,
-        "action": "Close the angle to end range",
-        "description": "Continue the flexion smoothly until the opponent's wrist reaches its end range, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating.",
+        "action": "Close the angle to firm resistance",
+        "description": "Continue the flexion smoothly until you feel firm resistance in the opponent's wrist, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating.",
         "timing": "The finishing phase, applied slowly"
       },
       {
         "step_number": 7,
         "action": "Finish and release on the tap",
-        "description": "Apply the final increment of flexion over a couple of seconds and release the instant the opponent taps, allowing their hand to return to neutral without snapping it back.",
+        "description": "Hold there without adding flexion, wait for the tap, and release the instant it comes, allowing their hand to return to neutral without snapping it back.",
         "timing": "Final phase, always with safety priority"
       }
     ],
@@ -477,7 +477,7 @@
   },
   "defender": {
     "name": "Wrist Lock Defender",
-    "description": "Defend the Wrist Lock (mão de vaca): recognize the flexion attack on a posting hand, free the wrist by bending the elbow, and tap early to protect the small joint.",
+    "description": "A stiff hand planted inside Closed Guard invites the Wrist Lock. Bend your elbow toward your body to unload the wrist, then posture and drive forward.",
     "overview": "As the defender, you are usually the top player posturing inside closed guard with a planted hand that has just been isolated. The wrist lock attacks your hand by folding it into flexion against your own forearm, so your defense centers on never leaving a stiff, straight, exposed hand for the opponent to trap. The single most important escape principle is that the wrist lock dies when the elbow bends: if you can bend your arm and bring your elbow toward your own body, your forearm follows your hand and the joint unloads. Recognition has to be early because the wrist has almost no range — by the time you feel sharp pain, you are already at the finish. Keep your hands moving and your fingers active rather than posting stiffly, retract a trapped hand by bending the elbow, and if the lock is sealed and your hand is genuinely pinned, tap early. No grip, posture, or position is worth a wrist injury from a joint with so little margin.",
     "key_principles": [
       "The wrist lock dies when the elbow bends — pulling your elbow toward your body unloads the joint",

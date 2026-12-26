@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Side Control to Knee on Belly transition in BJJ. Learn optimal timing, grip transfers, and explosive knee placement for dynamic top advancement."
+description: "Side Control to Knee on Belly swaps chest pressure for a knee across their torso in one quick hip pop, with your far leg posted wide for base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Side Control to Knee on Belly transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Knee on Belly",
-  "description": "Master the Side Control to Knee on Belly transition in BJJ. Learn optimal timing, grip transfers, and explosive knee placement for dynamic top advancement.",
+  "description": "Side Control to Knee on Belly swaps chest pressure for a knee across their torso in one quick hip pop, with your far leg posted wide for base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Side Control to Knee on Belly transition in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Knee on Belly", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Side Control to Knee on Belly transition in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Side Control to Knee on Belly",
   "description": "Side Control to Knee on Belly is a top-game transition where the controlling player briefly trades chest-to-chest pressure to drive a knee across the opponent's torso, upgrading static side control into a mobile, point-scoring attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

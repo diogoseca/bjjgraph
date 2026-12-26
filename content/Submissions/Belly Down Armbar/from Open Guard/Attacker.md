@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Open Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the belly down armbar finish from open guard. Step-by-step grip isolation, hip angle creation, prone rotation mechanics, and progressive finishing pressure."
+description: "Belly Down Armbar from Open Guard: put two hands on the reaching arm, turn square across their body, then roll face down and never let the pull go slack."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
     {
       "@type": "HowToStep",
       "name": "Complete the prone position",
-      "text": "Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Walk your feet closer to your hips to establish a strong bridge base, keeping your toes planted and your core braced for the finishing pressure application.",
+      "text": "Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips touch the arm without pressing, your weight on your knees and feet, keeping your toes planted and your core braced for the finishing pressure application.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure progressively",
-      "text": "With your body prone and hips elevated, bridge upward gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Make micro-adjustments by raising your hips in small increments. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint.",
+      "text": "With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight or gives no more before that, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "name": "Belly Down Armbar: what does the finish mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down armbar finish targets the elbow joint by hyperextending it beyond its natural range of motion. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip bridge pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage."
+        "text": "The belly down armbar finish targets the elbow joint by straightening it to its end; past straight it is hyperextended. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "name": "Why is the belly-down rotation considered the point of no escape for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the attacker completes the belly-down rotation with knees squeezed and wrist pinned to the chest, the defender loses their primary escape options. They cannot stack because the attacker is prone. The hitchhiker escape becomes extremely difficult because the rotation direction has already moved past the escape window. The mechanical advantage of the hip bridge from the prone position makes even very small upward movements generate significant hyperextension pressure on the elbow joint."
+        "text": "Once the attacker completes the belly-down rotation with knees squeezed and wrist pinned to the chest, the defender loses their primary escape options. They cannot stack because the attacker is prone. The hitchhiker escape becomes extremely difficult because the rotation direction has already moved past the escape window. The mechanical advantage of the hips pressing down from the prone position makes even very small movements generate significant hyperextension pressure on the elbow joint."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "name": "How should you apply finishing pressure to prevent injury during training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply the hip bridge slowly and progressively, raising your hips in small increments while constantly monitoring for the tap. The belly-down position generates far more force than a standard face-up armbar, so the margin between submission pressure and injury is significantly smaller. Never jerk or spike the hips upward. Allow the training partner adequate time to recognize the submission and tap before increasing pressure further. If uncertain, pause rather than increase force."
+        "text": "Press your hips down slowly and progressively, in small increments while constantly monitoring for the tap. The belly-down position generates far more force than a standard face-up armbar, so the margin between submission pressure and injury is significantly smaller. Never jerk or spike the hips. Allow the training partner adequate time to recognize the submission and tap before increasing pressure further. If uncertain, pause rather than increase force."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "name": "What immediate action must you take when your training partner taps during the belly down finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Release all hip bridge pressure immediately by lowering your hips flat to the mat. Then release the wrist grip and open your knees to free the arm completely. Do not hold the position even momentarily after the tap signal. The extreme mechanical advantage of the prone position means that continued pressure for even a fraction of a second after the tap can cause significant elbow ligament damage that may require months of rehabilitation."
+        "text": "Release all extension pressure immediately by lowering the wrist and taking your hips off the arm. Then release the wrist grip and open your knees to free the arm completely. Do not hold the position even momentarily after the tap signal. The extreme mechanical advantage of the prone position means that continued pressure for even a fraction of a second after the tap can cause significant elbow ligament damage that may require months of rehabilitation."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Open Guard Attacker",
-  "description": "Learn to attack the belly down armbar finish from open guard. Step-by-step grip isolation, hip angle creation, prone rotation mechanics, and progressive finishing pressure.",
+  "description": "Belly Down Armbar from Open Guard: put two hands on the reaching arm, turn square across their body, then roll face down and never let the pull go slack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard/Attacker"
     }
   ]
 }
@@ -215,7 +215,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
 
 <section id="overview" class="content-section">
 
-Executing the belly down armbar finish from open guard requires reading your opponent's passing intentions and converting their forward pressure into an arm isolation opportunity. The key attacking sequence involves securing wrist control with a 2-on-1 grip, cutting a sharp hip angle to create perpendicular alignment, swinging the far leg over the head while maintaining arm tension, and then committing fully to the belly-down rotation. The prone finishing position generates substantial mechanical advantage through hip bridge pressure against the hyperextended elbow, making this one of the most secure armbar finishes available from guard. Success depends on precise timing during the transition from guard retention to offensive attack.
+Executing the belly down armbar finish from open guard requires reading your opponent's passing intentions and converting their forward pressure into an arm isolation opportunity. The key attacking sequence involves securing wrist control with a 2-on-1 grip, cutting a sharp hip angle to create perpendicular alignment, swinging the far leg over the head while maintaining arm tension, and then committing fully to the belly-down rotation. The prone finishing position generates substantial mechanical advantage through hip pressure against the hyperextended elbow, making this one of the most secure armbar finishes available from guard. Success depends on precise timing during the transition from guard retention to offensive attack.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
@@ -296,8 +296,8 @@ Executing the belly down armbar finish from open guard requires reading your opp
 3. **Swing the leg over the head**: Swing your far-side leg over the opponent's head and face, hooking behind their neck or across their shoulder line. Keep your near-side leg tight against their body with your knee clamped against their ribcage to prevent them from posturing up or pulling their arm free. (Timing: 1-2 seconds, smooth and controlled arc)
 4. **Secure the armbar position**: Pinch both knees tightly together around the opponent's upper arm, trapping the bicep between your thighs. Pull the wrist firmly to your chest with both hands, ensuring the thumb side of their hand faces upward toward the ceiling and the elbow joint is aligned against your hip line for extension. (Timing: 1-2 seconds for full position consolidation)
 5. **Initiate the belly-down rotation**: Begin rotating toward the thumb side of the trapped arm by turning your shoulders and hips in a unified motion. Maintain the knee squeeze and wrist control throughout the rotation, using the momentum of the turn to prevent the opponent from following your movement and creating escape angles. (Timing: 1-3 seconds, committed and continuous rotation)
-6. **Complete the prone position**: Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Walk your feet closer to your hips to establish a strong bridge base, keeping your toes planted and your core braced for the finishing pressure application. (Timing: 1-2 seconds to settle into final position)
-7. **Apply finishing pressure progressively**: With your body prone and hips elevated, bridge upward gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Make micro-adjustments by raising your hips in small increments. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint. (Timing: 2-5 seconds, slow and progressive only)
+6. **Complete the prone position**: Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips touch the arm without pressing, your weight on your knees and feet, keeping your toes planted and your core braced for the finishing pressure application. (Timing: 1-2 seconds to settle into final position)
+7. **Apply finishing pressure progressively**: With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight or gives no more before that, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint. (Timing: 2-5 seconds, slow and progressive only)
 
 
 </section>
@@ -324,7 +324,7 @@ Executing the belly down armbar finish from open guard requires reading your opp
 - **Defender stacks forward immediately upon feeling arm isolation, driving weight onto the guard player to compress the attacking structure** (Effectiveness: High) - Your Response: Maintain the foot on hip as a frame and use it to push them back while simultaneously accelerating the hip cut angle — the stack loses effectiveness once you achieve perpendicular alignment → Leads to [[Positions/Open Guard]]
 - **Defender retracts the trapped arm by bending the elbow and pulling it toward their chest before the leg clears their head** (Effectiveness: High) - Your Response: Switch to an omoplata or triangle attempt by using the momentum and angle already established — the arm retraction creates space for these alternative attacks from the same hip angle → Leads to [[Positions/Open Guard]]
 - **Defender postures aggressively and stands tall to strip the guard player's feet off their hips and create distance** (Effectiveness: Medium) - Your Response: Follow their upward movement by elevating your hips and maintaining wrist control — their standing posture actually creates better angles for the leg to swing over the head → Leads to [[Positions/Open Guard]]
-- **Defender turns into the armbar during the belly-down rotation, following the rotation direction to relieve elbow pressure and work to pass** (Effectiveness: Medium) - Your Response: Accelerate the rotation and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised → Leads to [[Positions/Closed Guard]]
+- **Defender turns into the armbar during the belly-down rotation, following the rotation direction to relieve elbow pressure and work to pass** (Effectiveness: Medium) - Your Response: Complete the rotation without pressing on the elbow and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -358,7 +358,7 @@ Executing the belly down armbar finish from open guard requires reading your opp
 ### 5. Applying the finish with a jerking or explosive hip motion rather than progressive pressure
 
 - **Consequence**: Risk of serious elbow injury to training partner and potential disqualification in competition for dangerous submission application
-- **Correction**: Bridge hips upward slowly and progressively — the belly-down position generates enormous force so even small hip movements create significant elbow extension pressure
+- **Correction**: Press your hips down slowly and progressively — the belly-down position generates enormous force so even small hip movements create significant elbow extension pressure
 
 ### 6. Leaving the near-side leg loose against the opponent's body instead of clamping tightly against their ribcage
 

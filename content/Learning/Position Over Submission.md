@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "strategy", "position-over-submission"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Keep control while you attack", "item": "https://bjjgraph.org/Learning/Position-Over-Submission"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "strategy", "position-over-submission"]
   "@type": "DefinedTerm",
   "name": "Keep control while you attack",
   "description": "Before and during a submission attempt, maintain the controls that stop your opponent from escaping the attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

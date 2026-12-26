@@ -4,7 +4,7 @@
 
 ---
 title: "New York Pass to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the New York pass from rubber guard bottom. Learn recognition cues, grip retention, counter-sweeps, and submission threats to maintain guard control."
+description: "When they try the New York Pass to Side Control, hold your shin grip and overhook. Their rising posture or leaving arm can open a sweep or a triangle."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Complete guide to defending against the New York pass from rubber 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Pass to Side Control Defender",
-  "description": "Complete guide to defending against the New York pass from rubber guard bottom. Learn recognition cues, grip retention, counter-sweeps, and submission threats to maintain guard control.",
+  "description": "When they try the New York Pass to Side Control, hold your shin grip and overhook. Their rising posture or leaving arm can open a sweep or a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Complete guide to defending against the New York pass from rubber 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

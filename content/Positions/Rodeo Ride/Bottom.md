@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defend Rodeo Ride position in BJJ. Learn escape fundamentals, guard recovery mechanics, and defensive strategies to prevent back exposure with systematic escape sequences."
+description: "Rodeo Ride Bottom is your turtle under a ride that keeps shifting. Keep elbows tight, leave one arm free to post and move toward guard, not to your feet."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Defend Rodeo Ride position in BJJ. Learn escape fundamentals, guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride Bottom",
-  "description": "Defend Rodeo Ride position in BJJ. Learn escape fundamentals, guard recovery mechanics, and defensive strategies to prevent back exposure with systematic escape sequences.",
+  "description": "Rodeo Ride Bottom is your turtle under a ride that keeps shifting. Keep elbows tight, leave one arm free to post and move toward guard, not to your feet.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Defend Rodeo Ride position in BJJ. Learn escape fundamentals, guar
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rodeo Ride Bottom",
-      "item": "https://bjjgraph.org/Positions/Rodeo-Ride-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rodeo-Ride/Bottom"
     }
   ]
 }

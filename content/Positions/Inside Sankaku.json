@@ -1,7 +1,7 @@
 {
   "name": "Inside Sankaku",
   "slug": "inside-sankaku",
-  "description": "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown.",
+  "description": "Inside Sankaku traps the opponent's leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook.",
   "aliases": [
     "411",
     "Inside Senkaku"
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Inside Sankaku Top",
-    "description": "Master Inside Sankaku top perspective. Complete control mechanics, submission paths, and systematic breakdown of defensive barriers.",
+    "description": "Inside Sankaku Top holds their leg in your figure-four with the hips close. Control the knee line so they cannot rotate, and angle the heel for the hook.",
     "tags": [
       "bjj",
       "position",
@@ -592,7 +592,7 @@
   },
   "bottom": {
     "name": "Inside Sankaku Bottom",
-    "description": "Master Inside Sankaku bottom perspective. Defensive strategies, escape mechanics, and counter-attack options from the defending position.",
+    "description": "Inside Sankaku Bottom is a danger spot with your leg caught. Hide your heel against your own hip, make space before pulling out and never turn toward them.",
     "tags": [
       "bjj",
       "position",
@@ -669,10 +669,10 @@
       {
         "question": "Inside Sankaku bottom: what tells you to tap instead of keep escaping?",
         "answer": "Tap immediately when: (1) opponent has secured a firm two-on-one grip on your heel with their wrist blade positioned against the Achilles, (2) you feel rotational pressure beginning on your heel, or (3) you cannot freely move your foot within their grip. If your heel is still hidden, they don't have grip control, or you can still rotate your foot, escape is possible. The inside heel hook can cause career-ending injury in milliseconds once locked - there is no time to assess mid-submission.",
-        "answer_line": "Tap: blade grip + rotation begins",
+        "answer_line": "Tap once the blade grip is on",
         "distractors": {
           "plausible": [
-            "Tap the moment they touch your foot",
+            "Tap after one more escape attempt",
             "Wait for pain before tapping"
           ],
           "trap": [

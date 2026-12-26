@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to North-South in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Leg Drag to North-South swaps a blocked pass for a new angle. Pin their near arm, release the leg, walk past the shoulder line and settle chest to chest."
 ---
 
 
@@ -45,7 +45,7 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
     {
       "@type": "HowToStep",
       "name": "Clear the shoulder line",
-      "text": "Continue circling until your body crosses perpendicular to their spine. Your chest transitions from their shoulder to directly over their sternum. Control their far arm as it becomes accessible.",
+      "text": "Continue circling until your body lies in line with their spine, facing the other way. Your chest transitions from their shoulder to directly over their sternum. Control their far arm as it becomes accessible.",
       "position": 5
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to North-South Attacker",
-  "description": "How to execute Leg Drag to North-South in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Leg Drag to North-South swaps a blocked pass for a new angle. Pin their near arm, release the leg, walk past the shoulder line and settle chest to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -289,7 +289,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 2. **Secure arm control**: Control opponent's near-side arm by pinning it to the mat with your hand or trapping it against their body with your shoulder pressure. This arm becomes the anchor for your transition.
 3. **Release leg control**: Let go of the dragged leg grip while maintaining upper body pressure. Your chest weight transfers fully to their shoulder and upper chest area to prevent them from turning toward you.
 4. **Circle toward head**: Walk your feet in an arc toward opponent's head while keeping your chest glued to their upper body. Your hips stay low, sliding across the mat rather than lifting. Do not create space.
-5. **Clear the shoulder line**: Continue circling until your body crosses perpendicular to their spine. Your chest transitions from their shoulder to directly over their sternum. Control their far arm as it becomes accessible.
+5. **Clear the shoulder line**: Continue circling until your body lies in line with their spine, facing the other way. Your chest transitions from their shoulder to directly over their sternum. Control their far arm as it becomes accessible.
 6. **Establish north-south control**: Complete the transition by settling chest-to-chest with your hips low and spread wide for base. Control both arms by pinning them with your armpits or gripping their elbows. Your head should be at their hip level.
 
 
@@ -346,7 +346,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 ### 4. Ending in an offset north-south position
 
 - **Consequence**: Opponent can hip escape more easily and submission setups become compromised
-- **Correction**: Ensure you finish directly perpendicular to their spine with chest-to-chest alignment. Your belly button should be over their sternum.
+- **Correction**: Ensure you finish directly in line with their spine with chest-to-chest alignment. Your belly button should be over their sternum.
 
 ### 5. Failing to control arms upon arriving in north-south
 

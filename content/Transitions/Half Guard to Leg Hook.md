@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Leg Hook from Half Guard Top in BJJ. Learn systematic leg hooking mechanics to advance your passing position and control opponent's base."
+description: "Half Guard to Leg Hook works from the top. Pin their upper body, post your free leg and thread the trapped one as a hook that wedges their knees apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Leg Hook from Half Guard Top in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Leg Hook",
-  "description": "Master the Transition to Leg Hook from Half Guard Top in BJJ. Learn systematic leg hooking mechanics to advance your passing position and control opponent\u0027s base.",
+  "description": "Half Guard to Leg Hook works from the top. Pin their upper body, post your free leg and thread the trapped one as a hook that wedges their knees apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Leg Hook from Half Guard Top in BJJ. Lear
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Leg Hook", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Leg-Hook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to Leg Hook from Half Guard Top in BJJ. Lear
   "@type": "DefinedTerm",
   "name": "Half Guard to Leg Hook",
   "description": "Half Guard to Leg Hook is a Half Guard Top transition where the passer threads their trapped leg into a controlling hook beneath the opponent's defending knee, prying the knees apart to build a stable platform for completing the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

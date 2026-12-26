@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Guillotine from Turtle in BJJ. Step-by-step execution from Turtle Top to Guillotine Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Guillotine from Turtle starts with a front headlock on top of Turtle. Set the grip, break their base, then finish standing or pull guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Guillotine from Turtle in BJJ. Step-by-step execution from T
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine from Turtle",
-  "description": "Learn Guillotine from Turtle in BJJ. Step-by-step execution from Turtle Top to Guillotine Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Guillotine from Turtle starts with a front headlock on top of Turtle. Set the grip, break their base, then finish standing or pull guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Guillotine from Turtle in BJJ. Step-by-step execution from T
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine from Turtle", "item": "https://bjjgraph.org/Transitions/Guillotine-from-Turtle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Guillotine from Turtle in BJJ. Step-by-step execution from T
   "@type": "DefinedTerm",
   "name": "Guillotine from Turtle",
   "description": "The Guillotine from Turtle is a front-headlock submission setup where the top player threads an arm under the turtled opponent's exposed neck, clasps the hands, and breaks their base to secure guillotine control before finishing the choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -191,11 +191,11 @@ The guillotine from turtle creates a true dilemma for the bottom player: defend 
 
 - **Break opponent's base**: Drive your chest forward and down into opponent's upper back while pulling up slightly with your gri...
 
-- **Make finishing position decision**: Assess opponent's reaction: if they remain flattened and stationary, consider standing finish with h...
+- **Make finishing position decision**: Assess opponent's reaction: if they remain flattened and stationary, consider the standing finish wi...
 
-- **Execute standing finish (Option A)**: If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Lift opponent...
+- **Execute standing finish (Option A)**: If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Extend your l...
 
-- **Pull guard finish (Option B)**: If opponent attempts to roll or stand, jump your legs around their waist or pull to closed guard. As...
+- **Pull guard finish (Option B)**: If opponent attempts to roll or stand, sit down and pull to closed guard. Go to your back slowly, wi...
 
 
 ### Common Mistakes
@@ -259,7 +259,7 @@ The guillotine from turtle creates a true dilemma for the bottom player: defend 
 
 - **Two-on-one grip strip on the choking wrist, pulling it away from your neck while driving your head through to the opposite side** - When: Mid-stage when attacker has arm around neck but has not yet connected their hands together. There is a brief window between arm threading and grip consolidation where stripping is effective.
 
-- **Explosive granby roll away from the choking arm to invert and recover guard position** - When: When attacker's weight is committed forward and high on your back during the base-breaking phase. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.
+- **Explosive granby roll away from the choking arm to invert and recover guard position** - When: When attacker's weight is committed forward and high on your back during the base-breaking phase and their grip is not locked. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.
 
 
 </section>
@@ -270,13 +270,13 @@ The guillotine from turtle creates a true dilemma for the bottom player: defend 
 ## Variations
 
 
-**High Elbow Guillotine from Turtle**: Instead of traditional grip, use high elbow configuration with palm-to-palm or four-finger grip. Your elbow points toward ceiling while choking forearm drives across throat. More effective against opponents who tuck chin and turn into you. (When to use: When opponent has strong chin tuck defense or you have longer arms that benefit from high elbow mechanics)
+**High Elbow Guillotine from Turtle**: Instead of traditional grip, use high elbow configuration with palm-to-palm or four-finger grip. Your elbow points toward ceiling while the choking forearm goes under the chin to the far side of the neck. More effective against opponents who tuck chin and turn into you. (When to use: When opponent has strong chin tuck defense or you have longer arms that benefit from high elbow mechanics)
 
 
 **Arm-In Guillotine from Turtle**: Trap opponent's near arm inside your guillotine grip, creating arm-in variation. This prevents opponent from hand-fighting your grip and creates different finishing angle. Often transitions naturally when opponent defends by posting their arm. (When to use: When opponent's defensive arm becomes trapped during your setup, or when you want to eliminate hand-fighting defense)
 
 
-**Standing Guillotine with Hip Throw**: From standing guillotine position, execute hip throw while maintaining grip. The throw adds momentum to the choke and often finishes during the throwing motion. Common in no-gi and submission grappling competition. (When to use: When opponent stands with you or you need to finish quickly in competition with time running out)
+**Standing Guillotine with Hip Throw**: From standing guillotine position, open the choking grip first, take an overhook or an arm around the back, and then hip throw. Never throw while you hold the neck: the whole body then hangs on it. You land on top and can go back to the front headlock. Common in no-gi and submission grappling competition. (When to use: When opponent stands with you and the choke is not there)
 
 
 **Guillotine to Back Transition**: If guillotine is defended but grip remains, use the front headlock control to snap opponent down and take the back. Your choking arm becomes an overhook on the far side as you circle to back control. (When to use: When opponent successfully defends the choke but you maintain dominant front headlock position)

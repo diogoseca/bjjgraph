@@ -1,6 +1,6 @@
 {
   "name": "Lapel to De La Riva",
-  "description": "Master the Lapel to De La Riva transition in BJJ. Convert lapel guard configurations to DLR hook control for sweeps, berimbolo entries, and back takes.",
+  "description": "Lapel to De La Riva keeps your lapel grip while you angle your hips and hook your outside leg around their near leg, then take control of the far sleeve.",
   "tags": [
     "bjj",
     "transition",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Lapel to De La Riva Attacker",
-    "description": "How to execute Lapel to De La Riva in BJJ. Attacking perspective with setup, execution steps, and counters for transitioning between guard systems.",
+    "description": "Lapel to De La Riva from Lapel Guard: angle your hips toward their near leg, hook it with your outside leg and use lapel tension to take them off balance.",
     "overview": "The Lapel to De La Riva transition represents a strategic evolution in modern gi guard play, combining the persistent control mechanisms of lapel configurations with the dynamic sweeping and back-taking capabilities of De La Riva guard. This transition is particularly effective when the opponent begins addressing your lapel configuration or when you need to access the berimbolo system and other DLR-specific attacks that the lapel guard alone cannot provide.\n\nThe mechanical foundation of this transition lies in using the lapel grip as an anchor while establishing the DLR hook. Unlike entering DLR from neutral open guard positions, the existing lapel control provides superior grip security during the hook insertion phase. The lapel acts as a backup control point—if your DLR hook is threatened, you can momentarily retreat to pure lapel guard before re-attempting the transition. This creates a synergistic relationship between two powerful guard systems.\n\nStrategically, this transition is most valuable against opponents who have learned to address worm guard or squid guard configurations but may be less prepared for the angle changes and inversion threats of De La Riva. The transition also opens pathways to X-Guard, Single Leg X, and berimbolo entries that are difficult to access from pure lapel guard. Advanced practitioners use this as part of a flowing guard system where they move between lapel, DLR, and other open guards based on opponent reactions, creating a constantly evolving puzzle that frustrates passing attempts.",
     "key_principles": [
       "Maintain lapel grip throughout the transition as insurance against DLR hook being cleared",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Lapel to De La Riva Defender",
-    "description": "How to defend against Lapel to De La Riva in BJJ. Recognition cues, defensive options, and escape strategies for preventing DLR hook establishment.",
+    "description": "Against Lapel to De La Riva, you can step your lead leg back out of range, drive heavy with low hips, or circle away from the hook while stripping the lapel.",
     "overview": "Defending the Lapel to De La Riva transition requires understanding the specific mechanical sequence the bottom player must complete: maintain lapel tension, create hip angle, thread the DLR hook, and establish secondary grips. Each phase presents a distinct defensive window. The defender's primary advantage is that the transition requires the attacker to split their attention between maintaining the lapel configuration and threading a new control point, creating moments of vulnerability where neither system is fully engaged.\n\nThe most critical defensive window occurs during the hook threading phase. At this point, the bottom player has committed to the DLR entry but hasn't yet consolidated the position. Their lapel grip is under tension but their leg is in transit, meaning a well-timed defensive action can deny the hook while potentially advancing your position. Recognizing this window—when their hips rotate and their outside leg begins swinging—is the fundamental defensive skill.\n\nFrom a strategic standpoint, the best defense is prevention through early lapel grip clearing and sustained forward pressure that denies the hip angle needed for hook insertion. However, if the transition is already in progress, the defender must choose between stepping back to deny the hook (risking the attacker retreating to solid lapel guard) or driving forward aggressively to smash through the transition (risking berimbolo exposure). Understanding which response is appropriate depends on reading the attacker's hip position and grip configuration at the moment of the attempt.",
     "key_principles": [
       "Address the lapel configuration early rather than waiting for the DLR transition attempt to begin",

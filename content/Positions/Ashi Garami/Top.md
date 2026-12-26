@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Top | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies against Ashi Garami leg entanglements from top position. Systematic escapes, heel protection mechanics, and counter-attacks."
+description: "Ashi Garami Top is where your leg is held while you stand or kneel. Keep your base, hide your heel and work the leg free before the control gets deeper."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies against Ashi Garami leg entanglements 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Top",
-  "description": "Master defensive strategies against Ashi Garami leg entanglements from top position. Systematic escapes, heel protection mechanics, and counter-attacks.",
+  "description": "Ashi Garami Top is where your leg is held while you stand or kneel. Keep your base, hide your heel and work the leg free before the control gets deeper.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive strategies against Ashi Garami leg entanglements 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ashi Garami Top",
-      "item": "https://bjjgraph.org/Positions/Ashi-Garami-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Top"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Double Unders",
   "summary": "The Sweep from Double Unders is a bottom-player counter-reversal that harnesses the passer's committed forward stacking pressure through overhead, lateral-bridge, or leg-hook mechanics to dump them and come up into Side Control top.",
-  "description": "Master the Sweep from Double Unders in BJJ. Learn to use your opponent's stacking pressure against them with overhead and hip-based counter-sweeps to reverse.",
+  "description": "With their arms under both your legs, the Sweep from Double Unders grips belt or pants and uses their forward drive to tip them, then you come up on top.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Sweep from Double Unders Attacker",
-    "description": "Complete guide to executing the Sweep from Double Unders as the bottom player. Step-by-step mechanics for overhead, lateral bridge, and leg hook sweep variants against pressure passers.",
+    "description": "The Sweep from Double Unders can go overhead, by a side bridge or with a leg hook. Frame on them first, read their weight and commit to one direction.",
     "overview": "As the attacker executing the Sweep from Double Unders, you are the bottom player trapped under double underhook pressure who converts a desperate defensive position into an offensive reversal. Your primary weapon is the opponent's own committed forward energy, which you redirect through grip control and precisely timed hip mechanics. This position demands rapid assessment of the opponent's weight distribution, immediate grip acquisition, and total commitment to the sweep direction. Half-measures result in failed sweeps that can accelerate the pass completion, making decisiveness critical. The sweep requires reading which variant is available based on the opponent's pressure angle: overhead when they drive forward aggressively, lateral bridge when their weight is centered, or leg hook when you achieve partial leg freedom. Mastering the timing window between the opponent's pressure commitment and your explosive response is the defining skill of this technique.",
     "key_principles": [
       "Use the opponent's forward momentum as the primary engine for the reversal rather than trying to generate force against their pressure direction",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Sweep from Double Unders Defender",
-    "description": "Complete guide to defending the Sweep from Double Unders as the top player. Learn to recognize sweep setups, maintain base, and counter-attack to complete the guard pass.",
+    "description": "Facing a Sweep from Double Unders, post a hand and step a foot wide, or drop your hips and sprawl. Watch their hands for grips that power the reversal.",
     "overview": "As the defender against the Sweep from Double Unders, you are the top player who has established double underhooks and is working to complete the guard pass when the bottom player attempts to reverse your position. Your primary objective is to recognize sweep attempts early, maintain or recover your base, and ideally use the opponent's sweep attempt as an opportunity to advance the pass. The key defensive principle is base management: your double underhooks create tremendous forward pressure, but this same commitment makes you vulnerable if you allow your center of gravity to move beyond your base of support. Defending the sweep requires balancing aggressive forward pressure with the ability to widen your base instantly when you feel the bottom player loading a reversal attempt. Understanding the bottom player's grip requirements and timing cues allows you to preemptively deny sweep opportunities while maintaining your dominant passing position.",
     "key_principles": [
       "Maintain awareness of your center of gravity relative to your base throughout forward pressure application, never committing weight beyond recovery range",

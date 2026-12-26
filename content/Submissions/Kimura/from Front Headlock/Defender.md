@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods."
+description: "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
     {
       "@type": "HowToStep",
       "name": "Roll toward the Kimura side to relieve rotational pressure and extract arm",
-      "text": "When rotation has begun and other defensive options have failed but the shoulder has not yet reached breaking point If successful: Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position",
+      "text": "At the first rotation, when other defensive options have failed; if the roll does not relieve the shoulder at once, tap If successful: Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
       "name": "When should you tap to the Kimura from front headlock, and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel sharp pain in the shoulder or when you recognize that your defensive grip is about to fail and the rotation will continue unchecked. Use any available signal: verbal tap by saying 'tap' clearly, physical hand tap on the opponent's body or the mat with your free hand, or foot taps if your hands are trapped. Never try to tough it out or test the flexibility limit of your shoulder. The Kimura can cause sudden catastrophic damage to the rotator cuff and labrum that may require surgery and months of recovery time."
+        "text": "Tap immediately when you recognize that your defensive grip is about to fail and the rotation will continue unchecked. Do not wait for pain: the damage often comes first. Use any available signal: verbal tap by saying 'tap' clearly, physical hand tap on the opponent's body or the mat with your free hand, or foot taps if your hands are trapped. Never try to tough it out or test the flexibility limit of your shoulder. The Kimura can cause sudden catastrophic damage to the rotator cuff and labrum that may require surgery and months of recovery time."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
       "name": "The front headlock Kimura figure-four is already locked on you — what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is locked, your primary defense is clasping your hands together using a gable grip or grabbing your own thigh to prevent rotation. Simultaneously, turn your body toward the opponent to reduce the effective lever arm on your shoulder. You can also try driving forward and sitting through to reverse position, though this carries risk if timed poorly. If none of these options work and rotation begins, roll toward the Kimura side to temporarily relieve pressure while working to extract the arm. Tap immediately if these layered defenses fail."
+        "text": "Once the figure-four is locked, your primary defense is clasping your hands together using a gable grip or grabbing your own thigh to prevent rotation. Simultaneously, turn your body toward the opponent to reduce the effective lever arm on your shoulder. You can also try driving forward and sitting through to reverse position, though this carries risk if timed poorly. If rotation begins, roll toward the Kimura side at once: one try, and if your arm still turns, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock Defender",
-  "description": "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods.",
+  "description": "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -269,7 +269,7 @@ Defending the Kimura from front headlock requires recognizing the moment your op
 
 ### 4. Roll toward the Kimura side to relieve rotational pressure and extract arm
 
-- **When to use**: When rotation has begun and other defensive options have failed but the shoulder has not yet reached breaking point
+- **When to use**: At the first rotation, when other defensive options have failed; if the roll does not relieve the shoulder at once, tap
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position
 - **Risk**: Opponent may follow the roll and transition to mount or belly-down Kimura finish from the new position
@@ -286,7 +286,7 @@ Defending the Kimura from front headlock requires recognizing the moment your op
 
 - Straighten the attacked arm and circle away from the grip side to disengage the figure-four, then recover guard or stand
 - Drive forward and sit through while opponent holds the Kimura grip, reversing position to end in their closed guard on top
-- Roll toward the Kimura side to relieve rotational pressure while working to extract the trapped arm and recover turtle or guard
+- Before the arm is being turned, roll toward the Kimura side while working to extract the trapped arm and recover turtle or guard; once it turns, tap
 
 
 </section>
@@ -348,7 +348,7 @@ Partner alternates between maintaining front headlock head control and transitio
 Partner attempts to isolate your near arm for the Kimura while you practice keeping elbows tucked, hands clasped, and arms protected close to your body. Work at progressively increasing resistance levels to build reliable defensive reflexes.
 
 **Phase 3: Escape from Locked Figure-Four** - Defensive grip fighting and positional escape
-Start with partner having the figure-four fully locked. Practice clasping defense, turning in, and driving elbow to hip. Progress to combining grip defense with positional escapes like sitting through or standing up. Include tap timing awareness to build safe training habits.
+Start with partner having the figure-four fully locked. Practice clasping defense, turning in, and driving elbow to hip. Progress to combining grip defense with positional escapes like sitting through or standing up. Include tap timing awareness to build safe training habits. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 4: Live Defensive Integration** - Full defensive decision-making under pressure
 Start from front headlock with partner free to attack any submission including the Kimura. Practice the full defensive hierarchy: when to defend neck, when to protect arms, and when to commit to positional escape. Build comfort and composure under realistic pressure.

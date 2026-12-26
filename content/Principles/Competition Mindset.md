@@ -79,7 +79,7 @@ description: "Competition mindset keeps attention on useful decisions, preparati
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Competition Mindset", "item": "https://bjjgraph.org/Principles/Competition-Mindset"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Competition mindset keeps attention on useful decisions, preparati
   "@type": "DefinedTerm",
   "name": "Competition Mindset",
   "description": "Competition mindset is the ability to manage nerves, focus on useful actions, and adapt your decisions under match pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

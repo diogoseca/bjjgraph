@@ -4,7 +4,7 @@
 
 ---
 title: "Uchi Mata | BJJ Technique | BJJ Graph"
-description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Side Control with setup, execution, and defense. Judo-based inner thigh technique."
+description: "Uchi Mata is a judo throw: pull them forward off balance, step in between their legs, turn your hips and sweep your leg up the inside of their thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Si
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Uchi Mata",
-  "description": "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Side Control with setup, execution, and defense. Judo-based inner thigh technique.",
+  "description": "Uchi Mata is a judo throw: pull them forward off balance, step in between their legs, turn your hips and sweep your leg up the inside of their thigh.",
   "alternateName": ["Inner Thigh Throw"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Si
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Uchi Mata", "item": "https://bjjgraph.org/Transitions/Uchi-Mata" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Si
   "@type": "DefinedTerm",
   "name": "Uchi Mata",
   "description": "Uchi Mata is a judo-derived standing throw where the attacker off-balances the opponent forward, loads them onto the hip, and sweeps the inside of their supporting thigh to rotate them to the mat into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -166,7 +166,7 @@ The Uchi Mata (inner thigh throw) is one of judo's most powerful and versatile t
 ### Execution Steps
 
 
-- **Establish dominant grips**: Secure a high collar grip with your right hand (for right-sided throw) and control the left sleeve o...
+- **Establish dominant grips**: Secure a high collar grip with your right hand (for right-sided throw) and control the right sleeve ...
 
 - **Break opponent's posture with kuzushi**: Pull downward and forward with your collar grip while simultaneously pushing or pulling with your sl...
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Explosive Bridge to Turtle, pull your heels in, tuck your chin and drive your hips toward the trapped arm. Drag it free and keep rolling to knees."
 ---
 
 
@@ -103,7 +103,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
       "name": "Mounted Crucifix bottom, choke grip already set: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized."
+        "text": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized. If the choke presses on both sides of your neck and you cannot relieve it at once, tap."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Turtle Attacker",
-  "description": "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Explosive Bridge to Turtle, pull your heels in, tuck your chin and drive your hips toward the trapped arm. Drag it free and keep rolling to knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

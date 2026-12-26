@@ -69,6 +69,34 @@ export const controls = [
     [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
   ['open-focus-not-asked-again', 'opening-once.spec.ts', 'its article in before the board',
     [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
+  ['open-hand-x-alone', 'opening-once.spec.ts', "a place.s own page, computer the hand, the film",
+    [['[data-ng-open] [data-hand-close]{visibility:hidden!important}', '']], 'WITH IT'],
+  // SHELL (v1.425.0): the outline a page shows until its app can draw, and the map that takes over from it. (By hand, in the served
+  // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
+  ['open-late-choices-push', 'opening-once.spec.ts', "a submission's own page, phone READ: choices that come while the article is being read",
+    [['this._reader&&(this._reader.late=1),', '']], 'READ: px down and across'],
+  ['open-late-choices-one-column', 'opening-once.spec.ts', "a submission's own page, computer READ: choices that come while the article is being read",
+    [['this.evened?-l:0', '0']], 'READ: px down and across', null, 'reader.js'],
+  ['open-late-choices-held-at-once', 'opening-once.spec.ts', "a submission's own page, phone SEEN: choices that come after a scroll of a few pixels",
+    [['x(e).top<innerHeight/3', '!0']], 'SEEN: the hand', null, 'reader.js'],
+  ['outline-not-handed-on', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [[',m<1&&!this._reducedMotion()){t.lineCap', ',!1){t.lineCap']], 'as bright'],
+  ['outline-covered-by-the-app', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [['style="position:fixed;inset:0;overflow:hidden;font-family:', 'style="position:fixed;inset:0;background:#1a1a2e;overflow:hidden;font-family:']], 'without covering them'],
+  ['outline-late-frame-jumps', 'opening-once.spec.ts', "the outline, a place.s own page, computer",
+    [['Math.min(.25,.02+(t.at-t.t0)/1.3)', '.25']], 'no dot takes a step'],
+  ['outline-fades-by-frames', 'opening-once.spec.ts', "a place.s own page, phone, 5 frames a second",
+    [['Math.max(0,Math.min(.25,t))/1.3', 'Math.max(0,Math.min(.05,t))/1.3']], 'BY THE CLOCK'],
+  ['outline-says-words', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [['opacity:0;pointer-events:none;">Loading the graph', 'pointer-events:none;">Loading the graph']], 'QUIET'],
+  ['outline-words-at-once', 'opening-once.spec.ts', 'CALM: reduced motion: the page.s colour alone',
+    [], 'WORDS: not at once', [['animation:ngSaid 0s 1s forwards', 'animation:ngSaid 0s 0s forwards']]],
+  ['outline-no-words-in-high-contrast', 'opening-once.spec.ts', 'high contrast: the outline is faint',
+    [], 'after a second they stand', [['(prefers-reduced-motion:reduce),(forced-colors:active){.ng-loading', '(prefers-reduced-motion:reduce){.ng-loading']]],
+  ['outline-in-reduced-motion', 'opening-once.spec.ts', 'CALM: reduced motion: the page.s colour alone',
+    [[',m<1&&!this._reducedMotion()){t.lineCap', ',m<1){t.lineCap']], 'the app draws no outline either'],
+  ['outline-under-a-failed-map', 'opening-once.spec.ts', 'LEAVES: a map whose frames fail',
+    [[',this.wrapRef.current.style.background="#1a1a2e"', '']], 'nothing of the outline'],
   // MAPL1 (v1.417.0): the lights that show direction, on their own layer over the map. (What needs no browser: the 25 in the header
   // of tests/map_lights.test.mjs.)
   ['lights-layer-a-control', 'map-lights.spec.ts', 'the names stand',
@@ -91,6 +119,34 @@ export const controls = [
     [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
+  ['map-number-press-goes-on', 'edge-line.spec.ts', '1280x800: a number pressed',
+    [['if(this._updateHover(_,1))l=1;else if(f>=0){', 'this._updateHover(_,1);if(f>=0){']], 'the press did nothing else'],
+  // EDGE1 (v1.428.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: those in the
+  // header of tests/edge_line.test.mjs.) The `edge-*` rows aim at edge-line.js, the late file.
+  ['edge-press-unheard', 'edge-line.spec.ts', '1280x800: a number pressed',
+    [['e&&c&&t._edgeShow(e)', 'e&&c&&0']], 'twice as much map', null, 'edge-line.js'],
+  ['edge-touch-unheard', 'edge-line.spec.ts', '390x691: a finger on a number, a roll in play',
+    [['lt.call(t,n)||!!U(n)', 'lt.call(t,n)']], 'twice as much map', null, 'edge-line.js'],
+  ['edge-touch-heard-too-late', 'edge-line.spec.ts', '390x691: a finger on the first number',
+    [['t._mapDown(n))},!0)', 't._mapDown(n))},!1)']], 'twice as much map', null, 'edge-line.js'],
+  ['edge-second-tap-forgotten', 'edge-line.spec.ts', '390x691: a second quick tap where the first number',
+    [['l=C&&o.timeStamp-C.timeStamp<500&&', 'l=0&&']], 'SECOND TAP', null, 'edge-line.js'],
+  ['edge-click-goes-on', 'edge-line.spec.ts', "390x691: a finger on the number beside the hand.s switch",
+    [['R&&o.detail&&(', '0&&(']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+  ['edge-click-beside-goes-on', 'edge-line.spec.ts', "390x691: a finger just beside the number beside the hand.s switch",
+    [['j=l||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=l||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+  ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
+    [[':r>12&&D(o)', ':0']], 'a number under', null, 'edge-line.js'],
+  ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
+    [['et(g,o);for(let l of g){let{', 'for(let l of g)l.u=l.s;for(let l of g){let{']], 'two marks touch', null, 'edge-line.js'],
+  ['edge-under-the-drawer', 'edge-line.spec.ts', "1280x800, the drawer open: the map's left edge",
+    [['z=t._paneLayout(!0).left', 'z=0']], 'one line, beside the drawer', null, 'edge-line.js'],
+  ['edge-slides-under-reduced-motion', 'edge-line.spec.ts', '390x691, reduced motion: a mark never slides',
+    [['(t._reducedMotion()?1:1-Math.exp(-14*', '(0?1:1-Math.exp(-14*']], 'px between two frames of one camera', null, 'edge-line.js'],
+  // WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1, `_plays`): every listed move lit again, dealt or not. (Seven more of the source,
+  // on every half: the header of tests/lit_moves.test.mjs.)
+  ['lit-the-whole-list', 'lit-moves.spec.ts', '390x631 Triangle Escape Position, bottom: the lines lit',
+    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'the lines lit and the cards in the hand are the same moves'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
   // the new question-presence claim must fail, rather than passing on an already-mounted card.
   // VID1 (v1.283.0): Watch is the theater, so the suppression keys on `_filmTheater` (WAS `_choiceWatch`, a field VID1
@@ -151,6 +207,15 @@ export const controls = [
   // The ride: the board comes up with its place. A first opening's board stands still since v1.422.0, so it is a restart's.
   ['noride-restart', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
     [['this._openStamp(String(Math.round(r*1e4)/1e4),o.toFixed(2)+"px")', 'this._openStamp(String(Math.round(r*1e4)/1e4),"0px")']], 'TRAVEL: the name never jumps'],
+  // ...and its breath out holds the old article where it sat, read against the settled board before the restart (v1.425.1).
+  ['restart-article-not-held', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
+    [['Math.abs(t.artOff-d)>.25?', 'Math.abs(t.artOff-d)>1e9?']], 'HOLD-ARTICLE: the fading article stays where it sat'],
+  // THE MAP'S GOLD: the size at which a move's inside is full, and the one below which there is none. A thousandth of a pixel late is
+  // red: the search for each size (`HALVINGS`) is finer than that (v1.425.1).
+  ['gold-inside-full-a-hair-late', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
+    [['inFrom:2.4,inFull:3.2}', 'inFrom:2.4,inFull:3.201}']], 'the inside is gold when and only when the questions are answered'],
+  ['gold-inside-from-the-smallest', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
+    [['inFrom:2.4,inFull:3.2}', 'inFrom:1.4,inFull:3.2}']], "at rs 2.4 px or less the centre is the orb's own colour"],
   // D-433 (2026-10-26): migrate only the phone ordering/short-band premises.
   // U16's account, card spacing, scrolled input, handoff and restoration controls remain.
   // Run at 1cf59ba38 (answerpts round 2): all six killed at the claims named here.
@@ -568,8 +633,29 @@ export const controls = [
   ['foot-focus', 'sidebar.spec.ts', 'a finger on the badge opens Settings on Account',
     [['_footPress(t,e){this._modalBack=t.detail?null:t.currentTarget,', '_footPress(t,e){this._modalBack=t.currentTarget,']],
     "a tap's Settings hands no focus back to the badge"],
+  // the ruleset switched in Settings with a hand on the table (v1.425.4)
+  ['switch-keeps-the-hand', 'ruleset-switch.spec.ts', 'gi to no-gi at Mount',
+    [['e&&(this._giMoved=!0,this._dealAgain())}_ownHand', 'e&&(this._giMoved=!0)}_ownHand']], 'the choke is off the table'],
+  ['switch-ends-at-the-press', 'ruleset-switch.spec.ts', 'a guard no-gi does not have',
+    [['e&&(this._giMoved=!0,this._dealAgain())}_ownHand', 'e&&(this._giMoved=!0,this._dealAgain(),this._seatGone())}_ownHand']], 'the press alone leaves the cards'],
+  ['switch-gone-seat-stays', 'ruleset-switch.spec.ts', 'a guard no-gi does not have',
+    [[',this._seatGone()}closeModalIfOpen', '}closeModalIfOpen']], 'one new roll'],
+  ['switch-writes-a-lost-test', 'ruleset-switch.spec.ts', 'a belt test on such a guard',
+    [['this.startRoll(void 0,!0),this.paused&&', 'this.endRound("lose",""),this.startRoll(void 0,!0),this.paused&&']], 'the same as New roll'],
+  ['switch-takes-the-page', 'ruleset-switch.spec.ts', 'a page being read that needs the gi',
+    [['this._staged===this.currentPos&&!this._played&&this.paused||this._leaveGoneSeat()', 'this._leaveGoneSeat()']], 'no new roll'],
+  ['switch-clock-stands', 'ruleset-switch.spec.ts', 'a desktop reading had stopped the roll',
+    [['this.paused&&(this.deckShown?this._paneAutoPaused=!0:this.setPaused(!1)),this._sayNotHere', 'this._sayNotHere']], 'the new roll deals a hand'],
+  ['switch-ends-the-practice', 'ruleset-switch.spec.ts', 'a practice open in the drawer',
+    [['this.startRoll(void 0,!0),this.paused&&', 'this.startRoll(),this.paused&&']], 'the practice is still open'],
+  ['switch-ends-the-quiz', 'ruleset-switch.spec.ts', "a unit's quiz open in the drawer",
+    [['this._studyShown();o||this._cancelCheckpoint()', 'this._studyShown();this._cancelCheckpoint()']], 'the quiz is where it was'],
+  ['switch-asks-again', 'ruleset-switch.spec.ts', 'a page kept at such a guard, then played',
+    [['this._giMoved&&(this._giMoved=!1,', 'this._giMoved&&(0,']], 'no new roll'],
+  ['switch-film-hand-pressed', 'ruleset-switch.spec.ts', 'a film over the hand',
+    [['this._traySup?"none":"auto"', '"auto"']], 'nor after the switch'],
   ['foot-focus-key', 'sidebar.spec.ts', 'keyboard: Tab walks the foot, every control once',
-    [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null}closeModalIfOpen', 'this._modalBack=null}closeModalIfOpen']],
+    [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null,this._seatGone()}closeModalIfOpen', 'this._modalBack=null,this._seatGone()}closeModalIfOpen']],
     'focus is back on the cog'],
   // the foot grew 24 px under the card for the last line (`--ng-you-pb` 12 -> 48: 36 in the design, and 12 of air above the line by the orchestrator's ruling); the map's player must follow it, not keep 12
   ['foot-pb', 'belt-avatar.spec.ts', 'the player opens the sidebar: on the foot avatar', [], 'on the very spot of the foot',
@@ -722,6 +808,8 @@ export const controls = [
     [['b&&k.detail&&[this._landEl', 'b&&[this._landEl']], 'Enter on a card then plays it'],
   ['fault2-take-up-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click on Answer for Points',
     [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
+  ['fault2-close-not-guarded', 'card-faults-2.spec.ts', "G2, 1440x900, mouse the card's own X waits as the map does",
+    [['!this._landTapGuard("land")&&!this._landFold()&&this.setLayer("card",!1,"x")', '!this._landFold()&&this.setLayer("card",!1,"x")']], 'the question is still open, the page and the address as they were'],
   ['fault2-held-press-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a press begun inside the guard',
     [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
   ['fault2-hand-waits-too', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse only the map waits',
@@ -829,9 +917,9 @@ export const controls = [
   ['class-kept-note-google', 'list-door.spec.ts', '8\\. a class received.*1280x800 mouse',
     [['this.openListPicker(t.code,"shared-save",a)', 'this.openListPicker("","shared-save",a)']], 'back from Google: kept'],
   ['class-kept-second-copy', 'list-door.spec.ts', '5\\. a class received.*1280x800 mouse',
-    [['n=i(s)?s:Object.keys(e).find(a=>e[a].items.length===t.ids.length&&i(a))', 'n=null']], 'no second copy'],
+    [['let[e,s]=this._classHeld(t);', 'let e=null,s=null;']], 'no second copy'],
   ['class-kept-no-pull', 'list-door.spec.ts', '9\\. a class received.*390x631 touch',
-    [['if(a&&(r._pulled||e&&(o||n--<=0)))', 'if(a)']], 'the pull failed: nothing is kept'],
+    [['if(o&&(a._pulled||i.get(t)&&(l||r--<=0)))', 'if(o)']], 'the pull failed: nothing is kept'],
   ['list-door-rebuilt', 'list-door.spec.ts', '11\\. a door opened.*390x631 touch',
     [['this._pickAnchor=this._starOf(this._pickNode,t)', 'null']], 'the same door is still there'],
   ['list-door-rebuilt-says', 'list-door.spec.ts', '11\\. a door opened.*1280x800 mouse',
@@ -844,15 +932,75 @@ export const controls = [
     [['"[data-list-add],[data-shared-save]"', '"[data-list-add]"']], 'the same door is still there'],
   // v1.424.5: a guest's tab whose browser holds a session since, and a class asked for at the door by a tab that has gone on
   ['class-kept-by-a-guest-tab', 'list-door.spec.ts', '14\\. a class open in two tabs',
-    [['if(t&&this._progressOwner?.kind==="guest"&&this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved")', 'if(!1)']], "loaded again, once a guest's copy has joined the account: still one"],
+    [['this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved"', '!1']], "loaded again, once a guest's copy has joined the account: still one"],
   ['class-kept-on-its-page-alone', 'list-door.spec.ts', '15\\. a class received.*390x631 touch',
-    [['?this._keepClass(i.list):o&&i.list&&n&&', '?n&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
+    [['?this._keepClass(i.list):o&&i.list&&n&&', '?location.pathname.startsWith("/l/")&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
+  // a class kept once, the last two ways: an account's Save before its lists are read, and an answer that takes back another tab's
+  ['class-kept-before-the-lists', 'list-door.spec.ts', "16\\. Save on an account's page.*390x631 touch",
+    [['!this._pulled&&!this._progressLocalOnly', '!1']], 'the press is seen to be taken'],
+  ['class-kept-unseen', 'list-door.spec.ts', "16\\. Save on an account's page.*1280x800 mouse",
+    [['.forEach(r=>this._paintSharedSave(r))', '']], 'the press is seen to be taken'],
+  ['class-save-rebuilt', 'list-door.spec.ts', "16\\. Save on an account's page.*1280x800 mouse",
+    [['document.querySelectorAll("[data-shared-save]").forEach(r=>this._paintSharedSave(r))', 'this._refreshListSurfaces()']], 'the focus stays on the button pressed'],
+  // a list of the drawer's lands late and builds it again: the button that had the focus has it again (`_keepsFocus`)
+  ['class-focus-lost-late', 'list-door.spec.ts', "18\\. a list of the drawer's lands late.*390x631 touch",
+    [['n>=0&&!s.isConnected&&document.activeElement===document.body', '!1']], 'concepts.json landed: the focus is on the new copy'],
+  ['class-answer-forgotten', 'list-door.spec.ts', '17\\. one class kept in one tab',
+    [['_classHeld(t){this._flushSave();', '_classHeld(t){']], 'kept already: not offered again'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',
     [['font-weight:600;padding:16px 8px;margin:-16px -8px;', 'font-weight:600;']], '44 px tall, 8 px past the words'],
   ['form-link-area-moves', 'list-door.spec.ts', '10\\. the sign-in form.*320x568',
     [['padding:16px 8px;margin:-16px -8px;', 'padding:16px 8px;margin:-16px 0;']], 'nothing drawn moves for it'],
   ['form-link-area-greedy', 'list-door.spec.ts', '10\\. the sign-in form.*1280x800',
     [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px 16px;margin:-40px -8px -16px;position:relative;']], 'every other control keeps its own'],
+  // THE WAITS OF v1.424.7: the journeys that no longer stand still for a file they forbid (dsl.ts, boot()), and restart-notice's polls, which
+  // move the game's clock without a pause between two looks. One row for each claim such a wait stands before.
+  ['wait-intro-goes-on-after-esc', 'esc-leaves-roll.spec.ts', '1440x900 Esc at the intro, before the start is picked',
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'before the start is picked: nothing arrives late'],
+  ['wait-intro-goes-on-after-a-press', 'esc-leaves-roll.spec.ts', '390x631 a press on the bare map at the intro, before the start is picked',
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'before the start is picked: nothing arrives late'],
+  ['wait-first-deal-ends-the-session', 'early-presses.spec.ts', 'mouse 1440x900 Master the game opened before the first roll is dealt',
+    [['this._staged!=null||this.startRoll(e,!0)', 'this._staged!=null||this.startRoll(e)']], 'Master the game is still open after the first roll is dealt'],
+  ['wait-unweighted-draw-spends-the-opening', 'coldstart-late-payload.spec.ts', 'a slow link does not latch the newcomer',
+    [['S?"1":"owed"', '"1"']], 'a draw that could not be weighted must not spend the first impression'],
+  ['wait-owed-opening-forgotten', 'coldstart-late-payload.spec.ts', 'the first progress save does not spend',
+    [['this._firstImpressionOwed()||!this._returningVisitor()', '!this._returningVisitor()']], 'the opening they were owed is finally given'],
+  // the restart that never comes, at each of the three polls that wait for it. (The clock not given back is no mutant here: in test mode the
+  // harness moves the clock and `resumeTimers` returns at once.)
+  ['wait-restart-never-comes', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the new roll lands'],
+  ['wait-own-restart-never-lands', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the verdict is up",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], "the round's own restart lands"],
+  ['wait-countdown-leads-nowhere', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the countdown is up",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the countdown goes on to its new roll'],
+  ['wait-held-board-stays-away', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
+    [['this.endZoom&&this._endBoard(!t))}resetRoll(', '0)}resetRoll(']], 'the article is back'],
+  // A COVERED MAP IS NOT DRAWN (map-covered.spec.ts)
+  ['covered-map-drawn', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['this._bare||!this._mapCovered()?(', '1?(']], 'STILL: pictures drawn under the cover'],
+  ['covered-box-forgotten', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['this.modalRef?.current?.style.display==="flex"||!!this._playConfirmClose', '!!this._playConfirmClose']], 'STILL: pictures drawn under the cover'],
+  ['covered-sheet-forgotten', 'map-covered.spec.ts', 'under the sheet before a place is played is not drawn',
+    [['==="flex"||!!this._playConfirmClose}', '==="flex"}']], 'STILL: pictures drawn under the cover'],
+  ['covered-panel-beside', 'map-covered.spec.ts', 'a computer.s open panel covers nothing',
+    [['||!!this._playConfirmClose}resize()', '||!!this._playConfirmClose||!!this.deckShown}resize()']], 'BESIDE'],
+  ['covered-lights-run', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['&&!this._mapCovered()&&(this._wayRaf=', '&&(this._wayRaf=']], 'STILL: pictures of the lights under the cover'],
+  ['covered-drawn-for-ever', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['(this._bare=!1,this.draw()', '(this.draw()']], 'STILL: pictures drawn under the cover'],
+  ['covered-size-left-blank', 'map-covered.spec.ts', 'under a box over the whole page a canvas made blank',
+    [['this._bare=!0,this.requestFrame("resize")', 'this.requestFrame("resize")']], 'PAINTED: a new size'],
+  ['covered-context-left-blank', 'map-covered.spec.ts', 'under a box over the whole page a canvas made blank',
+    [['{this._bare=!0,this.requestFrame("context")}', '{this.requestFrame("context")}']], 'PAINTED: a context that came back'],
+  ['covered-arrival-fades-in', 'map-covered.spec.ts', 'a page that opens with its box',
+    [['this.alpha=this._mapCovered()?1:Math.min(', 'this.alpha=Math.min(']], 'STILL: pictures behind the box'],
+  ['covered-arrival-flies-in', 'map-covered.spec.ts', 'a page that opens with its box',
+    [['this._legalHold?this.graphW*2.3:s<1.6?', 's<1.6?']], 'PAINTED: the map behind the box'],
+  ['covered-lift-stale', 'map-covered.spec.ts', 'the opening.s flight ends where it would have',
+    [['this._paintMapYield()):this._liftNow()', 'this._paintMapYield()):0']], 'ALL THE SAME: the lift of a pair'],
+  // WHAT IS LIT, AND THE MAP COVERED WHILE THE HAND CHANGES (`_plays` with `_mapCovered`)
+  ['lit-the-whole-list-after-a-box', 'map-covered.spec.ts', 'a move landed under a box',
+    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'LIT: the lines lit are the cards of the new hand'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
@@ -871,7 +1019,8 @@ export const mutate = ([name, , , edits, , cssEdits], source, css) => {
     const mutant = edits.reduce(edit, source)
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
-    if (edits.length) new Script(mutant)
+    // (a late file is an ES module: its one closing `export {…}` is no part of a script)
+    if (edits.length) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
     return { app: mutant, css: cssEdits ? cssEdits.reduce(css1, css) : null }
   } catch (e) { throw Error(name + ': ' + e.message) }
 }
@@ -879,20 +1028,27 @@ export const mutate = ([name, , , edits, , cssEdits], source, css) => {
 function run() {
   const app = process.env.NEURAL_MUTANT_APP, config = process.env.NEURAL_MUTANT_CONFIG, out = process.env.NEURAL_MUTANT_OUT
   if (!app || !config || !out) throw Error('Name the served app, private config and evidence directory')
-  const original = readFileSync(app), source = original.toString()
+  // a row's seventh word names the late file it aims at, served beside neural.js (v1.428.0)
+  const files = new Map(), fileOf = late => {
+    const path = late ? resolve(app, '..', late) : app
+    if (!files.has(path)) files.set(path, readFileSync(path))
+    return path
+  }
+  const putBack = () => { for (const [path, bytes] of files) writeFileSync(path, bytes) }
+  const main = files.get(fileOf())
   // D-370: optional NEURAL_MUTANT_CSS, the served neural.css, for controls whose claim is an eager stylesheet rule.
   const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileSync(cssPath) : null
   const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
   const hash = bytes => createHash('sha256').update(bytes).digest('hex')
   mkdirSync(out, { recursive: true })
-  const receipt = { original: hash(original), results: [] }
+  const receipt = { original: hash(main), results: [] }
   // D5-B2: a kill counts only against a GREEN unmutated baseline of the same spec and grep (once per pair).
   const baselines = new Map()
   const journeyFilter = spec => 'journeys/' + spec.replace(/\./g, '\\.') + '$'
   const baseline = (spec, grep) => {
     const key = spec + '\n' + grep
     if (!baselines.has(key)) {
-      writeFileSync(app, original)
+      putBack()
       // H139: discarded baseline stdout left two URL-arrival reds without their assertion evidence.
       // Preserve the same unmutated run's log and JSON; a red baseline still cannot count as a kill.
       const report = resolve(out, 'baseline-' + baselines.size + '.json')
@@ -904,17 +1060,17 @@ function run() {
     return baselines.get(key)
   }
   try {
-    for (const [name, spec, grep, edits, claim, cssEdits] of controls.filter(([n]) => !only || only.test(n))) {
+    for (const [name, spec, grep, edits, claim, cssEdits, late] of controls.filter(([n]) => !only || only.test(n))) {
       const base = baseline(spec, grep)
       if (cssEdits && !cssOriginal) throw Error(name + ': a stylesheet control needs NEURAL_MUTANT_CSS')
-      const { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits], source, cssOriginal?.toString())
+      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits], files.get(target).toString(), cssOriginal?.toString())
       if (css) writeFileSync(cssPath, css)
-      writeFileSync(app, mutant)
+      writeFileSync(target, mutant)
       const report = resolve(out, name + '.json')
       const run = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', config, journeyFilter(spec), '--grep', grep, '--max-failures=1', '--output', resolve(out, name + '-results'), '--reporter=list,json'], {
         cwd: root, encoding: 'utf8', timeout: 240000, env: { ...process.env, PLAYWRIGHT_JSON_OUTPUT_FILE: report },
       })
-      writeFileSync(app, original)
+      putBack()
       if (cssOriginal) writeFileSync(cssPath, cssOriginal)
       writeFileSync(resolve(out, name + '.log'), (run.stdout || '') + (run.stderr || ''))
       const failures = []
@@ -933,12 +1089,14 @@ function run() {
       console.log(name + ': ' + (!base.green ? 'BASELINE RED, not counted' : killed ? 'killed at its claim' : 'NOT KILLED ' + (errors.length ? '(red, but at: ' + errors.map(e => ownWords(text(e)).slice(0, 200)).join(' | ') + ')' : run.status === 0 ? '(green)' : '(exit ' + run.status + ', no assertion)')))
     }
   } finally {
-    writeFileSync(app, original)
+    putBack()
     if (cssOriginal) writeFileSync(cssPath, cssOriginal)
-    receipt.restored = hash(readFileSync(app)) === receipt.original && (!cssOriginal || hash(readFileSync(cssPath)) === hash(cssOriginal))
+    receipt.restored = [...files].every(([path, bytes]) => hash(readFileSync(path)) === hash(bytes)) && (!cssOriginal || hash(readFileSync(cssPath)) === hash(cssOriginal))
     writeFileSync(resolve(out, 'receipt.json'), JSON.stringify(receipt, null, 2) + '\n')
   }
-  if (!receipt.restored || receipt.results.some(r => !r.killed)) process.exitCode = 1
+  // none ran is no pass (24 Dec 2026: NEURAL_MUTANT_ONLY is a pattern, and a list with commas matched no control and ended green)
+  if (!receipt.results.length) console.error('No control matched NEURAL_MUTANT_ONLY=' + process.env.NEURAL_MUTANT_ONLY)
+  if (!receipt.restored || !receipt.results.length || receipt.results.some(r => !r.killed)) process.exitCode = 1
 }
 /** the rows whose journey Playwright does not list: such a row runs nothing, and says so to nobody (`slowclear`, from v1.253.0 to v1.424.3) */
 export const unlisted = (rows, listing) => {

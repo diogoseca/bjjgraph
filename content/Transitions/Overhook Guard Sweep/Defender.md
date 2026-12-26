@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Overhook Guard Sweep in BJJ. Recognition cues, base maintenance, and counter-strategies for the top player against overhook sweeps."
+description: "Defend the Overhook Guard Sweep by posting your free hand wide when their hips angle out, or circle the trapped arm free and recover your posture."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Overhook Guard Sweep in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard Sweep Defender",
-  "description": "Learn to defend and counter the Overhook Guard Sweep in BJJ. Recognition cues, base maintenance, and counter-strategies for the top player against overhook sweeps.",
+  "description": "Defend the Overhook Guard Sweep by posting your free hand wide when their hips angle out, or circle the trapped arm free and recover your posture.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the Overhook Guard Sweep in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

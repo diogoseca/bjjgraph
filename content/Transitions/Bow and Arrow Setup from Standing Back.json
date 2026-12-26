@@ -1,6 +1,6 @@
 {
   "name": "Bow and Arrow Setup from Standing Back",
-  "description": "Master the Bow and Arrow Setup from Standing Back Control in BJJ. Learn collar grip mechanics, takedown timing, and grounded back control positioning.",
+  "description": "Bow and Arrow Setup from Standing Back takes a deep collar grip while they defend their neck, then sits you to your hip and into grounded Back Control.",
   "summary": "Bow and Arrow Setup from Standing Back is a gi transition where the attacker secures a deep collar grip from standing back control and sits to the hip, landing in grounded back control already configured for the bow and arrow choke.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Bow and Arrow Setup from Standing Back Attacker",
-    "description": "Master attacking with the Bow and Arrow Setup from Standing Back Control. Learn collar grip timing, controlled takedown mechanics, and the transition to grounded bow and arrow finishing position.",
+    "description": "With the Bow and Arrow Setup from Standing Back, threaten a rear naked choke so they grab your arm. Take the collar and sit down on your choking side.",
     "overview": "The Bow and Arrow Setup from Standing Back Control represents an advanced gi-specific attacking sequence where the primary objective is converting volatile standing back control into a stable grounded position with the collar grip already established for a high-percentage finish. The attacker must coordinate three simultaneous actions: releasing one arm from the seat belt to obtain a collar grip, maintaining chest-to-back connection and control with the remaining arm and hooks, and executing a controlled sit-down that brings the opponent to the ground without losing positional dominance. The technique rewards patience and precise timing over explosive movement, as the critical phase—the collar grip transition—requires deliberate hand placement under pressure. Practitioners who master this setup develop the ability to bypass the most difficult phase of the bow and arrow attack by obtaining the grip in a context where it is mechanically easier, then transitioning to a finishing environment where stability and leverage favor the attacker.",
     "key_principles": [
       "Obtain the collar grip before initiating the takedown to ensure the choking configuration is established during the most accessible phase of the attack",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Bow and Arrow Setup from Standing Back Defender",
-    "description": "Learn to defend and escape the Bow and Arrow Setup from Standing Back Control. Recognize collar grip attempts, strip grips early, and exploit the transition window for defensive recovery.",
+    "description": "Watch for the released seat belt in the Bow and Arrow Setup from Standing Back. Strip the collar hand, widen your base or turn in as they take you down.",
     "overview": "Defending the Bow and Arrow Setup from Standing Back Control requires recognizing the attack early and acting decisively during the narrow windows where the attacker is most vulnerable. The critical defensive moment occurs when the attacker releases their seat belt to reach for the collar—this is the single moment when their upper body control is weakest. A defender who recognizes this grip change and acts immediately can strip the collar grip, turn to face the attacker, or exploit the reduced control to escape back exposure entirely. The defense follows a strict priority hierarchy: prevent the collar grip from being established, resist the takedown if the grip is obtained, and address the collar grip before hooks are consolidated if taken to the ground. Defenders who allow the attacker to complete the full sequence—collar grip, controlled takedown, grounded hooks, and pant leg control—face an extremely difficult escape situation with low probability of success.",
     "key_principles": [
       "Recognize the collar grip attempt at the earliest possible moment—the attacker releasing the seat belt is the primary recognition cue that demands immediate defensive action",

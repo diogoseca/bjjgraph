@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Grip Break in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When they attempt a Grip Break on you, dig your grip deeper, switch to another control point, or drive into your pass while both of their hands are busy."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break Defender",
-  "description": "How to defend against Grip Break in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When they attempt a Grip Break on you, dig your grip deeper, switch to another control point, or drive into your pass while both of their hands are busy.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

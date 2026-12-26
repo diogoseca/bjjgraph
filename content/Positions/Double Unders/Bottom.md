@@ -4,7 +4,7 @@
 
 ---
 title: "Double Unders Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Double Unders Bottom defensive position in BJJ. Complete survival guide with frame creation, deep half entries, and granby roll escapes. Learn to defend crushing pressure with 60% escape rate."
+description: "Double Unders Bottom is under heavy pressure with both legs scooped up. Frame at once, turn to one side and free a leg for a butterfly hook."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Double Unders Bottom defensive position in BJJ. Complete su
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Unders Bottom",
-  "description": "Master Double Unders Bottom defensive position in BJJ. Complete survival guide with frame creation, deep half entries, and granby roll escapes. Learn to defend crushing pressure with 60% escape rate.",
+  "description": "Double Unders Bottom is under heavy pressure with both legs scooped up. Frame at once, turn to one side and free a leg for a butterfly hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Double Unders Bottom defensive position in BJJ. Complete su
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Double Unders Bottom",
-      "item": "https://bjjgraph.org/Positions/Double-Unders-Bottom"
+      "item": "https://bjjgraph.org/Positions/Double-Unders/Bottom"
     }
   ]
 }

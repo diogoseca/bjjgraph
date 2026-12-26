@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Leg Entanglement | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from leg entanglement positions. Expert finishing mechanics, safety protocols, and defensive strategies for advanced grapplers."
+description: "The Outside Heel Hook from Leg Entanglement sets your angle to the outer side of their leg. Control the knee, cup the heel with both hands and turn it outward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from leg entanglement positions. Expe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Leg Entanglement",
-  "description": "Master the outside heel hook from leg entanglement positions. Expert finishing mechanics, safety protocols, and defensive strategies for advanced grapplers.",
+  "description": "The Outside Heel Hook from Leg Entanglement sets your angle to the outer side of their leg. Control the knee, cup the heel with both hands and turn it outward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from leg entanglement positions. Expe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Leg Entanglement", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Leg Entanglement", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the outside heel hook from leg entanglement positions. Expe
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Leg Entanglement",
   "description": "The Outside Heel Hook from Leg Entanglement is a rotational knee submission applied from ashi garami, cupping the opponent's heel and rotating it laterally to torque the knee ligaments while hip extension and full-body rotation generate the finishing force.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ Applied from general ashi garami configurations, this submission uses lateral ro
 
 What distinguishes this variant from more specialized positions like the saddle or cross ashi is the need to establish proper outside control from a general entanglement before committing to the finish. The attacker must first ensure their body is positioned to apply outward rotation on the heel while maintaining knee line control. This often involves transitioning from a neutral entanglement to a finishing angle where the opponent's toes point away from the attacker, creating the mechanical pathway for the outside rotation.
 
-This technique carries extreme injury risk because knee ligaments provide minimal pain feedback before structural failure. Unlike elbow joint locks where increasing pain signals danger, heel hooks can cause catastrophic ligament tears with little warning. This makes controlled application speed, early tap recognition, and strict training protocols absolutely non-negotiable for safe practice.
+This technique carries extreme injury risk because knee ligaments provide minimal pain feedback before structural failure. Heel hooks can cause catastrophic ligament tears with little warning. This makes controlled application speed, early tap recognition, and strict training protocols absolutely non-negotiable for safe practice.
 
 **Starting Position**: [[Positions/Leg Entanglement]] · **From**: [[Positions/Leg Entanglement]] (Top)
 
@@ -183,7 +183,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 
 - Maintain outside leg positioning by threading your far leg across the opponent's hip line to prevent them from turning into you and neutralizing the rotational angle
 
-- Apply rotational force progressively in a controlled arc over 5-7 seconds minimum in training - never jerk, snap, or suddenly accelerate the rotation on the heel
+- Apply rotational force progressively in a controlled arc over 5-7 seconds minimum - never jerk, snap, or suddenly accelerate the rotation on the heel
 
 - Clamp your knees together around the trapped leg to isolate the knee joint and prevent the opponent from spinning or rotating their leg to relieve torsional pressure
 
@@ -205,7 +205,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 
 - **Apply controlled outward rotation**: Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's ce...
 
-- **Complete the finish and release protocol**: Maintain constant rotational pressure and hip extension until you feel or hear a definitive tap sign...
+- **Complete the finish and release protocol**: Hold the rotation and the hip extension where they are, without adding to them, until you feel or he...
 
 
 ### Common Mistakes
@@ -271,7 +271,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 
 - Strip the heel cup grip early before the figure-four reinforcement is locked by using both hands to fight the cupping hand off your heel, then immediately pummel your leg free from the entanglement
 
-- Roll with the rotation direction to momentarily relieve torsional stress, then use the scramble momentum to pummel your leg free and disengage completely from the leg entanglement
+- Roll in the rotation direction before the rotation reaches your knee, then use the scramble momentum to pummel your leg free and disengage completely from the leg entanglement
 
 
 </section>
@@ -288,7 +288,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 **Backstep to Outside Heel Hook**: Transitioning from an inside ashi garami position by backstepping over the opponent's leg to establish the outside angle. The backstep movement naturally repositions your body for outward rotation on the heel. Requires releasing the inside hook momentarily and re-establishing control on the outside. (When to use: When the inside heel hook is being defended and the opponent is hiding the inside angle, making the backstep to outside a higher percentage option)
 
 
-**Rolling Outside Hook from Neutral Exchange**: From a neutral 50-50 or scramble position, barrel rolling to expose the outside heel by rotating your entire body around the opponent's trapped leg. The rolling motion creates the outside angle while maintaining heel cup control throughout the transition. Requires strong grip retention during the roll. (When to use: During dynamic exchanges where neither player has established dominant positioning, using the roll to create the outside angle from a neutral entanglement)
+**Rolling Outside Hook from Neutral Exchange**: From a neutral 50-50 or scramble position, barrel rolling to expose the outside heel by rotating your entire body around the opponent's trapped leg. The rolling motion creates the outside angle. Hold the heel without turning it while you roll, let go if you cannot keep up, and turn it slowly only once you both lie still. (When to use: During dynamic exchanges where neither player has established dominant positioning, using the roll to create the outside angle from a neutral entanglement)
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Worm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Backstep from Worm Guard pass. Learn angular passing mechanics to clear lapel entanglements and achieve side control."
+description: "In the Backstep from Worm Guard, block their far hip and load your free leg. Step where the lapel goes loose instead of fighting against its tension."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Backstep from Worm Guard pass. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Worm Guard Attacker",
-  "description": "Complete guide to executing the Backstep from Worm Guard pass. Learn angular passing mechanics to clear lapel entanglements and achieve side control.",
+  "description": "In the Backstep from Worm Guard, block their far hip and load your free leg. Step where the lapel goes loose instead of fighting against its tension.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Backstep from Worm Guard pass. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

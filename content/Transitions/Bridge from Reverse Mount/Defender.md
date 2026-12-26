@@ -121,7 +121,7 @@ description: "Defend against the Bridge from Reverse Mount in BJJ. Learn to reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

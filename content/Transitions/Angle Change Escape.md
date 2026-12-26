@@ -4,7 +4,7 @@
 
 ---
 title: "Angle Change Escape | BJJ Technique | BJJ Graph"
-description: "Angle Change Escape from Gogoplata Control. Lateral movement defense to relieve throat pressure. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns the shin off your throat, so the head comes free into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Angle Change Escape from Gogoplata Control. Lateral movement defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Angle Change Escape",
-  "description": "Angle Change Escape from Gogoplata Control. Lateral movement defense to relieve throat pressure. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns the shin off your throat, so the head comes free into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Angle Change Escape from Gogoplata Control. Lateral movement defen
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Angle Change Escape", "item": "https://bjjgraph.org/Transitions/Angle-Change-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Angle Change Escape from Gogoplata Control. Lateral movement defen
   "@type": "DefinedTerm",
   "name": "Angle Change Escape",
   "description": "The Angle Change Escape is a defensive transition from Gogoplata Control where the trapped top player shifts their whole body laterally to convert perpendicular shin-across-throat pressure into harmless tangential contact, extracting the head to recover Half Guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

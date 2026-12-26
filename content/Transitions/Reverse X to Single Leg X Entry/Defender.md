@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Single Leg X Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse X to Single Leg X Entry in BJJ. Recognition cues, defensive timing windows, and escape strategies for shutting down hook reconfiguration."
+description: "Watch for the far hook leaving your knee: the Reverse X to Single Leg X Entry is weakest then. Sprawl, step your leg out or drive your knee to their hip."
 ---
 
 
@@ -91,7 +91,7 @@ description: "How to defend against Reverse X to Single Leg X Entry in BJJ. Reco
       "name": "They complete full single leg X on you. What are your defensive priorities now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once Single Leg X is established, shift to Single Leg X top defensive principles: widen your base with your free leg positioned diagonally away from sweep direction, bend your knees to lower center of gravity, align your trapped knee toward the opponent to reduce their leverage, and actively strip their sleeve and upper body grips that enhance sweeping power. Address the bottom hook first as it represents the primary sweeping threat, then work to clear the top hook. Do not attempt to explosively rip your leg free as this rarely works and exhausts you."
+        "text": "Once Single Leg X is established, shift to Single Leg X top defensive principles: widen your base with your free leg wide on the side you are being swept toward, bend your knees to lower center of gravity, align your trapped knee toward the opponent to reduce their leverage, and actively strip their sleeve and upper body grips that enhance sweeping power. Address the bottom hook first as it represents the primary sweeping threat, then work to clear the top hook. Do not attempt to explosively rip your leg free as this rarely works and exhausts you."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Reverse X to Single Leg X Entry in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Single Leg X Entry Defender",
-  "description": "How to defend against Reverse X to Single Leg X Entry in BJJ. Recognition cues, defensive timing windows, and escape strategies for shutting down hook reconfiguration.",
+  "description": "Watch for the far hook leaving your knee: the Reverse X to Single Leg X Entry is weakest then. Sprawl, step your leg out or drive your knee to their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Reverse X to Single Leg X Entry in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

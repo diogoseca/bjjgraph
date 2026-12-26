@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag | BJJ Technique | BJJ Graph"
-description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, angular back takes, and chain attacks with attacker and defender perspectives."
+description: "The Arm Drag pulls their arm across their body with a wrist and tricep grip. Step outside as you drag, take the waist and work both hooks in from behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag",
-  "description": "Master the Arm Drag in BJJ. Complete guide covering grip setup, angular back takes, and chain attacks with attacker and defender perspectives.",
+  "description": "The Arm Drag pulls their arm across their body with a wrist and tricep grip. Step outside as you drag, take the waist and work both hooks in from behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag", "item": "https://bjjgraph.org/Transitions/Arm-Drag" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, an
   "@type": "DefinedTerm",
   "name": "Arm Drag",
   "description": "The Arm Drag is a grip-fighting transition that pulls an opponent's arm across their centerline while you circle behind their shoulder line, creating the angular access needed to take the back or chain into other attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

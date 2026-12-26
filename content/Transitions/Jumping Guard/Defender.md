@@ -4,7 +4,7 @@
 
 ---
 title: "Jumping Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Jumping Guard in BJJ. Recognition cues, defensive options, sprawl techniques, and strategies to deny guard establishment."
+description: "Stopping Jumping Guard means managing distance while standing. Feel their weight load, then sprawl your hips back, stiff arm them or step off the line."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Jumping Guard in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jumping Guard Defender",
-  "description": "How to defend against Jumping Guard in BJJ. Recognition cues, defensive options, sprawl techniques, and strategies to deny guard establishment.",
+  "description": "Stopping Jumping Guard means managing distance while standing. Feel their weight load, then sprawl your hips back, stiff arm them or step off the line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Jumping Guard in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

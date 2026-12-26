@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Reverse Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based reversal using inverted geometry to reach mount from an unconventional bottom position."
+description: "The Sweep from Reverse Half Guard keeps your legs clamped on theirs and rotates as they drive forward, carrying their weight over until you end in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Reverse Half Guard",
-  "description": "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based reversal using inverted geometry to reach mount from an unconventional bottom position.",
+  "description": "The Sweep from Reverse Half Guard keeps your legs clamped on theirs and rotates as they drive forward, carrying their weight over until you end in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based re
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Reverse-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based re
   "@type": "DefinedTerm",
   "name": "Sweep from Reverse Half Guard",
   "description": "The Sweep from Reverse Half Guard is a momentum-based reversal from the inverted bottom of reverse half guard that redirects the opponent's forward pressure into a rotation, landing the bottom player directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

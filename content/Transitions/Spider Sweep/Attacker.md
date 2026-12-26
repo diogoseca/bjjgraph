@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Spider Sweep from Spider Guard. Step-by-step guide covering sleeve control, hip angles, and scissoring mechanics to sweep opponents to Mount."
+description: "The Spider Sweep sets both sleeve grips and feet on biceps, hips off to one side. Pull one sleeve across as the opposite foot drives up, then mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Spider Sweep from Spider Guard. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Sweep Attacker",
-  "description": "Learn to execute the Spider Sweep from Spider Guard. Step-by-step guide covering sleeve control, hip angles, and scissoring mechanics to sweep opponents to Mount.",
+  "description": "The Spider Sweep sets both sleeve grips and feet on biceps, hips off to one side. Pull one sleeve across as the opposite foot drives up, then mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Spider Sweep from Spider Guard. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from Reverse X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Standing Escape from Reverse X-Guard as the bottom player. Recognition cues, guard retention strategies, sweep counters, and transition options to maintain leg control."
+description: "As they stand, the Standing Escape from Reverse X-Guard strips your hooks. Lift your hips and sweep toward their free leg, or curl your heels in deeper."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Standing Escape from Reverse X-Guard as the bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from Reverse X-Guard Defender",
-  "description": "Defend against the Standing Escape from Reverse X-Guard as the bottom player. Recognition cues, guard retention strategies, sweep counters, and transition options to maintain leg control.",
+  "description": "As they stand, the Standing Escape from Reverse X-Guard strips your hooks. Lift your hips and sweep toward their free leg, or curl your heels in deeper.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Standing Escape from Reverse X-Guard as the bot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

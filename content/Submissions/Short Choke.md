@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety."
+description: "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Short Choke",
-  "description": "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety.",
+  "description": "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Short Choke", "item": "https://bjjgraph.org/Submissions/Short-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@type": "DefinedTerm",
   "name": "Short Choke",
   "description": "The Short Choke is a concealed gi lapel blood choke that compresses the carotid arteries with a short grip threaded behind the opponent's neck, finishing from dominant top and back control where space is too tight for deeper collar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -190,7 +190,7 @@ Advanced practitioners use the Short Choke as both a primary finish and a setup 
 <details class="mechanical-variations">
 <summary>Mechanical variations (how the choke is finished)</summary>
 
-- **North-South Short Choke**: Executed from north-south position using similar lapel threading mechanics but with your body perpendicular to opponent. Particularly effective when opponent defends the traditional north-south choke. (When to use: When transitioning from side control to north-south, or when opponent is successfully defending standard north-south attacks)
+- **North-South Short Choke**: Executed from north-south position using similar lapel threading mechanics but with your body in line with the opponent, facing the other way. Particularly effective when opponent defends the traditional north-south choke. (When to use: When transitioning from side control to north-south, or when opponent is successfully defending standard north-south attacks)
 - **Reverse Short Choke (Paper Cutter variation)**: Instead of using your own lapel, grip opponent's far collar deep and apply pressure by driving your forearm across their neck while maintaining shoulder pressure. Creates similar carotid compression with different mechanics. (When to use: When opponent's defensive posture prevents access to your own lapel, or when their gi collar offers better gripping opportunities)
 - **Mounted Short Choke**: Applied from mount position by threading lapel while controlling opponent's arms. Requires excellent mount maintenance but offers higher success rate due to superior position. (When to use: When in high mount with good arm control; excellent finishing option when opponent defends the armbar by pulling their elbow tight to their body)
 - **Short Choke to Back Take Transition**: Use the Short Choke as a feint - when opponent defends by turning away from the pressure, maintain lapel grips and take the back, immediately transitioning to rear naked choke. (When to use: Against experienced opponents who recognize and defend the Short Choke early; creates excellent back exposure)

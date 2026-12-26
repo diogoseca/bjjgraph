@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up from Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the stand up from combat base in BJJ. Step-by-step guide covering weight management, grip control, and timing for transitioning to standing guard passing position."
+description: "Stand Up from Combat Base grips their pants, shifts weight forward and brings up the back foot. Extend your legs, widen your stance and strip hooks."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the stand up from combat base in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up from Combat Base Attacker",
-  "description": "Learn to execute the stand up from combat base in BJJ. Step-by-step guide covering weight management, grip control, and timing for transitioning to standing guard passing position.",
+  "description": "Stand Up from Combat Base grips their pants, shifts weight forward and brings up the back foot. Extend your legs, widen your stance and strip hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the stand up from combat base in BJJ. Step-by-ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

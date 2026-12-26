@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount | BJJ Position Guide | BJJ Graph"
-description: "Master Technical Mount in BJJ. Advanced mount variation with stepped leg creating optimal armbar and triangle angles. Complete guide covering top control, bottom escapes, and submission chains."
+description: "Technical Mount steps one leg up near the opponent's head and keeps mount with the other. Control the arm before posting, then attack the armbar or the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Technical Mount in BJJ. Advanced mount variation with stepp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount",
-  "description": "Master Technical Mount in BJJ. Advanced mount variation with stepped leg creating optimal armbar and triangle angles. Complete guide covering top control, bottom escapes, and submission chains.",
+  "description": "Technical Mount steps one leg up near the opponent\u0027s head and keeps mount with the other. Control the arm before posting, then attack the armbar or the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Technical Mount in BJJ. Advanced mount variation with stepp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Technical Mount", "item": "https://bjjgraph.org/Positions/Technical-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Technical Mount", "item": "https://bjjgraph.org/Positions/Mount/Technical-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master Technical Mount in BJJ. Advanced mount variation with stepp
   "@type": "DefinedTerm",
   "name": "Technical Mount",
   "description": "Technical Mount is an asymmetric mount variation where the top player steps one leg up near the opponent's head, trading some stability for high-percentage armbar, triangle, and back-take attacks while pinning the isolated arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

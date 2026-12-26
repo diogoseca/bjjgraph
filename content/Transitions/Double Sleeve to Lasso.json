@@ -1,6 +1,6 @@
 {
   "name": "Double Sleeve to Lasso",
-  "description": "Master the Double Sleeve to Lasso guard transition in BJJ. Learn grip threading mechanics, entry timing, and guard evolution from sleeve control.",
+  "description": "Double Sleeve to Lasso threads your shin across the tricep of a trapped arm while you keep both cuffs. Straighten that leg as soon as the wrap is in.",
   "summary": "Double Sleeve to Lasso is a gi guard transition where the bottom player threads one shin across the opponent's trapped sleeve arm, converting balanced double-sleeve control into the asymmetric shoulder-loading leverage of lasso guard.",
   "tags": [
     "bjj",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Double Sleeve to Lasso Attacker",
-    "description": "Learn to execute the Double Sleeve to Lasso guard transition. Step-by-step threading mechanics, grip management, timing windows, and chain attacks from lasso guard.",
+    "description": "With Double Sleeve to Lasso, you hold both cuffs, pick an arm, lift and turn your hips and drive that shin across the tricep before straightening the leg.",
     "overview": "Executing the Double Sleeve to Lasso transition requires precise coordination between grip tension, hip mobility, and timing. As the attacker, your objective is to thread your shin across the opponent's arm while maintaining control throughout the transition. The fundamental challenge lies in creating enough space to insert your leg without compromising your existing sleeve grip structure. Success depends on reading the opponent's weight distribution and grip-fighting patterns to identify the optimal moment for entry, rather than forcing the transition against a settled opponent. Developing this sensitivity transforms the lasso entry from a random attempt into a reliable positional upgrade that serves as the foundation for a complete lasso guard offensive system.",
     "key_principles": [
       "Maintain constant tension on both sleeve grips throughout the threading process to prevent the opponent from retracting their arm or breaking free during the transition",
@@ -380,7 +380,7 @@
   },
   "defender": {
     "name": "Double Sleeve to Lasso Defender",
-    "description": "Learn to prevent and counter the Double Sleeve to Lasso guard transition. Recognition cues, arm retraction timing, grip defense, and counter-passing strategies from top position.",
+    "description": "Against Double Sleeve to Lasso, you are on top. Pull the targeted elbow to your ribs and rotate the wrist free before their shin can cross over your arm.",
     "overview": "Defending the Double Sleeve to Lasso transition requires awareness of the bottom player's threading intentions and proactive arm management. As the defender in top position, your objective is to prevent the shin from crossing your arm, which would establish the powerful lasso control that severely restricts your mobility and passing options. Successful defense hinges on recognizing the threading attempt early through specific pre-threading cues, retracting the target arm before the shin completes its path, and using the bottom player's transition attempt as a window to advance your own passing position. Understanding the mechanics of the lasso entry allows you to position your arms and posture in ways that make the thread geometrically difficult, forcing the bottom player to abandon the attempt or settle for inferior guard positions.",
     "key_principles": [
       "Keep elbows tight to your body and arms retracted when you sense the bottom player adjusting foot placement for a threading attempt",

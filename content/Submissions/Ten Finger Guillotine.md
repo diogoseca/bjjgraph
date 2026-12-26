@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine | BJJ Submission Family | BJJ Graph"
-description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Ten Finger Guillotine is a no-gi choke from the front headlock. The hands lace together behind the neck, and shoulders and lats do the squeezing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Ten Finger Guillotine",
-  "description": "Master the Ten Finger Guillotine in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Ten Finger Guillotine is a no-gi choke from the front headlock. The hands lace together behind the neck, and shoulders and lats do the squeezing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine",
   "description": "The Ten Finger Guillotine is a no-gi front-headlock choke in which both hands clasp with all ten fingers interlaced behind the opponent's neck, driving maximal carotid and tracheal compression through shoulder and lat engagement rather than arm strength.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

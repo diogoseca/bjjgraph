@@ -45,7 +45,7 @@ description: "Armbar from an established triangle entanglement, with attack and 
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Increase pressure progressively only while the joint alignment and control remain established.",
+      "text": "Increase pressure progressively only while the joint alignment and control remain established. When the arm is straight or gives no more before that, hold there and wait for the tap.",
       "position": 5
     },
     {
@@ -141,19 +141,19 @@ description: "Armbar from an established triangle entanglement, with attack and 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control/Attacker"
     }
   ]
 }
@@ -260,7 +260,7 @@ Armbar from Triangle Control is a distinct submission state: the bottom player r
 2. **Identify the available arm position**: Confirm that the arm position supports a straight arm with elbow extension attack.
 3. **Secure the wrist and elbow**: Retain the triangle entanglement while controlling the wrist and supporting the elbow; distinguish this from releasing the triangle to enter a conventional armbar.
 4. **Address the defensive grip**: If the opponent connects their hands, preserve control and address the connection before adding pressure.
-5. **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established.
+5. **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established. When the arm is straight or gives no more before that, hold there and wait for the tap.
 6. **Release or follow the defense**: Release immediately on a tap. If the opponent successfully protects the arm, reassess the triangle choke and other available branches.
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Paper Cutter Choke | BJJ Submission Family | BJJ Graph"
-description: "Master Paper Cutter Choke in BJJ. Complete guide with safety protocols, setup from side control, execution details and defensive strategies for all levels."
+description: "The Paper Cutter Choke is a gi choke from Side Control and other top pins. You take a deep cross collar grip and saw your forearm across the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Paper Cutter Choke",
-  "description": "Master Paper Cutter Choke in BJJ. Complete guide with safety protocols, setup from side control, execution details and defensive strategies for all levels.",
+  "description": "The Paper Cutter Choke is a gi choke from Side Control and other top pins. You take a deep cross collar grip and saw your forearm across the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Paper Cutter Choke", "item": "https://bjjgraph.org/Submissions/Paper-Cutter-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Paper Cutter Choke",
   "description": "The Paper Cutter Choke is a gi blood choke from side control and other top pins, where the attacker feeds a deep cross-collar grip and saws the forearm across the far carotid to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

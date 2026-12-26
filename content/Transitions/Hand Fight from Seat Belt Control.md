@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight from Seat Belt Control | BJJ Technique | BJJ Graph"
-description: "Master hand fighting defense from seat belt back control in BJJ. Systematic grip-breaking techniques to neutralize choke threats and create escape paths."
+description: "Hand Fight from Seat Belt Control works on their over-shoulder arm first. Peel it with both hands, trap it, then attack the arm underneath and separate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand fighting defense from seat belt back control in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight from Seat Belt Control",
-  "description": "Master hand fighting defense from seat belt back control in BJJ. Systematic grip-breaking techniques to neutralize choke threats and create escape paths.",
+  "description": "Hand Fight from Seat Belt Control works on their over-shoulder arm first. Peel it with both hands, trap it, then attack the arm underneath and separate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master hand fighting defense from seat belt back control in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Fight from Seat Belt Control", "item": "https://bjjgraph.org/Transitions/Hand-Fight-from-Seat-Belt-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master hand fighting defense from seat belt back control in BJJ. S
   "@type": "DefinedTerm",
   "name": "Hand Fight from Seat Belt Control",
   "description": "Hand Fight from Seat Belt Control is the bottom player's foundational back-escape action: disciplined two-on-one grip fighting that strips the opponent's diagonal over-under seat belt grip, downgrading their control and opening pathways to escape toward turtle or back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

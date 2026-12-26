@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn to transition from butterfly guard top to butterfly half guard by clearing one hook. Master grip sequences, hip positioning, and timing to advance past butterfly guard."
+description: "Butterfly Guard to Butterfly Half Guard is a move for the top player: pin or compress one hook, step past it and keep that side from coming back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to transition from butterfly guard top to butterfly half gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Half Guard",
-  "description": "Learn to transition from butterfly guard top to butterfly half guard by clearing one hook. Master grip sequences, hip positioning, and timing to advance past butterfly guard.",
+  "description": "Butterfly Guard to Butterfly Half Guard is a move for the top player: pin or compress one hook, step past it and keep that side from coming back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn to transition from butterfly guard top to butterfly half gua
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to Butterfly Half Guard", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Butterfly-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn to transition from butterfly guard top to butterfly half gua
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to Butterfly Half Guard",
   "description": "Butterfly Guard to Butterfly Half Guard is a top-game transition where the passer clears one of the opponent's butterfly hooks and traps the remaining leg in half guard, downgrading the symmetric double-hook sweep threat into a more controllable asymmetric position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Hip Escape to Turtle",
   "summary": "Hip Escape to Turtle is a body-triangle escape in which the trapped player turns toward the locked leg, shrimps to make space, pops the figure-four foot free, and frames into turtle before the lock can reset.",
-  "description": "Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movement to clear the figure-four lock and reach turtle position safely.",
+  "description": "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward the locked leg, shrimp, push the figure-four open and get to your knees before it resets.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Hip Escape to Turtle Attacker",
-    "description": "How to execute Hip Escape to Turtle from body triangle in BJJ. Step-by-step escape with breathing management, lock clearing, and turtle transition.",
+    "description": "With Hip Escape to Turtle, you breathe shallow under the Body Triangle, turn your hips toward the triangle side and wedge an elbow in once the lock opens.",
     "overview": "As the attacker executing Hip Escape to Turtle, you are the person trapped in body triangle working to escape to turtle position. This is one of the most technically demanding escapes in BJJ because you must work under breathing restriction, defend your neck throughout, and systematically dismantle a mechanically strong locking structure. The escape requires you to manage multiple threats simultaneously: the rib compression from the triangle squeeze, the neck attack danger from your opponent's upper body, and the positional control preventing your movement.\n\nThe key insight is that the body triangle has a specific structural weakness at the figure-four lock point where the foot tucks behind the knee. By turning toward the triangle leg and creating space through controlled hip escapes, you position yourself to attack this weakness. The escape is iterative rather than explosive - you alternate between defending your neck and clearing the triangle, making incremental progress each cycle until you break free and establish turtle position.",
     "key_principles": [
       "Maintain calm breathing despite rib compression - take shallow chest breaths and avoid panic that wastes energy and oxygen",
@@ -409,7 +409,7 @@
   },
   "defender": {
     "name": "Hip Escape to Turtle Defender",
-    "description": "How to maintain body triangle and prevent Hip Escape to Turtle in BJJ. Recognition cues, retention strategies, and counter-attacks from the controlling position.",
+    "description": "Countering Hip Escape to Turtle, you squeeze harder as they turn toward your locked leg, follow their hips and attack the neck when their hands drop.",
     "overview": "As the defender against Hip Escape to Turtle, you are the person maintaining body triangle back control while your opponent attempts to clear your triangle lock and escape to turtle. Your goal is to maintain the body triangle configuration, prevent the escape, and ideally capitalize on their escape attempts to finish submissions or transition to even tighter control. The body triangle is one of the strongest controlling positions in BJJ, and understanding how opponents attempt to escape allows you to preemptively shut down their escape sequences.\n\nYour primary tools are squeeze pressure modulation, upper body attack timing, and positional adjustments that follow your opponent's movement. The hip escape to turtle attempt creates predictable defensive patterns you can exploit: when they turn toward your triangle leg, their neck becomes more accessible; when they focus on the lock, their neck defense weakens; when they hip escape, they create space you can fill by following with your hips. Mastering the retention game from body triangle means understanding the escape mechanics well enough to counter each phase before it gains momentum.",
     "key_principles": [
       "Maintain constant chest-to-back connection and follow opponent's hip movement to prevent angle creation that reduces squeeze effectiveness",

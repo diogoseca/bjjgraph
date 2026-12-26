@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering defensive frames, bridge-and-turn mechanics, and guard recovery from scarf hold."
+description: "Under Kesa Gatame, guard your neck at once and frame with your free arm. Bridge and turn rather than shrimp, and attack their posted arm or far leg."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame Bottom",
-  "description": "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering defensive frames, bridge-and-turn mechanics, and guard recovery from scarf hold.",
+  "description": "Under Kesa Gatame, guard your neck at once and frame with your free arm. Bridge and turn rather than shrimp, and attack their posted arm or far leg.",
   "alternateName": ["Scarf Hold", "Scarf Hold Position", "Hon Kesa Gatame"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kesa Gatame Bottom",
-      "item": "https://bjjgraph.org/Positions/Kesa-Gatame-Bottom"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Kesa-Gatame/Bottom"
     }
   ]
 }

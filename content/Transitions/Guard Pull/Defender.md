@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pull Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Guard Pull in BJJ. Recognition cues, defensive options, and strategies for denying guard establishment."
+description: "Defending the Guard Pull: strip their grips and step back, drive into them and hold their hips, or circle so they land with no angle to work from."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pull Defender",
-  "description": "How to defend against Guard Pull in BJJ. Recognition cues, defensive options, and strategies for denying guard establishment.",
+  "description": "Defending the Guard Pull: strip their grips and step back, drive into them and hold their hips, or circle so they land with no angle to work from.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

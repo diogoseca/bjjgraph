@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master the Half Guard Pass in BJJ. Systematic approach to passing from Half Guard Top to Side Control with pressure, underhook control, and leg extraction."
+description: "The Half Guard Pass takes you from Half Guard to Side Control. Win the upper body and the underhook first, then work your trapped leg free of their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Guard Pass in BJJ. Systematic approach to passing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Pass",
-  "description": "Master the Half Guard Pass in BJJ. Systematic approach to passing from Half Guard Top to Side Control with pressure, underhook control, and leg extraction.",
+  "description": "The Half Guard Pass takes you from Half Guard to Side Control. Win the upper body and the underhook first, then work your trapped leg free of their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Half Guard Pass in BJJ. Systematic approach to passing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard Pass", "item": "https://bjjgraph.org/Transitions/Half-Guard-Pass" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Half Guard Pass in BJJ. Systematic approach to passing 
   "@type": "DefinedTerm",
   "name": "Half Guard Pass",
   "description": "The Half Guard Pass is the top player's systematic progression from Half Guard, where one of their legs is trapped, to dominant Side Control by winning upper-body control, neutralizing the underhook, and extracting the trapped leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -315,7 +315,7 @@ Successful half guard passing requires a combination of technical precision, pre
 
 ## Position Integration
 
-The half guard pass is a foundational technique within the broader BJJ positional hierarchy, serving as the primary method for advancing from a contested position (half guard top) to a dominant position (side control). Half guard represents one of the most common positions in modern BJJ because it's a natural stopping point during guard passing attempts and guard recovery efforts - the bottom player often catches one leg while attempting to prevent a full pass. Understanding half guard passing is essential for any top game development because you will inevitably encounter this position dozens of times in every training session. The technique integrates with the complete passing system by providing specific solutions for this leg entanglement scenario, distinct from open guard passing or closed guard breaking. It connects directly to side control transitions, knee slice variations, leg drag sequences, and various other passing positions. From a defensive perspective, understanding the half guard pass helps you recognize what the bottom player is trying to prevent and accomplish, making you a better half guard player from both top and bottom. This pass also serves as entry into advanced concepts like pressure passing systems, chain passing sequences, and position-specific grip fighting strategies. Competition analysis shows that successful half guard passing correlates strongly with overall competition success because it demonstrates complete positional control and the ability to navigate complex defensive structures.
+The half guard pass is a foundational technique within the broader BJJ positional hierarchy, serving as the primary method for advancing from a contested position (half guard top) to a dominant position (side control). Half guard represents one of the most common positions in modern BJJ because it's a natural stopping point during guard passing attempts and guard recovery efforts - the bottom player often catches one leg while attempting to prevent a full pass. Understanding half guard passing is essential for any top game development because you will inevitably encounter this position dozens of times in every training session. The technique integrates with the complete passing system by providing specific solutions for this leg entanglement scenario, distinct from open guard passing or closed guard breaking. It connects directly to side control transitions, knee slice variations, leg drag sequences, and various other passing positions. From a defensive perspective, understanding the half guard pass helps you recognize what the bottom player is trying to prevent and accomplish, making you a better half guard player from both top and bottom. This pass also serves as entry into advanced concepts like pressure passing systems, chain passing sequences, and position-specific grip fighting strategies. Successful half guard passing demonstrates complete positional control and the ability to navigate complex defensive structures.
 
 </section>
 

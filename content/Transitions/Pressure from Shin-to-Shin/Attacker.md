@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure from Shin-to-Shin Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the pressure pass from Shin-to-Shin Guard with systematic weight application, progressive shin clearing mechanics, and immediate passing transitions for BJJ top players."
+description: "Pressure from Shin-to-Shin starts with upper body grips. Add weight slowly with hips and chest on a wide base until their shin folds and you reach Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the pressure pass from Shin-to-Shin Guard with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure from Shin-to-Shin Attacker",
-  "description": "Execute the pressure pass from Shin-to-Shin Guard with systematic weight application, progressive shin clearing mechanics, and immediate passing transitions for BJJ top players.",
+  "description": "Pressure from Shin-to-Shin starts with upper body grips. Add weight slowly with hips and chest on a wide base until their shin folds and you reach Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the pressure pass from Shin-to-Shin Guard with systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

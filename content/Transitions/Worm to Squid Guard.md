@@ -4,7 +4,7 @@
 
 ---
 title: "Worm to Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master the Worm to Squid Guard transition in BJJ. Complete guide to lapel reconfiguration, grip sequencing, and timing for advanced gi guard play."
+description: "Worm to Squid Guard unwinds the lapel from your shin while keeping it tight, threads a leg deep behind their knee and sets the other foot on their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Worm to Squid Guard transition in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm to Squid Guard",
-  "description": "Master the Worm to Squid Guard transition in BJJ. Complete guide to lapel reconfiguration, grip sequencing, and timing for advanced gi guard play.",
+  "description": "Worm to Squid Guard unwinds the lapel from your shin while keeping it tight, threads a leg deep behind their knee and sets the other foot on their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Worm to Squid Guard transition in BJJ. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm to Squid Guard", "item": "https://bjjgraph.org/Transitions/Worm-to-Squid-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Worm to Squid Guard transition in BJJ. Complete guide t
   "@type": "DefinedTerm",
   "name": "Worm to Squid Guard",
   "description": "Worm to Squid Guard is a gi lapel-guard transition in which the bottom player unwinds the worm guard lapel-shin wrap and threads a leg behind the opponent's knee to establish squid guard's asymmetrical hook-and-lapel control, opening new sweep and back-take angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

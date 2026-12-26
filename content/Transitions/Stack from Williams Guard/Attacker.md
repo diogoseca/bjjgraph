@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Williams Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Stack from Williams Guard as the attacker. Master stacking mechanics, pressure distribution, and arm extraction to pass Williams Guard."
+description: "Stack from Williams Guard is for a trapped arm. Protect that shoulder, step forward, press your weight in until the guard folds and circle the arm out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Stack from Williams Guard as the attacker. Ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Williams Guard Attacker",
-  "description": "Learn to execute the Stack from Williams Guard as the attacker. Master stacking mechanics, pressure distribution, and arm extraction to pass Williams Guard.",
+  "description": "Stack from Williams Guard is for a trapped arm. Protect that shoulder, step forward, press your weight in until the guard folds and circle the arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Stack from Williams Guard as the attacker. Ma
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

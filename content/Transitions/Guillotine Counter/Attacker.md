@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guillotine Counter in BJJ. Attacking perspective with setup, execution steps, and counters for escaping guillotine choke to Side Control."
+description: "The Guillotine Counter begins with chin down and a grip on the choking arm. Drive forward, open their guard or base, circle away and take Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Guillotine Counter in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Counter Attacker",
-  "description": "How to execute Guillotine Counter in BJJ. Attacking perspective with setup, execution steps, and counters for escaping guillotine choke to Side Control.",
+  "description": "The Guillotine Counter begins with chin down and a grip on the choking arm. Drive forward, open their guard or base, circle away and take Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Guillotine Counter in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -333,7 +333,7 @@ The Guillotine Counter attacker is the practitioner caught in the guillotine who
 
 ### 4. Panicking and using explosive movements without technique
 
-- **Consequence**: Wastes energy, tightens the choke, and prevents systematic escape. Often leads to tapping unnecessarily
+- **Consequence**: Wastes energy, tightens the choke, and prevents systematic escape.
 - **Correction**: Remain calm, breathe through your nose if possible, and execute the defensive sequence methodically. Technique overcomes panic.
 
 ### 5. Stopping pressure once the choke feels less tight

@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass from Leg Knot Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Pressure Pass from Leg Knot in BJJ. Recognition cues, defensive options, and counter-strategies to prevent positional advancement from leg entanglements."
+description: "The Pressure Pass from Leg Knot needs a crossface, so frame on their shoulder to deny it. Hook the leg again as it slides out, and shrimp for a knee shield."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Pressure Pass from Leg Knot in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass from Leg Knot Defender",
-  "description": "Defend against the Pressure Pass from Leg Knot in BJJ. Recognition cues, defensive options, and counter-strategies to prevent positional advancement from leg entanglements.",
+  "description": "The Pressure Pass from Leg Knot needs a crossface, so frame on their shoulder to deny it. Hook the leg again as it slides out, and shrimp for a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Pressure Pass from Leg Knot in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

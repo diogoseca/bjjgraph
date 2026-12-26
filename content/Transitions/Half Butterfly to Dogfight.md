@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly to Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Half Butterfly to Dogfight transition. Learn underhook mechanics, butterfly hook elevation, and timing to rise from half guard to dynamic dogfight."
+description: "Half Butterfly to Dogfight rises from the bottom. Dig a deep underhook, load the butterfly hook, turn onto your side and lift up to your inside knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Butterfly to Dogfight transition. Learn underhook 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly to Dogfight",
-  "description": "Master the Half Butterfly to Dogfight transition. Learn underhook mechanics, butterfly hook elevation, and timing to rise from half guard to dynamic dogfight.",
+  "description": "Half Butterfly to Dogfight rises from the bottom. Dig a deep underhook, load the butterfly hook, turn onto your side and lift up to your inside knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Half Butterfly to Dogfight transition. Learn underhook 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Butterfly to Dogfight", "item": "https://bjjgraph.org/Transitions/Half-Butterfly-to-Dogfight" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Half Butterfly to Dogfight transition. Learn underhook 
   "@type": "DefinedTerm",
   "name": "Half Butterfly to Dogfight",
   "description": "Half Butterfly to Dogfight is a bottom-half-guard transition where the player coordinates a deep underhook with butterfly-hook elevation to rise from half butterfly onto their knees into the dynamic dogfight position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Dead Orchard Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The top player escapes Dead Orchard by protecting both captured arms, opening the high leg triangle, and freeing the shoulder line before recovering posture."
+description: "In Escape Dead Orchard Control both your arms are caught, so keep your elbows bent. Make space at the hip, then draw shoulder and elbow out together."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Dead Orchard Control Attacker",
-  "description": "The top player escapes Dead Orchard by protecting both captured arms, opening the high leg triangle, and freeing the shoulder line before recovering posture.",
+  "description": "In Escape Dead Orchard Control both your arms are caught, so keep your elbows bent. Make space at the hip, then draw shoulder and elbow out together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

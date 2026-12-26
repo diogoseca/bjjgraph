@@ -4,7 +4,7 @@
 
 ---
 title: "S-Mount Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against S-Mount Transition in BJJ. Recognition cues, defensive options, and escape strategies from the bottom perspective."
+description: "Stop the S-Mount Transition before the leg clears your head. Keep your near arm tucked, catch the swinging leg behind the knee or turn in toward their legs."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S-Mount Transition Defender",
-  "description": "How to defend against S-Mount Transition in BJJ. Recognition cues, defensive options, and escape strategies from the bottom perspective.",
+  "description": "Stop the S-Mount Transition before the leg clears your head. Keep your near arm tucked, catch the swinging leg behind the knee or turn in toward their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

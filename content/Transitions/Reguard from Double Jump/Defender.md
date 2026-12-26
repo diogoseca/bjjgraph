@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Double Jump Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing the reguard from Double Jump top in BJJ. Learn pressure maintenance, hip control, and passing opportunities during opponent's guard recovery."
+description: "As the top player, block the Reguard from Double Jump by driving your chest forward, keeping their legs off your waist and passing while they shift."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to preventing the reguard from Double Jump top in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Double Jump Defender",
-  "description": "Complete guide to preventing the reguard from Double Jump top in BJJ. Learn pressure maintenance, hip control, and passing opportunities during opponent's guard recovery.",
+  "description": "As the top player, block the Reguard from Double Jump by driving your chest forward, keeping their legs off your waist and passing while they shift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to preventing the reguard from Double Jump top in B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -179,7 +179,7 @@ As the defender against the reguard from Double Jump, your objective is to maint
 
 <p class="section-subtitle">What are the key principles for defending Reguard from Double Jump?</p>
 
-- Maintain heavy chest-to-back pressure to eliminate the space needed for hip escape and guard closure
+- Maintain heavy chest-to-chest pressure to eliminate the space needed for hip escape and guard closure
 - Control the opponent's hips with your body positioning to prevent the angular movement required for reguarding
 - Recognize reguard attempts early through tactile cues and respond immediately before the movement develops
 - Use the opponent's reguard attempt as an opportunity to advance position rather than simply preventing the recovery

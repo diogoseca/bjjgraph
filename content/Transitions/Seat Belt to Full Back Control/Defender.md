@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Full Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent hook insertion from seat belt back control. Defensive protocols for knee clamping, hip movement, and exploiting the hook insertion window to escape."
+description: "Denying Seat Belt to Full Back Control means knees together and feet tucked in. As a hook comes, hip out toward that side, fight the grip and guard your neck."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent hook insertion from seat belt back control. Defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Full Back Control Defender",
-  "description": "Learn to prevent hook insertion from seat belt back control. Defensive protocols for knee clamping, hip movement, and exploiting the hook insertion window to escape.",
+  "description": "Denying Seat Belt to Full Back Control means knees together and feet tucked in. As a hook comes, hip out toward that side, fight the grip and guard your neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to prevent hook insertion from seat belt back control. Defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

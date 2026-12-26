@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up in Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the standing guard break in closed guard. Learn recognition cues, counter-timing for sweeps, and systematic responses to prevent guard opening from standing."
+description: "Answer the Stand Up in Closed Guard before their feet are set. Drag the collar and pull the sleeve to break posture, or hip bump while only one knee is up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up in Closed Guard Defender",
-  "description": "Defend against the standing guard break in closed guard. Learn recognition cues, counter-timing for sweeps, and systematic responses to prevent guard opening from standing.",
+  "description": "Answer the Stand Up in Closed Guard before their feet are set. Drag the collar and pull the sleeve to break posture, or hip bump while only one knee is up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

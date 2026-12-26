@@ -4,7 +4,7 @@
 
 ---
 title: "Muscle Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the Muscle Sweep inside their Closed Guard means upright posture and early grip fighting. Post your free hand on the side they roll you toward."
 ---
 
 
@@ -90,7 +90,7 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Muscle Sweep Defender",
-  "description": "How to defend against Muscle Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the Muscle Sweep inside their Closed Guard means upright posture and early grip fighting. Post your free hand on the side they roll you toward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

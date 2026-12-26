@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Cross Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Step-by-step leg reconfiguration mechanics for superior heel hook finishing angles."
+description: "Inside Ashi-Garami to Cross Ashi holds the heel while your inside leg anchors on their hip and the outside leg is drawn back and crossed over the shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Cross Ashi",
-  "description": "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Step-by-step leg reconfiguration mechanics for superior heel hook finishing angles.",
+  "description": "Inside Ashi-Garami to Cross Ashi holds the heel while your inside leg anchors on their hip and the outside leg is drawn back and crossed over the shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Ashi-Garami to Cross Ashi", "item": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Cross-Ashi" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Ste
   "@type": "DefinedTerm",
   "name": "Inside Ashi-Garami to Cross Ashi",
   "description": "Inside Ashi-Garami to Cross Ashi is a leg-lock reconfiguration that switches your entanglement from parallel inside-ashi to a crossed figure-four wedge, trading position to chase superior heel-hook finishing angles when the opponent hides their heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

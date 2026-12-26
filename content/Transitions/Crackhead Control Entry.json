@@ -1,7 +1,7 @@
 {
   "name": "Crackhead Control Entry",
   "summary": "Crackhead Control Entry reinforces the Mission Control clinch by raising the second leg behind the opponent's head while the bottom player keeps the high-leg connection.",
-  "description": "Crackhead Control Entry reinforces the Mission Control clinch by raising the second leg behind the opponent's head while the bottom player keeps the high-leg connection.",
+  "description": "Crackhead Control Entry adds a second leg to Mission Control. The bottom player lifts it behind the opponent's head while the first high leg stays in place.",
   "tags": [
     "bjj",
     "transition",
@@ -77,7 +77,7 @@
   ],
   "attacker": {
     "name": "Crackhead Control Entry Attacker",
-    "description": "Crackhead Control Entry (attacker): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
+    "description": "For Crackhead Control Entry, support your first high leg by hand, then raise the second. Work from your hips, do not pull the feet, and open if they stack you.",
     "overview": "The bottom guard player begins in Rubber Guard with Mission Control established, facing a top player whose posture is controlled. The opponent still faces the guard player. Both arms may remain inside; this does not automatically complete Dead Orchard or Invisible Collar.\n\nEstablish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle. Do not assume that high legs alone have isolated an arm or completed Dead Orchard.\n\nUse hip position and connected leg pressure rather than pulling the feet against fixed knees. Lower the reinforcing leg while preserving the first shin connection if you need Mission Control again. Release and frame when the opponent compresses your upper back or you cannot comfortably maintain the clinch.\n\nMove through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.\n\nThe two-leg clinch preserves posture control while you select a real submission entry such as a separately established arm isolation. If the partner frees the upper body, protect the space beside your ribs with an inside frame against chest pressure before returning to ordinary guard.",
     "key_principles": [
       "Start with broken posture: Establish the first high leg and its hand support before adding the second leg.",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "Crackhead Control Entry Defender",
-    "description": "Crackhead Control Entry (defender): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+    "description": "Stop Crackhead Control Entry before the second leg climbs behind your head. Keep your elbows compact, hold a steady base and frame on their hip early.",
     "overview": "The bottom guard player begins in Rubber Guard with Mission Control established, facing a top player whose posture is controlled. The opponent still faces the guard player. Both arms may remain inside; this does not automatically complete Dead Orchard or Invisible Collar.\n\nAvoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem. Build a balanced base and an early hip frame before the high clinch closes.\n\nUndo the high-leg connection before attempting to stand tall or extract an arm. Do not answer the clinch by driving the partner onto the neck. Begin ordinary guard passing once the shoulders and arms are free of the high enclosure.\n\nMove through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.\n\nThe early escape keeps an elbow inside before both legs close high. Once an arm is isolated for a submission, stop treating the exchange as a posture contest: open the controlling connection or tap before trying to lift the head.",
     "key_principles": [
       "Keep the elbows compact: Avoid extending an arm between the high legs where it can be isolated.",

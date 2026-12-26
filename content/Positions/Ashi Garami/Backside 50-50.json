@@ -1,7 +1,7 @@
 {
   "name": "Backside 50-50",
   "slug": "backside-50-50",
-  "description": "Master Backside 50-50 in BJJ. Strategic guide covering leg entanglement mechanics, dual-perspective control, and transitions to dominance with complete analysis.",
+  "description": "Backside 50-50 is a turned-away leg entanglement. The attacker lies on a hip behind the trapped leg with an inside foot across the stomach, exposing the heel.",
   "variant_uniqueness": "Back-facing orientation creates pressure asymmetry",
   "summary": "Backside 50-50 is a leg entanglement in which one player turns away while the attacker lies on a hip behind the trapped leg, using an inside foot across the stomach and knee-line control to expose the heel.",
   "overview": "Backside 50-50 is a turned-away variation of the 50-50 leg entanglement. The player controlling the position lies on a hip or shoulder behind the trapped leg; their inside foot crosses in front of the opponent's stomach. The opponent faces away, and directing the trapped knee forward and toward the mat exposes the heel and limits the ability to turn back in.\n\nThe Top role here names the controlling side of this entanglement. It does not require higher hips or weight on the opponent's upper back. The Bottom role is the player turned away with their knee line captured. The leg clamp and inside-foot position provide control while the hands capture the exposed heel.\n\nEntries can develop during 50-50 or other leg-entanglement exchanges when the opponent stands or rotates away. The controlling player balances heel access against maintaining the knee line; the defender protects the heel and works to recover a facing angle or free the knee. Advancing to back control requires a separate transition out of the leg entanglement.",
@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Backside 50-50 Top",
-    "description": "Master Backside 50-50 Top in BJJ. Complete guide covering dominant leg entanglement control, back attacks, and leg locks with superior positional leverage.",
+    "description": "Backside 50-50 Top puts you on a hip behind their trapped leg as they turn away. Guide that knee forward and toward the mat, then catch the exposed heel.",
     "tags": [
       "bjj",
       "position",
@@ -502,7 +502,7 @@
   },
   "bottom": {
     "name": "Backside 50-50 Bottom",
-    "description": "Master Backside 50-50 Bottom in BJJ. Complete guide covering defensive leg entanglement, escape mechanics, and reversal opportunities. Success rates vary by skill level.",
+    "description": "Backside 50-50 Bottom has you facing away with your leg clamped at the knee line. Protect the heel and deal with their foot and leg before trying to rotate.",
     "tags": [
       "bjj",
       "position",

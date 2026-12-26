@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from Seated Guard | BJJ Technique | BJJ Graph"
-description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide covering grip fighting, leg control, and lateral passing mechanics to reach side control."
+description: "Passing Seated Guard with the Toreando means winning grips on both legs, breaking their frames, pinning the legs to one side and stepping around them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from Seated Guard",
-  "description": "Master the Toreando Pass from Seated Guard in BJJ. Complete guide covering grip fighting, leg control, and lateral passing mechanics to reach side control.",
+  "description": "Passing Seated Guard with the Toreando means winning grips on both legs, breaking their frames, pinning the legs to one side and stepping around them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando Pass from Seated Guard", "item": "https://bjjgraph.org/Transitions/Toreando-Pass-from-Seated-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Toreando Pass from Seated Guard",
   "description": "The Toreando Pass from Seated Guard is a double-leg-control guard pass where the top player pins both of the seated opponent's extended legs to one side and circles to the opposite side to land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

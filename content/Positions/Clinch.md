@@ -4,7 +4,7 @@
 
 ---
 title: "Clinch | BJJ Position Guide | BJJ Graph"
-description: "Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling."
+description: "The Clinch is a close standing position where both grapplers fight with underhooks, overhooks and collar ties to set up takedowns and throws."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clinch",
-  "description": "Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling.",
+  "description": "The Clinch is a close standing position where both grapplers fight with underhooks, overhooks and collar ties to set up takedowns and throws.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Clinch", "item": "https://bjjgraph.org/Positions/Clinch" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
   "@type": "DefinedTerm",
   "name": "Clinch",
   "description": "The clinch is a close-range standing position in BJJ where both grapplers fight for upper-body control through underhooks, overhooks, and collar ties, contesting head position and balance to set up takedowns, throws, or guard pulls.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

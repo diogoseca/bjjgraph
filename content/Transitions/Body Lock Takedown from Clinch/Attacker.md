@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Takedown from Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the body lock takedown from clinch. Step-by-step guide with grip setup, driving mechanics, angle selection, and side control finishing."
+description: "In the Body Lock Takedown from Clinch, pummel for inside position, clasp low on the ribs and drive toward the side your head is on, following them down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the body lock takedown from clinch. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Takedown from Clinch Attacker",
-  "description": "Learn to execute the body lock takedown from clinch. Step-by-step guide with grip setup, driving mechanics, angle selection, and side control finishing.",
+  "description": "In the Body Lock Takedown from Clinch, pummel for inside position, clasp low on the ribs and drive toward the side your head is on, following them down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the body lock takedown from clinch. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

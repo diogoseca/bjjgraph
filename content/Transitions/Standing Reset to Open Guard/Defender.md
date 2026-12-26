@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Reset to Open Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Standing Reset to Open Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When they stand for a Standing Reset to Open Guard, load their weight with collar and lapel, follow with your hips or drop the lapel for a new guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Standing Reset to Open Guard in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Reset to Open Guard Defender",
-  "description": "How to defend against Standing Reset to Open Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When they stand for a Standing Reset to Open Guard, load their weight with collar and lapel, follow with your hips or drop the lapel for a new guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Standing Reset to Open Guard in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

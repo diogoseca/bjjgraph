@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Rodeo Ride to Turtle transition as the attacker. Master grip transitions, weight distribution, and repositioning for systematic turtle top control and back attack entries."
+description: "Rodeo Ride to Turtle asks you to keep your chest on their back while your hips walk from the side to a centered base behind them, one grip held throughout."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the Rodeo Ride to Turtle transition as the attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Turtle Attacker",
-  "description": "Learn to execute the Rodeo Ride to Turtle transition as the attacker. Master grip transitions, weight distribution, and repositioning for systematic turtle top control and back attack entries.",
+  "description": "Rodeo Ride to Turtle asks you to keep your chest on their back while your hips walk from the side to a centered base behind them, one grip held throughout.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Learn to execute the Rodeo Ride to Turtle transition as the attack
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

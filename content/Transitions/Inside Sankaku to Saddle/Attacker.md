@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku to Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for transitioning from Inside Sankaku to Saddle. Learn hip switching mechanics, timing windows, and leg reconfiguration for achieving the most dominant leg entanglement in BJJ."
+description: "When the opponent reacts in Inside Sankaku, turn your hips perpendicular, release the figure-four and put both legs on the trapped leg to reach the Saddle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for transitioning from Inside Sank
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku to Saddle Attacker",
-  "description": "Master the attacker perspective for transitioning from Inside Sankaku to Saddle. Learn hip switching mechanics, timing windows, and leg reconfiguration for achieving the most dominant leg entanglement in BJJ.",
+  "description": "When the opponent reacts in Inside Sankaku, turn your hips perpendicular, release the figure-four and put both legs on the trapped leg to reach the Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for transitioning from Inside Sank
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

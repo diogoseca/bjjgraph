@@ -1,7 +1,7 @@
 {
   "name": "Lockdown to Vaporizer",
   "summary": "Lockdown to Vaporizer is a 10th Planet half-guard transition where the bottom player layers a deep underhook and a hip-driven whip-up onto an established lockdown to break the top player's base and advance into the Vaporizer attacking platform.",
-  "description": "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whip-up mechanics, underhook control, and hip drive to advance into this 10th Planet attacking platform.",
+  "description": "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull in close, drive your hips up to whip them onto their side and settle the Vaporizer.",
   "tags": [
     "bjj",
     "transition",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Lockdown to Vaporizer Attacker",
-    "description": "Complete guide to executing the Transition to Vaporizer from Lockdown bottom. Learn underhook mechanics, whip-up timing, and hip drive coordination for this 10th Planet positional advancement.",
+    "description": "Lockdown to Vaporizer turns a holding position into an attack. Squeeze your knees, get the underhook and drive from your hips and core, not your arms.",
     "overview": "As the attacker executing the Transition to Vaporizer, your objective is to convert the static lockdown half guard into the dynamic Vaporizer attacking platform by combining three synchronized mechanics: tight lockdown extension, deep underhook leverage, and explosive hip drive. The transition begins from an established lockdown where you already control the opponent's trapped leg, and your task is to layer on the upper body control and whip-up motion that elevates lockdown retention into active offense. The key insight is that the lockdown alone only holds your opponent in place, but adding the underhook pull and hip elevation fundamentally shifts the positional dynamic by compromising their base, breaking their posture, and forcing them into reactive defense. Once you achieve the Vaporizer configuration, your opponent faces a cascading series of threats with no single correct defensive answer, making this transition the most important positional advancement in the 10th Planet half guard system.",
     "key_principles": [
       "Secure the underhook before initiating the whip-up; the underhook provides the upper body leverage that makes the hip drive effective against the opponent's base",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Lockdown to Vaporizer Defender",
-    "description": "Complete guide to defending the Transition to Vaporizer in BJJ. Learn to recognize the whip-up setup, maintain base, neutralize the underhook, and escape back to stable half guard top.",
+    "description": "Against Lockdown to Vaporizer from the top, you deny the underhook with a whizzer and crossface, flatten them or sprawl wide so the whip-up cannot roll you.",
     "overview": "As the defender against the Transition to Vaporizer, you are the top player in lockdown facing an opponent who is attempting to escalate their control from static lockdown retention into the dynamic Vaporizer attacking platform. Your primary objective is to prevent the three synchronized mechanics that create the Vaporizer: deny the deep underhook, resist the whip-up hip motion, and work to extract your trapped leg from the lockdown. The defensive challenge is that these three threats operate simultaneously, making it difficult to address all of them at once. Effective defense requires understanding the priority hierarchy: neutralize the underhook first because it provides the leverage for everything else, then manage the whip-up through base and weight distribution, and finally work methodically to extract the trapped leg. Successful defense returns you to standard lockdown top or half guard top, from where you can resume passing.",
     "key_principles": [
       "Deny the underhook at all costs; without it, the opponent cannot generate effective whip-up leverage and the Vaporizer transition stalls",

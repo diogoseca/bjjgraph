@@ -1,6 +1,6 @@
 {
   "name": "Basic Butterfly Sweep",
-  "description": "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution from Butterfly Guard to Mount with defense strategies, counters, and variations.",
+  "description": "The Basic Butterfly Sweep uses one butterfly hook under their free thigh, with an underhook and grips, to roll them from Half Butterfly and end in Mount.",
   "tags": [
     "bjj",
     "technique",
@@ -106,7 +106,7 @@
   ],
   "attacker": {
     "name": "Basic Butterfly Sweep Attacker",
-    "description": "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Basic Butterfly Sweep works on a forward leaning opponent. Grip collar and sleeve, angle your hips, then lift with the hook and pull them over you.",
     "overview": "The Basic Butterfly Sweep is a fundamental technique from Half Butterfly guard that exploits opponent's forward pressure and balance. Using a single butterfly hook underneath the opponent's free-side thigh while the half-guard legs control the trapped leg, combined with an underhook and grip control plus hip movement, the practitioner elevates and off-balances the opponent to achieve a dominant top position. This sweep is highly effective against opponents who attempt to establish base on top of half butterfly or pressure forward without proper posture. The technique relies on timing, leverage, and the mechanical advantage created by the lone butterfly hook plus half-guard control rather than pure strength. When executed properly, the Basic Butterfly Sweep can transition smoothly into mount, side control, or back control depending on the opponent's defensive reactions. This is considered an essential technique for all BJJ practitioners and forms the foundation for more advanced half-butterfly and butterfly guard sweeping systems.",
     "key_principles": [
       "Maintain active butterfly hooks with heels close to opponent's hips for maximum elevation leverage",
@@ -423,7 +423,7 @@
   },
   "defender": {
     "name": "Basic Butterfly Sweep Defender",
-    "description": "How to defend against Basic Butterfly Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "To shut down the Basic Butterfly Sweep, post a hand on the sweeping side, sprawl your hips back off the hook or step a leg over it into Headquarters.",
     "overview": "Defending the Basic Butterfly Sweep requires understanding the mechanical principles that make the technique work so you can systematically deny each one. The sweep relies on three coordinated elements: the single butterfly hook providing elevation on the free-leg side, grips and the underhook providing rotational pull, and hip angle creating directional force. As the defender (top player in half butterfly), your primary objective is to deny at least one of these elements while maintaining your base and advancing your passing position. Effective butterfly sweep defense is not merely reactive but proactive, using posture management, grip fighting, and base awareness to prevent the sweep conditions from being established in the first place.\n\nThe defensive hierarchy against the butterfly sweep prioritizes prevention over reaction. First, deny dominant grips through active hand fighting to prevent the sweeper from establishing the upper body control needed to pull you off-balance. Second, maintain strong posture with hips back and chest up to keep your weight from committing forward over the opponent's hooks. Third, if the sweep is initiated, post immediately on the sweeping side with your hand or foot to create a structural brace that prevents the rotation. Fourth, if you cannot prevent the sweep, control the descent and scramble to recover top position or establish a neutral position before the sweeper consolidates.\n\nAdvanced defenders recognize that aggressive butterfly sweep defense creates its own offensive opportunities. When the bottom player commits to a sweep attempt, brief windows open for passing entries, guard smashes, and counter-attacks. The best defenders time their passing movements to coincide with the sweeper's commitment phase, turning defensive scenarios into positional advancement.",
     "key_principles": [
       "Maintain strong upright posture with hips back to prevent forward weight commitment over opponent's hooks",

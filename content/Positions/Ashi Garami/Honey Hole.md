@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole | BJJ Position Guide | BJJ Graph"
-description: "Master Honey Hole position in BJJ. Advanced leg entanglement with inside control, heel hook access, and systematic defense protocols. Complete perspective analysis."
+description: "Honey Hole, also called Inside Sankaku or the Saddle, traps a leg in an inside triangle. The hip is pinned, which opens heel hooks, kneebars and toe holds."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Honey Hole position in BJJ. Advanced leg entanglement with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole",
-  "description": "Master Honey Hole position in BJJ. Advanced leg entanglement with inside control, heel hook access, and systematic defense protocols. Complete perspective analysis.",
+  "description": "Honey Hole, also called Inside Sankaku or the Saddle, traps a leg in an inside triangle. The hip is pinned, which opens heel hooks, kneebars and toe holds.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Honey Hole position in BJJ. Advanced leg entanglement with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Honey Hole", "item": "https://bjjgraph.org/Positions/Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Honey Hole", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Honey Hole position in BJJ. Advanced leg entanglement with 
   "@type": "DefinedTerm",
   "name": "Honey Hole",
   "description": "Honey Hole is a dominant inside leg entanglement (inside sankaku) where one player traps the opponent's leg in an inside leg triangle, pinning the hip and unlocking direct heel hook, kneebar, and toe hold attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

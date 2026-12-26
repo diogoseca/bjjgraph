@@ -4,7 +4,7 @@
 
 ---
 title: "Back Turn from Technical Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the back turn from technical mount bottom. Learn optimal timing, arm protection mechanics, rotation technique, and immediate back defense transition."
+description: "Use the Back Turn from Technical Mount when you cannot escape the armbar otherwise. Grip your own collar, post the free hand and roll fully to your knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the back turn from technical mount bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Turn from Technical Mount Attacker",
-  "description": "Complete guide to executing the back turn from technical mount bottom. Learn optimal timing, arm protection mechanics, rotation technique, and immediate back defense transition.",
+  "description": "Use the Back Turn from Technical Mount when you cannot escape the armbar otherwise. Grip your own collar, post the free hand and roll fully to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the back turn from technical mount bot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

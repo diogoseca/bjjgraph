@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount to Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the S Mount to Mounted Triangle transition with precision. Master leg threading timing, arm control maintenance, and triangle lock mechanics to chain submissions from dominant mount position."
+description: "They bend the arm to save it, and S Mount to Mounted Triangle opens. Slide your calf under their neck, hook the ankle behind your other knee and squeeze."
 ---
 
 
@@ -33,19 +33,19 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
     {
       "@type": "HowToStep",
       "name": "Adjust hip angle toward opponent's head",
-      "text": "Shift your hips slightly toward the opponent's head by scooting forward, creating the angle needed to slide your leg under their chin. This adjustment should be subtle and weight-bearing, not a dramatic movement that lifts pressure off their torso and allows bridging. Think of angling your hips five to ten degrees rather than a full rotation.",
+      "text": "Shift your hips slightly toward the opponent's head by scooting forward, creating the angle needed to slide your leg under their neck. This adjustment should be subtle and weight-bearing, not a dramatic movement that lifts pressure off their torso and allows bridging. Think of angling your hips five to ten degrees rather than a full rotation.",
       "position": 3
     },
     {
       "@type": "HowToStep",
-      "name": "Thread leg under opponent's chin",
-      "text": "Slide your head-side leg (the one already over their head) down and under the opponent's chin, curling your calf under their neck. The motion is a controlled sliding action, not a kick or stomp. Your knee should end up positioned on the far side of their head with your calf pressing against the near side of their neck, creating the choking angle for the triangle.",
+      "name": "Thread leg under opponent's neck",
+      "text": "Slide your head-side leg (the one already over their head) down and under the opponent's neck, curling your calf behind it. The motion is a controlled sliding action, not a kick or stomp. The back of your knee should end tight against the side of their neck with your calf across the back of it, creating the choking angle for the triangle.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Lock the triangle figure-four",
-      "text": "Once your leg is threaded under the chin, hook your ankle behind your opposite knee to create the figure-four triangle lock. Squeeze your knees together to tighten the configuration around the opponent's neck and trapped arm. This lock must be secured before you release arm control or attempt to adjust your finishing angle.",
+      "text": "Once your leg is threaded under the neck, hook your ankle behind your opposite knee to create the figure-four triangle lock. Squeeze your knees together to tighten the configuration around the opponent's neck and trapped arm. This lock must be secured before you release arm control or attempt to adjust your finishing angle.",
       "position": 5
     },
     {
@@ -77,7 +77,7 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
       "name": "They clasp their hands to stop your S-mount armbar—what's your best next action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately transition to the mounted triangle by threading your head-side leg under their chin. Their clasped hands fix both arms in a bent position that is ideal for the triangle trap. Maintain wrist control on the near arm, adjust your hip angle slightly toward their head, and slide your calf under their chin. Their armbar defense has created the perfect opening for the triangle, and attempting to break their grip for the armbar is lower percentage than accepting the triangle gift."
+        "text": "Immediately transition to the mounted triangle by threading your head-side leg under their neck. Their clasped hands fix both arms in a bent position that is ideal for the triangle trap. Maintain wrist control on the near arm, adjust your hip angle slightly toward their head, and slide your calf under their neck. Their armbar defense has created the perfect opening for the triangle, and attempting to break their grip for the armbar is lower percentage than accepting the triangle gift."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount to Mounted Triangle Attacker",
-  "description": "Execute the S Mount to Mounted Triangle transition with precision. Master leg threading timing, arm control maintenance, and triangle lock mechanics to chain submissions from dominant mount position.",
+  "description": "They bend the arm to save it, and S Mount to Mounted Triangle opens. Slide your calf under their neck, hook the ankle behind your other knee and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -204,7 +204,7 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
 
 <section id="overview" class="content-section">
 
-Attacking the mounted triangle from S Mount requires recognizing the specific defensive reactions that create the opening and executing the leg thread with technical precision while maintaining continuous arm control. The transition exploits the natural defensive dilemma of S Mount: when the opponent bends their arm to prevent armbar extension, they position their arm inside the triangle space and expose their neck to the threading leg. The attacker must coordinate hip adjustment, leg movement, and arm control simultaneously, threading the leg that is already over the opponent's head under their chin while keeping the trapped arm secured between their legs. Timing is critical because the window between armbar defense and triangle entry is narrow, and premature or telegraphed movements allow the defender to extract their arm or create frames that prevent the lock. The transition rewards patience in reading defensive reactions and decisiveness in executing the thread once the opening presents itself.
+Attacking the mounted triangle from S Mount requires recognizing the specific defensive reactions that create the opening and executing the leg thread with technical precision while maintaining continuous arm control. The transition exploits the natural defensive dilemma of S Mount: when the opponent bends their arm to prevent armbar extension, they position their arm inside the triangle space and expose their neck to the threading leg. The attacker must coordinate hip adjustment, leg movement, and arm control simultaneously, threading the leg that is already over the opponent's head under their neck while keeping the trapped arm secured between their legs. Timing is critical because the window between armbar defense and triangle entry is narrow, and premature or telegraphed movements allow the defender to extract their arm or create frames that prevent the lock. The transition rewards patience in reading defensive reactions and decisiveness in executing the thread once the opening presents itself.
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
@@ -240,8 +240,8 @@ Attacking the mounted triangle from S Mount requires recognizing the specific de
 
 - Recognize armbar defense as a triangle opportunity rather than forcing a contested submission against a well-defended arm
 - Maintain continuous two-on-one arm control throughout the transition to prevent the opponent from extracting their arm during the threading motion
-- Adjust hip angle before threading the leg to create the path under the chin without lifting your weight off the opponent's torso
-- Thread the leg smoothly and deliberately under the chin rather than kicking or forcing it, which creates space for escape
+- Adjust hip angle before threading the leg to create the path under the neck without lifting your weight off the opponent's torso
+- Thread the leg smoothly and deliberately under the neck rather than kicking or forcing it, which creates space for escape
 - Lock the triangle figure-four configuration immediately after threading before adjusting angle or pursuing the finish
 - Keep your weight distributed across the opponent's torso throughout the transition to prevent explosive bridge escapes during the positional change
 
@@ -271,9 +271,9 @@ Attacking the mounted triangle from S Mount requires recognizing the specific de
 
 1. **Recognize the armbar defense pattern**: Observe the opponent bending their trapped arm, clasping hands together, or gripping their own collar to prevent arm extension. This defensive reaction positions their arm inside the triangle space and signals the transition opportunity. Do not continue forcing the armbar against this defense.
 2. **Secure arm control with both hands**: Establish two-on-one control on the opponent's trapped arm at the wrist and elbow. This prevents them from extracting the arm during the transition. Your grip does not need to extend the arm for armbar; it only needs to keep the arm positioned between your legs where it will be trapped by the triangle.
-3. **Adjust hip angle toward opponent's head**: Shift your hips slightly toward the opponent's head by scooting forward, creating the angle needed to slide your leg under their chin. This adjustment should be subtle and weight-bearing, not a dramatic movement that lifts pressure off their torso and allows bridging. Think of angling your hips five to ten degrees rather than a full rotation.
-4. **Thread leg under opponent's chin**: Slide your head-side leg (the one already over their head) down and under the opponent's chin, curling your calf under their neck. The motion is a controlled sliding action, not a kick or stomp. Your knee should end up positioned on the far side of their head with your calf pressing against the near side of their neck, creating the choking angle for the triangle.
-5. **Lock the triangle figure-four**: Once your leg is threaded under the chin, hook your ankle behind your opposite knee to create the figure-four triangle lock. Squeeze your knees together to tighten the configuration around the opponent's neck and trapped arm. This lock must be secured before you release arm control or attempt to adjust your finishing angle.
+3. **Adjust hip angle toward opponent's head**: Shift your hips slightly toward the opponent's head by scooting forward, creating the angle needed to slide your leg under their neck. This adjustment should be subtle and weight-bearing, not a dramatic movement that lifts pressure off their torso and allows bridging. Think of angling your hips five to ten degrees rather than a full rotation.
+4. **Thread leg under opponent's neck**: Slide your head-side leg (the one already over their head) down and under the opponent's neck, curling your calf behind it. The motion is a controlled sliding action, not a kick or stomp. The back of your knee should end tight against the side of their neck with your calf across the back of it, creating the choking angle for the triangle.
+5. **Lock the triangle figure-four**: Once your leg is threaded under the neck, hook your ankle behind your opposite knee to create the figure-four triangle lock. Squeeze your knees together to tighten the configuration around the opponent's neck and trapped arm. This lock must be secured before you release arm control or attempt to adjust your finishing angle.
 6. **Adjust angle for maximum pressure**: With the triangle locked, angle your body perpendicular to the opponent so that your legs create diagonal pressure across their neck and trapped shoulder. Pull the opponent's head toward the trapped arm side using your hand behind their skull. This angle maximizes the choking mechanics of the triangle while maintaining your mount-based positional control.
 7. **Establish mounted triangle control**: Settle your weight through the triangle configuration and establish the mounted triangle position. Control the opponent's free arm with your hands to prevent framing, maintain the figure-four lock tension, and begin assessing finishing options including triangle squeeze, armbar on the trapped arm, or transition to back take if the opponent turns. This is now your control position from which multiple attacks branch.
 
@@ -301,7 +301,7 @@ Attacking the mounted triangle from S Mount requires recognizing the specific de
 
 - **Opponent straightens their trapped arm explosively to extract it before the triangle locks** (Effectiveness: High) - Your Response: Immediately switch back to the armbar attack on the now-extended arm. Their attempt to escape the triangle by straightening the arm creates the exact opening the armbar requires. Maintain wrist control and pivot hips to secure the armbar before they can re-bend. → Leads to [[Positions/Mount/S Mount]]
 - **Opponent bridges explosively during the hip adjustment phase to displace your base** (Effectiveness: High) - Your Response: Post your free foot wide on the mat to absorb the bridge momentum and drive your hips back down into their shoulder. If the bridge is powerful enough to displace you, abandon the triangle attempt and secure standard mount before they can recover guard. Do not chase the triangle from an unstable base. → Leads to [[Positions/Half Guard]]
-- **Opponent uses their free arm to block your leg from threading under their chin** (Effectiveness: Medium) - Your Response: Control or pin their blocking arm with your near hand, pushing it across their body or trapping it against your hip. Alternatively, use the arm push variant by driving their blocking arm across their centerline, which simultaneously removes the block and positions the arm for the triangle. If their arm is persistent, consider the gift wrap entry. → Leads to [[Positions/Mount/S Mount]]
+- **Opponent uses their free arm to block your leg from threading under their neck** (Effectiveness: Medium) - Your Response: Control or pin their blocking arm with your near hand, pushing it across their body or trapping it against your hip. Alternatively, use the arm push variant by driving their blocking arm across their centerline, which simultaneously removes the block and positions the arm for the triangle. If their arm is persistent, consider the gift wrap entry. → Leads to [[Positions/Mount/S Mount]]
 - **Opponent turns onto their side away from you to create space and protect their neck** (Effectiveness: Medium) - Your Response: Recognize the turning motion as a back take opportunity. Release the triangle attempt and immediately establish a seatbelt grip over-under on their torso while inserting your hooks. Their attempt to turn away from the triangle gives you their back, which is an even more dominant position. → Leads to [[Positions/Mount/S Mount]]
 - **Opponent hip escapes toward your legs during the transition creating distance** (Effectiveness: Medium) - Your Response: Follow their hip movement by scooting your hips with them to maintain the shoulder connection. If they create significant distance, abandon the triangle and drop back to standard mount to consolidate before re-attacking. Chasing the triangle against effective hip escape usually results in losing the position entirely. → Leads to [[Positions/Half Guard]]
 
@@ -329,7 +329,7 @@ Attacking the mounted triangle from S Mount requires recognizing the specific de
 - **Consequence**: Creates a gap between your weight and their torso that allows explosive bridging, shrimping, or arm extraction. The opponent feels the pressure relief and immediately exploits the space
 - **Correction**: Keep your hips heavy and slide them forward along the opponent's body rather than lifting up. The leg thread should feel like a lateral sliding motion, not a vertical lifting motion. Your weight stays on them throughout.
 
-### 4. Kicking or forcing the leg under the chin aggressively rather than threading smoothly
+### 4. Kicking or forcing the leg under the neck aggressively rather than threading smoothly
 
 - **Consequence**: Creates excessive space and momentum that the opponent can redirect into an escape. Aggressive leg movement often overshoots the target, landing the calf on the chin or face rather than under the neck where choking pressure is applied
 - **Correction**: Thread the leg with controlled, deliberate motion. Think of sliding your calf into position rather than kicking. The movement should be smooth and precise, ending with your calf pressed against the side of their neck.
@@ -360,7 +360,7 @@ Attacking the mounted triangle from S Mount requires recognizing the specific de
 <p class="section-subtitle">How do you train S Mount to Mounted Triangle (Attacker)?</p>
 
 **Phase 1: Mechanics** - Leg threading motion and figure-four lock
-Practice the isolated leg threading motion from S Mount with a compliant partner. Focus on sliding the calf under the chin without lifting your hips, locking the figure-four, and adjusting the angle. Perform 20 repetitions per side until the motion is smooth and automatic. No resistance from partner at this phase.
+Practice the isolated leg threading motion from S Mount with a compliant partner. Focus on sliding the calf under the neck without lifting your hips, locking the figure-four, and adjusting the angle. Perform 20 repetitions per side until the motion is smooth and automatic. No resistance from partner at this phase.
 
 **Phase 2: Arm Control Integration** - Maintaining arm control during the transition
 Add the constraint of maintaining wrist control on the trapped arm throughout the leg threading motion. Partner provides light resistance by attempting to extract their arm during the thread. Focus on coordinating the hip adjustment, leg movement, and arm retention simultaneously. Build the habit of never releasing the arm.

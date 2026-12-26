@@ -4,7 +4,7 @@
 
 ---
 title: "Upa Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Upa Escape from mount in BJJ. Recognition cues, base maintenance, posting technique, and counter-offense when opponent bridges."
+description: "Defending the Upa Escape from Mount, keep your weight on their torso. Post your free hand wide, circle your trapped elbow free or step your caught leg out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Upa Escape from mount in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Upa Escape Defender",
-  "description": "How to defend against the Upa Escape from mount in BJJ. Recognition cues, base maintenance, posting technique, and counter-offense when opponent bridges.",
+  "description": "Defending the Upa Escape from Mount, keep your weight on their torso. Post your free hand wide, circle your trapped elbow free or step your caught leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Upa Escape from mount in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

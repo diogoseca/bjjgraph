@@ -28,7 +28,7 @@ description: "Enter the Russian Cowboy single-hook back ride from Turtle Top. Se
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Russian Cowboy", "item": "https://bjjgraph.org/Transitions/Turtle-to-Russian-Cowboy" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Enter the Russian Cowboy single-hook back ride from Turtle Top. Se
   "@type": "DefinedTerm",
   "name": "Turtle to Russian Cowboy",
   "description": "Turtle to Russian Cowboy is a back-ride entry where the top player, controlling a turtled opponent, threads one deep leg hook under the opponent's near thigh and rides the exposed back to establish the asymmetric single-hook Russian Cowboy that feeds the truck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

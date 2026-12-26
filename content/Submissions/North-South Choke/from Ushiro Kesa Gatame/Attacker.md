@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Ushiro Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Complete attacker guide covering setup mechanics, arm threading technique, hip transition, and finishing pressure for this high-percentage blood choke."
+description: "The North-South Choke from Ushiro Kesa Gatame is finished by shoulder and chest, not by the arms. Walk in an arc, drop your shoulder and join your palms."
 ---
 
 
@@ -39,13 +39,13 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
     {
       "@type": "HowToStep",
       "name": "Begin Hip Transition to North-South",
-      "text": "While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to a perpendicular chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down.",
+      "text": "While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to an in-line, chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down.",
       "position": 4
     },
     {
       "@type": "HowToStep",
-      "name": "Drop Shoulder and Head to Lock Position",
-      "text": "As you reach north-south alignment, drop your shoulder on the choking-arm side directly into the opponent's neck on the far-side carotid. Simultaneously drop your head to the mat on the opposite side of the choking arm. This creates a locked triangle of pressure between your bicep, shoulder, and chest that compresses both carotid arteries simultaneously.",
+      "name": "Lower Shoulder and Head to Lock Position",
+      "text": "As you reach north-south alignment, lower your shoulder on the choking-arm side slowly onto the side of the opponent's neck. At the same time bring your head to the mat on the opposite side of the choking arm. This creates a locked triangle of pressure between your bicep, shoulder, and chest that compresses both carotid arteries simultaneously.",
       "position": 5
     },
     {
@@ -57,13 +57,13 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
     {
       "@type": "HowToStep",
       "name": "Sprawl and Drive Hips Forward",
-      "text": "Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. This sprawling action increases the downward pressure through your shoulder and chest into the neck without requiring you to squeeze harder with your arms. Your bodyweight becomes the primary compression force through structural alignment.",
+      "text": "Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. Do it slowly: this alone tightens the choke, without squeezing harder with your arms. As soon as both sides of the neck are closed, sprawl no further.",
       "position": 7
     },
     {
       "@type": "HowToStep",
       "name": "Apply Bilateral Compression and Finish",
-      "text": "With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually and wait for the tap.",
+      "text": "With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually, hold once both sides of the neck are closed and wait for the tap; let go at once when it comes, or if they go limp.",
       "position": 8
     }
   ],
@@ -99,7 +99,7 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
       "name": "Where should your head go when finishing this choke, and what happens if you fail to drop it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The head should drop to the mat on the side opposite the choking arm, with your ear close to the floor. This structural positioning drives your shoulder blade downward into the far-side carotid, completing the bilateral compression. Without the head drop, the shoulder remains elevated and cannot generate sufficient downward pressure on the far-side carotid. The result is one-sided compression that most trained opponents can endure, making the choke ineffective despite having the arm correctly threaded."
+        "text": "The head should drop to the mat on the side opposite the choking arm, with your ear close to the floor. This lowers your shoulder onto the far side of the neck, so that both sides are pressed. Without the head drop, the shoulder remains elevated and cannot generate sufficient downward pressure on the far-side carotid. The result is one-sided compression that most trained opponents can endure, making the choke ineffective despite having the arm correctly threaded."
       }
     },
     {
@@ -115,7 +115,7 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
       "name": "How do you tell a locked blood choke from an ineffective squeeze, and what shows it is working?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A correctly locked choke produces specific physical indicators: the opponent's face changes color (reddening from venous congestion), their resistance becomes progressively weaker over 4-8 seconds, and they may exhibit involuntary twitching or body tension changes. The attacker should feel their bicep and shoulder sinking into the soft tissue on both sides of the neck without significant bone contact. If you feel your forearm pressing against the chin, jaw, or trachea, the position needs adjustment. An ineffective squeeze produces pain but no progressive weakening."
+        "text": "A correctly locked choke shows in two places: the opponent's face changes color (reddening from venous congestion), and you feel your bicep and shoulder sinking into the soft tissue on both sides of the neck without significant bone contact. If their resistance weakens or their body twitches, let go at once: they are passing out. If you feel your forearm pressing against the chin, jaw, or trachea, the position needs adjustment. An ineffective squeeze hurts the jaw or the throat instead."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Ushiro Kesa Gatame Attacker",
-  "description": "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Complete attacker guide covering setup mechanics, arm threading technique, hip transition, and finishing pressure for this high-percentage blood choke.",
+  "description": "The North-South Choke from Ushiro Kesa Gatame is finished by shoulder and chest, not by the arms. Walk in an arc, drop your shoulder and join your palms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,19 +161,19 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame/Attacker"
     }
   ]
 }
@@ -266,7 +266,7 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 
 - Thread the choking arm deep beneath the opponent's neck before committing to the hip transition - depth of the arm determines choke tightness
 - Maintain continuous chest pressure throughout the entire transition from reverse scarf to north-south alignment to prevent defensive frame creation
-- The finish comes from shoulder drop and chest compression against the neck, not from arm squeezing - use structural pressure over muscular effort
+- The finish comes from lowering the shoulder slowly onto the side of the neck, not from arm squeezing or a dropped weight
 - Control the opponent's far arm throughout to prevent them from framing against your chest or creating space during the hip transition
 - Drop your head to the mat on the opposite side of the choking arm to lock the shoulder into the neck and complete bilateral compression
 - Sprawl your legs backward and drive hips forward to increase pressure through the choking structure without lifting your chest off the opponent
@@ -300,11 +300,11 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 1. **Consolidate Ushiro Kesa Gatame Control**: Ensure your chest pressure is heavy on the opponent's upper chest with their near arm trapped tightly across their body. Your hips should be low and your base wide. Confirm that the opponent is flat on their back and not actively creating frames before initiating the choke sequence. (Timing: 2-5 seconds to settle and confirm control)
 2. **Control the Far Arm**: Use your far hand to pin the opponent's far arm to the mat or across their body. This prevents them from establishing a frame against your chest during the upcoming arm thread. If the far arm is free, the opponent will push against your shoulder and create enough space to defend the choke entry. (Timing: 1-3 seconds to secure arm control)
 3. **Thread Choking Arm Beneath the Neck**: Slide your near arm (the arm closest to the opponent's head) beneath their neck from the side, driving your forearm and bicep deep under the neck until your bicep is positioned directly against the carotid artery on the near side. The deeper you thread the arm, the tighter the eventual choke will be. Your palm should face upward or toward the ceiling during insertion. (Timing: 2-4 seconds for controlled arm threading)
-4. **Begin Hip Transition to North-South**: While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to a perpendicular chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down. (Timing: 3-5 seconds for controlled hip walk)
-5. **Drop Shoulder and Head to Lock Position**: As you reach north-south alignment, drop your shoulder on the choking-arm side directly into the opponent's neck on the far-side carotid. Simultaneously drop your head to the mat on the opposite side of the choking arm. This creates a locked triangle of pressure between your bicep, shoulder, and chest that compresses both carotid arteries simultaneously. (Timing: 1-2 seconds for shoulder drop and head placement)
+4. **Begin Hip Transition to North-South**: While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to an in-line, chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down. (Timing: 3-5 seconds for controlled hip walk)
+5. **Lower Shoulder and Head to Lock Position**: As you reach north-south alignment, lower your shoulder on the choking-arm side slowly onto the side of the opponent's neck. At the same time bring your head to the mat on the opposite side of the choking arm. This creates a locked triangle of pressure between your bicep, shoulder, and chest that compresses both carotid arteries simultaneously. (Timing: 1-2 seconds for shoulder drop and head placement)
 6. **Establish Grip Lock**: Connect your choking hand to your free hand using a palm-to-palm grip, gable grip, or by grabbing your own bicep to lock the choking structure in place. The grip prevents the opponent from pulling your arm out and maintains the depth of the choke. Choose whichever grip allows you to maintain the deepest arm position beneath the neck. (Timing: 1-2 seconds to establish grip)
-7. **Sprawl and Drive Hips Forward**: Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. This sprawling action increases the downward pressure through your shoulder and chest into the neck without requiring you to squeeze harder with your arms. Your bodyweight becomes the primary compression force through structural alignment. (Timing: 1-3 seconds for sprawl and pressure engagement)
-8. **Apply Bilateral Compression and Finish**: With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually and wait for the tap. (Timing: 3-8 seconds for tap once locked)
+7. **Sprawl and Drive Hips Forward**: Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. Do it slowly: this alone tightens the choke, without squeezing harder with your arms. As soon as both sides of the neck are closed, sprawl no further. (Timing: 1-3 seconds for sprawl and pressure engagement)
+8. **Apply Bilateral Compression and Finish**: With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually, hold once both sides of the neck are closed and wait for the tap; let go at once when it comes, or if they go limp. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -356,7 +356,7 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 ### 3. Attempting to finish the choke by squeezing with arm strength rather than using shoulder and hip pressure
 
 - **Consequence**: Arms fatigue rapidly, the choke lacks sufficient compression to cause arterial occlusion, and the attacker burns energy without achieving the finish. Arm squeezing also tends to lift the chest, reducing overall pressure.
-- **Correction**: Focus on dropping your shoulder into the neck and driving your hips forward to create structural compression. The arms lock the position in place, but the finishing pressure comes from your body weight and skeletal alignment.
+- **Correction**: Lower your shoulder slowly onto the side of the neck and move your hips forward. The arms lock the position in place; the slow sprawl closes the choke. Never drop your weight onto the neck.
 
 ### 4. Failing to control the opponent's far arm, leaving it free to create frames
 
@@ -366,7 +366,7 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 ### 5. Head positioned too high during the finish instead of dropped to the mat
 
 - **Consequence**: Without the head drop, the shoulder cannot create sufficient downward pressure into the far-side carotid. The choke becomes one-sided compression that the opponent can often endure and escape.
-- **Correction**: Drop your head to the mat on the side opposite the choking arm. Your ear should be near the mat. This structural adjustment drives your shoulder blade into the neck and completes the bilateral compression needed for the choke.
+- **Correction**: Drop your head to the mat on the side opposite the choking arm. Your ear should be near the mat. This brings your shoulder onto the side of the neck, so that both sides are pressed.
 
 ### 6. Rushing through the setup without properly settling each phase before advancing
 

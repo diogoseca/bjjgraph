@@ -1,6 +1,6 @@
 {
   "name": "Short Choke",
-  "description": "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety.",
+  "description": "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room.",
   "tags": [
     "bjj",
     "submission",
@@ -93,7 +93,7 @@
   "variations_and_setups": [
     {
       "variation_name": "North-South Short Choke",
-      "description": "Executed from north-south position using similar lapel threading mechanics but with your body perpendicular to opponent. Particularly effective when opponent defends the traditional north-south choke.",
+      "description": "Executed from north-south position using similar lapel threading mechanics but with your body in line with the opponent, facing the other way. Particularly effective when opponent defends the traditional north-south choke.",
       "when_to_use": "When transitioning from side control to north-south, or when opponent is successfully defending standard north-south attacks"
     },
     {

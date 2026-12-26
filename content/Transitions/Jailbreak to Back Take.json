@@ -1,7 +1,7 @@
 {
   "name": "Jailbreak to Back Take",
   "summary": "The Jailbreak to Back Take is an advanced 10th Planet half guard escape that converts a defensive jailbreak roll into back control by riding the chasing top player's momentum with a maintained underhook.",
-  "description": "Master the Jailbreak to Back Take in BJJ. Convert defensive half guard escape into dominant back control using rolling momentum and underhook mechanics.",
+  "description": "Jailbreak to Back Take punishes a top player who chases your roll. Hold the underhook, speed up the rotation, come out behind them and put both hooks in.",
   "tags": [
     "bjj",
     "transition",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Jailbreak to Back Take Attacker",
-    "description": "How to execute Jailbreak to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters for converting half guard escape into back control.",
+    "description": "With Jailbreak to Back Take, you read whether the top player follows your roll. If they do, keep turning with your underhook arm and end behind them.",
     "overview": "The Jailbreak to Back Take is an advanced continuation of the standard jailbreak escape from bottom half guard, transforming a defensive escape into an offensive back control opportunity. When the top player follows your jailbreak roll rather than disengaging, you capitalize on their momentum by continuing your rotation and using your underhook connection to pull yourself behind them as they chase. This technique represents the pinnacle of the jailbreak system, converting defensive disadvantage into the most dominant position in BJJ.\n\nThe mechanics rely on maintaining your underhook throughout the entire rolling sequence. As the opponent follows your escape attempting to maintain control, their forward momentum creates the opening you need. Instead of stopping at turtle, you accelerate through the roll, using your underhook to redirect their energy and establish position behind them. The technique requires excellent timing, commitment to the motion, and the ability to read whether your opponent will follow or disengage.\n\nThis transition exemplifies the principle of using opponent reactions to your advantage. The standard jailbreak already threatens turtle escape. When opponents learn to follow the roll to prevent this, they expose themselves to the back take. Training both options creates a true dilemma for the top player: disengage and allow the turtle escape, or follow and risk giving up their back.",
     "key_principles": [
       "Maintain underhook connection throughout the entire rolling sequence as the mechanical link enabling the back take",
@@ -391,7 +391,7 @@
   },
   "defender": {
     "name": "Jailbreak to Back Take Defender",
-    "description": "How to defend against Jailbreak to Back Take in BJJ. Recognition cues, defensive options, and escape strategies for the top player in half guard.",
+    "description": "Against Jailbreak to Back Take, you choose early: kill the underhook, flatten them with a crossface or pull your hips back and let them reach turtle.",
     "overview": "Defending the Jailbreak to Back Take requires the top player to recognize the escape attempt early and make a critical strategic decision: disengage to prevent the back take, or maintain pressure to prevent the turtle escape. Both options carry positional cost, which is precisely what makes the jailbreak system effective. Your defensive methodology must focus on eliminating the conditions that enable the technique rather than reacting after the roll begins. Once the bottom player achieves full rotational momentum with their underhook intact, defensive options diminish rapidly.\n\nThe most effective defense operates at the prevention layer. Stripping or neutralizing the underhook before the bottom player can initiate the roll eliminates the technique entirely. When the underhook is established but the roll has not started, heavy flattening pressure with crossface drives the bottom player's shoulders to the mat and removes the space needed for inversion. If the roll begins despite these preventive measures, the top player must immediately choose between controlled disengagement to maintain top position in turtle or committed following with hip sprawl to prevent back exposure.\n\nUnderstanding the biomechanics of this attack reveals its defensive vulnerabilities. The technique requires forward momentum from the top player to generate the rolling force. By denying forward weight commitment through wide base positioning and hip-back posture, you remove the mechanical energy the bottom player needs. The decision point occurs within the first quarter of the roll - this is where your reaction determines the outcome, and any hesitation or half-commitment guarantees the worst result.",
     "key_principles": [
       "Strip or neutralize the underhook before the bottom player can initiate the rolling motion, as this eliminates the technique at its foundation",

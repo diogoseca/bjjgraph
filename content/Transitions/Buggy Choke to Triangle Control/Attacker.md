@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke to Triangle Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg triangle around the neck and one arm, preserving the bottom actor through a continuous control transition."
+description: "In Buggy Choke to Triangle Control, ease the choke before you move anything. Bring your legs back in front, then close the triangle on the neck and one arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke to Triangle Control Attacker",
-  "description": "The bottom Buggy holder exchanges the arm-and-leg loop for a leg triangle around the neck and one arm, preserving the bottom actor through a continuous control transition.",
+  "description": "In Buggy Choke to Triangle Control, ease the choke before you move anything. Bring your legs back in front, then close the triangle on the neck and one arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

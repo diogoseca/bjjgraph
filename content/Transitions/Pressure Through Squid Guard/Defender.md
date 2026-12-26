@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Through Squid Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against pressure passing through Squid Guard. Recognition cues, guard retention strategies, and sweep counters to maintain position against systematic pressure approaches."
+description: "Under Pressure Through Squid Guard, keep the lapel tight and stay on your side. Use the knee shield to turn the push sideways, or sweep as their weight shifts."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against pressure passing through Squid Guard. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Through Squid Guard Defender",
-  "description": "Defend against pressure passing through Squid Guard. Recognition cues, guard retention strategies, and sweep counters to maintain position against systematic pressure approaches.",
+  "description": "Under Pressure Through Squid Guard, keep the lapel tight and stay on your side. Use the knee shield to turn the push sideways, or sweep as their weight shifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against pressure passing through Squid Guard. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

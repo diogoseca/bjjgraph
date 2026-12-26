@@ -129,7 +129,7 @@ description: "Defend takedown attempts from standing in BJJ. Complete guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Collar Sleeve | BJJ Technique | BJJ Graph"
-description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide covering grip breaks, explosive leg redirection, and lateral passing mechanics for all levels."
+description: "The Bull Pass from Collar Sleeve breaks their sleeve grip, takes both pant legs at the knees and throws their legs to one side as you step around them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Collar Sleeve",
-  "description": "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide covering grip breaks, explosive leg redirection, and lateral passing mechanics for all levels.",
+  "description": "The Bull Pass from Collar Sleeve breaks their sleeve grip, takes both pant legs at the knees and throws their legs to one side as you step around them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bull Pass from Collar Sleeve", "item": "https://bjjgraph.org/Transitions/Bull-Pass-from-Collar-Sleeve" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide 
   "@type": "DefinedTerm",
   "name": "Bull Pass from Collar Sleeve",
   "description": "The Bull Pass from Collar Sleeve is a speed-based gi guard pass where the top player breaks the sleeve grip, secures double pant grips, then explosively redirects the opponent's legs laterally to clear the guard into half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Transition to Clamp Guard attack. Step-by-step guide to intercepting the opponent's arm from open guard and establishing shin-on-bicep clamp control."
+description: "With the Transition to Clamp Guard, you wait for their arm to extend. Angle your hips toward that side and aim your shin at the bicep, not the wrist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Transition to Clamp Guard attack. Step-by-step guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Clamp Guard Attacker",
-  "description": "Master the Transition to Clamp Guard attack. Step-by-step guide to intercepting the opponent's arm from open guard and establishing shin-on-bicep clamp control.",
+  "description": "With the Transition to Clamp Guard, you wait for their arm to extend. Angle your hips toward that side and aim your shin at the bicep, not the wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Transition to Clamp Guard attack. Step-by-step guide to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

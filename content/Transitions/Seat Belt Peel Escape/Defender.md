@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Peel Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Seat Belt Peel Escape from top back control. Recognize peel attempts early, reinforce grips, and counter with submissions or improved control."
+description: "Against the Seat Belt Peel Escape, switch to a stronger hand clasp. If both their hands go to the grip, attack the choke, or lock a body triangle instead."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Peel Escape Defender",
-  "description": "Learn to defend against the Seat Belt Peel Escape from top back control. Recognize peel attempts early, reinforce grips, and counter with submissions or improved control.",
+  "description": "Against the Seat Belt Peel Escape, switch to a stronger hand clasp. If both their hands go to the grip, attack the choke, or lock a body triangle instead.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

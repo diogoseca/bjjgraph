@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slide from Combat Base in BJJ. High-percentage guard pass combining crossface pressure with knee cut mechanics to achieve side control."
+description: "Knee Slide from Combat Base angles your lead knee inward and cuts it over their thigh under a tight crossface, then swings the trailing foot free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slide from Combat Base in BJJ. High-percentage gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Combat Base",
-  "description": "Master the Knee Slide from Combat Base in BJJ. High-percentage guard pass combining crossface pressure with knee cut mechanics to achieve side control.",
+  "description": "Knee Slide from Combat Base angles your lead knee inward and cuts it over their thigh under a tight crossface, then swings the trailing foot free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Slide from Combat Base in BJJ. High-percentage gua
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slide from Combat Base", "item": "https://bjjgraph.org/Transitions/Knee-Slide-from-Combat-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Knee Slide from Combat Base in BJJ. High-percentage gua
   "@type": "DefinedTerm",
   "name": "Knee Slide from Combat Base",
   "description": "The Knee Slide from Combat Base is a high-percentage pressure guard pass where the top player drives the lead knee diagonally across the opponent's trapped thigh while controlling the upper body with a crossface, cutting through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

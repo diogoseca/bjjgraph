@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "guard", "beginner", "strategy"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Choose a guard you can use", "item": "https://bjjgraph.org/Learning/BJJ-Guard-Types-Explained"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "guard", "beginner", "strategy"]
   "@type": "DefinedTerm",
   "name": "Choose a guard you can use",
   "description": "Choose a guard you can enter, keep connected, and recover when your first attack is stopped.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

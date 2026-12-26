@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Survive and escape High Mount Bottom in BJJ. Emergency defensive strategies covering frame creation, bridge timing, and escape sequences from bottom perspective."
+description: "High Mount Bottom puts their knees up by your armpits. Guard your neck and arms first, then bridge when they post a hand or shift their weight to attack."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Survive and escape High Mount Bottom in BJJ. Emergency defensive s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount Bottom",
-  "description": "Survive and escape High Mount Bottom in BJJ. Emergency defensive strategies covering frame creation, bridge timing, and escape sequences from bottom perspective.",
+  "description": "High Mount Bottom puts their knees up by your armpits. Guard your neck and arms first, then bridge when they post a hand or shift their weight to attack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Survive and escape High Mount Bottom in BJJ. Emergency defensive s
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/High-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/High-Mount/Bottom"
     }
   ]
 }

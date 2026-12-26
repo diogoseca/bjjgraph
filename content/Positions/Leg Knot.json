@@ -1,7 +1,7 @@
 {
   "name": "Leg Knot",
   "slug": "leg-knot",
-  "description": "Master Leg Knot position in BJJ. Advanced leg entanglement creating systematic control and multiple submission paths. Complete analysis of both bottom and top perspectives.",
+  "description": "Leg Knot weaves both players' legs together so neither clearly leads. Heel hook, kneebar and reversal threats are open to either side at the same time.",
   "variant_uniqueness": "Geometric leg weaving creates entanglement control",
   "summary": "Leg Knot is a transitional leg entanglement in which both grapplers' legs are interwoven so neither holds clear dominance, producing simultaneous heel hook, kneebar, and reversal threats for both players.",
   "overview": "Leg Knot Position represents an advanced leg entanglement configuration where practitioners' legs are woven together in a complex, knot-like structure that creates mutual control and submission opportunities. This position exists in the transitional space of leg entanglement warfare, where neither practitioner has achieved complete dominance but both are actively fighting for positional superiority and submission setups. The intricate leg crossing and weaving patterns create a dynamic battleground where technical precision, systematic understanding, and positional awareness determine outcomes.\n\nThe strategic significance of Leg Knot Position lies in its dual nature as both a control mechanism and a submission platform. Unlike simpler leg entanglements where roles are clearly defined, Leg Knot represents a complex tactical scenario where both practitioners must simultaneously defend their own vulnerable positions while advancing their offensive objectives. The position demands sophisticated understanding of leg mechanics, pressure application, and systematic progression through defensive layers, making it primarily a purple belt and above position in most training environments.\n\nModern leg lock systems have elevated Leg Knot Position from a scramble scenario to a deliberate strategic choice, with practitioners intentionally creating these configurations to access specific submission pathways or to neutralize opponents' leg attack systems. The position exemplifies contemporary BJJ's evolution toward complex positional exchanges where traditional top-bottom hierarchies are replaced by nuanced technical battles requiring deep systematic knowledge and positional fluency.",
@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Leg Knot Top",
-    "description": "Master Leg Knot Top in BJJ. Advanced leg entanglement control with multiple submission paths and systematic breakdown strategies for advanced practitioners.",
+    "description": "Leg Knot Top crosses and tangles the opponent's legs so their hips cannot turn freely. From there you threaten the Heel Hook, Toe Hold and Kneebar together.",
     "tags": [
       "bjj",
       "position",
@@ -442,7 +442,7 @@
   },
   "bottom": {
     "name": "Leg Knot Bottom",
-    "description": "Master Leg Knot Bottom in BJJ. Defensive leg entanglement with systematic escape routes, counter-attack options, and reversal pathways for advanced practitioners.",
+    "description": "Leg Knot Bottom is the defending side. Hide your heel, keep the trapped knee pointing inward, frame with the free leg and keep your hips ready to turn.",
     "tags": [
       "bjj",
       "position",

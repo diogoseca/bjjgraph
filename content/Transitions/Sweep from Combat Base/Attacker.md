@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master offensive sweeps against Combat Base in BJJ. Step-by-step guide to hook placement, grip strategy, angular displacement, and finishing to mount position."
+description: "A butterfly hook under their posted knee starts the Sweep from Combat Base. Hip escape toward the planted foot for the angle, then follow into Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master offensive sweeps against Combat Base in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Combat Base Attacker",
-  "description": "Master offensive sweeps against Combat Base in BJJ. Step-by-step guide to hook placement, grip strategy, angular displacement, and finishing to mount position.",
+  "description": "A butterfly hook under their posted knee starts the Sweep from Combat Base. Hip escape toward the planted foot for the angle, then follow into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master offensive sweeps against Combat Base in BJJ. Step-by-step g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

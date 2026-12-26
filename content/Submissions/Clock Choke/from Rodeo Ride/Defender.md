@@ -83,7 +83,7 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
       "name": "What defensive options remain once the attacker has fully committed to the walking arc?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the walk has begun, your primary option is an aggressive sit-back to guard before the sprawl completes. Drop your hips to the mat and thread your legs in front of the attacker as they walk past your head. Secondary option is a granby roll away from the choking direction, using the roll to invert and face the attacker, which disrupts the arc angle. Grip stripping during the active walk is very difficult because the attacker's body weight is driving through the grip. The key is explosive timing—act within the first 1-2 steps of the walk before the sprawl locks the position."
+        "text": "Once the walk has begun, your primary option is an aggressive sit-back to guard before the sprawl completes. Drop your hips to the mat and thread your legs in front of the attacker as they walk past your head. A granby roll away from the choking direction is an option only while the collar is still loose: with a deep collar the roll tightens the choke. Grip stripping during the active walk is very difficult because the attacker's body weight is driving through the grip. The key is explosive timing—act within the first 1-2 steps of the walk before the sprawl locks the position. Once both sides of your neck are pressed, tap."
       }
     }
   ]
@@ -121,19 +121,19 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Clock Choke from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Clock-Choke-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Clock-Choke/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Clock-Choke-from-Rodeo-Ride/Defender"
+      "item": "https://bjjgraph.org/Submissions/Clock-Choke/from-Rodeo-Ride/Defender"
     }
   ]
 }
@@ -205,7 +205,7 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
 
 Defending the Clock Choke from Rodeo Ride requires addressing two simultaneous problems: the Rodeo Ride control that limits your mobility and the lapel grip that threatens the choke. The challenge is compounded because the attacker uses their normal Rodeo Ride attack cycling to disguise the choke entry, meaning you may not recognize the threat until the collar grip is already partially established. Effective defense begins with recognizing the grip feed early—before the attacker reaches the far-side lapel—and prioritizing grip stripping over positional escape. Once the collar grip is deep and the attacker begins walking, defensive options narrow significantly.
 
-The defender's primary strategic objective is to prevent the collar grip from being established in the first place by keeping elbows tight and chin protected while working standard turtle escape sequences. If the grip is established, the defense shifts to stripping it before the walking arc begins. If the walk has started, the final defensive option is to sit back aggressively to closed or half guard, accepting the guard position rather than allowing the choke to finish. Understanding this defensive timeline—prevent the grip, strip the grip, escape the position—gives the defender a framework for making decisions under pressure.
+The defender's primary strategic objective is to prevent the collar grip from being established in the first place by keeping elbows tight and chin protected while working standard turtle escape sequences. If the grip is established, the defense shifts to stripping it before the walking arc begins. If the walk has started, the final defensive option is to sit back aggressively to closed or half guard, accepting the guard position: one try, and if both sides of your neck are pressed, tap. Understanding this defensive timeline—prevent the grip, strip the grip, escape the position—gives the defender a framework for making decisions under pressure.
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
@@ -309,7 +309,7 @@ The defender's primary strategic objective is to prevent the collar grip from be
 - **When to use**: When the collar grip is established and the attacker begins the walking arc—sitting back removes the opponent's ability to sprawl and walk, collapsing the choke mechanics
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Transition to guard position where the Clock Choke cannot be finished, though opponent may retain collar grip for other attacks
-- **Risk**: Sitting back against a well-timed choke may accelerate the finish if the grip is already deep enough
+- **Risk**: Sitting back against a well-timed choke may accelerate the finish if the grip is already deep enough. One try; if both sides of your neck are pressed, tap
 
 ### 3. Turn into the attacker and establish defensive frames
 
@@ -336,7 +336,7 @@ The defender's primary strategic objective is to prevent the collar grip from be
 <p class="section-subtitle">How do you escape Clock Choke from Rodeo Ride?</p>
 
 - Sit-back to closed guard by dropping hips to the mat and threading legs between you and the attacker, collapsing the turtle structure that the choke requires
-- Granby roll away from the choking side to invert and face the opponent, disrupting the walking arc angle and creating guard recovery opportunity
+- Granby roll away from the choking side, only while the collar is still loose, to invert and face the opponent, disrupting the walking arc angle and creating guard recovery opportunity
 - Explosive technical stand-up by posting the far-side hand, stripping the collar grip, and driving to standing position while the attacker's base is transitioning
 
 
@@ -403,7 +403,7 @@ Partner establishes Rodeo Ride and randomly attempts either back take, Clock Cho
 Partner feeds the collar grip at various depths while defender practices two-handed grip strips. Start with shallow grips and progressive to deeper grips. Practice the sequence: feel the grip, turn chin toward choking side, control wrist with one hand, peel fingers with the other. Light resistance building to moderate.
 
 **Phase 3: Escape Integration** - Combining recognition with escape execution
-Full Rodeo Ride defense rounds where defender must recognize the Clock Choke threat and execute the appropriate escape: grip strip for early detection, sit-back to guard for established grips, granby roll for advanced escapes. Partner provides increasing resistance. Focus on decision-making under pressure.
+Full Rodeo Ride defense rounds where defender must recognize the Clock Choke threat and execute the appropriate escape: grip strip for early detection, sit-back to guard for established grips, and the granby roll only while the collar is still loose. Partner provides increasing resistance. Focus on decision-making under pressure.
 
 **Phase 4: Live Defense** - Full resistance Clock Choke defense from Rodeo Ride
 Positional sparring where attacker is instructed to prioritize Clock Choke from Rodeo Ride. Defender practices the full defensive timeline under competition-level resistance. Debrief after each round to identify the moment where defense succeeded or failed and which recognition cue was present.

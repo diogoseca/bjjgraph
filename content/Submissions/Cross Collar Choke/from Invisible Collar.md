@@ -27,8 +27,8 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Invisible Collar", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Invisible-Collar" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Invisible Collar", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Invisible-Collar" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from Invisible Collar",
   "description": "The Cross Collar Choke uses crossed grips in the opponent's jacket collar so the forearms and tightened cloth close space on both sides of the neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -224,7 +224,7 @@ _3 of these outcomes do not exist in no-gi and carry no probability here. The ou
 
 - **Align the forearms**: Place the forearms beside the neck without dragging across the jaw or bending the wrists painfully....
 
-- **Remove collar slack**: Bring the elbows and torso into a connected position with gradual tension....
+- **Remove collar slack**: Bring the elbows and torso into a connected position with gradual tension. Once the collar is closed...
 
 - **Release both grips**: Open the hands at the first tap or change in normal responsiveness....
 

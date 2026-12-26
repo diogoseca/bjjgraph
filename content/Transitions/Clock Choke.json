@@ -1,7 +1,7 @@
 {
   "name": "Clock Choke",
   "summary": "The Clock Choke is a gi blood choke applied from turtle top, using a deep collar grip and a rotational walk around the opponent's head with a sprawling finish to compress both carotid arteries.",
-  "description": "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle top using rotational pressure and body weight for a high-percentage blood choke finish.",
+  "description": "The Clock Choke takes a deep collar grip on a turtled opponent. Control their far hip, walk around toward their head and sprawl to tighten the choke.",
   "tags": [
     "bjj",
     "transition",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Clock Choke Attacker",
-    "description": "How to execute the Clock Choke in BJJ. Attacking perspective with grip setup, rotational mechanics, sprawl finish, and counter-responses.",
+    "description": "The Clock Choke starts on top of Turtle with your thumb inside their collar. Walk around to a right angle with their spine, then sprawl your hips to the mat.",
     "overview": "The Clock Choke attack begins from turtle top with a deep thumb-inside collar grip and far hip control. The attacker walks their body perpendicular to the opponent's spine while maintaining chest-to-back connection, then sprawls their hips to the mat to convert body weight into choking pressure. This rotational mechanic makes the finish leverage-based rather than strength-dependent, allowing sustained pressure that is extremely difficult to defend once established.\n\nThe technique creates a fundamental dilemma for the turtled opponent: defending the collar grip exposes the back, rolling relieves pressure but concedes position, and remaining static allows the choke to tighten. This branching threat structure makes the Clock Choke valuable even when not finished directly, as every defensive reaction opens alternative attacks including back takes, crucifix entries, and positional advancement to side control.",
     "key_principles": [
       "Deep collar grip with thumb inside creates the choking surface against the carotid arteries",
@@ -142,7 +142,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish",
-        "description": "Continue driving your hips to the mat while keeping your collar grip tight and your elbow pulling toward your own hip. The combination of downward body pressure and collar tension compresses both carotid arteries. Maintain steady progressive pressure until the tap."
+        "description": "Continue driving your hips to the mat while keeping your collar grip tight and your elbow pulling toward your own hip. The combination of downward body pressure and collar tension compresses both carotid arteries. Maintain steady pressure until the tap; if they go limp, let go at once."
       }
     ],
     "common_counters": [
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Clock Choke Defender",
-    "description": "How to defend the Clock Choke in BJJ. Recognition cues, grip defense, escape timing, and recovery strategies from turtle bottom.",
+    "description": "Defending the Clock Choke in Turtle, tuck your chin and elbows, pull the choking hand off with both of yours and move the same way they circle.",
     "overview": "Defending the Clock Choke requires recognizing the attack early, before the collar grip deepens and the rotational movement begins. The defender is in turtle position and must prioritize two immediate objectives: preventing the deep collar grip from being established, and denying the attacker's ability to walk perpendicular and sprawl. Once the choke is locked in with a deep grip and the attacker has achieved the perpendicular angle, escape probability drops dramatically.\n\nThe most effective defensive window is during grip establishment. Tucking the chin, clamping elbows to knees, and actively hand fighting the choking arm before the thumb sinks deep into the collar can shut down the attack entirely. If the grip is established, the defender must choose between rolling toward the choking side to relieve rotational pressure, sitting back into the attacker to collapse their angle, or using frames to create enough space to recover guard. Each defensive response carries different risks and leads to different positional outcomes, making awareness of the attacker's secondary controls essential for choosing the right escape path.",
     "key_principles": [
       "Protect the collar by keeping chin tucked and elbows tight to prevent deep thumb-inside grip establishment",

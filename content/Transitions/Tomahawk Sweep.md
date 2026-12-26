@@ -4,7 +4,7 @@
 
 ---
 title: "Tomahawk Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook leverage sweep using angular momentum and chopping motion to reach dominant mount position."
+description: "The Tomahawk Sweep chops your top X-Guard hook across a standing opponent's hip while the bottom hook extends, tipping them over so you follow into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook levera
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomahawk Sweep",
-  "description": "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook leverage sweep using angular momentum and chopping motion to reach dominant mount position.",
+  "description": "The Tomahawk Sweep chops your top X-Guard hook across a standing opponent\u0027s hip while the bottom hook extends, tipping them over so you follow into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook levera
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tomahawk Sweep", "item": "https://bjjgraph.org/Transitions/Tomahawk-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook levera
   "@type": "DefinedTerm",
   "name": "Tomahawk Sweep",
   "description": "The Tomahawk Sweep is a dynamic X-Guard sweep that combines a diagonal chopping motion of the top hook with forceful bottom-hook extension to rotationally off-balance a standing opponent directly into the mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

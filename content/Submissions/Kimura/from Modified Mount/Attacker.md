@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Modified Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Modified Mount. Step-by-step grip sequences, finishing mechanics, and counter-responses for this dominant shoulder lock position."
+description: "From Modified Mount, your Kimura takes the near arm. Control the wrist before you reach under the elbow, and keep your posted leg out so no bridge rolls you."
 ---
 
 
@@ -45,19 +45,19 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Pin the wrist to the mat",
-      "text": "Drive the opponent's wrist toward the mat beside their head using a painting motion. The wrist should contact the mat at approximately ear level or slightly above. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure.",
+      "text": "Drive the opponent's wrist toward the mat beside their hip using a painting motion. The wrist should contact the mat below the elbow, at approximately waist level. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Generate rotational finish",
-      "text": "With the wrist pinned to the mat, rotate the opponent's forearm toward their feet by lifting their elbow while keeping the wrist stationary. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly and steadily until your partner taps.",
+      "text": "From that pin, rotate the opponent's hand toward their lower back while lifting their elbow. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly; at firm resistance in the joint, hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain control through the finish",
-      "text": "Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Never release pressure during the transition — continuous tension prevents escape windows.",
+      "text": "Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Keep the grip closed during the transition, but do not turn the shoulder any further while you are both moving.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "name": "What does the Kimura from Modified Mount attack, and what force causes the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the glenohumeral (shoulder) joint by forcing internal rotation beyond its natural range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the forearm is rotated toward the opponent's feet while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons."
+        "text": "The Kimura attacks the glenohumeral (shoulder) joint by turning it inward to the end of its range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the hand is rotated toward the opponent's lower back while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "name": "At what point in the Kimura sequence does the opponent reach the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape is when the wrist is pinned to the mat beside the opponent's head and the figure-four grip is fully locked. Once the wrist contacts the mat, the opponent cannot rotate their forearm to relieve pressure, and the mat itself acts as a second anchor point that prevents any arm movement except the direction that worsens the submission. Before this point, the opponent can still pull the arm back toward their body or straighten to defeat the figure-four. After wrist pin, only the tap remains."
+        "text": "The point of no escape is when the wrist is pinned to the mat beside the opponent's hip and the figure-four grip is fully locked. Once the wrist contacts the mat, the opponent cannot rotate their forearm to relieve pressure, and the mat itself acts as a second anchor point that prevents any arm movement except the direction that worsens the submission. Before this point, the opponent can still pull the arm back toward their body or straighten to defeat the figure-four. After wrist pin, only the tap remains."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "name": "In the Modified Mount Kimura, what tells you your rotational pressure is correct versus incorrect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Correct application: you feel resistance building smoothly in the figure-four grip as the shoulder reaches its rotational limit, the opponent's body tenses progressively, and the force comes from your hip rotation rather than arm pulling. Incorrect application: you feel your arms fatiguing, the opponent is able to incrementally reduce the rotation by turning their body, or the wrist lifts off the mat during rotation. If the wrist lifts off the mat, you have lost the anchor point and need to re-pin before continuing."
+        "text": "Correct application: you feel resistance building smoothly in the figure-four grip and stop where it becomes firm, the opponent's body tenses progressively, and the force comes from your hip rotation rather than arm pulling. Incorrect application: you feel your arms fatiguing, the opponent is able to incrementally reduce the rotation by turning their body, or the wrist lifts off the mat during rotation. If the wrist lifts off the mat, you have lost the anchor point and need to re-pin before continuing."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "name": "How should you release the Modified Mount Kimura after the tap, and why does the protocol matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately stop all rotational pressure the instant you feel or hear the tap. Return the arm toward neutral by externally rotating back toward the starting position — do not simply let go, as the arm may spring into an injurious position. Release the figure-four grip completely and allow your partner to self-assess their shoulder mobility. The Kimura attacks the rotator cuff, which can suffer partial tears even at sub-maximal force, so the difference between a controlled release and a sudden release can be the difference between a minor strain and a surgical injury."
+        "text": "Immediately stop all rotational pressure the instant you feel or hear the tap. Return the arm toward neutral by externally rotating back toward the starting position — the pressure ends at once, and only this way back is slow. Release the figure-four grip completely and allow your partner to self-assess their shoulder mobility. The Kimura attacks the rotator cuff, which can suffer partial tears even at sub-maximal force, so the difference between a controlled release and a sudden release can be the difference between a minor strain and a surgical injury."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Modified Mount Attacker",
-  "description": "Learn to attack with the Kimura from Modified Mount. Step-by-step grip sequences, finishing mechanics, and counter-responses for this dominant shoulder lock position.",
+  "description": "From Modified Mount, your Kimura takes the near arm. Control the wrist before you reach under the elbow, and keep your posted leg out so no bridge rolls you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Modified Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Modified-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Modified-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Modified-Mount/Attacker"
     }
   ]
 }
@@ -262,7 +262,7 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 - Maintain chest-to-chest pressure through the across-body knee to prevent the opponent from turning into you during the Kimura setup
 - Isolate the wrist before threading the figure-four — never reach under the elbow without wrist control first
 - Finish with hip rotation and body mechanics, not arm strength — the rotation comes from turning your torso
-- Pin the opponent's wrist to the mat beside their head before applying rotational pressure for maximum mechanical advantage
+- Pin the opponent's wrist to the mat beside their hip before applying rotational pressure for maximum mechanical advantage
 - Chain the Kimura with the armbar and americana to create a three-way dilemma where each defense opens another attack
 
 
@@ -295,9 +295,9 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 2. **Isolate the near-side wrist**: Use your hand closest to the posted leg to grab the opponent's near-side wrist. If they grip their own belt or shorts, use the paint brush technique — walk the wrist incrementally toward the mat with small hand-over-hand movements. Maintain chest pressure through your across-body knee throughout this process to prevent them from turning. (Timing: 3-8 seconds depending on grip defense)
 3. **Thread the figure-four grip**: Once the wrist is controlled, slide your other hand under the opponent's elbow from the outside and grab your own wrist to complete the figure-four. Your gripping hand should be palm-down on your own wrist with your forearm pressing against the back of their tricep. Keep your elbows tight to your body during the threading to prevent the opponent from straightening their arm to escape. (Timing: 2-3 seconds)
 4. **Detach the arm from the body**: With the figure-four secured, use combined hip pressure and grip strength to peel the opponent's elbow away from their ribcage. Drive their elbow toward the mat on the far side using your body weight rather than arm strength. The across-body knee prevents them from following the arm by turning, creating separation between the arm and the torso that you need for the finishing rotation. (Timing: 2-4 seconds)
-5. **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their head using a painting motion. The wrist should contact the mat at approximately ear level or slightly above. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure. (Timing: 1-2 seconds)
-6. **Generate rotational finish**: With the wrist pinned to the mat, rotate the opponent's forearm toward their feet by lifting their elbow while keeping the wrist stationary. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly and steadily until your partner taps. (Timing: 2-4 seconds, slow and controlled)
-7. **Maintain control through the finish**: Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Never release pressure during the transition — continuous tension prevents escape windows. (Timing: Continuous through tap)
+5. **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their hip using a painting motion. The wrist should contact the mat below the elbow, at approximately waist level. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure. (Timing: 1-2 seconds)
+6. **Generate rotational finish**: From that pin, rotate the opponent's hand toward their lower back while lifting their elbow. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly; at firm resistance in the joint, hold there and wait for the tap. (Timing: 2-4 seconds, slow and controlled)
+7. **Maintain control through the finish**: Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Keep the grip closed during the transition, but do not turn the shoulder any further while you are both moving. (Timing: Until the tap, without adding rotation)
 
 
 </section>
@@ -322,7 +322,7 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 <p class="section-subtitle">How might your opponent defend against Kimura from Modified Mount?</p>
 
 - **Opponent grips own belt, shorts, or opposite wrist to prevent arm isolation** (Effectiveness: High) - Your Response: Use the paint brush technique to incrementally walk the wrist away from the grip anchor. Alternatively, attack the americana first — the defensive reaction to americana often breaks the grip configuration, exposing the Kimura entry. → Leads to [[Positions/Mount/Modified Mount]]
-- **Opponent straightens the arm to prevent figure-four threading** (Effectiveness: Medium) - Your Response: Immediately transition to the armbar. A straight arm is the prerequisite for an armbar, not a Kimura defense — swing your posted leg over their face and sit back for the armbar finish. This is the core chain that makes the Kimura from Modified Mount so dangerous. → Leads to [[Positions/Mount/Modified Mount]]
+- **Opponent straightens the arm to prevent figure-four threading** (Effectiveness: Medium) - Your Response: Immediately transition to the armbar. A straight arm is the prerequisite for an armbar, not a Kimura defense — swing your posted leg over their face and sit back slowly, without lifting your hips: the arm is straight already. This is the core chain that makes the Kimura from Modified Mount so dangerous. → Leads to [[Positions/Mount/Modified Mount]]
 - **Opponent bridges explosively toward the posted leg to create space and escape** (Effectiveness: Medium) - Your Response: Absorb the bridge with your posted leg — this is exactly what it is designed for. Widen your posted foot slightly and drive weight into it. If they generate significant momentum, release the Kimura grip and re-establish mount control rather than chasing the submission from a compromised position. → Leads to [[Positions/Mount/Modified Mount]]
 - **Opponent turns into you and attempts to sit up, closing the distance** (Effectiveness: Low) - Your Response: Use the across-body knee to drive them back flat. Their turning motion actually helps isolate the near-side arm further from their body. If they persist, transition to a mounted triangle or back take as the turning exposes their back. → Leads to [[Positions/Closed Guard]]
 
@@ -358,7 +358,7 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 ### 5. Not pinning the wrist to the mat before applying rotational pressure
 
 - **Consequence**: Without the wrist pinned, the opponent can rotate their forearm to relieve pressure or pull the arm back toward their body, negating the figure-four mechanics
-- **Correction**: Paint the wrist to the mat beside the opponent's head before starting the rotation. The mat acts as a fixed point that the wrist cannot move past, which means all rotational force goes directly into the shoulder joint.
+- **Correction**: Paint the wrist to the mat beside the opponent's hip before starting the rotation. The mat acts as a fixed point that the wrist cannot move past, which means all rotational force goes directly into the shoulder joint.
 
 ### 6. Abandoning the across-body knee control to chase the grip
 

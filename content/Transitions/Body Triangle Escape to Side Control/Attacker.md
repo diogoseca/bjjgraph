@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Escape to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the body triangle escape to side control. Learn the systematic approach to clearing the figure-four lock, managing breathing under pressure, and transitioning to side control."
+description: "The Body Triangle Escape to Side Control starts with your chin tucked and both hands on their arm. Slide the locked foot out and turn toward that leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the body triangle escape to side contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Escape to Side Control Attacker",
-  "description": "Complete guide to executing the body triangle escape to side control. Learn the systematic approach to clearing the figure-four lock, managing breathing under pressure, and transitioning to side control.",
+  "description": "The Body Triangle Escape to Side Control starts with your chin tucked and both hands on their arm. Slide the locked foot out and turn toward that leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the body triangle escape to side contr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, defensive options, and escape strategies from Kuzure Kesa Gatame arm wrap."
+description: "Against Gift Wrap Control, stop the arm before it crosses your throat. Frame on their hip, straighten the far arm or bridge as they change grips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control Defender",
-  "description": "How to defend against Gift Wrap Control in BJJ. Recognition cues, defensive options, and escape strategies from Kuzure Kesa Gatame arm wrap.",
+  "description": "Against Gift Wrap Control, stop the arm before it crosses your throat. Frame on their hip, straighten the far arm or bridge as they change grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -189,7 +189,7 @@ description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, 
 
 <section id="overview" class="content-section">
 
-Defending against Gift Wrap Control requires understanding that the technique has a narrow execution window and becomes exponentially harder to escape once fully locked. The defender's primary objective is early recognition and prevention—stopping the wrap before the arm crosses the throat. Once the wrap is secured, the defender faces restricted breathing, eliminated framing ability, and vulnerability to mount transitions, back takes, and chokes. The position is particularly dangerous because the defender's own arm becomes the instrument of control against them.
+Defending against Gift Wrap Control requires understanding that the technique has a narrow execution window and becomes exponentially harder to escape once fully locked. The defender's primary objective is early recognition and prevention—stopping the wrap before the arm crosses the throat. Once the wrap is secured, the defender faces eliminated framing ability and vulnerability to mount transitions, back takes, and chokes. The position is particularly dangerous because the defender's own arm becomes the instrument of control against them.
 
 The biomechanical challenge of Gift Wrap defense centers on the fact that the attacker uses chest weight on the elbow as a fulcrum, making it nearly impossible to simply muscle the arm free once the wrap is locked. Successful defense therefore depends on timing: either preventing wrist control before the wrap begins, straightening the arm to deny the fold, or creating enough hip movement during the brief grip transition to disrupt the attacker's base. Each defensive window is narrow and requires precise execution under pressure.
 

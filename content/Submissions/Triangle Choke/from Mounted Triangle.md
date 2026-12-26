@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Mounted Triangle | BJJ Submission | BJJ Graph"
-description: "Master the triangle choke from mounted triangle position. Learn finishing mechanics, angle adjustments, and defensive counters for this high-percentage BJJ submission."
+description: "With the Triangle Choke from Mounted Triangle, gravity helps you. Turn your hips across their neck, pull the head up and settle your weight through the lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Mounted Triangle",
-  "description": "Master the triangle choke from mounted triangle position. Learn finishing mechanics, angle adjustments, and defensive counters for this high-percentage BJJ submission.",
+  "description": "With the Triangle Choke from Mounted Triangle, gravity helps you. Turn your hips across their neck, pull the head up and settle your weight through the lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Mounted Triangle",
   "description": "Triangle Choke from Mounted Triangle is a top-position blood choke where the attacker, mounted with one leg over the opponent's shoulder and that arm trapped, squeezes a figure-four lock to compress both carotid arteries until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -114,7 +114,7 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
 
 <section id="overview" class="content-section">
 
-The triangle choke from mounted triangle combines the positional dominance of mount with devastating blood choke mechanics, creating one of the highest-percentage submission finishes in Brazilian Jiu-Jitsu. Unlike standard triangles from guard where the attacker works against gravity, the mounted variation uses gravity as an ally, allowing the top player to settle weight into the choke while maintaining superior positioning throughout the finishing sequence.
+The triangle choke from mounted triangle combines the positional dominance of mount with devastating blood choke mechanics, creating one of the highest-percentage submission finishes in Brazilian Jiu-Jitsu. Unlike standard triangles from guard where the attacker works against gravity, the mounted variation uses gravity as an ally, allowing the top player to stay heavy on the chest while maintaining superior positioning throughout the finishing sequence.
 
 The biomechanics center on compressing both carotid arteries using the legs and the defender's own trapped shoulder. From mounted triangle, the attacker has exceptional angle control and can use downward pressure to amplify the choke. The position rewards patient practitioners who establish proper structure before committing to the squeeze rather than rushing the finish.
 
@@ -180,7 +180,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Use gravity as your primary finishing tool by settling weigh... | Chin tuck is your first and most urgent priority — drive you... |
+| **Key Principles** | Use gravity to hold the position, with your weight on their ... | Chin tuck is your first and most urgent priority — drive you... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -194,7 +194,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 ### Key Principles
 
 
-- Use gravity as your primary finishing tool by settling weight through the triangle structure rather than relying solely on leg squeeze
+- Use gravity to hold the position, with your weight on their chest and your base leg; the choke itself comes from slowly closing the legs
 
 - Establish proper perpendicular angle before attempting the finish — the choke requires your legs to cross the neck at approximately 90 degrees to the spine
 
@@ -220,9 +220,9 @@ Strategically, this submission represents the culmination of a mount attack sequ
 
 - **Manage the Trapped Arm**: Ensure the opponent's trapped arm is driven across your centerline so their shoulder acts as a compr...
 
-- **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, using your body weight to drive ...
+- **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, with your weight on their chest ...
 
-- **Tighten and Grab Shin for Maximum Pressure**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to c...
+- **Take Out the Slack and Grab Shin**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to c...
 
 - **Monitor Response and Maintain or Transition**: Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on...
 
@@ -260,7 +260,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 
 - Use your free arm to create structural frames against the attacker's hip rather than pushing on their legs, which wastes energy
 
-- Time explosive escape attempts for moments when the attacker shifts weight forward to finish, which compromises their base
+- Bridge when the attacker shifts weight forward to close the lock, which compromises their base: one try, before both sides of your neck are pressed, then tap
 
 - Move laterally through hip escapes rather than trying to lift or push the attacker vertically — you cannot out-muscle gravity from bottom
 
@@ -284,7 +284,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 ### Escape Paths
 
 
-- Bridge and roll toward the triangle lock side when attacker overcommits weight forward, sweeping to top position inside their closed guard
+- Bridge and roll toward the triangle lock side when the attacker overcommits weight forward, before the choke is closed, sweeping to top position inside their closed guard
 
 - Frame on hip, shrimp laterally, extract trapped arm, and recover to half guard or closed guard through systematic space creation
 

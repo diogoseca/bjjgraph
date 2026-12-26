@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Inside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the leg extraction escape from Inside Ashi-Garami. Step-by-step method for stripping hooks, protecting your heel, and recovering to safe open guard position."
+description: "Leg Extraction from Inside Ashi takes on one control at a time. Once the inside leg is off your hip, turn away, draw your leg through and set an open guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the leg extraction escape from Inside Ashi-Garami. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Inside Ashi Attacker",
-  "description": "Master the leg extraction escape from Inside Ashi-Garami. Step-by-step method for stripping hooks, protecting your heel, and recovering to safe open guard position.",
+  "description": "Leg Extraction from Inside Ashi takes on one control at a time. Once the inside leg is off your hip, turn away, draw your leg through and set an open guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the leg extraction escape from Inside Ashi-Garami. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

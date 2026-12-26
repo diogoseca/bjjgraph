@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Technical Mount to Back Control transition in BJJ. Recognition cues, prevention timing, frame escapes, and strategies to avoid giving up back control from mount."
+description: "Turning from the armbar opens Technical Mount to Back Control. Square your shoulders to the mat, frame on the hip and fight the seatbelt arm with both hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Technical Mount to Back Control transition in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Back Control Defender",
-  "description": "Defend the Technical Mount to Back Control transition in BJJ. Recognition cues, prevention timing, frame escapes, and strategies to avoid giving up back control from mount.",
+  "description": "Turning from the armbar opens Technical Mount to Back Control. Square your shoulders to the mat, frame on the hip and fight the seatbelt arm with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Technical Mount to Back Control transition in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inside Sankaku | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg entanglements using hip mechanics and leverage to achieve mount from bottom position."
+description: "The Sweep from Inside Sankaku begins by hiding your heel. Grip their upper body, wait for their weight to shift, bridge and rotate over their far shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inside Sankaku",
-  "description": "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg entanglements using hip mechanics and leverage to achieve mount from bottom position.",
+  "description": "The Sweep from Inside Sankaku begins by hiding your heel. Grip their upper body, wait for their weight to shift, bridge and rotate over their far shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Inside Sankaku", "item": "https://bjjgraph.org/Transitions/Sweep-from-Inside-Sankaku" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg 
   "@type": "DefinedTerm",
   "name": "Sweep from Inside Sankaku",
   "description": "The Sweep from Inside Sankaku is a bottom-position reversal that exploits the opponent's weight commitment to the heel hook, using hip elevation and the leg entanglement itself as a lever to off-balance them and arrive in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

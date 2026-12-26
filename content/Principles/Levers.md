@@ -79,7 +79,7 @@ description: "Adjust support points, limb position, and force direction to make 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Levers", "item": "https://bjjgraph.org/Principles/Levers"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Adjust support points, limb position, and force direction to make 
   "@type": "DefinedTerm",
   "name": "Levers",
   "description": "Levers use a body segment rotating around a support point to transfer force, with the contact position and angle determining the mechanical advantage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

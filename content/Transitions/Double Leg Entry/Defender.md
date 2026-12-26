@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Double Leg Entry in BJJ. Recognition cues, defensive options, and escape strategies for sprawl defense and counter-attacks."
+description: "Defending the Double Leg Entry, you watch for the level change, then sprawl your hips back and down. A guillotine or a guard pull can answer the shot too."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Double Leg Entry in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Entry Defender",
-  "description": "How to defend against Double Leg Entry in BJJ. Recognition cues, defensive options, and escape strategies for sprawl defense and counter-attacks.",
+  "description": "Defending the Double Leg Entry, you watch for the level change, then sprawl your hips back and down. A guillotine or a guard pull can answer the shot too.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Double Leg Entry in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

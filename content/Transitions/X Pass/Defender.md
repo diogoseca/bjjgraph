@@ -4,7 +4,7 @@
 
 ---
 title: "X Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "X Pass (defender): Control on the knee line plus a light passing leg signals a kick-pass attempt. Turn the hips so the knees continue facing the passer before the leg retracts."
+description: "Hands on your knees and a light leg tell you the X Pass is coming. Turn your hips so your knees keep facing them, and frame with hands and feet for distance."
 ---
 
 
@@ -104,7 +104,7 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X Pass Defender",
-  "description": "X Pass (defender): Control on the knee line plus a light passing leg signals a kick-pass attempt. Turn the hips so the knees continue facing the passer before the leg retracts.",
+  "description": "Hands on your knees and a light leg tell you the X Pass is coming. Turn your hips so your knees keep facing them, and frame with hands and feet for distance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

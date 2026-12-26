@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll from Saddle | BJJ Technique | BJJ Graph"
-description: "Learn the forward roll escape from saddle in BJJ. Complete guide covering inversion mechanics, timing windows, leg extraction, and counter-defense strategies."
+description: "The Forward Roll from Saddle spins your trapped leg out by rolling diagonally over that side's shoulder. Protect your heel right up to the launch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the forward roll escape from saddle in BJJ. Complete guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll from Saddle",
-  "description": "Learn the forward roll escape from saddle in BJJ. Complete guide covering inversion mechanics, timing windows, leg extraction, and counter-defense strategies.",
+  "description": "The Forward Roll from Saddle spins your trapped leg out by rolling diagonally over that side\u0027s shoulder. Protect your heel right up to the launch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the forward roll escape from saddle in BJJ. Complete guide c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Forward Roll from Saddle", "item": "https://bjjgraph.org/Transitions/Forward-Roll-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the forward roll escape from saddle in BJJ. Complete guide c
   "@type": "DefinedTerm",
   "name": "Forward Roll from Saddle",
   "description": "The Forward Roll from Saddle is an explosive inversion escape in which the bottom player rolls diagonally over the trapped-side shoulder to spiral their leg out of the figure-four, usually surfacing in turtle at the cost of temporary back exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -65,9 +65,9 @@ description: "Learn the forward roll escape from saddle in BJJ. Complete guide c
 
 Sitting at the explosive end of the saddle escape spectrum, the forward roll abandons the patient grip-fighting approach in favor of rotational momentum to rapidly extract the trapped leg from the opponent's figure-four configuration. The escape leverages the principle that rolling forward disrupts the perpendicular alignment that gives the saddle its mechanical advantage, creating a brief window where the leg can be pulled free.
 
-This escape carries significant tactical risk. While the rolling motion can effectively break the leg configuration, it simultaneously exposes the back to the opponent. A successful forward roll typically lands the practitioner in turtle position—an improvement over saddle bottom but still requiring immediate action to prevent the opponent from transitioning to back control. The technique is best reserved for situations where incremental escapes have stalled or the opponent is actively advancing toward a heel hook finish, making the calculated risk of back exposure preferable to continued exposure to devastating knee ligament attacks.
+This escape carries significant tactical risk. While the rolling motion can effectively break the leg configuration, it simultaneously exposes the back to the opponent. A successful forward roll typically lands the practitioner in turtle position—an improvement over saddle bottom but still requiring immediate action to prevent the opponent from transitioning to back control. The technique is best reserved for situations where incremental escapes have stalled and the heel is still protected, so that the calculated risk of back exposure is preferable to staying in the saddle. Once a hand holds the heel, do not roll: tap.
 
-The forward roll demands precise timing and full commitment. Hesitation during execution allows the saddle player to adjust their hip pressure and tighten the entanglement, making subsequent escape attempts harder. Practitioners must identify the optimal moment—typically when the opponent shifts weight to adjust grips or begin a submission finish—and commit entirely to the rolling motion. Half-measures result in a tighter saddle with diminished defensive options and wasted energy.
+The forward roll demands precise timing and full commitment. Hesitation during execution allows the saddle player to adjust their hip pressure and tighten the entanglement, making subsequent escape attempts harder. Practitioners must identify the optimal moment—typically when the opponent shifts weight to adjust grips and no hand is on the heel—and commit entirely to the rolling motion. Half-measures result in a tighter saddle with diminished defensive options and wasted energy.
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 **Success Rate**: 50%
@@ -112,7 +112,7 @@ The forward roll demands precise timing and full commitment. Hesitation during e
 
 - Timing over force—wait for the opponent's weight shift before committing to the roll
 
-- Protect the heel before, during, and until the moment of committed roll execution
+- Protect the heel before and during the roll, until the foot is out
 
 - Roll diagonally over the trapped-side shoulder, not straight forward, to create the spiral extraction path
 
@@ -122,7 +122,7 @@ The forward roll demands precise timing and full commitment. Hesitation during e
 
 - The roll is a means to an end—immediately establish turtle defense and begin guard recovery
 
-- Reserve this escape for when incremental methods have failed or opponent is advancing toward a finish
+- Reserve this escape for when incremental methods have stalled and the heel is still protected
 
 
 ### Execution Steps
@@ -178,7 +178,7 @@ The forward roll demands precise timing and full commitment. Hesitation during e
 
 - Choose decisively between tightening the entanglement or following to back control—hesitation loses both options
 
-- If grips on the heel are secure, ride the roll while maintaining leg control to re-enter saddle after failed extraction
+- If your legs hold tight, let go of the heel as the roll begins and ride it with your legs alone to re-enter saddle after failed extraction
 
 - If grips are loose, abandon the entanglement immediately and follow the roll to establish back control
 
@@ -220,7 +220,7 @@ The forward roll demands precise timing and full commitment. Hesitation during e
 **Trapped-Side Shoulder Roll**: Classical forward roll executed over the shoulder on the trapped leg side. The diagonal trajectory creates a spiraling path that naturally works the trapped leg against the direction of the opponent's figure-four, maximizing extraction force through biomechanical alignment. (When to use: Standard application when you have a clear posting position and the opponent's hip pressure allows forward motion over the trapped-side shoulder.)
 
 
-**Granby-Style Inversion**: A more inverted variation that emphasizes hip elevation before the forward rolling motion. The practitioner lifts their hips high before committing to the roll, creating additional rotational momentum and a steeper arc that can break tighter entanglements. (When to use: When the opponent has heavy chest pressure limiting standard shoulder roll initiation, or when the entanglement is particularly tight and requires greater rotational force.)
+**Granby-Style Inversion**: A more inverted variation that emphasizes hip elevation before the forward rolling motion. The practitioner lifts their hips high before committing to the roll, creating additional rotational momentum and a steeper arc that can break tighter entanglements. (When to use: When the opponent leans over you with the chest, so that a standard shoulder roll cannot begin, and your hips are free to rise. Not against heavy hip pressure or a tight entanglement: go back to the incremental escapes.)
 
 
 **Roll to Immediate Scramble**: Forward roll combined with an immediate transition to a scramble position rather than settling into turtle. The practitioner uses the rolling momentum to continue through to a hip switch or sit-out, bypassing the vulnerable turtle position entirely. (When to use: When you anticipate the opponent will follow the roll aggressively and you have sufficient scrambling ability to avoid giving up back control.)
@@ -235,7 +235,7 @@ The forward roll demands precise timing and full commitment. Hesitation during e
 
 ## Position Integration
 
-The Forward Roll from Saddle occupies a critical role as a last-resort escape within the leg lock defense hierarchy. While systematic approaches prioritizing heel protection, grip fighting, and incremental hip clearing remain the primary defensive methodology, the forward roll provides an explosive bail-out option when those methods fail or when the opponent is advancing rapidly toward a finish. This technique connects the saddle escape ecosystem to the turtle recovery system, requiring practitioners to be proficient in both leg lock defense and back defense to use it effectively. The forward roll also integrates with broader scramble-based escapes from various ashi garami positions, sharing mechanical principles with inversions used in guard retention and berimbolo-style movements. Understanding when to deploy this escape versus more conservative options is a critical decision-making skill for advanced leg lock defense.
+The Forward Roll from Saddle is one of several escapes within the leg lock defense hierarchy, for the time before the heel is caught. While systematic approaches prioritizing heel protection, grip fighting, and incremental hip clearing remain the primary defensive methodology, the forward roll is an option when those methods stall and the heel is still protected. This technique connects the saddle escape ecosystem to the turtle recovery system, requiring practitioners to be proficient in both leg lock defense and back defense to use it effectively. The forward roll also integrates with broader scramble-based escapes from various ashi garami positions, sharing mechanical principles with inversions used in guard retention and berimbolo-style movements. Understanding when to deploy this escape versus more conservative options is a critical decision-making skill for advanced leg lock defense.
 
 </section>
 

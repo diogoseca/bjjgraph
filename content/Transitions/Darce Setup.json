@@ -1,6 +1,6 @@
 {
   "name": "Darce Setup",
-  "description": "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Control with arm threading, grip mechanics, and defensive counters.",
+  "description": "The Darce Setup starts in Front Headlock. Pin their far arm in, thread your choking arm under the near armpit and across the neck, then grab your bicep.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Darce Setup Attacker",
-    "description": "How to execute Darce Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Darce Setup takes you from a front headlock to Darce Control: step across, pin their far arm with your chest, thread your arm through and drop your hip.",
     "overview": "The Darce Setup is a crucial transitional technique that transforms front headlock control into one of Brazilian Jiu-Jitsu's most effective submission positions. Named after Joe D'Arce, this setup exploits opponent posture and creates the distinctive arm-in configuration that defines the Darce choke system. The technique is particularly effective when opponents attempt to defend turtle position or when transitioning from scrambles, making it an essential weapon for modern grapplers. Understanding proper hand positioning, angle creation, and body weight distribution during the setup phase dramatically increases finishing rates. The Darce setup requires precise timing and technical execution rather than pure strength, making it accessible to practitioners of all sizes when properly understood. This technique serves as a gateway to multiple submission opportunities including the Darce choke, Anaconda choke, and various transitions to back control or mount positions.",
     "key_principles": [
       "Control opponent's far arm to create the arm-in configuration before threading the choking arm",
@@ -374,7 +374,7 @@
   },
   "defender": {
     "name": "Darce Setup Defender",
-    "description": "How to defend against Darce Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock.",
+    "description": "Against the Darce Setup, swim your trapped arm free before the threading starts. Later, circle toward the choking arm or stand while holding its wrist.",
     "overview": "Defending the Darce Setup requires immediate recognition and decisive action because the window to prevent the choke from being locked is narrow and closes rapidly. When your opponent begins threading their arm from front headlock control, every second of delayed response allows them to deepen their grip and tighten the configuration that makes escape exponentially harder. The defender's primary objective is preventing the arm-in configuration from being established — once your far arm is trapped against your neck and the opponent's threading arm reaches past your spine, escape probability drops dramatically.\n\nSuccessful Darce Setup defense operates on a timeline: early-phase defense focuses on denying the arm trap and preventing threading depth, while late-phase defense shifts to space creation and positional recovery once the grip is partially established. Understanding where you are on this timeline determines which defensive tools are appropriate. Early defense is proactive — keeping elbows tight, fighting the crossface, maintaining posture. Late defense is reactive — extracting the trapped arm, rolling to create angles, or standing explosively before the choke tightens. The most dangerous mistake defenders make is passively accepting the front headlock and waiting to see what happens. Against skilled attackers, that waiting period is when the Darce gets locked.",
     "key_principles": [
       "Deny the arm trap early by keeping elbows pinched tight to your ribs and maintaining active hand fighting against the crossface",

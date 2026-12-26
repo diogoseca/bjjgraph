@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master arm trap retention, control cycling, counter-escape mechanics, and systematic pressure application methods."
+description: "Gift Wrap Maintenance is active work: hips into their lower back, chest flat on them, hooks checked, and the trapped arm held high across their chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Maintenance Attacker",
-  "description": "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master arm trap retention, control cycling, counter-escape mechanics, and systematic pressure application methods.",
+  "description": "Gift Wrap Maintenance is active work: hips into their lower back, chest flat on them, hooks checked, and the trapped arm held high across their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

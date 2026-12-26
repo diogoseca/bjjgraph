@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Feet on Hips Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the knee cut pass from feet on hips guard. Recognition cues, timing windows, guard recovery options, and counter-attacks for the bottom player."
+description: "Stopping the Knee Cut from Feet on Hips starts at your knees. Fight the grips, put a foot back on the hip or hook De La Riva as their leg comes in."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the knee cut pass from feet on hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Feet on Hips Defender",
-  "description": "Complete defensive guide against the knee cut pass from feet on hips guard. Recognition cues, timing windows, guard recovery options, and counter-attacks for the bottom player.",
+  "description": "Stopping the Knee Cut from Feet on Hips starts at your knees. Fight the grips, put a foot back on the hip or hook De La Riva as their leg comes in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide against the knee cut pass from feet on hi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

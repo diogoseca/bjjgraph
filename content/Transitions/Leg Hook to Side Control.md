@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Side Control | BJJ Technique | BJJ Graph"
-description: "Master Leg Hook to Side Control pass in BJJ. Complete guide to clearing leg entanglement and establishing dominant side control with systematic pressure mechanics."
+description: "Leg Hook to Side Control turns a leg hook in Half Guard into a finished pass, with upper body pressure growing while the hooked leg sweeps clear."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Hook to Side Control pass in BJJ. Complete guide to cle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Side Control",
-  "description": "Master Leg Hook to Side Control pass in BJJ. Complete guide to clearing leg entanglement and establishing dominant side control with systematic pressure mechanics.",
+  "description": "Leg Hook to Side Control turns a leg hook in Half Guard into a finished pass, with upper body pressure growing while the hooked leg sweeps clear.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Hook to Side Control pass in BJJ. Complete guide to cle
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Hook to Side Control", "item": "https://bjjgraph.org/Transitions/Leg-Hook-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Leg Hook to Side Control pass in BJJ. Complete guide to cle
   "@type": "DefinedTerm",
   "name": "Leg Hook to Side Control",
   "description": "Leg Hook to Side Control is a half-guard pass completion where the top player extracts their hooked leg from the bottom player's entanglement and clears into dominant side control through continuous upper-body pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

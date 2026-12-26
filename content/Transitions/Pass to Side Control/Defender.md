@@ -4,7 +4,7 @@
 
 ---
 title: "Pass to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Pass to Side Control in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Pass to Side Control from 50-50 Guard, hold their ankle with both hands. Hook the leg again as it slips out, and attack the heel if it shows."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass to Side Control Defender",
-  "description": "How to defend against Pass to Side Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Pass to Side Control from 50-50 Guard, hold their ankle with both hands. Hook the leg again as it slips out, and attack the heel if it shows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

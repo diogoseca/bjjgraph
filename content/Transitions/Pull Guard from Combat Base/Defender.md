@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against guard pull attempts from combat base in BJJ. Posture maintenance, grip fighting, and counter-passing strategies to deny closed guard establishment."
+description: "When they try Pull Guard from Combat Base, stay upright with your hands on their hips. Strip collar and sleeve grips early, and stand up if legs start to wrap."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Combat Base Defender",
-  "description": "Defend against guard pull attempts from combat base in BJJ. Posture maintenance, grip fighting, and counter-passing strategies to deny closed guard establishment.",
+  "description": "When they try Pull Guard from Combat Base, stay upright with your hands on their hips. Strip collar and sleeve grips early, and stand up if legs start to wrap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

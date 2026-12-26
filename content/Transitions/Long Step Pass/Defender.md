@@ -4,7 +4,7 @@
 
 ---
 title: "Long Step Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Long Step Pass in BJJ. Recognition cues, defensive options, guard retention, and sweep counters from bottom position."
+description: "Stopping the Long Step Pass starts with knees pointed at them and hard grip fighting. Add a knee shield, hip escape with a foot on their hip or sit up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Long Step Pass Defender",
-  "description": "How to defend against Long Step Pass in BJJ. Recognition cues, defensive options, guard retention, and sweep counters from bottom position.",
+  "description": "Stopping the Long Step Pass starts with knees pointed at them and hard grip fighting. Add a knee shield, hip escape with a foot on their hip or sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

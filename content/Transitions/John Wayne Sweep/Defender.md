@@ -4,7 +4,7 @@
 
 ---
 title: "John Wayne Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "John Wayne Sweep (defender): A shallow lower-leg anchor with the opposing knee entering your hip signals the sweep. Keep a hand or foot able to support the tipping direction before the upper body is captured."
+description: "A John Wayne Sweep shows itself by a foot on your lower leg and a knee in your hip. Keep a hand or foot free to post, and their upper body out from under you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "John Wayne Sweep (defender): A shallow lower-leg anchor with the o
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "John Wayne Sweep Defender",
-  "description": "John Wayne Sweep (defender): A shallow lower-leg anchor with the opposing knee entering your hip signals the sweep. Keep a hand or foot able to support the tipping direction before the upper body is captured.",
+  "description": "A John Wayne Sweep shows itself by a foot on your lower leg and a knee in your hip. Keep a hand or foot free to post, and their upper body out from under you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "John Wayne Sweep (defender): A shallow lower-leg anchor with the o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

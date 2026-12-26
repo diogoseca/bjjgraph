@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Hook Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the transition to Butterfly Hook Control. Step-by-step guide for consolidating butterfly hooks, establishing posture, and creating sweep threats."
+description: "In Butterfly Guard to Butterfly Hook Control, grab an anchor grip, post a hand to sit tall, sink the stronger hook first and then test them with a sweep."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the transition to Butterfly Hook Control. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Hook Control Attacker",
-  "description": "Learn to execute the transition to Butterfly Hook Control. Step-by-step guide for consolidating butterfly hooks, establishing posture, and creating sweep threats.",
+  "description": "In Butterfly Guard to Butterfly Hook Control, grab an anchor grip, post a hand to sit tall, sink the stronger hook first and then test them with a sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the transition to Butterfly Hook Control. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control | BJJ Position Guide | BJJ Graph"
-description: "Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery."
+description: "Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Side Control in BJJ with complete guides for top pressure, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control",
-  "description": "Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery.",
+  "description": "Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission.",
   "alternateName": ["Side Mount", "Yoko Shiho Gatame", "100 Kilos", "Cem Quilos"],
   "disambiguatingDescription": "Often confused with Shoulder of Justice \u2014 Shoulder of Justice is a high-pressure cross-face/jaw variant, not the general side-control position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
@@ -29,7 +29,7 @@ description: "Master Side Control in BJJ with complete guides for top pressure, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control", "item": "https://bjjgraph.org/Positions/Side-Control" }
   ]
 }
@@ -45,8 +45,8 @@ description: "Master Side Control in BJJ with complete guides for top pressure, 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Side Control",
-  "description": "Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, scoring 3 IBJJF points while threatening submissions and advances to mount, knee-on-belly, or the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "description": "Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, worth 3 IBJJF points after a guard pass, while threatening submissions and advances to mount, knee-on-belly, or the back.",
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -67,9 +67,9 @@ description: "Master Side Control in BJJ with complete guides for top pressure, 
 
 <section id="overview" class="content-section">
 
-**Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, scoring 3 IBJJF points while threatening submissions and advances to mount, knee-on-belly, or the back.**
+**Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, worth 3 IBJJF points after a guard pass, while threatening submissions and advances to mount, knee-on-belly, or the back.**
 
-Side Control (also known as side mount or cross-side) is one of the most fundamental and dominant positions in Brazilian Jiu-Jitsu, achieved when the top player lies perpendicularly across the opponent's torso, controlling them without the opponent's legs interfering. This position offers significant control and multiple attacking opportunities while providing a stable base from which to advance to more dominant positions. As one of the fundamental controlling positions in Brazilian Jiu-Jitsu, Side Control serves as a critical gateway between guard passing and more dominant positions like mount or back control. The position is valued at 3 points in IBJJF competition and is considered one of the most versatile positions for both maintaining control and launching attacks. Mastery of Side Control requires understanding weight distribution, pressure application, and the ability to transition fluidly between variations while maintaining constant offensive pressure. The perpendicular body alignment creates maximum control surface area while minimizing the opponent's leverage options, making it one of the most efficient positions for control relative to energy expenditure. From this position, the top player can methodically work toward submissions including Americana, kimura, and arm triangle chokes, advance to more dominant positions such as mount, north-south, or knee on belly, or simply maintain control to manage energy and score points. The psychological advantage is also significant - being trapped under side control is one of the most uncomfortable experiences in BJJ, and the constant threat of submissions and position advancement forces the bottom player into reactive, often desperate escape attempts that can be countered and capitalized upon. Understanding both the top and bottom perspectives of this position is essential for all BJJ practitioners, as it represents a critical stage in the positional hierarchy and offers numerous opportunities for both offensive advancement and defensive recovery depending on your position.
+Side Control (also known as side mount or cross-side) is one of the most fundamental and dominant positions in Brazilian Jiu-Jitsu, achieved when the top player lies perpendicularly across the opponent's torso, controlling them without the opponent's legs interfering. This position offers significant control and multiple attacking opportunities while providing a stable base from which to advance to more dominant positions. As one of the fundamental controlling positions in Brazilian Jiu-Jitsu, Side Control serves as a critical gateway between guard passing and more dominant positions like mount or back control. Reaching it by passing the guard earns 3 points in IBJJF competition, and it is considered one of the most versatile positions for both maintaining control and launching attacks. Mastery of Side Control requires understanding weight distribution, pressure application, and the ability to transition fluidly between variations while maintaining constant offensive pressure. The perpendicular body alignment creates maximum control surface area while minimizing the opponent's leverage options, making it one of the most efficient positions for control relative to energy expenditure. From this position, the top player can methodically work toward submissions including Americana, kimura, and arm triangle chokes, advance to more dominant positions such as mount, north-south, or knee on belly, or simply maintain control to manage energy and score points. The psychological advantage is also significant - being trapped under side control is one of the most uncomfortable experiences in BJJ, and the constant threat of submissions and position advancement forces the bottom player into reactive, often desperate escape attempts that can be countered and capitalized upon. Understanding both the top and bottom perspectives of this position is essential for all BJJ practitioners, as it represents a critical stage in the positional hierarchy and offers numerous opportunities for both offensive advancement and defensive recovery depending on your position.
 
 </section>
 
@@ -175,9 +175,9 @@ Side Control (also known as side mount or cross-side) is one of the most fundame
   - Consequence: Exposes arms to kimura and americana submissions, weakens defensive structure, and provides opponent with easy submission opportunities
   - ✅ Correction: Keep elbows tight to body, frame against opponent's hips and shoulders rather than pushing their head or chest directly
 
-- ❌ **Turning toward opponent attempting to face them**
-  - Consequence: Gives up back control, exposes neck to chokes, and transitions from bad position to worse position
-  - ✅ Correction: Turn away from opponent if must turn, always protect back and neck, work systematic escape sequences rather than desperate turning
+- ❌ **Turning away from the opponent**
+  - Consequence: Opens the back: the top player only has to follow the turn to take it
+  - ✅ Correction: Turn in to face the opponent, onto your near-side hip with frames in place; turn away only in an escape built on it, like the roll to turtle
 
 - ❌ **Lying flat without creating any defensive structure**
   - Consequence: Allows opponent to settle complete weight and control, makes escape extremely difficult, increases submission vulnerability dramatically

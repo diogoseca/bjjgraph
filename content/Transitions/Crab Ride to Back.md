@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride to Back | BJJ Technique | BJJ Graph"
-description: "Master the Crab Ride to Back transition in BJJ. Complete guide to executing the back take from crab ride with hook insertion, seat belt grip, and consolidation."
+description: "Crab Ride to Back builds on a single hook. Get a seat belt, keep their near arm from posting, insert the other hook and roll or slide in behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crab Ride to Back transition in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride to Back",
-  "description": "Master the Crab Ride to Back transition in BJJ. Complete guide to executing the back take from crab ride with hook insertion, seat belt grip, and consolidation.",
+  "description": "Crab Ride to Back builds on a single hook. Get a seat belt, keep their near arm from posting, insert the other hook and roll or slide in behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Crab Ride to Back transition in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crab Ride to Back", "item": "https://bjjgraph.org/Transitions/Crab-Ride-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Crab Ride to Back transition in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Crab Ride to Back",
   "description": "Crab Ride to Back is a turtle-attack transition where the top player converts a single perpendicular hook and seat belt grip into full back control by inserting the second hook and rolling or sliding in behind the opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata | BJJ Technique | BJJ Graph"
-description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-across-throat choke from Mission Control with setup, finishing mechanics, and chain attacks."
+description: "The Gogoplata goes from Mission Control: let go of your shin, loop your foot over their shoulder and pull their head down onto the shin at the throat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-acr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata",
-  "description": "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-across-throat choke from Mission Control with setup, finishing mechanics, and chain attacks.",
+  "description": "The Gogoplata goes from Mission Control: let go of your shin, loop your foot over their shoulder and pull their head down onto the shin at the throat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-acr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata", "item": "https://bjjgraph.org/Transitions/Gogoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-acr
   "@type": "DefinedTerm",
   "name": "Gogoplata",
   "description": "The Gogoplata is an advanced rubber-guard choke where, from Mission Control, you thread your shin across the opponent's throat and pull their head down into it, simultaneously compressing the airway and carotids for a fast finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -102,7 +102,7 @@ The technique operates on a simple but devastating mechanical principle: by plac
 
 From Mission Control, the Gogoplata setup requires bringing your attacking foot across the opponent's shoulder line and behind their head, then using your hands to pull their head down into your shin. The position demands that you maintain hip elevation and core engagement throughout, as any relaxation allows the opponent to posture and potentially escape or stack. The technique integrates seamlessly with the broader Rubber Guard attack system, chaining naturally with omoplata, triangle, and armbar attempts when the primary Gogoplata entry is defended.
 
-Competition footage shows the Gogoplata succeeding primarily when opponents are unfamiliar with the position's danger or when they're already compromised in their posture from preceding Rubber Guard attacks. The submission's unconventional appearance often causes defenders to misjudge the threat level, creating windows for finish that more traditional attacks might not generate. However, the flexibility requirements mean this technique suits certain body types better than others, and practitioners should honestly assess their physical attributes before investing heavily in Gogoplata development.
+The Gogoplata succeeds primarily when opponents are unfamiliar with the position's danger or when they're already compromised in their posture from preceding Rubber Guard attacks. The submission's unconventional appearance often causes defenders to misjudge the threat level, creating windows for finish that more traditional attacks might not generate. However, the flexibility requirements mean this technique suits certain body types better than others, and practitioners should honestly assess their physical attributes before investing heavily in Gogoplata development.
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 **Success Rate**: 26%

@@ -4,7 +4,7 @@
 
 ---
 title: "Vaporizer | BJJ Position Guide | BJJ Graph"
-description: "Master Vaporizer position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Strategic guide covering both attacking and defending perspectives."
+description: "The Vaporizer adds an underhook and a whipping hip motion to the lockdown. It tips the top player for sweeps and can lead to the Electric Chair."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Vaporizer position in BJJ. 10th Planet innovation for lockd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Vaporizer",
-  "description": "Master Vaporizer position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Strategic guide covering both attacking and defending perspectives.",
+  "description": "The Vaporizer adds an underhook and a whipping hip motion to the lockdown. It tips the top player for sweeps and can lead to the Electric Chair.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Vaporizer position in BJJ. 10th Planet innovation for lockd
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Vaporizer", "item": "https://bjjgraph.org/Positions/Vaporizer" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Vaporizer position in BJJ. 10th Planet innovation for lockd
   "@type": "DefinedTerm",
   "name": "Vaporizer",
   "description": "The Vaporizer is a 10th Planet half-guard control where the bottom player combines a deep lockdown with a hip-driven whip-up motion and an upper-body underhook to off-balance the top player, opening sweeps, the Electric Chair, and Truck entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

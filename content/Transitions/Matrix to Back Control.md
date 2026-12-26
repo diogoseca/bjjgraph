@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Matrix to Back Control counter in BJJ. Follow your opponent's rotation from top position to secure dominant back control with hooks and seatbelt."
+description: "Matrix to Back Control answers their rolling back take by following it. Keep your chest glued to their back, put a hook in mid roll and lock the seatbelt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix to Back Control counter in BJJ. Follow your oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Back Control",
-  "description": "Master the Matrix to Back Control counter in BJJ. Follow your opponent\u0027s rotation from top position to secure dominant back control with hooks and seatbelt.",
+  "description": "Matrix to Back Control answers their rolling back take by following it. Keep your chest glued to their back, put a hook in mid roll and lock the seatbelt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Matrix to Back Control counter in BJJ. Follow your oppo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Matrix to Back Control", "item": "https://bjjgraph.org/Transitions/Matrix-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Matrix to Back Control counter in BJJ. Follow your oppo
   "@type": "DefinedTerm",
   "name": "Matrix to Back Control",
   "description": "Matrix to Back Control is a top-position counter where, instead of resisting your opponent's Matrix rolling back take, you follow their rotation and ride its momentum to their exposed back, arriving with hooks and seatbelt control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

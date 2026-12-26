@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Darce from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position."
+description: "Darce from Turtle starts on top. Thread your arm under their near armpit and across the neck, then lock a figure-four grip to settle into Darce Control."
 ---
 
 
@@ -27,7 +27,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
     {
       "@type": "HowToStep",
       "name": "Swim your choking arm across the neck",
-      "text": "Begin threading your choking arm across opponent's throat and toward their far-side armpit. Your forearm should slide across the front of their neck with your bicep on one side and your forearm on the other. Keep your elbow tight and pointed downward as you swim through. The key is achieving maximum depth - your hand should emerge near their opposite lat muscle. Do not rush this step; depth determines whether the choke will finish.",
+      "text": "Begin threading your choking arm under opponent's neck and toward their far-side armpit. Your forearm should slide past the windpipe, so that your bicep lies on one side of the neck and your forearm on the other. Keep your elbow tight and pointed downward as you swim through. The key is achieving maximum depth - your hand should emerge near their opposite lat muscle. Do not rush this step; depth determines whether the choke will finish.",
       "position": 2
     },
     {
@@ -51,7 +51,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "To finish the choke, drive your choking-side shoulder forward and down into opponent's neck while simultaneously pulling your grips toward your own chest. Your forearm creates pressure on the near-side carotid while their own trapped shoulder compresses the far-side carotid. Pull your elbows tight together to maximize compression. Expand your chest and arch your back slightly to increase pressure. Apply progressively over 2-3 seconds - never spike pressure explosively.",
+      "text": "To finish the choke, bring your choking-side shoulder slowly forward and down into the side of opponent's neck while simultaneously pulling your grips toward your own chest. Your forearm creates pressure on the near-side carotid while their own trapped shoulder compresses the far-side carotid. Pull your elbows together and expand your chest over 3-5 seconds - never spike pressure explosively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Turtle Attacker",
-  "description": "How to execute Darce from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position.",
+  "description": "Darce from Turtle starts on top. Thread your arm under their near armpit and across the neck, then lock a figure-four grip to settle into Darce Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -198,7 +198,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
 
 <section id="overview" class="content-section">
 
-The Darce choke from turtle position is one of the most high-percentage submission setups in modern no-gi BJJ. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, creating a powerful blood choke configuration that targets both carotid arteries. The Darce from turtle is especially effective because opponents often feel safe in turtle, directing their defensive energy toward preventing back takes rather than neck attacks. The technique requires precise arm threading across the opponent's throat, sustained chest-to-back pressure to prevent escape, and disciplined patience to achieve proper depth before locking any grip. When the arm is threaded deep enough and the figure-four grip is secured with proper body angle, the resulting compression is extremely difficult to defend and can produce a tap within seconds.
+The Darce choke from turtle position is one of the most high-percentage submission setups in modern no-gi BJJ. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, creating a powerful blood choke configuration that targets both carotid arteries. The Darce from turtle is especially effective because opponents often feel safe in turtle, directing their defensive energy toward preventing back takes rather than neck attacks. The technique requires precise arm threading under the opponent's neck, past the windpipe, sustained chest-to-back pressure to prevent escape, and disciplined patience to achieve proper depth before locking any grip. When the arm is threaded deep enough and the figure-four grip is secured with proper body angle, the resulting compression is extremely difficult to defend and can produce a tap within seconds.
 
 **From Position**: [[Positions/Turtle]] (Top)
 
@@ -266,11 +266,11 @@ The Darce choke from turtle position is one of the most high-percentage submissi
 <p class="section-subtitle">How do you execute Darce from Turtle step by step?</p>
 
 1. **Establish front headlock control**: From turtle top position, secure front headlock control by wrapping your arm around opponent's neck. Your chest should be heavy on their back, flattening them and preventing them from sitting through to guard. Control their far shoulder with your free hand, using an overhook or grip on their lat muscle. Your weight distribution should be forward and downward, making it difficult for them to create any movement or escape angle.
-2. **Swim your choking arm across the neck**: Begin threading your choking arm across opponent's throat and toward their far-side armpit. Your forearm should slide across the front of their neck with your bicep on one side and your forearm on the other. Keep your elbow tight and pointed downward as you swim through. The key is achieving maximum depth - your hand should emerge near their opposite lat muscle. Do not rush this step; depth determines whether the choke will finish.
+2. **Swim your choking arm across the neck**: Begin threading your choking arm under opponent's neck and toward their far-side armpit. Your forearm should slide past the windpipe, so that your bicep lies on one side of the neck and your forearm on the other. Keep your elbow tight and pointed downward as you swim through. The key is achieving maximum depth - your hand should emerge near their opposite lat muscle. Do not rush this step; depth determines whether the choke will finish.
 3. **Trap the far-side arm**: As your choking arm threads through, ensure opponent's far-side arm becomes trapped between your bicep and their own neck. This is the critical mechanical element - the Darce choke works by compressing one carotid with your forearm and the other with their own trapped shoulder. Use your free hand to guide their arm into the trap if necessary, or actively prevent them from pulling it free by blocking at the elbow.
 4. **Secure the grip**: Once your choking arm is deep, bring your free hand underneath opponent's body to meet your choking hand. Lock your hands together using either a palm-to-palm grip (preferred for finishing power) or a gable grip. Your choking arm's hand should be palm-down, and your securing hand grabs it from underneath. Ensure the grip is tight with your elbows pinched close together to maximize compression and eliminate any gaps.
 5. **Adjust body position for finish**: Once hands are locked, adjust your body position by moving your head to opponent's far hip (away from the choking arm side). Your chest should remain heavy on their back throughout the repositioning. Swing your legs to the side opposite your head, creating an angle that allows you to drive your shoulder pressure into their neck while pulling with your arms. Your body should form roughly a 90-degree angle with opponent's spine.
-6. **Apply finishing pressure**: To finish the choke, drive your choking-side shoulder forward and down into opponent's neck while simultaneously pulling your grips toward your own chest. Your forearm creates pressure on the near-side carotid while their own trapped shoulder compresses the far-side carotid. Pull your elbows tight together to maximize compression. Expand your chest and arch your back slightly to increase pressure. Apply progressively over 2-3 seconds - never spike pressure explosively.
+6. **Apply finishing pressure**: To finish the choke, bring your choking-side shoulder slowly forward and down into the side of opponent's neck while simultaneously pulling your grips toward your own chest. Your forearm creates pressure on the near-side carotid while their own trapped shoulder compresses the far-side carotid. Pull your elbows together and expand your chest over 3-5 seconds - never spike pressure explosively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.
 
 
 </section>

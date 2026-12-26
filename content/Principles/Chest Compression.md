@@ -79,7 +79,7 @@ description: "Chest compression uses bodyweight around the torso to limit moveme
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Chest Compression", "item": "https://bjjgraph.org/Principles/Chest-Compression"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Chest compression uses bodyweight around the torso to limit moveme
   "@type": "DefinedTerm",
   "name": "Chest Compression",
   "description": "Chest compression is pressure on the torso that limits chest expansion and can make breathing and movement harder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

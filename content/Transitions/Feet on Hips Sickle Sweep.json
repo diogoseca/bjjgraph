@@ -1,7 +1,7 @@
 {
   "name": "Feet on Hips Sickle Sweep",
   "summary": "The Feet on Hips Sickle Sweep is an open guard sweep where the bottom player pushes one foot into the opponent's hip while reaping their far ankle with a sickle-shaped hooking leg, toppling them laterally into side control top.",
-  "description": "Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to setup, execution, timing, and counters for this essential open guard sweep technique.",
+  "description": "The Feet on Hips Sickle Sweep pushes one hip with your foot while your other leg reaps behind their far ankle, felling them sideways for Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Feet on Hips Sickle Sweep Attacker",
-    "description": "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step guide covering grip setup, hip mechanics, timing windows, and combination chains for this essential open guard sweep.",
+    "description": "For the Feet on Hips Sickle Sweep, take a collar grip and keep a foot on the hip bone. Hook behind the far ankle at calf level, push and reap, then crossface.",
     "overview": "The Feet on Hips Sickle Sweep Attacker perspective focuses on executing one of the most reliable open guard sweeps in Brazilian Jiu-Jitsu. As the guard player, you use the structural advantage of feet-on-hips framing to create a powerful lateral sweep by coordinating a pushing foot on the hip, a hooking leg behind the opponent's far ankle, and upper body grip pulls through the collar. Success demands precise timing—the sweep works best when the opponent commits weight forward or attempts to break your frames, creating the momentary weight shift that makes the off-balancing irresistible. Understanding grip hierarchy, foot placement precision, and the kinetic chain from hip extension through the hooking leg determines whether this sweep generates competition-ending power or gets stuffed before it develops. The sweep rewards patience in setup combined with explosiveness in execution.",
     "key_principles": [
       "Maintain one foot firmly on the opponent's hip bone as the primary pushing frame throughout the entire sweep sequence to provide the lateral driving force",
@@ -163,7 +163,7 @@
       {
         "step_number": 7,
         "action": "Consolidate Side Control",
-        "description": "Immediately establish crossface pressure with your forearm across their neck and drop your hips against their near hip to prevent guard recovery. Transition your grips from the sweep configuration to standard side control control points: crossface on the far side, hip block on the near side. Secure the position before the opponent can insert a knee or re-establish any guard frames."
+        "description": "Immediately establish crossface pressure with your forearm across their neck and drop your hips against their near hip to prevent guard recovery. Transition your grips from the sweep configuration to standard side control points: crossface on the far side, hip block on the near side. Secure the position before the opponent can insert a knee or re-establish any guard frames."
       }
     ],
     "common_counters": [

@@ -1,6 +1,6 @@
 ---
 title: "Finish the pass you started | BJJ Learning | BJJ Graph"
-description: "Break down a guard pass into clearing connections, moving beyond the legs, and settling control. Find where your passes fail and practice that part of the exchange."
+description: "The Phases of Passing are clearing connections, getting beyond the legs and settling control that survives the first escape. They help diagnose a stalled pass."
 tags: ["bjj", "strategy", "guard-passing", "phases", "top-game", "disentangle", "control", "consolidation"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "guard-passing", "phases", "top-game", "disentangle", 
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Finish the pass you started",
-  "description": "Break down a guard pass into clearing connections, moving beyond the legs, and settling control. Find where your passes fail and practice that part of the exchange.",
+  "description": "The Phases of Passing are clearing connections, getting beyond the legs and settling control that survives the first escape. They help diagnose a stalled pass.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Phases-of-Passing",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "guard-passing", "phases", "top-game", "disentangle", 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Finish the pass you started", "item": "https://bjjgraph.org/Learning/Phases-of-Passing"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "guard-passing", "phases", "top-game", "disentangle", 
   "@type": "DefinedTerm",
   "name": "Finish the pass you started",
   "description": "A useful passing checklist is to remove obstructing connections, get beyond the legs, and establish control that survives the first escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup from De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete guide to arm isolation, posture breaking, and triangle lock mechanics using DLR hooks."
+description: "The Triangle Setup from De La Riva pulls their far arm across with a cross sleeve grip, then your free foot leaves their hip and swings behind the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup from De La Riva",
-  "description": "Master the Triangle Setup from De La Riva Guard in BJJ. Complete guide to arm isolation, posture breaking, and triangle lock mechanics using DLR hooks.",
+  "description": "The Triangle Setup from De La Riva pulls their far arm across with a cross sleeve grip, then your free foot leaves their hip and swings behind the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Setup from De La Riva", "item": "https://bjjgraph.org/Transitions/Triangle-Setup-from-De-La-Riva" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Triangle Setup from De La Riva",
   "description": "The Triangle Setup from De La Riva is a bottom-guard submission entry that uses the DLR hook and a cross-sleeve grip to isolate the opponent's far arm and break their posture, then shoots a leg across the neck into a triangle lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

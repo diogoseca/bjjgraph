@@ -155,7 +155,7 @@ description: "Execute the bridge escape from S Mount in BJJ. Step-by-step mechan
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -255,7 +255,7 @@ Executing the bridge escape from S Mount requires precise coordination of arm pr
 
 <p class="section-subtitle">What do you need before attempting Bridge Escape from S Mount?</p>
 
-- Trapped arm is bent at 90 degrees or greater with hand gripping own collar or lapel
+- Trapped arm is bent at a right angle or tighter with hand gripping own collar or lapel
 - Both feet are planted flat on the mat with knees bent for maximum bridge power generation
 - Free hand is controlling opponent's near leg or positioned for immediate post-bridge framing
 - You have identified the direction of the opponent's posted leg as the target bridge direction

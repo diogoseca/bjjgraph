@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Pick Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Ankle Pick takedown in BJJ. Recognition cues, sprawl timing, defensive counter-options, and recovery strategies for standing defense."
+description: "Defending the Ankle Pick, keep your weight off your lead leg and fight the collar tie. Sprawl, pull the foot back and circle, or catch a guillotine."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Ankle Pick takedown in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Pick Defender",
-  "description": "How to defend against the Ankle Pick takedown in BJJ. Recognition cues, sprawl timing, defensive counter-options, and recovery strategies for standing defense.",
+  "description": "Defending the Ankle Pick, keep your weight off your lead leg and fight the collar tie. Sprawl, pull the foot back and circle, or catch a guillotine.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Ankle Pick takedown in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

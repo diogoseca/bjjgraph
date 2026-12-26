@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Reverse X to Back Take in BJJ. Complete guide to inverting from Reverse X-Guard to Back Control with setup, execution, and defense."
+description: "Reverse X to Back Take punishes a backstep or retreat. Keep their near sleeve, invert beneath them toward your far shoulder, rise to their back and set hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse X to Back Take in BJJ. Complete guide to invert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Back Take",
-  "description": "Master the Reverse X to Back Take in BJJ. Complete guide to inverting from Reverse X-Guard to Back Control with setup, execution, and defense.",
+  "description": "Reverse X to Back Take punishes a backstep or retreat. Keep their near sleeve, invert beneath them toward your far shoulder, rise to their back and set hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse X to Back Take in BJJ. Complete guide to invert
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X to Back Take", "item": "https://bjjgraph.org/Transitions/Reverse-X-to-Back-Take" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reverse X to Back Take in BJJ. Complete guide to invert
   "@type": "DefinedTerm",
   "name": "Reverse X to Back Take",
   "description": "Reverse X to Back Take is an inverting transition from Reverse X-Guard bottom where the guard player follows the opponent's defensive backstep, spins underneath while keeping hook connection, and emerges on their back to establish seatbelt control and hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -192,7 +192,7 @@ Strategically, the Reverse X to Back Take creates a powerful dilemma for the opp
 ### Defensive Options
 
 
-- **Drop hips and sit back immediately to deny inversion space** - When: At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline
+- **Drop hips low and stay heavy immediately to deny inversion space** - When: At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline
 
 - **Post near hand firmly on the mat and turn aggressively to face the guard player** - When: When the inversion is already in progress but the guard player has not yet established chest-to-back connection
 

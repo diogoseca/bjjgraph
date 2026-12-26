@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke from Back Control",
   "summary": "The rear naked choke from back control is a bilateral carotid blood choke applied from behind the opponent, threading the choking forearm across the throat into a figure-four lock to restrict blood flow to the brain and force a rapid tap.",
-  "description": "Master the rear naked choke from back control. Complete guide to hand fighting, grip mechanics, choking sequences, and defensive strategies in BJJ.",
+  "description": "The Rear Naked Choke from Back Control wins the hand fight, slides an arm across the neck, grips the other bicep and squeezes as your chest expands.",
   "tags": [
     "bjj",
     "submission",
@@ -156,7 +156,7 @@
   ],
   "attacker": {
     "name": "Rear Naked Choke from Back Control Attacker",
-    "description": "Learn to finish the rear naked choke from back control. Step-by-step hand fighting, grip transitions, choking mechanics, and competition finishing tactics.",
+    "description": "The Rear Naked Choke from Back Control needs both hooks and the harness set first. Clear their hands, lock the figure four and press your hand behind the head.",
     "overview": "Attacking with the rear naked choke from back control requires systematic progression through three phases: maintaining dominant positional control with hooks and harness, winning the hand fight to clear defensive grips and create neck access, and executing the choking sequence with proper forearm placement and chest-driven pressure. The attacker must resist the temptation to rush the finish and instead methodically break down each layer of defense, using the positional advantage of back control to create time pressure on the opponent rather than forcing the choke through strength. The position-before-submission principle applies critically here, as losing back control by overcommitting to a premature choke attempt wastes the most dominant position in the sport. Patient hand fighting, incremental positional improvements, and commitment to the finish only when defensive grips are broken yield the highest completion rates from this position.",
     "key_principles": [
       "Secure complete positional control with hooks and harness before initiating any choking sequence to prevent escape during the transition",
@@ -213,8 +213,8 @@
       {
         "step_number": 7,
         "action": "Finish with chest expansion squeeze",
-        "description": "Complete the choke by expanding your chest outward, pulling your elbows toward your ribs, and generating a slight backward arch. The pressure should come from your torso expanding into the opponent rather than your arms squeezing inward. Apply progressively in training, allowing your partner clear opportunity to tap before unconsciousness.",
-        "timing": "3-5 seconds progressive application in training"
+        "description": "Complete the choke by expanding your chest outward, pulling your elbows toward your ribs, and generating a slight backward arch. The pressure should come from your torso expanding into the opponent rather than your arms squeezing inward. Apply progressively, allowing your partner clear opportunity to tap before unconsciousness. When your arm is tight on both sides of the neck, hold your chest as wide as it is and arch no further. Open the figure-four at once at the tap, or if they go limp or quiet.",
+        "timing": "3-5 seconds progressive application"
       }
     ],
     "common_counters": [
@@ -428,7 +428,7 @@
       },
       {
         "question": "Rear Naked Choke, you can't reach your bicep: what grip finishes?",
-        "answer": "Switch to a palm-to-palm gable grip behind the opponent's neck, clasping both hands together with the choking arm still across the throat. This provides bilateral pressure using the forearm on one side and the wrist or forearm of the supporting arm on the other side. While mechanically less efficient than the full figure-four, it can still produce a finish, especially when combined with strong chest expansion. Another option is to grab your own wrist with the supporting hand, creating a reinforced grip that approximates the figure-four pressure. In competition, committing to either alternative is preferable to repeatedly reaching for the bicep and losing the arm position entirely.",
+        "answer": "Switch to a palm-to-palm gable grip behind the opponent's neck, clasping both hands together with the choking arm still under the chin and the windpipe free in the crook of the elbow. This provides bilateral pressure using the forearm on one side and the wrist or forearm of the supporting arm on the other side. While mechanically less efficient than the full figure-four, it can still produce a finish, especially when combined with strong chest expansion. Another option is to grab your own wrist with the supporting hand, creating a reinforced grip that approximates the figure-four pressure. In competition, committing to either alternative is preferable to repeatedly reaching for the bicep and losing the arm position entirely.",
         "safety_critical": false,
         "answer_line": "Palm-to-palm gable grip",
         "distractors": {
@@ -444,7 +444,7 @@
       },
       {
         "question": "Rear Naked Choke: what should power your finishing squeeze?",
-        "answer": "Chest expansion drives the torso into the opponent's back with the large back and chest muscles, giving far more sustainable pressure than bicep squeezing. It works by pulling your elbows toward your ribs and creating a slight backward arch, while bicep flexion relies on squeezing the arms inward using only the bicep and forearm muscles. Bicep-driven squeezes tire within seconds, producing inconsistent pressure that an experienced opponent can outlast, whereas the larger muscle groups fatigue much more slowly. Chest expansion also creates more even bilateral pressure on both carotid arteries simultaneously, producing faster unconsciousness with less total effort.",
+        "answer": "Chest expansion drives the torso into the opponent's back with the large back and chest muscles, giving far more sustainable pressure than bicep squeezing. It works by pulling your elbows toward your ribs and creating a slight backward arch, while bicep flexion relies on squeezing the arms inward using only the bicep and forearm muscles. Bicep-driven squeezes tire within seconds, producing inconsistent pressure that an experienced opponent can outlast, whereas the larger muscle groups fatigue much more slowly. Chest expansion also creates more even bilateral pressure on both carotid arteries simultaneously, so a smaller, steadier squeeze is enough.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -490,7 +490,7 @@
   "defender": {
     "name": "Rear Naked Choke from Back Control Defender",
     "description": "Defend and escape the rear naked choke from back control. Recognition cues, hand fighting defense, escape sequences, and survival strategies for BJJ.",
-    "overview": "Defending the rear naked choke from back control requires immediate and sustained attention to neck protection, systematic hand fighting to prevent the choking arm from crossing the neck, and progressive escape execution to address the underlying positional disadvantage. The defender must prioritize survival in a strict hierarchy: protect the neck first through chin position and grip control, then fight the hands to prevent choke entry, and only after the immediate submission threat is neutralized begin working escape sequences to remove hooks and recover guard position. Panic reactions and explosive random movements consistently worsen the situation by creating openings for the attacker and depleting energy needed for systematic defense.\n\nThe most critical window for successful defense is before the choking arm crosses the neck. Once the arm is across and the figure-four is locked, escape probability drops dramatically. Every defensive effort should focus on preventing the arm from reaching that position through two-on-one wrist control on the choking arm, chin-to-chest protection, and shoulder shrugging to close the neck space. If the choke does get locked, the defender must immediately address the choking arm with grip fighting rather than attempting to escape the back control position, as moving without addressing the choke only accelerates unconsciousness.",
+    "overview": "Defending the rear naked choke from back control requires immediate and sustained attention to neck protection, systematic hand fighting to prevent the choking arm from crossing the neck, and progressive escape execution to address the underlying positional disadvantage. The defender must prioritize survival in a strict hierarchy: protect the neck first through chin position and grip control, then fight the hands to prevent choke entry, and only after the immediate submission threat is neutralized begin working escape sequences to remove hooks and recover guard position. Panic reactions and explosive random movements consistently worsen the situation by creating openings for the attacker and depleting energy needed for systematic defense.\n\nThe most critical window for successful defense is before the choking arm crosses the neck. Once the arm is across and the figure-four is locked, escape probability drops dramatically. Every defensive effort should focus on preventing the arm from reaching that position through two-on-one wrist control on the choking arm, chin-to-chest protection, and shoulder shrugging to close the neck space. Once the choke is locked, tap: neither grip fighting nor moving opens it in time, and moving only accelerates unconsciousness.",
     "key_principles": [
       "Protect the neck immediately and continuously through chin tuck, two-on-one grip control on the choking arm, and shoulder shrugging to close space",
       "Fight the hands before fighting the position — preventing the arm from crossing the neck is more important than removing hooks",
@@ -519,14 +519,14 @@
         "when_to_use": "When the choking arm has already crossed the neck but the figure-four lock is not yet secured behind the head",
         "targets_outcome": "Back Control/Top",
         "if_successful": "Prevents the choke from reaching full power by keeping the lock incomplete, creating time to strip the arm back across the neck and return to pre-choke defensive position",
-        "risk": "If you fail to strip the arm quickly, the attacker may adjust to a palm-to-palm grip that can still finish without the figure-four"
+        "risk": "If you fail to strip the arm quickly, the attacker may adjust to a palm-to-palm grip that can still finish without the figure-four; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Turn toward the choking arm side and drive hips down to escape back control to guard",
         "when_to_use": "When you have successfully defended the neck and created enough space to initiate a positional escape from back control",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely by turning to face the attacker and establishing closed guard, eliminating the choke threat completely",
-        "risk": "If hooks are still deep or the choke is partially set, turning can tighten the choke by exposing the far-side carotid, only attempt after neck defense is secure"
+        "risk": "If hooks are still deep or the choke is partially set, turning can tighten the choke by exposing the far-side carotid, only attempt after neck defense is secure; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Strip the bottom hook and slide hips to the mat on the hookless side",

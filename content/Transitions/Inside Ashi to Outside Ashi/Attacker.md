@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi to Outside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Inside Ashi to Outside Ashi transition. Master leg reconfiguration mechanics, timing, and grip management for expanding your leg lock attack surface."
+description: "Inside Ashi to Outside Ashi is your answer when their knee turns out. Hold the heel, turn your hips, swap which leg crosses and lock the triangle outside."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Inside Ashi to Outside Ashi transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi to Outside Ashi Attacker",
-  "description": "Complete guide to executing the Inside Ashi to Outside Ashi transition. Master leg reconfiguration mechanics, timing, and grip management for expanding your leg lock attack surface.",
+  "description": "Inside Ashi to Outside Ashi is your answer when their knee turns out. Hold the heel, turn your hips, swap which leg crosses and lock the triangle outside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the Inside Ashi to Outside Ashi transi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

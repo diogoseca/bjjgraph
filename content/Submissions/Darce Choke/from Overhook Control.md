@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Overhook Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke from Overhook Control with expert finishing mechanics, defensive strategies, and training progressions for this arm triangle variant."
+description: "From Overhook Control, the Darce Choke starts with their arm already isolated. Keep the armpit seal, reach under the neck and grip your other biceps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke from Overhook Control with expert finishing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Overhook Control",
-  "description": "Master the Darce Choke from Overhook Control with expert finishing mechanics, defensive strategies, and training progressions for this arm triangle variant.",
+  "description": "From Overhook Control, the Darce Choke starts with their arm already isolated. Keep the armpit seal, reach under the neck and grip your other biceps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Darce Choke from Overhook Control with expert finishing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Overhook Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Overhook Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Darce Choke from Overhook Control with expert finishing
   "@type": "DefinedTerm",
   "name": "Darce Choke from Overhook Control",
   "description": "The Darce Choke from Overhook Control is a no-gi arm-triangle blood choke in which the attacker converts an existing overhook into a figure-four grip beneath the opponent's neck, compressing both carotid arteries against the opponent's own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ The Darce Choke from Overhook Control represents one of the most natural and hig
 
 The mechanics from overhook control differ from other Darce entries because the controlled arm is already elevated and trapped, eliminating the typical challenge of wedging past the opponent's defensive frames. When the opponent drives forward against your overhook pressure or drops their head to defend the arm control, their neck becomes immediately accessible. This forward movement creates the perfect angle for sliding your choking arm from the overhook position under their chin and through to connect with your opposite bicep. The transition from overhook grip to Darce grip should be seamless, maintaining constant pressure so the opponent never has a free moment to establish defensive posture.
 
-Finishing from overhook control requires attention to body angle and hip position. Once the figure-four is locked, sprawl your hips away from the opponent while pulling their trapped arm and head toward your chest. The combination of shoulder pressure driving down and hip sprawl creating extension produces the arterial compression that forces the tap. Competition data shows this entry ranks among the highest-percentage Darce setups because the overhook pre-loads the arm isolation that other entries must fight to establish.
+Finishing from overhook control requires attention to body angle and hip position. Once the figure-four is locked, sprawl your hips away from the opponent while pulling their trapped arm and head toward your chest. The combination of shoulder pressure driving down and hip sprawl creating extension produces the arterial compression that forces the tap. This entry is among the strongest Darce setups because the overhook pre-loads the arm isolation that other entries must fight to establish.
 
 **Starting Position**: [[Positions/Overhook Control]] · **From**: [[Positions/Overhook Control]] (Top)
 
@@ -280,7 +280,7 @@ Finishing from overhook control requires attention to body angle and hip positio
 ## Variations
 
 
-**Standing Overhook to Darce**: From standing clinch with overhook established, snap opponent downward while threading the choking arm beneath their chin as they drop. Finish by sprawling backward from standing or following them to the mat with the grip locked. (When to use: When opponent drops their head during clinch exchanges or after a successful snap down from standing overhook position)
+**Standing Overhook to Darce**: From standing clinch with overhook established, snap opponent downward while threading the choking arm beneath their chin as they drop. Follow them to the mat with the grip closed but not squeezed, and finish there by sprawling backward slowly. (When to use: When opponent drops their head during clinch exchanges or after a successful snap down from standing overhook position)
 
 
 **Turtle Top Overhook Darce**: From turtle top position with overhook control, drive forward pressure to flatten opponent's posture while threading the choking arm. The turtle position naturally exposes the neck and limits defensive mobility, making the Darce entry more direct. (When to use: When controlling an opponent in turtle with the overhook and they begin driving forward to recover base or stand up)

@@ -4,7 +4,7 @@
 
 ---
 title: "Upa Escape | BJJ Technique | BJJ Graph"
-description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels."
+description: "The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Upa Escape",
-  "description": "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels.",
+  "description": "The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Upa Escape", "item": "https://bjjgraph.org/Transitions/Upa-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@type": "DefinedTerm",
   "name": "Upa Escape",
   "description": "The Upa Escape, also called the bridge and roll, is the highest-percentage escape from bottom mount, reversing the opponent by trapping their same-side arm and leg and bridging explosively over the trapped shoulder into top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -293,7 +293,7 @@ This escape forms the cornerstone of mount defense and is typically the first es
 
 ## Position Integration
 
-The upa escape serves as the foundational mount escape and entry point to understanding defensive principles from bottom positions. Within the positional hierarchy, it represents the primary method for reversing from one of BJJ's most dominant positions back to neutral or advantageous positions. The technique integrates into broader defensive systems by teaching essential movement patterns — explosive bridging, directional control, and timing recognition — that transfer to escapes from side control, back control, and other pins. As practitioners advance, the upa becomes part of a comprehensive mount defense matrix where they flow between upa, elbow escape, and hip escape based on opponent reactions, creating an unsolvable defensive puzzle. The escape also integrates into offensive guard strategies, as successfully executing the upa often lands you in closed guard where you can immediately attack with sweeps and submissions. Competition strategists view the upa as essential for point recovery, as successfully escaping mount immediately erases a 4-point deficit while potentially scoring sweep points. The movement patterns developed through upa drilling — explosive hip power, body rotation, and directional bridging — also enhance performance in numerous other techniques including sweeps, takedown defenses, and back escape sequences.
+The upa escape serves as the foundational mount escape and entry point to understanding defensive principles from bottom positions. Within the positional hierarchy, it represents the primary method for reversing from one of BJJ's most dominant positions back to neutral or advantageous positions. The technique integrates into broader defensive systems by teaching essential movement patterns — explosive bridging, directional control, and timing recognition — that transfer to escapes from side control, back control, and other pins. As practitioners advance, the upa becomes part of a comprehensive mount defense matrix where they flow between upa, elbow escape, and hip escape based on opponent reactions, creating an unsolvable defensive puzzle. The escape also integrates into offensive guard strategies, as successfully executing the upa often lands you in closed guard where you can immediately attack with sweeps and submissions. In competition the upa takes away the threat, not the score: the 4 points for the mount stay with the opponent, and the reversal earns no sweep points, because a sweep starts from guard or half guard. The movement patterns developed through upa drilling — explosive hip power, body rotation, and directional bridging — also enhance performance in numerous other techniques including sweeps, takedown defenses, and back escape sequences.
 
 </section>
 

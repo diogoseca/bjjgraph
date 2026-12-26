@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Deep Half Entry in BJJ. Attacking perspective with setup, execution steps, and counters for transitioning from half guard to deep half."
+description: "The Deep Half Entry starts with your frame and a hip escape. You underhook their near leg, spin beneath them and hook the far leg, then threaten to sweep."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry Attacker",
-  "description": "How to execute Deep Half Entry in BJJ. Attacking perspective with setup, execution steps, and counters for transitioning from half guard to deep half.",
+  "description": "The Deep Half Entry starts with your frame and a hip escape. You underhook their near leg, spin beneath them and hook the far leg, then threaten to sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

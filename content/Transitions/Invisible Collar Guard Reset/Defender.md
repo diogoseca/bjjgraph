@@ -113,7 +113,7 @@ description: "Recognize Invisible Collar Guard Reset and interrupt its required 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole to Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Honey Hole to Saddle transition. Learn recognition cues, escape timing, counter-entanglement strategies, and frame-based defense for leg entanglement survival."
+description: "Against Honey Hole to Saddle, you act while their hips go light. Frame on their hip with your free leg, rotate toward them or move into 50-50 Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Honey Hole to Saddle transition. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole to Saddle Defender",
-  "description": "Complete guide to defending the Honey Hole to Saddle transition. Learn recognition cues, escape timing, counter-entanglement strategies, and frame-based defense for leg entanglement survival.",
+  "description": "Against Honey Hole to Saddle, you act while their hips go light. Frame on their hip with your free leg, rotate toward them or move into 50-50 Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending the Honey Hole to Saddle transition. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

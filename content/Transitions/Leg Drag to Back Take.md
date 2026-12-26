@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Back Take | BJJ Technique | BJJ Graph"
-description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage transition from leg drag control to back control with systematic grip changes and hook insertion."
+description: "Leg Drag to Back Take follows them as they turn away from your Leg Drag. You release the leg, take the seatbelt and put in the bottom hook, then the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Back Take",
-  "description": "Master Leg Drag to Back Take in BJJ. Execute this high-percentage transition from leg drag control to back control with systematic grip changes and hook insertion.",
+  "description": "Leg Drag to Back Take follows them as they turn away from your Leg Drag. You release the leg, take the seatbelt and put in the bottom hook, then the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Back Take", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Back-Take" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage 
   "@type": "DefinedTerm",
   "name": "Leg Drag to Back Take",
   "description": "Leg Drag to Back Take is a high-percentage guard-passing transition where the top player exploits the opponent's instinct to turn away from leg drag control, following the rotation to insert hooks and secure dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Position Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inside Position Recovery in BJJ. Attacking perspective with setup, execution steps, and counters from leg drag bottom."
+description: "Inside Position Recovery frees you from leg drag control. Frame on their shoulder or neck, hip escape, pull your knee out and set Butterfly Guard hooks."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Inside Position Recovery in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Position Recovery Attacker",
-  "description": "How to execute Inside Position Recovery in BJJ. Attacking perspective with setup, execution steps, and counters from leg drag bottom.",
+  "description": "Inside Position Recovery frees you from leg drag control. Frame on their shoulder or neck, hip escape, pull your knee out and set Butterfly Guard hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Inside Position Recovery in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

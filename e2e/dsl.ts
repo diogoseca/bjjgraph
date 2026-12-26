@@ -236,17 +236,18 @@ export async function lateSettingsGlide(page: Page) {
   });
 }
 
-/** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
- *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
- *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
- *  same turn. Whoever asks presses the ✕: `Journey.dismissReward`, or the spec's own press. harness-reward.spec.ts holds this;
- *  tests/reward_look.test.mjs refuses a look that does not come here. */
 /** This hand's own win chances are on the table and none are on their way (`_handNumbers`, hand-odds.src.js). Most hands are dealt with
  *  them; an answer, a deck that lands or a jump to another place works them out again under the hand. */
 export const handNumbersIn = (page: Page, message = "this hand's win chances are in") => expect.poll(() => page.evaluate(() => {
   const a = (window as W).__neural;
   return !!(a?._handNumbers?.() && !a._odds.busy() && !a._choiceValueQueued && !a._residencyHold && !a._execution);
 }), { timeout: 60_000, message }).toBe(true);
+
+/** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
+ *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
+ *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
+ *  same turn. Whoever asks presses the ✕: `Journey.dismissReward`, or the spec's own press. harness-reward.spec.ts holds this;
+ *  tests/reward_look.test.mjs refuses a look that does not come here. */
 export const heldReward = (page: Page) => page.evaluate((): [number, number] | null => {
   const el = document.querySelector("[data-reward-close]"), r = el?.getBoundingClientRect();
   if (!el || !r || !r.width || !r.height || getComputedStyle(el).visibility !== "visible") return null;
@@ -653,7 +654,11 @@ export class Journey {
     // under becomes the ONLY ordering) means boot() leaves no in-flight progress write behind.
     // Bounded and swallowed: the `noCurriculum` journeys 404 on purpose and a missing payload
     // must never hang a boot.
-    if (!opts.noCurriculum) {
+    // A FILE THIS BOOT FORBIDS IS NOT WAITED FOR (v1.424.7): under a `never` rule it cannot land, so the wait ran to its limit, 15 s
+    // in each of the nine tests that hold curriculum.json back, 135 s of every full run. What the wait is for holds without it: a
+    // request that is never answered starts no pass. A file that is only late (`afterSim`, `afterMs`) is waited for as before.
+    // Pinned by harness-contract.spec.ts ("a boot does not wait for the file it forbids").
+    if (!opts.noCurriculum && !this.ruleFor("http://localhost/static/neural/curriculum.json")?.rule.never) {
       await this.page
         .waitForFunction(() => !!(window as W).__neural?.curriculum, undefined, {
           timeout: 15_000,

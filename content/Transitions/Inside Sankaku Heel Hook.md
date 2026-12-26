@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Heel Hook | BJJ Technique | BJJ Graph"
-description: "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to grip sequences, rotational breaking mechanics, and proven defensive counter strategies."
+description: "The Inside Sankaku Heel Hook sets the pinky side of your wrist on the heel, locks a second hand to it and twists as you arch with the foot in your armpit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Heel Hook",
-  "description": "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to grip sequences, rotational breaking mechanics, and proven defensive counter strategies.",
+  "description": "The Inside Sankaku Heel Hook sets the pinky side of your wrist on the heel, locks a second hand to it and twists as you arch with the foot in your armpit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Sankaku Heel Hook", "item": "https://bjjgraph.org/Transitions/Inside-Sankaku-Heel-Hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to
   "@type": "DefinedTerm",
   "name": "Inside Sankaku Heel Hook",
   "description": "Executed from the Inside Sankaku (Honey Hole) leg entanglement, the Inside Sankaku Heel Hook isolates the opponent's exposed inside heel with a two-on-one blade grip and applies rotational torque to the knee, making it one of no-gi grappling's highest-percentage finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -216,7 +216,7 @@ The heel hook attacks the knee's ligaments through rotational force transmitted 
 
 - Address the submission threat before the positional escape—a heel hook can finish in milliseconds while positional escapes take seconds
 
-- Tap immediately when the opponent has secured a full two-on-one grip with wrist blade positioned and begins applying rotational force
+- Tap immediately when the opponent has secured a full two-on-one grip with wrist blade positioned and you cannot free the heel; do not wait for the rotation
 
 - Create escape distance by moving hips away from the opponent rather than trying to push through their control
 

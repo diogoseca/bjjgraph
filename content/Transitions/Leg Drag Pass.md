@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique from open guard to side control. Success: 45% beginner, 60% intermediate, 75% advanced."
+description: "The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, drag it across the body and circle around to Side Control or the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass",
-  "description": "Master the Leg Drag Pass in BJJ. Dominant guard passing technique from open guard to side control. Success: 45% beginner, 60% intermediate, 75% advanced.",
+  "description": "The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, drag it across the body and circle around to Side Control or the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Pass", "item": "https://bjjgraph.org/Transitions/Leg-Drag-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique 
   "@type": "DefinedTerm",
   "name": "Leg Drag Pass",
   "description": "The Leg Drag Pass is an open-guard pass where the top player drags an opponent's leg across their centerline and pins it with chest pressure, collapsing guard retention and opening a direct path to side control or the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

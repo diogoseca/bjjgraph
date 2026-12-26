@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Back Control | BJJ Position Guide | BJJ Graph"
-description: "Master standing back control in BJJ. Strategic guide covering when to use standing back attacks, defensive escapes, and maintaining control with complete perspective analysis."
+description: "Standing Back Control keeps one grappler chest to back behind a standing opponent with a harness or body lock, to choke or to bring them down to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master standing back control in BJJ. Strategic guide covering when
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Back Control",
-  "description": "Master standing back control in BJJ. Strategic guide covering when to use standing back attacks, defensive escapes, and maintaining control with complete perspective analysis.",
+  "description": "Standing Back Control keeps one grappler chest to back behind a standing opponent with a harness or body lock, to choke or to bring them down to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master standing back control in BJJ. Strategic guide covering when
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Standing Back Control", "item": "https://bjjgraph.org/Positions/Standing-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Standing Back Control", "item": "https://bjjgraph.org/Positions/Back-Control/Standing-Back-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master standing back control in BJJ. Strategic guide covering when
   "@type": "DefinedTerm",
   "name": "Standing Back Control",
   "description": "Standing Back Control is a transitional back-attack position where one grappler stays chest-to-back behind a standing opponent using harness or body-lock control, threatening rear chokes while setting up a mat return to grounded back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

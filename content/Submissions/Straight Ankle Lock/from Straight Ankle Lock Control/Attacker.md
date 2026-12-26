@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock from Straight Ankle Lock Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to finish the straight ankle lock from ankle lock control. Step-by-step grip mechanics, hip extension technique, and counter-transition strategies."
+description: "The Straight Ankle Lock from Straight Ankle Lock Control wraps their leg with yours. Set your hips square, hug the foot with tight elbows and arch back."
 ---
 
 
@@ -51,13 +51,13 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
     {
       "@type": "HowToStep",
       "name": "Arch and Complete the Finish",
-      "text": "Complete the submission by fully arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure progressively and stop immediately upon receiving any tap signal from your training partner.",
+      "text": "Complete the submission by slowly arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure slowly; when the ankle gives firm resistance, stop arching, hold there and wait for the tap. Let go immediately at any tap signal from your training partner.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Adjust for Resistance or Transition",
-      "text": "If the initial pressure does not produce a tap and the defender begins turning their foot, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern.",
+      "text": "If the defender begins turning their foot before the ankle gives firm resistance, take the pressure off, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern.",
       "position": 7
     }
   ],
@@ -82,7 +82,7 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
     },
     {
       "@type": "Question",
-      "name": "They point their toes and rotate the foot in for boot defense: how do you stop the escape?",
+      "name": "They pull their toes up and rotate the foot in for boot defense: how do you stop the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pull the heel deeper into your armpit pocket while squeezing your elbows tighter against your ribs to eliminate the rotational space the boot defense requires. Use your grip hand to strip the foot back into the correct position. If the boot defense is well-established and the foot has rotated significantly, transition to the belly-down finish variation where gravity assists in maintaining forearm pressure against the rotation and the prone position makes it harder for the defender to continue fighting the grip."
@@ -130,7 +130,7 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock from Straight Ankle Lock Control Attacker",
-  "description": "How to finish the straight ankle lock from ankle lock control. Step-by-step grip mechanics, hip extension technique, and counter-transition strategies.",
+  "description": "The Straight Ankle Lock from Straight Ankle Lock Control wraps their leg with yours. Set your hips square, hug the foot with tight elbows and arch back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Straight Ankle Lock from Straight Ankle Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control/Attacker"
     }
   ]
 }
@@ -204,7 +204,7 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
 
 <section id="overview" class="content-section">
 
-Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates breaking pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.
+Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
@@ -240,7 +240,7 @@ Finishing the straight ankle lock from established control requires mastering th
 <p class="section-subtitle">What are the key principles for executing Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
 - Secure perpendicular hip alignment before initiating any finishing pressure to maximize mechanical advantage against the ankle joint
-- Generate breaking force through posterior chain activation—hip extension and back arch working together—rather than arm strength alone
+- Generate the pressure through posterior chain activation—hip extension and back arch working together—rather than arm strength alone
 - Seat the blade of your wrist bone directly against the Achilles tendon to create the sharpest and most effective fulcrum point
 - Maintain active leg control throughout the finish to prevent the hip rotation that relieves submission pressure on the ankle
 - Trap the opponent's foot deep in the armpit pocket before bridging to eliminate the space needed for boot defense
@@ -277,8 +277,8 @@ Finishing the straight ankle lock from established control requires mastering th
 3. **Secure the Grip Configuration**: Clasp your hands together using either a figure-four grip with the free hand grabbing your own wrist, or a Gable grip with palms pressed together. Pull the heel tight into your armpit pocket so no space remains between the foot and your body. The grip locks the foot in position and prevents boot defense rotation. (Timing: 1-2 seconds)
 4. **Clamp Foot to Chest**: Squeeze your elbows tight against your ribs and pull the opponent's foot firmly against your sternum. This eliminates the gap that allows them to rotate their ankle free. Your upper arms create a vise around their lower leg while the forearm stays firmly pressed into the Achilles tendon to maintain the submission fulcrum. (Timing: Immediate)
 5. **Initiate Hip Extension**: Drive your hips forward and upward in a controlled bridging motion while simultaneously arching your upper back away from the opponent. The hip extension creates the primary force vector against the ankle joint. Focus on pushing your belt line toward the ceiling rather than pulling with your arms—the posterior chain generates far more force than grip strength alone. (Timing: 2-3 seconds progressive)
-6. **Arch and Complete the Finish**: Complete the submission by fully arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure progressively and stop immediately upon receiving any tap signal from your training partner. (Timing: 1-3 seconds progressive)
-7. **Adjust for Resistance or Transition**: If the initial pressure does not produce a tap and the defender begins turning their foot, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern. (Timing: Ongoing assessment)
+6. **Arch and Complete the Finish**: Complete the submission by slowly arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure slowly; when the ankle gives firm resistance, stop arching, hold there and wait for the tap. Let go immediately at any tap signal from your training partner. (Timing: 3-5 seconds, slowly, then hold)
+7. **Adjust for Resistance or Transition**: If the defender begins turning their foot before the ankle gives firm resistance, take the pressure off, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern. (Timing: Ongoing assessment)
 
 
 </section>
@@ -302,7 +302,7 @@ Finishing the straight ankle lock from established control requires mastering th
 
 <p class="section-subtitle">How might your opponent defend against Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
-- **Boot defense - defender points toes and rotates the foot inward to prevent the forearm from seating against the Achilles tendon** (Effectiveness: High) - Your Response: Re-seat your wrist by pulling the heel deeper into your armpit while using your grip hand to strip the foot back into position. If boot defense is strong, transition to belly-down finish where gravity helps maintain forearm pressure against the rotation. → Leads to [[Positions/Straight Ankle Lock Control]]
+- **Boot defense - defender pulls toes toward the shin and rotates the foot inward to prevent the forearm from seating against the Achilles tendon** (Effectiveness: High) - Your Response: Re-seat your wrist by pulling the heel deeper into your armpit while using your grip hand to strip the foot back into position. If boot defense is strong, transition to belly-down finish where gravity helps maintain forearm pressure against the rotation. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Two-on-one grip fighting - defender uses both hands to strip your controlling grip off the ankle before you can establish the figure-four** (Effectiveness: High) - Your Response: Tighten your leg wrap to maintain positional control while re-establishing the grip. Use your free hand to control their wrist before they can strip the grip. If they break your hands apart, immediately re-grip and pull the heel back to your armpit. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Hip rotation away - defender turns their hip away from you to reduce submission leverage and begin extracting their knee from your leg control** (Effectiveness: Medium) - Your Response: Follow their hip rotation by threading your inside leg through to establish inside ashi garami. Their defensive movement opens the pathway to a more dominant leg entanglement where heel hook threats become available. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Standing escape - defender drives hips forward and stands up through the entanglement, using height and posture to relieve ankle pressure** (Effectiveness: Medium) - Your Response: Use the standing momentum against them by transitioning to a sweep or pulling them back down with your leg hooks. If they achieve full standing posture, transition to single leg X-guard to maintain leg engagement and rebuild your attacking position. → Leads to [[Positions/Closed Guard]]
@@ -333,7 +333,7 @@ Finishing the straight ankle lock from established control requires mastering th
 
 ### 4. Positioning the grip too high on the shin or calf instead of directly against the Achilles tendon
 
-- **Consequence**: Breaking pressure distributes across the larger calf muscle rather than concentrating on the vulnerable Achilles tendon, making the submission feel like uncomfortable pressure rather than a mechanical break
+- **Consequence**: The pressure spreads across the larger calf muscle rather than concentrating on the vulnerable Achilles tendon, making the submission feel like uncomfortable pressure rather than a lock
 - **Correction**: Slide the forearm down until the wrist bone contacts the narrow gap between the calf muscle belly and the heel bone. This is the anatomically correct position where minimal force produces maximum submission pressure.
 
 ### 5. Rushing to finish immediately upon grabbing the ankle without establishing proper control position first
@@ -366,7 +366,7 @@ From established control, practice the coordinated bridge—hip extension plus b
 Partner executes specific defenses on rotation: boot defense, grip fighting, hip rotation away, hip rotation toward, standing escape. Practice identifying each defense and executing the appropriate counter-transition. Build the if-then decision tree through repetition.
 
 **Live Application Phase** - Finishing under realistic resistance with time pressure awareness
-Positional sparring starting from straight ankle lock control with full resistance. Practice committing to the finish when available and transitioning when the window closes. Track finishing percentage and average time to finish or transition to develop internal clock awareness.
+Positional sparring starting from straight ankle lock control with full resistance. Practice committing to the finish when available and transitioning when the window closes. Track finishing percentage and average time to finish or transition to develop internal clock awareness. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

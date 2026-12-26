@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry from standing to guard using rotational mechanics for immediate offensive positioning."
+description: "The Rolling Guard Pull goes from standing to guard by a backward roll. Grip first, step in, sit back and roll over your shoulder, then catch their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Guard Pull",
-  "description": "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry from standing to guard using rotational mechanics for immediate offensive positioning.",
+  "description": "The Rolling Guard Pull goes from standing to guard by a backward roll. Grip first, step in, sit back and roll over your shoulder, then catch their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Guard Pull", "item": "https://bjjgraph.org/Transitions/Rolling-Guard-Pull" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry
   "@type": "DefinedTerm",
   "name": "Rolling Guard Pull",
   "description": "The Rolling Guard Pull is a momentum-driven guard entry where the bottom player commits to a controlled backward roll from standing, using grip tension and rotational energy to land directly in closed or De La Riva guard with immediate offensive initiative.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

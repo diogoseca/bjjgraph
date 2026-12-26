@@ -27,7 +27,7 @@ description: "Against Crackhead Control, open the high-leg clinch and recover th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Extraction and Pass", "item": "https://bjjgraph.org/Transitions/Arm-Extraction-and-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Against Crackhead Control, open the high-leg clinch and recover th
   "@type": "DefinedTerm",
   "name": "Arm Extraction and Pass",
   "description": "Arm extraction against Crackhead Control opens the high-leg enclosure, recovers an inside elbow and only then begins a separate guard pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Cross Collar Choke from Body Triangle",
   "summary": "The cross collar choke from body triangle is a gi blood choke from back control where the figure-four leg lock frees both hands to feed crossed grips deep into the opponent's collar and compress both carotid arteries.",
-  "description": "Master the cross collar choke from body triangle in BJJ. Learn grip mechanics, finishing details, and defensive strategies for this powerful gi submission.",
+  "description": "From Body Triangle, the Cross Collar Choke leaves both your hands free behind them. Feed one deep grip, work the second and pull your elbows back.",
   "tags": [
     "bjj",
     "submission",
@@ -122,7 +122,7 @@
   ],
   "attacker": {
     "name": "Cross Collar Choke from Body Triangle Attacker",
-    "description": "Learn to execute the cross collar choke from body triangle. Step-by-step grip mechanics, finishing sequences, and how to overcome common defenses.",
+    "description": "The Cross Collar Choke from Body Triangle lets your legs hold them while your hands fight for the collar. Get four fingers deep on the first grip.",
     "overview": "Attacking the cross collar choke from body triangle gives you an exceptionally stable platform for collar work. Your legs handle all positional control through the figure-four lock, freeing both hands entirely for grip fighting and choking. The breathing restriction from the body triangle creates urgency that forces your opponent into defensive errors, opening collar access. This combination of mechanical control and choking threat makes the cross collar choke from body triangle one of the highest-percentage gi finishes from back control, especially when integrated into a submission chain with the RNC and bow and arrow.",
     "key_principles": [
       "Use the body triangle's breathing restriction to force defensive errors that expose the collar",
@@ -143,7 +143,7 @@
       {
         "step_number": 1,
         "action": "Secure body triangle and establish upper body control",
-        "description": "Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Pulse the triangle squeeze to create breathing urgency.",
+        "description": "Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Keep the triangle closed: it holds them, and the collar does the choking.",
         "timing": "Maintain for 5-10 seconds to establish control rhythm"
       },
       {
@@ -173,8 +173,8 @@
       {
         "step_number": 6,
         "action": "Execute the finish",
-        "description": "Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action drives your wrists and forearms into both carotid arteries. Increase body triangle squeeze to prevent any escape attempt during the finish.",
-        "timing": "3-5 seconds for progressive application in training"
+        "description": "Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action presses your wrists and forearms on both carotid arteries. Keep the body triangle closed, without squeezing harder. Once both sides of the neck are closed, hold and wait for the tap; let go of the collar at once when it comes, or if they go limp or quiet.",
+        "timing": "3-5 seconds for progressive application"
       }
     ],
     "common_counters": [
@@ -253,7 +253,7 @@
       },
       {
         "phase": "Phase 4: Live Submission Chains",
-        "focus": "Competition-speed attack cycling from body triangle",
+        "focus": "Attack cycling from body triangle, with a slow squeeze",
         "description": "Full resistance sparring from established body triangle. Chain cross collar choke with RNC and bow and arrow attempts based on defensive reactions. Focus on reading opponent responses and selecting the highest-percentage attack in real time."
       }
     ],
@@ -365,7 +365,7 @@
       },
       {
         "question": "Why is full-speed application of this collar choke dangerous in training, and what speed is right?",
-        "answer": "Blood chokes can cause unconsciousness in as little as 3-4 seconds when properly applied to both carotid arteries. At full competition speed, a training partner may not have adequate time to recognize the choke is locked and signal a tap before losing consciousness. The proper training application speed is 3-5 seconds minimum, with progressive pressure that gives the partner clear opportunity to tap.",
+        "answer": "Blood chokes can cause unconsciousness in as little as 3-4 seconds when properly applied to both carotid arteries. At full speed, the other person may not have adequate time to recognize the choke is locked and signal a tap before losing consciousness. The right speed is 3-5 seconds minimum, in competition too, with progressive pressure that gives the partner clear opportunity to tap.",
         "safety_critical": true,
         "answer_line": "Slow, progressive over 3-5s",
         "distractors": {
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Cross Collar Choke from Body Triangle Defender",
-    "description": "Learn to defend the cross collar choke from body triangle. Recognition cues, grip fighting strategies, and escape sequences to survive this attack.",
+    "description": "Under the Cross Collar Choke from Body Triangle, keep a hand guarding your collar and your chin tucked. Strip their grip before the second one lands.",
     "overview": "Defending the cross collar choke from body triangle is one of the most demanding defensive scenarios in gi grappling. You must simultaneously manage the breathing restriction from the body triangle, protect your collar from deep grip insertion, and work toward escaping back control entirely. The body triangle eliminates the standard hook-clearing escape path, forcing you to solve the collar defense and positional escape as interconnected problems rather than sequential steps. Early recognition of collar grip attempts and disciplined hand positioning are your primary tools for surviving this attack.",
     "key_principles": [
       "Protect the collar with at least one hand at all times, preventing deep four-finger grip insertion",
@@ -618,7 +618,7 @@
       {
         "phase": "Phase 4: Live Defense Rounds",
         "focus": "Full resistance defensive rounds from body triangle",
-        "description": "Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full intensity. Practice surviving the attack chain, making intelligent defensive choices, and finding escape opportunities under realistic conditions."
+        "description": "Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full speed up to the grip, closing every choke slowly. Practice defending the attack chain, tapping as soon as both sides of your neck are pressed, making intelligent defensive choices, and finding escape opportunities under realistic conditions."
       }
     ],
     "clips": [

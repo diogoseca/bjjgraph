@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, leg entanglement control, and dilemma creation to hold this dominant back-attack position."
+description: "Truck Maintenance keeps your foot pressing their hip and the figure four tight. Read escape cues, re-lock loose legs and switch threats to hold them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Maintenance",
-  "description": "Master Truck Maintenance in BJJ. Learn boot pressure retention, leg entanglement control, and dilemma creation to hold this dominant back-attack position.",
+  "description": "Truck Maintenance keeps your foot pressing their hip and the figure four tight. Read escape cues, re-lock loose legs and switch threats to hold them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck Maintenance", "item": "https://bjjgraph.org/Transitions/Truck-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, le
   "@type": "DefinedTerm",
   "name": "Truck Maintenance",
   "description": "Truck Maintenance is the active retention of the Truck position from the top, coordinating boot pressure on the hip, figure-four leg entanglement, and upper-body connection to deny escapes while keeping twister and leg-lock finishes live.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -214,7 +214,7 @@ Successful truck maintenance creates the foundation for all high-percentage atta
 
 - Address boot pressure before leg entanglement because the boot enables all other control and its removal weakens the entire system
 
-- Keep the trapped leg actively bent to prevent calf slicer extension and maintain viable extraction options throughout the escape sequence
+- When they threaten the calf slicer, straighten the trapped leg at once and guard your neck: the slicer needs a bent knee
 
 - Use hip movement and bridging to create micro-spaces that accumulate into exploitable escape opportunities over multiple attempts
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Side Control to North-South in BJJ. Attacking perspective with setup, execution steps, and counters for this positional advancement."
+description: "To take Side Control to North-South, you first control their near arm, then circle your feet past their head and drop your weight on their chest."
 ---
 
 
@@ -38,8 +38,8 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
     },
     {
       "@type": "HowToStep",
-      "name": "Complete rotation to perpendicular alignment",
-      "text": "Complete the circular walk until you are perpendicular to your opponent with your head near their hips and your hips near their head. Your chest should be directly over their chest, creating maximum crushing pressure from the new angle. Both your feet should be wide and stable for base.",
+      "name": "Complete rotation to in-line alignment",
+      "text": "Complete the circular walk until you are in line with your opponent with your head near their hips and your hips near their head. Your chest should be directly over their chest, creating maximum crushing pressure from the new angle. Both your feet should be wide and stable for base.",
       "position": 4
     },
     {
@@ -87,7 +87,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
       "name": "What is the correct path your feet should take during the transition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your feet should walk in a tight semicircular arc around opponent's head, moving from the Side Control position to perpendicular North-South alignment. The path should consist of small steps keeping your hips low and connected. Walking too wide creates space that allows escape; walking too tight may cause you to trip or lose balance. The arc should keep your body in constant contact with theirs."
+        "text": "Your feet should walk in a tight semicircular arc around opponent's head, moving from the Side Control position to in-line North-South alignment. The path should consist of small steps keeping your hips low and connected. Walking too wide creates space that allows escape; walking too tight may cause you to trip or lose balance. The arc should keep your body in constant contact with theirs."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
       "name": "North-South: which submissions get easier than from Side Control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "North-South position offers superior access to the kimura on the far arm by reaching under their body, the North-South choke by controlling the head with your arm and chest, and simultaneous arm attacks on both sides. The perpendicular angle eliminates many defensive frames that work in Side Control and allows you to isolate limbs more effectively because the opponent cannot use lateral hip escapes to create defensive angles."
+        "text": "North-South position offers superior access to the kimura on the far arm by reaching under their body, the North-South choke by controlling the head with your arm and chest, and simultaneous arm attacks on both sides. The in-line angle eliminates many defensive frames that work in Side Control and allows you to isolate limbs more effectively because the opponent cannot use lateral hip escapes to create defensive angles."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to North-South Attacker",
-  "description": "How to execute Side Control to North-South in BJJ. Attacking perspective with setup, execution steps, and counters for this positional advancement.",
+  "description": "To take Side Control to North-South, you first control their near arm, then circle your feet past their head and drop your weight on their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -198,7 +198,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
 
 <section id="overview" class="content-section">
 
-The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while switching your position perpendicular to your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options. Unlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Understanding when to transition versus when to maintain Side Control is critical for strategic positional flow.
+The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while switching your position in line with your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options. Unlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Understanding when to transition versus when to maintain Side Control is critical for strategic positional flow.
 
 **From Position**: [[Positions/Side Control]] (Top)
 
@@ -268,7 +268,7 @@ The transition from Side Control to North-South is a fundamental positional adva
 1. **Secure near arm control**: Establish dominant control of opponent's near arm through crossface pressure or underhook grip. This prevents them from creating frames as you transition. Your weight should drive through their shoulder into the mat, pinning their near shoulder flat.
 2. **Walk feet toward opponent's head**: Begin walking your feet in a semicircular path toward opponent's head while maintaining chest-to-chest contact. Your steps should be small and controlled, never breaking pressure. Keep your hips low and connected throughout the entire walking motion to prevent any space creation.
 3. **Slide head and chest across opponent's torso**: As your feet walk around, slide your head and chest across opponent's torso toward their far hip. Maintain constant downward pressure by driving your sternum into their sternum throughout the slide. Your chin should stay tight to their body, never lifting away from contact.
-4. **Complete rotation to perpendicular alignment**: Complete the circular walk until you are perpendicular to your opponent with your head near their hips and your hips near their head. Your chest should be directly over their chest, creating maximum crushing pressure from the new angle. Both your feet should be wide and stable for base.
+4. **Complete rotation to in-line alignment**: Complete the circular walk until you are in line with your opponent with your head near their hips and your hips near their head. Your chest should be directly over their chest, creating maximum crushing pressure from the new angle. Both your feet should be wide and stable for base.
 5. **Secure arm control in North-South**: Immediately secure control of one or both arms in North-South position. Common grips include double underhooks scooping under both triceps, kimura grip on the near arm, or hugging their far arm tight to your chest. This prevents them from creating frames or beginning escape sequences.
 6. **Consolidate pressure and base**: Drop your full body weight onto opponent's chest while expanding your base with wide knees. Your head should be heavy on their abdomen, your chest crushing their sternum with vertical downward force. Adjust your position to maximize discomfort and control while eliminating any remaining space between your bodies.
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back with Legs Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For the Armbar from Back with Legs, keep the seatbelt while you pick an arm, then turn your hips fully across and draw the wrist in to your chest."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their hyperextended arm. Keep their thumb pointing up throughout. Apply pressure progressively until they tap, never explosively. Your legs remain active, controlling their upper body and preventing rolling escapes.",
+      "text": "Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back with Legs Attacker",
-  "description": "How to execute Armbar from Back with Legs in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For the Armbar from Back with Legs, keep the seatbelt while you pick an arm, then turn your hips fully across and draw the wrist in to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back with Legs",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs/Attacker"
     }
   ]
 }
@@ -312,7 +312,7 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 3. **Complete hip rotation and establish armbar configuration**: Rotate your hips fully perpendicular to their body while maintaining wrist control with both hands. Remove your bottom hook and bring that leg over their torso, establishing a figure-four or tight leg configuration around their upper body. Their arm should now be extended across your hips with your legs controlling their head and upper body. Ensure their thumb points upward (pronated position) for maximum elbow vulnerability. (Timing: 1-2 seconds)
 4. **Secure wrist control and eliminate space**: Grip their wrist with both hands in a strong configuration (one hand on wrist, one hand reinforcing or gripping their hand directly). Pull their wrist tight to your chest to eliminate any space between their arm and your body. Squeeze your knees together tightly, trapping their shoulder between your thighs. Your legs should be active, with your top leg pressing down on their face while your bottom leg hooks under their far shoulder. (Timing: 1 second)
 5. **Create proper alignment and angle**: Ensure their arm is positioned correctly across your hips with their elbow aligned over your hip bones (the fulcrum point). Your body should form a slight angle, with your shoulders turned toward their hand and your hips elevated. Adjust your leg position so your calf is tight across their face, making it difficult for them to turn into you or look at their trapped arm. The tighter your legs, the more control you maintain. (Timing: 1 second)
-6. **Apply finishing pressure**: Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their hyperextended arm. Keep their thumb pointing up throughout. Apply pressure progressively until they tap, never explosively. Your legs remain active, controlling their upper body and preventing rolling escapes. (Timing: 2-3 seconds progressive pressure)
+6. **Apply finishing pressure**: Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes. (Timing: 2-3 seconds progressive pressure)
 
 
 </section>
@@ -336,11 +336,11 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Back with Legs?</p>
 
-- **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: Medium) - Your Response: Anticipate the roll by keeping your top leg heavy across their face and your bottom leg hooked under their far shoulder. If they commit to rolling, follow the roll while maintaining wrist control and re-establish the position on top. Some advanced practitioners will allow the roll and finish the armbar from the top position. → Leads to [[Positions/Back Control]]
-- **Grabbing their own gi lapel or belt to create a defensive grip** (Effectiveness: Low) - Your Response: This grip only delays the inevitable if you have proper position. Continue to extend their arm and elevate your hips. The defensive grip will break under sufficient hip pressure, or you can attack the fingers to break the grip before applying full extension pressure. → Leads to [[Positions/Back Control]]
+- **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: Medium) - Your Response: Anticipate the roll by keeping your top leg heavy across their face and your bottom leg hooked under their far shoulder. If they commit to rolling, follow the roll with wrist control only and let the arm bend. Close it again slowly once you both lie still. → Leads to [[Positions/Back Control]]
+- **Grabbing their own gi lapel or belt to create a defensive grip** (Effectiveness: Low) - Your Response: This grip only delays the inevitable if you have proper position. Peel the fingers first, with the hips still; if the grip opens under hip pressure, the arm shoots straight. Only then extend slowly. → Leads to [[Positions/Back Control]]
 - **Turning into you to stack your hips and compress your legs** (Effectiveness: High) - Your Response: This is the most dangerous defense and must be prevented early. Keep your top leg heavy across their face to prevent the turn. If they begin turning, you may need to abandon the armbar and transition to other back attacks, or quickly adjust to a belly-down armbar configuration if you can maintain arm control. → Leads to [[Positions/Closed Guard]]
 - **Pulling their elbow back toward their body using their free hand** (Effectiveness: Medium) - Your Response: This defense is most effective in the transition phase. Counter by ensuring your wrist control is established before fully committing to the armbar. Once your legs are in position and hips are aligned, their pulling strength is negated by your hip extension leverage. Squeeze your knees tighter to pin their shoulder and prevent the elbow from being pulled back. → Leads to [[Positions/Back Control]]
-- **Hitchhiker escape by rotating their thumb downward and turning belly-down** (Effectiveness: Low) - Your Response: Maintain constant awareness of thumb position throughout the submission. If you feel them attempting to rotate their thumb down, immediately adjust your wrist control to prevent the rotation. Pulling their wrist tighter to your chest and squeezing your knees eliminates the space needed for this escape. If they commit fully, follow their rotation and transition to a belly-down armbar. → Leads to [[Positions/Closed Guard]]
+- **Hitchhiker escape by rotating their thumb downward and turning belly-down** (Effectiveness: Low) - Your Response: Maintain constant awareness of thumb position throughout the submission. If you feel them attempting to rotate their thumb down, immediately adjust your wrist control to prevent the rotation. Pulling their wrist tighter to your chest and squeezing your knees eliminates the space needed for this escape. If they commit fully, let the arm bend, follow their rotation and transition to a belly-down armbar; close it slowly once you both lie still. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -374,7 +374,7 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 ### 5. Explosive or jerking hip extension when applying finishing pressure
 
 - **Consequence**: SEVERE elbow dislocation or ligament rupture before opponent can tap, causing permanent injury
-- **Correction**: ALWAYS apply hip extension pressure gradually over 3-5 seconds minimum. The submission should feel like a steadily increasing force, not a sudden snap. Give your partner time to recognize the danger and tap. In training, never exceed 70% of maximum pressure.
+- **Correction**: ALWAYS apply hip extension pressure gradually over 3-5 seconds minimum. The submission should feel like a steadily increasing force, not a sudden snap. Give your partner time to recognize the danger and tap. Stop when the arm is straight or gives no more before that, and hold.
 
 ### 6. Positioning their elbow too high on your torso instead of over hip bones
 

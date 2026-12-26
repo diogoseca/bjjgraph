@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the turn-in escape from twister side control in BJJ. Learn frame creation, hip rotation, and leg extraction techniques to recover half guard safely."
+description: "Turn In from Twister Side Control rotates you toward them, not away. Frame on shoulder and hip, bridge, fight for the underhook and free your near leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the turn-in escape from twister side control in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Twister Side Control",
-  "description": "Master the turn-in escape from twister side control in BJJ. Learn frame creation, hip rotation, and leg extraction techniques to recover half guard safely.",
+  "description": "Turn In from Twister Side Control rotates you toward them, not away. Frame on shoulder and hip, bridge, fight for the underhook and free your near leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the turn-in escape from twister side control in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In from Twister Side Control", "item": "https://bjjgraph.org/Transitions/Turn-In-from-Twister-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the turn-in escape from twister side control in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Turn In from Twister Side Control",
   "description": "Turn In from Twister Side Control is a defensive escape where the bottom player rotates inward toward the opponent rather than away, using frames and incremental hip rotation to neutralize spinal torque and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

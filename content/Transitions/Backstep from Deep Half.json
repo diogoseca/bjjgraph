@@ -1,6 +1,6 @@
 {
   "name": "Backstep from Deep Half",
-  "description": "Master the backstep from deep half guard in BJJ. Complete guide to setup mechanics, step-by-step execution, defensive counters, and training progressions.",
+  "description": "The Backstep from Deep Half stops trying to pry the leg out forward. With crossface and a hand posted, swing the free leg over them and take the back.",
   "summary": "The backstep from deep half is a passing transition where the top player, trapped in deep half guard, swings their free leg backward over the bottom player's body to circle behind and establish back control instead of extracting forward.",
   "tags": [
     "backstep",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Backstep from Deep Half Attacker",
-    "description": "Learn to execute the backstep from deep half guard as the top player. Step-by-step guide covering setup, mechanics, timing, and common mistakes for this back take transition.",
+    "description": "With the Backstep from Deep Half, you crossface, post a hand on the far side and arc your free leg over their body, then hook in before they can turn.",
     "overview": "As the top player caught in deep half guard, the backstep offers a direct pathway to the most dominant position in BJJ without fighting through the bottom player's strongest defensive structures. Rather than engaging in the grinding forward extraction battle where the deep half player holds mechanical advantage, the backstep redirects your movement behind them, converting their deep positioning into a liability. This technique requires you to maintain composure in an uncomfortable position, recognize the correct timing window, and commit fully to the rotational movement. The reward is immediate access to back control with hooks and seat belt, bypassing the entire guard passing sequence and jumping directly to a dominant attacking position.",
     "key_principles": [
       "Establish crossface or head control before initiating the backstep to prevent the bottom player from following the rotation and reguarding",
@@ -374,7 +374,7 @@
   },
   "defender": {
     "name": "Backstep from Deep Half Defender",
-    "description": "Defend against the backstep from deep half guard bottom. Recognition cues, defensive options, and counter techniques to maintain your guard position and prevent the back take.",
+    "description": "The Backstep from Deep Half comes from a side your guard does not cover. Feel the weight shift, hip escape the same way or hook the stepping leg mid-arc.",
     "overview": "As the deep half guard bottom player, the backstep represents one of the most dangerous threats to your position because it bypasses your primary sweep mechanics entirely and attacks from a direction your deep half structure is not designed to defend. Your deep underhook and head positioning create excellent forward-facing leverage for sweeps, but this same deep positioning exposes your back when the top player redirects behind you. Defending the backstep requires early recognition of setup cues, immediate hip adjustment to follow the rotation, and maintaining your underhook connection throughout the defensive sequence. The key insight is that your best defense mirrors the attack - you must rotate with the top player rather than trying to resist the rotation from a static position.",
     "key_principles": [
       "Develop sensitivity to the weight shift patterns that precede a backstep attempt, particularly the posting hand placement and unweighting of the free leg",

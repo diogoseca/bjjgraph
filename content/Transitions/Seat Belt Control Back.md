@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back | BJJ Technique | BJJ Graph"
-description: "Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-step grip establishment for securing Back Control with immediate submission threat."
+description: "Seat Belt Control Back moves you from Mounted Crucifix to their back. The over-under grip is locked before your legs let go and go in as hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Seat Belt Control transition from Mounted Crucifix in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back",
-  "description": "Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-step grip establishment for securing Back Control with immediate submission threat.",
+  "description": "Seat Belt Control Back moves you from Mounted Crucifix to their back. The over-under grip is locked before your legs let go and go in as hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Seat Belt Control transition from Mounted Crucifix in B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Seat Belt Control Back", "item": "https://bjjgraph.org/Transitions/Seat-Belt-Control-Back" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Seat Belt Control transition from Mounted Crucifix in B
   "@type": "DefinedTerm",
   "name": "Seat Belt Control Back",
   "description": "Seat Belt Control Back is the transition from mounted crucifix to full back control, where you establish an over-under harness grip before releasing the leg entanglement and sliding your hips behind the opponent to secure hooks or a body triangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -211,7 +211,7 @@ The seat belt grip configuration (one arm over the shoulder, one under the armpi
 ## Variations
 
 
-**Body Triangle Entry Variation**: Instead of inserting hooks, immediately establish body triangle as your hips slide behind opponent. Cross your top leg over their waist and lock ankles in figure-four configuration for stronger control against larger or more athletic opponents. (When to use: When opponent has dangerous hip escape skills or when you prefer body triangle control for sustained pressure and submission hunting)
+**Body Triangle Entry Variation**: Instead of inserting hooks, immediately establish body triangle as your hips slide behind opponent. Cross your top leg over their waist and lock its foot behind your other knee in a figure-four configuration for stronger control against larger or more athletic opponents. (When to use: When opponent has dangerous hip escape skills or when you prefer body triangle control for sustained pressure and submission hunting)
 
 
 **Choke-First Transition**: Begin establishing rear naked choke grip during the transition rather than standard seat belt. Over-arm immediately becomes choking arm reaching across the neck while under-arm secures behind the head, threatening the finish before back control is even fully established. (When to use: When opponent's neck is exposed and vulnerable during the turn, allowing simultaneous position and submission establishment)

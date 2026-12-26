@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Scoot Escape from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing the Boot Scoot Escape from Saddle. Recognition cues, counter-strategies, and position maintenance for shutting down distance-based saddle escapes."
+description: "From the Saddle, stop the Boot Scoot Escape by following their hips forward. Knock the free foot off your own hip before the leg entanglement loosens."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to preventing the Boot Scoot Escape from Saddle. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Scoot Escape from Saddle Defender",
-  "description": "Complete guide to preventing the Boot Scoot Escape from Saddle. Recognition cues, counter-strategies, and position maintenance for shutting down distance-based saddle escapes.",
+  "description": "From the Saddle, stop the Boot Scoot Escape by following their hips forward. Knock the free foot off your own hip before the leg entanglement loosens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to preventing the Boot Scoot Escape from Saddle. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

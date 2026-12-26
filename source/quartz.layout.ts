@@ -1,5 +1,7 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+// @ts-ignore
+import opening from "./quartz/opening.inline"
 
 const showBreadcrumbs = process.env.SHOW_BREADCRUMBS === "true"
 const breadcrumbs = showBreadcrumbs ? [Component.Breadcrumbs()] : []
@@ -16,6 +18,7 @@ export const sharedPageComponents: SharedLayout = {
     Component.AuthUI(), // load-bearing: its script installs the window.__bjjAuth seam
     Component.Search(),
     Component.NeuralMount(), // boots the Neural app bundle
+    Object.assign(() => null, { beforeDOMLoaded: opening }), // the map's outline until that app can draw (renders nothing)
     Component.SnapshotButton(), // localhost-only dev camera
   ],
   // Terms and Privacy are linked from the home page; Contact stands in every page's foot (v1.420.0)

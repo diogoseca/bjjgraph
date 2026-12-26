@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Kneebar Control | BJJ Technique | BJJ Graph"
-description: "Master the reversal from kneebar control in BJJ. Step-by-step guide covering escape mechanics, timing, and transitions to dominant side control position."
+description: "The reversal from kneebar control uses your grip on their leg as a sweep handle. Threaten the finish, watch how they defend and drive up into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the reversal from kneebar control in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Kneebar Control",
-  "description": "Master the reversal from kneebar control in BJJ. Step-by-step guide covering escape mechanics, timing, and transitions to dominant side control position.",
+  "description": "The reversal from kneebar control uses your grip on their leg as a sweep handle. Threaten the finish, watch how they defend and drive up into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the reversal from kneebar control in BJJ. Step-by-step guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Kneebar Control", "item": "https://bjjgraph.org/Transitions/Reversal-from-Kneebar-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the reversal from kneebar control in BJJ. Step-by-step guid
   "@type": "DefinedTerm",
   "name": "Reversal from Kneebar Control",
   "description": "The reversal from kneebar control is a bottom-position sweep where the leg-entangled player redirects their kneebar grips and hooks into off-balancing leverage, coming on top to establish side control instead of forcing the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

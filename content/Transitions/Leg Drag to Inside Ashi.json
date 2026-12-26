@@ -1,6 +1,6 @@
 {
   "name": "Leg Drag to Inside Ashi",
-  "description": "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing control to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From Leg Drag Control to Inside Ashi-Garami: when the upper body fights the pass too well, keep the leg, drop your hips and thread your inside leg.",
   "summary": "Leg Drag to Inside Ashi is a transition from leg drag passing control into the inside ashi-garami leg entanglement, redirecting a stalled pass into a heel-hook-threatening leg attack when the opponent defends by posting heavily on their hip.",
   "tags": [
     "bjj",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Leg Drag to Inside Ashi Attacker",
-    "description": "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Leg Drag to Inside Ashi turns a stalled pass into a leg attack. Sit back with their leg held, slide your inside leg between theirs and hug the trapped one.",
     "overview": "The Leg Drag to Inside Ashi transition represents a sophisticated pathway from a dominant passing position into the leg attack game. When your opponent defends the leg drag by posting strongly on their far hip or fighting your upper body control, they often inadvertently expose their legs to entanglement attacks. Rather than forcing the pass against heavy resistance, you redirect your energy into securing inside ashi-garami—a position that offers immediate heel hook opportunities while maintaining strong control.\n\nThis transition exemplifies the modern approach to grappling where positional passing and leg attacks form an integrated system rather than separate disciplines. The leg drag creates natural hip exposure and limits your opponent's defensive mobility, making the entry to inside ashi particularly accessible. Your existing leg control serves as the foundation—you simply need to adjust your body position and secure the appropriate hooks to complete the transition.\n\nStrategically, this option expands your threat matrix significantly. Opponents who successfully defend traditional leg drag follow-ups (back take, mount, side control) by staying heavy on their hips suddenly face a different category of danger. The psychological pressure of knowing that strong positional defense opens leg attack vulnerabilities creates hesitation and uncertainty, making all your attacks more effective.",
     "key_principles": [
       "Recognize when upper body passing is meeting strong resistance and redirect to legs",
@@ -377,7 +377,7 @@
   },
   "defender": {
     "name": "Leg Drag to Inside Ashi Defender",
-    "description": "How to defend against Leg Drag to Inside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending Leg Drag to Inside Ashi, straighten your trapped leg as soon as they sit back. Turn in to fight the hooks or push their hip and pull out.",
     "overview": "Defending the Leg Drag to Inside Ashi transition requires recognizing the moment your opponent abandons the traditional pass and redirects toward your legs. This is a critical juncture because the defensive priorities shift entirely—where you were previously protecting against back takes and consolidation to side control, you now face leg entanglement danger that threatens knee ligament damage through heel hooks. The window for prevention is narrow: once inside ashi-garami is fully established with knee line control, your escape options diminish significantly and submission danger escalates rapidly.\n\nThe defender's primary advantage is timing. The transition from leg drag to ashi-garami requires the attacker to release upper body pressure and sit back, creating a brief moment where their control is weakest. Recognizing the cues that signal this shift—the attacker dropping their hips, releasing shoulder pressure, or threading a leg between yours—allows you to act during the transition rather than after the position is consolidated. Early intervention through leg straightening, hip creation, or turning into the attacker prevents the entanglement from forming. If caught in inside ashi, the priority becomes fighting the knee line control and preventing heel exposure while working systematic extraction of your trapped leg.",
     "key_principles": [
       "Recognize the transition early by monitoring changes in your opponent's pressure direction and hip level",

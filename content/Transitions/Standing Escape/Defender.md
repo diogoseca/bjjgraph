@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Standing Escape (defender): Use the remaining high leg and knee hug to control the opponent's posture when the second leg opens. Keep your high knee supported and the isolated arm contained without twisting the opponent's neck or shoulder."
+description: "Your Invisible Collar is what the Standing Escape has to open. Use the knee hug and high leg to control their posture, and never twist the neck or shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Standing Escape (defender): Use the remaining high leg and knee hu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape Defender",
-  "description": "Standing Escape (defender): Use the remaining high leg and knee hug to control the opponent's posture when the second leg opens. Keep your high knee supported and the isolated arm contained without twisting the opponent's neck or shoulder.",
+  "description": "Your Invisible Collar is what the Standing Escape has to open. Use the knee hug and high leg to control their posture, and never twist the neck or shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Standing Escape (defender): Use the remaining high leg and knee hu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

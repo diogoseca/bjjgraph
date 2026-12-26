@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Bottom Side Control | BJJ Technique | BJJ Graph"
-description: "Set the Buggy Choke from under side control. Frame the near arm, trap it across the neck, throw your leg over the shoulder, and lock the figure for the self-arm strangle."
+description: "The Buggy Choke from Bottom Side Control is a strangle from under a pin. The near arm goes across the top player's neck, then a leg over the shoulder locks it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Set the Buggy Choke from under side control. Frame the near arm, t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Bottom Side Control",
-  "description": "Set the Buggy Choke from under side control. Frame the near arm, trap it across the neck, throw your leg over the shoulder, and lock the figure for the self-arm strangle.",
+  "description": "The Buggy Choke from Bottom Side Control is a strangle from under a pin. The near arm goes across the top player\u0027s neck, then a leg over the shoulder locks it.",
   "alternateName": ["Buggy Choke Entry from Side Control Bottom", "Bottom Side Control Buggy Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Set the Buggy Choke from under side control. Frame the near arm, t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Bottom Side Control", "item": "https://bjjgraph.org/Transitions/Buggy-Choke-from-Bottom-Side-Control" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Set the Buggy Choke from under side control. Frame the near arm, t
   "@type": "DefinedTerm",
   "name": "Buggy Choke from Bottom Side Control",
   "description": "The Buggy Choke from Bottom Side Control is a counterintuitive submission entry where the pinned bottom player frames their own near arm across the top player's neck, throws a leg over the shoulder, and locks a figure to strangle the opponent with the bottom player's trapped arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

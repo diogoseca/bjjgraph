@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for the Gift Wrap from Back transition. Learn arm threading mechanics, wrist capture timing, and systematic entry from seatbelt control."
+description: "Gift Wrap from Back picks the easiest arm and takes its wrist. Open your seat belt on one side, thread that arm under their armpit and pull theirs across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap from Back Attacker",
-  "description": "Complete attacker guide for the Gift Wrap from Back transition. Learn arm threading mechanics, wrist capture timing, and systematic entry from seatbelt control.",
+  "description": "Gift Wrap from Back picks the easiest arm and takes its wrist. Open your seat belt on one side, thread that arm under their armpit and pull theirs across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

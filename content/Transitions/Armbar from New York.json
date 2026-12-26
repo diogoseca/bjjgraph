@@ -1,6 +1,6 @@
 {
   "name": "Armbar from New York",
-  "description": "Master the armbar setup from New York rubber guard. Complete guide to hip pivoting, arm isolation, and transitioning to armbar control from bottom position.",
+  "description": "The Armbar from New York builds on the overhook in Rubber Guard. You take the wrist, pivot your hips and swing the leg off their back and over the head.",
   "tags": [
     "bjj",
     "transition",
@@ -18,7 +18,7 @@
     "nogi": 45
   },
   "summary": "The armbar from New York is a bottom-player submission entry in the 10th Planet Rubber Guard where you pivot your hips and swing the shin-control leg over the opponent's head, converting an established overhook into armbar control on the isolated arm.",
-  "overview": "The armbar from New York represents one of the highest-percentage submission setups available within the 10th Planet Rubber Guard system. Unlike traditional armbar entries from closed guard that require the bottom player to create arm isolation from scratch, the New York position provides a pre-built control architecture where the deep overhook already isolates one of the opponent's arms while the shin across the back maintains broken posture. These pre-existing control elements mean the bottom player needs only to pivot their hips and transition the control leg over the opponent's head to establish armbar control, significantly reducing the number of steps required compared to standard armbar entries.\n\nThe strategic power of this technique lies in its integration with the broader New York attacking ecosystem. When the bottom player threatens the armbar, the opponent must address the arm isolation while simultaneously managing the broken posture and overhook control. Defending the armbar often requires the top player to retract their arm forcefully, which can expose them to triangle entries or deeper rubber guard progressions like Invisible Collar or Zombie. This creates a scenario where the defensive reaction to one threat opens pathways to others, making the armbar from New York particularly effective as both a primary attack and as a setup for chain submissions.\n\nCompetition data and training observations suggest this technique is most effective when the opponent partially recovers posture while leaving their arm trapped in the overhook. This momentary structural compromise — where the top player has enough space to feel safe but not enough to actually extract their arm — creates the ideal window for the hip pivot and leg swing that initiates the armbar sequence. Practitioners with strong hip flexibility and overhook control report success rates significantly above the baseline when they learn to recognize and exploit this specific timing window.",
+  "overview": "The armbar from New York represents one of the highest-percentage submission setups available within the 10th Planet Rubber Guard system. Unlike traditional armbar entries from closed guard that require the bottom player to create arm isolation from scratch, the New York position provides a pre-built control architecture where the deep overhook already isolates one of the opponent's arms while the shin across the back maintains broken posture. These pre-existing control elements mean the bottom player needs only to pivot their hips and transition the control leg over the opponent's head to establish armbar control, significantly reducing the number of steps required compared to standard armbar entries.\n\nThe strategic power of this technique lies in its integration with the broader New York attacking ecosystem. When the bottom player threatens the armbar, the opponent must address the arm isolation while simultaneously managing the broken posture and overhook control. Defending the armbar often requires the top player to retract their arm forcefully, which can expose them to triangle entries or deeper rubber guard progressions like Invisible Collar or Zombie. This creates a scenario where the defensive reaction to one threat opens pathways to others, making the armbar from New York particularly effective as both a primary attack and as a setup for chain submissions.\n\nThis technique is most effective when the opponent partially recovers posture while leaving their arm trapped in the overhook. This momentary structural compromise — where the top player has enough space to feel safe but not enough to actually extract their arm — creates the ideal window for the hip pivot and leg swing that initiates the armbar sequence. Practitioners with strong hip flexibility and overhook control report success rates significantly above the baseline when they learn to recognize and exploit this specific timing window.",
   "outcomes": [
     {
       "to": "Armbar Control/Top",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Armbar from New York Attacker",
-    "description": "Learn to execute the armbar from New York rubber guard position. Master hip pivot mechanics, arm isolation, and leg positioning for high-percentage armbar entries from bottom.",
+    "description": "The Armbar from New York is an attack from Rubber Guard. Break their posture with your shin, release the shin grip, keep the overhook deep and turn your hips.",
     "overview": "Attacking with the armbar from New York requires precise timing and hip mechanics to convert existing rubber guard control into a dominant submission position. The overhook provides the arm isolation foundation, but the critical transition involves pivoting your hips perpendicular to the opponent's body while swinging your shin-control leg over their head. The key challenge is maintaining arm control throughout this pivot — if the overhook loosens during the hip transition, the opponent can retract their arm and potentially escape both the armbar and the rubber guard entirely. Successful attackers develop a feel for the exact moment when the opponent's posture is compromised enough to allow the pivot but their arm remains accessible for isolation. This timing sensitivity makes the technique more reliable for experienced rubber guard practitioners who can read their opponent's weight distribution and postural adjustments.",
     "key_principles": [
       "Maintain overhook depth throughout the entire hip pivot — loosening the overhook during transition is the primary failure point that allows arm extraction",
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Armbar from New York Defender",
-    "description": "Learn to defend and escape the armbar from New York rubber guard. Recognize setup cues, apply stacking defense, and recover to safer positions against rubber guard attacks.",
+    "description": "Defending the Armbar from New York, watch for them letting go of the shin. Stack forward, pull your bent arm out, or block the leg from crossing your face.",
     "overview": "Defending the armbar from New York requires early recognition and immediate response to prevent the bottom player from establishing the perpendicular hip angle needed for the submission. As the top player trapped in New York, you must monitor for the telltale signs of the armbar setup — particularly the release of the shin grip and the beginning of the hip pivot. The optimal defensive window is narrow: once the leg swings over your head and the bottom player's knees pinch together, escape becomes significantly more difficult and the position approaches the point where only armbar-specific defenses (hitchhiker, stacking) remain viable. Your primary defensive strategy should focus on preventing the hip pivot from completing, maintaining your arm in a bent position close to your body, and working to extract yourself back to closed guard or a neutral position where the rubber guard threat is eliminated.",
     "key_principles": [
       "Recognize the armbar threat early by monitoring the opponent's shin grip hand — when it releases the shin, the armbar transition is imminent",
@@ -462,7 +462,7 @@
       {
         "error": "Pulling the trapped arm straight backward to extract from the overhook during the armbar transition",
         "consequence": "Creates the exact arm extension the opponent needs for the armbar finish, accelerating the submission rather than defending it. The straight-arm pull plays directly into the attacker's mechanics.",
-        "correction": "Keep your elbow bent and turn your arm inward (thumb toward your body) while stacking forward. The combination of a bent arm and forward pressure makes it biomechanically difficult for the opponent to achieve extension."
+        "correction": "Keep your elbow bent and tight to your body while stacking forward. The combination of a bent arm and forward pressure makes it biomechanically difficult for the opponent to achieve extension."
       },
       {
         "error": "Ignoring the leg swinging over your head and focusing only on arm defense",
@@ -516,7 +516,7 @@
       },
       {
         "question": "Defending New York armbar: they are pivoting but the leg has not crossed — what sequence do you run?",
-        "answer": "This is the critical defensive window. Execute three actions in rapid sequence: first, bend your trapped arm aggressively and turn your thumb toward your body to strengthen the elbow structure. Second, use your free hand to push against the leg that is beginning to swing over, blocking or redirecting it downward. Third, simultaneously drive your weight forward into a stacking position to flatten the opponent's hips and halt the pivot. If you can prevent the leg from crossing while stacking, the armbar attempt fails and you return to New York top position.",
+        "answer": "This is the critical defensive window. Execute three actions in rapid sequence: first, bend your trapped arm aggressively and keep the elbow tight to your body. Second, use your free hand to push against the leg that is beginning to swing over, blocking or redirecting it downward. Third, simultaneously drive your weight forward into a stacking position to flatten the opponent's hips and halt the pivot. If you can prevent the leg from crossing while stacking, the armbar attempt fails and you return to New York top position.",
         "answer_line": "Bend arm, block leg, stack forward",
         "distractors": {
           "plausible": [
@@ -544,7 +544,7 @@
       },
       {
         "question": "New York armbar already locked with knees pinched — what are your defensive priorities?",
-        "answer": "Once the armbar is fully established, switch to standard armbar defense principles: keep your arm bent at all costs with thumb pointing toward the ceiling, grip your own wrist with your free hand to reinforce the bend, and begin stacking by driving your hips forward and walking your feet toward the opponent's head. Control the leg across your face by pushing it toward the opponent with your free hand when available. The goal shifts from preventing the armbar to surviving it long enough to execute a hitchhiker escape or stack pass. Accept that escape from this stage is significantly harder and requires patience and technical precision.",
+        "answer": "Once the armbar is fully established, switch to standard armbar defense principles: keep your arm bent at all costs, grip your own wrist with your free hand to reinforce the bend, and begin stacking by driving your hips forward and walking your feet toward the opponent's head. Control the leg across your face by pushing it toward the opponent with your free hand when available. The goal shifts from preventing the armbar to surviving it long enough to execute a hitchhiker escape or stack pass. Accept that escape from this stage is significantly harder and requires patience and technical precision.",
         "answer_line": "Bend arm, grip wrist, stack up",
         "distractors": {
           "plausible": [

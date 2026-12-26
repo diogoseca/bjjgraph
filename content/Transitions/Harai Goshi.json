@@ -1,6 +1,6 @@
 {
   "name": "Harai Goshi",
-  "description": "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from standing position to dominant ground control. Success rates and defensive strategies.",
+  "description": "Harai Goshi loads your partner onto your hip and sweeps away their weight bearing leg. Break their balance first, then follow them down to Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Harai Goshi Attacker",
-    "description": "How to execute Harai Goshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Harai Goshi is your hip throw from standing. Take the grips, step across them, turn your hips in low and sweep your leg back into the leg that holds them up.",
     "overview": "Harai Goshi, the sweeping hip throw, is one of judo's most elegant and effective techniques that has found significant application in Brazilian Jiu-Jitsu's standing game. This throw combines precise footwork, hip placement, and leg sweeping action to generate tremendous off-balancing force while maintaining control throughout the opponent's descent. Unlike pure forward throws, Harai Goshi creates a unique rotational motion that allows the thrower to follow smoothly into dominant ground positions. The technique's effectiveness in BJJ competition stems from its versatility in both gi and no-gi contexts, its ability to score significant points, and its natural transition into side control or mount. When executed properly, Harai Goshi demonstrates the fundamental principle that technical precision and timing can overcome significant strength advantages, making it particularly valuable for smaller practitioners against larger opponents.",
     "key_principles": [
       "Break opponent's balance forward and to the side before initiating the sweep",
@@ -433,7 +433,7 @@
   },
   "defender": {
     "name": "Harai Goshi Defender",
-    "description": "How to defend against Harai Goshi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping Harai Goshi starts before the hips come in. Strip the collar grip, keep your hips low and step the threatened leg back as you circle away.",
     "overview": "Defending Harai Goshi requires understanding the throw's sequential mechanics so you can disrupt the technique at its most vulnerable phases. The throw depends on three elements occurring in rapid succession: kuzushi (balance breaking), hip entry with rotation, and the sweeping leg action. Disrupting any single element significantly reduces or eliminates the throw's effectiveness. The most important defensive principle is early recognition - once your opponent has achieved full hip rotation with their hips below yours and their sweeping leg is in motion, defensive options become extremely limited. Therefore, the emphasis must be on preventing the throw's setup conditions rather than trying to survive the throw once it is launched. This requires active grip fighting to deny the dominant collar and sleeve configuration, maintaining a low athletic stance that keeps your center of gravity below the attacker's entry line, and recognizing the off-balancing patterns that precede the hip entry. When prevention fails and the throw is initiated, your defensive options shift to disrupting the rotation through hip blocking, removing your swept leg from the reaping path, or countering with your own throw that exploits the attacker's committed forward rotation.",
     "key_principles": [
       "Deny the dominant collar grip - without deep collar control, the attacker cannot generate sufficient kuzushi for a clean entry",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Maintenance | BJJ Technique | BJJ Graph"
-description: "Master kneebar control maintenance in BJJ. Learn grip adjustments, hip positioning, and pressure mechanics to retain top kneebar control against escape attempts."
+description: "Kneebar Control Maintenance keeps their leg yours while they fight. Check your grips, close the gap from your hips to their knee and break down their frames."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master kneebar control maintenance in BJJ. Learn grip adjustments,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Maintenance",
-  "description": "Master kneebar control maintenance in BJJ. Learn grip adjustments, hip positioning, and pressure mechanics to retain top kneebar control against escape attempts.",
+  "description": "Kneebar Control Maintenance keeps their leg yours while they fight. Check your grips, close the gap from your hips to their knee and break down their frames.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master kneebar control maintenance in BJJ. Learn grip adjustments,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Control Maintenance", "item": "https://bjjgraph.org/Transitions/Kneebar-Control-Maintenance" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master kneebar control maintenance in BJJ. Learn grip adjustments,
   "@type": "DefinedTerm",
   "name": "Kneebar Control Maintenance",
   "description": "Kneebar Control Maintenance is the top-position skill of retaining an isolated-leg kneebar against active escapes by constantly re-closing the hip-to-knee gap, re-tightening grips, and cycling between extension pressure and consolidation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

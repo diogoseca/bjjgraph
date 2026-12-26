@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Shoulder of Justice Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Escape from Shoulder of Justice as the bottom player. Step-by-step guide covering breathing control, micro-framing, hip escape timing, and half guard recovery."
+description: "Under the Shoulder of Justice, breathe through your nose and tuck your near elbow first. The escape ends with a knee shield and your far leg locking Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Escape from Shoulder of Justice as the bottom player. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Shoulder of Justice Attacker",
-  "description": "Execute the Escape from Shoulder of Justice as the bottom player. Step-by-step guide covering breathing control, micro-framing, hip escape timing, and half guard recovery.",
+  "description": "Under the Shoulder of Justice, breathe through your nose and tuck your near elbow first. The escape ends with a knee shield and your far leg locking Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Escape from Shoulder of Justice as the bottom player. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

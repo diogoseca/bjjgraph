@@ -79,7 +79,7 @@ description: "Reduce wasted effort by improving alignment, leverage, and timing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Maximum Efficiency Principle", "item": "https://bjjgraph.org/Principles/Maximum-Efficiency-Principle"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Reduce wasted effort by improving alignment, leverage, and timing 
   "@type": "DefinedTerm",
   "name": "Maximum Efficiency Principle",
   "description": "The maximum efficiency principle means using positioning, leverage, timing, and appropriate effort to achieve a grappling objective without unnecessary movement or tension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

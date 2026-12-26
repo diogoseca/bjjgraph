@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Inverted Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to inverted lasso guard in BJJ. Learn inversion mechanics, grip retention, timing cues, and how to chain berimbolo entries from lasso."
+description: "Lasso Guard to Inverted Lasso Guard rolls you back onto your shoulders. You keep the lasso hook and sleeve grip tight and lift your hips once inverted."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to inverted lasso guard in BJJ. Learn invers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Inverted Lasso Guard",
-  "description": "Master the transition to inverted lasso guard in BJJ. Learn inversion mechanics, grip retention, timing cues, and how to chain berimbolo entries from lasso.",
+  "description": "Lasso Guard to Inverted Lasso Guard rolls you back onto your shoulders. You keep the lasso hook and sleeve grip tight and lift your hips once inverted.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to inverted lasso guard in BJJ. Learn invers
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard to Inverted Lasso Guard", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-to-Inverted-Lasso-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to inverted lasso guard in BJJ. Learn invers
   "@type": "DefinedTerm",
   "name": "Lasso Guard to Inverted Lasso Guard",
   "description": "Lasso Guard to Inverted Lasso Guard is a transition where the bottom player rolls backward onto their shoulders while retaining the lasso hook and sleeve grip, converting horizontal control into rotational angles for berimbolos and overhead sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

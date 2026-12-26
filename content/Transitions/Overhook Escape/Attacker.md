@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Overhook Escape in BJJ. Attacking perspective with setup, execution steps, and counters for extracting your arm from New York Control."
+description: "The Overhook Escape spirals your trapped arm out of New York Control. Stay low, time it to a change in their grip and tuck your chin against the triangle."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Overhook Escape in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Escape Attacker",
-  "description": "How to execute Overhook Escape in BJJ. Attacking perspective with setup, execution steps, and counters for extracting your arm from New York Control.",
+  "description": "The Overhook Escape spirals your trapped arm out of New York Control. Stay low, time it to a change in their grip and tuck your chin against the triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Overhook Escape in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

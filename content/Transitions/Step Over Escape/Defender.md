@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Step Over Escape from Darce Control in BJJ. Maintain choke position, shut down leg clearance, and finish the submission."
+description: "Facing the Step Over Escape, you hold the Darce from the top. Sprawl as they bridge, follow their rotation or let go and move to Side Control or Mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Step Over Escape from Darce Control in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over Escape Defender",
-  "description": "How to defend against the Step Over Escape from Darce Control in BJJ. Maintain choke position, shut down leg clearance, and finish the submission.",
+  "description": "Facing the Step Over Escape, you hold the Darce from the top. Sprawl as they bridge, follow their rotation or let go and move to Side Control or Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Step Over Escape from Darce Control in B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

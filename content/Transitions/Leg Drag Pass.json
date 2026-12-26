@@ -1,7 +1,7 @@
 {
   "name": "Leg Drag Pass",
   "summary": "The Leg Drag Pass is an open-guard pass where the top player drags an opponent's leg across their centerline and pins it with chest pressure, collapsing guard retention and opening a direct path to side control or the back.",
-  "description": "Master the Leg Drag Pass in BJJ. Dominant guard passing technique from open guard to side control. Success: 45% beginner, 60% intermediate, 75% advanced.",
+  "description": "The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, drag it across the body and circle around to Side Control or the back.",
   "tags": [
     "bjj",
     "technique",
@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Leg Drag Pass Attacker",
-    "description": "How to execute Leg Drag Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Leg Drag Pass takes one leg over their centerline and pins it with your chest. Step in with your knee, then circle toward their back and add a crossface.",
     "overview": "The Leg Drag Pass is one of the most fundamental and high-percentage guard passing techniques in modern Brazilian Jiu-Jitsu. This pass works by controlling the opponent's legs and dragging them across their body, creating an angle that eliminates their guard retention capabilities while establishing dominant control. The technique is particularly effective against seated guards, butterfly guard, and various open guard positions where the opponent's legs are extended or not locked together. What makes the leg drag so powerful is its ability to simultaneously shut down the opponent's offensive options while creating a clear path to side control or back control. The pass requires precise timing, proper weight distribution, and the ability to anticipate and counter common guard retention tactics. When executed correctly, the leg drag creates a positional hierarchy shift where the passer moves from a neutral or slightly disadvantaged position directly into a dominant control position. This makes it a cornerstone technique for competitive grapplers at all levels.",
     "key_principles": [
       "Control the opponent's near leg with both hands to prevent recovery",
@@ -446,7 +446,7 @@
   },
   "defender": {
     "name": "Leg Drag Pass Defender",
-    "description": "How to defend against Leg Drag Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "When a Leg Drag Pass starts on you, break the grip on your pants at once. Keep your legs between you and the passer and frame on their shoulder and hip.",
     "overview": "Defending the leg drag pass requires early recognition and immediate action because this pass accelerates rapidly once the drag position is secured. The defender's primary challenge is that the leg drag removes one leg from the defensive equation by pinning it across the body, eliminating the guard retention structures that rely on bilateral leg coordination. Once the passer establishes chest pressure on the trapped leg and begins circling, escape becomes exponentially more difficult with each passing second. Effective defense therefore operates on a timeline: prevention before the drag is established, disruption during the drag motion, and recovery after the drag is partially or fully completed. The guard player must develop sensitivity to the early grip fighting sequences that precede a leg drag attempt and learn to address them before the passer commits to the drag. If prevention fails, the defender must immediately prioritize reconnecting their dragged leg to their centerline through hip movement, framing, and active foot positioning. The worst outcome is passively accepting the drag and allowing the passer to settle chest pressure without resistance. Even partial defensive success, such as inserting a knee shield to recover half guard, represents a significant positional improvement compared to conceding full side control or back exposure.",
     "key_principles": [
       "Address the grip on your leg immediately - every second of uncontested pant grip brings you closer to a completed pass",

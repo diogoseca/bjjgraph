@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Crush | BJJ Submission Family | BJJ Graph"
-description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition."
+description: "The Arm Crush is a family of shoulder locks from pins like Side Control. Body weight compresses the trapped shoulder while a figure four twists the joint."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Arm Crush",
-  "description": "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition.",
+  "description": "The Arm Crush is a family of shoulder locks from pins like Side Control. Body weight compresses the trapped shoulder while a figure four twists the joint.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Crush", "item": "https://bjjgraph.org/Submissions/Arm-Crush" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@type": "DefinedTerm",
   "name": "Arm Crush",
   "description": "The Arm Crush is a shoulder-lock submission family applied from side-control-based pins, using bodyweight compression and rotational torque through a figure-four grip to crush the trapped shoulder joint and force a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Face Pass from Flattened Half | BJJ Technique | BJJ Graph"
-description: "Master the cross face pass from flattened half guard. Complete guide covering crossface pressure mechanics, leg extraction timing, and side control finish."
+description: "Cross Face Pass from Flattened Half turns their head with your shoulder, walks toward the trapped leg and wipes that leg free to reach Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the cross face pass from flattened half guard. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Face Pass from Flattened Half",
-  "description": "Master the cross face pass from flattened half guard. Complete guide covering crossface pressure mechanics, leg extraction timing, and side control finish.",
+  "description": "Cross Face Pass from Flattened Half turns their head with your shoulder, walks toward the trapped leg and wipes that leg free to reach Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the cross face pass from flattened half guard. Complete gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Face Pass from Flattened Half", "item": "https://bjjgraph.org/Transitions/Cross-Face-Pass-from-Flattened-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the cross face pass from flattened half guard. Complete gui
   "@type": "DefinedTerm",
   "name": "Cross Face Pass from Flattened Half",
   "description": "The Cross Face Pass from Flattened Half is a pressure guard pass where the top player drives a crossface across the opponent's jaw to turn their head, create an extraction angle, and free the trapped leg into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

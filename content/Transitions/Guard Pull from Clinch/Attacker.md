@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pull from Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the guard pull from clinch as the attacker. Step-by-step grip setup, controlled sit mechanics, and immediate guard closure techniques for sport BJJ."
+description: "Guard Pull from Clinch takes a cross collar grip, steps outside their lead foot and drops your outside hip to the mat. Both legs close behind their back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the guard pull from clinch as the attacker. Step-by-step gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pull from Clinch Attacker",
-  "description": "Master the guard pull from clinch as the attacker. Step-by-step grip setup, controlled sit mechanics, and immediate guard closure techniques for sport BJJ.",
+  "description": "Guard Pull from Clinch takes a cross collar grip, steps outside their lead foot and drops your outside hip to the mat. Both legs close behind their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the guard pull from clinch as the attacker. Step-by-step gr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

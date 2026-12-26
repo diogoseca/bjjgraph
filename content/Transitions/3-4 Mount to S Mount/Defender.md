@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Essential defensive guide for preventing the 3-4 Mount to S Mount transition. Recognition cues, early intervention strategies, and escape techniques when trapped under mount advancement attempts."
+description: "Stopping the 3-4 Mount to S Mount means keeping your near arm bent and tight. Frame the far arm on their hip to block the turn and bridge on the leg swing."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Essential defensive guide for preventing the 3-4 Mount to S Mount 
       "name": "Why is extending the near-side arm the worst possible defensive response during this transition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Extending the arm straightens the elbow joint, which is exactly the position required for an armbar finish. A bent arm at 90 degrees or greater is exponentially harder to attack because the attacker must first break your grip and straighten the arm before applying the submission. By extending voluntarily—even to push the attacker's leg away—you bypass the entire grip-breaking phase and deliver your arm into the submission position. This is the single most common error that converts a survivable position into an immediate tap."
+        "text": "Extending the arm straightens the elbow joint, which is exactly the position required for an armbar finish. An arm bent at a right angle or tighter is exponentially harder to attack because the attacker must first break your grip and straighten the arm before applying the submission. By extending voluntarily—even to push the attacker's leg away—you bypass the entire grip-breaking phase and deliver your arm into the submission position. This is the single most common error that converts a survivable position into an immediate tap."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Essential defensive guide for preventing the 3-4 Mount to S Mount 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to S Mount Defender",
-  "description": "Essential defensive guide for preventing the 3-4 Mount to S Mount transition. Recognition cues, early intervention strategies, and escape techniques when trapped under mount advancement attempts.",
+  "description": "Stopping the 3-4 Mount to S Mount means keeping your near arm bent and tight. Frame the far arm on their hip to block the turn and bridge on the leg swing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Essential defensive guide for preventing the 3-4 Mount to S Mount 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

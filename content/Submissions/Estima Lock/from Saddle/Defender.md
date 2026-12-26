@@ -67,7 +67,7 @@ description: "Defend against the Estima Lock from Saddle with early recognition 
       "name": "When should you tap to the Estima Lock from Saddle to prevent serious injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping, sharp pain in the midfoot or ankle, or your foot being bent beyond its normal range, tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation."
+        "text": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping or sharp pain in the midfoot or ankle, or your foot is bent beyond its normal range, you are late: tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the Estima Lock from Saddle with early recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle/Defender"
     }
   ]
 }

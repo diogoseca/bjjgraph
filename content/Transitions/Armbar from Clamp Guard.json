@@ -1,6 +1,6 @@
 {
   "name": "Armbar from Clamp Guard",
-  "description": "Master the armbar from clamp guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into high-percentage armbar control position.",
+  "description": "The Armbar from Clamp Guard keeps the wrist while you break posture and angle your hips. The free leg swings over the head and both knees pinch together.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Armbar from Clamp Guard Attacker",
-    "description": "Learn to execute the armbar from clamp guard with precision. Step-by-step breakdown of setup, execution, timing, and attack chains from shin-on-bicep control.",
+    "description": "The Armbar from Clamp Guard starts with your shin already on their bicep. Hold the trapped wrist, swing the outside leg over and turn their thumb up.",
     "overview": "The armbar from clamp guard is a high-percentage submission setup that capitalizes on the arm isolation already established by the clamp position. As the attacker, your shin-on-bicep control has accomplished the most difficult part of any armbar — separating the target arm from the opponent's body. The transition requires converting this bilateral leg clamp into the classic armbar configuration by swinging your outside leg over the opponent's head while maintaining wrist control throughout. The critical window of vulnerability occurs during the leg swing, when the clamp momentarily opens and the opponent has their best chance to extract. Mastering the timing and speed of this transition, combined with grip management and hip positioning, determines whether the clamp guard armbar becomes a reliable weapon or an inconsistent attempt that leaks position.",
     "key_principles": [
       "Wrist control is the bridge between clamp and armbar — never release the trapped wrist during the transition or the opponent will retract instantly",
@@ -176,7 +176,7 @@
       {
         "counter": "Opponent clasps hands together to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Attack the grip by wedging your forearm between their clasped hands and prying apart. Alternatively, transition to a triangle by shooting your outside leg under their chin, as their clasped hands remove one arm from defending the choke. You can also attack the kimura by controlling their wrist and rotating the trapped arm behind their back.",
+        "your_response": "Attack the grip by wedging your forearm between their clasped hands and prying apart. Alternatively, transition to a triangle by shooting your outside leg across the back of their neck, as their clasped hands remove one arm from defending the choke. You can also attack the kimura by controlling their wrist and rotating the trapped arm behind their back.",
         "targets_outcome": "Clamp Guard/Bottom"
       },
       {
@@ -358,7 +358,7 @@
       },
       {
         "question": "Armbar from clamp guard: they clasp their hands to defend — which chain attack do you take?",
-        "answer": "You have three primary options depending on their body position. First, attack the grip directly by inserting your wrist between their clasped hands and prying them apart using a figure-four grip break. Second, transition to a triangle by releasing one leg from armbar position and threading it under their chin while their clasped hands remove one arm from choke defense. Third, attack the kimura on the trapped arm by controlling their wrist and rotating their arm behind their back while maintaining leg control over their head. The triangle is generally highest percentage because the opponent has voluntarily removed one hand from neck defense to clasp the other.",
+        "answer": "You have three primary options depending on their body position. First, attack the grip directly by inserting your wrist between their clasped hands and prying them apart using a figure-four grip break. Second, transition to a triangle by releasing one leg from armbar position and throwing it across the back of their neck while their clasped hands remove one arm from choke defense. Third, attack the kimura on the trapped arm by controlling their wrist and rotating their arm behind their back while maintaining leg control over their head. The triangle is generally highest percentage because the opponent has voluntarily removed one hand from neck defense to clasp the other.",
         "answer_line": "Go to triangle, highest percentage",
         "distractors": {
           "plausible": [

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch | BJJ Technique | BJJ Graph"
-description: "Master the arm drag from clinch in BJJ. Complete guide to grip mechanics, timing, and standing back take entries with systematic execution breakdowns."
+description: "The Arm Drag from Clinch takes the wrist and then the upper arm. Your hips power the pull, your foot steps past their shoulder and you reach for the far hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm drag from clinch in BJJ. Complete guide to grip mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch",
-  "description": "Master the arm drag from clinch in BJJ. Complete guide to grip mechanics, timing, and standing back take entries with systematic execution breakdowns.",
+  "description": "The Arm Drag from Clinch takes the wrist and then the upper arm. Your hips power the pull, your foot steps past their shoulder and you reach for the far hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the arm drag from clinch in BJJ. Complete guide to grip mec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag from Clinch", "item": "https://bjjgraph.org/Transitions/Arm-Drag-from-Clinch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the arm drag from clinch in BJJ. Complete guide to grip mec
   "@type": "DefinedTerm",
   "name": "Arm Drag from Clinch",
   "description": "The arm drag from clinch is a standing back-take entry where you secure two-on-one control of an opponent's arm, pull it across your centerline with hip rotation, and step past their shoulder line to establish dominant rear control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

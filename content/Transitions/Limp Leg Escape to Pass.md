@@ -4,7 +4,7 @@
 
 ---
 title: "Limp Leg Escape to Pass | BJJ Technique | BJJ Graph"
-description: "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify lockdown pressure through deliberate leg relaxation and systematic extraction to pass."
+description: "The Limp Leg Escape to Pass counters the Electric Chair. Get a crossface, relax your trapped leg fully, part their feet and pull your knee through to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp Leg Escape to Pass",
-  "description": "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify lockdown pressure through deliberate leg relaxation and systematic extraction to pass.",
+  "description": "The Limp Leg Escape to Pass counters the Electric Chair. Get a crossface, relax your trapped leg fully, part their feet and pull your knee through to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify loc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Limp Leg Escape to Pass", "item": "https://bjjgraph.org/Transitions/Limp-Leg-Escape-to-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify loc
   "@type": "DefinedTerm",
   "name": "Limp Leg Escape to Pass",
   "description": "The Limp Leg Escape to Pass is the top player's primary counter to the Electric Chair, deliberately relaxing the trapped leg to erase the lockdown's leverage point, then extracting and chaining directly into a half-guard pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

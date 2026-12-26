@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Guard to X-Guard transition in BJJ. Learn setup, execution, and control with success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "From Butterfly Guard to X-Guard: lift with the hooks until the opponent posts a leg forward, then slide your hips under it and hook behind the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Guard to X-Guard transition in BJJ. Learn set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to X-Guard",
-  "description": "Master the Butterfly Guard to X-Guard transition in BJJ. Learn setup, execution, and control with success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "From Butterfly Guard to X-Guard: lift with the hooks until the opponent posts a leg forward, then slide your hips under it and hook behind the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Butterfly Guard to X-Guard transition in BJJ. Learn set
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to X-Guard", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Butterfly Guard to X-Guard transition in BJJ. Learn set
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to X-Guard",
   "description": "Butterfly Guard to X-Guard is a bottom-player transition that uses butterfly-hook elevation to force the opponent to post a leg forward, then slides the hips underneath to capture that posted leg in an X-Guard leg entanglement for high-percentage sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

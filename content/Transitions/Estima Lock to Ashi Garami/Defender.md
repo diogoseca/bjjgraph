@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Estima Lock to Ashi Garami in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Estima Lock to Ashi Garami, move as their hips shift. Pull your knee to your chest and sit up, or shove their far hip with your free leg."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Estima Lock to Ashi Garami in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Ashi Garami Defender",
-  "description": "How to defend against Estima Lock to Ashi Garami in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Estima Lock to Ashi Garami, move as their hips shift. Pull your knee to your chest and sit up, or shove their far hip with your free leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Estima Lock to Ashi Garami in BJJ. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

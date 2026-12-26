@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Kneebar from Standing Position | BJJ Submission | BJJ Graph"
-description: "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Kneebar from Standing Position",
-  "description": "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Flying Kneebar from Standing Position", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar-from-Standing-Position" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Flying Kneebar from Standing Position", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar/from-Standing-Position" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Flying Kneebar from Standing Position",
-  "description": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip into the front of the leg just above the kneecap to hyperextend the joint and threaten the PCL, MCL, and LCL.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.**
+**The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip into the front of the leg just above the kneecap to hyperextend the joint and threaten the PCL, MCL, and LCL.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>
@@ -160,11 +160,11 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - Maintain tight connection throughout rotation - gap between your hip and opponent's knee destroys finishing leverage
 
-- Hip positioning determines effectiveness - your hip must be directly behind opponent's knee at the moment of extension
+- Hip positioning determines effectiveness - your hip must be just above opponent's kneecap at the moment of extension
 
 - Rotation must be complete before finishing - attempting to finish mid-rotation causes injury and escape opportunities
 
-- Progressive pressure application - even in competition, ramp pressure over 2-3 seconds to allow tap response time
+- Progressive pressure application - slowly, in competition too, and hold when the leg is straight or gives no more, so that there is time to tap
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -176,7 +176,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - **Jump and Leg Grip Establishment**: Explosively jump off your back leg while simultaneously securing the opponent's ankle with both hand...
 
-- **Hip Entry and Rotational Mechanics**: As you descend, drive your inside hip directly into the back of the opponent's knee while simultaneo...
+- **Hip Entry and Rotational Mechanics**: As you descend, drive your inside hip into the front of the opponent's leg, just above the kneecap, ...
 
 - **Landing and Position Consolidation**: Complete your rotation and land on your back/shoulders with proper breakfall mechanics - chin tucked...
 
@@ -184,7 +184,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - **Ankle Control and Alignment**: Establish proper ankle control to isolate the knee joint. Pull the ankle to your chest/armpit area u...
 
-- **Finishing Extension (Training Speed)**: Apply progressive extension by arching your back and driving your hip upward into the back of the op...
+- **Finishing Extension (Training Speed)**: Apply progressive extension by arching your back and driving your hip upward into the front of the o...
 
 
 ### Common Mistakes
@@ -222,7 +222,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - Establish defensive grips immediately - clasp hands around your own knee or grab behind your trapped leg's hamstring to create a structural barrier against extension
 
-- Prioritize tapping early over heroic escape attempts - the flying entry's momentum can produce sudden pressure spikes that damage ligaments before you feel significant pain
+- Prioritize tapping early over heroic escape attempts - the flying entry's momentum can produce sudden pressure spikes that damage ligaments before you feel any pain
 
 - Control the attacker's outside leg (the one over your torso) by pushing it toward your feet, which disrupts their finishing angle and creates space to extract your trapped leg
 
@@ -265,7 +265,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 **Rolling Kneebar (Ground-Based Entry)**: From opponent's standing position while you're on ground (turtle, seated guard, etc.), grab their ankle with both hands and perform forward roll over your shoulder while maintaining ankle grip. As you roll, your legs configure around their leg identically to flying kneebar. This variation sacrifices surprise but increases control and reduces fall risk. (When to use: When you're already in bottom position and opponent stands to pass, or when opponent is too defensive for aerial entry but creates opening with standing posture.)
 
 
-**Flying Kneebar to Heel Hook Transition**: Execute standard flying kneebar entry, but if opponent immediately turns knee inward (common defense), allow their rotation and smoothly transition to inside heel hook position. Your leg configuration remains identical, but you shift grip from ankle to heel and adjust your angle to attack the exposed heel. (When to use: When opponent's defensive pattern involves turning into the kneebar, or in rulesets where heel hooks are allowed (this creates submission dilemma).)
+**Flying Kneebar to Heel Hook Transition**: Execute standard flying kneebar entry, but if opponent immediately turns knee inward (common defense), allow their rotation and smoothly transition to inside heel hook position. Your leg configuration remains identical, but you shift grip from ankle to heel and adjust your angle to attack the exposed heel. Turn it slowly, over at least 5-7 seconds, and stop at the first resistance. (When to use: When opponent's defensive pattern involves turning into the kneebar, or in rulesets where heel hooks are allowed (this creates submission dilemma).)
 
 
 **Gi Variation with Pant Grips**: In gi competition, establish cross-sleeve and same-side pant grip before jumping. The pant grip at ankle provides more secure control during flight, while sleeve grip helps control opponent's upper body to prevent counter-grabs. Jump and rotate as in no-gi version, but rely on pant grip security rather than skin contact. (When to use: Gi competitions where grips provide more security than no-gi ankle grabs, especially effective when opponent is moving forward aggressively.)

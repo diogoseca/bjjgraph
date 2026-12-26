@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch Defense | BJJ Technique | BJJ Graph"
-description: "Learn the Standing Switch Defense for BJJ rear clinch control. Counter switch escapes with hip pressure, base widening, and grip retention techniques."
+description: "Standing Switch Defense stops them turning out of your rear clinch. You widen your stance, drive your hips into them and trap the reaching hand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Standing Switch Defense for BJJ rear clinch control. Cou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch Defense",
-  "description": "Learn the Standing Switch Defense for BJJ rear clinch control. Counter switch escapes with hip pressure, base widening, and grip retention techniques.",
+  "description": "Standing Switch Defense stops them turning out of your rear clinch. You widen your stance, drive your hips into them and trap the reaching hand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Standing Switch Defense for BJJ rear clinch control. Cou
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Switch Defense", "item": "https://bjjgraph.org/Transitions/Standing-Switch-Defense" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Standing Switch Defense for BJJ rear clinch control. Cou
   "@type": "DefinedTerm",
   "name": "Standing Switch Defense",
   "description": "Standing Switch Defense is the controlling player's counter to a switch escape from standing rear clinch, using forward hip pressure, a widened base, and grip retention to stop the opponent's 180-degree pivot and preserve back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Double Jump | BJJ Technique | BJJ Graph"
-description: "Master Escape Double Jump in BJJ. Safely retreat from a failed double jump entry to half guard with systematic leg extraction and frame recovery techniques."
+description: "Escape Double Jump backs out of a stalled entry. You frame first, pull your inside leg out, set a knee shield and settle back into a half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Escape Double Jump in BJJ. Safely retreat from a failed dou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Double Jump",
-  "description": "Master Escape Double Jump in BJJ. Safely retreat from a failed double jump entry to half guard with systematic leg extraction and frame recovery techniques.",
+  "description": "Escape Double Jump backs out of a stalled entry. You frame first, pull your inside leg out, set a knee shield and settle back into a half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Escape Double Jump in BJJ. Safely retreat from a failed dou
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Double Jump", "item": "https://bjjgraph.org/Transitions/Escape-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Escape Double Jump in BJJ. Safely retreat from a failed dou
   "@type": "DefinedTerm",
   "name": "Escape Double Jump",
   "description": "Escape Double Jump is a bottom-player bailout that retreats from a failed double jump entry back to half guard, using sequential leg extraction and defensive frames to avoid being flattened or passed to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

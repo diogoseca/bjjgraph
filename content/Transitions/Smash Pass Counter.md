@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass Counter | BJJ Technique | BJJ Graph"
-description: "Master Smash Pass Counter from Ringworm Guard Top. Extract leg from lapel wrap and drive to Side Control with pressure-based passing technique."
+description: "The Smash Pass Counter drops your weight into Ringworm Guard. You crossface, strip their grip on the lapel tail and pull your leg free to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Smash Pass Counter from Ringworm Guard Top. Extract leg fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass Counter",
-  "description": "Master Smash Pass Counter from Ringworm Guard Top. Extract leg from lapel wrap and drive to Side Control with pressure-based passing technique.",
+  "description": "The Smash Pass Counter drops your weight into Ringworm Guard. You crossface, strip their grip on the lapel tail and pull your leg free to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Smash Pass Counter from Ringworm Guard Top. Extract leg fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pass Counter", "item": "https://bjjgraph.org/Transitions/Smash-Pass-Counter" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Smash Pass Counter from Ringworm Guard Top. Extract leg fro
   "@type": "DefinedTerm",
   "name": "Smash Pass Counter",
   "description": "Smash Pass Counter is a pressure-based guard pass from the top of Ringworm Guard in which you collapse forward into the lapel wrap, strip the grip, and extract the trapped leg to advance into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

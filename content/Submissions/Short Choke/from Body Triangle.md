@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Body Triangle | BJJ Submission | BJJ Graph"
-description: "Master the short choke from body triangle in BJJ. Learn lapel feeding mechanics, grip positioning, and finishing details for this high-percentage gi choke."
+description: "With the Short Choke from Body Triangle, your legs hold their torso while you feed their lapel under the chin, catch it with the other hand and pull to you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the short choke from body triangle in BJJ. Learn lapel feed
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Body Triangle",
-  "description": "Master the short choke from body triangle in BJJ. Learn lapel feeding mechanics, grip positioning, and finishing details for this high-percentage gi choke.",
+  "description": "With the Short Choke from Body Triangle, your legs hold their torso while you feed their lapel under the chin, catch it with the other hand and pull to you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the short choke from body triangle in BJJ. Learn lapel feed
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the short choke from body triangle in BJJ. Learn lapel feed
   "@type": "DefinedTerm",
   "name": "Short Choke from Body Triangle",
   "description": "The short choke from body triangle is a high-percentage gi blood choke from back control in which the attacker feeds the opponent's own lapel diagonally across both carotid arteries while a figure-four leg lock restricts breathing and prevents escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -162,7 +162,7 @@ What distinguishes this variant from other short choke entries is the stability 
 
 - Maintain chest-to-back connection throughout the entire grip sequence to prevent the defender from creating rotation space
 
-- Use the body triangle squeeze as a finishing amplifier—pulse leg pressure during the final tightening phase to compound arterial compression with breathing restriction
+- Use the body triangle squeeze as a finishing amplifier—close the legs evenly during the final tightening phase, without pulsing, and squeeze no harder once the neck is closed
 
 - Keep elbows tight to your body during the choke finish to prevent grip stripping and maximize pulling leverage
 

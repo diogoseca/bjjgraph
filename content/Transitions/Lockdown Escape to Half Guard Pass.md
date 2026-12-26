@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Escape to Half Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg extraction and pass from Lockdown Top. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Lockdown Escape to Half Guard Pass: chest pressure forward, wide base, then limp the trapped leg out of the foot triangle and pass to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Escape to Half Guard Pass",
-  "description": "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg extraction and pass from Lockdown Top. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Lockdown Escape to Half Guard Pass: chest pressure forward, wide base, then limp the trapped leg out of the foot triangle and pass to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Escape to Half Guard Pass", "item": "https://bjjgraph.org/Transitions/Lockdown-Escape-to-Half-Guard-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg e
   "@type": "DefinedTerm",
   "name": "Lockdown Escape to Half Guard Pass",
   "description": "The Lockdown Escape to Half Guard Pass is a top-game counter to the 10th Planet lockdown: break the foot triangle, extract the trapped leg with limp-leg mechanics and forward pressure, then pass directly to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

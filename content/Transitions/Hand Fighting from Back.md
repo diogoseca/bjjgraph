@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fighting from Back | BJJ Technique | BJJ Graph"
-description: "Master hand fighting defense from back control in BJJ. Two-on-one grip breaking, chin protection, and systematic choke prevention techniques."
+description: "Hand Fighting from Back protects you when they have your back. Tuck your chin, take the choking arm in both hands, drag it across and hip escape."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand fighting defense from back control in BJJ. Two-on-one 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fighting from Back",
-  "description": "Master hand fighting defense from back control in BJJ. Two-on-one grip breaking, chin protection, and systematic choke prevention techniques.",
+  "description": "Hand Fighting from Back protects you when they have your back. Tuck your chin, take the choking arm in both hands, drag it across and hip escape.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master hand fighting defense from back control in BJJ. Two-on-one 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Fighting from Back", "item": "https://bjjgraph.org/Transitions/Hand-Fighting-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master hand fighting defense from back control in BJJ. Two-on-one 
   "@type": "DefinedTerm",
   "name": "Hand Fighting from Back",
   "description": "Hand Fighting from Back is the foundational defensive sequence where the trapped bottom player uses two-on-one grips and chin protection to neutralize the opponent's choking arm, surviving back control and opening escapes to turtle or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -272,7 +272,7 @@ Advanced practitioners use hand fighting not merely as passive defense but as an
 
 ## Position Integration
 
-Hand fighting from back represents the foundational defensive layer in the back control escape system, integrating with all subsequent escape techniques. This technique creates the breathing room necessary to execute hip escapes, hook removal, and positional transitions. Without effective hand fighting, advanced escapes become impossible as immediate submission threat prevents any movement. In the broader BJJ defensive hierarchy, hand fighting connects back control bottom to turtle recovery, half guard retention, and eventually closed guard recomposition. Mastery of this skill directly improves your overall back survival time, which competition data shows is one of the strongest predictors of match outcomes when back control is conceded.
+Hand fighting from back represents the foundational defensive layer in the back control escape system, integrating with all subsequent escape techniques. This technique creates the breathing room necessary to execute hip escapes, hook removal, and positional transitions. Without effective hand fighting, advanced escapes become impossible as immediate submission threat prevents any movement. In the broader BJJ defensive hierarchy, hand fighting connects back control bottom to turtle recovery, half guard retention, and eventually closed guard recomposition. Mastery of this skill directly improves your overall back survival time when back control is conceded.
 
 </section>
 

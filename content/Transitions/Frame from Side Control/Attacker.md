@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive frame technique from Side Control bottom. Complete guide to frame construction, pressure disruption mechanics, and transitioning to escape sequences."
+description: "To Frame from Side Control, time your forearm onto their hip as they exhale, wedge your elbow at their shoulder and hip escape a little to back it up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive frame technique from Side Control bottom. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Side Control Attacker",
-  "description": "Master the offensive frame technique from Side Control bottom. Complete guide to frame construction, pressure disruption mechanics, and transitioning to escape sequences.",
+  "description": "To Frame from Side Control, time your forearm onto their hip as they exhale, wedge your elbow at their shoulder and hip escape a little to back it up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the offensive frame technique from Side Control bottom. Com
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

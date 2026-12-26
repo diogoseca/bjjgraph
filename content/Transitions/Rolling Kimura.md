@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the figure-four grip to roll through, threatening the shoulder lock while sweeping up to back control."
+description: "The Rolling Kimura uses your figure-four grip on their arm to roll them from Kimura Trap, threatening the shoulder while you come up to the back or top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura",
-  "description": "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the figure-four grip to roll through, threatening the shoulder lock while sweeping up to back control.",
+  "description": "The Rolling Kimura uses your figure-four grip on their arm to roll them from Kimura Trap, threatening the shoulder while you come up to the back or top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Kimura", "item": "https://bjjgraph.org/Transitions/Rolling-Kimura" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the 
   "@type": "DefinedTerm",
   "name": "Rolling Kimura",
   "description": "The Rolling Kimura is a dynamic Kimura Trap bottom technique where a figure-four grip on the opponent's arm powers a roll-through that simultaneously threatens the shoulder lock and sweeps you up into back control or top kimura trap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

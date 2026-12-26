@@ -1,6 +1,6 @@
 {
   "name": "Americana from Mount",
-  "description": "Master the Americana shoulder lock from mount with safety protocols, setup, and execution. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Americana from Mount turns the shoulder through a bent arm. Control the wrist first, pin the shoulder, walk the arm into place and lock the grip.",
   "tags": [
     "bjj",
     "submission",
@@ -19,7 +19,7 @@
     "gi": 68,
     "nogi": 68
   },
-  "summary": "Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip forces the arm into external rotation until they tap.",
+  "summary": "Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip slowly rotates the arm outward to firm resistance and holds it there for the tap.",
   "overview": "As a finishing option from the most dominant pin in jiu-jitsu, the Americana from Mount is one of the first high-percentage submissions taught to beginners and one that remains effective into the black-belt ranks. The mount supplies everything the lock demands — a supine opponent whose shoulder can be flattened to the mat, the body weight to keep it pinned, and the upper-body freedom to isolate a wrist — which is why it converts so reliably here relative to the same lock attempted from side control or scarf hold.\n\nThe technique's effectiveness stems from the combination of positional dominance and mechanical advantage. When executed properly from mount, the practitioner uses their body weight to pin the opponent's shoulder to the mat while simultaneously controlling the wrist and applying rotational pressure through the elbow. This creates a powerful lever system that attacks multiple points of the shoulder complex simultaneously.\n\nThe Americana from Mount serves as a cornerstone technique in any top game arsenal, functioning not only as a direct finishing option but also as a gateway to other submissions and positional advancements. Its reliability in both gi and no-gi competition, combined with its straightforward mechanics, makes it an essential submission for practitioners at all levels.",
   "safety_considerations": {
     "injury_risks": [
@@ -163,8 +163,8 @@
   ],
   "attacker": {
     "name": "Americana from Mount Attacker",
-    "description": "How to execute Americana from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
-    "overview": "The Americana from Mount is a fundamental shoulder lock that targets the rotator cuff by isolating the opponent's arm and applying a figure-four grip to force external rotation beyond the joint's natural range. This submission is one of the highest-percentage attacks from the mount position due to the superior control and weight distribution available from top position.\n\nThe technique's effectiveness stems from the combination of positional dominance and mechanical advantage. When executed properly from mount, the practitioner uses their body weight to pin the opponent's shoulder to the mat while simultaneously controlling the wrist and applying rotational pressure through the elbow. This creates a powerful lever system that attacks multiple points of the shoulder complex simultaneously.\n\nThe Americana from Mount serves as a cornerstone technique in any top game arsenal, functioning not only as a direct finishing option but also as a gateway to other submissions and positional advancements. Its reliability in both gi and no-gi competition, combined with its straightforward mechanics, makes it an essential submission for practitioners at all levels.",
+    "description": "The Americana from Mount waits for a hand on your chest or hip. Take that wrist, pin the shoulder under your weight and slowly rotate the bent arm.",
+    "overview": "The Americana from Mount is a fundamental shoulder lock that targets the rotator cuff by isolating the opponent's arm and applying a figure-four grip to rotate it outward, slowly, to the end of its range. This submission is one of the highest-percentage attacks from the mount position due to the superior control and weight distribution available from top position.\n\nThe technique's effectiveness stems from the combination of positional dominance and mechanical advantage. When executed properly from mount, the practitioner uses their body weight to pin the opponent's shoulder to the mat while simultaneously controlling the wrist and applying rotational pressure through the elbow. This creates a powerful lever system that attacks multiple points of the shoulder complex simultaneously.\n\nThe Americana from Mount serves as a cornerstone technique in any top game arsenal, functioning not only as a direct finishing option but also as a gateway to other submissions and positional advancements. Its reliability in both gi and no-gi competition, combined with its straightforward mechanics, makes it an essential submission for practitioners at all levels.",
     "key_principles": [
       "Control the opponent's wrist before attempting to isolate the arm - grip security is paramount",
       "Use your body weight to pin the opponent's shoulder to the mat, creating the base for the lever system",
@@ -216,8 +216,8 @@
       {
         "step_number": 6,
         "action": "Apply Rotational Pressure",
-        "description": "Keeping their shoulder pinned, slowly rotate their wrist toward their head (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap.",
-        "timing": "3-5 seconds from initial pressure to tap"
+        "description": "Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Stop where the shoulder first gives firm resistance, however far the wrist still is from the hip. Hold it there and wait for the tap. The moment it comes, take the pressure off, then open the grip.",
+        "timing": "3-5 seconds from first pressure to firm resistance, then hold"
       }
     ],
     "common_counters": [
@@ -230,7 +230,7 @@
       {
         "counter": "Opponent attempts to roll or bridge explosively when arm is captured",
         "effectiveness": "Medium",
-        "your_response": "Widen your base immediately upon capturing the wrist, post your opposite leg out, and drive your weight forward and down to flatten them. If the roll is committed, follow them over and establish side control or maintain the americana grip during the transition",
+        "your_response": "Widen your base immediately upon capturing the wrist, post your opposite leg out, and drive your weight forward and down to flatten them. If the roll is committed, follow them over and establish side control; keep the americana grip only without turning it, and let go if the roll pulls the arm along",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -314,7 +314,7 @@
     "flashcards": [
       {
         "question": "Training americana: what is the minimum time for finishing pressure?",
-        "answer": "You should take a minimum of 3-5 seconds to apply finishing pressure on an americana in training. This slow, controlled application allows your training partner time to recognize the danger, assess whether to defend or tap, and signal submission before injury occurs. The shoulder joint is particularly vulnerable to rotator cuff tears, and sudden or jerking movements can cause serious injuries that require months of recovery or even surgery. Training is about learning and improvement, not injuring partners.",
+        "answer": "You should take a minimum of 3-5 seconds to apply finishing pressure on an americana. This slow, controlled application allows your training partner time to recognize the danger, assess whether to defend or tap, and signal submission before injury occurs. The shoulder joint is particularly vulnerable to rotator cuff tears, and sudden or jerking movements can cause serious injuries that require months of recovery or even surgery. Training is about learning and improvement, not injuring partners.",
         "safety_critical": true,
         "answer_line": "3-5 seconds so partner can tap",
         "distractors": {
@@ -330,7 +330,7 @@
       },
       {
         "question": "Americana: which joint does it attack, and by what motion?",
-        "answer": "The americana attacks the shoulder joint complex, finishing through forced external rotation while the shoulder blade is pinned to the mat. Specifically, it targets the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule itself. Rotating the shoulder beyond its natural range while the scapula is trapped creates extreme stress on the rotator cuff tendons and the anterior shoulder capsule. The elbow joint and bicep tendon are also placed under secondary stress during the technique.",
+        "answer": "The americana attacks the shoulder joint complex, finishing through forced external rotation while the shoulder blade is pinned to the mat. Specifically, it targets the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule itself. Rotating the shoulder to the end of its range while the scapula is trapped creates extreme stress on the rotator cuff tendons and the anterior shoulder capsule. The elbow joint and bicep tendon are also placed under secondary stress during the technique.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -362,7 +362,7 @@
       },
       {
         "question": "Americana from mount, they straighten the arm: what follows?",
-        "answer": "If the opponent straightens their arm completely to defend the americana, the highest-percentage follow-up attack is the mounted armbar. You should maintain your grip on their wrist throughout the transition, swing your leg over their face, and fall back for the armbar while keeping control of the arm. The straight arm defense actually places them in perfect position for this transition. This demonstrates the principle of submission chains - one defensive movement against a submission should expose them to a different attack.",
+        "answer": "If the opponent straightens their arm completely to defend the americana, the highest-percentage follow-up attack is the mounted armbar. You should maintain your grip on their wrist throughout the transition, swing your leg over their face, and sit back slowly for the armbar, without lifting: the arm is straight already. The straight arm defense actually places them in perfect position for this transition. This demonstrates the principle of submission chains - one defensive movement against a submission should expose them to a different attack.",
         "safety_critical": false,
         "answer_line": "Swing leg over, mounted armbar",
         "distractors": {
@@ -442,12 +442,12 @@
       },
       {
         "question": "Americana from mount: what signs show a tap is coming?",
-        "answer": "Grunting, rigid tensing, a reaching free hand, and stopped escape attempts signal a coming tap - hold your pressure steady and never increase it. The full set of indicators: (1) audible grunting or vocalization that intensifies, (2) their body tensing rigidly rather than continuing to defend, (3) their free hand beginning to move toward a tapping position or reaching toward you, (4) facial expression showing significant discomfort, (5) cessation of active escape attempts and acceptance of the position. When you observe these, maintain your current pressure level but do NOT increase it further; wait for the tap while holding position. In training, these warning signs mean you've successfully achieved the submission - there is no benefit to applying additional pressure that could injure your partner.",
+        "answer": "Grunting, rigid tensing, a reaching free hand, and stopped escape attempts signal a coming tap - hold your pressure steady and never increase it. The full set of indicators: (1) audible grunting or vocalization that intensifies, (2) their body tensing rigidly rather than continuing to defend, (3) their free hand beginning to move toward a tapping position or reaching toward you, (4) facial expression showing significant discomfort, (5) cessation of active escape attempts and acceptance of the position. A cry or any other sound of distress is a tap: let go at once. At the other signs keep the pressure where it is, do NOT increase it, and wait for the tap. These warning signs mean you've successfully achieved the submission - there is no benefit to applying additional pressure that could injure your partner.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
             "Rigid body means escape is coming",
-            "Release everything at first noise"
+            "They go loose and calm"
           ],
           "trap": [
             "Crank harder to force a fast tap"
@@ -474,7 +474,7 @@
       },
       {
         "question": "Americana from mount: what three things mark the point of no escape?",
-        "answer": "The point of no escape is when their shoulder blade is pinned, their elbow is trapped at or below shoulder level, and your figure-four is locked. All three conditions must hold simultaneously: (1) the opponent's shoulder blade is completely pinned to the mat with your chest weight, (2) their elbow is firmly controlled at or below shoulder level with no space to straighten the arm, and (3) your figure-four grip is locked with your wrist secured and elbows tight. At this point they cannot generate enough rotational force to follow their arm, cannot straighten the arm to relieve pressure, and cannot bridge effectively due to your weight distribution. You recognize the moment when you feel their arm become 'stuck' - they may continue struggling, but the mechanics are locked. From here, slow, controlled rotation will produce the tap.",
+        "answer": "The point of no escape is when their shoulder blade is pinned, their elbow is trapped at or below shoulder level, and your figure-four is locked. All three conditions must hold simultaneously: (1) the opponent's shoulder blade is completely pinned to the mat with your chest weight, (2) their elbow is firmly controlled at or below shoulder level with no space to straighten the arm, and (3) your figure-four grip is locked with your wrist secured and elbows tight. At this point they cannot generate enough rotational force to follow their arm, cannot straighten the arm to relieve pressure, and cannot bridge effectively due to your weight distribution. You recognize the moment when you feel their arm become 'stuck' - they may continue struggling, but the mechanics are locked. From here, rotate slowly to firm resistance and hold there: the tap comes without more force.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -490,18 +490,18 @@
       },
       {
         "question": "Americana from mount in competition: how fast yet safe is the finish?",
-        "answer": "In competition you apply smooth pressure over 1-2 seconds instead of 3-5, but only after fully securing the position and never by jerking. The faster application is acceptable because your opponent is a skilled competitor who understands when to tap, yet you should never jerk or spike the shoulder regardless of context. The key competition adjustments are: (1) secure the position completely before applying any pressure - rushing the setup is the primary cause of failed competition americanas, (2) once locked in, apply smooth, progressive pressure without pause, (3) maintain maximum pressure until the referee stops the match or you feel the tap. The ethical difference is that in competition both parties accept increased risk; even so, jerking or spiking submissions is dangerous and unsportsmanlike. A properly executed americana finishes quickly through technique, not through violent application.",
+        "answer": "In competition you apply smooth pressure over 3-5 seconds as in training, and only after fully securing the position. What may be faster is the setup; you should never jerk or spike the shoulder regardless of context. The key competition adjustments are: (1) secure the position completely before applying any pressure - rushing the setup is the primary cause of failed competition americanas, (2) once locked in, apply smooth, progressive pressure without pause, (3) at firm resistance hold without adding more, until the referee stops the match or you feel the tap. Jerking or spiking submissions is dangerous and unsportsmanlike in both. A properly executed americana finishes through technique, not through speed.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
             "Full speed since it's a match",
-            "Same 3-5 second pace as training"
+            "1-2 seconds, faster than training"
           ],
           "trap": [
             "Spike it hard for a fast finish"
           ]
         },
-        "answer_line": "Smooth 1-2s pressure, no jerking",
+        "answer_line": "3-5 seconds, hold at resistance",
         "id": "e0a12eb6"
       }
     ],
@@ -528,7 +528,7 @@
   },
   "defender": {
     "name": "Americana from Mount Defender",
-    "description": "How to defend against Americana from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Stopping the Americana from Mount is about your wrist: keep your elbows on your ribs, strip the grip at the thumb side, or bridge toward the caught arm.",
     "overview": "Defending the Americana from Mount requires early recognition and disciplined arm positioning to prevent the attacker from isolating your wrist and establishing the figure-four grip. The mounted americana is particularly dangerous because the top player's body weight pins your shoulder to the mat, eliminating the ability to follow your arm and relieve rotational pressure. Defense must begin before the grip is fully locked - once the figure-four is secured with your shoulder pinned and elbow below shoulder level, escape options diminish rapidly.\n\nThe defender's primary strategy centers on prevention through proper arm positioning: keeping elbows connected to the torso, hands protecting the neck and collar area, and never extending arms to push on the opponent's chest. When the attacker captures a wrist, immediate action is required - the window for effective defense narrows with each second. The hierarchy of defensive responses progresses from grip prevention, to grip breaking, to positional escape, with the understanding that early intervention is exponentially more effective than late-stage defense.\n\nFrom a strategic perspective, the most effective americana defense creates offensive opportunities for the defender. Bridging into the attacker during the setup phase can create the space needed for guard recovery. Straightening the trapped arm, while seemingly defensive, transitions the exchange into an armbar threat that the attacker must respect. Understanding these defensive-to-offensive transitions transforms americana defense from pure survival into an active part of your mount escape system.",
     "key_principles": [
       "Keep elbows glued to your ribs at all times - never extend arms to push on the opponent's chest or hips from mount bottom",
@@ -566,7 +566,7 @@
         "when_to_use": "When the figure-four grip is established but finishing pressure has not yet been applied - this is a late-stage emergency defense",
         "targets_outcome": "Mount/Top",
         "if_successful": "Neutralizes the americana threat, though it exposes you to armbar transition if the attacker is aware of the counter",
-        "risk": "Straightening the arm directly opens the mounted armbar transition - only use this if you are prepared to defend the armbar"
+        "risk": "Straightening the arm directly opens the mounted armbar transition - only use this if you are prepared to defend the armbar. If the arm does not straighten and your wrist keeps moving toward your hip, tap"
       },
       {
         "action": "Grab your own lapel, belt, or clasp hands together to create a connection point that prevents the attacker from completing the wrist isolation",
@@ -653,7 +653,7 @@
       },
       {
         "question": "Locked Americana, pressure starting: what is your emergency sequence?",
-        "answer": "When caught in a locked americana with pressure being applied, execute the following sequence: First, attempt to straighten your trapped arm fully to remove the 90-degree angle required for the submission - this buys immediate time. Second, if you cannot straighten the arm, clasp your hands together or grab your own lapel to create a connection point that resists the rotation. Third, simultaneously bridge explosively toward the trapped arm side to disrupt the attacker's base. Fourth, use any momentary space created by the bridge to begin hip escaping. You must accept that this is an emergency situation and prioritize immediate action over energy conservation.",
+        "answer": "When caught in a locked americana with pressure being applied, execute the following sequence: First, attempt to straighten your trapped arm fully to remove the 90-degree angle required for the submission - this buys immediate time. Second, if you cannot straighten the arm, clasp your hands together or grab your own lapel to create a connection point that resists the rotation. Third, bridge toward the trapped arm side at the same time, without a jerk, to disrupt the attacker's base. Fourth, use any momentary space created by the bridge to begin hip escaping. Try this once, and at once. If your wrist still moves toward your hip, or your shoulder will not turn any further, tap: do not wait for pain.",
         "safety_critical": true,
         "answer_line": "Straighten arm, clasp hands, bridge",
         "distractors": {
@@ -714,7 +714,7 @@
       {
         "phase": "Phase 3: Late-Stage Escapes Under Pressure",
         "focus": "Bridging, arm straightening, and hip escape when the figure-four is locked",
-        "description": "Partner establishes the full americana grip at 50-75% resistance and slowly applies finishing pressure. Defender practices the emergency sequence: straighten arm, bridge toward trapped side, hip escape. Emphasize timing the bridge with the attacker's weight shift and using the bridge momentum to initiate hip escape. Partner provides realistic but controlled finishing pressure."
+        "description": "Partner establishes the full americana grip at 50-75% resistance and slowly applies finishing pressure. Defender practices the emergency sequence: straighten arm, bridge toward trapped side, hip escape. Emphasize timing the bridge with the attacker's weight shift and using the bridge momentum to initiate hip escape. Partner provides realistic but controlled finishing pressure. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Live Defense and Counter-Attack Integration",

@@ -4,7 +4,7 @@
 
 ---
 title: "Controlled Descent Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Controlled Descent in BJJ. Step-by-step guide to safely transitioning from standing back control to ground position with defensive integrity."
+description: "Controlled Descent is your way down from Standing Back Control: widen your feet, drop toward their underhook side, turn your hips and post on your hands."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Controlled Descent in BJJ. Step-by-step guide to sa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Controlled Descent Attacker",
-  "description": "How to execute Controlled Descent in BJJ. Step-by-step guide to safely transitioning from standing back control to ground position with defensive integrity.",
+  "description": "Controlled Descent is your way down from Standing Back Control: widen your feet, drop toward their underhook side, turn your hips and post on your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Controlled Descent in BJJ. Step-by-step guide to sa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

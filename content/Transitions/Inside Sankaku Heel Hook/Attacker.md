@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Heel Hook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for the Inside Sankaku Heel Hook. Step-by-step grip sequences, rotational breaking mechanics, and responses to common defensive counters for finishing from Inside Sankaku."
+description: "For the Inside Sankaku Heel Hook, set your wrist blade on their Achilles, add the second hand, tuck the foot into your armpit and rotate with control."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete attacker guide for the Inside Sankaku Heel Hook. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Heel Hook Attacker",
-  "description": "Complete attacker guide for the Inside Sankaku Heel Hook. Step-by-step grip sequences, rotational breaking mechanics, and responses to common defensive counters for finishing from Inside Sankaku.",
+  "description": "For the Inside Sankaku Heel Hook, set your wrist blade on their Achilles, add the second hand, tuck the foot into your armpit and rotate with control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete attacker guide for the Inside Sankaku Heel Hook. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

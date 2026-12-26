@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame to Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Kuzure Kesa Gatame to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control transfer, and arm trapping mechanics."
+description: "Kuzure Kesa Gatame to Kesa Gatame changes your pin. Thread your arm around their head, secure the near arm, then turn your hips and sit into the scarf hold."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kuzure Kesa Gatame to Kesa Gatame transition in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame to Kesa Gatame",
-  "description": "Master the Kuzure Kesa Gatame to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control transfer, and arm trapping mechanics.",
+  "description": "Kuzure Kesa Gatame to Kesa Gatame changes your pin. Thread your arm around their head, secure the near arm, then turn your hips and sit into the scarf hold.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kuzure Kesa Gatame to Kesa Gatame transition in BJJ. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kuzure Kesa Gatame to Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kuzure-Kesa-Gatame-to-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Kuzure Kesa Gatame to Kesa Gatame transition in BJJ. St
   "@type": "DefinedTerm",
   "name": "Kuzure Kesa Gatame to Kesa Gatame",
   "description": "Kuzure Kesa Gatame to Kesa Gatame is a side-control-family positional switch in which the top player rotates from a chest-to-chest modified scarf hold into a perpendicular scarf pin, threading the head and trapping the near arm to open americana and armbar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide covering entry mechanics, hook placement, and timing from attacker and defender perspectives."
+description: "Deep Half to X-Guard begins when the top player starts pulling their leg out. You rotate, slide hooks around it and across their hip, and lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half to X-Guard",
-  "description": "Master the Deep Half to X-Guard transition in BJJ. Complete guide covering entry mechanics, hook placement, and timing from attacker and defender perspectives.",
+  "description": "Deep Half to X-Guard begins when the top player starts pulling their leg out. You rotate, slide hooks around it and across their hip, and lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half to X-Guard", "item": "https://bjjgraph.org/Transitions/Deep-Half-to-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Deep Half to X-Guard",
   "description": "Deep Half to X-Guard is a bottom-game guard transition where the player threads X-Guard hooks as the top opponent extracts their leg from deep half, converting a stalling sweep exchange into a high-percentage elevation-sweep platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

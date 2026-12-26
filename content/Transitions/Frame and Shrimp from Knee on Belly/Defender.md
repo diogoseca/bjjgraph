@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Frame and Shrimp escape from Knee on Belly. Top player strategies for maintaining position, following hip escapes, and transitioning to mount."
+description: "Against Frame and Shrimp from Knee on Belly, hop your knee along with their body and hold a collar, belt or wrist. When they shrimp, step over to mount."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the Frame and Shrimp escape from Knee on Belly. Top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from Knee on Belly Defender",
-  "description": "Defend against the Frame and Shrimp escape from Knee on Belly. Top player strategies for maintaining position, following hip escapes, and transitioning to mount.",
+  "description": "Against Frame and Shrimp from Knee on Belly, hop your knee along with their body and hold a collar, belt or wrist. When they shrimp, step over to mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Defend against the Frame and Shrimp escape from Knee on Belly. Top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

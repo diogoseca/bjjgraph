@@ -1,7 +1,7 @@
 {
   "name": "Inversion to Turtle",
   "summary": "Inversion to Turtle is a defensive escape from Ushiro Ashi-Garami in which the trapped player commits to a full hip rotation, stripping the leg entanglement to land in turtle and trading imminent heel hook danger for manageable back exposure.",
-  "description": "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Complete guide covering rotational mechanics, heel protection, and turtle recovery options.",
+  "description": "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the way. Flex your foot, hold their inside knee, push off their hip and land on your knees.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Inversion to Turtle Attacker",
-    "description": "How to execute Inversion to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "With Inversion to Turtle, you turn out of the reversed leg entanglement into a tight turtle. Commit to the whole turn and keep your toes pulled up throughout.",
     "overview": "The Inversion to Turtle escape represents one of the most critical defensive transitions from the dangerous Ushiro Ashi-Garami position. When trapped in a reversed leg entanglement where standard escape mechanics are compromised, committing to a full inversion that terminates in turtle position offers a reliable path to safety. This technique capitalizes on the inherent difficulty attackers face in maintaining control during rapid rotational movement.\n\nStrategically, this escape serves as a pressure release valve when heel hook danger becomes imminent. Rather than fighting against the entanglement in place—which often accelerates submission—the defender uses their remaining mobility to rotate completely through the position. The turtle endpoint, while not ideal, eliminates immediate leg attack threats and provides a stable platform for subsequent recovery sequences.\n\nThe technique requires precise timing and commitment. Half-hearted attempts create the worst possible scenario: inverted with leg still trapped, maximizing submission vulnerability. Success depends on reading the attacker's control depth, choosing the optimal moment to initiate rotation, and maintaining heel protection throughout the entire movement arc. Advanced practitioners develop the ability to chain this escape directly into back exposure defense or guard recovery from turtle.",
     "key_principles": [
       "Commit fully to the rotation—partial inversions increase submission vulnerability dramatically",
@@ -360,7 +360,7 @@
   },
   "defender": {
     "name": "Inversion to Turtle Defender",
-    "description": "How to defend against Inversion to Turtle in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control.",
+    "description": "Countering Inversion to Turtle, you are the leg locker. Watch for hands reaching to your knee, then finish the heel hook or follow them onto the back.",
     "overview": "As the top player in Ushiro Ashi-Garami, defending against the Inversion to Turtle escape requires anticipating and disrupting your opponent's rotational escape before it gains momentum. The defender's role here is actually the leg lock attacker—you are the one controlling the entanglement and attempting submissions. Your opponent's inversion attempt represents their desperation move to escape your leg attack system, and your job is to either prevent the escape entirely, convert it into a deeper entanglement like saddle, or follow the rotation to maintain offensive pressure.\n\nThe critical defensive window occurs during the initial phase of your opponent's rotation. Once they generate full rotational momentum, stopping the escape becomes exponentially harder. Your primary tools are maintaining inside leg control to prevent the rotation from stripping your entanglement, following their movement to transition into saddle or back control, and accelerating your submission attempt during the escape window when their heel protection is most compromised.\n\nSuccessful defense requires reading the telegraphed signs of the escape—changes in your opponent's foot position, hand placement on your knee, and hip shifting. By recognizing these cues early, you can preemptively tighten control, transition to a more dominant entanglement, or time your submission attempt to catch them during the most vulnerable phase of their rotation. The defender who can shut down inversion escapes forces the bottom player into increasingly desperate alternatives, systematically closing their escape options.",
     "key_principles": [
       "Maintain constant inside leg pressure on the opponent's thigh to prevent rotational escape initiation",

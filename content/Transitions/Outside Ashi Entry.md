@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi Entry | BJJ Technique | BJJ Graph"
-description: "Master the Outside Ashi Entry from standing to leg entanglements. Complete guide covering setup, execution, counters, and defensive strategies for modern no-gi."
+description: "The Outside Ashi Entry goes from standing to the mat. Grip, drop your level, hold their lead leg tight and lower your outside hip into Outside Ashi-Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Ashi Entry from standing to leg entanglements. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi Entry",
-  "description": "Master the Outside Ashi Entry from standing to leg entanglements. Complete guide covering setup, execution, counters, and defensive strategies for modern no-gi.",
+  "description": "The Outside Ashi Entry goes from standing to the mat. Grip, drop your level, hold their lead leg tight and lower your outside hip into Outside Ashi-Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Outside Ashi Entry from standing to leg entanglements. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Ashi Entry", "item": "https://bjjgraph.org/Transitions/Outside-Ashi-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Outside Ashi Entry from standing to leg entanglements. 
   "@type": "DefinedTerm",
   "name": "Outside Ashi Entry",
   "description": "The Outside Ashi Entry is a standing-to-ground leg attack where you trap an opponent's lead leg from the outside angle and rotate down to the mat, establishing Outside Ashi-Garami with immediate straight ankle lock and heel hook threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

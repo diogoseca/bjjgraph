@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Recovery to Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Arm Recovery to Guard takes you from under Kuzure Kesa Gatame to guard. Frame on their hip, bridge, free your elbow, hip away and insert a knee."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Arm Recovery to Guard in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery to Guard Attacker",
-  "description": "How to execute Arm Recovery to Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Arm Recovery to Guard takes you from under Kuzure Kesa Gatame to guard. Frame on their hip, bridge, free your elbow, hip away and insert a knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute Arm Recovery to Guard in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -359,7 +359,7 @@ Positional sparring starting from Kuzure Kesa Gatame bottom. Use arm recovery as
 
 <p class="section-subtitle">What are the safety concerns for Arm Recovery to Guard?</p>
 
-Arm Recovery to Guard involves extracting a trapped arm from a clamped position, which creates risk for the shoulder joint and elbow. Never attempt to yank the arm free with explosive force against a fully locked clamp—this can strain the shoulder rotator cuff or create an armbar angle that the opponent finishes. If you feel sharp pain in the shoulder during extraction, stop immediately and tap if necessary. During training, communicate with partners about the tightness of the armpit clamp, particularly when drilling at higher resistance levels. Partners should release pressure immediately if the bottom practitioner signals discomfort. Practitioners with existing shoulder injuries or hypermobility should approach this technique with extra caution and may need to rely more on alternative escapes like the Granby Roll that do not stress the trapped shoulder joint.
+Arm Recovery to Guard involves extracting a trapped arm from a clamped position, which creates risk for the shoulder joint and elbow. Never attempt to yank the arm free with explosive force against a fully locked clamp—this can strain the shoulder rotator cuff or create an armbar angle that the opponent finishes. If the clamp tightens on your shoulder during extraction, stop pulling; if you cannot relieve it at once, tap, and do not wait for sharp pain. During training, communicate with partners about the tightness of the armpit clamp, particularly when drilling at higher resistance levels. Partners should release pressure immediately if the bottom practitioner signals discomfort. Practitioners with existing shoulder injuries or hypermobility should approach this technique with extra caution and may need to rely more on alternative escapes like the Granby Roll that do not stress the trapped shoulder joint.
 
 </section>
 

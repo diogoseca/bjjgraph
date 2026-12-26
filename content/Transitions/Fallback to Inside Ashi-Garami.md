@@ -4,7 +4,7 @@
 
 ---
 title: "Fallback to Inside Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this strategic positional retreat to preserve leg control when saddle is compromised in BJJ."
+description: "The Fallback to Inside Ashi-Garami gives up a failing Saddle on purpose. Grip their ankle or heel first, then move your legs without losing contact."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fallback to Inside Ashi-Garami",
-  "description": "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this strategic positional retreat to preserve leg control when saddle is compromised in BJJ.",
+  "description": "The Fallback to Inside Ashi-Garami gives up a failing Saddle on purpose. Grip their ankle or heel first, then move your legs without losing contact.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Fallback to Inside Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Fallback-to-Inside-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this 
   "@type": "DefinedTerm",
   "name": "Fallback to Inside Ashi-Garami",
   "description": "The Fallback to Inside Ashi-Garami is a deliberate positional retreat from the Saddle to Inside Ashi-Garami, trading positional dominance for sustainable leg control when saddle pressure, perpendicular alignment, or inside position is compromised.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

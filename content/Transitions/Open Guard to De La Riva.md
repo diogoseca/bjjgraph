@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Open Guard to De La Riva Guard transition in BJJ. DLR hook establishment, grip sequencing, and guard upgrade techniques for serious grapplers."
+description: "Open Guard to De La Riva threads your outside foot around their lead leg. Take the ankle or pants first, angle your hips and set the hook behind the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Open Guard to De La Riva Guard transition in BJJ. DLR h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to De La Riva",
-  "description": "Master the Open Guard to De La Riva Guard transition in BJJ. DLR hook establishment, grip sequencing, and guard upgrade techniques for serious grapplers.",
+  "description": "Open Guard to De La Riva threads your outside foot around their lead leg. Take the ankle or pants first, angle your hips and set the hook behind the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Open Guard to De La Riva Guard transition in BJJ. DLR h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to De La Riva", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-De-La-Riva" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Open Guard to De La Riva Guard transition in BJJ. DLR h
   "@type": "DefinedTerm",
   "name": "Open Guard to De La Riva",
   "description": "Open Guard to De La Riva is a guard-upgrade transition where the bottom player threads their outside foot around the opponent's lead leg to establish the De La Riva hook, turning a neutral open guard into an attacking platform for sweeps, back takes, and leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Deep Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Electric Chair in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "An Electric Chair from Deep Half Guard stretches their trapped leg as you invert and turn away. Keep the lockdown tight, and stop as soon as they tap."
 ---
 
 
@@ -45,13 +45,13 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
     {
       "@type": "HowToStep",
       "name": "Add rotational torque",
-      "text": "While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders away from opponent. This rotation adds significant torque to their knee joint and hip flexors. Your chest should be facing away from opponent while your lockdown maintains control of their leg. The combination of extension and rotation creates the characteristic Electric Chair pressure that attacks multiple anatomical structures simultaneously.",
+      "text": "While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders away from opponent. This rotation adds significant torque to their knee joint and hip flexors. Your chest should be facing away from opponent while your lockdown maintains control of their leg. The combination of extension and rotation creates the characteristic Electric Chair pressure that attacks multiple anatomical structures simultaneously. Turn slowly, because the turn loads the knee: if the knee or the hip resists already, stop here, hold and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Maximize extension and control finish",
-      "text": "Continue progressive hip extension while maintaining all controls. Your body should be nearly inverted with maximum hip extension creating a powerful lever against opponent's trapped leg. Maintain tight lockdown pressure throughout and control their upper body to prevent escape attempts. Apply final pressure slowly over 2-3 seconds minimum, watching carefully for tap signals. If opponent does not tap, maintain position and consider transitioning to sweep rather than forcing excessive pressure.",
+      "name": "Extend slowly and control the finish",
+      "text": "Continue progressive hip extension while maintaining all controls. Your body is nearly inverted, and your hips are a powerful lever against opponent's trapped leg. Maintain tight lockdown pressure throughout and control their upper body to prevent escape attempts. Apply final pressure slowly over 2-3 seconds minimum, only to the first firm resistance in their hip and thigh; hold there and wait for the tap. If opponent does not tap, maintain position and consider transitioning to sweep rather than forcing excessive pressure.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
       "name": "What is the minimum safe application time for Electric Chair compression in training environments?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum safe application time is 5-7 seconds from initial pressure to maximum extension. Compression submissions like Electric Chair require extremely slow, progressive pressure application to allow training partners adequate time to recognize the submission and tap safely. This extended timeframe is essential because the submission attacks multiple anatomical structures simultaneously and can cause injury if applied explosively."
+        "text": "The minimum safe application time is 5-7 seconds from initial pressure to the first firm resistance, and there you stop, hold and wait for the tap. Compression submissions like Electric Chair require extremely slow, progressive pressure application to allow training partners adequate time to recognize the submission and tap safely. This extended timeframe is essential because the submission attacks multiple anatomical structures simultaneously and can cause injury if applied explosively."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
       "name": "They posture and base a hand during your Electric Chair — how do you stop the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent attempts to posture and base, immediately use your free hand to control their posting arm by grabbing their wrist or sleeve and pulling it across their body. Simultaneously increase your lockdown squeeze and accelerate your inversion to remove their base. If you cannot control the posting arm, transition to a whip-up motion using your underhook to pull their weight forward and break their posture. The key is disrupting their ability to establish a stable base before they can complete the posture recovery."
+        "text": "When opponent attempts to posture and base, immediately use your free hand to control their posting arm by grabbing their wrist or sleeve and pulling it across their body. Simultaneously tighten your lockdown, and go on turning as slowly as before. If you cannot control the posting arm, transition to a whip-up motion using your underhook to pull their weight forward and break their posture. The key is disrupting their ability to establish a stable base before they can complete the posture recovery."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
       "name": "When does the Electric Chair reach the point of no escape for your opponent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when you have established full inversion with maximum hip extension and rotational torque while maintaining tight lockdown control. At this stage, opponent's trapped leg is hyperextended, their hip is being torqued by your spinal rotation, and they have no remaining leverage to extract their leg or counter the pressure. The combination of extension and rotation creates a mechanical lock where any defensive movement actually increases pressure. Once this configuration is achieved with proper angle, the opponent cannot escape without tapping or risking injury."
+        "text": "The point of no escape occurs when you have established full inversion with maximum hip extension and rotational torque while maintaining tight lockdown control. At this stage, opponent's trapped leg is hyperextended, their hip is being torqued by your spinal rotation, and they have no remaining leverage to extract their leg or counter the pressure. The combination of extension and rotation creates a mechanical lock where any defensive movement actually increases pressure. You never need to go that far: stop at the first firm resistance, hold there and wait for the tap."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
       "name": "Your opponent is pulling their trapped leg out of the Electric Chair — how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If opponent begins extracting their leg, immediately tighten your lockdown by pulling your feet closer to your hip and squeezing your knees together harder. Accelerate your hip extension to maintain pressure on the trapped leg before they can complete extraction. Use your underhook arm to pull their upper body toward you, which transfers their weight onto the trapped leg and makes extraction harder. If extraction continues despite these adjustments, follow their leg movement by continuing your inversion while maintaining lockdown contact - their backward movement often opens the Old School sweep as a high-percentage backup option."
+        "text": "If opponent begins extracting their leg, immediately tighten your lockdown by pulling your feet closer to your hip and squeezing your knees together harder. Do not extend your hips faster to beat them: the lockdown holds the leg, not the stretch. Use your underhook arm to pull their upper body toward you, which transfers their weight onto the trapped leg and makes extraction harder. If extraction continues despite these adjustments, follow their leg movement by continuing your inversion while maintaining lockdown contact - their backward movement often opens the Old School sweep as a high-percentage backup option."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Deep Half Guard Attacker",
-  "description": "How to execute Electric Chair in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "An Electric Chair from Deep Half Guard stretches their trapped leg as you invert and turn away. Keep the lockdown tight, and stop as soon as they tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair from Deep Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Deep-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Deep-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Deep-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Deep-Half-Guard/Attacker"
     }
   ]
 }
@@ -284,8 +284,8 @@ Historically developed and refined within the 10th Planet system, the Electric C
 2. **Secure underhook and break posture**: Establish a deep underhook on the same side as your lockdown, driving your shoulder into opponent's armpit and controlling their far shoulder. Simultaneously use your lockdown to pull opponent forward, breaking their posture and preventing them from maintaining upright base. Your underhook arm should be active, constantly pulling opponent's weight forward over your centerline. (Timing: 1-2 seconds to secure underhook and break posture)
 3. **Begin inversion and create angle**: Start rotating your body away from opponent by pushing off your bottom shoulder and beginning to invert underneath them. As you rotate, use your underhook to maintain connection while creating the angle necessary for hip extension. Your head should move toward the mat in the direction away from opponent, creating approximately 45-90 degrees of rotation from your starting position. (Timing: 2-3 seconds for controlled rotation)
 4. **Extend hips and initiate compression**: As you continue inverting, begin extending your hips forward and upward while maintaining lockdown pressure. This hip extension creates the primary compression force on opponent's trapped leg. Your hips should drive in a direction that creates a straight line through your body and opponent's trapped leg, maximizing the lever arm. Focus on smooth, progressive extension rather than explosive movement. (Timing: 3-4 seconds minimum for progressive pressure increase)
-5. **Add rotational torque**: While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders away from opponent. This rotation adds significant torque to their knee joint and hip flexors. Your chest should be facing away from opponent while your lockdown maintains control of their leg. The combination of extension and rotation creates the characteristic Electric Chair pressure that attacks multiple anatomical structures simultaneously. (Timing: 2-3 seconds to add rotational component)
-6. **Maximize extension and control finish**: Continue progressive hip extension while maintaining all controls. Your body should be nearly inverted with maximum hip extension creating a powerful lever against opponent's trapped leg. Maintain tight lockdown pressure throughout and control their upper body to prevent escape attempts. Apply final pressure slowly over 2-3 seconds minimum, watching carefully for tap signals. If opponent does not tap, maintain position and consider transitioning to sweep rather than forcing excessive pressure. (Timing: 2-3 seconds for final controlled pressure application)
+5. **Add rotational torque**: While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders away from opponent. This rotation adds significant torque to their knee joint and hip flexors. Your chest should be facing away from opponent while your lockdown maintains control of their leg. The combination of extension and rotation creates the characteristic Electric Chair pressure that attacks multiple anatomical structures simultaneously. Turn slowly, because the turn loads the knee: if the knee or the hip resists already, stop here, hold and wait for the tap. (Timing: 2-3 seconds to add rotational component)
+6. **Extend slowly and control the finish**: Continue progressive hip extension while maintaining all controls. Your body is nearly inverted, and your hips are a powerful lever against opponent's trapped leg. Maintain tight lockdown pressure throughout and control their upper body to prevent escape attempts. Apply final pressure slowly over 2-3 seconds minimum, only to the first firm resistance in their hip and thigh; hold there and wait for the tap. If opponent does not tap, maintain position and consider transitioning to sweep rather than forcing excessive pressure. (Timing: 2-3 seconds for final controlled pressure application)
 7. **Release safely upon tap or transition to sweep**: Upon receiving tap signal, immediately cease all extension pressure and begin controlled release of lockdown. If no tap occurs within safe pressure limits, use the inverted position and opponent's defensive reactions to transition into Old School sweep or other positional advancement. Never force submission beyond safe training intensity - the position offers multiple attack options beyond pure submission finish. (Timing: 1-2 seconds for safe release protocol)
 
 
@@ -311,10 +311,10 @@ Historically developed and refined within the 10th Planet system, the Electric C
 <p class="section-subtitle">How might your opponent defend against Electric Chair from Deep Half Guard?</p>
 
 - **Posting far hand on mat to prevent inversion** (Effectiveness: High) - Your Response: Control opponent's posting arm with your free hand, redirecting it away from mat or switching to alternative lockdown attacks like Old School sweep → Leads to [[Positions/Half Guard/Lockdown]]
-- **Pulling trapped leg back toward centerline to reduce extension** (Effectiveness: Medium) - Your Response: Increase lockdown squeeze and focus on rotational pressure rather than pure extension; use their backward pull to facilitate sweep completion → Leads to [[Positions/Half Guard/Lockdown]]
+- **Pulling trapped leg back toward centerline to reduce extension** (Effectiveness: Medium) - Your Response: Hold the lockdown and add no rotation while they pull; use their backward pull to facilitate sweep completion → Leads to [[Positions/Half Guard/Lockdown]]
 - **Driving weight backward and maintaining upright posture** (Effectiveness: High) - Your Response: Use underhook to prevent posture recovery; if unsuccessful, transition to alternative lockdown sequences or attempt whip-up to break posture → Leads to [[Positions/Half Guard/Lockdown]]
-- **Attempting to unlock lockdown by attacking your feet** (Effectiveness: Medium) - Your Response: Maintain tight lockdown positioning and accelerate submission attempt before opponent can unlock; alternatively, transition to different lockdown attack → Leads to [[Positions/Half Guard]]
-- **Sprawling hips backward to create distance** (Effectiveness: Low) - Your Response: Follow opponent's movement with your inversion and increase hip extension as they create distance, often amplifying submission pressure → Leads to [[game-over]]
+- **Attempting to unlock lockdown by attacking your feet** (Effectiveness: Medium) - Your Response: Tighten the lockdown first and keep the split slow, never faster to beat the unlock; alternatively, transition to different lockdown attack → Leads to [[Positions/Half Guard]]
+- **Sprawling hips backward to create distance** (Effectiveness: Low) - Your Response: Follow the opponent's movement with your inversion and hold the split where it is: their moving away already stretches the leg. Go on slowly only once they are still → Leads to [[game-over]]
 
 
 </section>
@@ -343,7 +343,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 ### 4. Insufficient rotation of shoulders and spine
 
 - **Consequence**: Reduced submission pressure; opponent can defend more easily
-- **Correction**: Focus on turning chest and shoulders away from opponent while maintaining hip extension; rotational torque is essential component of finish
+- **Correction**: Focus on turning chest and shoulders away from opponent while maintaining hip extension; rotate slowly, because it loads the knee, and stop at the first firm resistance
 
 ### 5. Losing underhook control during submission attempt
 
@@ -382,7 +382,7 @@ Drill the lockdown figure-four configuration repeatedly until it becomes automat
 From established lockdown, practice the inversion sequence without attempting the finish. Focus on rotating your shoulders away from opponent, maintaining underhook connection during the turn, and positioning your hips for extension. Drill the transition from flat lockdown to inverted angle repeatedly. Partner holds position passively while you develop smooth rotational mechanics.
 
 **Phase 3: Controlled Finish Integration** - Combining hip extension with rotation for submission pressure
-Integrate the full finishing sequence at controlled speed with a cooperative partner. Practice progressive hip extension combined with spinal rotation while maintaining lockdown integrity. Emphasize the 5-7 second minimum application timeline. Partner taps at moderate pressure to build tap recognition and immediate release habits. Include safe release protocol practice after every repetition.
+Integrate the full finishing sequence at controlled speed with a cooperative partner. Practice progressive hip extension combined with spinal rotation while maintaining lockdown integrity. Emphasize the 5-7 second minimum application timeline. Partner taps as soon as the stretch begins, to build tap recognition and immediate release habits. Include safe release protocol practice after every repetition.
 
 **Phase 4: Live Application with Resistance** - Applying Electric Chair against progressive and live resistance
 Begin positional sparring from lockdown with partner defending at increasing intensity. Work the complete sequence against common defensive reactions including posture recovery, leg extraction attempts, and posting. Develop ability to read defenses and transition between Electric Chair finish, Old School sweep, and back take options. Incorporate competition-pace entries with training-pace finishes to build realistic timing.

@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "positions", "beginner", "strategy"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Understand the position you are in", "item": "https://bjjgraph.org/Learning/BJJ-Position-Hierarchy-Explained"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "learning", "positions", "beginner", "strategy"]
   "@type": "DefinedTerm",
   "name": "Understand the position you are in",
   "description": "A positional hierarchy is a guide to control and attacking opportunities, interpreted from your role and the connections each person actually holds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

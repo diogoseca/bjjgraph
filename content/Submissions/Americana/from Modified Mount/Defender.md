@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Modified Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against the Americana from Modified Mount. Learn recognition cues, escape timing, and arm recovery techniques to survive this shoulder lock."
+description: "Against the Americana from Modified Mount, work on the grip and your arm before any big escape. Keep your elbow on your hip and never push their chest."
 ---
 
 
@@ -61,7 +61,7 @@ description: "Complete defense guide against the Americana from Modified Mount. 
       "name": "When should you tap to the Americana from Modified Mount, and what tap signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain to become severe - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. In training, there is zero benefit to enduring shoulder pressure beyond your comfortable range of motion."
+        "text": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. There is zero benefit to enduring shoulder pressure."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Complete defense guide against the Americana from Modified Mount. 
       "name": "In Modified Mount, the figure-four is locked and your elbow pinned — what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Options are limited but not zero. First, attempt to straighten the arm by driving your hand toward the ceiling using your entire arm's strength - this fights the figure-four structure at its weakest point. Second, turn your entire body aggressively toward the attacker to close the rotation angle, preventing the wrist from traveling toward your hip. Third, attempt to get your elbow off the mat by bridging and shrimping simultaneously to disrupt the fulcrum. If none of these work within the first few seconds, tap immediately rather than allowing continued rotational pressure that risks shoulder injury."
+        "text": "Options are limited but not zero. First, attempt to straighten the arm by driving your hand toward the ceiling using your entire arm's strength - this fights the figure-four structure at its weakest point. Second, turn your entire body aggressively toward the attacker to close the rotation angle, preventing the wrist from traveling toward your hip. Third, attempt to get your elbow off the mat by bridging and shrimping simultaneously to disrupt the fulcrum. If the rotation goes on and none of these stops it at once, tap immediately rather than allowing continued rotational pressure that risks shoulder injury."
       }
     }
   ]
@@ -90,7 +90,7 @@ description: "Complete defense guide against the Americana from Modified Mount. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Modified Mount Defender",
-  "description": "Complete defense guide against the Americana from Modified Mount. Learn recognition cues, escape timing, and arm recovery techniques to survive this shoulder lock.",
+  "description": "Against the Americana from Modified Mount, work on the grip and your arm before any big escape. Keep your elbow on your hip and never push their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Complete defense guide against the Americana from Modified Mount. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Modified Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Modified-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Modified-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Modified-Mount/Defender"
     }
   ]
 }
@@ -262,7 +262,7 @@ Defending the Americana from Modified Mount requires early recognition and immed
 
 <p class="section-subtitle">How do you escape Americana from Modified Mount?</p>
 
-- Straighten the trapped arm forcefully to break the figure-four structure, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
+- Straighten the trapped arm forcefully before the figure-four closes, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
 - Bridge toward the posted leg side during grip establishment and hip escape aggressively to recover closed guard or half guard before the figure-four locks
 - Turn into the opponent by rotating your body toward the attacking side to close the rotation angle, preventing the wrist from traveling toward the hip
 

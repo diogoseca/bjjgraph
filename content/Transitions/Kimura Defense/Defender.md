@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain Kimura control when your opponent defends. Grip retention, angle adjustments, and transition options to keep offensive pressure."
+description: "Holding the Kimura Trap against Kimura Defense, keep the grip deep near their elbow and your chest heavy, shifting your weight as they roll or turn."
 ---
 
 
@@ -61,7 +61,7 @@ description: "How to maintain Kimura control when your opponent defends. Grip re
       "name": "You have the kimura and they bridge and roll forward over the trapped shoulder — what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not fight the roll statically. Maintain your grip connection and follow their rolling momentum by stepping over their body as they rotate. Your goal is to arrive in mount or back control on the other side of the roll with the kimura grip still intact. Plant your far foot wide for base during the transition and keep your chest connected to their back or shoulder throughout. Attempting to block the roll with dead weight usually results in grip failure and positional loss."
+        "text": "Do not fight the roll statically. Keep the grip closed without turning the arm, and follow their rolling momentum by stepping over their body as they rotate. Your goal is to arrive in mount or back control on the other side of the roll with the kimura grip still intact. Plant your far foot wide for base during the transition and keep your chest connected to their back or shoulder throughout. Attempting to block the roll with dead weight usually results in grip failure and positional loss."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "How to maintain Kimura control when your opponent defends. Grip re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense Defender",
-  "description": "How to maintain Kimura control when your opponent defends. Grip retention, angle adjustments, and transition options to keep offensive pressure.",
+  "description": "Holding the Kimura Trap against Kimura Defense, keep the grip deep near their elbow and your chest heavy, shifting your weight as they roll or turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "How to maintain Kimura control when your opponent defends. Grip re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

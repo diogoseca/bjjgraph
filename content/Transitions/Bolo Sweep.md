@@ -4,7 +4,7 @@
 
 ---
 title: "Bolo Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Bolo Sweep from De La Riva Guard. Learn rotational inversion mechanics, back-take finishes, and chain attacks for advanced guard players."
+description: "The Bolo Sweep corkscrews from De La Riva Guard underneath their hooked leg. Depending on how they react, you either sweep them or climb to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bolo Sweep from De La Riva Guard. Learn rotational inve
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bolo Sweep",
-  "description": "Master the Bolo Sweep from De La Riva Guard. Learn rotational inversion mechanics, back-take finishes, and chain attacks for advanced guard players.",
+  "description": "The Bolo Sweep corkscrews from De La Riva Guard underneath their hooked leg. Depending on how they react, you either sweep them or climb to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bolo Sweep from De La Riva Guard. Learn rotational inve
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bolo Sweep", "item": "https://bjjgraph.org/Transitions/Bolo-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Bolo Sweep from De La Riva Guard. Learn rotational inve
   "@type": "DefinedTerm",
   "name": "Bolo Sweep",
   "description": "The Bolo Sweep is a rotational inversion from De La Riva Guard where the bottom player corkscrews underneath the opponent's hooked leg to either sweep them to the floor or climb to back control, forcing a sweep-or-back dilemma.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

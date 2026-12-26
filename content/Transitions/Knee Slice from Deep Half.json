@@ -1,7 +1,7 @@
 {
   "name": "Knee Slice from Deep Half",
   "summary": "The knee slice from deep half guard is a top-player pass that cuts the trapped knee diagonally across the bottom player's body while crossface pressure flattens them, converting deep half top into side control.",
-  "description": "Master the knee slice pass from deep half guard in BJJ. Complete guide covering setup requirements, execution steps, counters, and defensive strategies.",
+  "description": "Knee Slice from Deep Half is a pass for the person on top. Flatten them with a crossface, post your free leg wide and cut the trapped knee across.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Knee Slice from Deep Half Attacker",
-    "description": "Complete attacker guide for the knee slice pass from deep half guard. Setup, execution, timing, and responses to common defensive reactions.",
+    "description": "In the Knee Slice from Deep Half, shoulder pressure weakens their underhook first. Turn your trapped knee out and up, then commit without pausing.",
     "overview": "As the top player in deep half guard, the knee slice pass is your most direct route to side control when you have established sufficient upper body control to begin leg extraction. The technique demands that you first neutralize the bottom player's sweep leverage through crossface pressure and weight distribution, then commit to driving your knee across their body with decisive forward momentum. The critical challenge is managing the brief instability created when your knee lifts to slice, as this is precisely when your opponent will attempt their highest-percentage sweeps. Success requires blending pressure, timing, and commitment into a single coordinated action that overwhelms the guard player's defensive structure.",
     "key_principles": [
       "Establish crossface control before attempting any leg extraction to neutralize sweep mechanics",
@@ -416,7 +416,7 @@
   },
   "defender": {
     "name": "Knee Slice from Deep Half Defender",
-    "description": "Complete defender guide for preventing the knee slice pass from deep half guard bottom. Recognition cues, defensive timing, sweep counters, and guard retention.",
+    "description": "From Deep Half Guard, meet the knee slice by holding your underhook and blocking with a hip frame, or sweep as the knee lifts and their base is weak.",
     "overview": "As the deep half guard bottom player facing a knee slice pass attempt, your primary advantage is the powerful sweep leverage created by your deep positioning underneath the opponent's center of gravity. Your deep underhook on their far leg and your head/shoulder wedge under their hip give you mechanical tools to counter the pass, but only if you recognize the knee slice setup early and respond with the correct timing. The key defensive principle is that the moment the top player lifts their knee to slice, they create a brief window of instability that you can exploit with sweeps, guard transitions, or underhook retention. Your defense should focus on maintaining your deep underhook, recognizing the crossface pressure that precedes the pass, and timing your counters for the transitional moment when the passer is most vulnerable.",
     "key_principles": [
       "Maintain the deep underhook on the far leg at all costs - this is your primary defensive and offensive tool",

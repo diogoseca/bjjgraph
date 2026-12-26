@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack from top with proper base, leg entanglement defense, and finishing techniques."
+description: "Single Leg X-Guard Top means keeping a wide base with your free leg and the caught knee aligned toward them. Balance your weight and fight their grips."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard Top",
-  "description": "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack from top with proper base, leg entanglement defense, and finishing techniques.",
+  "description": "Single Leg X-Guard Top means keeping a wide base with your free leg and the caught knee aligned toward them. Balance your weight and fight their grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack fr
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Single Leg X-Guard Top",
-      "item": "https://bjjgraph.org/Positions/Single-Leg-X-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/X-Guard/Single-Leg-X-Guard/Top"
     }
   ]
 }

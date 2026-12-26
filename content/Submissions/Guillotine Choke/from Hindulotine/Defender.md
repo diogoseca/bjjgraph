@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Hindulotine Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guillotine Choke from Hindulotine (defender): Manage posture and inside hands before the choking arm circles the neck. Interrupt the hand connection before it becomes a closed enclosure."
+description: "Stopping the Guillotine Choke from Hindulotine means hands inside before an arm circles your neck. Keep their hands apart and do not wrench your head back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Guillotine Choke from Hindulotine (defender): Manage posture and i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Hindulotine Defender",
-  "description": "Guillotine Choke from Hindulotine (defender): Manage posture and inside hands before the choking arm circles the neck. Interrupt the hand connection before it becomes a closed enclosure.",
+  "description": "Stopping the Guillotine Choke from Hindulotine means hands inside before an arm circles your neck. Keep their hands apart and do not wrench your head back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Guillotine Choke from Hindulotine (defender): Manage posture and i
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine/Defender"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine/Defender"
     }
   ]
 }

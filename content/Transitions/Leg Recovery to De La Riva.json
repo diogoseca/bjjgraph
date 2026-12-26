@@ -1,7 +1,7 @@
 {
   "name": "Leg Recovery to De La Riva",
   "summary": "Leg Recovery to De La Riva is a guard-recovery transition from leg drag bottom in which you extract your trapped leg through a hip-escape angle and immediately insert a De La Riva hook to re-establish an offensive guard.",
-  "description": "Master Leg Recovery to De La Riva from leg drag bottom. Extract trapped leg, insert DLR hook to re-establish offensive guard with sweeps and back takes.",
+  "description": "Leg Recovery to De La Riva gets you out of leg drag control. Frame on their shoulder, hip escape, circle the trapped leg free and hook it in at once.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Leg Recovery to De La Riva Attacker",
-    "description": "How to execute Leg Recovery to De La Riva in BJJ. Complete guide to extracting your trapped leg and inserting the DLR hook from leg drag bottom.",
+    "description": "Leg Recovery to De La Riva avoids pulling straight back against the drag. Stiff frames make room, your free leg helps, and the hook goes in without a pause.",
     "overview": "Executing Leg Recovery to De La Riva requires converting a compromised leg drag bottom position into an offensive De La Riva guard. The attacker in this context is the bottom player—you are the one initiating the recovery sequence. The technique demands precise coordination between framing, hip movement, leg extraction, and immediate hook insertion. Unlike reactive scrambles that leave you in neutral, this transition deposits you directly into one of the most attack-rich guard systems in modern grappling.\n\nThe biomechanical key is understanding that your trapped leg cannot travel in a straight line back to its starting position. The opponent's grip, body weight, and hip pressure all block direct retraction. Instead, you must create an angle through hip escape that allows the leg to travel in a circular arc, clearing the opponent's control points. This arc movement, combined with your free leg creating space by pushing on their hip or hooking their knee, generates the opening needed for extraction.\n\nOnce the leg is free, the window for re-drag is extremely small—typically under one second. The DLR hook must be inserted as a continuation of the extraction movement, not as a separate action. Treating extraction and hook insertion as one motion is the single most important technical detail that determines success or failure of this transition.",
     "key_principles": [
       "Create frames at shoulder and hip before attempting leg extraction to prevent opponent from settling",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Leg Recovery to De La Riva Defender",
-    "description": "How to defend against Leg Recovery to De La Riva in BJJ. Maintain leg drag control and prevent DLR hook insertion when opponent attempts guard recovery.",
+    "description": "Stopping Leg Recovery to De La Riva as the top player: drive your hips in, drag the freed leg again before the hook lands, or crossface to Side Control.",
     "overview": "As the defender in Leg Recovery to De La Riva, you are the top player maintaining leg drag control while your opponent attempts to extract their trapped leg and establish De La Riva guard. Your objective is to prevent the extraction entirely, or if the leg comes free, to prevent the DLR hook from being inserted. The leg drag position is inherently transitional—you should be advancing toward side control, mount, or back take rather than passively holding the drag. When your opponent begins their recovery attempt, you must recognize it immediately and either shut it down with pressure and re-drags, or accelerate your own advancement to a consolidated position before they can complete the guard recovery.\n\nThe critical defensive window for you is the moment between their leg extraction and hook insertion. If you can prevent the hook from landing behind your knee, their recovery fails and you maintain the passing advantage. This requires constant hip pressure, active grip maintenance on their upper body, and the ability to re-drag their leg the instant it begins to clear. Understanding that your opponent needs both angle and space to extract means that denying either one—through forward pressure, weight settling, or crossface control—shuts down their recovery before it starts.",
     "key_principles": [
       "Maintain constant forward hip pressure to deny the space needed for leg extraction",

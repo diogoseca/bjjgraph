@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock | BJJ Technique | BJJ Graph"
-description: "Entering Aoki Lock Control from Ashi Garami captures an available outward-turned foot while retaining the hip connection. Rehearse the transition without finishing rotation."
+description: "The Aoki Lock is a rotational foot lock that can also stress the knee. From Ashi Garami, the turned-out foot is trapped against the upper body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Entering Aoki Lock Control from Ashi Garami captures an available 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock",
-  "description": "Entering Aoki Lock Control from Ashi Garami captures an available outward-turned foot while retaining the hip connection. Rehearse the transition without finishing rotation.",
+  "description": "The Aoki Lock is a rotational foot lock that can also stress the knee. From Ashi Garami, the turned-out foot is trapped against the upper body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Entering Aoki Lock Control from Ashi Garami captures an available 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Aoki Lock", "item": "https://bjjgraph.org/Transitions/Aoki-Lock" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Entering Aoki Lock Control from Ashi Garami captures an available 
   "@type": "DefinedTerm",
   "name": "Aoki Lock",
   "description": "The Aoki Lock is a rotational foot lock that captures a turned-out foot against the upper body while controlling the leg and hip, potentially stressing both the ankle and knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

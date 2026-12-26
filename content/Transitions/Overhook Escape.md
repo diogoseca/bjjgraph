@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Escape | BJJ Technique | BJJ Graph"
-description: "Master Overhook Escape from New York Control. Step-by-step arm extraction mechanics with timing cues and spiral motion technique for rubber guard defense."
+description: "The Overhook Escape frees your arm from New York Control. Widen your knees, wait for their grip to adjust, turn your shoulder forward and drive elbow to hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Overhook Escape from New York Control. Step-by-step arm ext
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Escape",
-  "description": "Master Overhook Escape from New York Control. Step-by-step arm extraction mechanics with timing cues and spiral motion technique for rubber guard defense.",
+  "description": "The Overhook Escape frees your arm from New York Control. Widen your knees, wait for their grip to adjust, turn your shoulder forward and drive elbow to hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Overhook Escape from New York Control. Step-by-step arm ext
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Escape", "item": "https://bjjgraph.org/Transitions/Overhook-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Overhook Escape from New York Control. Step-by-step arm ext
   "@type": "DefinedTerm",
   "name": "Overhook Escape",
   "description": "Overhook Escape is the top player's primary defense against New York Control, freeing the trapped arm from the rubber-guard overhook through a forward shoulder rotation and elbow-to-hip spiral before clearing the leg and recovering position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

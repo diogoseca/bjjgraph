@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognition cues, grip fighting defense, and escape techniques to prevent the choke and recover guard position."
+description: "Against the Bow and Arrow Choke from Rodeo Ride, peel the collar grip with both hands. Keep your legs tucked so the far one is not taken, or sit to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rodeo Ride Defender",
-  "description": "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognition cues, grip fighting defense, and escape techniques to prevent the choke and recover guard position.",
+  "description": "Against the Bow and Arrow Choke from Rodeo Ride, peel the collar grip with both hands. Keep your legs tucked so the far one is not taken, or sit to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride/Defender"
     }
   ]
 }
@@ -303,9 +303,9 @@ Defending the Bow and Arrow Choke from Rodeo Ride demands early recognition of t
 <p class="section-subtitle">How do you escape Bow and Arrow Choke from Rodeo Ride?</p>
 
 - Sit-back to closed guard recovery during the attacker's grip transition phase when near-arm control is released
-- Granby roll away from the choking direction to invert and face the attacker, breaking the bow and arrow angle
+- Granby roll away from the choking direction to invert and face the attacker, only while the collar grip is still shallow; with a deep collar the roll tightens the choke
 - Two-on-one collar grip strip followed by immediate turtle re-establishment with improved defensive posture
-- Explosive stand-up when the attacker commits both hands to collar and leg grips, sacrificing their Rodeo Ride base
+- Stand-up in the moment the attacker lets go to reach for the leg, while the collar grip is still shallow; once both grips are in, tap
 
 
 </section>

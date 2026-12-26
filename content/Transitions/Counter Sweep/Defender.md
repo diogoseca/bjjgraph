@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Counter Sweep in BJJ. Recognition cues, defensive options, and escape strategies when your sweep is countered."
+description: "When a Counter Sweep reads your attack from guard, drop the sweep early: frame on their arms or shoulders, shrimp back and get your legs in between."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Counter Sweep in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep Defender",
-  "description": "How to defend against Counter Sweep in BJJ. Recognition cues, defensive options, and escape strategies when your sweep is countered.",
+  "description": "When a Counter Sweep reads your attack from guard, drop the sweep early: frame on their arms or shoulders, shrimp back and get your legs in between.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Counter Sweep in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

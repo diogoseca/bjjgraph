@@ -1,7 +1,7 @@
 {
   "name": "50-50 Guard to Inside Ashi",
   "summary": "The 50-50 Guard to Inside Ashi transition extracts your inside leg from the symmetrical 50-50 entanglement and drives it across the opponent's near hip to establish dominant inside ashi-garami with superior heel control.",
-  "description": "Learn the 50-50 Guard to Inside Ashi transition. Extract from symmetrical entanglement to superior heel control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From 50-50 Guard to Inside Ashi-Garami: hold the heel, wait until their hip pressure drops, then pull your inside leg free and drive it across the hip.",
   "tags": [
     "bjj",
     "transition",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "50-50 Guard to Inside Ashi Attacker",
-    "description": "How to execute 50-50 Guard to Inside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The 50-50 Guard to Inside Ashi breaks a mirrored tangle. Free your inside leg, drive it across their near hip, then face the trapped leg and tighten up.",
     "overview": "The 50-50 Guard to Inside Ashi transition represents a critical pathway for escaping the symmetrical stalemate that often characterizes 50-50 engagements. When both practitioners mirror each other's leg entanglement, neither has clear offensive advantage. This transition breaks that parity by extracting your inside leg from the entanglement and repositioning it across your opponent's hip, converting from mirror configuration to the dominant inside ashi-garami position.\n\nThe technique requires understanding the precise moment when your opponent's grip loosens or their hip pressure decreases. Rather than fighting against the 50-50 structure, you use hip movement and angle changes to slip your inside leg free while maintaining control of their trapped leg. The transition happens in a fluid motion - as your inside leg clears their leg structure, it immediately drives across their hip to establish the inside ashi frame.\n\nThis transition is particularly valuable against opponents who play defensive 50-50, hiding their heel and refusing to engage. By converting to inside ashi, you gain superior heel access, better control over their hip movement, and a direct pathway to submissions like straight ankle locks and heel hooks. The position also opens transitions to more advanced entanglements like honey hole or saddle that are difficult to access from standard 50-50.",
     "key_principles": [
       "Timing over force: execute when opponent's hip pressure decreases or their grip momentarily loosens rather than muscling through their control",
@@ -369,7 +369,7 @@
   },
   "defender": {
     "name": "50-50 Guard to Inside Ashi Defender",
-    "description": "How to defend against 50-50 Guard to Inside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the 50-50 Guard to Inside Ashi, follow their hip escape with your own and strip the grip on your heel, or counter with a heel hook on theirs.",
     "overview": "Defending the 50-50 Guard to Inside Ashi transition requires understanding that your opponent is attempting to break the symmetrical parity of 50-50 in their favor. The moment they begin extracting their inside leg, your defensive window is extremely short - once their leg clears and drives across your hip, you are in a significantly worse position with your heel exposed and their control structure established. Successful defense demands early recognition, immediate hip pressure maintenance, and decisive counter-action.\n\nThe defender's primary advantage is that the attacker must release structural elements of the 50-50 to execute this transition, creating brief vulnerability windows. During the hip escape and leg extraction phase, the attacker's control temporarily weakens as they redistribute their body weight. This is your opportunity to either maintain the 50-50 mirror by matching their movement, counter-attack their exposed heel, or drive forward to collapse their transition space before they establish inside ashi.\n\nThe key defensive mindset is prevention over reaction. Once inside ashi is fully established, your defensive options narrow dramatically and you face immediate submission threats. Every defensive action should focus on stopping the transition during the extraction phase rather than trying to escape after inside ashi is consolidated. Understanding the attacker's sequence allows you to identify the exact moments where defensive intervention is most effective.",
     "key_principles": [
       "Constant hip pressure: maintain heavy forward hip drive to prevent opponent from creating the space needed to extract their inside leg from the entanglement",

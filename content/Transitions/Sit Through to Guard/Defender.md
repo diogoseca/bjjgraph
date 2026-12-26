@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sit Through to Guard in BJJ. Recognition cues, prevention strategies, and counters to maintain turtle top control."
+description: "Stopping a Sit Through to Guard from turtle top means sprawling to flatten their posting arm, digging a far underhook or circling with the turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through to Guard Defender",
-  "description": "How to defend against Sit Through to Guard in BJJ. Recognition cues, prevention strategies, and counters to maintain turtle top control.",
+  "description": "Stopping a Sit Through to Guard from turtle top means sprawling to flatten their posting arm, digging a far underhook or circling with the turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

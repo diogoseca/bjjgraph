@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Hold. Recognition cues, defensive timing, escape paths, and survival strategies for BJJ practitioners facing this blood choke."
+description: "The North-South Choke from Ushiro Kesa Gatame needs an arm beneath your neck. Tuck your chin and shrug early, then bridge and turn in while their hips move."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
       "name": "Why is it essential to tap early when caught in a fully locked North-South Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The North-South Choke is a bilateral blood choke that compresses both carotid arteries simultaneously, restricting blood flow to the brain. Once fully locked, unconsciousness can occur within 4-8 seconds. Unlike joint locks where you have some time to assess the pressure and escape, blood chokes give very little warning before causing blackout. Repeated episodes of training unconsciousness carry cumulative neurological risk. Tapping early preserves your health and allows you to train another day and improve your defensive timing."
+        "text": "The North-South Choke is a bilateral blood choke that compresses both carotid arteries simultaneously, restricting blood flow to the brain. Once fully locked, unconsciousness can occur within 4-8 seconds. Blood chokes give very little warning before causing blackout. Repeated episodes of training unconsciousness carry cumulative neurological risk. Tapping early preserves your health and allows you to train another day and improve your defensive timing."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
       "name": "Your bridge fails and the choke is partially locked—what is your next defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the bridge fails and the arm is partially threaded, immediately shift to grip fighting. Target the attacker's choking hand or wrist with both hands and attempt to pull it free before they establish the locking grip. Simultaneously hip escape to create angle that reduces the depth of the arm beneath your neck. If you cannot strip the grip within 2-3 seconds and you feel bilateral pressure building on both sides of your neck, tap immediately rather than continuing to fight a deteriorating position."
+        "text": "If the bridge fails and the arm is partially threaded, immediately shift to grip fighting. Target the attacker's choking hand or wrist with both hands and attempt to pull it free before they establish the locking grip. Simultaneously hip escape to create angle that reduces the depth of the arm beneath your neck. If you cannot strip the grip and you feel bilateral pressure building on both sides of your neck, tap immediately rather than continuing to fight a deteriorating position."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Ushiro Kesa Gatame Defender",
-  "description": "Defend and escape the North-South Choke from Ushiro Kesa Gatame Hold. Recognition cues, defensive timing, escape paths, and survival strategies for BJJ practitioners facing this blood choke.",
+  "description": "The North-South Choke from Ushiro Kesa Gatame needs an arm beneath your neck. Tuck your chin and shrug early, then bridge and turn in while their hips move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -266,7 +266,7 @@ Defending the North-South Choke from Ushiro Kesa Gatame Hold requires early reco
 - **When to use**: When the attacker begins walking their hips from reverse scarf toward north-south and their base is momentarily compromised by the movement
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates space to insert knee between bodies and recover half guard, completely disrupting the choke sequence
-- **Risk**: Medium risk - explosive bridge may fail if attacker maintains heavy pressure, spending energy without improvement
+- **Risk**: Medium risk - explosive bridge may fail if attacker maintains heavy pressure, spending energy without improvement; if the choke closes on both sides of your neck, tap
 
 ### 3. Frame against chest and hip escape to create distance before choke locks
 
@@ -331,7 +331,7 @@ Frame against the attacker's chest and hip escape to create sufficient distance 
 ### 2. Attempting to bench press the attacker off using upper body strength once the choke is locked
 
 - **Consequence**: Wastes critical energy without creating meaningful space. The attacker's entire body weight is driving the choke through structural alignment, and arm pushing cannot overcome this. Meanwhile, the choke continues compressing your carotid arteries.
-- **Correction**: If the choke is locked, the priority is to address the choking arm grip specifically - try to strip the grip, pull the arm out, or create space by hip escaping. If none of these work within 2-3 seconds, tap immediately. Do not fight a locked choke with pushing strength.
+- **Correction**: If the choke is locked, the priority is to address the choking arm grip specifically - try to strip the grip, pull the arm out, or create space by hip escaping. If you cannot loosen it at once, tap immediately. Do not fight a locked choke with pushing strength.
 
 ### 3. Panicking and thrashing wildly when feeling the choking pressure on the neck
 
@@ -357,10 +357,10 @@ Frame against the attacker's chest and hip escape to create sufficient distance 
 Partner slowly demonstrates the choke setup from reverse scarf hold while defender practices identifying each recognition cue: arm movement, hip shift, shoulder drop. Partner pauses at each stage so defender can verbalize what they feel and what defensive response is appropriate. Build pattern recognition before adding any defensive technique.
 
 **Phase 2: Defensive Technique Isolation** - Practicing specific defenses against each stage of the attack
-Isolate each defensive response: chin tuck and hand fighting against arm threading, bridging during hip transition, grip stripping against locked position. Partner provides 30% resistance and resets after each successful defense. Repeat each technique 15-20 times before progressing.
+Isolate each defensive response: chin tuck and hand fighting against arm threading, bridging during hip transition, grip stripping against the closed grip, which partner does not squeeze. Partner provides 30% resistance and resets after each successful defense. Repeat each technique 15-20 times before progressing.
 
 **Phase 3: Progressive Resistance Defense** - Connecting defensive techniques against increasing resistance
-Partner executes the full choke sequence at 50-70% speed and intensity while defender chains defensive responses together. If hand fighting fails, transition to bridge. If bridge fails, transition to grip strip. If grip strip fails, tap. Develop the ability to flow between defensive options based on what the attacker gives you.
+Partner executes the full choke sequence at 50-70% speed and closes it slowly, while defender chains defensive responses together. If hand fighting fails, transition to bridge. If bridge fails, transition to grip strip. If grip strip fails, tap. Develop the ability to flow between defensive options based on what the attacker gives you.
 
 **Phase 4: Live Positional Sparring** - Full resistance defense from reverse scarf hold
 Begin positional rounds from reverse scarf hold with attacker hunting the north-south choke at full resistance. Defender uses all available tools to prevent the choke and escape. Emphasize early recognition and early defensive action. Track success rates and identify which defensive stage needs the most improvement.

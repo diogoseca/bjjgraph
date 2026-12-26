@@ -1,6 +1,6 @@
 ---
 title: "Recognize the opening | BJJ Learning | BJJ Graph"
-description: "Find usable moments during a grip change, weight shift, or transition. Practice recognizing when an opening begins and ends without relying on speed or a lucky guess."
+description: "Timing Windows are temporary changes in balance, contact or position that make an action available. A knee lifts, or a hand leaves its post, and it opens."
 tags: ["bjj", "strategy", "timing", "transitions", "awareness", "offensive-timing"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "timing", "transitions", "awareness", "offensive-timin
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Recognize the opening",
-  "description": "Find usable moments during a grip change, weight shift, or transition. Practice recognizing when an opening begins and ends without relying on speed or a lucky guess.",
+  "description": "Timing Windows are temporary changes in balance, contact or position that make an action available. A knee lifts, or a hand leaves its post, and it opens.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Timing-Windows",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "timing", "transitions", "awareness", "offensive-timin
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Recognize the opening", "item": "https://bjjgraph.org/Learning/Timing-Windows"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "timing", "transitions", "awareness", "offensive-timin
   "@type": "DefinedTerm",
   "name": "Recognize the opening",
   "description": "A timing window is a temporary change in balance, contact, or position that makes a particular action available.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

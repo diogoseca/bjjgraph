@@ -4,7 +4,7 @@
 
 ---
 title: "Re-pull Half Guard from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to safely retreat from dogfight to half guard with proper frames and retention."
+description: "The Re-pull Half Guard from Dogfight is a chosen retreat when the underhook fight is slipping. Frame with your knee, post a hand and sit back onto your side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-pull Half Guard from Dogfight",
-  "description": "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to safely retreat from dogfight to half guard with proper frames and retention.",
+  "description": "The Re-pull Half Guard from Dogfight is a chosen retreat when the underhook fight is slipping. Frame with your knee, post a hand and sit back onto your side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Re-pull Half Guard from Dogfight", "item": "https://bjjgraph.org/Transitions/Re-pull-Half-Guard-from-Dogfight" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to 
   "@type": "DefinedTerm",
   "name": "Re-pull Half Guard from Dogfight",
   "description": "The Re-pull Half Guard from Dogfight is a deliberate, frame-first retreat in which the bottom player disengages a deteriorating dogfight scramble and re-establishes a structured half guard—knee shield and distance intact—rather than being driven flat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

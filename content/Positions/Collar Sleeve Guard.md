@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve Guard | BJJ Position Guide | BJJ Graph"
-description: "Master collar sleeve guard in BJJ. Comprehensive guide covering grip control, off-balancing mechanics, sweeps, and triangle setups with strategic analysis for competition."
+description: "Collar Sleeve Guard is a gi open guard pairing a cross-collar grip with a sleeve grip on the same side. The uneven pull breaks posture and feeds sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master collar sleeve guard in BJJ. Comprehensive guide covering gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve Guard",
-  "description": "Master collar sleeve guard in BJJ. Comprehensive guide covering grip control, off-balancing mechanics, sweeps, and triangle setups with strategic analysis for competition.",
+  "description": "Collar Sleeve Guard is a gi open guard pairing a cross-collar grip with a sleeve grip on the same side. The uneven pull breaks posture and feeds sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master collar sleeve guard in BJJ. Comprehensive guide covering gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Sleeve Guard", "item": "https://bjjgraph.org/Positions/Collar-Sleeve-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master collar sleeve guard in BJJ. Comprehensive guide covering gr
   "@type": "DefinedTerm",
   "name": "Collar Sleeve Guard",
   "description": "Collar sleeve guard is a gi open guard where the bottom player pairs a cross-collar grip with a same-side sleeve grip, using the asymmetric grip structure to break posture, control distance, and chain sweeps with triangle attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

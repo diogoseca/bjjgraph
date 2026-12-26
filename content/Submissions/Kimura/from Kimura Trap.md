@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kimura Trap | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finishing the shoulder lock from figure-four control with attacking and defensive strategies."
+description: "The Kimura from Kimura Trap is finished from underneath. Lock their near leg in half guard, come up on your elbow and paint their hand behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kimura Trap",
-  "description": "Master the Kimura from Kimura Trap in BJJ. Complete guide to finishing the shoulder lock from figure-four control with attacking and defensive strategies.",
+  "description": "The Kimura from Kimura Trap is finished from underneath. Lock their near leg in half guard, come up on your elbow and paint their hand behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@type": "DefinedTerm",
   "name": "Kimura from Kimura Trap",
   "description": "The Kimura from Kimura Trap is a figure-four shoulder lock finished from underneath: the bottom player who owns the grip rotates the opponent's trapped arm behind their back, attacking the glenohumeral joint while the half guard entanglement denies the escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -224,7 +224,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 
 - Create counter-movement through bridging toward the Kimura side to disrupt the attacker's angle and pressure
 
-- Tap immediately when you feel sharp shoulder pain or when your hand has been driven past your hip line and you cannot stop the rotation
+- Tap immediately when you cannot stop the rotation, at the latest when your hand is driven past your hip line; do not wait for shoulder pain
 
 - Never sacrifice neck exposure or back position while defending the Kimura—compound problems are worse than a single submission threat
 
@@ -248,7 +248,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 
 - Straighten the trapped arm to break the figure-four grip configuration, then immediately pull the arm to your chest and recover half guard by inserting a knee shield between your body and the attacker
 
-- Bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
+- Before the arm turns, bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
 
 - Use your free arm to push the attacker's hip away while shrimping in the opposite direction, creating enough space to extract your trapped arm or insert your legs for guard recovery
 
@@ -264,7 +264,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 **Come-Up Finish From Bottom**: The standard bottom finish. Hip-escape onto the near side, post on the near elbow and come up until your chest faces the trapped arm, then drive the wrist behind their back as your torso turns. The half guard or lockdown holds their base so they cannot follow the rotation or drive you flat. (When to use: The default whenever you own the grip from Kimura Trap Bottom and can get your hips off the mat.)
 
 
-**Rolling Kimura from Bottom**: From Kimura Trap Bottom, using hip elevation and the opponent's forward pressure to roll them over while maintaining the figure-four grip. The rolling momentum generates rotational force on the shoulder as you arrive in top position with the finish already loaded. (When to use: When the opponent drives forward aggressively, providing momentum that can be redirected into the roll.)
+**Rolling Kimura from Bottom**: From Kimura Trap Bottom, using hip elevation and the opponent's forward pressure to roll them over while maintaining the figure-four grip. Hold the grip still while you roll, because the roll itself loads the shoulder. Go on slowly once you have arrived in top position. (When to use: When the opponent drives forward aggressively, providing momentum that can be redirected into the roll.)
 
 
 **Lockdown Hold Finish**: Close the lockdown on the trapped leg before rotating, so the opponent cannot post out or step over as the shoulder loads. The legs do the holding that a top player would do with chest weight, which makes this the highest-percentage version against a heavier opponent. (When to use: Against a bigger, base-heavy opponent who would otherwise simply flatten you and wait.)

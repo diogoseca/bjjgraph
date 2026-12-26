@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement."
+description: "The Reverse Mount Transition slides you from North-South to sit on their torso facing their legs. Shift your weight to their hips and sit up without turning."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Transition",
-  "description": "Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement.",
+  "description": "The Reverse Mount Transition slides you from North-South to sit on their torso facing their legs. Shift your weight to their hips and sit up without turning.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Mount Transition", "item": "https://bjjgraph.org/Transitions/Reverse-Mount-Transition" }
   ]
 }
@@ -43,8 +43,8 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Reverse Mount Transition",
-  "description": "The Reverse Mount Transition is a North-South-to-reverse-mount spin where the top player rotates 180 degrees to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Reverse Mount Transition is a North-South-to-reverse-mount slide where the top player moves down, without turning, to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -61,7 +61,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
 
 <section id="overview" class="content-section">
 
-**The Reverse Mount Transition is a North-South-to-reverse-mount spin where the top player rotates 180 degrees to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.**
+**The Reverse Mount Transition is a North-South-to-reverse-mount slide where the top player moves down, without turning, to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.**
 
 The Reverse Mount Transition is a strategic positional advancement that converts North-South control into reverse mount, positioning you facing your opponent's legs while seated on their torso. This transition creates immediate access to armbar attacks on both arms and offers superior control of the opponent's lower body movements compared to standard mount. The position is particularly valuable when the opponent defends North-South submissions effectively, as it shifts the attack angle entirely.
 
@@ -114,7 +114,7 @@ The transition requires precise weight management and timing. Moving from North-
 
 - Secure hip control with your legs before releasing North-South chest pressure to eliminate the vulnerability window
 
-- Use a spinning motion rather than stepping over to maintain balance and continuous contact
+- Use a sliding motion rather than stepping over to maintain balance and continuous contact
 
 - Establish reverse mount low on the opponent's hips to minimize bridge effectiveness and prevent forward rolls
 
@@ -134,7 +134,7 @@ The transition requires precise weight management and timing. Moving from North-
 
 - **Initiate leg positioning for hip control**: As your hips reach the opponent's waist level, begin bringing your legs around to frame against thei...
 
-- **Complete the 180-degree spin**: Execute the spinning motion to fully rotate your body 180 degrees from the original North-South orie...
+- **Sit up into reverse mount**: Sit up without turning: from North-South you already face their legs. Your seat should land on the o...
 
 - **Secure immediate arm control**: Immediately upon achieving the seated reverse mount position, locate and control both of the opponen...
 
@@ -170,15 +170,15 @@ The transition requires precise weight management and timing. Moving from North-
 
 - Maintain active arms with elbows tight to prevent isolation - free arms are your primary tool for frames during the transition window
 
-- Time your bridge and hip escape to coincide with the opponent's weight shift, when their pressure is lightest during the spin
+- Time your bridge and hip escape to coincide with the opponent's weight shift, when their pressure is lightest during the slide
 
 - Create frames against their hips immediately when you feel them sliding toward your waist from North-South
 
-- Insert a knee between your bodies during the spin to prevent them from completing the mount and recover half guard
+- Insert a knee between your bodies during the slide to prevent them from completing the mount and recover half guard
 
 - Never remain passive in North-South bottom - continuous defensive activity makes the transition harder to initiate
 
-- Turn toward the opponent during the spin rather than away, as turning away exposes your back for potential back takes
+- Turn toward the opponent during the slide rather than away, as turning away exposes your back for potential back takes
 
 
 ### Recognition Cues
@@ -186,9 +186,9 @@ The transition requires precise weight management and timing. Moving from North-
 
 - Opponent's chest pressure shifts from your sternum toward your abdomen, indicating they are sliding their weight toward your hips
 
-- You feel the opponent's knees and legs beginning to move around your head and shoulder area as they initiate the rotation
+- You feel the opponent's knees and legs beginning to move around your head and shoulder area as they initiate the slide
 
-- The opponent releases or loosens their arm control from North-South, indicating they are preparing to use their hands for the spinning transition
+- The opponent releases or loosens their arm control from North-South, indicating they are preparing to use their hands for the sliding transition
 
 - Chest-to-chest pressure momentarily decreases as the opponent transfers weight from their upper body to their hips during the slide
 
@@ -196,11 +196,11 @@ The transition requires precise weight management and timing. Moving from North-
 ### Defensive Options
 
 
-- **Bridge and hip escape during the weight transfer: As the opponent shifts from chest pressure toward your hips, bridge explosively and shrimp your hips away to create distance and prevent them from settling into the mounted position** - When: Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the spin is completed
+- **Bridge and hip escape during the weight transfer: As the opponent shifts from chest pressure toward your hips, bridge explosively and shrimp your hips away to create distance and prevent them from settling into the mounted position** - When: Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the slide is completed
 
-- **Forearm frame against hips: Establish strong forearm frames against the opponent's hips as they slide toward your waist, creating a structural barrier that prevents them from completing the seated mount position** - When: When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full spin
+- **Forearm frame against hips: Establish strong forearm frames against the opponent's hips as they slide toward your waist, creating a structural barrier that prevents them from completing the seated mount position** - When: When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full slide
 
-- **Knee insertion to half guard: As the opponent spins, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount** - When: During the middle of the opponent's spinning motion when there is momentary space between your torso and their rotating body
+- **Knee insertion to half guard: As the opponent slides, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount** - When: During the middle of the opponent's sliding motion when there is momentary space between your torso and their moving body
 
 
 </section>
@@ -211,10 +211,10 @@ The transition requires precise weight management and timing. Moving from North-
 ## Variations
 
 
-**Arm-trap reverse mount entry**: Secure a kimura grip or double wrist control before initiating the spin, bringing the trapped arm with you as you transition. This eliminates one potential frame and provides an immediate submission target upon achieving the position. (When to use: When you have already isolated an arm from North-South and the opponent is defending the kimura effectively)
+**Arm-trap reverse mount entry**: Secure a kimura grip or double wrist control before initiating the slide, bringing the trapped arm with you as you transition. This eliminates one potential frame and provides an immediate submission target upon achieving the position. (When to use: When you have already isolated an arm from North-South and the opponent is defending the kimura effectively)
 
 
-**Quick spin to armbar**: Rather than establishing reverse mount as a control position, use the spinning motion to immediately attack an armbar. As you spin, catch an arm and fall directly into the armbar finish without pausing in the mounted position. (When to use: When the opponent's arms are extended and vulnerable, or when you want to capitalize on surprise before they can establish defense)
+**Quick slide to armbar**: Rather than establishing reverse mount as a control position, use the sliding motion to immediately attack an armbar. As you slide, catch an arm and fall directly into the armbar finish without pausing in the mounted position. (When to use: When the opponent's arms are extended and vulnerable, or when you want to capitalize on surprise before they can establish defense)
 
 
 **Reverse mount to S-mount transition**: Use reverse mount as a brief transitional position to access S-mount for belly-down armbar attacks. After achieving reverse mount, immediately transition to S-mount by bringing one leg across the opponent's face. (When to use: When seeking higher percentage armbar finishes or when the opponent is defending the standard reverse mount armbar attacks)

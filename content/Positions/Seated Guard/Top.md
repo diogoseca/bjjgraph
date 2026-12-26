@@ -4,7 +4,7 @@
 
 ---
 title: "Seated Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master passing Seated Guard in BJJ. Strategic guide covering distance management, grip control, and passing sequences. 55% pass success at advanced level."
+description: "Seated Guard Top has you facing an opponent who sits upright. Control the legs and the distance first, then come in with the Knee Slice Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master passing Seated Guard in BJJ. Strategic guide covering dista
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seated Guard Top",
-  "description": "Master passing Seated Guard in BJJ. Strategic guide covering distance management, grip control, and passing sequences. 55% pass success at advanced level.",
+  "description": "Seated Guard Top has you facing an opponent who sits upright. Control the legs and the distance first, then come in with the Knee Slice Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master passing Seated Guard in BJJ. Strategic guide covering dista
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Seated Guard Top",
-      "item": "https://bjjgraph.org/Positions/Seated-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Seated-Guard/Top"
     }
   ]
 }

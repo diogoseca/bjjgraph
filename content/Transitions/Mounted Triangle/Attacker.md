@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mounted Triangle in BJJ. Attacking perspective with setup from Modified Mount, execution steps, and counter management."
+description: "The Mounted Triangle swings your posted leg over their head from Modified Mount. Isolate an arm first, close a figure four and hug that arm to your chest."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
     {
       "@type": "HowToStep",
       "name": "Insert the choking leg",
-      "text": "Swing your posted leg over opponent's head, keeping the knee bent and driving the back of your knee across the side of their neck. The blade of your calf should land directly on their carotid artery on the far side of their neck.",
+      "text": "Swing your posted leg over opponent's head, keeping the knee bent and driving the back of your knee across the side of their neck. Your calf should come to rest behind their neck, with your thigh tight against the side of it.",
       "position": 3
     },
     {
@@ -95,7 +95,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
       "name": "Mounted Triangle, locked: what angle do you make to their body?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your body should form approximately a 90-degree angle perpendicular to their body for maximum choking efficiency. This angle positions the blade of your calf directly across the carotid arteries while their trapped shoulder compresses the opposite side. Remaining square reduces leverage by spreading pressure across the throat rather than focusing on the arteries."
+        "text": "Your body should form approximately a 90-degree angle perpendicular to their body for maximum choking efficiency. This angle presses your thigh against one side of their neck while their trapped shoulder compresses the opposite side. Remaining square reduces leverage by spreading pressure across the throat rather than focusing on the arteries."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Attacker",
-  "description": "How to execute Mounted Triangle in BJJ. Attacking perspective with setup from Modified Mount, execution steps, and counter management.",
+  "description": "The Mounted Triangle swings your posted leg over their head from Modified Mount. Isolate an arm first, close a figure four and hug that arm to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -237,7 +237,7 @@ The Mounted Triangle represents one of the most dominant submission setups in Br
 - Maintain heavy chest-to-chest pressure throughout transition to prevent opponent escaping during leg swing
 - Control the trapped arm at the wrist or elbow to prevent hitchhiker escape and posturing
 - Cut the angle by walking your hips perpendicular to opponent's body for maximum choking pressure
-- Lock the triangle high on the neck with the blade of your calf across the carotid arteries
+- Lock the triangle high on the neck with your calf across the back of it and your thigh tight against the side
 - Use your free leg to post for base adjustments and to prevent rolling escapes
 
 
@@ -267,7 +267,7 @@ The Mounted Triangle represents one of the most dominant submission setups in Br
 
 1. **Isolate the arm**: From Modified Mount, control opponent's arm on the posted leg side by gripping their wrist with your same-side hand. Pull the arm across their centerline while maintaining heavy chest pressure to prevent them retracting the elbow.
 2. **Create angle**: Shift your hips toward the trapped arm side, walking your knees and hips perpendicular to their body. Your hip should slide under their isolated shoulder while your chest maintains pressure on their face and neck area.
-3. **Insert the choking leg**: Swing your posted leg over opponent's head, keeping the knee bent and driving the back of your knee across the side of their neck. The blade of your calf should land directly on their carotid artery on the far side of their neck.
+3. **Insert the choking leg**: Swing your posted leg over opponent's head, keeping the knee bent and driving the back of your knee across the side of their neck. Your calf should come to rest behind their neck, with your thigh tight against the side of it.
 4. **Secure figure-four lock**: Immediately lock your ankles in figure-four configuration by placing the ankle of your choking leg in the crook of your opposite knee. Squeeze your knees together to close any space around opponent's neck.
 5. **Control trapped arm**: Secure the trapped arm by hugging it to your chest or gripping the wrist and pulling it across your body. This arm must stay inside the triangle—if it escapes, the choke fails and you may lose position.
 6. **Cut angle and finish**: Walk your hips to increase the perpendicular angle to opponent's body while pulling their head down with your hands behind their skull. Squeeze your thighs together and drive your hips upward into their neck for the strangle.

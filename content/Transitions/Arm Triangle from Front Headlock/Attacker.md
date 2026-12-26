@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Front Headlock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Triangle from Front Headlock in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Arm Triangle from Front Headlock is a no-gi choke. Push their near arm to their neck, thread your arm deeper and finish from Side Control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Arm Triangle from Front Headlock in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Front Headlock Attacker",
-  "description": "How to execute Arm Triangle from Front Headlock in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Arm Triangle from Front Headlock is a no-gi choke. Push their near arm to their neck, thread your arm deeper and finish from Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Arm Triangle from Front Headlock in BJJ. Attacking 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

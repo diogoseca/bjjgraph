@@ -79,7 +79,7 @@ description: "Link short sequences of positions with clear control checkpoints a
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Position Chains", "item": "https://bjjgraph.org/Principles/Position-Chains"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Link short sequences of positions with clear control checkpoints a
   "@type": "DefinedTerm",
   "name": "Position Chains",
   "description": "Position chains link a few positional transitions so each landing supplies the control and starting point needed for the next move.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

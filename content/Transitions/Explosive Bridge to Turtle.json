@@ -1,7 +1,7 @@
 {
   "name": "Explosive Bridge to Turtle",
   "summary": "The Explosive Bridge to Turtle is an emergency escape from the mounted crucifix that uses an explosive hip bridge to disrupt the opponent's base, free a trapped arm, and turn to turtle—trading a near-inescapable position for a recoverable one.",
-  "description": "Master the Explosive Bridge to Turtle escape from Mounted Crucifix in BJJ. Emergency escape with bridge mechanics, arm extraction, and turtle recovery sequence.",
+  "description": "The Explosive Bridge to Turtle is an emergency exit from Mounted Crucifix: bridge toward your trapped arm, rip it loose and turn onto your knees.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Explosive Bridge to Turtle Attacker",
-    "description": "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For the Explosive Bridge to Turtle, pull your heels in, tuck your chin and drive your hips toward the trapped arm. Drag it free and keep rolling to knees.",
     "overview": "The Explosive Bridge to Turtle represents a critical emergency escape from one of the most dangerous positions in Brazilian Jiu-Jitsu - the mounted crucifix. When trapped in mounted crucifix with arms isolated by the opponent's legs, traditional mount escapes become nearly impossible, making this explosive technique essential for survival. The fundamental premise involves generating maximum hip power through a violent bridging motion, specifically timed to disrupt the opponent's balance and create enough space to turn into the turtle position.\n\nStrategically, this escape prioritizes extracting yourself from immediate submission danger rather than achieving a dominant position. The mounted crucifix leaves you vulnerable to chokes, armbars, and strikes with minimal defensive capability since your arms are trapped. Transitioning to turtle, while not ideal, removes the arm entanglement and provides access to guard recovery, stand-up escapes, and rolling attacks. The explosive nature of this technique exploits brief windows when the opponent commits weight forward for attacks or adjusts their position.\n\nThe technique requires precise timing and total commitment - half-hearted attempts fail and waste energy. Ideally executed when the opponent shifts weight to set up submissions, the explosive bridge catches them off-balance and creates the rotational momentum needed to free trapped arms and complete the turn to turtle. Understanding this escape's place in the defensive hierarchy is crucial: it represents a calculated retreat to a recoverable position rather than a reversal attempt.",
     "key_principles": [
       "Explosive power generation from hips must be total commitment - half-measures fail against stable mounted crucifix control",
@@ -284,12 +284,12 @@
       },
       {
         "question": "Mounted Crucifix bottom, choke grip already set: what do you do first?",
-        "answer": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized.",
+        "answer": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized. If the choke presses on both sides of your neck and you cannot relieve it at once, tap.",
         "answer_line": "Strip the choke grip first",
         "distractors": {
           "plausible": [
             "Bridge explosively right away",
-            "Tap and reset position"
+            "Turn to your knees first"
           ],
           "trap": [
             "Bridge hard to break the grip"
@@ -376,7 +376,7 @@
   },
   "defender": {
     "name": "Explosive Bridge to Turtle Defender",
-    "description": "How to defend against Explosive Bridge to Turtle in BJJ. Recognition cues, defensive options, and strategies for maintaining mounted crucifix control.",
+    "description": "From Mounted Crucifix, you counter the Explosive Bridge to Turtle by dropping your chest, squeezing your knees on the arms or following to their back.",
     "overview": "As the top player in mounted crucifix, your opponent's most likely explosive escape involves a powerful bridge combined with arm extraction to reach turtle position. Understanding this escape attempt from the defender's perspective means recognizing the precursors, maintaining control through the explosion, and capitalizing on failed attempts or transitioning to back control when they partially succeed. Your primary objective is maintaining the mounted crucifix - one of BJJ's most dominant attacking platforms - while your secondary objective is converting any escape attempt into back control rather than allowing clean turtle recovery.\n\nThe defender's role here is counterintuitive because you are actually the top player maintaining dominant position. Your defensive task is preventing the bottom player's escape rather than escaping yourself. This requires understanding the biomechanics of the explosive bridge, recognizing timing windows where your control is most vulnerable, and having prepared responses that either shut down the escape entirely or flow into secondary dominant positions. Weight distribution management is your primary tool - keeping heavy pressure through your hips and legs prevents the bridge from generating sufficient force, while maintaining tight knee squeeze on trapped arms eliminates the extraction component.\n\nAdvanced mounted crucifix controllers bait escape attempts by offering apparent windows, then capitalizing when the bottom player commits energy to a bridge that can be absorbed. This predator-prey dynamic transforms the defender's role from passive control maintenance into active trap-setting, where the opponent's escape attempts become fuel for advancing to submissions or improving control.",
     "key_principles": [
       "Maintain low hip pressure and forward weight distribution to absorb bridging force before it generates momentum",

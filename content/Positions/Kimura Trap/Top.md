@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap Top | BJJ Position Guide | BJJ Graph"
-description: "Master Kimura Trap Top in BJJ. Dominant offensive position combining positional control with powerful shoulder lock mechanics. Features 70% finishing rate from side control."
+description: "Kimura Trap Top adds a figure-four grip on the arm to the weight of top control. Walk your feet toward the head for the finish, or take the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Kimura Trap Top in BJJ. Dominant offensive position combini
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap Top",
-  "description": "Master Kimura Trap Top in BJJ. Dominant offensive position combining positional control with powerful shoulder lock mechanics. Features 70% finishing rate from side control.",
+  "description": "Kimura Trap Top adds a figure-four grip on the arm to the weight of top control. Walk your feet toward the head for the finish, or take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Kimura Trap Top in BJJ. Dominant offensive position combini
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura Trap Top",
-      "item": "https://bjjgraph.org/Positions/Kimura-Trap-Top"
+      "item": "https://bjjgraph.org/Positions/Kimura-Trap/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn systematic framing mechanics, hip escape timing, and guard recovery from modified scarf hold."
+description: "The Frame Escape from Kuzure Kesa Gatame braces your free forearm on their hip, bridges, shrimps twice and slips in a knee to reach Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Kuzure Kesa Gatame",
-  "description": "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn systematic framing mechanics, hip escape timing, and guard recovery from modified scarf hold.",
+  "description": "The Frame Escape from Kuzure Kesa Gatame braces your free forearm on their hip, bridges, shrimps twice and slips in a knee to reach Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -43,8 +43,8 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Frame Escape from Kuzure Kesa Gatame",
-  "description": "The Frame Escape from Kuzure Kesa Gatame-Gatame is an energy-efficient bottom escape that uses forearm frames against the top player's hip and chained hip escapes to manufacture space, insert a knee shield, and recover half guard from modified scarf hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Frame Escape from Kuzure Kesa Gatame is an energy-efficient bottom escape that uses forearm frames against the top player's hip and chained hip escapes to manufacture space, insert a knee shield, and recover half guard from modified scarf hold.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -61,7 +61,7 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
 
 <section id="overview" class="content-section">
 
-**The Frame Escape from Kuzure Kesa Gatame-Gatame is an energy-efficient bottom escape that uses forearm frames against the top player's hip and chained hip escapes to manufacture space, insert a knee shield, and recover half guard from modified scarf hold.**
+**The Frame Escape from Kuzure Kesa Gatame is an energy-efficient bottom escape that uses forearm frames against the top player's hip and chained hip escapes to manufacture space, insert a knee shield, and recover half guard from modified scarf hold.**
 
 Within the defensive toolkit available from modified scarf hold bottom, the frame escape is the steady-state option practitioners turn to when explosive reversals are unavailable or too risky against a heavy, well-based opponent. Unlike bridge-based escapes that rely on power and precise limb trapping, this escape employs a methodical approach where the bottom practitioner uses forearm and elbow structures against the top person's hip and shoulder to incrementally create the space necessary for knee insertion and guard recovery.
 
@@ -231,7 +231,7 @@ From a systems perspective, the frame escape integrates with the broader defensi
 
 ## Position Integration
 
-The Frame Escape from Kuzure Kesa Gatame-Gatame occupies a central role in the defensive escape hierarchy from modified scarf hold variants. It connects the pinned bottom position to the half guard system, where offensive sweeps and back takes become available. The technique chains naturally with bridge-and-roll attempts, creating a two-threat escape system where defending one opens the other. Mastery of this escape is essential for anyone facing Kesa Gatame specialists, as it provides a reliable, energy-efficient path to guard recovery that does not depend on explosive athletic ability. The escape also develops fundamental framing and hip escape skills transferable to escapes from side control, mount, and other pin positions.
+The Frame Escape from Kuzure Kesa Gatame occupies a central role in the defensive escape hierarchy from modified scarf hold variants. It connects the pinned bottom position to the half guard system, where offensive sweeps and back takes become available. The technique chains naturally with bridge-and-roll attempts, creating a two-threat escape system where defending one opens the other. Mastery of this escape is essential for anyone facing Kesa Gatame specialists, as it provides a reliable, energy-efficient path to guard recovery that does not depend on explosive athletic ability. The escape also develops fundamental framing and hip escape skills transferable to escapes from side control, mount, and other pin positions.
 
 </section>
 

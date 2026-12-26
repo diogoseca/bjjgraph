@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve grip setup, surprise attack timing, finishing mechanics, and complete defensive counter guide."
+description: "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Closed Guard",
-  "description": "Master the Ezekiel Choke from inside closed guard top. Gi sleeve grip setup, surprise attack timing, finishing mechanics, and complete defensive counter guide.",
+  "description": "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard" }
   ]
 }
 </script>
@@ -87,8 +87,8 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Closed Guard",
-  "description": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and dragging the forearm blade across the throat to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and sliding the forearm blade under the chin to compress the carotid arteries.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -97,7 +97,7 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and dragging the forearm blade across the throat to compress the carotid arteries.**
+**The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and sliding the forearm blade under the chin to compress the carotid arteries.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -114,7 +114,7 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
 
 <section id="overview" class="content-section">
 
-The Ezekiel Choke from closed guard represents one of the most audacious attacks in Brazilian Jiu-Jitsu, executed by the top player from inside the opponent's closed guard. While conventional wisdom dictates that closed guard top is a defensive position requiring systematic guard opening, the Ezekiel exploits the close proximity to launch a surprise gi choke that catches defenders off guard. The attacker threads one hand deep into their opposite gi sleeve to create a fulcrum, then slides the blade of their free forearm across the opponent's throat, finishing with a scissors-like compression of the carotid arteries.
+The Ezekiel Choke from closed guard represents one of the most audacious attacks in Brazilian Jiu-Jitsu, executed by the top player from inside the opponent's closed guard. While conventional wisdom dictates that closed guard top is a defensive position requiring systematic guard opening, the Ezekiel exploits the close proximity to launch a surprise gi choke that catches defenders off guard. The attacker threads one hand deep into their opposite gi sleeve to create a fulcrum, then slides the blade of their free forearm underneath the opponent's chin, finishing with a scissors-like compression of the carotid arteries.
 
 What makes this variant uniquely effective is the element of surprise combined with structural mechanics that favor the attacker once grips are established. The bottom player's closed guard actually assists the choke by maintaining the tight distance needed for the sleeve grip and forearm placement. Defenders are typically focused on their own offensive grips and sweeps, leaving the neck exposed to an attack they rarely anticipate from this position. Once the complete choking structure is locked, the combination of sleeve tension and forearm pressure creates a choke that is extremely difficult to disassemble.
 
@@ -216,15 +216,15 @@ The trade-off is significant positional risk. Setting up the Ezekiel requires de
 
 - **Settle chest weight forward**: Lower your chest onto the opponent's torso gradually, driving your hips forward to flatten their low...
 
-- **Position the blade forearm**: Slide the knife edge of your free forearm across the opponent's throat, threading it underneath thei...
+- **Position the blade forearm**: Slide the knife edge of your free forearm underneath the opponent's chin from the side of the neck, ...
 
 - **Close the choking loop**: Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around th...
 
-- **Drop head and commit body weight**: Drop your head to the mat beside the opponent's head on the choking side, using your skull as a wedg...
+- **Lower your head and let your weight settle**: Lower your head to the mat beside the opponent's head on the choking side, using your skull as a wed...
 
 - **Finish with progressive squeeze**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while ...
 
-- **Monitor response and release safely**: Throughout the finishing sequence, maintain awareness of all tap signals. Upon any indication of sub...
+- **Monitor response and release safely**: Throughout the finishing sequence, maintain awareness of all tap signals. At any sign of submission ...
 
 
 ### Common Mistakes
@@ -236,7 +236,7 @@ The trade-off is significant positional risk. Setting up the Ezekiel requires de
 
 - **Attempting to finish with arm strength alone without committing chest weight and head position**
   - Consequence: Forearm squeeze alone lacks sufficient force to compress both carotid arteries, resulting in a painful but ineffective neck crank that the opponent can endure while working defensive counters
-  - Correction: Drop your head beside the opponent's head and commit your entire upper body weight forward through the choking structure. The choke finishes through body weight mechanics, not arm squeeze. Think of your arms as the frame and your body weight as the force.
+  - Correction: Lower your head beside the opponent's head and let your upper body weight settle slowly through the choking structure. The choke finishes through body weight mechanics, not arm squeeze. Think of your arms as the frame and your body weight as the force.
 
 - **Rushing the setup before securing a deep, stable sleeve grip**
   - Consequence: A shallow sleeve grip is easily stripped by two-on-one defense, and the blade forearm slides off without the necessary fulcrum tension. The failed attempt alerts the opponent while leaving you in compromised posture with no submission threat.
@@ -301,7 +301,7 @@ The trade-off is significant positional risk. Setting up the Ezekiel requires de
 ## Variations
 
 
-**Standard Sleeve Grip Entry**: Thread four fingers of the dominant hand into the opposite sleeve cuff while settling weight onto the opponent. The blade hand crosses the throat from the open side. This is the fundamental entry that all other variations build upon. (When to use: Default setup when the opponent is focused on breaking posture or establishing their own offensive grips)
+**Standard Sleeve Grip Entry**: Thread four fingers of the dominant hand into the opposite sleeve cuff while settling weight onto the opponent. The blade hand goes under the chin from the open side. This is the fundamental entry that all other variations build upon. (When to use: Default setup when the opponent is focused on breaking posture or establishing their own offensive grips)
 
 
 **Cross Collar Feint to Ezekiel**: Establish a deep cross collar grip as if setting up a cross collar choke. When the opponent addresses the collar threat with both hands, switch to the Ezekiel by threading the same-side hand into the sleeve and deploying the blade hand to the now-undefended neck. (When to use: When the opponent has strong collar grip defense and you need a distraction to establish the sleeve grip undetected)

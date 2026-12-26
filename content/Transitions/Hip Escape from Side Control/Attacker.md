@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the hip escape from side control consolidation. Step-by-step shrimping technique with frame creation, timing windows, and half guard recovery strategies."
+description: "With Hip Escape from Side Control, you make room in stages: frame first, then bridge, shrimp as your hips come down and catch their leg in Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Side Control Attacker",
-  "description": "Learn to execute the hip escape from side control consolidation. Step-by-step shrimping technique with frame creation, timing windows, and half guard recovery strategies.",
+  "description": "With Hip Escape from Side Control, you make room in stages: frame first, then bridge, shrimp as your hips come down and catch their leg in Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from top of straight ankle lock control. Complete guide to escape sequences, counter-attacks, prevention concepts, and systematically nullifying leg attack threats."
+description: "Straight ankle lock control Top is the caught side. Turn your hips the right way, keep your knee bent and stop their legs from closing a triangle."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from top of straight ankle lock contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Control Top",
-  "description": "Master defensive strategies from top of straight ankle lock control. Complete guide to escape sequences, counter-attacks, prevention concepts, and systematically nullifying leg attack threats.",
+  "description": "Straight ankle lock control Top is the caught side. Turn your hips the right way, keep your knee bent and stop their legs from closing a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive strategies from top of straight ankle lock contro
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Straight Ankle Lock Control Top",
-      "item": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control/Top"
     }
   ]
 }

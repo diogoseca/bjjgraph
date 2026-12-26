@@ -4,7 +4,7 @@
 
 ---
 title: "Double Unders Top | BJJ Position Guide | BJJ Graph"
-description: "Master Double Unders top position in BJJ. Dominant pressure passing control with both arms under opponent's legs. Features 70% pass completion rate and multiple finishing options."
+description: "Double Unders Top has both arms under the legs and the hands clasped. Drive forward to stack the hips, keep the elbows tight and finish the pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Double Unders top position in BJJ. Dominant pressure passin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Unders Top",
-  "description": "Master Double Unders top position in BJJ. Dominant pressure passing control with both arms under opponent's legs. Features 70% pass completion rate and multiple finishing options.",
+  "description": "Double Unders Top has both arms under the legs and the hands clasped. Drive forward to stack the hips, keep the elbows tight and finish the pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Double Unders top position in BJJ. Dominant pressure passin
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Double Unders Top",
-      "item": "https://bjjgraph.org/Positions/Double-Unders-Top"
+      "item": "https://bjjgraph.org/Positions/Double-Unders/Top"
     }
   ]
 }

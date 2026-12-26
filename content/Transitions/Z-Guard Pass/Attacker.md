@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Z-Guard Pass from top position. Systematic approach to collapsing the knee shield and completing the pass to side control."
+description: "The Z-Guard Pass beats the high knee shield with control first. Angle your weight down into it, hold the shield leg at the knee, slide through and backstep."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Z-Guard Pass from top position. Sy
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard Pass Attacker",
-  "description": "Complete guide to executing the Z-Guard Pass from top position. Systematic approach to collapsing the knee shield and completing the pass to side control.",
+  "description": "The Z-Guard Pass beats the high knee shield with control first. Angle your weight down into it, hold the shield leg at the knee, slide through and backstep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Z-Guard Pass from top position. Sy
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

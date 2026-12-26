@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction and Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Arm Extraction and Pass (defender): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle."
+description: "The Arm Extraction and Pass tries to open your high legs from the top. Keep their posture broken, bring the second leg up and do not force your knees."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction and Pass Defender",
-  "description": "Arm Extraction and Pass (defender): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
+  "description": "The Arm Extraction and Pass tries to open your high legs from the top. Keep their posture broken, bring the second leg up and do not force your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

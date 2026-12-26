@@ -4,7 +4,7 @@
 
 ---
 title: "Shin Removal to Pass | BJJ Technique | BJJ Graph"
-description: "Master Shin Removal to Pass escape from Gogoplata Control. Systematic extraction technique to Side Control with lateral head movement and pass completion."
+description: "Shin Removal to Pass gets your head out of Gogoplata Control. You manage their hips and foot, slide your head sideways and drive on to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Shin Removal to Pass escape from Gogoplata Control. Systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin Removal to Pass",
-  "description": "Master Shin Removal to Pass escape from Gogoplata Control. Systematic extraction technique to Side Control with lateral head movement and pass completion.",
+  "description": "Shin Removal to Pass gets your head out of Gogoplata Control. You manage their hips and foot, slide your head sideways and drive on to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Shin Removal to Pass escape from Gogoplata Control. Systema
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin Removal to Pass", "item": "https://bjjgraph.org/Transitions/Shin-Removal-to-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Shin Removal to Pass escape from Gogoplata Control. Systema
   "@type": "DefinedTerm",
   "name": "Shin Removal to Pass",
   "description": "Shin Removal to Pass is the top player's escape from gogoplata control, extracting the trapped head from the shin-across-throat lock via lateral movement and foot control before immediately driving forward to complete a pass into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

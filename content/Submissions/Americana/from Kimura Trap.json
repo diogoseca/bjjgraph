@@ -1,6 +1,6 @@
 {
   "name": "Americana from Kimura Trap",
-  "description": "Master the Americana from Kimura Trap in BJJ. Convert your Kimura grip into a high-percentage shoulder lock when opponents pull their arm down to defend.",
+  "description": "The Americana from Kimura Trap answers an elbow pulled tight against a Kimura. Keep the same figure four, turn the wrist down and pin the elbow to the mat.",
   "tags": [
     "bjj",
     "submission",
@@ -91,7 +91,7 @@
     },
     {
       "variation_name": "North-South Americana Redirect",
-      "description": "From Kimura Trap Top transitioning through North-South, maintain the figure-four grip and use the perpendicular angle to drive the opponent's wrist toward the mat. The North-South angle provides additional leverage for the Americana finish that is not available from standard side control.",
+      "description": "From Kimura Trap Top transitioning through North-South, maintain the figure-four grip and use the angle from past their head to drive the opponent's wrist toward the mat. The North-South angle provides additional leverage for the Americana finish that is not available from standard side control.",
       "when_to_use": "When the opponent successfully defends from side control angle and you need to change your finishing angle through positional transition"
     }
   ],
@@ -165,7 +165,7 @@
   ],
   "attacker": {
     "name": "Americana from Kimura Trap Attacker",
-    "description": "How to finish the Americana from Kimura Trap position. Step-by-step guide to redirecting the Kimura grip into a high-percentage shoulder lock finish.",
+    "description": "You threaten the Kimura from the Kimura Trap, feel them pull the elbow in, and switch to the Americana. Your grip stays; only the force changes direction.",
     "overview": "Executing the Americana from Kimura Trap requires reading your opponent's defensive reaction to the Kimura threat and smoothly redirecting pressure from internal (Kimura) to external (Americana) shoulder rotation. The figure-four grip is already established, so you change the direction of force rather than reconfiguring your hands. This makes the transition nearly invisible to the defender, who is focused on protecting against the Kimura. From underneath you hold them with the leg entanglement rather than with weight: the half guard or lockdown is what stops them driving forward, standing, or straightening the arm while you switch direction. The finish relies on trapping the opponent's elbow against your own chest or the mat as a fixed fulcrum while driving their wrist in a controlled arc, applying progressive external rotation to the glenohumeral joint. Their own Kimura defence — elbow tight, hand low — is exactly the starting position the Americana wants.",
     "key_principles": [
       "Read the Kimura defense before committing to the Americana redirect—the opponent must have their elbow pinned and hand driven low for the transition to work",
@@ -221,9 +221,9 @@
       },
       {
         "step_number": 7,
-        "action": "Increase pressure to completion",
-        "description": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. The opponent will reach their rotational limit and tap. If they resist, micro-adjust your chest position closer to their head to increase leverage. Never jerk or spike the pressure—maintain steady, progressive force throughout.",
-        "timing": "1-3 seconds to tap, stop immediately on tap signal"
+        "action": "Turn to firm resistance, then hold",
+        "description": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. At firm resistance in the shoulder, hold there and wait for the tap. If the arm still turns freely, move your chest a little closer to their head and turn slowly again. Never jerk or spike the pressure.",
+        "timing": "1-3 seconds, then hold; let go at once at the tap"
       }
     ],
     "common_counters": [
@@ -248,7 +248,7 @@
       {
         "counter": "Gripping their own belt or pants with the trapped hand to create a fixed anchor point",
         "effectiveness": "Low",
-        "your_response": "Grip anchoring delays the finish but does not escape the position. Maintain steady pressure and break the grip by turning your torso further and pulling their base with the entangled leg. Their grip will fatigue before your structure does. Alternatively, peel the grip by driving your free forearm across it.",
+        "your_response": "Grip anchoring delays the finish but does not escape the position. Hold the figure-four still, with your torso turned into them, and pull their base with the entangled leg. Stop the moment the grip opens. Their grip will fatigue before your structure does. Alternatively, peel the grip by driving your free forearm across it.",
         "targets_outcome": "Kimura Trap/Bottom"
       }
     ],
@@ -309,7 +309,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Americana from Kimura Trap primarily attack?",
-        "answer": "The Americana attacks the glenohumeral (shoulder) joint through external rotation, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, and subscapularis), the shoulder capsule, and the labrum. The lever created by pinning the elbow and driving the wrist forces the humeral head into an extreme externally rotated position that exceeds the joint's natural range of motion.",
+        "answer": "The Americana attacks the glenohumeral (shoulder) joint through external rotation, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, and subscapularis), the shoulder capsule, and the labrum. The lever created by pinning the elbow and driving the wrist turns the humeral head outward to the end of the joint's range, where you stop and hold.",
         "safety_critical": false,
         "answer_line": "Shoulder via external rotation",
         "distractors": {
@@ -399,13 +399,13 @@
       },
       {
         "question": "They grab their own belt to anchor against your Americana from Kimura Trap — what do you do?",
-        "answer": "Grip anchoring is a delay tactic, not an escape. Maintain steady Americana pressure and turn your torso further into them while the entangled leg pulls their base — their grip endurance cannot match a structure built out of your whole body. You can also peel the grip by driving your free forearm across it or by changing the angle of wrist pressure. Stay patient and keep the position rather than trying to rip through the grip with strength.",
+        "answer": "Grip anchoring is a delay tactic, not an escape. Hold the figure-four still, with your torso turned into them, while the entangled leg pulls their base — their grip tires before a structure built out of your whole body. You can also peel the grip by driving your free forearm across it or by changing the angle of wrist pressure. Be ready to stop the moment the grip opens. Stay patient and keep the position rather than trying to rip through the grip with strength.",
         "safety_critical": false,
         "answer_line": "Outlast grip, walk feet to head",
         "distractors": {
           "plausible": [
             "Switch immediately to armbar",
-            "Wait without adding pressure"
+            "Turn the arm harder against it"
           ],
           "trap": [
             "Yank the wrist hard to break it"
@@ -429,9 +429,9 @@
       },
       {
         "question": "Which signs show the Americana finish is imminent and you must control the pace?",
-        "answer": "The breaking point is signaled by the opponent's forearm reaching the mat-parallel position while their elbow stays pinned, their shoulder visibly rotating externally past the neutral line, and a sudden loss of resistance as the joint reaches end range. At this stage the tap is seconds away, so you must slow your pace, not accelerate. Continuing to drive past this point risks rotator cuff or capsule damage before the partner can react, so apply the final degrees of rotation gradually and stop the instant you feel the tap or see distress.",
+        "answer": "The breaking point is signaled by the opponent's forearm reaching the mat-parallel position while their elbow stays pinned, their shoulder visibly rotating externally past the neutral line, and firm resistance as the joint reaches end range. At this stage the tap is seconds away, so stop adding rotation and hold; if the resistance suddenly goes, let go at once. Continuing to drive past this point risks rotator cuff or capsule damage before the partner can react, so wait there for the tap, and let go the instant you feel it or see distress.",
         "safety_critical": true,
-        "answer_line": "Forearm mat-parallel, sudden give",
+        "answer_line": "Forearm near mat, firm resistance",
         "distractors": {
           "plausible": [
             "Opponent taps loudly first",
@@ -471,7 +471,7 @@
   },
   "defender": {
     "name": "Americana from Kimura Trap Defender",
-    "description": "Complete defense guide against the Americana from Kimura Trap. Learn to recognize the Kimura-to-Americana redirect and escape before the shoulder lock is set.",
+    "description": "Facing the Americana from Kimura Trap, watch for your wrist going to the mat instead of behind your back. Stop the elbow pin and keep the arm moving.",
     "overview": "Defending the Americana from Kimura Trap requires recognizing the moment your opponent redirects from the Kimura to the Americana—specifically when they begin pressing your wrist toward the mat rather than pulling it behind your back. The critical defensive window is narrow because the figure-four grip is already established and the top player maintains full positional control throughout the transition. Your primary objective is to prevent your elbow from being pinned to the mat, as this is the fulcrum point that makes the Americana finish mechanically possible. Secondary objectives include creating enough space to straighten your arm or turning into your opponent to disrupt their finishing angle. Understanding that the Kimura defense itself creates the Americana setup allows you to anticipate the redirection and prepare your counter before the attacker fully commits to the new direction of force.",
     "key_principles": [
       "Recognize the pressure direction change immediately—the switch from upward Kimura pull to downward Americana press is your primary warning signal",
@@ -539,7 +539,7 @@
       {
         "error": "Waiting too long to tap when the shoulder rotation approaches its limit",
         "consequence": "The shoulder joint can suffer serious injury including rotator cuff tears, labral damage, or dislocation before maximum pain is felt, especially during the fast Kimura-to-Americana redirect",
-        "correction": "Tap as soon as you feel meaningful rotational pressure on the shoulder that you cannot escape. In training, tap early and reset rather than risking a career-altering shoulder injury. There is no ego benefit worth a torn rotator cuff."
+        "correction": "Tap as soon as the shoulder begins to turn and you cannot get out at once. In training, tap early and reset rather than risking a career-altering shoulder injury. There is no ego benefit worth a torn rotator cuff."
       },
       {
         "error": "Bridging away from the attacker instead of into them during the escape attempt",
@@ -638,12 +638,12 @@
       {
         "phase": "Phase 3: Reactive Defense with Progressive Resistance",
         "focus": "Choosing the correct defense based on attack timing and position",
-        "description": "Partner applies the Kimura-to-Americana sequence at 60-80% resistance. Defender must read the attack stage and select the appropriate defense: straighten arm early, bridge mid-stage, or tap late. Partner varies timing and intensity. Track escape success rate and aim for 50%+ before advancing to live sparring."
+        "description": "Partner applies the Kimura-to-Americana sequence at 60-80% resistance. Defender must read the attack stage and select the appropriate defense: straighten arm early, bridge mid-stage, and tap at once when the elbow is pinned and the arm turns. Partner varies timing and intensity. Track escape success rate and aim for 50%+ before advancing to live sparring."
       },
       {
         "phase": "Phase 4: Positional Sparring from Kimura Trap",
         "focus": "Defending the full Kimura Trap submission system under live conditions",
-        "description": "Full resistance positional sparring starting from Kimura Trap Top vs Bottom. Defender must survive both Kimura and Americana threats while working to escape or recover guard. 3-minute rounds with role switching. Track which submission catches you and adjust defensive priorities accordingly."
+        "description": "Full resistance positional sparring starting from Kimura Trap Top vs Bottom. Defender works against both Kimura and Americana threats to escape or recover guard, and taps as soon as a turn cannot be stopped. 3-minute rounds with role switching. Track which submission catches you and adjust defensive priorities accordingly."
       }
     ],
     "clips": [

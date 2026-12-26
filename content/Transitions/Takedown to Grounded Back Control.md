@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown to Grounded Back Control | BJJ Technique | BJJ Graph"
-description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step mat return from standing back exposure to dominant hooks-in position with seatbelt grip."
+description: "The Takedown to Grounded Back Control keeps your seatbelt while you break their standing base, sit down to the side and thread your hooks on the way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown to Grounded Back Control",
-  "description": "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step mat return from standing back exposure to dominant hooks-in position with seatbelt grip.",
+  "description": "The Takedown to Grounded Back Control keeps your seatbelt while you break their standing base, sit down to the side and thread your hooks on the way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Takedown to Grounded Back Control", "item": "https://bjjgraph.org/Transitions/Takedown-to-Grounded-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step m
   "@type": "DefinedTerm",
   "name": "Takedown to Grounded Back Control",
   "description": "The Takedown to Grounded Back Control is the mat-return transition that converts unstable standing back exposure into grounded back control, breaking the opponent's base while preserving the seatbelt grip and threading hooks during the descent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -89,7 +89,7 @@ Standing back control is one of the most fragile dominant positions in Brazilian
 
 The technique operates on a simple mechanical principle: gravity is your ally when you control the angle and speed of the fall. By breaking the opponent's base through lateral displacement, rear-directed pulling, or trip mechanics, you remove their ability to post and dictate where they land. The key differentiator between a successful mat return and a scramble is maintaining chest-to-back connection throughout the entire descent. Losing that connection, even for a fraction of a second, gives the bottom player the space they need to turn, frame, or recover guard.
 
-Strategically, this transition should be attempted when the opponent demonstrates strong upright posture, active grip fighting that threatens your harness, or when they begin loading weight to attempt a throw or reversal. The decision to take the fight down rather than pursue standing submissions reflects a positional-dominance philosophy: grounded back control with hooks is statistically the highest-percentage finishing position in competition grappling. Converting standing back exposure to grounded back control is not merely a positional improvement; it is the single most important conversion in the back attack system.
+Strategically, this transition should be attempted when the opponent demonstrates strong upright posture, active grip fighting that threatens your harness, or when they begin loading weight to attempt a throw or reversal. The decision to take the fight down rather than pursue standing submissions reflects a positional-dominance philosophy: grounded back control with hooks is one of the strongest finishing positions in grappling. Converting standing back exposure to grounded back control is not merely a positional improvement; it is the single most important conversion in the back attack system.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 **Success Rate**: 58%

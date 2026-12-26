@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guillotine Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock to guillotine control."
+description: "The Guillotine Setup turns front headlock control into Guillotine Control. Thread your arm deep under the chin, clasp hands, step to an angle and pin the head."
 ---
 
 
@@ -27,7 +27,7 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
     {
       "@type": "HowToStep",
       "name": "Thread choking arm deep",
-      "text": "Release your controlling arm and immediately thread it deep under the opponent's chin, driving your forearm across their throat. The goal is to get your wrist bone positioned directly against their trachea rather than having the soft part of your forearm against their neck. Push your shoulder forward as you thread to maximize depth and prevent them from tucking their chin.",
+      "text": "Release your controlling arm and immediately thread it deep under the opponent's chin, until your wrist is past their windpipe. The goal is to get your wrist bone to the far side of the neck, under the jaw, so that your arm presses on the two sides of the neck and not on the windpipe. Push your shoulder forward as you thread to maximize depth and prevent them from tucking their chin.",
       "position": 2
     },
     {
@@ -51,13 +51,13 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
     {
       "@type": "HowToStep",
       "name": "Lock elbow position",
-      "text": "Bring your choking-side elbow tight to your ribcage, creating a compact, powerful frame. Your forearm should be nearly vertical, with your wrist bone driving into their throat. The tighter your elbow is to your body, the more power you can generate and the less space exists for them to escape. Your non-choking arm reinforces by pulling your choking hand toward your chest.",
+      "text": "Bring your choking-side elbow tight to your ribcage, creating a compact, powerful frame. Your forearm should be nearly vertical, with your wrist bone under the jaw on the far side of the neck. The tighter your elbow is to your body, the more power you can generate and the less space exists for them to escape. Your non-choking arm reinforces by pulling your choking hand toward your chest.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Transition to finishing position",
-      "text": "From the established guillotine setup, transition to your chosen finishing position: pull guard and close your legs around their waist for a closed guard guillotine, jump to guard with legs high on their back for a high guard guillotine, or remain standing and drop your weight for a standing guillotine. The choice depends on your opponent's posture, your grip depth, and positional context.",
+      "text": "From the established guillotine setup, transition to your chosen finishing position: pull guard and close your legs around their waist for a closed guard guillotine, pull guard and climb your legs high on their back for a high guard guillotine, or remain standing with your hips in for a standing guillotine. Close the choke slowly; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. The choice depends on your opponent's posture, your grip depth, and positional context.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
       "name": "Threading your choking arm under their chin, what anatomical landmark do you aim for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should aim your wrist bone—the bony prominence on the thumb side—directly against the opponent's trachea, not the soft forearm. Placing this hard point on the throat, rather than the soft, muscular part of your forearm, creates focused pressure on the most vulnerable part of the neck and prevents them from creating space by tucking their chin. Properly positioned, the wrist bone acts as a hard point of pressure that is extremely difficult to defend against."
+        "text": "You should aim for the far side of the neck, under the jaw: the wrist bone—the bony prominence on the thumb side—goes past the opponent's windpipe and does not stop on it. There your forearm presses on one side of the neck and your shoulder or upper arm on the other, which closes the choke without crushing the windpipe. A deep wrist also prevents them from creating space by tucking their chin."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Setup Attacker",
-  "description": "How to execute Guillotine Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock to guillotine control.",
+  "description": "The Guillotine Setup turns front headlock control into Guillotine Control. Thread your arm deep under the chin, clasp hands, step to an angle and pin the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -259,7 +259,7 @@ The Guillotine Setup from the attacker's perspective is a systematic process of 
 
 - Secure deep arm placement around opponent's neck before attempting to finish—depth determines choking power
 - Maintain head control throughout the transition to prevent opponent from posturing or escaping
-- Position your choking arm's wrist bone against opponent's trachea for focused pressure
+- Take your choking arm's wrist bone past opponent's windpipe to the far side of the neck, so that the pressure is on the sides
 - Control opponent's posture by keeping their head low and preventing them from standing upright
 - Create proper angle by stepping to 45 degrees rather than staying square to opponent
 - Lock your grip tightly before committing to the finishing position
@@ -291,12 +291,12 @@ The Guillotine Setup from the attacker's perspective is a systematic process of 
 <p class="section-subtitle">How do you execute Guillotine Setup step by step?</p>
 
 1. **Secure front headlock position**: Establish dominant front headlock control with your arm wrapped around opponent's head, controlling the back of their neck with your armpit. Your opposite hand should control their far arm or shoulder to prevent them from establishing a defensive frame. Maintain your weight distributed over their back to keep their posture broken.
-2. **Thread choking arm deep**: Release your controlling arm and immediately thread it deep under the opponent's chin, driving your forearm across their throat. The goal is to get your wrist bone positioned directly against their trachea rather than having the soft part of your forearm against their neck. Push your shoulder forward as you thread to maximize depth and prevent them from tucking their chin.
+2. **Thread choking arm deep**: Release your controlling arm and immediately thread it deep under the opponent's chin, until your wrist is past their windpipe. The goal is to get your wrist bone to the far side of the neck, under the jaw, so that your arm presses on the two sides of the neck and not on the windpipe. Push your shoulder forward as you thread to maximize depth and prevent them from tucking their chin.
 3. **Establish choking grip**: Once your choking arm is deep, bring your opposite hand to meet it. For maximum leverage, use a palm-to-palm grip (gable grip) or interlace your fingers if your arms are long enough. The key is creating a tight closed loop around the neck with no gaps. Your choking-side shoulder should be tight against the side of their head.
 4. **Step to angle**: Step your feet to create a 45-degree angle relative to your opponent's body, moving toward the side of your choking arm. This angle is critical—staying square allows them to defend, while stepping too far perpendicular reduces leverage. Your hips should shift toward the side where your choking arm is positioned.
 5. **Secure head position**: Drive your chest and shoulder into the opponent's head, pinning it against your ribcage. Your head should be positioned on the opposite side of theirs, creating a head-outside configuration. This prevents them from turning into you and makes it extremely difficult for them to posture up or create space.
-6. **Lock elbow position**: Bring your choking-side elbow tight to your ribcage, creating a compact, powerful frame. Your forearm should be nearly vertical, with your wrist bone driving into their throat. The tighter your elbow is to your body, the more power you can generate and the less space exists for them to escape. Your non-choking arm reinforces by pulling your choking hand toward your chest.
-7. **Transition to finishing position**: From the established guillotine setup, transition to your chosen finishing position: pull guard and close your legs around their waist for a closed guard guillotine, jump to guard with legs high on their back for a high guard guillotine, or remain standing and drop your weight for a standing guillotine. The choice depends on your opponent's posture, your grip depth, and positional context.
+6. **Lock elbow position**: Bring your choking-side elbow tight to your ribcage, creating a compact, powerful frame. Your forearm should be nearly vertical, with your wrist bone under the jaw on the far side of the neck. The tighter your elbow is to your body, the more power you can generate and the less space exists for them to escape. Your non-choking arm reinforces by pulling your choking hand toward your chest.
+7. **Transition to finishing position**: From the established guillotine setup, transition to your chosen finishing position: pull guard and close your legs around their waist for a closed guard guillotine, pull guard and climb your legs high on their back for a high guard guillotine, or remain standing with your hips in for a standing guillotine. Close the choke slowly; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. The choice depends on your opponent's posture, your grip depth, and positional context.
 
 
 </section>
@@ -320,10 +320,10 @@ The Guillotine Setup from the attacker's perspective is a systematic process of 
 
 <p class="section-subtitle">How might your opponent counter Guillotine Setup?</p>
 
-- **Opponent drives forward aggressively to stack you** (Effectiveness: High) - Your Response: Pull guard immediately and use your legs to break their posture while maintaining the choke. Alternatively, step back and use their forward momentum to finish the standing guillotine by dropping your weight. → Leads to [[Positions/Front Headlock]]
+- **Opponent drives forward aggressively to stack you** (Effectiveness: High) - Your Response: Pull guard immediately and use your legs to break their posture while maintaining the choke. Alternatively, step back with them and stay in the standing guillotine with your hips in; loosen the choke while they drive, so that their push does not go into the neck. → Leads to [[Positions/Front Headlock]]
 - **Opponent tucks chin and creates frame with near arm** (Effectiveness: Medium) - Your Response: Switch to a high elbow guillotine variation by raising your choking elbow higher, or transition to an anaconda or darce choke where the chin tuck actually helps the submission. You can also use your free hand to strip their defensive frame. → Leads to [[Positions/Front Headlock]]
 - **Opponent circles away from your choking arm side** (Effectiveness: Medium) - Your Response: Follow their movement by stepping with them to maintain the angle. If they successfully create distance, transition to a snap down and re-establish front headlock control, or switch to an arm-in guillotine configuration. → Leads to [[Positions/Front Headlock]]
-- **Opponent grabs your leg to prevent guard pull** (Effectiveness: Low) - Your Response: This often indicates they are worried about the choke, confirming your setup is solid. Finish from standing position by dropping your weight and arching back, or use their leg grab against them by transitioning to a knee tap takedown while maintaining the choke. → Leads to [[Positions/Guillotine Control]]
+- **Opponent grabs your leg to prevent guard pull** (Effectiveness: Low) - Your Response: This often indicates they are worried about the choke, confirming your setup is solid. Finish from standing position with your hips in, closing the choke slowly, or open the choke and use their leg grab against them with a knee tap takedown. → Leads to [[Positions/Guillotine Control]]
 
 
 </section>
@@ -337,7 +337,7 @@ The Guillotine Setup from the attacker's perspective is a systematic process of 
 ### 1. Threading the choking arm too shallow under the chin
 
 - **Consequence**: Opponent easily tucks chin and creates defensive space, making the choke ineffective and easily escapable
-- **Correction**: Drive your shoulder forward as you thread the arm, aiming to get your wrist bone—not your forearm—across their throat. Think about reaching for their far shoulder as you penetrate.
+- **Correction**: Drive your shoulder forward as you thread the arm, aiming to get your wrist bone past their windpipe to the far side of the neck. Think about reaching for their far shoulder as you penetrate.
 
 ### 2. Staying square to opponent instead of stepping to angle
 
@@ -375,7 +375,7 @@ The Guillotine Setup from the attacker's perspective is a systematic process of 
 <p class="section-subtitle">How do you train Guillotine Setup (Attacker)?</p>
 
 **Week 1-2: Foundation and Mechanics** - Basic arm threading and grip establishment from static front headlock
-Partner starts in turtle position while you establish front headlock. Practice threading your arm deep under their chin and securing various grip configurations (gable, S-grip, interlaced fingers). Focus on proper wrist placement against the throat and tight elbow positioning. Repeat 20-30 times per training session with no resistance.
+Partner starts in turtle position while you establish front headlock. Practice threading your arm deep under their chin and securing various grip configurations (gable, S-grip, interlaced fingers). Focus on proper wrist placement past the windpipe and tight elbow positioning. Repeat 20-30 times per training session with no resistance.
 
 **Week 3-4: Dominant Angles and Head Position** - Adding footwork and body positioning to the basic setup
 From front headlock, practice the complete setup including threading the arm, securing the grip, stepping to the proper angle, and pinning the head. Partner offers light resistance by trying to posture up slowly. Emphasize the timing of when to step and how to maintain continuous pressure throughout the transition. Perform 15-20 repetitions per side.

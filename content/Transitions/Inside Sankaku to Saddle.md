@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku to Saddle | BJJ Technique | BJJ Graph"
-description: "Master the Inside Sankaku to Saddle transition in BJJ. Learn systematic leg reconfiguration for deeper control and higher-percentage heel hook finishes."
+description: "Inside Sankaku to Saddle waits for their movement, then turns your hips perpendicular, opens the figure four and puts both legs to work on their one leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Sankaku to Saddle transition in BJJ. Learn syste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku to Saddle",
-  "description": "Master the Inside Sankaku to Saddle transition in BJJ. Learn systematic leg reconfiguration for deeper control and higher-percentage heel hook finishes.",
+  "description": "Inside Sankaku to Saddle waits for their movement, then turns your hips perpendicular, opens the figure four and puts both legs to work on their one leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inside Sankaku to Saddle transition in BJJ. Learn syste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Sankaku to Saddle", "item": "https://bjjgraph.org/Transitions/Inside-Sankaku-to-Saddle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Inside Sankaku to Saddle transition in BJJ. Learn syste
   "@type": "DefinedTerm",
   "name": "Inside Sankaku to Saddle",
   "description": "Inside Sankaku to Saddle is a leg-entanglement transition where the attacker switches hips and releases the figure-four to trade single-leg Inside Sankaku control for the Saddle's perpendicular, bilateral grip on the trapped leg, unlocking higher-percentage inside heel hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

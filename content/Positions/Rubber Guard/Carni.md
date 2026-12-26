@@ -4,7 +4,7 @@
 
 ---
 title: "Carni | BJJ Position Guide | BJJ Graph"
-description: "Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down."
+description: "Carni is a Rubber Guard shoulder lock setup. One leg clears the head, the shoulder is clamped, and the guard player holds the arm and turns partly belly down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Carni is a rubber-guard shoulder-lock configuration in which the b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni",
-  "description": "Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down.",
+  "description": "Carni is a Rubber Guard shoulder lock setup. One leg clears the head, the shoulder is clamped, and the guard player holds the arm and turns partly belly down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Carni is a rubber-guard shoulder-lock configuration in which the b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Carni", "item": "https://bjjgraph.org/Positions/Carni" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Carni", "item": "https://bjjgraph.org/Positions/Rubber-Guard/Carni" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Carni is a rubber-guard shoulder-lock configuration in which the b
   "@type": "DefinedTerm",
   "name": "Carni",
   "description": "Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

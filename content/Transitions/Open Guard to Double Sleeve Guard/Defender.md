@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Double Sleeve Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Transition to Double Sleeve Guard in BJJ. Grip prevention, posture control, and passing opportunities against double sleeve establishment attempts."
+description: "Against Open Guard to Double Sleeve Guard, act before they hold both cuffs. Keep your elbows at your ribs and strip the first grip by turning your wrist."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend the Transition to Double Sleeve Guard in BJJ. Grip p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Double Sleeve Guard Defender",
-  "description": "How to defend the Transition to Double Sleeve Guard in BJJ. Grip prevention, posture control, and passing opportunities against double sleeve establishment attempts.",
+  "description": "Against Open Guard to Double Sleeve Guard, act before they hold both cuffs. Keep your elbows at your ribs and strip the first grip by turning your wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend the Transition to Double Sleeve Guard in BJJ. Grip p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

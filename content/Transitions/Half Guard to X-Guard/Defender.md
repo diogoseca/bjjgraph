@@ -121,7 +121,7 @@ description: "Defend and counter the Half Guard to X-Guard transition. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

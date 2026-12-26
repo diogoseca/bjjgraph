@@ -1,7 +1,7 @@
 {
   "name": "Twister from Cross Body Ride",
   "summary": "The Twister from Cross Body Ride is a spinal lock that converts dominant turtle-top control into a leg-entangled chin-strap finish, torquing the cervical and thoracic spine through opposing upper- and lower-body rotation.",
-  "description": "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers.",
+  "description": "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate.",
   "tags": [
     "bjj",
     "submission",
@@ -147,13 +147,13 @@
     },
     {
       "variation_name": "Quick Twister off Scramble",
-      "description": "An opportunistic variation where you catch the Twister during a scramble when the opponent exposes their back and you can quickly establish the leg entanglement and chin strap in rapid succession. Higher risk but effective against opponents who scramble aggressively from bottom positions.",
+      "description": "An opportunistic variation where you catch the Twister during a scramble when the opponent exposes their back and you can take the leg entanglement and then the chin strap. Turn nothing while you both still move: begin slowly once they lie still. Higher risk but effective against opponents who scramble aggressively from bottom positions.",
       "when_to_use": "During scrambles when the opponent exposes their back and you can rapidly establish both leg and head control before they recover"
     }
   ],
   "attacker": {
     "name": "Twister from Cross Body Ride Attacker",
-    "description": "Learn to execute the Twister from Cross Body Ride with step-by-step finishing mechanics, grip details, and competition-proven strategies for advanced grapplers.",
+    "description": "The Twister from Cross Body Ride is a spinal lock. Check your leg triangle or lockdown on their far leg before the chin strap, then turn them slowly.",
     "overview": "Attacking with the Twister from Cross Body Ride requires mastery of the sequential nature of this spinal lock submission. The finish is built on a foundation of cross body pressure that has already compromised the opponent's turtle structure, followed by progressive establishment of the leg entanglement and chin strap grip that converts rotational torque into a finishing mechanism. The attacker must coordinate lower body control with upper body positioning, understanding that the perpendicular pressure of the cross body ride provides the stable platform from which each subsequent layer of control is built. Patience is essential because rushing any phase of the setup compromises the entire submission chain and risks losing a dominant control position that took significant effort to establish. The most effective attackers treat the Twister as one option within a system of attacks available from Cross Body Ride, using the threat of the spinal lock to open calf slicers, banana splits, and back takes when opponents over-defend the neck.",
     "key_principles": [
       "Establish deep leg entanglement before attempting any head control - the legs create the rotational foundation that makes the finish possible",
@@ -211,7 +211,7 @@
       {
         "step_number": 7,
         "action": "Complete controlled finish or transition",
-        "description": "Continue slow, controlled rotation until the opponent taps verbally or physically. The finish combines spinal rotation from the leg entanglement with cervical flexion and lateral bending from the head control. If the opponent successfully defends the chin strap at this stage, maintain leg control and consider transitioning to a calf slicer, banana split, or back take rather than forcing a compromised finish.",
+        "description": "Rotate slowly; as soon as the trunk resists, hold there and wait for a verbal or physical tap. If none comes, let go. The finish combines spinal rotation from the leg entanglement with cervical flexion and lateral bending from the head control. If the opponent successfully defends the chin strap at this stage, maintain leg control and consider transitioning to a calf slicer, banana split, or back take rather than forcing a compromised finish.",
         "timing": "Variable - release immediately on any tap signal"
       }
     ],
@@ -225,19 +225,19 @@
       {
         "counter": "Turning into you to reduce spinal rotation and square hips",
         "effectiveness": "Medium",
-        "your_response": "Increase leg entanglement pressure to prevent hip rotation. If they successfully reduce rotation, consider transitioning to a guillotine as their neck becomes exposed when they turn toward you.",
+        "your_response": "Keep your legs closed around theirs to stop the hip rotation, and pull nothing while they turn: their own turn already loads the spine. If they successfully reduce rotation, consider transitioning to a guillotine as their neck becomes exposed when they turn toward you.",
         "targets_outcome": "Cross Body Ride/Top"
       },
       {
         "counter": "Chin tucking and jaw clamping to prevent forearm from seating under chin",
         "effectiveness": "Medium",
-        "your_response": "Use your free hand to frame against their forehead and create separation between their chin and chest. Alternatively, switch to a neck crank variation targeting the side of the head rather than under the chin.",
+        "your_response": "Do not push the head back to open the chin: wait with the forearm in place until the chin lifts by itself. Alternatively, switch to a neck crank variation targeting the side of the head rather than under the chin.",
         "targets_outcome": "Cross Body Ride/Top"
       },
       {
         "counter": "Explosive bridge and roll attempting to invert the position entirely",
         "effectiveness": "Low",
-        "your_response": "Stay heavy and ride the bridge maintaining all control points. The leg entanglement prevents effective bridging when properly established. Use the failed bridge momentum to deepen your chin strap position.",
+        "your_response": "Stay heavy and ride the bridge maintaining all control points. The leg entanglement prevents effective bridging when properly established. Do not pull on the chin strap during the bridge; go on slowly once they are down again.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -287,7 +287,7 @@
       {
         "phase": "Phase 3: Controlled Finishing Application",
         "focus": "Applying finishing pressure safely with proper speed and control",
-        "description": "Practice the complete submission sequence from established Cross Body Ride through leg entanglement to controlled finish. Emphasis on extremely slow application speed with constant verbal communication with partner. Partner taps early to build trust and proper release habits. Never apply more than 50% pressure in this phase."
+        "description": "Practice the complete submission sequence from established Cross Body Ride through leg entanglement to controlled finish. Emphasis on extremely slow application speed with constant verbal communication with partner. Partner taps early to build trust and proper release habits. Stop where the trunk first resists, hold there and let go at the tap."
       },
       {
         "phase": "Phase 4: Counter Recognition and Transitions",
@@ -297,7 +297,7 @@
       {
         "phase": "Phase 5: Live Integration",
         "focus": "Incorporating the Twister into live rolling with progressive resistance",
-        "description": "Begin integrating Twister attempts into positional sparring from Cross Body Ride with gradually increasing resistance. Start with partners who understand the position well and can provide safe resistance. Focus on recognizing when the Twister is available versus when alternative attacks are higher percentage based on the opponent's defensive choices."
+        "description": "Begin integrating Twister attempts into positional sparring from Cross Body Ride with gradually increasing resistance. Start with partners who understand the position well and can provide safe resistance. Focus on recognizing when the Twister is available versus when alternative attacks are higher percentage based on the opponent's defensive choices. In live rounds too: move slowly, stop at the first resistance, let go at once when they bridge or scramble, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -379,9 +379,9 @@
       },
       {
         "question": "Twister, they turn into you to ease the twist: how do you respond?",
-        "answer": "Increase pressure through your leg entanglement to resist their hip rotation and maintain the spinal torque angle. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle.",
+        "answer": "Keep your legs closed around theirs so that their hips stay where they are, and pull nothing while they turn: their own turn already loads the spine. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle.",
         "safety_critical": false,
-        "answer_line": "Add leg pressure, attack neck",
+        "answer_line": "Hold the legs, then attack the neck",
         "distractors": {
           "plausible": [
             "Wait for them to tire",
@@ -425,7 +425,7 @@
       },
       {
         "question": "Twister: what signs show it is fully locked and they should tap?",
-        "answer": "The submission is fully locked when the chin strap grip is connected behind the head with the forearm deeply seated under the chin, the leg entanglement prevents any hip rotation, and initial rotational pressure produces visible spinal torque with the opponent unable to reduce the angle. Additional indicators include the opponent's breathing becoming visibly labored, their defensive hand fighting becoming weaker, and their body being unable to create any positional adjustment. At this point, continued pressure will produce a tap or potential injury.",
+        "answer": "The submission is fully locked when the chin strap grip is connected behind the head with the forearm deeply seated under the chin, the leg entanglement prevents any hip rotation, and initial rotational pressure produces visible spinal torque with the opponent unable to reduce the angle. Additional indicators include the opponent's breathing becoming visibly labored, their defensive hand fighting becoming weaker, and their body being unable to create any positional adjustment. At this point stop adding pressure, hold, and wait for the tap. If none comes, let go: more pressure brings injury.",
         "safety_critical": true,
         "answer_line": "No hip rotation, labored breath",
         "distractors": {
@@ -485,13 +485,13 @@
   "defender": {
     "name": "Twister from Cross Body Ride Defender",
     "description": "Defend against the Twister from Cross Body Ride with recognition cues, escape sequences, and critical safety protocols for spinal lock protection.",
-    "overview": "Defending against the Twister from Cross Body Ride demands early recognition and systematic response to one of the most dangerous spinal submissions in grappling. The defender faces a compounding problem where the attacker has already established dominant cross body pressure before initiating the Twister sequence, meaning rotational torque through the spine progressively eliminates defensive options, restricts breathing, and creates immediate injury risk if the submission is fully applied. Successful defense requires addressing the leg entanglement before it deepens, preventing the chin strap grip from establishing, and maintaining composure to execute technical escapes rather than panic-driven explosive movements that worsen spinal rotation. The most critical defensive skill is recognizing the point of no return where escape is no longer possible and tapping becomes necessary to protect cervical spine integrity.",
+    "overview": "Defending against the Twister from Cross Body Ride demands early recognition and systematic response to one of the most dangerous spinal submissions in grappling. The defender faces a compounding problem where the attacker has already established dominant cross body pressure before initiating the Twister sequence, meaning rotational torque through the spine progressively eliminates defensive options, restricts breathing, and creates immediate injury risk if the submission is fully applied. Successful defense requires addressing the leg entanglement before it deepens, preventing the chin strap grip from establishing, and maintaining composure to execute technical escapes rather than panic-driven explosive movements that worsen spinal rotation. The most critical defensive skill is the early tap: as soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts.",
     "key_principles": [
       "Protect the chin as the absolute first priority - tuck chin to chest and use both hands to prevent the forearm from seating underneath",
       "Address leg entanglement early before rotation deepens, as each second makes escape exponentially more difficult",
       "Use frames against the opponent's shoulder and hip to prevent them from closing distance and deepening controls",
-      "Maintain composure despite significant discomfort - panicked explosive movements increase spinal torque and accelerate submission",
-      "Recognize when escape is no longer possible and tap early to protect cervical spine from permanent damage",
+      "Stay calm, and do not sit out discomfort in the spine: tap. Panicked explosive movements increase spinal torque and accelerate submission",
+      "Tap as soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts",
       "Work to reduce spinal rotation through systematic hip and shoulder alignment before attempting full escapes",
       "Keep the free leg active and away from the opponent to prevent banana split or deeper entanglement options"
     ],
@@ -519,14 +519,14 @@
       },
       {
         "action": "Turn into the opponent to reduce spinal rotation and square your hips with your shoulders",
-        "when_to_use": "When the chin strap is partially established and leg extraction has failed - a last-resort positional escape",
+        "when_to_use": "When the chin strap is only partially established and your trunk can still turn freely; once it is tight, do not turn: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Eliminates spinal torque and may create scramble opportunities or transition to half guard",
         "risk": "Turning into the opponent exposes your neck to guillotine and front headlock attacks"
       },
       {
-        "action": "Tap immediately when the submission is fully locked with deep chin strap and maximum rotation",
-        "when_to_use": "When escape is no longer mechanically possible and continued resistance risks cervical spine injury",
+        "action": "Tap immediately once the chin strap is tight, before the trunk is turned to its end",
+        "when_to_use": "As soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts",
         "targets_outcome": "game-over",
         "if_successful": "Prevents potentially career-ending spinal injury - this is the correct decision when the submission is locked",
         "risk": "No physical risk - the only risk is ego, which is never worth spinal damage"
@@ -534,7 +534,7 @@
     ],
     "escape_paths": [
       "Free the trapped leg through systematic extraction to eliminate rotational base, then turn to recover closed guard or half guard",
-      "Turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery",
+      "Before the chin strap is tight, turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery",
       "Hand fight the chin strap grip to prevent completion while simultaneously working leg extraction for combined defense"
     ],
     "favorable_outcomes": [
@@ -551,7 +551,7 @@
       {
         "error": "Attempting explosive bridging or scrambling while the spine is in deep rotation",
         "consequence": "Dramatically increases spinal torque and creates serious risk of cervical injury as explosive movement amplifies rotational forces",
-        "correction": "Work first to reduce spinal rotation through controlled, technical hip and shoulder adjustments before attempting any explosive escape movements"
+        "correction": "Reduce the spinal rotation early, through small controlled hip and shoulder adjustments, and attempt no explosive escape. Once the chin strap is tight, tap"
       },
       {
         "error": "Focusing entirely on upper body defense while ignoring the trapped leg",
@@ -566,7 +566,7 @@
       {
         "error": "Panic breathing and burning energy in frantic escape attempts",
         "consequence": "Rapid fatigue in a position where breathing is already restricted, making escape impossible and submission inevitable",
-        "correction": "Maintain controlled breathing and work methodically through the escape sequence despite discomfort. Composed technical defense is more effective than explosive panic"
+        "correction": "Maintain controlled breathing and work methodically while your trunk still turns freely; at the first discomfort in the spine, tap. Composed technical defense is more effective than explosive panic"
       },
       {
         "error": "Allowing the opponent to isolate the far-side wrist without resistance",
@@ -592,7 +592,7 @@
       },
       {
         "question": "What is the safest response when the Twister is fully locked and escape is no longer possible?",
-        "answer": "Tap immediately through verbal tap, hand tap, or foot tap - whichever is most accessible given your limited mobility. The Twister attacks the cervical and thoracic spine directly, and the window between fully locked position and structural damage is extremely narrow. There is no submission in training worth risking permanent spinal injury. Tap early and clearly, and never let ego override spinal safety in this specific submission.",
+        "answer": "Tap immediately through verbal tap, hand tap, or foot tap - whichever is most accessible given your limited mobility. The Twister attacks the cervical and thoracic spine directly, and the window between fully locked position and structural damage is extremely narrow. No round and no match is worth a permanent spinal injury. Tap early and clearly, and never let ego override spinal safety in this specific submission.",
         "safety_critical": true,
         "answer_line": "Tap immediately, any method",
         "distractors": {
@@ -638,7 +638,7 @@
       },
       {
         "question": "What makes explosive bridging dangerous when caught in deep Twister rotation from Cross Body Ride?",
-        "answer": "Explosive bridging while the spine is already in deep rotation dramatically amplifies the rotational torque through the cervical and thoracic vertebrae. The bridge generates force that the opponent's leg entanglement converts into additional spinal torque rather than creating escape space. This can accelerate the submission or cause injury even without the opponent applying additional pressure. Technical rotation reduction through controlled hip and shoulder alignment must precede any explosive movement attempts.",
+        "answer": "Explosive bridging while the spine is already in deep rotation dramatically amplifies the rotational torque through the cervical and thoracic vertebrae. The bridge generates force that the opponent's leg entanglement converts into additional spinal torque rather than creating escape space. This can accelerate the submission or cause injury even without the opponent applying additional pressure. Reduce the rotation with small controlled movements while your trunk still turns freely, never with an explosive one. Once it no longer does, tap.",
         "safety_critical": true,
         "answer_line": "Bridging amplifies spinal torque",
         "distractors": {
@@ -656,7 +656,7 @@
       {
         "phase": "Phase 1: Position Recognition and Safety",
         "focus": "Learning to recognize the Cross Body Ride to Twister setup and proper tap timing",
-        "description": "Practice being placed in progressively deeper positions as the opponent transitions from Cross Body Ride into Twister control with a controlled partner. Focus on identifying each stage of the setup sequence, understanding your defensive windows, and developing the awareness to tap appropriately before injury risk becomes acute. Build comfort with the unfamiliar position before attempting any escapes."
+        "description": "Practice being placed in progressively deeper positions as the opponent transitions from Cross Body Ride into Twister control with a controlled partner. Focus on identifying each stage of the setup sequence, understanding your defensive windows, and tapping as soon as the chin strap is tight. Partner stops there and does not turn you. Build comfort with the unfamiliar position before attempting any escapes."
       },
       {
         "phase": "Phase 2: Defensive Fundamentals",
@@ -666,12 +666,12 @@
       {
         "phase": "Phase 3: Escape Sequences",
         "focus": "Combining defensive elements into complete escape pathways",
-        "description": "Practice complete escape sequences from various depths of the Twister setup from Cross Body Ride. Combine chin defense with simultaneous leg extraction, practice turning into the opponent when other defenses fail, and work on transitioning from escape to guard recovery. Partner increases resistance progressively across training sessions."
+        "description": "Practice complete escape sequences from various depths of the Twister setup from Cross Body Ride. Combine chin defense with simultaneous leg extraction, practice turning into the opponent only while the chin strap is still loose, and work on transitioning from escape to guard recovery. Partner increases resistance progressively across training sessions."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Applying defensive skills under realistic conditions with progressive resistance",
-        "description": "Positional sparring starting from Cross Body Ride with partner transitioning into Twister attacks at realistic offensive pressure. Focus on reading the opponent's attack sequence and choosing the correct defensive response in real-time. Emphasis on surviving to create escape opportunities while maintaining proper tap awareness throughout."
+        "description": "Positional sparring starting from Cross Body Ride with partner transitioning into Twister attacks at realistic offensive pressure. Focus on reading the opponent's attack sequence and choosing the correct defensive response in real-time. Escape early, and tap as soon as the chin strap is tight: this is no position to survive in."
       }
     ],
     "clips": [

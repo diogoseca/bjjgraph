@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from knee shield half guard. Expert guide to defeating the knee shield frame, driving through, and finishing the pass to side control."
+description: "Knee Slice from Knee Shield grips their ankle to pin the shin down, turns your torso to an angle and only then cuts your knee across the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from knee shield half guard. Expert gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Knee Shield",
-  "description": "Master the knee slice pass from knee shield half guard. Expert guide to defeating the knee shield frame, driving through, and finishing the pass to side control.",
+  "description": "Knee Slice from Knee Shield grips their ankle to pin the shin down, turns your torso to an angle and only then cuts your knee across the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the knee slice pass from knee shield half guard. Expert gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Knee Shield", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the knee slice pass from knee shield half guard. Expert gui
   "@type": "DefinedTerm",
   "name": "Knee Slice from Knee Shield",
   "description": "The knee slice from knee shield is a half guard pass where the top player neutralizes the opponent's shin barrier with crossface and ankle control, then drives the knee diagonally across the thigh to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

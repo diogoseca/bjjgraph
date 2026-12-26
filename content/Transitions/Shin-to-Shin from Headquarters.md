@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin from Headquarters | BJJ Technique | BJJ Graph"
-description: "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-by-step guide to inserting shin connection, disrupting passing pressure, and establishing guard."
+description: "Shin-to-Shin from Headquarters lets you stop their pass from underneath. You hip escape as their weight shifts and set your shin across their lead shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin from Headquarters",
-  "description": "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-by-step guide to inserting shin connection, disrupting passing pressure, and establishing guard.",
+  "description": "Shin-to-Shin from Headquarters lets you stop their pass from underneath. You hip escape as their weight shifts and set your shin across their lead shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin-to-Shin from Headquarters", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-b
   "@type": "DefinedTerm",
   "name": "Shin-to-Shin from Headquarters",
   "description": "Shin-to-Shin from Headquarters is a guard-recovery transition where the bottom player, pinned under headquarters passing pressure, inserts their free shin across the passer's lead shin to arrest forward momentum and rebuild an offensive open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "KOB to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the KOB to Side Control consolidation. Learn grip sequencing, pressure transfer mechanics, and timing to drop from knee on belly into stable side control without creating escape opportunities."
+description: "For KOB to Side Control, you set the collar grip or crossface before moving, so the knee pressure turns into chest pressure with no gap in between."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "KOB to Side Control Attacker",
-  "description": "Master executing the KOB to Side Control consolidation. Learn grip sequencing, pressure transfer mechanics, and timing to drop from knee on belly into stable side control without creating escape opportunities.",
+  "description": "For KOB to Side Control, you set the collar grip or crossface before moving, so the knee pressure turns into chest pressure with no gap in between.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

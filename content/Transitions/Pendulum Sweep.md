@@ -4,7 +4,7 @@
 
 ---
 title: "Pendulum Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper execution, timing, and leverage. Success rates: Beginner 40%, Intermediate 60%, Advanced 75%."
+description: "The Pendulum Sweep goes from Closed Guard to Mount. Hold sleeve and collar, open the guard to one side and let the swinging leg carry them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pendulum Sweep",
-  "description": "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper execution, timing, and leverage. Success rates: Beginner 40%, Intermediate 60%, Advanced 75%.",
+  "description": "The Pendulum Sweep goes from Closed Guard to Mount. Hold sleeve and collar, open the guard to one side and let the swinging leg carry them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pendulum Sweep", "item": "https://bjjgraph.org/Transitions/Pendulum-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper
   "@type": "DefinedTerm",
   "name": "Pendulum Sweep",
   "description": "The Pendulum Sweep is a high-percentage closed guard sweep that swings a straight outside leg in an arc while pulling sleeve and collar grips to rotate an upright opponent over and land directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

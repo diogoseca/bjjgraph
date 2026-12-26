@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Around Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the backstep pass against worm guard in BJJ. Navigate lapel configurations by circling behind opponent's guard structure for dominant position."
+description: "Backstep Around Worm Guard frees a leg tied by your own lapel. Press with your shoulder, swing that leg back and circle to the top of Turtle or Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the backstep pass against worm guard in BJJ. Navigate lapel
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Around Worm Guard",
-  "description": "Master the backstep pass against worm guard in BJJ. Navigate lapel configurations by circling behind opponent\u0027s guard structure for dominant position.",
+  "description": "Backstep Around Worm Guard frees a leg tied by your own lapel. Press with your shoulder, swing that leg back and circle to the top of Turtle or Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the backstep pass against worm guard in BJJ. Navigate lapel
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep Around Worm Guard", "item": "https://bjjgraph.org/Transitions/Backstep-Around-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the backstep pass against worm guard in BJJ. Navigate lapel
   "@type": "DefinedTerm",
   "name": "Backstep Around Worm Guard",
   "description": "Backstep around worm guard is a gi guard-passing transition where the top player rotates the lapel-trapped leg backward and circles behind the opponent's lapel structure to reach turtle or side control instead of forcing forward pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

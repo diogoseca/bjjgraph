@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Spider Guard | BJJ Submission | BJJ Graph"
-description: "Master the Omoplata from Spider Guard in BJJ. Complete guide covering entry mechanics, shoulder lock finish, defense strategies, and competition tactics."
+description: "The Omoplata from Spider Guard pushes and pulls with your feet on their biceps until one arm gives. Keep that sleeve, bring the leg over and sit up beside it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata from Spider Guard in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Spider Guard",
-  "description": "Master the Omoplata from Spider Guard in BJJ. Complete guide covering entry mechanics, shoulder lock finish, defense strategies, and competition tactics.",
+  "description": "The Omoplata from Spider Guard pushes and pulls with your feet on their biceps until one arm gives. Keep that sleeve, bring the leg over and sit up beside it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Omoplata from Spider Guard in BJJ. Complete guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Spider Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Spider Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Omoplata from Spider Guard in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Spider Guard",
-  "description": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to turn the trapped arm's shoulder joint slowly.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Omoplata from Spider Guard in BJJ. Complete guide cover
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.**
+**The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to turn the trapped arm's shoulder joint slowly.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -253,7 +253,7 @@ Strategically, the omoplata from spider guard creates a powerful dilemma: oppone
 
 - Posture and arm extraction: Drive hips forward, straighten your spine, and work the trapped arm back through the opponent's legs by circling your elbow toward their hip
 
-- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm
+- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm; only before the shoulder is loaded, after that tap
 
 - Clasped hands to sweep defense: Clasp hands together to prevent arm extension, then use your base to drive into the opponent and create a scramble
 

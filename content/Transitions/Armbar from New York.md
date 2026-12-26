@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from New York | BJJ Technique | BJJ Graph"
-description: "Master the armbar setup from New York rubber guard. Complete guide to hip pivoting, arm isolation, and transitioning to armbar control from bottom position."
+description: "The Armbar from New York builds on the overhook in Rubber Guard. You take the wrist, pivot your hips and swing the leg off their back and over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar setup from New York rubber guard. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from New York",
-  "description": "Master the armbar setup from New York rubber guard. Complete guide to hip pivoting, arm isolation, and transitioning to armbar control from bottom position.",
+  "description": "The Armbar from New York builds on the overhook in Rubber Guard. You take the wrist, pivot your hips and swing the leg off their back and over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the armbar setup from New York rubber guard. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from New York", "item": "https://bjjgraph.org/Transitions/Armbar-from-New-York" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the armbar setup from New York rubber guard. Complete guide
   "@type": "DefinedTerm",
   "name": "Armbar from New York",
   "description": "The armbar from New York is a bottom-player submission entry in the 10th Planet Rubber Guard where you pivot your hips and swing the shin-control leg over the opponent's head, converting an established overhook into armbar control on the isolated arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -89,7 +89,7 @@ The armbar from New York represents one of the highest-percentage submission set
 
 The strategic power of this technique lies in its integration with the broader New York attacking ecosystem. When the bottom player threatens the armbar, the opponent must address the arm isolation while simultaneously managing the broken posture and overhook control. Defending the armbar often requires the top player to retract their arm forcefully, which can expose them to triangle entries or deeper rubber guard progressions like Invisible Collar or Zombie. This creates a scenario where the defensive reaction to one threat opens pathways to others, making the armbar from New York particularly effective as both a primary attack and as a setup for chain submissions.
 
-Competition data and training observations suggest this technique is most effective when the opponent partially recovers posture while leaving their arm trapped in the overhook. This momentary structural compromise — where the top player has enough space to feel safe but not enough to actually extract their arm — creates the ideal window for the hip pivot and leg swing that initiates the armbar sequence. Practitioners with strong hip flexibility and overhook control report success rates significantly above the baseline when they learn to recognize and exploit this specific timing window.
+This technique is most effective when the opponent partially recovers posture while leaving their arm trapped in the overhook. This momentary structural compromise — where the top player has enough space to feel safe but not enough to actually extract their arm — creates the ideal window for the hip pivot and leg swing that initiates the armbar sequence. Practitioners with strong hip flexibility and overhook control report success rates significantly above the baseline when they learn to recognize and exploit this specific timing window.
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 **Success Rate**: 45%

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Twister Side Control to Back Take with systematic precision. Learn setup requirements, step-by-step mechanics, counter-responses, and training progressions for this 10th Planet transition."
+description: "Twister SC to Back Take is for when they turn to escape. Swap your grip for a seatbelt, keep your chest on their back and add the near hook, then the far one."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Twister Side Control to Back Take with systematic prec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Back Take Attacker",
-  "description": "Execute the Twister Side Control to Back Take with systematic precision. Learn setup requirements, step-by-step mechanics, counter-responses, and training progressions for this 10th Planet transition.",
+  "description": "Twister SC to Back Take is for when they turn to escape. Swap your grip for a seatbelt, keep your chest on their back and add the near hook, then the far one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Twister Side Control to Back Take with systematic prec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

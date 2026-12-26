@@ -28,7 +28,7 @@ description: "Establish the Double Unders stacking control from Open Guard top. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Double Unders", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Double-Unders" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Establish the Double Unders stacking control from Open Guard top. 
   "@type": "DefinedTerm",
   "name": "Open Guard to Double Unders",
   "description": "Open Guard to Double Unders is the entry in which the top passer scoops both of the opponent's legs onto their shoulders, elevates the hips, and clasps the hands behind the back to establish the bilateral-underhook stacking control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

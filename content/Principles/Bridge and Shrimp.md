@@ -79,7 +79,7 @@ description: "Bridging shifts an opponent’s weight; shrimping moves your hips 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Bridge and Shrimp", "item": "https://bjjgraph.org/Principles/Bridge-and-Shrimp"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Bridging shifts an opponent’s weight; shrimping moves your hips 
   "@type": "DefinedTerm",
   "name": "Bridge and Shrimp",
   "description": "Bridging lifts and shifts your hips to disturb pressure; shrimping moves your hips away to create space for an escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Old School Sweep from half guard lockdown. Detailed mechanics covering underhook depth, lockdown extension, head control, and circular sweep timing for consistent sweeps to mount."
+description: "The Old School Sweep needs Lockdown, a deep underhook and their head held at once. Pump your legs, wait for weight to come forward and roll in an arc."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Sweep Attacker",
-  "description": "Complete guide to executing the Old School Sweep from half guard lockdown. Detailed mechanics covering underhook depth, lockdown extension, head control, and circular sweep timing for consistent sweeps to mount.",
+  "description": "The Old School Sweep needs Lockdown, a deep underhook and their head held at once. Pump your legs, wait for weight to come forward and roll in an arc.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

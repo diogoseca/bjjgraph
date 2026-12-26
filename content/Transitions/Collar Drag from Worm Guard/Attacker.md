@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Worm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the collar drag from worm guard to achieve front headlock control. Complete offensive guide covering grip mechanics, timing, and follow-up attacks from this advanced gi transition."
+description: "In the Collar Drag from Worm Guard, grip deep behind the neck and check that the lapel is tight. Sit up as you pull, circle, and only then release the lapel."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the collar drag from worm guard to achieve front headlock 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Worm Guard Attacker",
-  "description": "Execute the collar drag from worm guard to achieve front headlock control. Complete offensive guide covering grip mechanics, timing, and follow-up attacks from this advanced gi transition.",
+  "description": "In the Collar Drag from Worm Guard, grip deep behind the neck and check that the lapel is tight. Sit up as you pull, circle, and only then release the lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the collar drag from worm guard to achieve front headlock 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

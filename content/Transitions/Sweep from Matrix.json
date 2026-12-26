@@ -1,6 +1,6 @@
 {
   "name": "Sweep from Matrix",
-  "description": "Master the Sweep from Matrix in BJJ. Complete guide to rotational sweep mechanics, timing windows, and back take completion from the bottom Matrix position.",
+  "description": "Unlike the rolling back take, the Sweep from Matrix lifts your hips high while you hold their belt or hips, tips them off base and lands you on their back.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Sweep from Matrix Attacker",
-    "description": "Execute the Sweep from Matrix in BJJ. Technical guide to hip elevation mechanics, grip connections, sweeping force direction, and back control establishment from the bottom Matrix position.",
+    "description": "For the Sweep from Matrix, grip the belt or hips, then feel where their weight leans. Lift and rotate that way, then set both hooks as their base goes.",
     "overview": "From the attacker perspective, the Sweep from Matrix transforms the bottom position's rotational dynamics into a powerful reversal tool. The sweep leverages explosive hip elevation, directional grip pulling, and committed rotational motion to break the top player's base and follow through to back control. Success requires reading the opponent's weight distribution, establishing strong grip connections on their belt or hips, and committing fully to the sweeping motion without hesitation. The technique is most effective as part of a broader Matrix attack chain where sweep threats complement back take attempts, forcing the top player into defensive dilemmas that no single base adjustment can resolve. Developing proficiency requires months of drilling the hip elevation mechanics and timing recognition, but once integrated, the sweep dramatically increases the offensive output from Matrix bottom.",
     "key_principles": [
       "Explosive hip elevation above shoulder level creates the fulcrum point from which all sweeping leverage originates",
@@ -423,7 +423,7 @@
   },
   "defender": {
     "name": "Sweep from Matrix Defender",
-    "description": "Defend and counter the Sweep from Matrix in BJJ. Learn recognition cues, base adjustment techniques, grip fighting priorities, and counter-offensive strategies for the top Matrix position.",
+    "description": "Hips rising and a pull on your belt announce the Sweep from Matrix. Drop your hips, spread your knees, strip those grips and sprawl forward to flatten them.",
     "overview": "From the defender perspective, recognizing and countering the Sweep from Matrix is essential for maintaining top position against Matrix-proficient opponents. The sweep begins with the bottom player elevating hips and pulling on your belt or hips, attempting to break your base and rotate you into a disadvantaged position where they establish back control. Defending requires immediate base widening, weight shifting against the sweep direction, and active grip fighting to break the connections that load your weight onto the opponent's sweeping structure. Understanding the sweep mechanics allows you to not only maintain top control but also exploit failed sweep attempts as opportunities for passing or submission attacks, converting their offensive effort into your positional advantage.",
     "key_principles": [
       "Recognize early sweep indicators including hip elevation, grip tightening, and shoulder posting changes before the sweep develops momentum",

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass with Lapel Control Negation Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Stack Pass with Lapel Control Negation in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Stack Pass with Lapel Control Negation posts your free leg and drives your shoulder into their thigh. Strip the grip when the lapel is slackest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Stack Pass with Lapel Control Negation in BJJ. Atta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass with Lapel Control Negation Attacker",
-  "description": "How to execute Stack Pass with Lapel Control Negation in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Stack Pass with Lapel Control Negation posts your free leg and drives your shoulder into their thigh. Strip the grip when the lapel is slackest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Stack Pass with Lapel Control Negation in BJJ. Atta
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

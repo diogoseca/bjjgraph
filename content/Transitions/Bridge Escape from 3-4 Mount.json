@@ -1,7 +1,7 @@
 {
   "name": "Bridge Escape from 3-4 Mount",
   "summary": "The Bridge Escape from 3-4 Mount is a mount-bottom reversal that exploits the asymmetric base of three-quarter mount, bridging toward the posted-leg side to roll the top player over their compromised support point and recover top position or guard.",
-  "description": "Master the bridge escape from 3-4 mount in BJJ. Complete guide to exploiting asymmetric weight distribution for mount reversals and guard recovery.",
+  "description": "The Bridge Escape from 3-4 Mount attacks an uneven base. Trap their arm and leg, bridge toward the side of the posted leg and roll them to come on top.",
   "tags": [
     "bjj",
     "escape",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Bridge Escape from 3-4 Mount Attacker",
-    "description": "Master the bridge escape technique from 3-4 mount bottom. Step-by-step execution guide with timing, directional mechanics, and follow-up options for mount reversal and guard recovery.",
+    "description": "For the Bridge Escape from 3-4 Mount, hold their arm on the posted side, hook that foot, then bridge hard and keep going until you are the one on top.",
     "overview": "Executing the bridge escape from 3-4 mount requires reading the asymmetric weight distribution and attacking the compromised base angle created by the posted leg configuration. As the escaping player, your primary advantage is that the top player's base has a built-in weak side—the posted leg creates a gap in their defensive structure that cannot be fully eliminated while maintaining the 3-4 configuration. Success depends on explosive timing, directional bridging toward the correct angle, and trapping the opponent's posting arm to prevent base recovery. The technique rewards patience in setup and explosiveness in execution, making it effective at all levels when the timing window is recognized and exploited. Even failed bridge attempts produce value by disrupting the top player's control and creating openings for secondary escapes.",
     "key_principles": [
       "Bridge toward the heavier mounted-knee side first to load maximum force against the top player's strongest base point, creating disruption before redirecting toward the weaker posted-leg side",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Bridge Escape from 3-4 Mount Defender",
-    "description": "Defend against bridge escapes from 3-4 mount top. Recognition cues, base recovery techniques, and counter-strategies to maintain dominant mount control against explosive reversals.",
+    "description": "On top, the Bridge Escape from 3-4 Mount comes toward your posted leg. Lean forward, keep a hand free to post and wedge your mounted knee into their armpit.",
     "overview": "Defending the bridge escape from 3-4 mount top requires understanding the specific vulnerabilities your asymmetric base creates and preemptively addressing them before the bottom player can exploit the timing window. As the top player, your primary challenge is that the 3-4 configuration inherently creates a weaker base on the posted-leg side—a trade-off you accept for the transitional mobility and submission access the position provides. Effective defense combines early recognition of bridge setups, proactive weight distribution adjustments, and the ability to transition to more stable positions when the bridge threat becomes too significant to manage through base alone. Your goal is to either prevent the bridge entirely through pressure and arm control, or to flow with the bridge into a controlled transition that maintains your top position.",
     "key_principles": [
       "Maintain heavy chest pressure with forward lean to reduce the bottom player's ability to generate explosive bridge power from their hips",

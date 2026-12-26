@@ -1,6 +1,6 @@
 {
   "name": "Outside Heel Hook Adjustment",
-  "description": "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. Grip changes, hip repositioning, and finishing mechanics for advanced leg lock systems.",
+  "description": "The Outside Heel Hook Adjustment restores the finish once they invert and leave you in Ushiro Ashi-Garami. Pinch your knees, catch the heel and turn your hips.",
   "summary": "The Outside Heel Hook Adjustment is a grip-and-hip repositioning sequence from Ushiro Ashi-Garami that restores effective outside heel hook finishing leverage after an opponent inverts their hips to escape standard ashi-garami.",
   "tags": [
     "bjj",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Outside Heel Hook Adjustment Attacker",
-    "description": "How to execute Outside Heel Hook Adjustment in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami.",
+    "description": "Outside Heel Hook Adjustment first tightens your legs in Ushiro Ashi-Garami. You strip their grips, catch the heel, lock your hands and turn your hips.",
     "overview": "The Outside Heel Hook Adjustment from the attacker's perspective is a precision finishing sequence that converts the reversed Ushiro Ashi-Garami configuration into a high-percentage submission. The attacker must recognize the narrow window between the opponent's inversion and their defensive stabilization, then execute a coordinated grip change and hip repositioning to restore heel hook finishing leverage. This requires maintaining constant leg entanglement pressure throughout the hand transition—any lapse in leg control during the grip change allows the defender to complete their escape.\n\nThe core challenge is biomechanical: standard heel hook grips and hip angles do not generate sufficient rotational torque from the reversed ushiro position. The attacker must redirect the heel across their center line using elbow and shoulder mechanics rather than arm strength, while simultaneously adjusting hip angle toward the trapped knee. The figure-four grip must be established before committing to the finishing rotation, as attempting to finish with incomplete grips consistently fails against competent defenders.\n\nSuccessful attackers develop sensitivity for the defender's grip fighting rhythm, timing their heel capture during moments when the defender's hands are occupied with escape attempts rather than wrist control. The adjustment also requires reading whether the defender is committing to boot defense, counter-rotation, or counter-entanglement, as each response demands a different attacking adaptation.",
     "key_principles": [
       "Maintain constant leg entanglement pressure throughout the grip adjustment to prevent escape",
@@ -368,7 +368,7 @@
   },
   "defender": {
     "name": "Outside Heel Hook Adjustment Defender",
-    "description": "How to defend against Outside Heel Hook Adjustment in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami.",
+    "description": "Defending the Outside Heel Hook Adjustment starts with flexing your foot. While their hands move to the heel, strip the grip or keep rolling to turtle.",
     "overview": "Defending the Outside Heel Hook Adjustment requires understanding that you are in a transitional moment where the attacker is converting their positional control into a finishing submission. Your primary advantage is that the attacker must release some grip control to reposition their hands for the heel hook, creating a brief window where escape or counter-attack becomes possible. The defender's goal is to exploit this grip transition window before the attacker establishes the figure-four finishing configuration.\n\nThe most critical defensive priority is protecting the heel throughout the entire sequence. Dorsiflexion (pulling toes toward shin) hides the heel bone and makes it difficult for the attacker to establish the cupping grip needed for rotational torque. However, boot defense alone is insufficient against skilled attackers who will use forearm pressure to pop the heel free. The defender must combine heel protection with active grip fighting on the attacker's wrists and forearms to prevent them from completing the grip transition.\n\nStrategically, the defender should recognize that remaining in Ushiro Ashi-Garami while the attacker works the adjustment is a losing proposition. The defensive plan must include an exit strategy: either accelerating the inversion to complete the escape to turtle, counter-entangling the attacker's legs to create a 50-50 exchange, or systematically clearing the leg entanglement to recover guard. Each option has different risk profiles depending on the attacker's grip progress and the depth of the remaining entanglement.",
     "key_principles": [
       "Protect your heel at all times through dorsiflexion—never relax your foot or point your toes during any phase of the defense",
@@ -496,7 +496,7 @@
       },
       {
         "question": "They have the figure-four on your heel but haven't rotated yet: what are your options?",
-        "answer": "Attack the figure-four grip directly by wedging both hands between their wrists to break the lock. Simultaneously rotate your knee outward to reduce finishing angle. If you cannot break the grip within 2-3 seconds, strongly consider tapping—heel hooks damage knee ligaments before pain signals arrive, and the finishing rotation from an established figure-four is extremely difficult to survive.",
+        "answer": "Attack the figure-four grip directly by wedging both hands between their wrists to break the lock. Simultaneously rotate your knee outward to reduce finishing angle. If you cannot break the grip at once, tap—heel hooks damage knee ligaments before pain signals arrive, and the finishing rotation from an established figure-four is extremely difficult to survive.",
         "answer_line": "Break the grip, tap if it holds",
         "distractors": {
           "plausible": [

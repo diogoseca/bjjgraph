@@ -124,13 +124,13 @@ description: "Maintain Demi Guard's collar and foot-on-lapel connections, recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Demi Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Demi-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Demi-Guard/Bottom"
     }
   ]
 }

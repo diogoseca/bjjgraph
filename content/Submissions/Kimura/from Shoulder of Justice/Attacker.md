@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Shoulder of Justice Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Kimura from Shoulder of Justice with precision. Step-by-step finishing guide covering shoulder pressure setup, figure-four grip mechanics, and multiple finishing pathways."
+description: "Your jaw pressure opens the Kimura from Shoulder of Justice. Take the wrist with your crossface hand, pin it, then thread your far arm under their triceps."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing rotation",
-      "text": "Drive their hand in a slow, controlled arc toward their opposite hip. The rotation forces internal rotation of the glenohumeral joint beyond its natural anatomical limits, creating intense pressure on the shoulder capsule and rotator cuff. Apply pressure progressively and steadily—never jerk or spike the submission, as catastrophic shoulder injury can occur faster than the opponent can signal a tap.",
+      "text": "Drive their hand in a slow, controlled arc toward their opposite hip. The arc turns the shoulder inward and loads the shoulder capsule and rotator cuff. Turn slowly to the first firm resistance, stop there, hold and wait for the tap—never jerk or spike the submission, as catastrophic shoulder injury can occur faster than the opponent can signal a tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Counter clasped-hands defense or secure the tap",
-      "text": "If the opponent clasps their hands together to resist the rotation, step your far leg over their head and transition to a belly-down finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater breaking leverage against their clasped grip. If no grip defense, maintain steady rotational pressure until you receive a clear tap signal and release immediately.",
+      "text": "If the opponent clasps their hands together to resist the rotation, step your far leg over their head and transition to a belly-down finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater leverage against their clasped grip, and stop the moment the hands come apart. If there is no grip defense, hold at that first firm resistance, add nothing, and let go immediately at the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
       "name": "What anatomical structure does the Kimura from Shoulder of Justice primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The kimura primarily attacks the glenohumeral (shoulder) joint through forced internal rotation. The figure-four grip creates a lever that rotates the humerus beyond the shoulder capsule's natural range of motion, placing extreme stress on the rotator cuff muscles, the labrum, and the joint capsule itself. Secondary stress occurs at the elbow joint when the arm is trapped at certain angles during the rotation."
+        "text": "The kimura primarily attacks the glenohumeral (shoulder) joint through forced internal rotation. The figure-four grip creates a lever that rotates the humerus to the end of the shoulder capsule's range of motion, placing extreme stress on the rotator cuff muscles, the labrum, and the joint capsule itself. Secondary stress occurs at the elbow joint when the arm is trapped at certain angles during the rotation."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
       "name": "Your opponent clasps their hands together to defend the kimura grip—what is your primary response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position uses your hip extension and full body weight to break even the strongest defensive grip, whereas the side position relies primarily on upper body torque which is insufficient against a determined clasp."
+        "text": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position opens even a strong grip with a slow hip extension, whereas the side position relies primarily on the strength of your arms. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Shoulder of Justice Attacker",
-  "description": "Execute the Kimura from Shoulder of Justice with precision. Step-by-step finishing guide covering shoulder pressure setup, figure-four grip mechanics, and multiple finishing pathways.",
+  "description": "Your jaw pressure opens the Kimura from Shoulder of Justice. Take the wrist with your crossface hand, pin it, then thread your far arm under their triceps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice/Attacker"
     }
   ]
 }
@@ -315,8 +315,8 @@ From the Shoulder of Justice, the Kimura becomes available when your intense jaw
 3. **Pin the captured arm to the mat**: Drive their captured wrist toward the mat beside their hip to flatten and isolate their arm against the ground. This pins the shoulder joint in a vulnerable position and prevents them from bending the elbow to create defensive angles. Your far hand now begins threading under their upper arm, passing between their elbow and their body to establish the figure-four lock foundation. (Timing: 1-2 seconds to flatten arm and begin threading)
 4. **Establish the figure-four kimura grip**: Thread your far arm under their tricep and grip your own wrist firmly to create the complete figure-four kimura lock. Your grip must be tight with zero slack—their elbow must be pinned close to your chest for maximum mechanical control. Squeeze your elbows together to compress their arm tightly against your torso, eliminating any space they could exploit to rotate free or regrip defensively. (Timing: 1-2 seconds to complete grip—speed matters to prevent clasped-hands defense)
 5. **Transition weight for rotational clearance**: Release your shoulder pressure from their jaw and sit your hips back slightly to create the rotational space needed to finish the submission. Keep their elbow pinned tightly against your chest throughout this weight shift. Begin rotating their forearm toward their back in a controlled paint-brush arc, using your entire upper body as a single rotating unit rather than muscling with your hands alone. (Timing: 1-2 seconds to transition weight and begin rotation)
-6. **Apply controlled finishing rotation**: Drive their hand in a slow, controlled arc toward their opposite hip. The rotation forces internal rotation of the glenohumeral joint beyond its natural anatomical limits, creating intense pressure on the shoulder capsule and rotator cuff. Apply pressure progressively and steadily—never jerk or spike the submission, as catastrophic shoulder injury can occur faster than the opponent can signal a tap. (Timing: 2-4 seconds of progressive rotational pressure)
-7. **Counter clasped-hands defense or secure the tap**: If the opponent clasps their hands together to resist the rotation, step your far leg over their head and transition to a belly-down finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater breaking leverage against their clasped grip. If no grip defense, maintain steady rotational pressure until you receive a clear tap signal and release immediately. (Timing: 2-3 seconds for belly-down transition if needed)
+6. **Apply controlled finishing rotation**: Drive their hand in a slow, controlled arc toward their opposite hip. The arc turns the shoulder inward and loads the shoulder capsule and rotator cuff. Turn slowly to the first firm resistance, stop there, hold and wait for the tap—never jerk or spike the submission, as catastrophic shoulder injury can occur faster than the opponent can signal a tap. (Timing: 2-4 seconds of progressive rotational pressure)
+7. **Counter clasped-hands defense or secure the tap**: If the opponent clasps their hands together to resist the rotation, step your far leg over their head and transition to a belly-down finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater leverage against their clasped grip, and stop the moment the hands come apart. If there is no grip defense, hold at that first firm resistance, add nothing, and let go immediately at the tap. (Timing: 2-3 seconds for belly-down transition if needed)
 
 
 </section>
@@ -340,8 +340,8 @@ From the Shoulder of Justice, the Kimura becomes available when your intense jaw
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Shoulder of Justice?</p>
 
-- **Opponent clasps hands together to prevent arm isolation and rotation** (Effectiveness: High) - Your Response: Step far leg over their head and transition to belly-down kimura finish for dramatically increased leverage to break the grip. Alternatively, release one hand to peel their gripping fingers apart before re-securing the figure-four. → Leads to [[Positions/Shoulder of Justice]]
-- **Opponent bridges and rolls toward you during the grip transition to disrupt your base** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining the figure-four grip and finish the kimura from the new top position after the roll completes. The grip remains effective regardless of which side you end up on. → Leads to [[Positions/Half Guard]]
+- **Opponent clasps hands together to prevent arm isolation and rotation** (Effectiveness: High) - Your Response: Step far leg over their head and transition to belly-down kimura finish for more leverage against the grip, slowly, and stop the moment the hands come apart. Alternatively, release one hand to peel their gripping fingers apart before re-securing the figure-four. → Leads to [[Positions/Shoulder of Justice]]
+- **Opponent bridges and rolls toward you during the grip transition to disrupt your base** (Effectiveness: Medium) - Your Response: Follow the roll with the figure-four grip still, without turning the arm, and finish the kimura slowly from the new top position after the roll completes. The grip remains effective regardless of which side you end up on. → Leads to [[Positions/Half Guard]]
 - **Opponent shrimps hips away explosively to create distance and recover guard during setup** (Effectiveness: Medium) - Your Response: Follow their hips maintaining the grip and transition to a mounted kimura or abandon the submission attempt and re-establish Shoulder of Justice pressure before they complete guard recovery. → Leads to [[Positions/Half Guard]]
 - **Opponent straightens their arm fully to prevent the figure-four from closing** (Effectiveness: Medium) - Your Response: Transition to an armbar by swinging your leg over their face while maintaining wrist control on the straightened arm. Their straight-arm defense against the kimura creates a direct armbar opportunity. → Leads to [[Positions/Shoulder of Justice]]
 
@@ -406,7 +406,7 @@ Drill the figure-four grip sequence in isolation: wrist capture, arm pinning, th
 Start in established Shoulder of Justice and practice the full sequence from pressure maintenance through wrist capture to figure-four completion. Partner provides light resistance. The critical skill is maintaining jaw pressure while transitioning the crossface hand to wrist control—this overlap is the most technically demanding moment.
 
 **Phase 3: Finishing Mechanics and Variations** - Traditional and belly-down finishing pathways with controlled rotational pressure
-Practice both finishing positions with progressive resistance. Drill the transition from traditional to belly-down when partner clasps hands. Develop sensitivity to the shoulder's rotational limit and practice stopping at the tap. Include catch-and-release rounds where you secure the position but do not apply full finishing pressure.
+Practice both finishing positions with progressive resistance. Drill the transition from traditional to belly-down when partner clasps hands. Learn to feel the first firm resistance in the shoulder; stop there, hold, and wait for the tap. Include catch-and-release rounds where you secure the position but do not apply full finishing pressure.
 
 **Phase 4: Counter Recognition and Chain Attacks** - Reading defensive reactions and transitioning between attacks
 Partner uses specific defenses: clasped hands, straight arm, bridge and roll, hip escape. Practice the appropriate counter for each defense. Build automatic responses: clasped hands triggers belly-down, straight arm triggers armbar transition, roll triggers grip maintenance. Develop the full decision tree through repetition.

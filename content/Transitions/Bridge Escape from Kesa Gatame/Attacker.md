@@ -155,7 +155,7 @@ description: "Execute the bridge escape from Kesa Gatame to recover half guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

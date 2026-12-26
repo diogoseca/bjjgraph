@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to using the overhook to neutralize sweeps, extract your trapped leg, and pass to side control."
+description: "Whizzer from Deep Half stops the sweep threat: overhook the arm under your leg, post wide, sprawl, crossface and circle the trapped leg free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer from Deep Half",
-  "description": "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to using the overhook to neutralize sweeps, extract your trapped leg, and pass to side control.",
+  "description": "Whizzer from Deep Half stops the sweep threat: overhook the arm under your leg, post wide, sprawl, crossface and circle the trapped leg free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Whizzer from Deep Half", "item": "https://bjjgraph.org/Transitions/Whizzer-from-Deep-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Whizzer from Deep Half",
   "description": "The Whizzer from Deep Half is a top-game counter where the trapped player overhooks the bottom player's deep underhooking arm and sprawls, jamming their sweep leverage to flatten them, free the trapped leg, and pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

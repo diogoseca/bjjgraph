@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Forward from Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Roll Forward from Omoplata. Recognition cues, base maintenance, grip fighting, and recovery options to prevent the sweep from omoplata control."
+description: "Against the Roll Forward from Omoplata, your arm is already caught. Post your free hand wide and sprawl, or use that hand to strip their belt or hip grip."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Roll Forward from Omoplata. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Forward from Omoplata Defender",
-  "description": "Complete guide to defending the Roll Forward from Omoplata. Recognition cues, base maintenance, grip fighting, and recovery options to prevent the sweep from omoplata control.",
+  "description": "Against the Roll Forward from Omoplata, your arm is already caught. Post your free hand wide and sprawl, or use that hand to strip their belt or hip grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the Roll Forward from Omoplata. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -304,7 +304,7 @@ Prevent the roll through strong base maintenance with a wide post and hip sprawl
 
 ### 3. Over-committing weight forward to resist the roll, inadvertently creating the omoplata finish opening
 
-- **Consequence**: Driving forward to counter the sweep shifts your shoulder into deeper external rotation, allowing the opponent to abandon the roll attempt and finish the omoplata shoulder lock submission instead
+- **Consequence**: Driving forward to counter the sweep shifts your shoulder into deeper internal rotation, allowing the opponent to abandon the roll attempt and finish the omoplata shoulder lock submission instead
 - **Correction**: Resist the roll by sprawling hips laterally rather than driving weight straight forward. Maintain a neutral weight distribution that defends both the sweep and the submission simultaneously without over-committing in either direction
 
 ### 4. Attempting to roll through the omoplata in the same direction as the opponent's roll momentum

@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the calf slicer from twister side control, including early recognition cues, escape sequences, and survival strategies for bottom players."
+description: "The Calf Slicer from Twister Side Control comes fast once a shin is behind your knee. Straighten the leg, guard your foot with both hands or hip out."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Complete guide to defending the calf slicer from twister side cont
       "name": "At what stage should you prioritize tapping over attempting further escape from the calf slicer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when three conditions are met simultaneously: the attacker's shin is behind your knee, they have secure two-handed foot control, and hip drive has begun generating compression. At this stage, the mechanical advantage is overwhelmingly in the attacker's favor, and continued resistance risks Achilles tendon damage that could require 6-12 months of recovery or surgery. There is no training scenario where the risk of a ruptured Achilles is worth the benefit of a successful escape."
+        "text": "Tap immediately when the attacker's shin is behind your knee, they have secure two-handed foot control and you cannot straighten the leg at once. Do not wait for the hip drive: from there, the mechanical advantage is overwhelmingly in the attacker's favor, and continued resistance risks Achilles tendon damage that could require 6-12 months of recovery or surgery. There is no training scenario where the risk of a ruptured Achilles is worth the benefit of a successful escape."
       }
     }
   ]
@@ -98,7 +98,7 @@ description: "Complete guide to defending the calf slicer from twister side cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Twister Side Control Defender",
-  "description": "Complete guide to defending the calf slicer from twister side control, including early recognition cues, escape sequences, and survival strategies for bottom players.",
+  "description": "The Calf Slicer from Twister Side Control comes fast once a shin is behind your knee. Straighten the leg, guard your foot with both hands or hip out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Complete guide to defending the calf slicer from twister side cont
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Side-Control/Defender"
     }
   ]
 }

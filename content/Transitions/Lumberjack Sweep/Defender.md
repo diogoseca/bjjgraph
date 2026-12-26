@@ -4,7 +4,7 @@
 
 ---
 title: "Lumberjack Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Lumberjack Sweep as the passer, crossface them flat before the underhook lands, post your near hand and sprawl, or free your leg and pass."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lumberjack Sweep Defender",
-  "description": "How to defend against Lumberjack Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Lumberjack Sweep as the passer, crossface them flat before the underhook lands, post your near hand and sprawl, or free your leg and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

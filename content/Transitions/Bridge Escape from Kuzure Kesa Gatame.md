@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete guide to timing, hip mechanics, and guard recovery from this oppressive chest-pressure pin."
+description: "Bridge Escape from Kuzure Kesa Gatame waits for their weight to shift. Bridge at an angle toward their head, turn in and wedge a knee to reach Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Kuzure Kesa Gatame",
-  "description": "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete guide to timing, hip mechanics, and guard recovery from this oppressive chest-pressure pin.",
+  "description": "Bridge Escape from Kuzure Kesa Gatame waits for their weight to shift. Bridge at an angle toward their head, turn in and wedge a knee to reach Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete 
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Kuzure Kesa Gatame",
   "description": "The Bridge Escape from Kuzure Kesa Gatame is a bottom-position escape that times an explosive, angled hip bridge to a moment of the pinner's weight shift, displacing their chest pressure to recover half guard or turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

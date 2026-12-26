@@ -1,6 +1,6 @@
 {
   "name": "Back Step Pass",
-  "description": "Master the Back Step Pass in BJJ. Escape leg entanglements from Inverted Guard to Side Control with systematic extraction and pressure mechanics.",
+  "description": "The Back Step Pass takes your threatened leg out of Inverted Guard hooks. Shift onto the other leg, step back and away, then drive in with a crossface.",
   "tags": [
     "bjj",
     "guard-passing",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Back Step Pass Attacker",
-    "description": "How to execute Back Step Pass in BJJ. Attacking perspective with setup, execution steps, and counters for passing Inverted Guard.",
+    "description": "In the Back Step Pass, put your weight on the safe leg and step the threatened one back at an angle. Strip their legs, then drive forward into Side Control.",
     "overview": "The Back Step Pass is a critical guard passing technique used to escape leg entanglement danger when facing inverted guards like Inverted Guard. Unlike forward-pressure passes that feed into the bottom player's sweeping and leg attack mechanics, the back step uses retrograde movement to extract your leg from entanglement while simultaneously creating a passing angle toward side control. The same back step is also the standard switch from Half Guard top when forward passing stalls or they win the underhook, and the rotating pass from Headquarters Position when they block the knee cut.\n\nThis technique operates on a fundamental principle: when your leg becomes endangered by hooks, threads, or rotational attacks, stepping backward removes the lever the opponent needs to complete their technique. The back step is not merely a defensive retreat—it's a positional repositioning that converts defensive necessity into passing opportunity. As your stepping leg clears the entanglement zone, your weight shifts forward over the opponent's torso, flattening their inverted posture and establishing the perpendicular alignment characteristic of side control.\n\nThe back step is particularly valuable against modern leg lock systems where practitioners use inversions to access heel hooks and kneebars. Against a skilled inverted guard player, the window for executing this pass is narrow—you must recognize the entanglement attempt early and initiate the back step before they can fully establish control. Timing the back step to coincide with their inversion transition maximizes success probability, as their legs are temporarily in flux between configurations.",
     "key_principles": [
       "Initiate the back step before the opponent fully establishes leg control, not after",
@@ -415,7 +415,7 @@
   },
   "defender": {
     "name": "Back Step Pass Defender",
-    "description": "How to defend against Back Step Pass in BJJ. Recognition cues, defensive options, and escape strategies from the inverted guard bottom perspective.",
+    "description": "Countering the Back Step Pass from Inverted Guard, chase the leaving leg. Reinvert after it, tangle their base leg or frame and get your butterfly back.",
     "overview": "Defending against the Back Step Pass requires the inverted guard player to recognize the extraction attempt early and take decisive action before the passer clears the entanglement zone. As the bottom player, your inverted guard's effectiveness depends on maintaining leg contact and entanglement pressure—the back step is designed to break exactly this connection. Your defensive strategy operates on two timelines: pre-clearance, where you follow the retreating leg and maintain hooks, and post-clearance, where you must immediately transition to a recovery guard or counter-entanglement before the passer drives forward into side control.\n\nThe fundamental defensive principle is that the back step creates a momentary window where the passer's weight shifts away from you before redirecting forward. This transition moment is your primary opportunity. If you can follow the retreating leg with a reinversion or shoot your legs through to establish ashi garami before their forward drive begins, you neutralize the pass entirely. If you miss this window, your priority shifts to preventing the crossface and creating enough space to reinsert a guard structure before side control consolidates.\n\nSuccessful defense requires reading the passer's weight shifts and stance changes that telegraph the back step. Experienced passers disguise these tells, but the physical requirement of shifting weight to the base leg before stepping creates an unavoidable mechanical signature that trained practitioners can detect and exploit.",
     "key_principles": [
       "Follow the retreating leg with your hips and hooks rather than letting the connection break passively",

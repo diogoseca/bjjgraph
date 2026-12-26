@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-step guide covering DLR hook removal, grip strategies, and explosive passing to side control."
+description: "The Toreando Pass from De La Riva strips their ankle grip before the hook. Then you grip both pant legs, throw the legs to one side and circle past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from De La Riva",
-  "description": "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-step guide covering DLR hook removal, grip strategies, and explosive passing to side control.",
+  "description": "The Toreando Pass from De La Riva strips their ankle grip before the hook. Then you grip both pant legs, throw the legs to one side and circle past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando Pass from De La Riva", "item": "https://bjjgraph.org/Transitions/Toreando-Pass-from-De-La-Riva" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-ste
   "@type": "DefinedTerm",
   "name": "Toreando Pass from De La Riva",
   "description": "The Toreando Pass from De La Riva is a mobile, bullfighter-style guard pass that strips the DLR hook and ankle grip, pins both legs, and circles dynamically around them to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

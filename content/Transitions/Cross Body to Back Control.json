@@ -1,6 +1,6 @@
 {
   "name": "Cross Body to Back Control",
-  "description": "Master Cross Body to Back Control in BJJ. Step-by-step guide to taking the back from perpendicular turtle ride with proven techniques and counter strategies.",
+  "description": "Cross Body to Back Control takes the seatbelt from a side-on ride on their turtle, walks your hips behind them and inserts one hook, then the other.",
   "summary": "Cross Body to Back Control is the turtle-attack transition where the top player rotates from the perpendicular cross body ride into parallel back control, threading hooks and locking the seatbelt while preserving unbroken chest-to-back pressure throughout.",
   "tags": [
     "bjj",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Cross Body to Back Control Attacker",
-    "description": "Master the attacker perspective for Cross Body to Back Control. Learn systematic back takes from perpendicular turtle ride including seatbelt threading, hook insertion sequences, and pressure maintenance throughout the transition.",
+    "description": "Cross Body to Back Control turns your Cross Body Ride into back control: get the seatbelt first and keep your chest glued on as you circle behind.",
     "overview": "As the attacker executing Cross Body to Back Control, your objective is to convert the perpendicular pressure of the cross body ride into the most dominant position in grappling—full back control with hooks and seatbelt. The transition requires you to rotate your body from a perpendicular angle to a parallel position behind the opponent while maintaining crushing chest-to-back pressure throughout. The critical skill is threading hooks and grips without ever creating space that allows your opponent to escape. You must treat this as a continuous compression sequence where your weight never lifts, your chest never separates, and your grips never release until all control points of back control are fully established.",
     "key_principles": [
       "Maintain unbroken chest-to-back contact throughout the entire rotation—any daylight between your chest and their back is an escape opportunity",
@@ -397,7 +397,7 @@
   },
   "defender": {
     "name": "Cross Body to Back Control Defender",
-    "description": "Master defensive strategies against Cross Body to Back Control. Learn recognition cues, escape timing, sit-through techniques, and counter-movements to prevent back takes from perpendicular turtle ride.",
+    "description": "Stopping Cross Body to Back Control, act while they rotate: keep elbows on your ribs, sit through toward their near hip or granby roll the other way.",
     "overview": "As the defender against the Cross Body to Back Control transition, you are in turtle position with the opponent mounted perpendicularly across your back, and they are now attempting to rotate behind you to establish full back control with hooks. Your defensive window is narrow but well-defined: the rotation phase creates momentary pressure shifts that you can exploit with properly timed defensive responses. The critical understanding is that once full back control with both hooks is established, your escape probability drops dramatically—so defense during the transition itself is far more efficient than defense after back control is consolidated. Every defensive action must be immediate and purposeful, targeting the specific phase of the transition where the attacker is most vulnerable to disruption.",
     "key_principles": [
       "Defend during the transition, not after completion—once both hooks are established, your escape options diminish dramatically",

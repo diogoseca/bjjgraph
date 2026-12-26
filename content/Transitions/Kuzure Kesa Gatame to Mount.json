@@ -1,6 +1,6 @@
 {
   "name": "Kuzure Kesa Gatame to Mount",
-  "description": "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn weight transfer, leg clearance timing, and pressure maintenance to secure full mount control.",
+  "description": "Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, drive your chest weight in and block their far knee with your near hip or thigh.",
   "tags": [
     "transition",
     "modified-scarf-hold",
@@ -67,7 +67,7 @@
       "when_to_use": "Against opponents who time their knee shield insertion to the leg swing. The knee-across approach keeps weight on the opponent continuously and minimizes the transition gap that allows guard recovery."
     }
   ],
-  "position_integration": "This transition occupies a critical node in the top-position advancement hierarchy, converting a 3-point Kuzure Kesa Gatame control position into the 4-point Mount. It represents the natural upward progression within the pinning system and integrates with the broader offensive framework by connecting Kuzure Kesa Gatame's pressure game to Mount's submission-rich platform. The transition also functions as a strategic weapon even when not executed—its threat forces the bottom player to address mount prevention, which opens submission opportunities from Kuzure Kesa Gatame such as americanas and kimuras. This creates a dilemma where defending the transition enables submissions and defending submissions enables the transition. The technique chains naturally with Kuzure Kesa Gatame to Kesa Gatame and transitions to North-South, forming a complete top control flow system where each position feeds into the others based on the bottom player's reactions.",
+  "position_integration": "This transition occupies a critical node in the top-position advancement hierarchy, converting the Kuzure Kesa Gatame pin into the 4-point Mount. It represents the natural upward progression within the pinning system and integrates with the broader offensive framework by connecting Kuzure Kesa Gatame's pressure game to Mount's submission-rich platform. The transition also functions as a strategic weapon even when not executed—its threat forces the bottom player to address mount prevention, which opens submission opportunities from Kuzure Kesa Gatame such as americanas and kimuras. This creates a dilemma where defending the transition enables submissions and defending submissions enables the transition. The technique chains naturally with Kuzure Kesa Gatame to Kesa Gatame and transitions to North-South, forming a complete top control flow system where each position feeds into the others based on the bottom player's reactions.",
   "related_content": [
     {
       "name": "Kuzure Kesa Gatame",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Kuzure Kesa Gatame to Mount Attacker",
-    "description": "Learn to execute the Modified Kesa Gatame to Mount transition. Step-by-step weight transfer mechanics, crossface control, and timing to secure the highest-scoring position in BJJ.",
+    "description": "Kuzure Kesa Gatame to Mount swings your free leg over the pinned opponent. Keep the crossface, control the near arm and plant both knees beside their torso.",
     "overview": "Executing the Kuzure Kesa Gatame to Mount transition requires coordinating leg clearance, crossface control retention, and weight transfer that maintains top pressure throughout a significant positional change. The attacker moves from a lateral chest-pressure pin into a straddling mount position, fundamentally altering the control geometry while keeping the bottom player pinned. The critical skill is maintaining at least two control anchors at all times during the movement—crossface and near arm control persist while the legs reposition. The transition rewards practitioners who understand that mount entry from Kuzure Kesa Gatame is as much about creating the right conditions through sustained pressure and submission threats as it is about executing the correct mechanics during the leg swing itself.",
     "key_principles": [
       "Maintain crossface and head control throughout the entire transition as your primary anchor preventing guard recovery",
@@ -384,7 +384,7 @@
   },
   "defender": {
     "name": "Kuzure Kesa Gatame to Mount Defender",
-    "description": "Defend the Modified Kesa Gatame to Mount transition. Learn recognition cues, frame timing, and knee shield insertion to prevent mount establishment and recover guard.",
+    "description": "Under Kuzure Kesa Gatame to Mount, watch for the leg swing. Frame on their hip, not the chest, and put your far knee between you to get back to half guard.",
     "overview": "Defending the Kuzure Kesa Gatame to Mount transition requires recognizing the top player's intent before the leg swing begins and executing defensive countermeasures during the narrow vulnerability window created by the weight transfer. The defender's primary tools are hip framing, knee shield insertion, and bridge timing. Success depends on acting early—once the top player completes the step-over and settles their weight, the position deteriorates from a difficult but survivable Kuzure Kesa Gatame into the significantly more oppressive mount. Understanding this transition's mechanics from the defender's perspective transforms a reactive survival scenario into a proactive defensive opportunity where the momentary instability of the leg swing becomes your best chance to recover guard. Prevention is always superior to post-mount escape: disrupting a transition in progress requires far less energy than escaping a fully consolidated mount.",
     "key_principles": [
       "Recognize the transition intent early by monitoring weight shifts, leg repositioning, and grip changes before the step-over begins",

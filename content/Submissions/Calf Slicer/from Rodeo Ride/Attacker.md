@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Rodeo Ride Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step execution from turtle control, setup requirements, counters and responses, and progressive training for this compression submission."
+description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled opponent's knee. Hold the foot, figure-four your legs and extend your hips to crush the calf."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
     {
       "@type": "HowToStep",
       "name": "Initiate Hip Extension for Compression",
-      "text": "Begin the finishing pressure by driving your hips forward and away from the opponent while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while applying progressive hyperextension pressure to the knee joint. The force vector should travel through the center of the calf toward the knee.",
+      "text": "Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while forcing the knee to fold further. The force vector should travel through the center of the calf toward the knee.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Finishing Pressure",
-      "text": "Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—the compression builds progressively and the tap will come as the pain threshold is reached.",
+      "text": "Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—when the calf is fully compressed, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "name": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap."
+        "text": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "name": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance."
+        "text": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee resist further folding. Do not wait for all of these: once the calf is fully compressed, hold and wait for the tap. A sound of distress or a reaching hand is a tap: let go at once."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "name": "During the rodeo ride calf slicer setup, at what point can your opponent no longer escape, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when the figure-four leg lock is fully established AND the opponent's foot is secured. Before the figure-four is locked, the opponent can kick free or straighten their leg to escape. Before the foot is controlled, they can extend the leg to nullify the compression angle. Once both controls are in place simultaneously, the mechanical advantage shifts decisively to the attacker—the opponent cannot straighten the leg against the locked figure-four, and cannot rotate free because the foot trap prevents angular escape. Any remaining defense is limited to managing the pain threshold or tapping."
+        "text": "The point of no escape occurs when the figure-four leg lock is fully established AND the opponent's foot is secured. Before the figure-four is locked, the opponent can kick free or straighten their leg to escape. Before the foot is controlled, they can extend the leg to nullify the compression angle. Once both controls are in place simultaneously, the mechanical advantage shifts decisively to the attacker—the opponent cannot straighten the leg against the locked figure-four, and cannot rotate free because the foot trap prevents angular escape. What is left for them is the tap: hold and give them time for it."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "name": "Rodeo ride calf slicer: they start straightening the trapped leg—how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the leg begins to straighten, immediately increase downward pressure on the foot by pulling it more aggressively toward their glute, using both hands if necessary. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize."
+        "text": "If the leg begins to straighten, hold the foot where it is, using both hands if necessary, without folding it further. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Rodeo Ride Attacker",
-  "description": "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step execution from turtle control, setup requirements, counters and responses, and progressive training for this compression submission.",
+  "description": "The Calf Slicer from Rodeo Ride slides your shin behind a turtled opponent's knee. Hold the foot, figure-four your legs and extend your hips to crush the calf.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride/Attacker"
     }
   ]
 }
@@ -296,8 +296,8 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 3. **Thread Shin Behind Opponent's Knee**: Slide your near-side shin behind the target leg's knee joint, positioning the bony ridge of your shinbone directly against the back of their knee crease. The shin must pass completely behind the knee to serve as the fulcrum for the compression lock. Drive the threading motion with your hip rather than just your foot to ensure deep penetration behind the joint. (Timing: 1-2 seconds for clean insertion)
 4. **Secure Foot Control on Trapped Leg**: Immediately control the opponent's foot on the trapped leg by either hooking it with your far-side hand, pinning it against your hip, or trapping it under your armpit. The foot must be secured to prevent the opponent from straightening their leg and escaping the lock position. This is the critical control point—without foot control, the opponent can simply extend their leg and nullify the submission entirely. (Timing: 1 second to secure before opponent reacts)
 5. **Establish Figure-Four Leg Configuration**: Lock your legs in a figure-four or triangle configuration around the opponent's trapped leg. Your free leg crosses over and hooks behind your own knee or shin, creating a stable mechanical frame that prevents the opponent from extracting their leg. The figure-four transforms your legs into a unified structure that distributes the compression force evenly and prevents the opponent from prying your legs apart individually. (Timing: 1-2 seconds to lock configuration)
-6. **Initiate Hip Extension for Compression**: Begin the finishing pressure by driving your hips forward and away from the opponent while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while applying progressive hyperextension pressure to the knee joint. The force vector should travel through the center of the calf toward the knee. (Timing: 2-3 seconds of gradual pressure increase)
-7. **Apply Progressive Finishing Pressure**: Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—the compression builds progressively and the tap will come as the pain threshold is reached. (Timing: 3-5 seconds of controlled finishing pressure, monitoring for tap)
+6. **Initiate Hip Extension for Compression**: Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while forcing the knee to fold further. The force vector should travel through the center of the calf toward the knee. (Timing: 2-3 seconds of gradual pressure increase)
+7. **Apply Progressive Finishing Pressure**: Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—when the calf is fully compressed, hold there and wait for the tap. (Timing: 3-5 seconds of controlled finishing pressure, monitoring for tap)
 
 
 </section>
@@ -323,9 +323,9 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Rodeo Ride?</p>
 
 - **Opponent straightens their trapped leg before the figure-four is locked, denying the compression angle** (Effectiveness: High) - Your Response: If the leg straightens before you lock the figure-four, abandon the calf slicer immediately and return to rodeo ride control. Use the straightened leg as an opportunity to insert a hook for back control instead, since the straight leg creates space between their hips and the mat. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent rolls toward you aggressively to relieve compression and disrupt your base** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining your figure-four lock and chest connection. The roll may actually improve your finishing angle if you stay connected. If you lose the lock during the roll, immediately re-establish rodeo ride or turtle top control before they can recover guard. → Leads to [[Positions/Turtle]]
-- **Opponent grabs your attacking foot or ankle and attempts to pry it from behind their knee** (Effectiveness: Medium) - Your Response: Deepen the figure-four lock and increase hip pressure to make the grip fight difficult. If they commit both hands to fighting your leg, their upper body is completely undefended—immediately transition to a choke attack or back take since their hands are occupied below. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent sits through explosively to recover half guard, using the moment of transition to escape** (Effectiveness: Medium) - Your Response: If you feel the sit-through beginning, you have a split-second choice: either commit fully to the calf slicer by locking the figure-four tighter and following their movement, or release the leg and consolidate top half guard control. The worst outcome is getting stuck halfway between both options. → Leads to [[Positions/Half Guard]]
+- **Opponent rolls toward you aggressively to relieve compression and disrupt your base** (Effectiveness: Medium) - Your Response: Follow the roll with your figure-four lock and chest connection held still, and add no pressure while they turn: a turn on the folded knee can tear it. Go on slowly once you both lie still. If you lose the lock during the roll, immediately re-establish rodeo ride or turtle top control before they can recover guard. → Leads to [[Positions/Turtle]]
+- **Opponent grabs your attacking foot or ankle and attempts to pry it from behind their knee** (Effectiveness: Medium) - Your Response: Deepen the figure-four lock, but do not press while they pull: when their grip gives, the whole force lands on the calf. If they commit both hands to fighting your leg, their upper body is completely undefended—immediately transition to a choke attack or back take since their hands are occupied below. → Leads to [[Positions/Rodeo Ride]]
+- **Opponent sits through explosively to recover half guard, using the moment of transition to escape** (Effectiveness: Medium) - Your Response: If you feel the sit-through beginning, release the leg and consolidate top half guard control. Do not lock the figure-four tighter and ride along: a turn on the folded knee can tear it. → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -354,7 +354,7 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 ### 4. Applying explosive or jerking pressure rather than progressive compression
 
 - **Consequence**: Risk of serious knee injury to training partner, and the explosive motion often causes you to lose control of the position if the submission fails
-- **Correction**: Build pressure gradually through steady hip extension. The calf slicer is a progressive compression—the pain builds incrementally and the tap comes without needing explosive force.
+- **Correction**: Build pressure gradually through steady hip extension. When the calf is fully compressed, hold there and wait for the tap. Do not count on pain: the knee and the calf can be damaged before it hurts.
 
 ### 5. Overcommitting to the calf slicer when the entry is not clean, abandoning positional control for a low-percentage finish
 
@@ -394,7 +394,7 @@ Partner provides moderate resistance and attempts specific counters: straighteni
 Practice flowing between back take, choke threats, and calf slicer entries from rodeo ride. Use the calf slicer as one option in a chain where each attack creates the opening for the next. Partner provides realistic resistance at 70-80% intensity.
 
 **Phase 5: Live Application** - Full resistance positional sparring
-Start from rodeo ride with full resistance. Both practitioners work at competition intensity—top works to finish the calf slicer or advance position, bottom works to escape. Review after each round to identify timing windows and missed opportunities.
+Start from rodeo ride with full resistance. Both practitioners work at competition intensity—top works to finish the calf slicer or advance position, bottom works to escape. Review after each round to identify timing windows and missed opportunities. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

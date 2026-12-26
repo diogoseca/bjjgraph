@@ -1,7 +1,7 @@
 {
   "name": "Lapel Strip from Worm Guard",
   "summary": "The Lapel Strip from Worm Guard is a top-position grip-fighting sequence that systematically peels the bottom player's lapel grip and extracts the trapped leg, collapsing worm guard's lapel control into a passable open guard.",
-  "description": "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to breaking lapel control, neutralizing worm guard, and transitioning to open guard passing.",
+  "description": "The Lapel Strip from Worm Guard starts with a wide base. Trace the lapel, break their helping grips, then the main one, and pull the cloth from under your leg.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Lapel Strip from Worm Guard Attacker",
-    "description": "Master the attacker perspective for the Lapel Strip from Worm Guard. Step-by-step guide to systematically breaking worm guard lapel control from top position.",
+    "description": "With the Lapel Strip from Worm Guard you free your own leg. Break the grip on the lapel tail, pull the cloth out, tuck it in your belt and take pant grips.",
     "overview": "The Lapel Strip from Worm Guard Attacker is the top player executing the systematic removal of the bottom player's lapel wrap. This technique requires precise grip fighting, stable base maintenance, and methodical sequencing to break the mechanical advantage that defines worm guard. Success depends on addressing supporting grips before attacking the primary lapel connection, maintaining base against sweep attempts throughout the sequence, and immediately transitioning to a guard pass once the lapel is cleared. The attacker must treat this as a multi-step grip fighting problem rather than a single explosive action, with each step building on the previous one to progressively dismantle the worm guard structure.",
     "key_principles": [
       "Establish and maintain wide stable base before committing hands to grip fighting to resist sweep attempts throughout the sequence",
@@ -364,7 +364,7 @@
   },
   "defender": {
     "name": "Lapel Strip from Worm Guard Defender",
-    "description": "Defend against the Lapel Strip from Worm Guard. Guide to maintaining worm guard control, preventing lapel strips, and countering with sweeps during grip fighting.",
+    "description": "When the Lapel Strip from Worm Guard starts, add your second hand to the lapel and keep it tight. If both their hands are busy with the cloth, sweep them.",
     "overview": "The Lapel Strip from Worm Guard Defender represents the worm guard bottom player's perspective when the top player attempts to systematically remove the lapel wrap that defines the position. Defending against the strip is fundamental to maintaining worm guard viability, as losing the lapel connection collapses the entire guard structure into a standard open guard with reduced offensive options. The defender must balance between actively reinforcing the lapel tension, threatening sweeps to punish the stripping attempt, and recognizing when to transition to alternative guards if the strip partially succeeds. Understanding the strip mechanics from the defender's perspective reveals critical timing windows where the top player is most vulnerable to sweeps and counter-attacks during their grip fighting commitment.",
     "key_principles": [
       "Maintain constant tension on the lapel wrap to make grip stripping mechanically difficult for the top player",

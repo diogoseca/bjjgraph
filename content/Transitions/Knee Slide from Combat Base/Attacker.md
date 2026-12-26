@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Knee Slide from Combat Base. Step-by-step mechanics for crossface control, diagonal knee cut, and side control consolidation with chain passing options."
+description: "The Knee Slide from Combat Base starts with a crossface, not the knee. Then turn the lead knee inward, cut across the thigh on a diagonal and hold the far hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Knee Slide from Combat Base. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Combat Base Attacker",
-  "description": "Complete guide to executing the Knee Slide from Combat Base. Step-by-step mechanics for crossface control, diagonal knee cut, and side control consolidation with chain passing options.",
+  "description": "The Knee Slide from Combat Base starts with a crossface, not the knee. Then turn the lead knee inward, cut across the thigh on a diagonal and hold the far hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Knee Slide from Combat Base. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

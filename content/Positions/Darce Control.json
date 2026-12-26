@@ -1,7 +1,7 @@
 {
   "name": "Darce Control",
   "slug": "darce-control",
-  "description": "Master Darce Control position in BJJ. Dominant front headlock variant with high submission rate. Learn entries, arm triangle mechanics, transition chains, and defensive strategies.",
+  "description": "Darce Control threads an arm under the near armpit and across the neck into a figure-four grip. It comes from the front headlock and threatens a blood choke.",
   "variant_uniqueness": "Arm-in choke trades mobility for submission threat",
   "summary": "Darce Control is a dominant front-headlock position where the attacker threads one arm under the opponent's near armpit and across the neck, locking a figure-four grip that threatens a blood choke while pinning the trapped arm and upper body.",
   "overview": "Popularized by Joe D'Arce and refined across modern no-gi competition, this front-headlock control sits at the intersection of the arm triangle and anaconda choke families. The attacker threads their arm under the opponent's near armpit, drives it across the back of the neck, and catches their own bicep with the opposite hand, building a figure-four that compresses both carotid arteries while trapping the near arm against the head.\n\nDarce Control serves as both a submission position and a controlling platform for advancing position. It is most commonly entered from turtle, front headlock, failed single leg attempts, or scrambles where the opponent's posture is compromised. The position creates an immediate submission threat while maintaining strong control over the opponent's upper body, making it difficult for them to escape or counter. Advanced practitioners use Darce Control as a hub position, flowing between submission attempts and positional advances.\n\nThe effectiveness of Darce Control lies in its ability to create multiple dilemmas for the opponent. Defensive movements that alleviate neck pressure often expose the back or create opportunities for positional advancement, while attempts to improve position typically tighten the choking mechanism. This makes Darce Control particularly valuable in both gi and no-gi grappling, though it sees more frequent application in no-gi contexts where the absence of collar grips makes front headlock positions especially potent. From the bottom perspective, escaping Darce Control requires immediate recognition, systematic defensive sequences, and precise timing to prevent submission while recovering to safer positions.",
@@ -45,7 +45,7 @@
   ],
   "top": {
     "name": "Darce Control Top",
-    "description": "Master Darce Control Top in BJJ. Dominant front headlock variation with high submission rate. Learn control mechanics, finishing sequences, and competition-proven strategies.",
+    "description": "Darce Control Top needs the arm deep, elbow past their spine. Drive your shoulder into the side of the head, keep your hips mobile and stop them rolling.",
     "tags": [
       "bjj",
       "position",
@@ -420,7 +420,7 @@
   },
   "bottom": {
     "name": "Darce Control Bottom",
-    "description": "Master Darce Control from bottom position in BJJ. Learn defensive strategies, escape routes, and counter-attacks. Critical awareness position with systematic escape sequences.",
+    "description": "Darce Control Bottom means the choke grip is around your neck and arm. Tuck your chin, make space at the forearm and free the trapped arm without delay.",
     "tags": [
       "bjj",
       "position",

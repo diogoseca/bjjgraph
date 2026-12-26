@@ -1,7 +1,7 @@
 {
   "name": "Frame from Twister Side Control",
   "summary": "Frame from Twister Side Control is a bottom-player escape that builds structural shoulder and hip frames to create separation, dismantle the leg entanglement, and systematically recover half guard against 10th Planet twister attacks.",
-  "description": "Master the frame escape from twister side control. Complete guide to systematic framing, hip movement, and half guard recovery with step-by-step execution.",
+  "description": "Frame from Twister Side Control grips your own leg to stop the spine twist, frames on their shoulder and hip, then works the trapped leg loose.",
   "tags": [
     "escape",
     "defense",
@@ -104,7 +104,7 @@
   ],
   "attacker": {
     "name": "Frame from Twister Side Control Attacker",
-    "description": "Learn to escape twister side control using systematic framing techniques. Step-by-step guide covering frame creation, leg extraction, and half guard recovery from bottom.",
+    "description": "Frame from Twister Side Control works in layers: guard your spine, frame their shoulder and hip, shrimp, free the trapped leg and lock up Half Guard.",
     "overview": "The attacker in this context is the bottom player initiating the frame escape from twister side control. This is a defensive technique executed offensively, where the trapped practitioner systematically builds structural frames to create separation, dismantle the top player's control, and recover to half guard. The escape demands precise sequencing, beginning with spinal protection, progressing through frame establishment and leg extraction, and concluding with half guard recovery and retention grip establishment. Rushing any phase creates vulnerabilities that the top player will exploit through submission attempts or positional advancement. Success requires patience, structural understanding, and the ability to read the opponent's weight distribution to identify optimal timing windows for each phase of the escape.",
     "key_principles": [
       "Establish structural frames with bent elbows connected to the body rather than pushing with extended arms",
@@ -371,7 +371,7 @@
   },
   "defender": {
     "name": "Frame from Twister Side Control Defender",
-    "description": "Counter the frame escape from twister side control with pressure maintenance and frame collapse techniques. Systematic approach to maintaining control against bottom player escape attempts.",
+    "description": "Against the Frame from Twister Side Control, drive your chest into each frame before it sets and hook deeper if the legs slip. Attack an arm that straightens.",
     "overview": "The defender in this context is the top player maintaining twister side control while the bottom player attempts a frame-based escape. Your primary objective is to prevent the establishment of structural frames that create separation, and to maintain the leg entanglement and shoulder pressure that define the position's control. Early recognition of framing attempts is essential because partially built frames are far easier to collapse than fully established ones. The defender must balance between maintaining positional control and recognizing submission opportunities that arise when the bottom player exposes their arms or changes their body angle during escape attempts. This balance between control maintenance and offensive exploitation defines high-level twister side control retention against systematic frame escapes.",
     "key_principles": [
       "Recognize framing attempts at their earliest stage and counter before frames become structurally established",

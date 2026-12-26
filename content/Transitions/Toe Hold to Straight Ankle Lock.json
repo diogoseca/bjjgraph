@@ -1,6 +1,6 @@
 {
   "name": "Toe Hold to Straight Ankle Lock",
-  "description": "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Complete guide to grip switching, timing windows, and leg lock chain attacks for all levels.",
+  "description": "When their boot defends the rotation, Toe Hold to Straight Ankle Lock moves your forearm to the Achilles while your legs keep hold of the trapped leg.",
   "tags": [
     "bjj",
     "transition",
@@ -44,9 +44,9 @@
     "nogi": 55
   },
   "summary": "The Toe Hold to Straight Ankle Lock is a leg-lock chain attack in which the attacker abandons rotational ankle pressure and re-grips across the Achilles, switching to extension-based compression once the defender's boot defense neutralizes the toe hold.",
-  "overview": "This transition sits at the heart of the leg lock chain attack system, where keeping continuous offensive pressure on a single limb matters more than committing to any one finish. It exploits a critical principle in submission grappling: when a defender successfully neutralizes one attack vector, switching to a mechanically distinct threat on the same limb often catches them unprepared. The toe hold attacks through ankle rotation via a figure-four grip on the foot, while the straight ankle lock attacks through Achilles compression and ankle hyperextension using a forearm blade across the tendon. These two submissions target different defensive responses, making the transition between them a high-percentage chain attack.\n\nThe tactical reasoning behind this transition centers on the defender's boot defense and internal rotation mechanics used to neutralize the toe hold. When the defender successfully hides their heel and internally rotates their foot, the toe hold's rotational leverage diminishes significantly. However, this same defensive posture often exposes the Achilles tendon and creates favorable geometry for straight ankle lock application. The attacker who recognizes this opening can smoothly reconfigure their grips from the figure-four foot wrap to a forearm-across-Achilles configuration, maintaining continuous threat throughout the transition.\n\nThe primary risk in this transition lies in the momentary grip release required to switch configurations. During the reconfiguration window, the defender gains a brief opportunity to extract their leg, establish defensive frames, or counter-entangle. Successful execution requires maintaining leg control throughout the grip change, ensuring the defender's leg remains trapped even as the hands release and reconfigure. This demands coordination between upper and lower body control that distinguishes deliberate chain attacking from panicked grip switching.",
+  "overview": "This transition sits at the heart of the leg lock chain attack system, where keeping continuous offensive pressure on a single limb matters more than committing to any one finish. It exploits a critical principle in submission grappling: when a defender successfully neutralizes one attack vector, switching to a mechanically distinct threat on the same limb often catches them unprepared. The toe hold attacks through ankle rotation via a figure-four grip on the foot, while the straight ankle lock attacks through Achilles compression and ankle hyperextension using a forearm blade across the tendon. These two submissions target different defensive responses, making the transition between them a high-percentage chain attack.\n\nThe tactical reasoning behind this transition centers on the boot defense and the inward turn of the knee that the defender uses to neutralize the toe hold. When the defender successfully hides their heel and turns their knee inward, the toe hold's rotational leverage diminishes significantly. However, this same defensive posture often exposes the Achilles tendon and creates favorable geometry for straight ankle lock application. The attacker who recognizes this opening can smoothly reconfigure their grips from the figure-four foot wrap to a forearm-across-Achilles configuration, maintaining continuous threat throughout the transition.\n\nThe primary risk in this transition lies in the momentary grip release required to switch configurations. During the reconfiguration window, the defender gains a brief opportunity to extract their leg, establish defensive frames, or counter-entangle. Successful execution requires maintaining leg control throughout the grip change, ensuring the defender's leg remains trapped even as the hands release and reconfigure. This demands coordination between upper and lower body control that distinguishes deliberate chain attacking from panicked grip switching.",
   "conditions": [
-    "Toe hold grip is being effectively defended through boot positioning or internal foot rotation",
+    "Toe hold grip is being effectively defended through boot positioning or an inward turn of the knee",
     "Attacker maintains secure leg entanglement control independent of hand grips",
     "Defender's Achilles tendon is exposed or accessible for forearm blade placement",
     "Attacker has sufficient positional stability to release grips without losing leg control",
@@ -60,7 +60,7 @@
     },
     {
       "variant_name": "Bait and Switch",
-      "description": "The attacker deliberately amplifies toe hold pressure to force the defender into a committed boot defense, then immediately releases and attacks the straight ankle lock while the defender's foot is locked in the defensive internal rotation that actually exposes the Achilles tendon.",
+      "description": "The attacker deliberately amplifies toe hold pressure to force the defender into a committed boot defense, then immediately releases and attacks the straight ankle lock while the defender's leg is locked in the defensive inward turn that actually exposes the Achilles tendon.",
       "when_to_use": "Against experienced defenders who have reliable boot defense against toe holds. The committed defensive response creates predictable foot positioning that favors the ankle lock reconfiguration."
     },
     {
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Toe Hold to Straight Ankle Lock Attacker",
-    "description": "Master the attacking grip switch from toe hold to straight ankle lock. Step-by-step guide covering grip reconfiguration timing, leg control maintenance, and chain attack integration.",
+    "description": "Toe Hold to Straight Ankle Lock starts by reading how their foot turns. Squeeze your legs, move your top hand first and keep the switch very short.",
     "overview": "From the attacker's perspective, the Toe Hold to Straight Ankle Lock transition requires precise coordination between releasing one submission configuration and establishing another while maintaining continuous leg entanglement control. The key insight is that your legs do the controlling while your hands do the attacking. During the grip switch, your leg wrap around the defender's trapped leg must remain secure enough to prevent extraction even as both hands momentarily release their attacking grips. This separation of control responsibilities between upper and lower body is the technical foundation that makes the transition viable against resisting opponents. The attacker must read the defender's foot orientation to determine optimal timing. When the defender commits to internal rotation and boot defense against the toe hold, their Achilles tendon becomes exposed and accessible for the forearm blade placement that initiates straight ankle lock mechanics.",
     "key_principles": [
       "Legs control position while hands attack submission. Maintain leg entanglement independently of grip configuration throughout the entire transition sequence.",
@@ -276,7 +276,7 @@
     "flashcards": [
       {
         "question": "Which defensive reaction opens the switch from toe hold to straight ankle lock?",
-        "answer": "The optimal timing window opens when the defender commits to boot defense or internal foot rotation to neutralize the toe hold's rotational pressure. This defensive posture, while effective against the toe hold, simultaneously exposes the Achilles tendon by flattening the foot and presenting the posterior ankle. The defender's commitment to one defensive plane creates vulnerability on the perpendicular attack plane.",
+        "answer": "The optimal timing window opens when the defender commits to boot defense or an inward turn of the knee to neutralize the toe hold's rotational pressure. This defensive posture, while effective against the toe hold, simultaneously exposes the Achilles tendon by turning the leg inward and presenting the posterior ankle. The defender's commitment to one defensive plane creates vulnerability on the perpendicular attack plane.",
         "answer_line": "Defender sets boot defense",
         "distractors": {
           "plausible": [
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Toe Hold to Straight Ankle Lock Defender",
-    "description": "Master defending the grip switch from toe hold to straight ankle lock. Recognition cues, escape timing, and counter-strategies for exploiting the transition window.",
+    "description": "When their toe hold turns into a straight ankle lock, act as the hands let go. Pull your leg out, sit up and post or turn your foot to hide the Achilles.",
     "overview": "From the defender's perspective, the attacker's grip switch from toe hold to straight ankle lock represents both danger and opportunity. The danger lies in the new submission threat attacking a different mechanical plane, potentially catching the defender unprepared after they invested effort in neutralizing the toe hold. The opportunity lies in the momentary grip release required for the reconfiguration, which creates the best escape window available in the entire leg entanglement exchange. Recognizing the grip change early and responding decisively during the transition window is the defender's primary objective. The defender must understand that the same boot defense and internal rotation that successfully neutralized the toe hold may actually facilitate the ankle lock by exposing the Achilles tendon, requiring an adjustment in defensive foot positioning when the grip switch is detected. Effective defense requires reading the attacker's preparatory movements, recognizing when the grip change is imminent, and having pre-planned responses that exploit the control gap rather than simply weathering the new submission threat.",
     "key_principles": [
       "The grip transition window is your best escape opportunity. React immediately when you feel the attacker's figure-four grip release rather than waiting for the new grip to consolidate.",
@@ -488,7 +488,7 @@
       },
       {
         "question": "Why can successful toe hold defense leave you open to the straight ankle lock?",
-        "answer": "Boot defense against the toe hold involves internally rotating your foot to hide the heel and resist rotational pressure. However, this internal rotation can simultaneously flatten and expose the posterior ankle area where the Achilles tendon sits. The attacker exploits this by redirecting from rotational attack to extension-based Achilles compression, essentially attacking the mechanical opening your own defense created.",
+        "answer": "Boot defense against the toe hold pulls the toes up and turns the knee inward to hide the heel and resist rotational pressure. However, this inward turn can also expose the posterior ankle area where the Achilles tendon sits. The attacker exploits this by redirecting from rotational attack to extension-based Achilles compression, essentially attacking the mechanical opening your own defense created.",
         "answer_line": "Internal rotation exposes Achilles",
         "distractors": {
           "plausible": [

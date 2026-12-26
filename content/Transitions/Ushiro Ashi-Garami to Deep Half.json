@@ -1,7 +1,7 @@
 {
   "name": "Ushiro Ashi-Garami to Deep Half",
   "summary": "Ushiro Ashi-Garami to Deep Half is a bottom escape that redirects the inversion of a reversed leg entanglement downward, threading beneath the opponent's hips to clear the trapped leg and consolidate a sweeping deep half guard.",
-  "description": "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Escape reversed leg entanglement to sweeping position. Success: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the opponent's hips, thread underneath, free the leg and set the hooks.",
   "tags": [
     "bjj",
     "transition",
@@ -88,7 +88,7 @@
   ],
   "attacker": {
     "name": "Ushiro Ashi-Garami to Deep Half Attacker",
-    "description": "How to execute Ushiro Ashi-Garami to Deep Half in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Ushiro Ashi-Garami to Deep Half starts inverted. Push their inside knee away, turn your hips down to slide under them, free your leg and set the deep hooks.",
     "overview": "From ushiro ashi-garami bottom, the player executing this escape treats the reversed entanglement not as a trap to survive but as a pre-loaded angle to exploit. The inverted hips that the opponent created by following your inversion are precisely what let you thread your head and shoulders beneath their center of gravity. Your job as the bottom player is to redirect that momentum downward rather than continuing to spin toward turtle, secure a deep underhook on the far leg, and extract the trapped leg into a deep half hook before they can deepen to saddle or finish a heel hook. Success converts a compromised leg-lock defense into a dominant sweeping platform where the opponent is poorly based and immediately vulnerable to waiter and Homer Simpson sweeps.",
     "key_principles": [
       "Redirect inversion momentum downward toward opponent's hips rather than continuing rotation away",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Ushiro Ashi-Garami to Deep Half Defender",
-    "description": "How to defend against Ushiro Ashi-Garami to Deep Half in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "On top facing Ushiro Ashi-Garami to Deep Half, keep your weight over the tangled leg. Sprawl and post wide to close the path under you, or go to saddle.",
     "overview": "As the top player in ushiro ashi-garami, defending against the deep half guard entry requires understanding when and how the bottom player will attempt to redirect their inversion momentum underneath your hips. The deep half entry is a sophisticated escape that exploits your commitment to maintaining leg entanglement, converting your forward weight distribution into leverage for the bottom player to thread beneath your center of gravity. Recognizing the early stages of this transition is essential because once the bottom player establishes their head and underhook beneath your hip line, preventing deep half consolidation becomes extremely difficult.\n\nYour defensive strategy centers on maintaining inside leg control depth and preventing the directional change that initiates the deep half threading motion. The bottom player must push your inside knee away before they can thread underneath, so your primary defense is keeping that inside knee tight against their centerline. Secondary defenses include sprawling your hips back to deny the threading path, deepening your entanglement toward saddle or honey hole to punish the escape attempt, and capitalizing on momentary heel exposure during the transition with accelerated submission attacks.\n\nThe key defensive principle is recognizing that the deep half entry happens during your grip adjustment phases. When you shift your hands from control grips to submission grips, you create the window the bottom player exploits. Maintaining continuous leg pressure and avoiding extended grip transitions eliminates the timing opportunities they need. If you sense the directional change beginning, you must react within one to two seconds - either deepen your control to punish the attempt or disengage and re-establish top position before they consolidate deep half guard.",
     "key_principles": [
       "Maintain deep inside leg control at all times to prevent the bottom player from pushing your knee away and creating the threading path underneath your hips",

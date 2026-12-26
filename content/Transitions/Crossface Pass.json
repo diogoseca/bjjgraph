@@ -1,6 +1,6 @@
 {
   "name": "Crossface Pass",
-  "description": "Master the Crossface Pass from half guard top to side control. Step-by-step pressure passing with crossface control, leg extraction, and common counter strategies.",
+  "description": "The Crossface Pass drives your forearm across their jaw in Half Guard, turning their head away while you draw your trapped leg out to Side Control.",
   "summary": "The Crossface Pass is a half-guard-top pressure pass that drives a forearm crossface across the opponent's jaw to flatten them and turn their head away, neutralizing frames while the trapped leg is extracted to side control.",
   "tags": [
     "bjj",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Crossface Pass Attacker",
-    "description": "How to execute Crossface Pass in BJJ. Attacking perspective with setup, execution steps, and counters from half guard top.",
+    "description": "Crossface Pass is a Half Guard pass from on top: set your forearm on their jaw, underhook or pin the far arm and swing your trapped knee out in an arc.",
     "overview": "The Crossface Pass from the attacker's perspective demands a systematic approach that prioritizes upper body control before any leg extraction attempt. The passer must first win the positional battle at the head and shoulders, driving the forearm blade across the opponent's jaw to create a wedge that turns their head away and prevents them from generating rotational power. This head control is non-negotiable: without it, every subsequent step becomes exponentially harder because the defender retains the ability to frame, turn in, and recover guard.\n\nOnce the crossface is established and shoulder pressure is driving the opponent flat, the attacker controls the far arm to eliminate framing, then creates the extraction angle by stepping the trapped leg back and walking the free leg forward. The leg extraction uses a circular motion rather than a linear pull, exploiting the anatomical weakness in the defender's leg lock. Throughout this entire sequence, the attacker must maintain forward pressure distribution, keeping weight on the crossface rather than sitting back on the hips. The pass completes when the leg clears and the attacker immediately drops into side control consolidation with chest-to-chest pressure and established grips.",
     "key_principles": [
       "Establish strong crossface connection with forearm across opponent's jaw and neck before any other action",
@@ -418,7 +418,7 @@
   },
   "defender": {
     "name": "Crossface Pass Defender",
-    "description": "How to defend against the Crossface Pass in BJJ. Recognition cues, defensive options, escape timing, and guard recovery strategies.",
+    "description": "Facing the Crossface Pass from the bottom, block the crossface first: underhook and turn in, add a knee shield or catch their leg in a lockdown.",
     "overview": "Defending the Crossface Pass requires understanding the specific sequence the passer must complete and identifying the optimal moments to intervene. The crossface pass follows a predictable progression: crossface establishment, shoulder pressure application, far arm control, angle creation, and leg extraction. Your defensive strategy depends entirely on which phase the passer has reached, because each phase demands a different response. Early intervention (preventing the crossface) is dramatically more effective than late-stage defense (fighting the leg extraction), so recognizing the attack early and acting immediately is the single most important defensive skill.\n\nThe defender's primary objective is to prevent the passer from achieving the flattened, controlled position that makes leg extraction possible. This means winning the underhook battle before the crossface is established, maintaining frames that prevent shoulder pressure from driving you flat, and keeping your hips mobile and angled rather than pinned to the mat. If the crossface is established, the defender must shift to damage control: protecting the far arm from being controlled while working systematically to recover knee shield, create distance, or transition to a more favorable half guard variation like deep half or lockdown that changes the positional dynamic.",
     "key_principles": [
       "Prevent the crossface establishment as your highest priority - once the crossface is locked in, all subsequent defense becomes exponentially harder",

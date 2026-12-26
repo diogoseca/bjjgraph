@@ -1,7 +1,7 @@
 {
   "name": "Electric Chair from Electric Chair",
   "summary": "The Electric Chair is a 10th Planet lockdown half-guard submission that hyperabducts the opponent's trapped leg through combined lockdown, deep underhook, and far-ankle control, forcing a tap with intense pressure on the hip joint, adductors, and groin.",
-  "description": "Master the Electric Chair in BJJ. Complete lockdown submission guide targeting the hip and groin. Systematic setup, execution, and defense strategies.",
+  "description": "The Electric Chair attacks the hip and groin from the lockdown. Underhook their back, extend your hips, take the far ankle and split their legs apart.",
   "tags": [
     "bjj",
     "submission",
@@ -26,7 +26,7 @@
     "gi": 42,
     "nogi": 42
   },
-  "overview": "The Electric Chair is a devastating submission from the 10th Planet lockdown half guard system that attacks the hip joint and groin through forced hyperabduction of the opponent's trapped leg. Originating from the Electric Chair sweeping position, this technique capitalizes on the mechanical advantage created by the lockdown leg configuration combined with deep underhook control to progressively split the opponent's legs beyond their natural range of motion, forcing a tap through intense pressure on the adductor muscles, hip flexors, and the hip joint capsule itself.\n\nThe submission operates through a coordinated three-point control system: the lockdown traps and extends the opponent's leg, the underhook creates upper body leverage, and the free hand captures the opponent's far ankle to initiate the splitting action. This triangulation of control makes the Electric Chair exceptionally difficult to defend once fully established, as neutralizing any single control point still leaves two active forces working to complete the submission. The technique's effectiveness varies significantly based on the opponent's hip flexibility, making recognition of the breaking point a critical safety consideration.\n\nStrategically, the Electric Chair creates a powerful dilemma within the lockdown system. The threat of the submission forces opponents to address the split, which opens pathways to high-percentage sweeps like the Old School. Conversely, defending the sweep exposes the submission. This dual-threat architecture makes the Electric Chair position one of the most potent offensive platforms in modern no-gi grappling, particularly when integrated with transitions to the Truck, back control, and other lockdown-based attacks.",
+  "overview": "The Electric Chair is a devastating submission from the 10th Planet lockdown half guard system that attacks the hip joint and groin through forced hyperabduction of the opponent's trapped leg. Originating from the Electric Chair sweeping position, this technique capitalizes on the mechanical advantage created by the lockdown leg configuration combined with deep underhook control to progressively split the opponent's legs to the end of their range, forcing a tap through intense pressure on the adductor muscles, hip flexors, and the hip joint capsule itself.\n\nThe submission operates through a coordinated three-point control system: the lockdown traps and extends the opponent's leg, the underhook creates upper body leverage, and the free hand captures the opponent's far ankle to initiate the splitting action. This triangulation of control makes the Electric Chair exceptionally difficult to defend once fully established, as neutralizing any single control point still leaves two active forces working to complete the submission. The technique's effectiveness varies significantly based on the opponent's hip flexibility, making recognition of the breaking point a critical safety consideration.\n\nStrategically, the Electric Chair creates a powerful dilemma within the lockdown system. The threat of the submission forces opponents to address the split, which opens pathways to high-percentage sweeps like the Old School. Conversely, defending the sweep exposes the submission. This dual-threat architecture makes the Electric Chair position one of the most potent offensive platforms in modern no-gi grappling, particularly when integrated with transitions to the Truck, back control, and other lockdown-based attacks.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -168,7 +168,7 @@
       "Maintain constant lockdown tension throughout the entire finishing sequence to prevent the opponent from extracting their leg",
       "Create the correct perpendicular angle with your body relative to the opponent before committing to the splitting pressure",
       "Use the underhook to create opposing upper body force that amplifies the splitting pressure on the hip and groin",
-      "Monitor opponent's resistance and flexibility to gauge appropriate pressure levels and recognize the breaking point",
+      "Feel for the first firm resistance in the hip and stop there; flexibility differs from person to person and from day to day",
       "Chain the submission threat with Old School sweep setups to prevent single-dimensional defense"
     ],
     "setup_requirements": [
@@ -217,14 +217,14 @@
       },
       {
         "step_number": 7,
-        "action": "Intensify Pressure to Breaking Point",
-        "description": "Continue increasing the splitting pressure while monitoring the opponent's physical response and resistance patterns. Adjust the angle of the split based on where you feel the most structural resistance in their hip. Flex your core and extend your hips fully to maximize leverage through the three-point control system.",
-        "timing": "2-4 seconds of sustained maximum pressure"
+        "action": "Hold the Split at Firm Resistance",
+        "description": "Widen the split slowly, and at firm resistance in their hip hold there and wait for the tap. Adjust the angle only if the leg slips. Keep your core tight so that the three-point control system holds without more force.",
+        "timing": "2-4 seconds, without adding pressure"
       },
       {
         "step_number": 8,
         "action": "Maintain Control Through Submission",
-        "description": "Keep all three control points active and maintain steady pressure until the opponent taps. Upon receiving any tap signal, slowly reduce pressure while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement.",
+        "description": "Keep all three control points active and keep the pressure as it is, without adding to it, until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement.",
         "timing": "Immediate release upon tap signal"
       }
     ],
@@ -232,7 +232,7 @@
       {
         "counter": "Opponent squeezes knees together tightly to resist the splitting pressure",
         "effectiveness": "Medium",
-        "your_response": "Redirect the angle of the split by adjusting your hip position further perpendicular. Pulsate pressure by briefly reducing and rapidly re-engaging the split to find gaps in their knee squeeze defense.",
+        "your_response": "Redirect the angle of the split by adjusting your hip position further perpendicular. Never pulse the split: when their knees give, a fast stretch tears the groin. Hold what you have, and go on slowly when they tire.",
         "targets_outcome": "Electric Chair/Bottom"
       },
       {
@@ -244,7 +244,7 @@
       {
         "counter": "Opponent grabs your lockdown foot to pry apart the figure-four configuration",
         "effectiveness": "High",
-        "your_response": "Re-tighten the lockdown by squeezing knees together and extending hips forcefully. If they succeed in breaking the lockdown, immediately transition to Truck entry or Deep Half Guard before they can fully disengage.",
+        "your_response": "Re-tighten the lockdown by squeezing knees together, and do not extend your hips while they work on it. If they succeed in breaking the lockdown, immediately transition to Truck entry or Deep Half Guard before they can fully disengage.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -268,7 +268,7 @@
       {
         "error": "Applying explosive splitting force instead of progressive pressure",
         "consequence": "Risk of serious groin or hip injury to training partner, and opponent may absorb the initial burst and scramble free during recovery",
-        "correction": "Apply pressure gradually over 3-5 seconds, increasing incrementally to allow safe defense while maintaining control"
+        "correction": "Apply pressure gradually over 5-7 seconds, in competition too, stop at the first firm resistance, and hold there for the tap"
       },
       {
         "error": "Splitting at wrong angle relative to opponent's body alignment",
@@ -283,7 +283,7 @@
       {
         "error": "Failing to adjust angle or pressure when opponent begins successfully defending the split",
         "consequence": "Static attacks are easily defended as opponent adapts, burning energy without progress toward submission",
-        "correction": "Read opponent's defensive reactions and either change the splitting angle, increase specific control pressure, or transition to Old School sweep"
+        "correction": "Read opponent's defensive reactions and either change the splitting angle, tighten your control without more split, or transition to Old School sweep"
       }
     ],
     "training_progressions": [
@@ -300,7 +300,7 @@
       {
         "phase": "Phase 3: Splitting Mechanics",
         "focus": "Progressive pressure application and angle creation",
-        "description": "Practice the splitting action at reduced intensity with cooperative partners. Develop sensitivity to partner's flexibility limits. Learn to read resistance patterns and adjust angle for maximum effectiveness while maintaining safety."
+        "description": "Practice the splitting action at reduced intensity with cooperative partners. Develop sensitivity to partner's flexibility limits. Learn to feel the first firm resistance, stop there and hold for the tap."
       },
       {
         "phase": "Phase 4: Chains and Transitions",
@@ -310,13 +310,13 @@
       {
         "phase": "Phase 5: Live Application",
         "focus": "Timing, competition finishing, and energy management",
-        "description": "Apply the Electric Chair in positional sparring from lockdown starting position. Focus on recognizing optimal finishing windows, managing energy expenditure, and completing the submission under full resistance."
+        "description": "Apply the Electric Chair in positional sparring from lockdown starting position. Focus on recognizing optimal finishing windows, managing energy expenditure, and completing the submission under full resistance. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
       {
         "question": "What anatomical structures does the Electric Chair primarily attack?",
-        "answer": "The Electric Chair primarily attacks the hip joint through forced hyperabduction, stretching the adductor muscles of the inner thigh, hip flexors, and the hip joint capsule itself. The groin region experiences the most acute pressure as the legs are split beyond their natural range of motion. Secondary stress is placed on the medial collateral ligament of the trapped knee due to rotational forces transmitted through the lockdown configuration.",
+        "answer": "The Electric Chair primarily attacks the hip joint through forced hyperabduction, stretching the adductor muscles of the inner thigh, hip flexors, and the hip joint capsule itself. The groin region experiences the most acute pressure as the legs are split to the end of their range. Secondary stress is placed on the medial collateral ligament of the trapped knee due to rotational forces transmitted through the lockdown configuration.",
         "safety_critical": true,
         "answer_line": "Hip joint and inner-thigh adductors",
         "distractors": {
@@ -331,9 +331,9 @@
       },
       {
         "question": "Finishing the Electric Chair, what tells you the breaking point is close?",
-        "answer": "Key indicators include increasing rigidity in the opponent's resistance as they approach their flexibility limit, visible distress in facial expression or body tension, the opponent's free leg beginning to scramble or push desperately against the mat, and a noticeable change in their breathing pattern becoming rapid or shallow. The attacker should feel progressively more structural resistance followed by a point where the hip structure begins to give.",
+        "answer": "Key indicators include increasing rigidity in the opponent's resistance as they approach their flexibility limit, visible distress in facial expression or body tension, the opponent's free leg beginning to scramble or push desperately against the mat, and a noticeable change in their breathing pattern becoming rapid or shallow. Do not wait for these signs, and never for the hip to give: stop at the first firm resistance, hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
-        "answer_line": "Rigidity climbs, then hip gives",
+        "answer_line": "Rigidity climbs, free leg scrambles",
         "distractors": {
           "plausible": [
             "Breathing slows and steadies",
@@ -361,7 +361,7 @@
       },
       {
         "question": "When does the Electric Chair become effectively inescapable for the defender?",
-        "answer": "The submission becomes extremely difficult to escape once the attacker has achieved full perpendicular angle with all three control points locked in and the split has progressed past approximately 70% of the opponent's flexibility range. At this point, the defender lacks the leverage to squeeze their knees back together and the attacker's mechanical advantage is overwhelming. The critical escape window is during the angle creation phase before full splitting pressure is applied.",
+        "answer": "The submission becomes extremely difficult to escape once the attacker has achieved full perpendicular angle with all three control points locked in and the split has progressed past approximately 70% of the opponent's flexibility range. At this point, the defender lacks the leverage to squeeze their knees back together and the attacker's mechanical advantage is overwhelming. The critical escape window is during the angle creation phase before full splitting pressure is applied. The number says when they cannot escape any more, not how far to go: stop at the first firm resistance and hold.",
         "answer_line": "Perpendicular angle, 70% split",
         "distractors": {
           "plausible": [
@@ -389,8 +389,8 @@
       },
       {
         "question": "They squeeze their knees together to resist your Electric Chair split — how do you adjust?",
-        "answer": "When the opponent squeezes knees to resist, first verify your lockdown is tight by re-engaging the heel pull and ankle cross. Then adjust the splitting angle by hip escaping further to create a more perpendicular line of force against their knee squeeze. Pulsate the pressure by briefly reducing and then rapidly re-engaging the split to find gaps in their defensive contraction. If knee squeeze defense remains strong, transition to the Old School sweep to capitalize on their defensive commitment to keeping legs together.",
-        "answer_line": "Tighten heel, re-angle, then pulse",
+        "answer": "When the opponent squeezes knees to resist, first verify your lockdown is tight by re-engaging the heel pull and ankle cross. Then adjust the splitting angle by hip escaping further to create a more perpendicular line of force against their knee squeeze. Take up the slack only when their squeeze eases, slowly and never with a jerk. If knee squeeze defense remains strong, transition to the Old School sweep to capitalize on their defensive commitment to keeping legs together.",
+        "answer_line": "Tighten heel, re-angle, go slowly",
         "distractors": {
           "plausible": [
             "Wait for them to tire out",
@@ -403,7 +403,7 @@
       },
       {
         "question": "Why must the Electric Chair be applied slowly and progressively rather than explosively in training?",
-        "answer": "The Electric Chair targets the hip joint and groin where flexibility varies enormously between individuals and can change day to day. Unlike chokes which provide clear warning sensations before danger, hip hyperabduction can cause catastrophic injury before the defender fully recognizes they are in danger. A partner may feel only mild discomfort one moment and suffer a severe groin tear or hip labral injury with just slightly more force. Progressive application gives the defender time to tap and gives the attacker critical feedback about their partner's flexibility limits.",
+        "answer": "The Electric Chair targets the hip joint and groin where flexibility varies enormously between individuals and can change day to day. Hip hyperabduction can cause catastrophic injury before the defender fully recognizes they are in danger. A partner may feel only mild discomfort one moment and suffer a severe groin tear or hip labral injury with just slightly more force. Progressive application gives the defender time to tap and gives the attacker critical feedback about their partner's flexibility limits.",
         "safety_critical": true,
         "answer_line": "Groin injury outpaces warning signs",
         "distractors": {
@@ -418,7 +418,7 @@
       },
       {
         "question": "What competition strategy maximizes finishing rate with the Electric Chair?",
-        "answer": "In competition, establish the lockdown early and immediately work toward the Electric Chair position rather than attempting sweeps first. Once the position is secured, threaten the Old School sweep to force the opponent to commit their base defensively, then capitalize on their defensive posture to initiate the split. Apply steady progressive pressure and avoid resetting once the split begins. If the opponent successfully defends the submission, immediately transition to the Old School sweep while their attention remains focused on split defense.",
+        "answer": "In competition, establish the lockdown early and immediately work toward the Electric Chair position rather than attempting sweeps first. Once the position is secured, threaten the Old School sweep to force the opponent to commit their base defensively, then capitalize on their defensive posture to initiate the split. Split slowly, as in training, stop at the first firm resistance, and hold there for the tap. If the opponent successfully defends the submission, immediately transition to the Old School sweep while their attention remains focused on split defense.",
         "answer_line": "Bait the sweep, then split",
         "distractors": {
           "plausible": [
@@ -576,7 +576,7 @@
       "Work systematically to break the lockdown configuration by addressing the foot triangle before attempting leg extraction",
       "Never pull the trapped leg straight backward against the lockdown as this increases submission pressure on the hip",
       "Maintain upper body control through crossface or shoulder pressure to limit attacker's ability to adjust angle",
-      "Time escape attempts for when the attacker adjusts grips rather than when they are applying maximum splitting pressure"
+      "Escape while the attacker still adjusts grips; once the split stretches you, make one try, and tap if it does not stop"
     ],
     "recognition_cues": [
       "Opponent secures a noticeably deep underhook from lockdown bottom and begins extending their hips away from you",
@@ -602,14 +602,14 @@
       },
       {
         "action": "Grab attacker's lockdown foot and pry apart the figure-four ankle configuration",
-        "when_to_use": "When you have a free hand and can reach the lockdown configuration while maintaining some upper body base",
+        "when_to_use": "Before the split stretches you, when you have a free hand and can reach the lockdown while maintaining some upper body base",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Breaking the lockdown eliminates the primary control mechanism and allows trapped leg extraction",
         "risk": "Releasing upper body control to reach for foot may allow attacker to complete the Old School sweep"
       },
       {
         "action": "Turn hips and roll into attacker to neutralize the perpendicular split",
-        "when_to_use": "When split pressure is building but has not yet reached maximum intensity",
+        "when_to_use": "When the split pressure begins: one try, and if it does not ease at once, tap",
         "targets_outcome": "Electric Chair/Bottom",
         "if_successful": "Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure",
         "risk": "May expose your back if attacker anticipates the roll and transitions to Truck position"
@@ -617,7 +617,7 @@
     ],
     "escape_paths": [
       "Break lockdown figure-four by separating attacker's ankles, then extract trapped leg through circular knee movement to recover half guard top",
-      "Bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position",
+      "Before the split stretches you, bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position",
       "Drive weight forward aggressively to flatten attacker against the mat, then systematically work to extract trapped leg through hip pressure and circular motion"
     ],
     "favorable_outcomes": [
@@ -696,7 +696,7 @@
       },
       {
         "question": "Electric Chair pressure keeps rising and you can't escape — what should you do?",
-        "answer": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. Unlike chokes which allow a brief period of defense before unconsciousness, the Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the splitting pressure is significant and you cannot escape, tapping and resetting is always the correct decision.",
+        "answer": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. The Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the split stretches you and you cannot close it at once, tapping and resetting is always the correct decision.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {
@@ -753,7 +753,7 @@
       },
       {
         "question": "How should you rotate your hips to defend the Electric Chair?",
-        "answer": "Rotate your hips toward the attacker rather than away from them. Rotating toward the attacker closes the splitting angle by bringing your trapped leg closer to your free leg, reducing the perpendicular force on your groin. Rotating away from the attacker actually increases the split angle and makes the submission more effective. Combined with internal rotation of the trapped leg and forward driving pressure, hip rotation toward the attacker is the most effective way to neutralize the finish.",
+        "answer": "Rotate your hips toward the attacker rather than away from them. Rotating toward the attacker closes the splitting angle by bringing your trapped leg closer to your free leg, reducing the perpendicular force on your groin. Rotating away from the attacker actually increases the split angle and makes the submission more effective. Combined with internal rotation of the trapped leg and forward driving pressure, hip rotation toward the attacker is the most effective defense. Do it once, at once; if the stretch does not stop, tap.",
         "answer_line": "Rotate hips toward attacker",
         "distractors": {
           "plausible": [
@@ -781,8 +781,8 @@
       },
       {
         "question": "When should you tap rather than continue defending the Electric Chair?",
-        "answer": "Tap immediately if you feel sharp pain in your groin, hip flexor, or inner thigh, or if the splitting pressure reaches a level where you cannot close the angle through any defensive action. The groin and hip flexor structures can tear rapidly once their tolerance threshold is exceeded, and the injury risk increases exponentially as the split deepens. In training, there is no benefit to enduring dangerous levels of splitting pressure. Tap early, reset, and work on earlier defensive recognition.",
-        "answer_line": "Sharp groin or hip flexor pain",
+        "answer": "Tap immediately when the split stretches you and you cannot close the angle at once. Do not wait for sharp pain in your groin, hip flexor, or inner thigh. The groin and hip flexor structures can tear rapidly once their tolerance threshold is exceeded, and the injury risk increases exponentially as the split deepens. There is no benefit in enduring the splitting pressure. Tap early, reset, and work on earlier defensive recognition.",
+        "answer_line": "When you can't close the angle",
         "distractors": {
           "plausible": [
             "Once your partner asks if you're ok",
@@ -808,7 +808,7 @@
       {
         "phase": "Phase 3: Escape Under Pressure",
         "focus": "Escaping from partially established Electric Chair position",
-        "description": "Start with partner already in Electric Chair position with moderate splitting pressure applied. Defender practices escape techniques under progressively increasing resistance. Develop timing for escape windows and energy management during defensive sequences."
+        "description": "Start with partner already in Electric Chair position, holding it without splitting. Defender practices escape techniques from there. When the partner begins to split, slowly, defender makes one try and taps if the stretch does not stop. Develop timing for escape windows and energy management during defensive sequences."
       },
       {
         "phase": "Phase 4: Counter-Attacks",

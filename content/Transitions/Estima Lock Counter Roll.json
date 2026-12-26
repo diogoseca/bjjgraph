@@ -1,6 +1,6 @@
 {
   "name": "Estima Lock Counter Roll",
-  "description": "Master the Estima Lock Counter Roll in BJJ. Complete guide to escaping the Estima Lock through rolling mechanics, timing, and position reversal techniques.",
+  "description": "The Estima Lock Counter Roll has you post your free foot and roll toward the trapped one, easing the ankle twist and coming up in their half guard.",
   "summary": "The Estima Lock Counter Roll is a bottom escape from the Estima Lock where the trapped player rolls toward the controlled foot to neutralize ankle torque and sweep through to half guard top, reversing the leg-lock exchange.",
   "tags": [
     "bjj",
@@ -68,7 +68,7 @@
       "when_to_use": "When you can still generate enough core engagement to sit up partially despite the lock, and want to maintain the option of switching to conventional escape if the sit-up creates sufficient space."
     }
   ],
-  "position_integration": "The Estima Lock Counter Roll integrates into the broader leg lock defense system as a high-risk, high-reward escape option when conventional grip fighting and leg extraction methods prove insufficient. Within the defensive hierarchy from Estima Lock bottom, practitioners should first attempt counter-rotation and framing-based escapes, reserving the counter roll for situations where the lock is tightening and static defense is failing. This technique connects directly to the half guard top position, from which the practitioner can immediately transition to passing sequences. The counter roll also serves as a deterrent—opponents who are aware of this counter must dedicate attention to base maintenance rather than pure finishing pressure, creating space for other defensive options. Proficiency with the counter roll complements conventional Estima Lock defense by adding an unpredictable dynamic escape that forces the attacker to address multiple defensive vectors simultaneously rather than focusing exclusively on finishing the submission.",
+  "position_integration": "The Estima Lock Counter Roll integrates into the broader leg lock defense system as a high-risk, high-reward escape option when conventional grip fighting and leg extraction methods prove insufficient. Within the defensive hierarchy from Estima Lock bottom, practitioners should first attempt counter-rotation and framing-based escapes, and use the counter roll early, while the grip is still being set. Once the lock is tight, the roll is no way out any more: tap. This technique connects directly to the half guard top position, from which the practitioner can immediately transition to passing sequences. The counter roll also serves as a deterrent—opponents who are aware of this counter must dedicate attention to base maintenance rather than pure finishing pressure, creating space for other defensive options. Proficiency with the counter roll complements conventional Estima Lock defense by adding an unpredictable dynamic escape that forces the attacker to address multiple defensive vectors simultaneously rather than focusing exclusively on finishing the submission.",
   "related_content": [
     {
       "name": "Estima Lock Control",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Estima Lock Counter Roll Attacker",
-    "description": "Learn to execute the Estima Lock Counter Roll from bottom position. Step-by-step rolling escape mechanics, timing windows, and follow-up transitions to half guard top.",
+    "description": "The Estima Lock Counter Roll needs an early start: plant your free foot and far hand, turn toward the caught foot and drive your hips through to the top.",
     "overview": "The Estima Lock Counter Roll from the attacker's perspective is about converting a dangerous submission defense into an active position reversal through precise rolling mechanics. Rather than simply fighting grips and attempting to extract the trapped leg through direct resistance, the counter roll uses the opponent's committed grip as a pivot point for a full-body rotation that simultaneously relieves ankle pressure and creates sweeping momentum. This technique demands courage and technical precision—rolling while caught in a submission requires trust in your mechanical understanding and split-second timing to initiate the rotation before the lock reaches submission-threatening depth. The attacker must coordinate free leg posting, hip engagement, shoulder rotation, and grip management in a single fluid motion that disrupts the top player's base while protecting the vulnerable ankle throughout the transition. Mastery of this technique transforms the Estima Lock from a terminal defensive crisis into a reversible positional exchange.",
     "key_principles": [
       "Initiate the roll before the Estima Lock reaches full consolidation—timing determines success more than any other factor in this technique",
@@ -125,13 +125,13 @@
       "Free leg retains posting ability on the mat or opponent's body to generate the rolling momentum required for completion",
       "Upper body maintains at least partial mobility with the ability to angle toward the trapped foot side for rotation initiation",
       "Sufficient mat space exists in the rolling direction to complete the full body rotation without obstruction from walls or other practitioners",
-      "Counter-rotation on the trapped ankle is still possible without sharp pain, confirming the lock has not reached critical finishing depth"
+      "Counter-rotation of the trapped ankle still reduces the pressure, confirming the lock has not reached critical finishing depth"
     ],
     "execution_steps": [
       {
         "step_number": 1,
         "action": "Assess Lock Depth and Timing Window",
-        "description": "Evaluate the opponent's grip consolidation and rotational pressure on your ankle before committing to the roll. The counter roll window exists during the transition from grip establishment to full pressure application. If the lock has already reached near-tap pressure with sharp ankle pain, tap immediately rather than risk injury. Check that counter-rotation of your ankle still reduces pressure—this confirms the window remains open."
+        "description": "Evaluate the opponent's grip consolidation and rotational pressure on your ankle before committing to the roll. The counter roll window exists during the transition from grip establishment to full pressure application. Check that counter-rotation of your ankle still reduces pressure—this confirms the window remains open. If it no longer does, tap immediately rather than risk injury; do not wait for sharp pain."
       },
       {
         "step_number": 2,
@@ -151,7 +151,7 @@
       {
         "step_number": 5,
         "action": "Rotate Through Completion",
-        "description": "Commit to the full rotation by driving your hips over and through, using the opponent's grip on your foot as a pivot point around which your body rotates. Keep your trapped foot pointed and counter-rotated throughout to prevent the lock from tightening during the transition phase. Maintain a tight rotational arc to generate maximum momentum while minimizing the time your ankle spends in vulnerable angles."
+        "description": "Commit to the full rotation by driving your hips over and through, using the opponent's grip on your foot as a pivot point around which your body rotates. Keep your trapped foot pointed and counter-rotated throughout to prevent the lock from tightening during the transition phase. If the lock tightens while you turn, stop and tap. Maintain a tight rotational arc to generate maximum momentum while minimizing the time your ankle spends in vulnerable angles."
       },
       {
         "step_number": 6,
@@ -168,25 +168,25 @@
       {
         "counter": "Opponent drives hips forward and increases rotational pressure to eliminate the space needed for body rotation",
         "effectiveness": "High",
-        "your_response": "Abandon the counter roll attempt and return to conventional grip fighting and framing defense. If hip pressure intensifies beyond the rolling window, prioritize counter-rotating the ankle and establishing frames on their hips to relieve submission pressure through conventional escape methods.",
+        "your_response": "Abandon the counter roll attempt and return to conventional grip fighting and framing defense. Do this only while counter-rotating the ankle still takes the pressure away. If it does not, tap at once.",
         "targets_outcome": "Estima Lock Control/Bottom"
       },
       {
         "counter": "Opponent follows the rolling direction and backsteps into saddle position during the rotation",
         "effectiveness": "High",
-        "your_response": "Recognize the saddle entry immediately and address the inside heel hook threat by straightening your trapped leg and initiating boot scoot escape protocols. The transition to saddle is dangerous but expected—having prepared saddle defense as a contingency makes the counter roll viable as part of a layered escape strategy.",
+        "your_response": "Recognize the saddle entry immediately and address the inside heel hook threat by straightening your trapped leg and initiating boot scoot escape protocols. If a hand closes on the heel, make one try to strip it before it turns, then tap. The transition to saddle is dangerous but expected—having prepared saddle defense as a contingency makes the counter roll viable as part of a layered escape strategy.",
         "targets_outcome": "Saddle/Bottom"
       },
       {
         "counter": "Opponent bases out wide with far hand and drives shoulder into your turning shoulder to stuff the roll midway",
         "effectiveness": "Medium",
-        "your_response": "If the roll stalls in the early phase, retreat to starting position and switch to conventional leg extraction using the space the roll attempt created. If stalled past halfway, drive through with maximum hip engagement to complete the rotation despite the shoulder pressure.",
+        "your_response": "If the roll stalls in the early phase, retreat to starting position and switch to conventional leg extraction using the space the roll attempt created. If stalled past halfway, finish the rotation only while the ankle is free of pressure. If the lock tightens, stop and tap: your own drive would turn the ankle.",
         "targets_outcome": "Estima Lock Control/Bottom"
       },
       {
         "counter": "Opponent transitions grip to toe hold configuration as you begin rotating, attacking the newly exposed angle",
         "effectiveness": "Medium",
-        "your_response": "Halt the roll immediately if the toe hold threat materializes before significant rotation. Straighten your leg to reduce toe hold leverage and apply boot defense by pointing toes and flexing the foot. Address the new submission threat before reattempting any escape.",
+        "your_response": "Halt the roll immediately if the toe hold threat materializes before significant rotation. Straighten your leg to reduce toe hold leverage and apply boot defense by pulling your toes up toward your shin. Address the new submission threat before reattempting any escape.",
         "targets_outcome": "Estima Lock Control/Bottom"
       }
     ],
@@ -199,7 +199,7 @@
       {
         "error": "Initiating the roll when the lock has already reached full submission depth",
         "consequence": "Rolling under deep submission pressure compounds rotational forces on the ankle, risking severe ligament damage or fracture as the body's momentum adds to the existing lock tension",
-        "correction": "Assess lock depth honestly before committing. If counter-rotating the ankle produces sharp pain or the opponent's hip pressure has fully consolidated, tap immediately. The counter roll is only viable during the grip consolidation window, not after full pressure application."
+        "correction": "Assess lock depth honestly before committing. If counter-rotating the ankle no longer reduces the pressure, or the opponent's hip pressure has fully consolidated, tap immediately. The counter roll is only viable during the grip consolidation window, not after full pressure application."
       },
       {
         "error": "Failing to post with the free leg before initiating shoulder rotation",
@@ -209,7 +209,7 @@
       {
         "error": "Half-committing to the roll and stopping midway through the rotation",
         "consequence": "Partial rotation exposes the ankle to maximum torque from an unfavorable angle while eliminating the option of returning to the starting defensive position, creating the most dangerous scenario for injury",
-        "correction": "Once the roll passes approximately 90 degrees of rotation, commit fully to completing the movement. Train the commitment response through progressive drilling so that full rotation becomes automatic once initiated."
+        "correction": "Once the roll passes approximately 90 degrees of rotation, complete the movement, as long as the ankle is free of pressure; if the lock tightens while you turn, stop and tap. Train the commitment response through progressive drilling so that full rotation becomes automatic once initiated."
       },
       {
         "error": "Neglecting to clear opponent's grip on the foot after completing the roll",
@@ -231,17 +231,17 @@
       {
         "phase": "Phase 2: Cooperative Partner Drilling",
         "focus": "Timing and coordination with live grip",
-        "description": "Partner holds Estima Lock at 20% pressure while you execute the full counter roll sequence. Focus on correct rolling direction, free leg posting force generation, ankle protection during the rotation, and immediate top position establishment. Partner provides feedback on timing and directional accuracy."
+        "description": "Partner holds the Estima Lock grip without pressure while you execute the full counter roll sequence. Focus on correct rolling direction, free leg posting force generation, ankle protection during the rotation, and immediate top position establishment. Partner provides feedback on timing and directional accuracy."
       },
       {
         "phase": "Phase 3: Progressive Resistance",
-        "focus": "Execution under increasing submission pressure",
-        "description": "Partner increases Estima Lock pressure to 50-70% and begins adding light defensive reactions including hip pressure increases, grip adjustments, and base widening. Practice reading the lock depth window and committing to the roll with proper timing under realistic submission threat levels."
+        "focus": "Execution against a tighter grip",
+        "description": "Partner closes the grip more firmly, without turning the foot, and begins adding light defensive reactions including hip pressure, grip adjustments, and base widening. Practice reading the lock depth window and committing to the roll with proper timing."
       },
       {
         "phase": "Phase 4: Situational Sparring",
         "focus": "Decision-making and technique selection",
-        "description": "Begin in Estima Lock bottom with partner at full intensity. Work the counter roll as one option among conventional defenses including grip fighting, leg extraction, and angle changes. Develop judgment for when the counter roll is the appropriate choice versus when other escapes offer better risk-reward ratios."
+        "description": "Begin in Estima Lock bottom with full resistance from your partner; a tight lock ends the round, nobody finishes it. Work the counter roll as one option among conventional defenses including grip fighting, leg extraction, and angle changes. Develop judgment for when the counter roll is the appropriate choice versus when other escapes offer better risk-reward ratios."
       },
       {
         "phase": "Phase 5: Chain Integration",
@@ -252,7 +252,7 @@
     "flashcards": [
       {
         "question": "What is the optimal timing window for initiating the Estima Lock Counter Roll?",
-        "answer": "The optimal window exists during the grip consolidation phase—after the opponent has established the inverted foot control but before they apply full rotational pressure through their hips. This window typically lasts two to four seconds. If you can still counter-rotate your ankle without sharp pain, the window remains open. Once hip pressure pins your calf and rotational force reaches near-tap levels, the window has closed and attempting the roll risks serious injury to the ankle joint.",
+        "answer": "The optimal window exists during the grip consolidation phase—after the opponent has established the inverted foot control but before they apply full rotational pressure through their hips. This window typically lasts two to four seconds. If counter-rotating your ankle still reduces the pressure, the window remains open; if it does not, tap. Once hip pressure pins your calf and rotational force reaches near-tap levels, the window has closed and attempting the roll risks serious injury to the ankle joint.",
         "answer_line": "Early, while they consolidate grip",
         "distractors": {
           "plausible": [
@@ -308,8 +308,8 @@
       },
       {
         "question": "Mid counter roll from the Estima Lock, they follow your rotation with their grip. Response?",
-        "answer": "Accelerate through the completion of the roll rather than hesitating. The opponent following the rotation is attempting to maintain the lock or transition to saddle. Stopping midway allows them to consolidate in a potentially worse position. By driving through with increased hip engagement and immediately establishing top chest pressure upon completion, you force them to address your positional control rather than their grip adjustment. The roll's momentum is your primary advantage—preserving it is essential.",
-        "answer_line": "Accelerate, take top pressure",
+        "answer": "Finish the roll in one movement as long as the ankle is free of pressure. The opponent following the rotation is attempting to maintain the lock or transition to saddle. Stopping midway allows them to consolidate in a potentially worse position. By driving through with increased hip engagement and immediately establishing top chest pressure upon completion, you force them to address your positional control rather than their grip adjustment. If the lock tightens while you turn, tap at once: more speed only adds your own weight to it.",
+        "answer_line": "Finish the roll, take top pressure",
         "distractors": {
           "plausible": [
             "Pause to reassess the grip",
@@ -350,12 +350,12 @@
       },
       {
         "question": "Which ankle cues mean the Estima Lock counter roll window has closed and you should tap?",
-        "answer": "The window has closed when you experience sharp localized pain in the ankle joint or Achilles tendon rather than general pressure, when attempting to counter-rotate produces immediate pain escalation, when you feel the opponent's forearm blade fully locked across the top of your foot with no slack remaining, and when their hip pressure completely pins your calf eliminating the space required for body rotation. Any combination of these signals means the lock is at submission depth and the roll would risk structural injury.",
-        "answer_line": "Pinpoint pain and no slack left",
+        "answer": "The window has closed when counter-rotating no longer reduces the pressure, when you feel the opponent's forearm blade fully locked across the top of your foot with no slack remaining, or when their hip pressure completely pins your calf eliminating the space required for body rotation. Any one of these signals means the lock is at submission depth and the roll would risk structural injury: tap, and do not wait for sharp pain.",
+        "answer_line": "Blade locked, no slack left",
         "distractors": {
           "plausible": [
-            "Steady squeeze that stays dull",
-            "Grip tightens but foot still moves"
+            "Only a sharp pain in the ankle",
+            "None until the whole foot goes numb"
           ],
           "trap": [
             "Fight on through ankle pain"
@@ -396,8 +396,8 @@
   },
   "defender": {
     "name": "Estima Lock Counter Roll Defender",
-    "description": "Learn to prevent and counter the Estima Lock Counter Roll. Recognition cues, base adjustments, and transition strategies to maintain leg entanglement control against rolling escapes.",
-    "overview": "Defending against the Estima Lock Counter Roll requires the Estima Lock holder to recognize the bottom player's rolling setup and respond with base adjustments, grip modifications, or positional transitions that prevent the roll from completing successfully. The defender's primary advantage lies in awareness—understanding that the counter roll requires specific setup conditions including free leg posting, upper body angling, and directional commitment, and disrupting those conditions before the roll gains momentum. Effective defense combines preventive measures that remove the roll's prerequisites with reactive techniques that convert failed roll attempts into deeper entanglements or accelerated submission finishes. The defender who anticipates the counter roll transforms a potential vulnerability into an offensive opportunity, using the opponent's movement to transition into saddle position or finish the Estima Lock during the moment of maximum ankle exposure.",
+    "description": "You hold the Estima Lock, and the Estima Lock Counter Roll is coming. Drive your hips in, backstep to Saddle with their turn or base wide and block it.",
+    "overview": "Defending against the Estima Lock Counter Roll requires the Estima Lock holder to recognize the bottom player's rolling setup and respond with base adjustments, grip modifications, or positional transitions that prevent the roll from completing successfully. The defender's primary advantage lies in awareness—understanding that the counter roll requires specific setup conditions including free leg posting, upper body angling, and directional commitment, and disrupting those conditions before the roll gains momentum. Effective defense combines preventive measures that remove the roll's prerequisites with reactive techniques that convert failed roll attempts into deeper entanglements. The defender who anticipates the counter roll transforms a potential vulnerability into an offensive opportunity, using the opponent's movement to transition into saddle position. Add no pressure to the lock while they roll: their own weight already turns the ankle.",
     "key_principles": [
       "Monitor the bottom player's free leg activity constantly—posting movements signal counter roll preparation before any shoulder rotation begins",
       "Maintain heavy hip pressure against the trapped leg's calf to eliminate the space needed for body rotation and roll initiation",
@@ -405,7 +405,7 @@
       "Control the bottom player's far hip or shoulder with your free hand to prevent the upper body angle creation that precedes every roll attempt",
       "Be prepared to transition grip to saddle or toe hold if the roll begins, converting the escape attempt into a worse entanglement for the bottom player",
       "Recognize the counter roll in its earliest stages and respond immediately—the technique becomes exponentially harder to stop once rotational momentum builds",
-      "Apply decisive finishing pressure during the grip consolidation window rather than allowing extended holding periods that invite escape planning"
+      "Begin the slow finish as soon as the grip is set rather than allowing extended holding periods that invite escape planning"
     ],
     "recognition_cues": [
       "Bottom player plants free foot firmly on mat beside their hip or on your hip with deliberate driving posture rather than passive defensive pushing",
@@ -416,10 +416,10 @@
     ],
     "defensive_options": [
       {
-        "action": "Drive hips forward into the trapped leg and increase rotational finishing pressure to eliminate rolling space",
+        "action": "Drive hips forward into the trapped leg to eliminate rolling space",
         "when_to_use": "When you recognize free leg posting and upper body angling before the roll has initiated—preventive response during the setup phase",
         "targets_outcome": "Estima Lock Control/Bottom",
-        "if_successful": "Bottom player cannot generate rolling momentum and remains trapped in the Estima Lock with increased submission pressure",
+        "if_successful": "Bottom player cannot generate rolling momentum and remains trapped in the Estima Lock",
         "risk": "Over-committing forward pressure without maintaining wide base can be exploited if the bottom player switches to a different escape method"
       },
       {
@@ -433,7 +433,7 @@
         "action": "Base out wide with far hand and drive shoulder pressure into the bottom player's turning shoulder to stuff the roll",
         "when_to_use": "During the initial phase of the roll when rotational momentum is still building and can be stopped with structural resistance",
         "targets_outcome": "Estima Lock Control/Bottom",
-        "if_successful": "Roll is stopped in its early phase and bottom player returns to trapped defensive position with Estima Lock still fully applied",
+        "if_successful": "Roll is stopped in its early phase and bottom player returns to trapped defensive position with the Estima Lock still in place",
         "risk": "Removing one hand from the grip to base temporarily weakens the submission hold and may create a window for conventional grip escape"
       },
       {
@@ -441,13 +441,13 @@
         "when_to_use": "When the roll creates a grip angle change that makes maintaining the Estima Lock configuration difficult but exposes the toes for alternative attack",
         "targets_outcome": "Estima Lock Control/Bottom",
         "if_successful": "New submission threat halts the roll immediately as the bottom player must address the toe hold defense, resetting the escape to a new defensive crisis",
-        "risk": "Grip transition during dynamic movement may result in losing all foot control if the toe hold grip is not established cleanly"
+        "risk": "Grip transition during dynamic movement may result in losing all foot control if the toe hold grip is not established cleanly. Take the grip only, and add no pressure until the roll has stopped"
       }
     ],
     "favorable_outcomes": [
       {
         "outcome": "Estima Lock Control/Bottom",
-        "how": "Prevent the roll entirely by maintaining heavy hip pressure, widening your base when setup cues are detected, and controlling the bottom player's far shoulder to block the rotation. Drive forward finishing pressure when free leg posting is identified to close the escape window."
+        "how": "Prevent the roll entirely by maintaining heavy hip pressure, widening your base when setup cues are detected, and controlling the bottom player's far shoulder to block the rotation. Drive your hips forward when you see the free leg post, to close the escape window."
       },
       {
         "outcome": "Saddle/Bottom",
@@ -473,7 +473,7 @@
       {
         "error": "Applying insufficient finishing pressure during the initial grip consolidation period",
         "consequence": "Extended holding at moderate pressure gives the bottom player time to assess options, plan the counter roll setup, and position their body optimally for the escape attempt",
-        "correction": "Once grip consolidation is achieved, apply decisive finishing pressure through hip engagement and rotational force—closing the escape window by threatening the tap removes the counter roll opportunity entirely"
+        "correction": "Once the grip is set, begin the slow finish and stop at the first firm resistance—a finish that starts early leaves no time for the counter roll"
       }
     ],
     "flashcards": [
@@ -521,7 +521,7 @@
       },
       {
         "question": "Why finish the Estima Lock decisively instead of holding it at moderate tension?",
-        "answer": "Moderate holding tension creates an extended window where the bottom player can assess their situation, identify the counter roll opportunity, and methodically position their body for the escape. Decisive finishing pressure forces an immediate tap or creates urgency that prevents the deliberate setup the counter roll requires. The counter roll specifically exploits the gap between grip consolidation and submission completion—closing that gap through aggressive finishing removes the technique from the bottom player's available escape options entirely.",
+        "answer": "Moderate holding tension creates an extended window where the bottom player can assess their situation, identify the counter roll opportunity, and methodically position their body for the escape. A finish that begins as soon as the grip is set, and then goes slowly to the first firm resistance, leaves no time for the deliberate setup the counter roll requires. The counter roll specifically exploits the gap between grip consolidation and submission completion—closing that gap early removes the technique from the bottom player's available escape options entirely.",
         "answer_line": "Denies the escape its setup time",
         "distractors": {
           "plausible": [

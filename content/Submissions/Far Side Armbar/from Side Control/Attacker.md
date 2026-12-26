@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Far Side Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For a Far Side Armbar from Side Control, clamp the stretched arm to your chest, turn your hips square to their shoulder and take a leg over their head."
 ---
 
 
@@ -27,7 +27,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     {
       "@type": "HowToStep",
       "name": "Break opponent's defensive structure",
-      "text": "Drive your weight forward and down to extend the opponent's arm fully. If they're framing against your neck or shoulder, use your free hand to swim under their arm or peel it across your body. The arm should be straightened and pulled across your chest at approximately shoulder height.",
+      "text": "Move your weight forward and draw the opponent's arm out slowly, without dropping your weight on it. If they're framing against your neck or shoulder, use your free hand to swim under their arm or peel it across your body. The arm should be straightened and pulled across your chest at approximately shoulder height.",
       "position": 2
     },
     {
@@ -51,13 +51,13 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     {
       "@type": "HowToStep",
       "name": "Secure the arm position",
-      "text": "Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply breaking pressure).",
+      "text": "Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply the finishing pressure).",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. The opponent's elbow hyperextends as your hips create a fulcrum point. Apply pressure slowly and progressively over 3-5 seconds, stopping immediately upon tap.",
+      "text": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The finishing pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
       "name": "Far Side Armbar: what minimum time do you take to finish in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. Competition timing may be faster, but training should always prioritize partner safety."
+        "text": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. In competition too the last stretch stays slow and stops when the arm is straight."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
       "name": "Far Side Armbar: what generates the breaking pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary source of breaking pressure should be hip extension and upward drive, not pulling with the arms. This is biomechanically important because your hips and core generate much more force than your arms, creating a more effective submission. Additionally, hip-driven pressure is easier to control and apply progressively, making it safer for training while being more difficult for opponents to resist."
+        "text": "The primary source of the finishing pressure should be hip extension and upward drive, not pulling with the arms. This is biomechanically important because your hips and core generate much more force than your arms, creating a more effective submission. Additionally, hip-driven pressure is easier to control and apply progressively, making it safer for training while being more difficult for opponents to resist."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
       "name": "Far Side Armbar, they clasp hands in prayer: how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs and body torque to stress their grip until it breaks; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries."
+        "text": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs to open their grip slowly, with your hips still; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries, and stop the moment it opens, so that the arm does not shoot straight."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control Attacker",
-  "description": "How to execute Far Side Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For a Far Side Armbar from Side Control, clamp the stretched arm to your chest, turn your hips square to their shoulder and take a leg over their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Far Side Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control/Attacker"
     }
   ]
 }
@@ -279,12 +279,12 @@ This submission appears frequently in both gi and no-gi competition at all level
 <p class="section-subtitle">How do you execute Far Side Armbar from Side Control step by step?</p>
 
 1. **Secure far arm control**: From side control or mount, identify the opponent's far arm (furthest from you). Grip the wrist firmly with your near hand, or cup behind the elbow if they're framing. Your goal is to prevent them from pulling their arm back or clasping their hands together for defense. (Timing: 0-2 seconds)
-2. **Break opponent's defensive structure**: Drive your weight forward and down to extend the opponent's arm fully. If they're framing against your neck or shoulder, use your free hand to swim under their arm or peel it across your body. The arm should be straightened and pulled across your chest at approximately shoulder height. (Timing: 2-3 seconds)
+2. **Break opponent's defensive structure**: Move your weight forward and draw the opponent's arm out slowly, without dropping your weight on it. If they're framing against your neck or shoulder, use your free hand to swim under their arm or peel it across your body. The arm should be straightened and pulled across your chest at approximately shoulder height. (Timing: 2-3 seconds)
 3. **Trap the arm to your body**: Once the arm is extended, clamp it tightly to your chest by squeezing your elbow to your ribs. The opponent's arm should be positioned so their thumb points up and their tricep presses against your sternum. This grip prevents them from bending their arm to escape. (Timing: 1 second)
 4. **Position your hips**: Begin rotating your hips to create perpendicular alignment with the opponent's shoulder. Your hips should be positioned near their head, with your body forming a 'T' shape relative to theirs. Maintain chest-to-arm connection throughout this movement. (Timing: 2-3 seconds)
 5. **Establish leg control**: Swing your near leg over the opponent's head or face, or step it across to the far side of their body. Your far leg should base out for stability or hook under their far side for control. This leg positioning prevents them from turning into you or sitting up to escape. (Timing: 1-2 seconds)
-6. **Secure the arm position**: Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply breaking pressure). (Timing: 1 second)
-7. **Apply finishing pressure**: Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. The opponent's elbow hyperextends as your hips create a fulcrum point. Apply pressure slowly and progressively over 3-5 seconds, stopping immediately upon tap. (Timing: 3-5 seconds)
+6. **Secure the arm position**: Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply the finishing pressure). (Timing: 1 second)
+7. **Apply finishing pressure**: Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The finishing pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds)
 
 
 </section>
@@ -310,9 +310,9 @@ This submission appears frequently in both gi and no-gi competition at all level
 
 - **Clasping hands together (prayer defense)** (Effectiveness: High) - Your Response: Attack the grip by peeling fingers, using your legs to torque their body, or transitioning to kimura/americana on the near arm before returning to far side armbar → Leads to [[Positions/Side Control]]
 - **Turning toward you to hide the arm** (Effectiveness: Medium) - Your Response: Use your legs and hips to prevent the turn, or allow the turn and transition to back control or alternative submissions like the crucifix → Leads to [[Positions/Side Control]]
-- **Pulling the arm back toward their body** (Effectiveness: Medium) - Your Response: Maintain firm grip on the wrist and use your body weight to keep the arm extended; if they succeed in bending it, transition to mounted position or other attacks → Leads to [[Positions/Side Control]]
+- **Pulling the arm back toward their body** (Effectiveness: Medium) - Your Response: Maintain firm grip on the wrist and keep their elbow close to your hips, without your weight on the arm; if they succeed in bending it, transition to mounted position or other attacks → Leads to [[Positions/Side Control]]
 - **Bridging explosively to roll attacker over** (Effectiveness: Low) - Your Response: Maintain heavy hip pressure and low center of gravity; use your legs to base out and prevent being rolled; their bridging often exposes the arm even more → Leads to [[Positions/Closed Guard]]
-- **Grabbing your gi or leg to create frames** (Effectiveness: Low) - Your Response: These grips typically don't prevent the finish if your position is sound; continue applying pressure and their grips will break as the armbar tightens → Leads to [[Positions/Side Control]]
+- **Grabbing your gi or leg to create frames** (Effectiveness: Low) - Your Response: These grips typically don't prevent the finish if your position is sound; peel the grip open first instead of pressing through it: when it breaks under pressure, the arm shoots straight → Leads to [[Positions/Side Control]]
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Darce Control from bottom position in BJJ. Learn defensive strategies, escape routes, and counter-attacks. Critical awareness position with systematic escape sequences."
+description: "Darce Control Bottom means the choke grip is around your neck and arm. Tuck your chin, make space at the forearm and free the trapped arm without delay."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Darce Control from bottom position in BJJ. Learn defensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control Bottom",
-  "description": "Master Darce Control from bottom position in BJJ. Learn defensive strategies, escape routes, and counter-attacks. Critical awareness position with systematic escape sequences.",
+  "description": "Darce Control Bottom means the choke grip is around your neck and arm. Tuck your chin, make space at the forearm and free the trapped arm without delay.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Darce Control from bottom position in BJJ. Learn defensive 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Darce-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Darce-Control/Bottom"
     }
   ]
 }

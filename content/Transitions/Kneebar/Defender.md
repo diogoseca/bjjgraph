@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense."
+description: "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them."
 ---
 
 
@@ -33,13 +33,13 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
     {
       "@type": "HowToStep",
       "name": "Roll toward the attacker - roll your body into the attacker to align your leg with their extension force, eliminating the hyperextension angle",
-      "text": "When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape If successful: You neutralize the hyperextension pressure and may scramble to a 50-50 configuration or standing position. The roll can also create back exposure for the attacker",
+      "text": "When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape, but the leg is not yet straight If successful: You neutralize the hyperextension pressure and may scramble to a 50-50 configuration or standing position. The roll can also create back exposure for the attacker",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Grip fight and ankle strip - attack the attacker's hand grips on your ankle to remove their ability to anchor the finish, then extract while their control is compromised",
-      "text": "When the attacker has position but has not yet applied significant breaking pressure - use the window between control establishment and finish commitment If successful: Without ankle control, the attacker cannot maintain the lever needed to finish. You extract your leg and return to entanglement with the kneebar threat removed",
+      "text": "When the attacker has position but your knee is still bent - use the window before they pull the leg straight If successful: Without ankle control, the attacker cannot maintain the lever needed to finish. You extract your leg and return to entanglement with the kneebar threat removed",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
       "name": "How do you tell positional kneebar pressure from dangerous finishing pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure is characterized by a distinct stretching sensation at the knee as the attacker drives their hips forward while your ankle is anchored. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend."
+        "text": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure begins when your leg is pulled straight while your ankle is anchored. Do not wait for a stretch at the knee. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
       "name": "They have a deep leg triangle and fulcrum on your kneebar; what is your last resort?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roll your body toward the attacker to align your leg with their extension force, eliminating the hyperextension angle. This is a last resort because it concedes position and may lead to a belly-down kneebar if the attacker follows. However, it immediately neutralizes finishing pressure and creates a scramble opportunity. Commit fully to the roll - half-hearted rolls leave you stuck in the worst possible finishing angle. After rolling, immediately work to face the attacker and recover guard."
+        "text": "Roll your body toward the attacker to align your leg with their extension force, eliminating the hyperextension angle. This is a last resort because it concedes position and may lead to a belly-down kneebar if the attacker follows. However, it immediately neutralizes finishing pressure and creates a scramble opportunity. Roll only while the knee is still bent, and commit fully - half-hearted rolls leave you stuck in the worst possible finishing angle. If the leg is straight and will not bend again, tap. After rolling, immediately work to face the attacker and recover guard."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Defender",
-  "description": "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense.",
+  "description": "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -229,8 +229,8 @@ The defender must understand that kneebar defense operates on a timeline: the ea
 <p class="section-subtitle">What are the key principles for defending Kneebar?</p>
 
 - Bend the knee immediately - a bent knee cannot be hyperextended, making knee flexion your most powerful and universal defensive response against kneebar attacks
-- Rotate your hip toward the attacker to align your leg with their extension force, neutralizing the lever mechanics that create hyperextension pressure on the joint
-- Fight for hip mobility above all else - if you can move your hips freely, you can always find an angle that defeats the kneebar mechanics regardless of their grip
+- While the knee is bent, rotate your hip toward the attacker to align your leg with their extension force, neutralizing the lever mechanics that create hyperextension pressure on the joint
+- Fight for hip mobility above all else - while your knee is bent, free hips let you find an angle that takes the kneebar away; once the leg is held straight, tap
 - Strip ankle grips early before the attacker establishes full control, as their finishing leverage depends on controlling your lower leg against their chest
 - Never allow your leg to be isolated with a triangle lock around your thigh without immediate defensive action, as this secondary control makes escape exponentially harder
 - Use your free leg actively as a weapon - boot against their hip, hook their leg, or post on the mat to create the leverage needed for escape
@@ -260,17 +260,17 @@ The defender must understand that kneebar defense operates on a timeline: the ea
 
 ### 3. Roll toward the attacker - roll your body into the attacker to align your leg with their extension force, eliminating the hyperextension angle
 
-- **When to use**: When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape
+- **When to use**: When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape, but the leg is not yet straight
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
 - **If successful**: You neutralize the hyperextension pressure and may scramble to a 50-50 configuration or standing position. The roll can also create back exposure for the attacker
-- **Risk**: If the attacker follows the roll with a belly-down finish, you may end up in a worse position with gravity working against you. Commit fully or do not roll at all
+- **Risk**: If the attacker follows the roll with a belly-down finish, you may end up in a worse position with gravity working against you. Commit fully or do not roll at all; if the leg is straight and will not bend again, tap
 
 ### 4. Grip fight and ankle strip - attack the attacker's hand grips on your ankle to remove their ability to anchor the finish, then extract while their control is compromised
 
-- **When to use**: When the attacker has position but has not yet applied significant breaking pressure - use the window between control establishment and finish commitment
+- **When to use**: When the attacker has position but your knee is still bent - use the window before they pull the leg straight
 - **Targets**: [[Positions/Ashi Garami/Backside 50-50]]
 - **If successful**: Without ankle control, the attacker cannot maintain the lever needed to finish. You extract your leg and return to entanglement with the kneebar threat removed
-- **Risk**: Grip fighting uses your hands, leaving you unable to frame or post. If the attacker finishes with hip pressure alone despite stripped grips, you have no backup defense
+- **Risk**: Grip fighting uses your hands, leaving you unable to frame or post. If the attacker finishes with hip pressure alone despite stripped grips, you have no backup defense: when the leg is pulled straight and will not bend again at once, tap
 
 
 
@@ -288,7 +288,7 @@ Bend your knee immediately when you feel the attacker rotating perpendicular. Ro
 
 ### → [[Positions/Ashi Garami/50-50 Guard]]
 
-When the attacker has deep control and knee bend alone is insufficient, roll your body toward them to neutralize the hyperextension angle. As you roll, use the momentum to scramble and face them, re-establishing the symmetrical 50-50 leg entanglement. While 50-50 Bottom is not ideal, it removes the immediate kneebar threat and provides counter-attacking opportunities through your own heel hook and sweep attempts.
+When the attacker has deep control and knee bend alone is insufficient, but the leg is not yet straight, roll your body toward them to neutralize the hyperextension angle. As you roll, use the momentum to scramble and face them, re-establishing the symmetrical 50-50 leg entanglement. While 50-50 Bottom is not ideal, it removes the immediate kneebar threat and provides counter-attacking opportunities through your own heel hook and sweep attempts.
 
 
 
@@ -318,12 +318,12 @@ When the attacker has deep control and knee bend alone is insufficient, roll you
 ### 4. Using only one defense without chaining defensive options
 
 - **Consequence**: A skilled attacker will follow and counter any single defensive response. Relying solely on knee bend, push, or roll allows the attacker to predict and neutralize your defense
-- **Correction**: Chain defensive options: bend the knee first, then strip grips, then boot and push. If all fail, roll toward the attacker as a last resort. Each defense flows naturally into the next when the previous one is partially successful
+- **Correction**: Chain defensive options: bend the knee first, then strip grips, then boot and push. If all fail and the knee is still bent, roll toward the attacker; once the leg is held straight, tap. Each defense flows naturally into the next when the previous one is partially successful
 
-### 5. Panicking and tapping prematurely before the attacker has established real hyperextension pressure
+### 5. Waiting for hard pressure on a leg that is already straight
 
-- **Consequence**: Conceding a submission that you could have escaped, losing the match or training exchange unnecessarily. Some practitioners feel positional control and mistake it for finishing pressure
-- **Correction**: Learn to distinguish between positional control pressure and actual hyperextension on the joint. If your knee is bent, you are safe regardless of how tight their grip feels. Only tap when you feel genuine extension pressure against a straightened knee that you cannot re-bend
+- **Consequence**: The ligaments can tear before you feel pain. A tight grip on a bent knee is only control, but a straight leg that will not bend again is the finish
+- **Correction**: While your knee is bent, keep working. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain
 
 
 
@@ -339,10 +339,10 @@ When the attacker has deep control and knee bend alone is insufficient, roll you
 Partner slowly transitions from Backside 50-50 to kneebar entry at 30% speed. Practice recognizing the earliest cues (knee-line control loosen, lateral shift, hip pin) and responding with immediate knee bend. Repeat until the bend-response is automatic and does not require conscious thought. No resistance from attacker.
 
 **Week 3-4** - Defensive option chaining
-Partner increases speed to 50% and begins following your initial defense. Practice chaining knee bend into grip strip into boot and push. When those fail, drill the roll-toward escape. Partner provides progressive resistance, forcing you to use multiple defensive options in sequence rather than relying on any single response.
+Partner increases speed to 50% and begins following your initial defense. Practice chaining knee bend into grip strip into boot and push. When those fail, drill the roll-toward escape. Partner resists more from round to round, without straightening the leg, forcing you to use multiple defensive options in sequence rather than relying on any single response.
 
 **Week 5-6** - Late-stage defense and escape
-Start with the attacker already in established kneebar position (leg triangle set, fulcrum positioned). Practice escaping from deep control using roll escapes, grip fighting, and hip rotation. Build the ability to survive situations where early defense was missed. Partner applies controlled pressure that increases over time.
+Start with the attacker already in established kneebar position (leg triangle set, fulcrum positioned). With the knee still bent, practice escaping from deep control using roll escapes, grip fighting, and hip rotation. Partner holds the position without pressing, then pulls the leg straight slowly, and you tap as soon as it will not bend again.
 
 **Week 7+** - Live positional sparring from leg entanglements
 Full resistance positional sparring starting from Backside 50-50. Attacker attempts kneebar and chain attacks while defender works defensive sequences. Track success rate and identify which recognition cues you miss most frequently. Integrate kneebar defense into broader leg lock defense system including heel hook and toe hold awareness.

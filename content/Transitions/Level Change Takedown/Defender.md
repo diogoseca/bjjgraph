@@ -4,7 +4,7 @@
 
 ---
 title: "Level Change Takedown Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the level change takedown in BJJ. Recognition cues, sprawl mechanics, counter-attacks, and systematic strategies against wrestling shots."
+description: "Against the Level Change Takedown, watch for dropping eyes and hips. Sprawl with your weight on them, take a guillotine or crossface and hip them off line."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending the level change takedown in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Level Change Takedown Defender",
-  "description": "Master defending the level change takedown in BJJ. Recognition cues, sprawl mechanics, counter-attacks, and systematic strategies against wrestling shots.",
+  "description": "Against the Level Change Takedown, watch for dropping eyes and hips. Sprawl with your weight on them, take a guillotine or crossface and hip them off line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending the level change takedown in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

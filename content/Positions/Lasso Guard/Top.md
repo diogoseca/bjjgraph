@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master passing Lasso Guard from top position. Learn systematic clearing methods, grip breaks, pressure passing, and counter-attacking with expert analysis."
+description: "Lasso Guard Top has one of your arms tied by their shin and sleeve grip. Clear the lasso first, control the free leg and step to angles that weaken it."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master passing Lasso Guard from top position. Learn systematic cle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Top",
-  "description": "Master passing Lasso Guard from top position. Learn systematic clearing methods, grip breaks, pressure passing, and counter-attacking with expert analysis.",
+  "description": "Lasso Guard Top has one of your arms tied by their shin and sleeve grip. Clear the lasso first, control the free leg and step to angles that weaken it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master passing Lasso Guard from top position. Learn systematic cle
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Lasso Guard Top",
-      "item": "https://bjjgraph.org/Positions/Lasso-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Double Jump Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Escape Double Jump as the bottom player. Systematic retreat from failed double jump entry with frame recovery, sequential leg extraction, and half guard re-establishment."
+description: "To Escape Double Jump, frame on them as soon as the entry stalls, draw your inside knee back first and put it in as a shield, then bring out the outer leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Escape Double Jump as the bottom player. Syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Double Jump Attacker",
-  "description": "Learn to execute the Escape Double Jump as the bottom player. Systematic retreat from failed double jump entry with frame recovery, sequential leg extraction, and half guard re-establishment.",
+  "description": "To Escape Double Jump, frame on them as soon as the entry stalls, draw your inside knee back first and put it in as a shield, then bring out the outer leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Escape Double Jump as the bottom player. Syst
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

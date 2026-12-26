@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Sweep | BJJ Technique | BJJ Graph"
-description: "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execution from Omoplata Control to Mount with defensive counters and training drills."
+description: "Omoplata to Sweep waits for them to roll forward or post their free hand. Control that arm, drive your hips up and follow them over to finish in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Sweep",
-  "description": "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execution from Omoplata Control to Mount with defensive counters and training drills.",
+  "description": "Omoplata to Sweep waits for them to roll forward or post their free hand. Control that arm, drive your hips up and follow them over to finish in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execut
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata to Sweep", "item": "https://bjjgraph.org/Transitions/Omoplata-to-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execut
   "@type": "DefinedTerm",
   "name": "Omoplata to Sweep",
   "description": "Omoplata to Sweep is a guard reversal that converts an opponent's defensive reaction to the omoplata shoulder lock — rolling forward or posting the free hand — into rotational momentum that sweeps them to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

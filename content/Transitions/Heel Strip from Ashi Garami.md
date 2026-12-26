@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Strip from Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master the heel strip escape from Ashi Garami in BJJ. Step-by-step guide to stripping heel hooks, freeing your leg, and recovering to open guard safely."
+description: "Heel Strip from Ashi Garami takes on the hand holding your heel. Get two hands on that wrist, peel it below the ankle line and straighten your leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel strip escape from Ashi Garami in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Strip from Ashi Garami",
-  "description": "Master the heel strip escape from Ashi Garami in BJJ. Step-by-step guide to stripping heel hooks, freeing your leg, and recovering to open guard safely.",
+  "description": "Heel Strip from Ashi Garami takes on the hand holding your heel. Get two hands on that wrist, peel it below the ankle line and straighten your leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the heel strip escape from Ashi Garami in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Strip from Ashi Garami", "item": "https://bjjgraph.org/Transitions/Heel-Strip-from-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the heel strip escape from Ashi Garami in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "Heel Strip from Ashi Garami",
   "description": "The heel strip from Ashi Garami is a leg-lock defense where the trapped player two-on-ones the attacker's wrist and peels the controlling grip below the ankle line, killing heel-hook rotation before extracting the leg to recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

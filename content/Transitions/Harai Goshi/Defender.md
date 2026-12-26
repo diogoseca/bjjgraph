@@ -4,7 +4,7 @@
 
 ---
 title: "Harai Goshi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Harai Goshi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Harai Goshi starts before the hips come in. Strip the collar grip, keep your hips low and step the threatened leg back as you circle away."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Harai Goshi in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harai Goshi Defender",
-  "description": "How to defend against Harai Goshi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Harai Goshi starts before the hips come in. Strip the collar grip, keep your hips low and step the threatened leg back as you circle away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,7 +135,7 @@ description: "How to defend against Harai Goshi in BJJ. Recognition cues, defens
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Arm Drag Escape",
-  "description": "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mechanics to clear head control and recover open guard. Complete attacker and defender guide.",
+  "description": "The Arm Drag Escape from Front Headlock grips their choking arm with both hands. Drag it across as your head circles free, then frame with your legs.",
   "summary": "The Arm Drag Escape is a front-headlock counter in which you grip the opponent's choking arm two-on-one, drag it across your centerline, and simultaneously circle your head free to recover open guard.",
   "tags": [
     "bjj",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Arm Drag Escape Attacker",
-    "description": "How to execute Arm Drag Escape in BJJ. Attacking perspective with setup, execution steps, and counters for escaping front headlock via arm drag mechanics.",
+    "description": "The Arm Drag Escape gets you out from under a Front Headlock. Tuck your chin, grip the choking wrist, drag, then switch your hips into guard or turtle.",
     "overview": "The Arm Drag Escape is a high-percentage defensive technique used to escape front headlock control by redirecting the opponent's controlling arm across your body, creating the space needed to clear your head and recover to open guard. Unlike many front headlock escapes that rely on explosive movement or rolling mechanics, the arm drag escape uses precise grip work and angular movement to systematically dismantle your opponent's control structure.\n\nThe technique exploits a fundamental vulnerability in front headlock control: the opponent's choking arm must stay wrapped around your head to maintain the position, but this creates an accessible limb that can be dragged across your centerline. By securing a two-on-one grip on the choking arm and pulling it across your body while simultaneously circling your head free, you convert a dangerous defensive position into an opportunity to recover guard or even create offensive scramble opportunities.\n\nStrategically, the arm drag escape is most effective when your opponent commits their weight forward into head control rather than sprawling back. This forward commitment gives you the leverage needed to redirect their arm. The technique pairs naturally with other front headlock escapes—if you threaten the arm drag, your opponent must adjust their arm position, which can open pathways for technical standup or granby roll escapes. This makes it an essential component of a complete front headlock defense system.",
     "key_principles": [
       "Secure two-on-one control on the opponent's choking arm before initiating the drag—one hand on the wrist and one on the tricep or elbow",
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "Arm Drag Escape Defender",
-    "description": "How to defend against Arm Drag Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining front headlock control against arm drag attempts.",
+    "description": "Defending the Arm Drag Escape, stop their two hand grip: pull your elbow in and sprawl. You can also take a guillotine, or their back as they drag.",
     "overview": "As the front headlock controller (top), defending against the arm drag escape means recognizing your opponent's grip acquisition early and preventing them from completing the two-on-one control that powers the entire escape. Your defensive priorities are maintaining your choking arm position, keeping chest pressure heavy on their upper back, and denying them the lateral movement needed to circle their head free. The arm drag escape is fundamentally a grip-based technique, so your primary defense revolves around denying those grips or immediately punishing the attempt.\n\nThe defender's advantage lies in understanding the sequence: the bottom player must first acquire the two-on-one, then drag across, then circle the head, then establish guard frames. Each step in this chain represents a defensive opportunity. Early intervention at the grip acquisition stage is far more effective than trying to recover after the drag is initiated. If you feel their hands working toward your choking arm wrist and tricep, you must immediately adjust your arm position, increase pressure, or transition to an alternative attack that punishes their hand positioning.\n\nStrategically, the most effective defense combines grip denial with offensive pressure. Rather than passively resisting the drag, use the bottom player's commitment to their arm drag grips as an opportunity to advance your own position—switching to guillotine, spinning to back control, or driving them flat. A reactive defender who only tries to hold position will eventually lose to a persistent arm dragger; a proactive defender who punishes the attempt forces the bottom player into a lose-lose scenario.",
     "key_principles": [
       "Recognize two-on-one grip establishment early—the escape cannot work without secure wrist and tricep control on your choking arm",

@@ -1,6 +1,6 @@
 {
   "name": "Knee Shield Half Guard to Z-Guard",
-  "description": "Master the Transition to Z-Guard from Knee Shield Half Guard. Learn to elevate your knee shield for superior distance control, sweep setups, and back take entries.",
+  "description": "Knee Shield Half Guard to Z-Guard moves your shin up to their shoulder. Lift your hips to make room, keep the underhook deep and attack right away.",
   "summary": "Knee Shield Half Guard to Z-Guard is a bottom-player guard upgrade that drives the knee shield from the opponent's hip up to their shoulder, forming a taller Z-shaped frame that denies pressure passing while loading sweeps and back takes.",
   "tags": [
     "bjj",
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Knee Shield Half Guard to Z-Guard Attacker",
-    "description": "How to execute the Transition to Z-Guard from Knee Shield Half Guard. Step-by-step guide to elevating your knee shield for superior framing and sweep access.",
+    "description": "Knee Shield Half Guard to Z-Guard is timed to their weight shifting. Bridge to make room, raise the shin from hip to shoulder and hook your foot.",
     "overview": "As the attacker executing the Transition to Z-Guard, your objective is to upgrade from a standard knee shield position to the higher, more powerful Z-Guard frame. This transition transforms your half guard from a primarily defensive retention tool into an aggressive launching pad for sweeps, back takes, and submission entries. The key mechanical action is elevating your knee shield from the opponent's hip or mid-torso up to their shoulder or collarbone, which requires coordinated hip movement, grip management, and precise timing. Success depends on reading the opponent's weight distribution and choosing the correct moment to elevate, typically when they are adjusting grips, shifting between passing strategies, or momentarily light on their pressure.",
     "key_principles": [
       "Time the elevation to moments when opponent's weight is shifting or they are adjusting grips, not during maximum pressure application",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Knee Shield Half Guard to Z-Guard Defender",
-    "description": "How to prevent and counter the Transition to Z-Guard from top position. Recognition cues, pressure timing, and counter-techniques to maintain passing advantage.",
+    "description": "On top, deny Knee Shield Half Guard to Z-Guard by pressing in as they bridge, catching the shield leg at knee or ankle, or flattening them first.",
     "overview": "As the defender (top player in Knee Shield Half Guard), your goal is to prevent the bottom player from upgrading their standard knee shield to the more dangerous Z-Guard position. The Z-Guard elevation gives the bottom player superior framing, better sweep angles, and direct access to back takes, so stopping this transition is a critical priority for maintaining your passing advantage. Defense centers on recognizing the early indicators of the elevation attempt and applying precisely timed pressure or grip control to stuff the knee before it reaches the shoulder. Understanding the bottom player's mechanical requirements for the transition allows you to systematically deny the conditions they need to succeed.",
     "key_principles": [
       "Maintain constant forward pressure to deny the space needed for knee shield elevation throughout the passing engagement",

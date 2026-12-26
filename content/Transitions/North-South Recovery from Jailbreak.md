@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Recovery from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control."
+description: "North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Recovery from Jailbreak",
-  "description": "Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control.",
+  "description": "North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Recovery from Jailbreak", "item": "https://bjjgraph.org/Transitions/North-South-Recovery-from-Jailbreak" }
   ]
 }
@@ -43,8 +43,8 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "North-South Recovery from Jailbreak",
-  "description": "The North-South Recovery from Jailbreak is a top-game consolidation where a passer stalled against extended leg defense abandons forward pressure and walks circularly around the opponent's head to establish the crushing perpendicular pin of North-South control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The North-South Recovery from Jailbreak is a top-game consolidation where a passer stalled against extended leg defense abandons forward pressure and walks circularly around the opponent's head to establish the crushing in-line pin of North-South control.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -61,11 +61,11 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
 
 <section id="overview" class="content-section">
 
-**The North-South Recovery from Jailbreak is a top-game consolidation where a passer stalled against extended leg defense abandons forward pressure and walks circularly around the opponent's head to establish the crushing perpendicular pin of North-South control.**
+**The North-South Recovery from Jailbreak is a top-game consolidation where a passer stalled against extended leg defense abandons forward pressure and walks circularly around the opponent's head to establish the crushing in-line pin of North-South control.**
 
-The North-South Recovery from Jailbreak is a positional consolidation technique used by the top player when direct guard passing from the Jailbreak position encounters persistent leg defense. Rather than continuing to fight through extended leg barriers with forward pressure, the top player redirects their energy by walking circularly around the bottom player's head to establish the perpendicular chest-to-chest alignment characteristic of North-South control.
+The North-South Recovery from Jailbreak is a positional consolidation technique used by the top player when direct guard passing from the Jailbreak position encounters persistent leg defense. Rather than continuing to fight through extended leg barriers with forward pressure, the top player redirects their energy by walking circularly around the bottom player's head to establish the in-line, chest-to-chest alignment characteristic of North-South control.
 
-This transition exploits a fundamental principle of pressure passing: when forward progress stalls against defensive structures, changing the angle of attack can bypass those defenses entirely. The bottom player's extended legs in Jailbreak create effective barriers against forward passes, but these same leg frames become irrelevant when the top player shifts from a parallel to perpendicular alignment. The key mechanical requirement is maintaining continuous upper body pressure throughout the transition to prevent guard recovery.
+This transition exploits a fundamental principle of pressure passing: when forward progress stalls against defensive structures, changing the angle of attack can bypass those defenses entirely. The bottom player's extended legs in Jailbreak create effective barriers against forward passes, but these same leg frames become irrelevant when the top player shifts from facing their legs to in-line alignment. The key mechanical requirement is maintaining continuous upper body pressure throughout the transition to prevent guard recovery.
 
 The North-South Recovery serves as an important safety valve in the top player's passing game, providing a reliable consolidation option when higher-percentage passes are defended. While it carries risk of the bottom player recovering half guard during the angle change, the reward of establishing one of BJJ's most controlling pin positions makes it a valuable tool for methodical passers who prioritize positional security over speed.
 
@@ -96,7 +96,7 @@ The North-South Recovery serves as an important safety valve in the top player's
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Maintain continuous chest-to-chest pressure throughout the e... | Recognize the circular walking motion early before perpendic... |
+| **Key Principles** | Maintain continuous chest-to-chest pressure throughout the e... | Recognize the circular walking motion early before in-line a... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -118,7 +118,7 @@ The North-South Recovery serves as an important safety valve in the top player's
 
 - Use small controlled steps during the walk-around rather than large jumps that create momentary pressure gaps
 
-- Consolidate arm control immediately upon achieving perpendicular alignment to prevent frame creation in the new position
+- Consolidate arm control immediately upon achieving in-line alignment to prevent frame creation in the new position
 
 - Read the bottom player's leg configuration to determine whether to commit to the recovery or redirect to a standard pass
 
@@ -134,7 +134,7 @@ The North-South Recovery serves as an important safety valve in the top player's
 
 - **Clear leg barriers through angle change**: As your angle changes from parallel to diagonal, use your hip and thigh to push through or past any ...
 
-- **Establish perpendicular alignment**: Complete the circular walk until your body achieves full perpendicular alignment with the bottom pla...
+- **Establish in-line alignment**: Complete the circular walk until your body achieves full in-line alignment with the bottom player's ...
 
 - **Secure arm control in new position**: Immediately control the bottom player's arms through underhooks, overhooks, or direct wrist control ...
 
@@ -168,7 +168,7 @@ The North-South Recovery serves as an important safety valve in the top player's
 ### Key Principles
 
 
-- Recognize the circular walking motion early before perpendicular alignment is established, since prevention is far easier than escape
+- Recognize the circular walking motion early before in-line alignment is established, since prevention is far easier than escape
 
 - Retract extended legs immediately when the top player begins shifting weight toward your head rather than driving forward
 
@@ -198,11 +198,11 @@ The North-South Recovery serves as an important safety valve in the top player's
 ### Defensive Options
 
 
-- **Retract legs and insert knee shield between bodies** - When: As soon as you recognize the circular walking motion beginning, before the top player achieves perpendicular alignment
+- **Retract legs and insert knee shield between bodies** - When: As soon as you recognize the circular walking motion beginning, before the top player achieves in-line alignment
 
 - **Hip escape to follow the top player's circular movement direction** - When: During the initial phase of the walk-around when the top player first shifts weight toward your head
 
-- **Establish structural forearm frames against chest during the transition** - When: When the top player has begun walking around but has not yet achieved full perpendicular alignment
+- **Establish structural forearm frames against chest during the transition** - When: When the top player has begun walking around but has not yet achieved full in-line alignment
 
 
 </section>
@@ -216,7 +216,7 @@ The North-South Recovery serves as an important safety valve in the top player's
 **Pressure Slide Recovery**: Maintain constant heavy chest-to-chest connection while sliding incrementally around the bottom player's head using small hip shifts rather than walking steps. Slower but maintains maximum pressure throughout the entire transition arc, minimizing escape windows. (When to use: When the bottom player is relatively flat and their defensive reactions are slow, allowing you to take time with the transition without risk of guard recovery.)
 
 
-**Hip Switch Recovery**: Use an explosive hip switch to rapidly clear the bottom player's leg barriers and land directly in perpendicular alignment. The hip switch generates enough rotational momentum to skip the intermediate walking phase entirely, achieving North-South in a single motion. (When to use: When the bottom player is actively hip escaping to follow your movement and you need to outpace their defensive adjustment with a fast, committed angle change.)
+**Hip Switch Recovery**: Use an explosive hip switch to rapidly clear the bottom player's leg barriers and land directly in line with them. The hip switch generates enough rotational momentum to skip the intermediate walking phase entirely, achieving North-South in a single motion. (When to use: When the bottom player is actively hip escaping to follow your movement and you need to outpace their defensive adjustment with a fast, committed angle change.)
 
 
 **Crossface Walk-Around**: Drive a dominant crossface deep across the bottom player's jaw before initiating the walk-around, using the crossface as a fixed anchor point. The shoulder pressure pins their head to the mat while your lower body rotates around the anchored upper body contact, creating a smooth pivot-based transition. (When to use: When you have strong crossface control established and the bottom player's head is pinned, making it impossible for them to follow your circular movement.)

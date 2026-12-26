@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Complete guide covering rotation mechanics, arm isolation, pressure maintenance, and defensive counters."
+description: "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Ushiro Kesa Gatame",
-  "description": "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Complete guide covering rotation mechanics, arm isolation, pressure maintenance, and defensive counters.",
+  "description": "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Comp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame to Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -65,8 +65,8 @@ description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Comp
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kesa Gatame to Ushiro Kesa Gatame",
-  "description": "Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips from beside the opponent's head toward their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips round beside the opponent's head to face their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -83,7 +83,7 @@ description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Comp
 
 <section id="overview" class="content-section">
 
-**Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips from beside the opponent's head toward their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.**
+**Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips round beside the opponent's head to face their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.**
 
 Within the scarf-hold family, this rotation is the top player's primary answer to a bottom player who has built strong defensive frames from standard Kesa Gatame. By pivoting 180 degrees to face the opponent's legs rather than their head, the top player eliminates the bottom player's ability to frame against the face and neck while simultaneously isolating the far arm for immediate submission threats. The rotation itself is deceptively technical, requiring precise weight transfer through the chest to prevent the bottom player from exploiting the momentary instability.
 
@@ -172,7 +172,7 @@ The timing of this transition is critical. The optimal window opens when the bot
 
 - **Release head control and begin arm transition**: Release your head-controlling arm from around the opponent's head while maintaining heavy chest pres...
 
-- **Initiate hip rotation toward opponent's legs**: Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your h...
+- **Initiate the turn to face opponent's legs**: Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your h...
 
 - **Secure the far arm during rotation**: As your hips pass the midpoint of the rotation, your freed arm should clamp down on the opponent's f...
 
@@ -230,7 +230,7 @@ The timing of this transition is critical. The optimal window opens when the bot
 
 - Top player releases arm wrapped around your head while maintaining or increasing chest pressure, indicating they are freeing a limb for the rotation
 
-- Top player's hips begin shifting direction, moving from beside your head toward your legs in an arcing motion
+- Top player's hips begin shifting direction, swinging round beside your head in an arcing motion as they turn to face your legs
 
 - You feel the top player's weight shift from your upper chest toward your sternum and lower chest as they pivot around the contact point
 
@@ -260,7 +260,7 @@ The timing of this transition is critical. The optimal window opens when the bot
 **Arm-first rotation**: Secure control of the opponent's far arm before initiating the rotation. Thread your near arm under their far arm and clamp it before pivoting your hips. This prioritizes arm isolation over speed of transition. (When to use: When the opponent's far arm is accessible and you want to guarantee submission opportunities immediately upon completing the transition.)
 
 
-**Pressure pivot with hip switch**: Maintain heavy chest pressure throughout the rotation by switching hips in a single explosive movement rather than gradually walking around. Keep your chest glued to their sternum as your hips swing from head-side to leg-side in one motion. (When to use: Against opponents who are actively shrimping or creating movement during standard Kesa Gatame. The explosive pivot prevents them from exploiting transitional gaps.)
+**Pressure pivot with hip switch**: Maintain heavy chest pressure throughout the rotation by switching hips in a single explosive movement rather than gradually walking around. Keep your chest glued to their sternum as your hips swing round to the head-side in one motion. (When to use: Against opponents who are actively shrimping or creating movement during standard Kesa Gatame. The explosive pivot prevents them from exploiting transitional gaps.)
 
 
 **North-South feint to Reverse Kesa**: Begin circling toward North-South as if transitioning there, then stop short and settle into Ushiro Kesa Gatame. The feint draws the opponent's defensive reactions for North-South while you establish the reverse scarf hold. (When to use: Against experienced opponents who anticipate the direct rotation. The feint disrupts their defensive timing and makes arm isolation easier.)

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Leg Hook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mechanics, timing cues, grip strategies, and chain attacks for reversing from half guard bottom to mount."
+description: "The Sweep from Leg Hook makes your underhook and leg hook one motion. Pull their weight onto the side you sweep to, then go as they lean forward or sideways."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Leg Hook Attacker",
-  "description": "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mechanics, timing cues, grip strategies, and chain attacks for reversing from half guard bottom to mount.",
+  "description": "The Sweep from Leg Hook makes your underhook and leg hook one motion. Pull their weight onto the side you sweep to, then go as they lean forward or sideways.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mech
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

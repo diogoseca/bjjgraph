@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recognition cues, collar defense strategies, and escape techniques for guard players."
+description: "Defending the Loop Choke from Half Guard means guarding your collar before you shrimp or reach for an underhook. Those moves are their cue to thread it."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
       "name": "Loop Choke from Half Guard: when do you tap instead of keep escaping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission."
+        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. Always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Half Guard Defender",
-  "description": "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recognition cues, collar defense strategies, and escape techniques for guard players.",
+  "description": "Defending the Loop Choke from Half Guard means guarding your collar before you shrimp or reach for an underhook. Those moves are their cue to thread it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard/Defender"
     }
   ]
 }

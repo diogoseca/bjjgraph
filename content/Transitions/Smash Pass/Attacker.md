@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Smash Pass in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions."
+description: "The Smash Pass crossfaces them, pushes down any knee shield and flattens their posture. Then you hold the inside leg and draw your trapped one out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass Attacker",
-  "description": "How to execute the Smash Pass in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+  "description": "The Smash Pass crossfaces them, pushes down any knee shield and flattens their posture. Then you hold the inside leg and draw your trapped one out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

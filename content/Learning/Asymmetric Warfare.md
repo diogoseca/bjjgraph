@@ -1,6 +1,6 @@
 ---
 title: "Choose the exchange | BJJ Learning | BJJ Graph"
-description: "Choose BJJ exchanges that suit the skills you can actually reach and use. Test your read of a partner, plan an entry, and change course when the matchup demands it."
+description: "Asymmetric Warfare means choosing exchanges that fit your practiced skills. Change the distance, the side you pass toward or the guard connection you offer."
 tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry", "tactical", "matchup"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry",
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Choose the exchange",
-  "description": "Choose BJJ exchanges that suit the skills you can actually reach and use. Test your read of a partner, plan an entry, and change course when the matchup demands it.",
+  "description": "Asymmetric Warfare means choosing exchanges that fit your practiced skills. Change the distance, the side you pass toward or the guard connection you offer.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Asymmetric-Warfare",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry",
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Choose the exchange", "item": "https://bjjgraph.org/Learning/Asymmetric-Warfare"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry",
   "@type": "DefinedTerm",
   "name": "Choose the exchange",
   "description": "Choose exchanges where your practiced skills fit the position instead of assuming you must match an opponent at their preferred game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

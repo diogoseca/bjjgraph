@@ -1,7 +1,7 @@
 {
   "name": "Stack Escape from Triangle",
   "summary": "The Stack Escape from Triangle is a top-player defense that drives the trapped opponent's hips above their shoulders, collapsing the choke's perpendicular angle so the legs can be cleared and the position passed toward half guard.",
-  "description": "Master the Stack Escape from Triangle choke in BJJ. Step-by-step guide covering stacking mechanics, posture recovery, and passing to half guard or side control.",
+  "description": "The Stack Escape from Triangle tucks your chin and drives their hips up over their shoulders, then opens the locked legs so your knee can slide across.",
   "tags": [
     "bjj",
     "triangle escape",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Stack Escape from Triangle Attacker",
-    "description": "Complete guide to executing the Stack Escape from Triangle in BJJ. Learn posture recovery, stacking mechanics, grip positioning, and pass completion from the top position.",
+    "description": "Stack Escape from Triangle runs from a chin tuck to grips on their hips, a posted foot, a forward drive and a shoulder pin, then the legs come open.",
     "overview": "Executing the Stack Escape from Triangle requires the top player to transform a defensive crisis into a passing opportunity through systematic forward driving pressure. As the player caught in the triangle, your primary objective is to collapse the choking geometry by driving your opponent's hips above their shoulders, eliminating the perpendicular angle that generates arterial compression. The technique demands controlled aggression—establishing proper grips before standing, maintaining constant forward pressure during the stack, and immediately consolidating position after clearing the triangle lock. Success depends on recognizing the transition window between full triangle defense and the moment when the opponent's structure breaks down under sustained stacking pressure, then capitalizing on that window before the bottom player can transition to an omoplata or recover their choking angle.",
     "key_principles": [
       "Establish grips on opponent's hips or pants before initiating any upward movement to control their position throughout the stack sequence",
@@ -127,7 +127,7 @@
       "Establish grips on both of opponent's hips, pants, or belt with trapped and free hands",
       "Tuck chin toward trapped arm shoulder to create neck space and reduce choking pressure",
       "Post at least one foot on the mat near opponent's hip to generate upward and forward driving force",
-      "Confirm sufficient consciousness and motor control to execute a multi-step escape under blood flow restriction"
+      "The choke is not fully on: posture or stacking still relieves the pressure on your neck; if it does not, tap"
     ],
     "execution_steps": [
       {
@@ -364,7 +364,7 @@
         }
       }
     ],
-    "safety_considerations": "Stack escapes involve driving significant weight onto an opponent's neck and spine. Always control stacking pressure gradually and never slam or drop weight explosively onto a stacked opponent. Monitor your own neck throughout for signs of blood flow restriction including lightheadedness, tunnel vision, or tingling—tap immediately if you experience these symptoms before the escape is established. Communicate with training partners about neck discomfort during drilling. Partners being stacked should tap if they experience pain in the cervical spine, and the stacking player must release pressure immediately upon any tap signal.",
+    "safety_considerations": "Stack escapes involve driving significant weight onto an opponent's neck and spine. Always control stacking pressure gradually and never slam or drop weight explosively onto a stacked opponent. Tap as soon as the choke tightens and stacking does not relieve it. Lightheadedness, tunnel vision, or tingling mean you are already late—tap immediately. Communicate with training partners about neck discomfort during drilling. Partners being stacked should tap if they experience pain in the cervical spine, and the stacking player must release pressure immediately upon any tap signal.",
     "clips": [
       {
         "id": "AdH5zyhp-jc",
@@ -379,7 +379,7 @@
   },
   "defender": {
     "name": "Stack Escape from Triangle Defender",
-    "description": "Defend against the Stack Escape from Triangle in BJJ. Learn to maintain triangle control, adjust choking angles, and transition to omoplata when the opponent commits to stacking.",
+    "description": "When they answer with the Stack Escape from Triangle, keep your angle. Hip escape to the choking leg side and pull the head down, or switch to an omoplata.",
     "overview": "Defending against the Stack Escape requires the triangle bottom player to maintain choking geometry under increasing forward pressure while preparing secondary attack transitions. As the practitioner with the triangle locked, your primary defensive objective is to preserve the perpendicular angle that generates arterial compression by constantly adjusting hip position through hip escaping to the choking leg side. When the stack progresses beyond a recoverable triangle angle, transitioning to the omoplata represents the highest-percentage counter, using the opponent's own forward commitment against them. Understanding the decision point between maintaining the triangle and transitioning to omoplata is the critical defensive skill that separates effective triangle players from those who lose their position entirely when opponents commit to the stack. The defender must also maintain constant head control and hip extension to resist the stack before it develops full compression, as early intervention is significantly more effective than late-stage resistance.",
     "key_principles": [
       "Maintain the perpendicular choking angle through constant hip adjustment—the triangle's effectiveness depends on geometric positioning, not raw squeezing force",

@@ -4,7 +4,7 @@
 
 ---
 title: "Defensive Roll | BJJ Technique | BJJ Graph"
-description: "Learn the Defensive Roll escape from Twister Control. Step-by-step technique to reverse spinal rotation and escape to safety. Success rates: Beginner 30%, Advanced 65%."
+description: "The Defensive Roll gets you out of Twister Control. Guard the neck, post the free arm and roll with the twist, not against it, to reach Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Defensive Roll escape from Twister Control. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defensive Roll",
-  "description": "Learn the Defensive Roll escape from Twister Control. Step-by-step technique to reverse spinal rotation and escape to safety. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Defensive Roll gets you out of Twister Control. Guard the neck, post the free arm and roll with the twist, not against it, to reach Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Defensive Roll escape from Twister Control. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defensive Roll", "item": "https://bjjgraph.org/Transitions/Defensive-Roll" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Defensive Roll escape from Twister Control. Step-by-step
   "@type": "DefinedTerm",
   "name": "Defensive Roll",
   "description": "The Defensive Roll is an explosive escape from Twister Control in which the bottom player redirects the opponent's spinal rotation into a forward roll, freeing the trapped leg and surfacing in Turtle or Half Guard before the twister can finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from 50-50 Guard | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from 50-50 guard. Learn grip mechanics, heel exposure techniques, and safe finishing details for this high-risk leg lock attack."
+description: "The Outside Heel Hook from 50-50 Guard stays in the mirrored tangle. Win inside position, peel their hands off, figure four the heel and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from 50-50 guard. Learn grip mechanic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from 50-50 Guard",
-  "description": "Master the outside heel hook from 50-50 guard. Learn grip mechanics, heel exposure techniques, and safe finishing details for this high-risk leg lock attack.",
+  "description": "The Outside Heel Hook from 50-50 Guard stays in the mirrored tangle. Win inside position, peel their hands off, figure four the heel and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from 50-50 guard. Learn grip mechanic
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-50-50-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-50-50-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the outside heel hook from 50-50 guard. Learn grip mechanic
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from 50-50 Guard",
   "description": "The outside heel hook from 50-50 guard is a rotational leg lock that secures the opponent's foot in a figure-four grip and rotates the heel laterally to attack the knee ligaments, finished directly from the symmetrical 50-50 entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -96,7 +96,7 @@ The outside heel hook from 50-50 guard exploits the symmetrical leg entanglement
 
 The primary technical challenge is breaking the positional symmetry inherent in 50-50. The attacker must win the grip fighting exchange, strip the defender's hands from their own foot, and create the perpendicular hip angle necessary for effective rotational force. The figure-four grip cupping the heel, combined with hip extension and controlled lateral rotation, attacks the ACL, MCL, and meniscus simultaneously. Knee line control through pinching the knees together prevents the spinning defense that would otherwise relieve rotational pressure.
 
-This submission carries extreme injury risk due to the nature of rotational heel hook mechanics. Ligament damage occurs before pain signals reach the brain, making early tap recognition and controlled application absolutely essential in training. The 50-50 configuration provides both stability for the attack and a natural recovery position when the attempt fails, as the attacker typically returns to 50-50 top rather than losing position entirely.
+This submission carries extreme injury risk due to the nature of rotational heel hook mechanics. Ligament damage occurs before pain signals reach the brain, making early tap recognition and controlled application absolutely essential. The 50-50 configuration provides both stability for the attack and a natural recovery position when the attempt fails, as the attacker typically returns to 50-50 top rather than losing position entirely.
 
 **Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] · **From**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
@@ -194,7 +194,7 @@ This submission carries extreme injury risk due to the nature of rotational heel
 
 - **Cranking the heel explosively instead of applying progressive rotation**
   - Consequence: Causes serious knee ligament damage to training partner including ACL and MCL tears. Results in immediate disqualification in competition and potential lifetime training ban.
-  - Correction: Always apply slow, progressive rotational force over a minimum of five seconds. Increase pressure incrementally and pause at each level to allow time for the tap. Treat every training partner's knee as if it were your own.
+  - Correction: Always apply slow, progressive rotational force over a minimum of five seconds. Pause at each level to allow time for the tap, and stop when the slack is gone. Treat every training partner's knee as if it were your own.
 
 - **Neglecting inside leg position before initiating the heel hook attack**
   - Consequence: Without inside control the opponent can easily counter-attack with their own heel hook, strip your grips, or reverse the position. Attack success rate drops below fifteen percent without inside position.
@@ -222,7 +222,7 @@ This submission carries extreme injury risk due to the nature of rotational heel
 
 - Early recognition determines survival: identify the heel hook setup within the first two to three seconds by reading grip fighting patterns, hip angle changes, and foot control attempts
 
-- Spinning defense relieves rotational pressure: rotating your entire body toward the direction of heel rotation neutralizes the rotational force on your knee when the figure-four is partially established
+- Spin early: rotating your entire body toward the direction of heel rotation takes the force off your knee only while the figure-four is partially established and the heel has not begun to turn. Once it turns, tap
 
 - Know when to disengage versus reverse: if you cannot match inside position within five seconds, prioritize leg extraction and standing over fighting for reversal from a disadvantaged position
 
@@ -250,7 +250,7 @@ This submission carries extreme injury risk due to the nature of rotational heel
 
 - Rotate knee inward to hide the heel, strip attacker's grips with two-on-one fighting, and recover to neutral 50-50 position with defensive grips re-established
 
-- Spin entire body toward the direction of heel rotation to relieve knee torque, then strip the figure-four grip and recover to 50-50 neutral
+- Before the heel turns, spin your entire body toward the direction of heel rotation, then strip the figure-four grip and recover to 50-50 neutral
 
 - Extract the trapped leg from the entanglement by straightening the leg and pushing off the attacker's hip to create distance, transitioning to standing or guard
 

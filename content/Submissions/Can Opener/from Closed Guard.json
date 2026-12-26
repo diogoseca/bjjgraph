@@ -1,6 +1,6 @@
 {
   "name": "Can Opener from Closed Guard",
-  "description": "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.",
+  "description": "The Can Opener from Closed Guard pulls the head down with laced fingers until the guard opens. It is a neck crank: know the risk and the rules.",
   "tags": [
     "bjj",
     "submission",
@@ -157,7 +157,7 @@
   ],
   "attacker": {
     "name": "Can Opener Attacker",
-    "description": "How to execute Can Opener in BJJ. Attacking perspective with setup, execution, and finishing mechanics for educational awareness.",
+    "description": "The Can Opener is banned in most rule sets for the harm it can do to the neck. Inside Closed Guard, your forearms press as your elbows close in.",
     "overview": "The Can Opener attack is documented here strictly for educational and defensive awareness purposes, as this technique is banned under IBJJF rules and most competition rulesets due to its extreme injury potential to the cervical spine. The attacker applies this neck crank from inside the opponent's closed guard by interlacing fingers behind the head and using forearm pressure against the neck while pulling the head forward and down, creating dangerous compression on the cervical vertebrae. The technique exploits a mechanical trap where the defender's own closed guard prevents them from creating the distance needed to relieve pressure. Understanding the attacker's mechanics is critical for developing effective prevention and early-stage defense, but practitioners should invest their training time in legal guard-breaking alternatives such as standing breaks, toreando passing, and pressure-based methods that develop proper fundamentals without endangering training partners.",
     "key_principles": [
       "Neck compression creates intense discomfort forcing guard opening",
@@ -193,7 +193,7 @@
       {
         "step_number": 3,
         "action": "Position forearms against neck",
-        "description": "Adjust your arm position so the bony portions of your forearms contact the sides and front of opponent's neck while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck.",
+        "description": "Adjust your arm position so the bony portions of your forearms contact the sides of opponent's neck, not the front, while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck.",
         "timing": "Structural positioning - 2-3 seconds"
       },
       {
@@ -205,13 +205,13 @@
       {
         "step_number": 5,
         "action": "Drive elbows together",
-        "description": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. The combined forward pull, downward pressure, and inward elbow drive maximizes discomfort forcing guard opening.",
+        "description": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. Move small and slow: the first resistance in the neck is the end, and an injury can come without any warning.",
         "timing": "ONLY IF EDUCATIONAL DEMONSTRATION - 2-3 seconds"
       },
       {
         "step_number": 6,
-        "action": "Maintain pressure until guard opens",
-        "description": "Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
+        "action": "Hold briefly, then let go",
+        "description": "Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the guard does not open at once. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
         "timing": "RELEASE IMMEDIATELY upon guard opening or any distress signal"
       }
     ],
@@ -237,7 +237,7 @@
       {
         "counter": "Framing against hips and creating distance",
         "effectiveness": "Medium",
-        "your_response": "Opponent uses frames on your hips to push away creating space that reduces neck pressure. You can counter by sitting back and maintaining hand position, but effectiveness drops significantly.",
+        "your_response": "Opponent uses frames on your hips to push away creating space that reduces neck pressure. Let go of the head then. Sitting back with your hands still locked pulls on their neck with your whole weight.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
@@ -345,7 +345,7 @@
       },
       {
         "question": "Can Opener on your neck: which signs mean injury is imminent?",
-        "answer": "Unlike joint locks where pain increases gradually before structural failure, cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. Practitioners must tap immediately at the first sign of discomfort rather than waiting for clear breaking point indicators.",
+        "answer": "Cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. The one caught taps as soon as the neck is pulled, and the attacker lets go at any of these signs, without waiting for a tap.",
         "safety_critical": true,
         "answer_line": "Shooting pain or numb arms",
         "distractors": {
@@ -536,7 +536,7 @@
   },
   "defender": {
     "name": "Can Opener Defender",
-    "description": "How to defend against Can Opener in BJJ. Recognition, escape paths, and defensive strategies for cervical safety.",
+    "description": "Your neck is at stake in the Can Opener, so do not wait it out. Deny the hands with grips, pull them down or open your guard and frame on their hips.",
     "overview": "Defending the Can Opener is among the most safety-critical defensive skills in Brazilian Jiu-Jitsu, because unlike most submissions where you can progressively gauge danger and fight for position, the Can Opener targets the cervical spine with compression forces that can cause catastrophic injury with minimal warning. The defender's primary objective is prevention - maintaining grip discipline and posture control from closed guard bottom that denies the attacker the hand positioning required to initiate the technique. When prevention fails, the defender must prioritize immediate pressure relief over positional preservation, because no guard position is worth risking cervical spine damage. The defensive framework progresses through three phases: prevention through proactive grip fighting, early-stage disruption when hands reach behind the head, and emergency escape when compression begins. At every phase, the defender should be prepared to open their guard voluntarily and sacrifice position rather than absorb neck pressure. Understanding these defensive layers transforms a dangerous vulnerability into a manageable situation where the defender maintains control over their safety.",
     "key_principles": [
       "Prevention through grip discipline is the primary defense - deny hand access behind your head at all costs by maintaining strong collar and sleeve grips",
@@ -574,11 +574,11 @@
         "when_to_use": "When neck compression has begun building and you cannot break the hand clasp or posture - prioritize safety over position",
         "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Immediately relieves all cervical pressure by removing the mechanical trap that your own closed guard creates, allowing you to establish safe distance",
-        "risk": "You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard"
+        "risk": "You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard. If the pressure does not leave your neck at once, tap: never wait for pain"
       },
       {
         "action": "Hand fight to strip finger interlace and break the grip structure behind your head",
-        "when_to_use": "When opponent has hands behind your head but has not yet built significant compression pressure - act in the early setup window",
+        "when_to_use": "When opponent has hands behind your head but has not pulled yet - act in the early setup window; once they pull, open your guard or tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Destroys the structural foundation of the technique, forcing the attacker to restart their setup and giving you time to re-establish dominant grips",
         "risk": "Moderate - reaching up to fight grips temporarily compromises your own guard structure and may open passing opportunities if unsuccessful"
@@ -587,7 +587,7 @@
     "escape_paths": [
       "Open guard voluntarily and immediately frame against attacker's hips to push them away, creating distance that eliminates compression, then recover to butterfly guard or open guard with feet on hips",
       "Break attacker's posture completely by pulling them forward with collar grips while driving heels into their lower back, collapsing the space needed for the technique and returning to standard closed guard offense",
-      "Hip escape to an angle while framing against the attacker's shoulder, changing the compression vector so that the straight-down force is redirected off-axis, then re-establish guard from the new angle"
+      "Before they pull, hip escape to an angle while framing against the attacker's shoulder, changing the compression vector so that the straight-down force is redirected off-axis, then re-establish guard from the new angle"
     ],
     "favorable_outcomes": [
       {
@@ -596,7 +596,7 @@
       },
       {
         "outcome": "Open Guard/Bottom",
-        "how": "Open guard voluntarily before pressure becomes dangerous, frame against hips to create distance, and transition to butterfly guard or feet-on-hips open guard where you maintain defensive control and offensive options"
+        "how": "Open guard voluntarily as soon as the hands lock behind your head, frame against hips to create distance, and transition to butterfly guard or feet-on-hips open guard where you maintain defensive control and offensive options"
       }
     ],
     "common_errors": [
@@ -693,7 +693,7 @@
       },
       {
         "question": "Can Opener underway: what does angling your hips do to the pressure?",
-        "answer": "The Can Opener generates maximum compression when the attacker can pull your head straight forward and down along the centerline of your spine. By hip escaping to create an angle, you shift the compression vector off your cervical midline, distributing the force across a wider area and reducing the concentrated flexion pressure on the vertebrae. The angled position also creates asymmetric resistance that makes it harder for the attacker to maintain their bilateral hand structure. Additionally, the hip escape creates space on one side that you can exploit to insert a frame or begin opening your guard to escape. This angle change buys time and reduces danger while you execute your primary escape.",
+        "answer": "The Can Opener generates maximum compression when the attacker can pull your head straight forward and down along the centerline of your spine. By hip escaping to create an angle, you shift the compression vector off your cervical midline, distributing the force across a wider area and reducing the concentrated flexion pressure on the vertebrae. The angled position also creates asymmetric resistance that makes it harder for the attacker to maintain their bilateral hand structure. Additionally, the hip escape creates space on one side that you can exploit to insert a frame or begin opening your guard to escape. Do it before they pull. Under the pull the angle buys no time: open your guard at once, and tap if the pressure does not leave your neck.",
         "safety_critical": false,
         "answer_line": "Shifts pressure off the spine",
         "distractors": {
@@ -753,7 +753,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Single Arm Can Opener",
-      "description": "One arm behind head with forearm pressure while other arm posts for base. Less effective compression but more stable position.",
+      "description": "One arm behind head with forearm pressure while other arm posts for base. Less effective compression but more stable position. Pull slowly here too, and stop at the first resistance in the neck.",
       "when_to_use": "When you cannot secure both hands behind head due to opponent's grip fighting. Still carries same safety risks and legal prohibitions as standard version."
     },
     {

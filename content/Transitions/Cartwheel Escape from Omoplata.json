@@ -1,6 +1,6 @@
 {
   "name": "Cartwheel Escape from Omoplata",
-  "description": "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll mechanics, timing windows, and counter strategies for shoulder lock escape.",
+  "description": "The Cartwheel Escape from Omoplata follows your shoulder's rotation. Post your free hand, roll over it past their legs, pull the arm out and land on your knees.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Cartwheel Escape from Omoplata Attacker",
-    "description": "Complete guide to executing the Cartwheel Escape from Omoplata in BJJ. Step-by-step forward roll mechanics, timing recognition, and landing positions for escaping shoulder lock control.",
+    "description": "The Cartwheel Escape from Omoplata has you plant your free hand, tuck your chin and roll, pulling the trapped arm out as their leg clears your back.",
     "overview": "As the attacker executing the Cartwheel Escape, your objective is to exploit the timing window before the omoplata holder can fully consolidate control. The escape works by following the direction of shoulder rotation rather than fighting against it, using a forward roll to clear the controlling legs and land in an advantageous top position. Success depends entirely on recognizing the correct moment to commit - too early and the omoplata holder's legs are still tight across your back, too late and their hip control prevents the roll entirely. The ideal window opens when the opponent has threaded their leg over your shoulder but has not yet sat up, secured your belt or hip, or applied full rotational pressure to the shoulder joint. Your free hand serves as the posting base for the roll, and your chin must tuck to protect the cervical spine during the forward rotation. After clearing the legs, immediately establish base and face the opponent to prevent them from following the momentum into a sweep.",
     "key_principles": [
       "Follow the direction of shoulder rotation rather than fighting against it - the escape uses the omoplata's own mechanics as an exit vector",
@@ -422,7 +422,7 @@
   },
   "defender": {
     "name": "Cartwheel Escape from Omoplata Defender",
-    "description": "Complete guide to preventing the Cartwheel Escape from Omoplata in BJJ. Recognition cues, hip control techniques, and follow-through strategies for maintaining omoplata control.",
+    "description": "Holding an omoplata against the Cartwheel Escape, you take their belt or hip early to stop the roll, or you ride it over into a sweep to Mount.",
     "overview": "As the defender holding the omoplata, your primary objective is to prevent the cartwheel escape by establishing control points that eliminate the forward rolling window. The cartwheel escape is the most common defensive reaction to the omoplata, so anticipating and countering it is fundamental to finishing the submission or transitioning to superior positions. Your control hierarchy begins with hip or belt control to anchor the opponent's body, followed by sitting up to increase shoulder rotation pressure, and using your free leg to block forward momentum. When the escape is attempted despite your control, the secondary strategy shifts from prevention to exploitation - following the roll momentum to transition into mount or side control through the omoplata sweep. Understanding both prevention and exploitation gives you a comprehensive defensive framework that turns the opponent's escape attempt into your positional advancement opportunity. The key insight is that the cartwheel escape requires forward momentum and space, both of which you can systematically deny through early grip establishment and perpendicular body positioning.",
     "key_principles": [
       "Establish belt or hip control immediately after securing the omoplata to eliminate the forward rolling window",

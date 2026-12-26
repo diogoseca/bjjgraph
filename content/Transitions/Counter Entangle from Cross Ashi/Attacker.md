@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entangle from Cross Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading technique to convert disadvantageous cross ashi into neutral 50-50 guard position with systematic leg mechanics."
+description: "For Counter Entangle from Cross Ashi, guard your heel and wait until they adjust. Frame on their hips, hook your free leg through and triangle your legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entangle from Cross Ashi Attacker",
-  "description": "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading technique to convert disadvantageous cross ashi into neutral 50-50 guard position with systematic leg mechanics.",
+  "description": "For Counter Entangle from Cross Ashi, guard your heel and wait until they adjust. Frame on their hips, hook your free leg through and triangle your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

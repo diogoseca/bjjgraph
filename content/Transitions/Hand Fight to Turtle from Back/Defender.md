@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight to Turtle from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter hand fighting escapes when you have back control. Grip retention, hook maintenance, and transition strategies to prevent turtle escape in BJJ."
+description: "Against Hand Fight to Turtle from Back, you have their back. Regrip the harness, follow the turn over into Mount, or threaten the rear naked choke."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Learn to counter hand fighting escapes when you have back control.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight to Turtle from Back Defender",
-  "description": "Learn to counter hand fighting escapes when you have back control. Grip retention, hook maintenance, and transition strategies to prevent turtle escape in BJJ.",
+  "description": "Against Hand Fight to Turtle from Back, you have their back. Regrip the harness, follow the turn over into Mount, or threaten the rear naked choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to counter hand fighting escapes when you have back control.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

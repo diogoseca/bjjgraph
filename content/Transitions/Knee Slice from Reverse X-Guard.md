@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Reverse X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete guide to cutting through inverted hooks with precise technique for passing to side control."
+description: "Knee Slice from Reverse X-Guard weakens the main hook before cutting. Widen your base, strip that hook, crossface and drive your knee over their thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Reverse X-Guard",
-  "description": "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete guide to cutting through inverted hooks with precise technique for passing to side control.",
+  "description": "Knee Slice from Reverse X-Guard weakens the main hook before cutting. Widen your base, strip that hook, crossface and drive your knee over their thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Reverse X-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Reverse-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Knee Slice from Reverse X-Guard",
   "description": "The Knee Slice from Reverse X-Guard is a top guard pass in which the passer degrades the bottom player's inverted hooks, then drives a knee diagonally across their thigh line to clear the legs and consolidate side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

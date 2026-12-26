@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata Setup | BJJ Technique | BJJ Graph"
-description: "Master the Baratoplata Setup from Meathook. Step-by-step shoulder lock entry using shin control and figure-four grip for rotational shoulder attack."
+description: "The Baratoplata Setup starts from the Meathook with your shin pressing their arm. You thread your arm through, grab your own wrist and turn toward that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baratoplata Setup from Meathook. Step-by-step shoulder 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baratoplata Setup",
-  "description": "Master the Baratoplata Setup from Meathook. Step-by-step shoulder lock entry using shin control and figure-four grip for rotational shoulder attack.",
+  "description": "The Baratoplata Setup starts from the Meathook with your shin pressing their arm. You thread your arm through, grab your own wrist and turn toward that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Baratoplata Setup from Meathook. Step-by-step shoulder 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Baratoplata Setup", "item": "https://bjjgraph.org/Transitions/Baratoplata-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Baratoplata Setup from Meathook. Step-by-step shoulder 
   "@type": "DefinedTerm",
   "name": "Baratoplata Setup",
   "description": "The Baratoplata Setup is a rotational shoulder-lock entry from the Meathook position that threads the attacker's arm through the opponent's isolated limb to build a figure-four grip, attacking the shoulder through internal rotation rather than the elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown to Grounded Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Takedown to Grounded Back Control in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Takedown to Grounded Back Control, strip the choking arm and sprawl. Failing that, drop to Turtle on your terms or turn in as you fall."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Takedown to Grounded Back Control in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown to Grounded Back Control Defender",
-  "description": "How to defend against Takedown to Grounded Back Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Takedown to Grounded Back Control, strip the choking arm and sprawl. Failing that, drop to Turtle on your terms or turn in as you fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Takedown to Grounded Back Control in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

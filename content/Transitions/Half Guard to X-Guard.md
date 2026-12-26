@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive guide covering entry mechanics, timing, sweep opportunities, and defensive counters."
+description: "Half Guard to X-Guard begins underneath. Hook behind their near knee, hold the trapped ankle, lay your outside leg across their hip, then open your half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to X-Guard",
-  "description": "Master the Half Guard to X-Guard transition in BJJ. Comprehensive guide covering entry mechanics, timing, sweep opportunities, and defensive counters.",
+  "description": "Half Guard to X-Guard begins underneath. Hook behind their near knee, hold the trapped ankle, lay your outside leg across their hip, then open your half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to X-Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive 
   "@type": "DefinedTerm",
   "name": "Half Guard to X-Guard",
   "description": "Half Guard to X-Guard is a bottom-position transition where you thread a butterfly hook behind your opponent's near knee and cross your outside leg over their hip, converting a trapped-leg half guard into the high-percentage X-Guard sweeping platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

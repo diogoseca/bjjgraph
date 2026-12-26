@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Turn to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Bridge and Turn to Turtle escape from North-South in BJJ. Attacker perspective with setup, execution steps, timing cues, and counter responses."
+description: "In Bridge and Turn to Turtle, you set your feet flat, bridge toward their knees and roll in to all fours. Drop your hips, tuck your chin and move on."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Bridge and Turn to Turtle escape from North-South i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Turn to Turtle Attacker",
-  "description": "How to execute Bridge and Turn to Turtle escape from North-South in BJJ. Attacker perspective with setup, execution steps, timing cues, and counter responses.",
+  "description": "In Bridge and Turn to Turtle, you set your feet flat, bridge toward their knees and roll in to all fours. Drop your hips, tuck your chin and move on.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Bridge and Turn to Turtle escape from North-South i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

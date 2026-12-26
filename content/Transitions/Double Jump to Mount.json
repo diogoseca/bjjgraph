@@ -1,6 +1,6 @@
 {
   "name": "Double Jump to Mount",
-  "description": "Master the Double Jump to Mount transition in BJJ. Complete guide to step-over mechanics from turtle attack hooks to establishing dominant mount control.",
+  "description": "When taking the back is off, Double Jump to Mount pulls your leg hooks out in turn and steps across the flattened, face down player to sit on them.",
   "tags": [
     "bjj",
     "transition",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Double Jump to Mount Attacker",
-    "description": "Learn to execute the Double Jump to Mount transition. Step-by-step guide covering hook extraction, weight transfer, and mount establishment from turtle top.",
+    "description": "Double Jump to Mount trades your turtle hooks for Mount. Keep hold of their upper body, take out one hook, step over and drop your hips onto them.",
     "overview": "The Double Jump to Mount transition from the attacker's perspective involves converting bilateral hook-based turtle control into the dominant mount position through systematic hook extraction and step-over mechanics. This technique is most effective when the bottom player has committed to a flat belly-down defense that compromises their ability to resist the step-over but also makes back-taking more difficult. The attacker must maintain continuous upper body pressure throughout the transition to prevent the defender from exploiting the momentary vulnerability created during hook extraction. Success depends on reading the opponent's defensive posture accurately, timing the extraction sequence when their base is most compromised, and executing the weight transfer with precision that denies any recovery window. The technique rewards patience in setup and decisiveness in execution, as hesitation during the step-over creates the defensive gaps that allow counter-movements.",
     "key_principles": [
       "Maintain continuous upper body control through crossface or harness connection throughout the entire hook extraction and step-over sequence",

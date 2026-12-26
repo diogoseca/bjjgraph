@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Half Guard to X-Guard transition. Master entry mechanics, hook placement, timing windows, and sweep chain setups from bottom."
+description: "For Half Guard to X-Guard, you first hip escape toward the trapped leg to make an angle, and keep your half guard closed until both X-Guard hooks are set."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to X-Guard Attacker",
-  "description": "Complete attacking guide for the Half Guard to X-Guard transition. Master entry mechanics, hook placement, timing windows, and sweep chain setups from bottom.",
+  "description": "For Half Guard to X-Guard, you first hip escape toward the trapped leg to make an angle, and keep your half guard closed until both X-Guard hooks are set.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

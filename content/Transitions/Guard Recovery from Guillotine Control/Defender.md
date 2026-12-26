@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Guillotine Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from guillotine control as the top player in BJJ. Guide to capitalizing on guillotine release by advancing position through pressure, grip fighting, and passing before guard recomposition."
+description: "Guard Recovery from Guillotine Control leaves a gap while their hands go from choke to frames. Drive your shoulder in, swim past the wrists and hold the hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent guard recovery from guillotine control as the top player i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Guillotine Control Defender",
-  "description": "Prevent guard recovery from guillotine control as the top player in BJJ. Guide to capitalizing on guillotine release by advancing position through pressure, grip fighting, and passing before guard recomposition.",
+  "description": "Guard Recovery from Guillotine Control leaves a gap while their hands go from choke to frames. Drive your shoulder in, swim past the wrists and hold the hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Prevent guard recovery from guillotine control as the top player i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

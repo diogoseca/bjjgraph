@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Lock Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Z-Lock Half Guard Top in BJJ. Complete guide covering control mechanics, passing options, pressure systems. Dominant half guard control with 65% pass rate."
+description: "Z-Lock Half Guard Top presses the shoulder in and blocks the hip with a knee. Control the inside arm so no underhook comes, then use the Smash Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Z-Lock Half Guard Top in BJJ. Complete guide covering contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Lock Half Guard Top",
-  "description": "Master Z-Lock Half Guard Top in BJJ. Complete guide covering control mechanics, passing options, pressure systems. Dominant half guard control with 65% pass rate.",
+  "description": "Z-Lock Half Guard Top presses the shoulder in and blocks the hip with a knee. Control the inside arm so no underhook comes, then use the Smash Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Z-Lock Half Guard Top in BJJ. Complete guide covering contr
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Z-Lock Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Z-Lock-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Z-Lock-Half-Guard/Top"
     }
   ]
 }

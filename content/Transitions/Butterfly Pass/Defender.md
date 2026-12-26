@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Butterfly Pass in BJJ. Recognition cues, defensive options, and escape strategies for retaining butterfly guard."
+description: "As the Butterfly Pass comes at your guard, sit upright and keep lifting with your hooks. Fight for upper body grips before they can take your collar."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Butterfly Pass in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Pass Defender",
-  "description": "How to defend against Butterfly Pass in BJJ. Recognition cues, defensive options, and escape strategies for retaining butterfly guard.",
+  "description": "As the Butterfly Pass comes at your guard, sit upright and keep lifting with your hooks. Fight for upper body grips before they can take your collar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Butterfly Pass in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

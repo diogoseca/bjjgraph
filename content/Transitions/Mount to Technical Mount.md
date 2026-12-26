@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Technical Mount transition in BJJ. Complete guide to posting the leg, shifting hips, and creating armbar and back take angles from mount."
+description: "Mount to Technical Mount follows them as they turn away. You get upper body control, post your far leg out and slide your near leg under as a hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Technical Mount transition in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Technical Mount",
-  "description": "Master the Mount to Technical Mount transition in BJJ. Complete guide to posting the leg, shifting hips, and creating armbar and back take angles from mount.",
+  "description": "Mount to Technical Mount follows them as they turn away. You get upper body control, post your far leg out and slide your near leg under as a hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Mount to Technical Mount transition in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Technical Mount", "item": "https://bjjgraph.org/Transitions/Mount-to-Technical-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Mount to Technical Mount transition in BJJ. Complete gu
   "@type": "DefinedTerm",
   "name": "Mount to Technical Mount",
   "description": "Mount to Technical Mount is a positional advancement where the top player posts one leg out and inserts the opposite hook as the opponent turns away, converting symmetric mount into an asymmetric platform optimized for armbars and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

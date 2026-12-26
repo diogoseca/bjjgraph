@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing control to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "From Leg Drag Control to Inside Ashi-Garami: when the upper body fights the pass too well, keep the leg, drop your hips and thread your inside leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Inside Ashi",
-  "description": "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing control to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From Leg Drag Control to Inside Ashi-Garami: when the upper body fights the pass too well, keep the leg, drop your hips and thread your inside leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Inside Ashi", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Inside-Ashi" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing cont
   "@type": "DefinedTerm",
   "name": "Leg Drag to Inside Ashi",
   "description": "Leg Drag to Inside Ashi is a transition from leg drag passing control into the inside ashi-garami leg entanglement, redirecting a stalled pass into a heel-hook-threatening leg attack when the opponent defends by posting heavily on their hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

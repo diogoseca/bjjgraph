@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Knee on Belly | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from knee on belly in BJJ. Complete guide covering setup, execution, defensive strategies, and essential safety protocols."
+description: "From Knee on Belly, the Belly Down Armbar takes the arm that pushes your knee. Catch the wrist, step over their head, sit down and roll onto your front."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from knee on belly in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Knee on Belly",
-  "description": "Master the belly down armbar finish from knee on belly in BJJ. Complete guide covering setup, execution, defensive strategies, and essential safety protocols.",
+  "description": "From Knee on Belly, the Belly Down Armbar takes the arm that pushes your knee. Catch the wrist, step over their head, sit down and roll onto your front.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from knee on belly in BJJ. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from knee on belly in BJJ. Com
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Knee on Belly",
   "description": "The belly down armbar from knee on belly is a prone elbow-hyperextension finish where the top player isolates the arm exposed by knee pressure, steps over the head, and rotates face-down to lock the elbow with hip drive and bilateral knee squeeze.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -265,7 +265,7 @@ From a defensive perspective, the speed of the transition from knee on belly pre
 ### Escape Paths
 
 
-- Hitchhiker escape — rotate your trapped arm by turning your thumb toward the ceiling and walking your body in the direction your fingers point, creating rotational force that misaligns the elbow from the hyperextension plane
+- Hitchhiker escape, before the belly-down turn is finished and while the elbow is still bent — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane
 
 - Bridge and roll during transition — time a strong bridge toward the attacker as they lower their hips for the armbar position, using the momentum to roll them over your body and extract your arm before the belly-down rotation begins
 

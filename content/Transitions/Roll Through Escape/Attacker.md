@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Roll Through Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Roll Through Escape has you loosen your trapped leg, set your elbows in tight, post the free leg behind you and turn a full revolution with the twist."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Roll Through Escape in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through Escape Attacker",
-  "description": "How to execute Roll Through Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Roll Through Escape has you loosen your trapped leg, set your elbows in tight, post the free leg behind you and turn a full revolution with the twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Roll Through Escape in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

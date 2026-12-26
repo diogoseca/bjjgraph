@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap Control in BJJ. Attacking perspective with setup, execution steps, and counters from Kuzure Kesa Gatame."
+description: "Gift Wrap Control takes their far wrist, pins the elbow with your chest and feeds the arm under their chin, then you grip your bicep under it."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
     {
       "@type": "HowToStep",
       "name": "Thread arm across throat",
-      "text": "Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side.",
+      "text": "Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross their neck under the chin, without pressing on the windpipe, with their elbow pointing toward their trapped-arm side.",
       "position": 3
     },
     {
@@ -51,7 +51,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
     {
       "@type": "HowToStep",
       "name": "Tighten and settle",
-      "text": "Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel significant pressure across their throat from their own arm, plus restricted breathing from your hip.",
+      "text": "Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel that their arm is held close and cannot come back. It is a hold, not a choke: keep the forearm off the windpipe and leave their breath free.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
       "name": "Gift Wrap: what does crossing their throat do that the chest does not?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Crossing the throat maximizes control by restricting breathing and creating discomfort that limits defensive movement. Chest placement allows relatively free breathing and space to work frames. The throat position also sets up collar chokes and adds psychological pressure that makes opponents more likely to give up position."
+        "text": "Crossing high at the neck maximizes control because the arm stays folded and can neither straighten nor frame. Chest placement leaves space to work frames. The high position also sets up collar chokes and the back. It is a hold, not a choke: keep the forearm off the windpipe and leave their breath free."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control Attacker",
-  "description": "How to execute Gift Wrap Control in BJJ. Attacking perspective with setup, execution steps, and counters from Kuzure Kesa Gatame.",
+  "description": "Gift Wrap Control takes their far wrist, pins the elbow with your chest and feeds the arm under their chin, then you grip your bicep under it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -231,10 +231,10 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 
 1. **Control far wrist**: While maintaining hip pressure, reach across with your near-side hand to grip opponent's far wrist. This initial control prevents them from framing against your hip or posting to bridge.
 2. **Pin elbow with chest**: Shift your chest weight onto opponent's far-side elbow, pinning it to the mat. This creates the mechanical leverage needed to thread their arm across their body without resistance.
-3. **Thread arm across throat**: Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side.
+3. **Thread arm across throat**: Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross their neck under the chin, without pressing on the windpipe, with their elbow pointing toward their trapped-arm side.
 4. **Secure the wrap**: Release the wrist grip and reach under opponent's wrapped arm to grab your own bicep (or their far shoulder for deeper control). Your arm threads under their tricep, locking their arm in place.
 5. **Consolidate head position**: Drive your head past opponent's far shoulder, placing your ear against the mat on their far side. This prevents them from turning into you and adds pressure to the wrapped arm configuration.
-6. **Tighten and settle**: Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel significant pressure across their throat from their own arm, plus restricted breathing from your hip.
+6. **Tighten and settle**: Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel that their arm is held close and cannot come back. It is a hold, not a choke: keep the forearm off the windpipe and leave their breath free.
 
 
 </section>
@@ -284,8 +284,8 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 
 ### 3. Wrapping arm across opponent's chest instead of throat
 
-- **Consequence**: Significantly reduced control effectiveness—opponent can still breathe and create frames
-- **Correction**: Ensure wrapped forearm crosses directly over throat line, applying pressure to trachea area
+- **Consequence**: Significantly reduced control effectiveness—opponent can still straighten the arm and create frames
+- **Correction**: Ensure wrapped forearm crosses high, under the chin and against the side of the neck, and does not press on the windpipe
 
 ### 4. Head positioned above opponent rather than past their far shoulder
 
@@ -313,7 +313,7 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 <p class="section-subtitle">How do you train Gift Wrap Control (Attacker)?</p>
 
 **Week 1-2** - Grip mechanics
-Practice the wrist control to wrap sequence with compliant partner. Focus on threading the arm smoothly across the throat and securing your grip on your own bicep. No escape attempts—pure repetition of movement pattern.
+Practice the wrist control to wrap sequence with compliant partner. Focus on threading the arm smoothly under the chin and securing your grip on your own bicep. No escape attempts—pure repetition of movement pattern.
 
 **Week 3-4** - Pressure maintenance
 Add light resistance where partner attempts to straighten arm or frame. Focus on maintaining hip pressure throughout wrap attempt. If pressure is lost, reset and restart rather than forcing completion.

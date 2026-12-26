@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg to Back Take in BJJ. Recognition cues, defensive options, and escape strategies when opponent converts single leg to back control."
+description: "Turning away is what feeds the Single Leg to Back Take. Square your hips to them, sit back onto their climb or strip the first hook and turn in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg to Back Take in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg to Back Take Defender",
-  "description": "How to defend against Single Leg to Back Take in BJJ. Recognition cues, defensive options, and escape strategies when opponent converts single leg to back control.",
+  "description": "Turning away is what feeds the Single Leg to Back Take. Square your hips to them, sit back onto their climb or strip the first hook and turn in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Single Leg to Back Take in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

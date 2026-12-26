@@ -113,7 +113,7 @@ description: "Recognize Chill Dog to Gogoplata Control and interrupt its require
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

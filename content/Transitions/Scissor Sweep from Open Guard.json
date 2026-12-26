@@ -1,7 +1,7 @@
 {
   "name": "Scissor Sweep from Open Guard",
   "summary": "The Scissor Sweep from Open Guard is a high-percentage gi sweep in which the bottom player uses a cross-collar and sleeve grip to break posture, then scissors the shins against the opponent's torso and near knee to topple them directly into mount.",
-  "description": "Master the Scissor Sweep from Open Guard in BJJ. Learn grip setup, scissoring mechanics, timing, counters, and training drills for this essential sweep.",
+  "description": "A Scissor Sweep from Open Guard uses a cross-collar grip and sleeve control. You pull them forward, scissor your legs across them and follow to Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Scissor Sweep from Open Guard Attacker",
-    "description": "Master the offensive execution of the Scissor Sweep from Open Guard. Step-by-step guide covering grip setup, posture breaking, scissoring mechanics, and mount consolidation.",
+    "description": "Scissor Sweep from Open Guard sets your top shin across their midsection while your bottom leg sweeps their near knee. Break posture first, then turn fully.",
     "overview": "Executing the Scissor Sweep from Open Guard requires precise coordination between grip establishment, hip positioning, and the timing of the scissoring leg action. The sweep's power comes from creating opposing rotational forces - your top shin drives laterally across the opponent's midsection while your bottom leg sweeps their near knee in the opposite direction, generating a torque that displaces their base. Success depends on breaking the opponent's posture with your collar grip before initiating the scissor, then committing fully to the directional sweep with explosive hip rotation. The technique rewards patience in setup and explosiveness in execution, making it a fundamental building block for any open guard sweep system. At the purple and brown belt level, the scissor sweep becomes a positional weapon not just for the sweep itself but for the reactions it forces, opening chains into triangles, collar drags, and armbar entries.",
     "key_principles": [
       "Break opponent's posture with the collar grip before initiating the scissor - the sweep fails if they maintain upright alignment over their base",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Scissor Sweep from Open Guard Defender",
-    "description": "Learn to defend and counter the Scissor Sweep from Open Guard in BJJ. Recognition cues, defensive responses, and counter-passing strategies for the top player.",
+    "description": "When you feel their shin on your middle, the Scissor Sweep from Open Guard is coming. Post your far hand, free your sleeve or stack their hips and legs.",
     "overview": "Defending the Scissor Sweep from Open Guard requires early recognition of the setup grips and immediate corrective action before the scissoring motion begins. The sweep becomes exponentially harder to defend once the attacker establishes their shin across your midsection and begins the lateral rotation, making early intervention the primary defensive strategy. Effective defense prioritizes posture maintenance to prevent the collar grip from breaking your alignment, base widening to resist the lateral topple, and strategic weight distribution that denies the mechanical advantage the scissoring legs create. Understanding the sweep's mechanics from the defender's perspective reveals multiple intervention points where small postural adjustments or grip strips completely neutralize the technique before it can develop. At the purple and brown belt level, defending the scissor sweep should transition seamlessly into guard passing opportunities, using the attacker's committed leg position as a vulnerability to exploit during the recovery window.",
     "key_principles": [
       "Maintain upright posture against the collar grip pull - the sweep cannot function if your weight stays behind your knees rather than forward",

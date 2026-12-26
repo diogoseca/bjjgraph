@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from Mount | BJJ Technique | BJJ Graph"
-description: "Master the Trap and Roll escape from bottom Mount in BJJ. Complete guide to arm trapping, bridge mechanics, and reversal timing for effective mount escapes."
+description: "The Trap and Roll reverses Mount by trapping one arm and the foot on that side. Bridge over the trapped shoulder and land on top inside their Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Trap and Roll escape from bottom Mount in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from Mount",
-  "description": "Master the Trap and Roll escape from bottom Mount in BJJ. Complete guide to arm trapping, bridge mechanics, and reversal timing for effective mount escapes.",
+  "description": "The Trap and Roll reverses Mount by trapping one arm and the foot on that side. Bridge over the trapped shoulder and land on top inside their Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Trap and Roll escape from bottom Mount in BJJ. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Trap and Roll from Mount", "item": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Trap and Roll escape from bottom Mount in BJJ. Complete
   "@type": "DefinedTerm",
   "name": "Trap and Roll from Mount",
   "description": "The Trap and Roll is the fundamental bottom-mount reversal where you trap the opponent's arm and same-side foot, then bridge diagonally over that compromised base to sweep them and arrive in your closed guard on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

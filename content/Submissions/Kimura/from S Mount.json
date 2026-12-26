@@ -1,7 +1,7 @@
 {
   "name": "Kimura from S Mount",
-  "summary": "The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back to crank the shoulder past its safe range.",
-  "description": "Master the Kimura shoulder lock from S Mount in BJJ. Complete finishing guide covering figure-four grip mechanics, rotational pressure, and defensive counters for grapplers.",
+  "summary": "The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back until the shoulder gives no more.",
+  "description": "The Kimura from S Mount catches the near arm when they bend it against the armbar. Pin the elbow to the mat and move the hand toward their lower back.",
   "tags": [
     "bjj",
     "submission",
@@ -22,7 +22,7 @@
     "gi": 62,
     "nogi": 62
   },
-  "overview": "The Kimura from S Mount exploits one of the most dominant positions in Brazilian Jiu-Jitsu to attack the shoulder joint through rotational force. When the top practitioner establishes S Mount with perpendicular body alignment, the opponent's near arm is isolated between the legs. The natural defensive response of keeping the arm bent to defend the armbar creates an ideal Kimura opportunity. Rather than fighting to extend the arm for an armbar finish, the attacker secures a figure-four grip on the wrist and uses the mechanical advantage of the S Mount angle to rotate the shoulder past its safe range of motion.\n\nWhat makes this variation particularly effective is the control infrastructure already in place from S Mount. The leg over the head and the leg across the torso prevent escape while the hip-to-shoulder connection eliminates defensive space. The Kimura attack from this position benefits from gravity, bodyweight pressure, and structural leg control simultaneously. The opponent's mobility is severely compromised, making standard Kimura defenses like straightening the arm or rolling through nearly impossible to execute successfully.\n\nThis submission chains naturally with the armbar from S Mount, creating a powerful dilemma for the defender. When the opponent bends their arm to defend the armbar, they expose themselves to the Kimura. When they straighten to defend the Kimura, they feed the armbar. This attack-counterattack dynamic makes S Mount one of the most submission-rich positions in modern grappling, and the Kimura is a critical weapon in the S Mount submission arsenal that every serious practitioner must understand from both sides.",
+  "overview": "The Kimura from S Mount exploits one of the most dominant positions in Brazilian Jiu-Jitsu to attack the shoulder joint through rotational force. When the top practitioner establishes S Mount with perpendicular body alignment, the opponent's near arm is isolated between the legs. The natural defensive response of keeping the arm bent to defend the armbar creates an ideal Kimura opportunity. Rather than fighting to extend the arm for an armbar finish, the attacker secures a figure-four grip on the wrist and uses the mechanical advantage of the S Mount angle to turn the shoulder slowly to the end of its range.\n\nWhat makes this variation particularly effective is the control infrastructure already in place from S Mount. The leg over the head and the leg across the torso prevent escape while the hip-to-shoulder connection eliminates defensive space. The Kimura attack from this position benefits from gravity, bodyweight pressure, and structural leg control simultaneously. The opponent's mobility is severely compromised, making standard Kimura defenses like straightening the arm or rolling through nearly impossible to execute successfully.\n\nThis submission chains naturally with the armbar from S Mount, creating a powerful dilemma for the defender. When the opponent bends their arm to defend the armbar, they expose themselves to the Kimura. When they straighten to defend the Kimura, they feed the armbar. This attack-counterattack dynamic makes S Mount one of the most submission-rich positions in modern grappling, and the Kimura is a critical weapon in the S Mount submission arsenal that every serious practitioner must understand from both sides.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -141,13 +141,13 @@
     },
     {
       "variation_name": "Belly-Down Kimura Transition",
-      "description": "Stepping over to belly-down position while maintaining figure-four grip to finish with gravity-assisted rotation when standard S Mount finish stalls",
+      "description": "Stepping over to belly-down position while maintaining figure-four grip and turning slowly from there when the standard S Mount finish stalls, with your weight on your knees and not on the arm",
       "when_to_use": "When opponent is strong enough to resist rotation from standard S Mount angle and you need additional leverage"
     }
   ],
   "attacker": {
     "name": "Kimura from S Mount Attacker",
-    "description": "Attack with the Kimura from S Mount in BJJ. Step-by-step execution guide covering figure-four grip setup, rotational finishing mechanics, and responses to common defenses.",
+    "description": "In the Kimura from S Mount, your hips stay heavy on their shoulder. When the arm bends, thread your near hand under their wrist and lock a figure four.",
     "overview": "Attacking with the Kimura from S Mount leverages the perpendicular body angle and hip-to-shoulder connection to create devastating rotational force on the shoulder joint. The figure-four grip, secured when the opponent bends their arm to defend the armbar, transforms S Mount from a single-threat armbar position into a dual-threat attacking platform. Your control over the opponent's torso through leg positioning means they cannot roll through or create the space needed for standard Kimura defenses. The submission finish relies on using your entire body to generate rotational force rather than arm strength, making it effective even against larger, stronger opponents when proper mechanics are applied.",
     "key_principles": [
       "Secure figure-four grip only after confirming hip-to-shoulder connection is tight and opponent cannot create space",
@@ -155,7 +155,7 @@
       "Maintain heavy hip pressure on opponent's shoulder throughout the entire submission sequence to prevent rolling escapes",
       "Pin opponent's elbow to the mat before initiating rotation to create the fulcrum point for maximum leverage",
       "Treat the Kimura and armbar as a linked pair - threaten one to open the other based on defensive response",
-      "Control the pace of rotation progressively in training, never jerking or spiking the shoulder joint"
+      "Control the pace of rotation progressively, never jerking or spiking the shoulder joint"
     ],
     "setup_requirements": [
       "Established S Mount with perpendicular body alignment, near leg over head, far leg across torso",
@@ -199,12 +199,12 @@
         "step_number": 6,
         "action": "Apply Rotational Pressure",
         "description": "Move their hand in a controlled paint-brush arc toward their lower back, generating force through hip rotation and torso engagement rather than arm strength alone. Keep your chest low and elbows tight to your body. The rotation should feel like turning a steering wheel with your whole body, not pulling with your biceps.",
-        "timing": "3-5 seconds of progressive rotation in training"
+        "timing": "3-5 seconds of progressive rotation"
       },
       {
         "step_number": 7,
         "action": "Complete the Finish",
-        "description": "Maintain constant hip pressure on their shoulder while continuing the rotation past the point of comfortable range of motion. Follow any defensive rolling attempts with your hips to prevent escape. Apply slowly and progressively, stopping immediately when you feel or hear the tap. Never release the grip suddenly after the tap to prevent rebound injury.",
+        "description": "Maintain constant hip pressure on their shoulder while turning slowly on to the first firm resistance in the shoulder; stop there, hold and wait for the tap. If they roll, follow with your hips without turning the arm further. Take the pressure off immediately when you feel or hear the tap. Never release the grip suddenly after the tap to prevent rebound injury.",
         "timing": "Controlled finish, immediate release on tap"
       }
     ],
@@ -212,25 +212,25 @@
       {
         "counter": "Straightening the arm to prevent figure-four grip establishment",
         "effectiveness": "High",
-        "your_response": "Immediately transition to the armbar finish since the extended arm is now vulnerable. This is the core of the Kimura-armbar dilemma from S Mount.",
+        "your_response": "Change to the armbar; the arm is straight or nearly so by then, so lift only slowly, or not at all. This is the core of the Kimura-armbar dilemma from S Mount.",
         "targets_outcome": "S Mount/Top"
       },
       {
         "counter": "Gripping own collar or lapel with trapped hand to resist rotation",
         "effectiveness": "Medium",
-        "your_response": "Strip the grip by peeling fingers one at a time or use your body weight to drive their elbow to the mat, which breaks the grip angle. Alternatively, switch to wrist-peeling technique.",
+        "your_response": "Strip the grip by peeling fingers one at a time or use your body weight to drive their elbow to the mat, which breaks the grip angle; go slowly, and stop the moment the hands come apart. Alternatively, switch to wrist-peeling technique.",
         "targets_outcome": "S Mount/Top"
       },
       {
         "counter": "Explosive hip escape toward your legs to create space and recover guard",
         "effectiveness": "Medium",
-        "your_response": "Follow their hip movement by scooting your own hips to maintain the hip-to-shoulder connection. If they create significant space, complete the Kimura rotation quickly before they fully escape.",
+        "your_response": "Follow their hip movement by scooting your own hips to maintain the hip-to-shoulder connection. If they create significant space, keep the grip without turning the shoulder and take a new position; never turn faster because they are leaving.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Rolling toward the attacker to relieve rotational pressure on the shoulder",
         "effectiveness": "Low",
-        "your_response": "Follow the roll with your hips, maintaining the figure-four grip and hip pressure. The S Mount leg configuration makes rolling extremely difficult, and following with your weight keeps the submission active.",
+        "your_response": "Follow the roll with your hips, with the figure-four grip closed but without turning the arm. The S Mount leg configuration makes rolling extremely difficult, and you go on slowly only once you both lie still.",
         "targets_outcome": "S Mount/Top"
       }
     ],
@@ -263,7 +263,7 @@
       {
         "error": "Applying the rotation too quickly or jerking the shoulder in training",
         "consequence": "Risk of serious shoulder injury to training partner including rotator cuff tears and shoulder dislocation",
-        "correction": "Always apply smooth, progressive rotational pressure. Give your partner 3-5 seconds to recognize the danger and tap. Competition speed has no place in training."
+        "correction": "Always apply smooth, progressive rotational pressure. Give your partner 3-5 seconds to recognize the danger and tap. In competition too the turn stays slow and stops at the first firm resistance."
       }
     ],
     "training_progressions": [
@@ -296,7 +296,7 @@
     "flashcards": [
       {
         "question": "What specific anatomical structures does the Kimura from S Mount attack?",
-        "answer": "The Kimura from S Mount attacks the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. The rotational force created by the figure-four grip forces the humerus into internal rotation past its safe range, driving the wrist toward the lower back, stressing all of these structures simultaneously.",
+        "answer": "The Kimura from S Mount attacks the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. The rotational force created by the figure-four grip turns the humerus inward to the end of its range, driving the wrist toward the lower back, stressing all of these structures simultaneously.",
         "safety_critical": false,
         "answer_line": "Shoulder: rotator cuff & capsule",
         "distractors": {
@@ -371,13 +371,13 @@
       },
       {
         "question": "What is the correct speed and protocol for applying the Kimura rotation in training?",
-        "answer": "Apply the rotation slowly and progressively over 3-5 seconds minimum, giving your training partner adequate time to recognize the danger and tap. Never jerk, spike, or suddenly accelerate the rotation. Maintain smooth, continuous pressure and stop immediately when you feel or hear any tap signal. After release, return the arm to neutral position gently and allow your partner to self-assess their shoulder before continuing.",
+        "answer": "Apply the rotation slowly and progressively over 3-5 seconds minimum, giving your training partner adequate time to recognize the danger and tap. Never jerk, spike, or suddenly accelerate the rotation. Turn smoothly, stop at the first firm resistance, hold there, and let go immediately when you feel or hear any tap signal. After release, return the arm to neutral position gently and allow your partner to self-assess their shoulder before continuing.",
         "safety_critical": true,
-        "answer_line": "Slow, 3-5 sec, stop on tap",
+        "answer_line": "Slow, stop at firm resistance, hold",
         "distractors": {
           "plausible": [
             "Fast enough they can't escape",
-            "Apply until you feel resistance"
+            "Quick turn, then a long hold"
           ],
           "trap": [
             "Spike it to test their tap"
@@ -386,7 +386,7 @@
       },
       {
         "question": "What should you do if your opponent begins hip escaping toward your legs during the Kimura attempt?",
-        "answer": "Follow their hip movement by scooting your own hips in the same direction, maintaining the critical hip-to-shoulder connection. Do not chase with your upper body first, as this lifts your weight off their shoulder. If they create significant space despite your adjustment, you must decide quickly whether to complete the rotation before full escape or abandon the Kimura and consolidate S Mount control before they recover guard position.",
+        "answer": "Follow their hip movement by scooting your own hips in the same direction, maintaining the critical hip-to-shoulder connection. Do not chase with your upper body first, as this lifts your weight off their shoulder. If they create significant space despite your adjustment, do not turn faster to beat the escape: abandon the Kimura and consolidate S Mount control before they recover guard position.",
         "safety_critical": false,
         "answer_line": "Scoot hips, stay connected",
         "distractors": {
@@ -416,7 +416,7 @@
       },
       {
         "question": "What are the key indicators that the Kimura has reached the point of no escape for the defender?",
-        "answer": "The submission is past the point of no escape when the figure-four is locked, the elbow is pinned to the mat, and the opponent's hand has been rotated past the plane of their body toward their back. At this stage, the only remaining defense is to tap. Any further rotation will cause damage to the shoulder joint. The attacker should still apply slowly since the defender may not yet realize the position is finished.",
+        "answer": "The submission is past the point of no escape when the figure-four is locked, the elbow is pinned to the mat, and the opponent's hand has been rotated past the plane of their body toward their back. At this stage, the only remaining defense is to tap. Any further rotation will cause damage to the shoulder joint. The attacker should add nothing and ask for the tap, or let go, since the defender may not yet realize the position is finished.",
         "safety_critical": true,
         "answer_line": "Grip locked, hand past body plane",
         "distractors": {
@@ -468,7 +468,7 @@
   },
   "defender": {
     "name": "Kimura from S Mount Defender",
-    "description": "Defend against the Kimura from S Mount in BJJ. Recognition cues, arm protection strategies, escape techniques, and critical safety principles for grapplers at all levels.",
+    "description": "Against the Kimura from S Mount, grip your own collar or belt and pin the elbow to your ribs. Frame on their near hip with the free hand and hip escape.",
     "overview": "Defending against the Kimura from S Mount is one of the most challenging defensive scenarios in BJJ because the attacker combines positional dominance with joint lock mechanics simultaneously. The key defensive principle is preventing the figure-four grip from being established in the first place, since once the grip is locked, your options narrow dramatically and the window for escape shrinks with each passing second. Early recognition of the Kimura setup, combined with disciplined arm protection and explosive hip escape timing, gives you the best chance of surviving this position and recovering to a more defensible state. If the figure-four is secured and rotation begins, tap early rather than risk catastrophic shoulder injury.",
     "key_principles": [
       "Prevent the figure-four grip above all else - once locked, the submission is extremely difficult to escape",
@@ -476,7 +476,7 @@
       "Use your free hand to control the opponent's near hip, creating frames that enable hip escape movement",
       "Time defensive actions to the opponent's grip transitions when their control is momentarily weakened",
       "Hip escape toward opponent's legs to create distance and disrupt the perpendicular S Mount angle",
-      "Tap immediately if the figure-four is locked and rotation has begun past your comfortable range of motion"
+      "Tap immediately if the figure-four is locked and the rotation begins"
     ],
     "recognition_cues": [
       "Opponent begins threading their near hand under your wrist from the outside while maintaining S Mount control",
@@ -516,7 +516,7 @@
     ],
     "escape_paths": [
       "Hip escape toward opponent's legs during grip transition to recover closed guard position",
-      "Bridge and turn to disrupt S Mount angle, then extract trapped arm and recover to half guard or mount bottom",
+      "Before the rotation begins, bridge and turn to disrupt the S Mount angle, then extract trapped arm and recover to half guard or mount bottom",
       "Pull trapped arm back aggressively during opponent's grip change and immediately frame to create distance"
     ],
     "favorable_outcomes": [
@@ -586,7 +586,7 @@
         "distractors": {
           "plausible": [
             "Hip escape first to recover guard",
-            "Tap at the first sign of the lock"
+            "Bridge first, grip fight later"
           ],
           "trap": [
             "Straighten the arm to pull free"

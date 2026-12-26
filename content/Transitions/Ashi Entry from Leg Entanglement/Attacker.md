@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Entry from Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Ashi Entry from Leg Entanglement. Step-by-step mechanics for threading into Inside Ashi-Garami with timing, grip sequences, and troubleshooting."
+description: "Ashi Entry from Leg Entanglement turns a loose tangle into Inside Ashi-Garami. Thread your inside leg across their hip, hook the other behind the knee."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Ashi Entry from Leg Entanglement. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Entry from Leg Entanglement Attacker",
-  "description": "Complete guide to executing the Ashi Entry from Leg Entanglement. Step-by-step mechanics for threading into Inside Ashi-Garami with timing, grip sequences, and troubleshooting.",
+  "description": "Ashi Entry from Leg Entanglement turns a loose tangle into Inside Ashi-Garami. Thread your inside leg across their hip, hook the other behind the knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the Ashi Entry from Leg Entanglement. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

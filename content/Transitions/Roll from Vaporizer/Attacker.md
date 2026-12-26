@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Vaporizer Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Roll from Vaporizer in BJJ. Step-by-step guide for transitioning from lockdown control to turtle position for continued back attack sequences."
+description: "The Roll from Vaporizer suits a stalled attack. Thread your underhook deeper, unlock the lockdown, turn and roll under them, then rise on hands and knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Roll from Vaporizer in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Vaporizer Attacker",
-  "description": "Learn to execute the Roll from Vaporizer in BJJ. Step-by-step guide for transitioning from lockdown control to turtle position for continued back attack sequences.",
+  "description": "The Roll from Vaporizer suits a stalled attack. Thread your underhook deeper, unlock the lockdown, turn and roll under them, then rise on hands and knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Roll from Vaporizer in BJJ. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

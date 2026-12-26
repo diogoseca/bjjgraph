@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard | BJJ Submission | BJJ Graph"
-description: "Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Kneebar from Guard opens the guard and turns your hips square to the opponent's leg. Triangle your legs around it, hold the heel and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard",
-  "description": "Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Kneebar from Guard opens the guard and turns your hips square to the opponent\u0027s leg. Triangle your legs around it, hold the heel and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Guard", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Guard", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Kneebar from Guard",
   "description": "Kneebar from Guard is a bottom-position leg lock where the guard player pivots perpendicular to an isolated leg, traps it with a figure-four, and hyperextends the knee by driving the hips upward while pinning the heel tight to the chest.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -114,7 +114,7 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
 
 <section id="overview" class="content-section">
 
-The Kneebar from Guard represents a powerful attacking option from bottom positions, allowing the guard player to transition from defensive positioning to an immediate submission threat. This technique targets the knee joint through hyperextension, creating mechanical stress on the posterior cruciate ligament and collateral ligaments. The kneebar from guard is particularly effective because it capitalizes on the opponent's forward pressure and weight distribution, using their momentum against them. The technique can be executed from multiple guard variations including closed guard, butterfly guard, open guard, and De La Riva guard, each offering unique entry mechanics and control positions. Modern leg lock systems have elevated the kneebar from guard to a fundamental attacking position, with practitioners developing sophisticated entries that blend seamlessly with sweeps and back takes. The position requires precise timing, hip positioning, and leg control to prevent escape while maintaining offensive pressure. When executed correctly, the kneebar from guard creates an inescapable submission that forces immediate tap or results in serious injury.
+The Kneebar from Guard represents a powerful attacking option from bottom positions, allowing the guard player to transition from defensive positioning to an immediate submission threat. This technique targets the knee joint through hyperextension, creating mechanical stress on the posterior cruciate ligament and collateral ligaments. The kneebar from guard is particularly effective because it capitalizes on the opponent's forward pressure and weight distribution, using their momentum against them. The technique can be executed from multiple guard variations including closed guard, butterfly guard, open guard, and De La Riva guard, each offering unique entry mechanics and control positions. Modern leg lock systems have elevated the kneebar from guard to a fundamental attacking position, with practitioners developing sophisticated entries that blend seamlessly with sweeps and back takes. The position requires precise timing, hip positioning, and leg control to prevent escape while maintaining offensive pressure. When executed correctly, the kneebar from guard leaves hardly any escape, so extend slowly, stop when the leg is straight or gives no more, and wait for the tap.
 
 **Starting Position**: [[Positions/Closed Guard]] · **From**: [[Positions/Closed Guard]] (Bottom)
 
@@ -200,7 +200,7 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 
 - The power comes from hip extension, not arm strength - engage glutes and core
 
-- Maintain constant pressure on the knee joint - any relaxation allows escape opportunities
+- Keep your legs and your heel grip tight all the time; the pressure on the knee builds slowly and stops when the leg is straight
 
 - Angle your body away from opponent's free leg to prevent them from establishing defensive hooks
 

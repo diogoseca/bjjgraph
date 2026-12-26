@@ -1,6 +1,6 @@
 {
   "name": "Triangle to Omoplata",
-  "description": "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent's defensive reactions as entry.",
+  "description": "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder.",
   "summary": "Triangle to Omoplata is a guard submission chain that converts a defended triangle choke into an omoplata shoulder lock, exploiting the opponent's forward-driving stack defense to swing a leg over their back and isolate the trapped arm.",
   "tags": [
     "bjj",
@@ -100,7 +100,7 @@
   ],
   "attacker": {
     "name": "Triangle to Omoplata Attacker",
-    "description": "How to execute Triangle to Omoplata in BJJ. Attacking perspective with setup, execution steps, and counters for converting triangle defense into omoplata.",
+    "description": "Triangle to Omoplata follows their stack against your triangle. Keep hold of the wrist, open your legs, swing one over their back and sit up over the shoulder.",
     "overview": "The Triangle to Omoplata transition exploits the opponent's defensive reactions to the triangle choke by converting their forward driving pressure into an omoplata shoulder lock opportunity. As the attacker, your objective is to recognize the precise moment when the opponent commits to their triangle defense and seamlessly redirect the trapped arm into a shoulder lock configuration. The transition demands precise timing—releasing the triangle too early allows escape while releasing too late means the opponent has already stabilized their defensive posture. Mastering this chain transforms your triangle into a multi-directional threat that becomes exponentially more dangerous as the opponent fatigues under sustained pressure, creating compounding defensive dilemmas where each escape attempt opens a new submission pathway.",
     "key_principles": [
       "Use opponent's triangle defense as the entry mechanism for omoplata—never force the transition against a passive opponent",
@@ -153,7 +153,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure",
-        "description": "Drive your hips forward while simultaneously leaning slightly away from the opponent. This combination creates rotational pressure on the shoulder capsule as the arm is forced into external rotation beyond its normal range. Use your leg across their back to prevent posture recovery and your grip on their hip to prevent the forward roll. Increase pressure gradually until the tap."
+        "description": "Drive your hips forward while simultaneously leaning slightly away from the opponent. This combination creates rotational pressure on the shoulder capsule as the arm turns inward toward the end of its range. Use your leg across their back to prevent posture recovery and your grip on their hip to prevent the forward roll. Add pressure slowly; as soon as the shoulder resists, hold there and wait for the tap."
       }
     ],
     "common_counters": [
@@ -427,7 +427,7 @@
   },
   "defender": {
     "name": "Triangle to Omoplata Defender",
-    "description": "How to defend against Triangle to Omoplata in BJJ. Recognition cues, defensive options, and escape strategies when opponent converts triangle to omoplata.",
+    "description": "When Triangle to Omoplata starts, their triangle must unlock. Use that window to pull your elbow to your hip, roll forward over the shoulder or drive back.",
     "overview": "Defending the triangle to omoplata transition requires understanding that you are caught between two distinct submission threats during a critical transition window. As the defender, your primary advantage is that the attacker must release the triangle lock before establishing omoplata control—this transition window is your highest-percentage escape opportunity. The defender who recognizes the transition early can exploit the brief moment when neither the triangle nor the omoplata is fully secured to extract the trapped arm, recover posture, or reverse position. Successful defense demands reading the attacker's hip movement and leg repositioning as early warning signals, then executing decisive defensive action during the vulnerable transition phase rather than waiting until the omoplata is consolidated. The key defensive principle is that prevention is far more effective than escape—addressing the transition during its execution is significantly easier than fighting a fully established omoplata control position.",
     "key_principles": [
       "Recognize the transition cues early—the attacker's hip rotation and leg unlock are your primary warning signals",
@@ -610,7 +610,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Rolling Omoplata Finish",
-      "description": "When the opponent establishes defensive grips (grabbing their own belt or clasping hands) that prevent the standard omoplata finish, execute a forward roll that breaks their grip through momentum and completes the shoulder lock from the opposite side. The roll generates enough force to strip most defensive grips while the continuous arm control maintains the submission threat throughout the movement.",
+      "description": "When the opponent establishes defensive grips (grabbing their own belt or clasping hands) that prevent the standard omoplata finish, execute a forward roll to attack from the opposite side. The roll only changes the angle. Do not pull on the arm on the way: a grip that opens during the roll would turn the shoulder at full speed. Finish slowly once you both lie still.",
       "when_to_use": "When opponent successfully establishes defensive grips against the standard omoplata finish and you cannot strip the grip with hand fighting alone"
     },
     {

@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Ground Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Technical Stand Up from Ground. Step-by-step mechanics covering hand posting, kick-through, defensive framing, and safe return to standing in BJJ."
+description: "With the Technical Stand Up from Ground, post a hand behind your hip, lift on your support foot and kick a leg through, keeping your other arm as a frame."
 ---
 
 
@@ -33,13 +33,13 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Position Support Foot Flat on Mat",
-      "text": "Plant the foot on the same side as your posting hand flat on the mat with the knee bent at approximately ninety degrees. This foot and your posting hand form the two-point base that will support your body weight during the transition. Ensure the foot is positioned close enough to your hip to generate upward drive when you begin the elevation phase of the movement.",
+      "text": "Plant the foot opposite your posting hand flat on the mat with the knee bent at approximately ninety degrees. This foot and your posting hand form the two-point base that will support your body weight during the transition. Ensure the foot is positioned close enough to your hip to generate upward drive when you begin the elevation phase of the movement.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Execute Hip Lift and Leg Kick-Through",
-      "text": "Drive your hips upward using the support foot while simultaneously kicking your opposite leg through underneath your body toward the rear. This kick-through motion is the primary movement that transitions your body from seated to a base position. Maintain your defensive frame with your free hand pointed toward the opponent throughout this entire phase to protect against them rushing forward into the opening.",
+      "text": "Drive your hips upward using the support foot while simultaneously kicking your other leg through underneath your body toward the rear. This kick-through motion is the primary movement that transitions your body from seated to a base position. Maintain your defensive frame with your free hand pointed toward the opponent throughout this entire phase to protect against them rushing forward into the opening.",
       "position": 4
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Ground Attacker",
-  "description": "Learn to execute the Technical Stand Up from Ground. Step-by-step mechanics covering hand posting, kick-through, defensive framing, and safe return to standing in BJJ.",
+  "description": "With the Technical Stand Up from Ground, post a hand behind your hip, lift on your support foot and kick a leg through, keeping your other arm as a frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -291,8 +291,8 @@ From the attacker's perspective, the Technical Stand Up from Ground requires pre
 
 1. **Create Distance with Defensive Frames**: Push against the opponent's shoulders, chest, or hips using both hands to create the initial separation needed for the stand up. Your frames must generate enough distance that the opponent cannot immediately re-close the gap and re-establish pressure. Use your legs as secondary frames by placing feet on the opponent's hips if possible to maintain distance while freeing your hands for the next phase.
 2. **Establish Posting Hand Behind Hip**: Place your strong-side hand flat on the mat directly behind your hip with fingers pointed away from your body. The hand should be positioned close enough to your hip to provide structural support without overextending your arm. Your weight begins transferring partially to this posting hand as it becomes the foundation for your elevation throughout the stand up sequence.
-3. **Position Support Foot Flat on Mat**: Plant the foot on the same side as your posting hand flat on the mat with the knee bent at approximately ninety degrees. This foot and your posting hand form the two-point base that will support your body weight during the transition. Ensure the foot is positioned close enough to your hip to generate upward drive when you begin the elevation phase of the movement.
-4. **Execute Hip Lift and Leg Kick-Through**: Drive your hips upward using the support foot while simultaneously kicking your opposite leg through underneath your body toward the rear. This kick-through motion is the primary movement that transitions your body from seated to a base position. Maintain your defensive frame with your free hand pointed toward the opponent throughout this entire phase to protect against them rushing forward into the opening.
+3. **Position Support Foot Flat on Mat**: Plant the foot opposite your posting hand flat on the mat with the knee bent at approximately ninety degrees. This foot and your posting hand form the two-point base that will support your body weight during the transition. Ensure the foot is positioned close enough to your hip to generate upward drive when you begin the elevation phase of the movement.
+4. **Execute Hip Lift and Leg Kick-Through**: Drive your hips upward using the support foot while simultaneously kicking your other leg through underneath your body toward the rear. This kick-through motion is the primary movement that transitions your body from seated to a base position. Maintain your defensive frame with your free hand pointed toward the opponent throughout this entire phase to protect against them rushing forward into the opening.
 5. **Base on Three Points with Low Center of Gravity**: At the midpoint of the movement, you should be based on your posting hand, support foot, and the foot of your kick-through leg behind you in a tripod configuration. Keep your center of gravity low with hips close to the ground and your head up looking at the opponent. Your free hand maintains a defensive frame directed at the opponent. This three-point base is the most stable position during the transition.
 6. **Rise to Full Standing Position**: Remove your posting hand from the mat and bring it up to join your defensive frame as you drive upward through your legs to full standing. Rise smoothly without jerky movements that could compromise your balance or telegraph your timing. As you reach standing, immediately assume an athletic stance with knees slightly bent, weight on the balls of your feet, and both hands up in a defensive guard position.
 7. **Establish Distance and Defensive Posture**: Upon reaching standing, immediately create additional distance from the opponent by taking a lateral step or backing away while maintaining eye contact and defensive hand positioning. Never stand up and remain stationary within the opponent's immediate striking or shooting range. Your goal is to reach a safe distance where you can assess the situation and choose your next engagement strategy from a position of control.

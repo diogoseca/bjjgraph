@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Entry | BJJ Technique | BJJ Graph"
-description: "Learn Reverse X-Guard Entry from inverted guard. Step-by-step execution for leg entanglement access. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips high so you are not flattened while the outside leg threads and the hooks go in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Reverse X-Guard Entry from inverted guard. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Entry",
-  "description": "Learn Reverse X-Guard Entry from inverted guard. Step-by-step execution for leg entanglement access. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips high so you are not flattened while the outside leg threads and the hooks go in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Reverse X-Guard Entry from inverted guard. Step-by-step exec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard Entry", "item": "https://bjjgraph.org/Transitions/Reverse-X-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Reverse X-Guard Entry from inverted guard. Step-by-step exec
   "@type": "DefinedTerm",
   "name": "Reverse X-Guard Entry",
   "description": "Reverse X-Guard Entry is a leg-entanglement transition from inverted guard in which the bottom player threads a leg beneath the opponent and stacks both hooks on one leg to establish the explosive, face-away Reverse X-Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

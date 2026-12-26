@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Inside Ashi-Garami",
   "summary": "The heel hook from Inside Ashi-Garami is a rotational knee-ligament attack that twists the captured heel toward your centerline while your inside leg pins the opponent's hip to prevent the defensive rotation that would otherwise spin them free.",
-  "description": "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners.",
+  "description": "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward.",
   "tags": [
     "bjj",
     "submission",
@@ -52,7 +52,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -157,20 +157,20 @@
     },
     {
       "variation_name": "Falling Heel Hook",
-      "description": "The attacker falls to their side away from the opponent while maintaining heel grip, using bodyweight and gravity to generate rotational torque rather than relying on arm and grip strength alone. Creates a powerful finishing angle.",
+      "description": "The attacker lowers to their side, away from the opponent, with the heel held still. Never fall with the heel in your grip: the whole weight goes into the knee before anybody can tap. Only when you lie still do you turn slowly with the body instead of the arms, and stop at the first resistance.",
       "when_to_use": "When the opponent has strong posture and you need additional leverage to complete the submission"
     }
   ],
   "attacker": {
     "name": "from Inside Ashi-Garami Attacker",
-    "description": "Learn to attack with the heel hook from Inside Ashi-Garami including step-by-step finishing mechanics, grip transitions, and counter-responses for BJJ competition.",
+    "description": "For a Heel Hook from Inside Ashi-Garami, your inside leg stays across to pin their hip. Change to the finishing grip without rushing, then bridge.",
     "overview": "Attacking the heel hook from Inside Ashi-Garami requires establishing secure leg entanglement before transitioning to heel control and rotational finishing pressure. The attacker must maintain tight clamping with both legs while progressively building a figure-four grip behind the Achilles tendon. Success depends on controlling the opponent's knee rotation through body positioning rather than relying on grip strength alone, making this a technique that rewards systematic positional control over explosive finishing attempts. The inside leg across the hip is your anchor preventing defensive rotation, while the outside leg behind the knee isolates the joint for attack.",
     "key_principles": [
       "Control the knee line before attacking the heel - clamping legs tight prevents the opponent from rotating their knee out of danger and is the foundation of all heel hook finishing mechanics",
       "Transition from C-grip to figure-four grip progressively - rushing the grip change creates windows where the opponent can extract their heel and escape the entanglement",
       "Generate rotational torque through hip extension and body turning rather than arm strength - structural force is sustainable and far more powerful than muscular effort",
       "Maintain inside leg pressure across opponent's hip throughout the entire finishing sequence - this blocks their primary escape of turning toward you to relieve rotational stress",
-      "Apply submission pressure slowly and progressively in training - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it",
+      "Apply submission pressure slowly and progressively - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it",
       "Keep chest connected to the trapped leg to prevent space creation - any gap between your torso and their leg allows defensive movement and grip stripping"
     ],
     "setup_requirements": [
@@ -209,13 +209,13 @@
         "step_number": 5,
         "action": "Generate controlled rotational torque",
         "description": "Begin turning the captured heel toward your centerline by rotating your forearms as a unit while simultaneously extending your hips away from the opponent. The combination of heel rotation and hip extension creates compound rotational force on the knee. Apply this force slowly and progressively, never jerking or explosively twisting.",
-        "timing": "3-5 seconds of progressive pressure increase in training"
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 6,
         "action": "Complete the finish with bridge and rotation",
-        "description": "Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to the rotational pressure. Maintain constant awareness of your partner's tap signals throughout this phase. The finish comes from the combined force of hip extension, heel rotation, and bridge pressure creating irresistible torque on the knee joint. Release immediately upon any tap signal.",
-        "timing": "2-4 seconds to complete, with immediate release on tap"
+        "description": "Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last slack. When the slack is gone, hold there and wait for the tap. Bridge and heel rotation load the knee ligaments together, so very little is needed. Release immediately upon any tap signal.",
+        "timing": "Slowly until the slack is gone, then hold; let go at once at the tap"
       }
     ],
     "common_counters": [
@@ -273,7 +273,7 @@
       {
         "error": "Applying heel hook explosively or at competition speed during training",
         "consequence": "Catastrophic knee ligament damage to training partner, potentially ending their ability to train for 6-12 months or causing permanent joint instability and requiring surgical reconstruction",
-        "correction": "Always apply heel hooks slowly and progressively in training with a minimum 5-7 second ramp from initial contact to full pressure. Maintain constant verbal and physical awareness of tap signals. The training room is for building skill, not proving toughness."
+        "correction": "Always apply heel hooks slowly and progressively with a minimum 5-7 second ramp until the slack is gone, and hold there, in competition too. Maintain constant verbal and physical awareness of tap signals. The training room is for building skill, not proving toughness."
       }
     ],
     "training_progressions": [
@@ -361,7 +361,7 @@
       },
       {
         "question": "Which signs in your opponent warn that the heel hook is nearing the breaking point?",
-        "answer": "The primary indicators include feeling the opponent's knee beginning to rotate with the pressure rather than resisting it, any popping or clicking sensations transmitted through the grip, sudden changes in the opponent's breathing or vocalization, their body going rigid or suddenly limp, and feeling a 'give' in the ligament structure. In training, you must stop well before any of these indicators appear. The delayed pain response of ligament attacks means significant damage can occur before the defender feels enough pain to tap.",
+        "answer": "The primary indicators include feeling the opponent's knee beginning to rotate with the pressure rather than resisting it, any popping or clicking sensations transmitted through the grip, sudden changes in the opponent's breathing or vocalization, their body going rigid or suddenly limp, and feeling a 'give' in the ligament structure. Stop well before any of these indicators appear, in training and in competition: when the slack is gone, hold and wait for the tap. A sound of distress is a tap. The delayed pain response of ligament attacks means significant damage can occur before the defender feels enough pain to tap.",
         "safety_critical": true,
         "answer_line": "Clicking, rigidity, or sudden grunt",
         "distractors": {
@@ -391,7 +391,7 @@
       },
       {
         "question": "Why must heel hooks be applied slowly and progressively rather than explosively in training?",
-        "answer": "Heel hooks attack the knee's ligaments which have a delayed pain response compared to joint locks that compress nerves. The defender may not feel significant pain until after ligament damage has already occurred. Explosive application can cause ACL tears, MCL ruptures, or meniscus damage before the defender has any opportunity to tap. Recovery from these injuries requires 3-12 months of rehabilitation and potentially surgical reconstruction. Slow application gives the defender time to recognize pressure and tap before damage occurs.",
+        "answer": "Heel hooks attack the knee's ligaments which have a delayed pain response. The defender may not feel significant pain until after ligament damage has already occurred. Explosive application can cause ACL tears, MCL ruptures, or meniscus damage before the defender has any opportunity to tap. Recovery from these injuries requires 3-12 months of rehabilitation and potentially surgical reconstruction. Slow application gives the defender time to recognize pressure and tap before damage occurs.",
         "safety_critical": true,
         "answer_line": "Ligaments tear before pain warns",
         "distractors": {
@@ -451,7 +451,7 @@
       },
       {
         "question": "Which knee structures does the inside heel hook attack, and why is it uniquely dangerous?",
-        "answer": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender literally cannot feel the submission tightening progressively the way they can with an armbar or choke. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery.",
+        "answer": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender often cannot feel the submission tightening until the damage is done. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery.",
         "safety_critical": true,
         "answer_line": "Poor rotational proprioception",
         "distractors": {
@@ -466,9 +466,9 @@
       },
       {
         "question": "While rotating an inside heel hook, what mechanical signs show the breaking point is near?",
-        "answer": "The primary indicators are: the heel begins rotating past its natural range of motion relative to the knee axis, connective tissue tension increases dramatically through your grip creating a sense of structural resistance, and the opponent's body begins involuntarily twisting to follow the rotation direction. Critically, the defender may NOT perceive these indicators clearly due to the knee's poor rotational proprioception. The attacker bears primary responsibility for controlled application—you must apply slowly and watch for ANY tap signal because your partner may not feel the danger until damage has already begun.",
+        "answer": "The primary indicators are: the slack is gone and the heel resists firmly in your grip, and the opponent's body begins involuntarily twisting to follow the rotation direction. Stop there, hold and wait for the tap. Critically, the defender may NOT perceive these indicators clearly due to the knee's poor rotational proprioception. The attacker bears primary responsibility for controlled application—you must apply slowly and watch for ANY tap signal because your partner may not feel the danger until damage has already begun.",
         "safety_critical": true,
-        "answer_line": "Heel rotates past its normal range",
+        "answer_line": "The slack is gone, the heel resists",
         "distractors": {
           "plausible": [
             "Tension in your grip suddenly drops",
@@ -496,7 +496,7 @@
       },
       {
         "question": "Inside Heel Hook: when can they no longer escape safely?",
-        "answer": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you must apply the remaining pressure with extreme control because your partner's safety depends entirely on your discipline.",
+        "answer": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you add nothing once the slack is gone, because your partner's safety depends entirely on your discipline.",
         "safety_critical": true,
         "answer_line": "Figure-four locked, tension on",
         "distractors": {
@@ -543,7 +543,7 @@
       },
       {
         "question": "Why apply the inside heel hook slowly in training, and what injuries does fast application cause?",
-        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender cannot feel progressive tightening the way they can with a shoulder lock or choke. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is zero justification for fast application in any training context.",
+        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender often cannot feel it tighten until the damage is done. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is no justification for a fast turn, in competition either.",
         "safety_critical": true,
         "answer_line": "Knee cannot sense rotation loading",
         "distractors": {
@@ -573,9 +573,9 @@
       },
       {
         "question": "In competition, how do you finish the heel hook against an aggressive grip fighter?",
-        "answer": "Against aggressive grip fighters, use a systematic bait-and-finish approach. Threaten the heel hook grip to draw their defensive hands low, then immediately re-establish positional control when they strip. Repeat this cycle 2-3 times to progressively exhaust their grip-fighting stamina while your positional control remains fresh. When their grip breaks become slower and weaker, commit to the finish with speed and precision. Alternatively, attack their free leg first to occupy one of their defensive hands, then switch to the heel hook when they have only one hand available for defense.",
+        "answer": "Against aggressive grip fighters, use a systematic bait-and-finish approach. Threaten the heel hook grip to draw their defensive hands low, then immediately re-establish positional control when they strip. Repeat this cycle 2-3 times to progressively exhaust their grip-fighting stamina while your positional control remains fresh. When their grip breaks become slower and weaker, take the heel with speed and precision. The turn itself stays as slow as in training, and stops when the slack is gone. Alternatively, attack their free leg first to occupy one of their defensive hands, then switch to the heel hook when they have only one hand available for defense.",
         "safety_critical": false,
-        "answer_line": "Bait grip breaks, then finish fast",
+        "answer_line": "Bait grip breaks, then grip fast",
         "distractors": {
           "plausible": [
             "Attack free leg to pin both hands",
@@ -588,7 +588,7 @@
       },
       {
         "question": "They roll toward you during the finish — what keeps the rotational pressure on?",
-        "answer": "When the opponent rolls toward you, they are attempting to rotate their body in the same direction as your heel hook rotation to neutralize the twisting differential on their knee. Counter by following their roll while maintaining your grip configuration—as they turn, you turn, keeping the rotational differential between their heel and knee constant. Simultaneously tighten your leg hooks and drive hips forward to prevent them from completing the full rotation. If they continue committing to the roll, transition to a belly-down heel hook position by going over your shoulder, which generates even greater finishing torque using your entire body weight.",
+        "answer": "When the opponent rolls toward you, they are attempting to rotate their body in the same direction as your heel hook rotation to neutralize the twisting differential on their knee. Counter by following their roll while maintaining your grip configuration—as they turn, you turn, without turning the heel any further: their own turn already loads the knee. Simultaneously tighten your leg hooks and drive hips forward to prevent them from completing the full rotation. If they continue committing to the roll, transition to a belly-down heel hook position by going over your shoulder, where the torque is much greater: wait until you both lie still, then turn even more slowly.",
         "safety_critical": false,
         "answer_line": "Follow roll, keep grip tension",
         "distractors": {
@@ -643,7 +643,7 @@
       },
       {
         "action": "Knee rotation toward attacker - turn trapped knee inward toward opponent to align leg with rotational direction and relieve ligament stress",
-        "when_to_use": "When rotational pressure is already being applied and you need to reduce stress on knee ligaments while working toward escape",
+        "when_to_use": "As soon as they reach for the heel, before the turn begins; once it turns, tap",
         "targets_outcome": "Inside Ashi-Garami/Top",
         "if_successful": "Relieves rotational stress on knee ligaments and creates alignment that reduces submission effectiveness, allowing time to work on grip stripping or leg extraction",
         "risk": "Turning too aggressively can expose your heel from a new angle or allow the attacker to transition to a different entanglement with better control"
@@ -665,7 +665,7 @@
     ],
     "escape_paths": [
       "Strip the heel grip during C-grip to figure-four transition window, then retract your leg by sitting up and pushing attacker's hips away with your free leg to recover to closed guard or standing",
-      "Turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base"
+      "Before the heel turns, turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base"
     ],
     "favorable_outcomes": [
       {
@@ -686,7 +686,7 @@
       {
         "error": "Explosively yanking the trapped leg free while rotational pressure is being applied to the knee",
         "consequence": "The sudden extraction under rotational torque can tear the same ligaments the heel hook targets, essentially submitting yourself through your own escape attempt",
-        "correction": "First neutralize the rotational pressure by turning your knee toward the attacker, then methodically work to strip the grip and extract the leg with controlled movement. Never force extraction against active rotational torque."
+        "correction": "Once there is rotational pressure on the knee, tap: no way out is safe any more. The escape belongs before that: as they take the heel, turn your knee toward the attacker, then strip the grip and draw the leg out with controlled movement."
       },
       {
         "error": "Reaching down with both hands to fight the heel grip while leaving your upper body unsupported and flat on your back",
@@ -732,7 +732,7 @@
       },
       {
         "question": "What are your options once they have the figure-four locked and begin rotating your heel?",
-        "answer": "At this late stage, your safest option is to tap immediately rather than risk ligament damage. If you choose to defend, turn your entire body toward the attacker to align your knee with the rotational force, reducing ligament stress. Simultaneously grip-fight the figure-four by attacking the wrist connection point. However, understand that late-stage escapes from a fully locked heel hook carry significant injury risk, and the cost-benefit analysis strongly favors tapping early and learning to defend earlier in the sequence.",
+        "answer": "At this late stage there is one: tap immediately. Turning your body toward the attacker and attacking the wrist connection of the figure-four belong before the heel turns. Late-stage escapes from a fully locked heel hook carry a high risk of injury, so tap early and learn to defend earlier in the sequence.",
         "safety_critical": true,
         "answer_line": "Tap immediately; escape is risky",
         "distractors": {
@@ -792,9 +792,9 @@
       },
       {
         "question": "Their leg control loosens while they adjust grips — how do you exploit that window?",
-        "answer": "The loosened control is your primary escape window and it closes in 1-2 seconds maximum. Immediately commit to explosive counter-entanglement rotation toward their legs to enter 50-50 Guard, or pump your hips backward explosively while framing with your free leg on their hip to create extraction distance. In Inside Ashi-Garami specifically, the absence of a triangle lock means these windows may be slightly wider than from Honey Hole—exploit this by being ready to act the instant you feel any loosening of their inside leg across your hip or outside hook behind your knee.",
+        "answer": "The loosened control is your primary escape window and it closes in 1-2 seconds maximum. Use it only while nobody holds your heel: with the heel held, an explosive turn injures the knee. Immediately commit to explosive counter-entanglement rotation toward their legs to enter 50-50 Guard, or pump your hips backward explosively while framing with your free leg on their hip to create extraction distance. In Inside Ashi-Garami specifically, the absence of a triangle lock means these windows may be slightly wider than from Honey Hole—exploit this by being ready to act the instant you feel any loosening of their inside leg across your hip or outside hook behind your knee.",
         "safety_critical": false,
-        "answer_line": "Explode into 50-50 right now",
+        "answer_line": "Heel free: turn into 50-50 right now",
         "distractors": {
           "plausible": [
             "Reset guard and settle in",

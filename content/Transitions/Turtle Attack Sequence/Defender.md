@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Attack Sequence Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turtle attacks in BJJ. Recognition cues, grip fighting, escape sequences, and guard recovery strategies from bottom turtle position."
+description: "Defending the Turtle Attack Sequence, keep your elbows inside your knees and fight each grip. Keep moving: granby roll or sit through before hooks arrive."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Turtle attacks in BJJ. Recognition cues, gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Attack Sequence Defender",
-  "description": "How to defend against Turtle attacks in BJJ. Recognition cues, grip fighting, escape sequences, and guard recovery strategies from bottom turtle position.",
+  "description": "Defending the Turtle Attack Sequence, keep your elbows inside your knees and fight each grip. Keep moving: granby roll or sit through before hooks arrive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Turtle attacks in BJJ. Recognition cues, gri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

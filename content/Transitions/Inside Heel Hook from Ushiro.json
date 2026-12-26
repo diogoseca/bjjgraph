@@ -1,7 +1,7 @@
 {
   "name": "Inside Heel Hook from Ushiro",
   "summary": "The Inside Heel Hook from Ushiro is a leg-lock finish executed from the reversed Ushiro Ashi-Garami entanglement, attacking the knee's rotational integrity with grips kept tight to your own hip line rather than reaching across the opponent's inverted body.",
-  "description": "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step finishing mechanics with adjusted grips for reversed leg entanglement. Success rates: 30-65%.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hip. Trap the heel on your chest and turn the whole upper body slowly.",
   "tags": [
     "bjj",
     "leg lock",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Inside Heel Hook from Ushiro Attacker",
-    "description": "How to execute Inside Heel Hook from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Inside Heel Hook from Ushiro attacks their knee by rotation. Hold the leg with your inside leg, push their free leg away and take the heel in both hands.",
     "overview": "The Inside Heel Hook from Ushiro Ashi-Garami represents one of the most technically demanding finishes in modern leg lock systems. This submission targets the knee's rotational integrity through the reversed leg entanglement configuration, requiring significant adjustments to standard heel hook mechanics due to the opponent's inverted hip position.\n\nUnlike standard inside ashi-garami heel hooks, the ushiro configuration presents unique challenges. The opponent's inversion creates different leverage angles, requiring the attacker to modify grip placement and hip positioning to generate effective rotational force. The heel hook grip must be established closer to your own hip line rather than reaching across the opponent's body, and the finishing rotation follows a different vector than traditional inside heel hook mechanics.\n\nStrategically, this submission capitalizes on opponents who have partially escaped standard leg entanglements through inversion but remain trapped in the reversed configuration. The window for finishing is often narrow—advanced defenders will continue their rotation toward turtle or counter-attack with their own leg entanglement if given time. Understanding the biomechanical differences between ushiro and standard ashi-garami heel hooks is essential for consistent finishing success.",
     "key_principles": [
       "Adjust grip placement closer to your hip line rather than reaching across opponent's body due to reversed configuration",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Inside Heel Hook from Ushiro Defender",
-    "description": "How to defend against Inside Heel Hook from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Surviving the Inside Heel Hook from Ushiro: flex your foot, turn your knee inward and fight their hands before they can pin your heel to their chest.",
     "overview": "Defending the Inside Heel Hook from Ushiro Ashi-Garami is among the most critical skills in modern leg lock defense. The reversed entanglement geometry means standard heel hook defenses require significant modification—the angles of attack come from unexpected directions relative to your inverted hip position, and the window between recognizing the attack and suffering knee damage is dangerously short.\n\nThe defender in this scenario has already attempted an inversion escape from standard ashi-garami but remains partially trapped. This creates a precarious situation where the attacker's adjusted grip positioning targets your knee from angles that feel unfamiliar compared to standard heel hook attacks. Your primary defensive objective is preventing heel exposure while systematically working to either neutralize the attack back to a controlled ushiro position or complete your escape into counter-entanglement. The reversed configuration actually offers specific defensive advantages—your inverted hips create rotation pathways that can strip grip if timed correctly, and your free leg has leverage angles for counter-entanglement that do not exist in standard ashi-garami.\n\nSuccessful defense requires layered responses: immediate heel protection through dorsiflexion and knee rotation, active grip fighting to prevent the attacker from establishing the torso-trapped heel position, and strategic decision-making about whether to continue escaping toward turtle or accept a transitional position like 50-50. Panicked reactions—especially extending the trapped leg or relaxing foot tension—convert survivable positions into immediate submission finishes.",
     "key_principles": [
       "Maintain dorsiflexion (foot flexed toward shin) throughout the entire defensive sequence to deny heel exposure and prevent the attacker from establishing a cupping grip on your heel",
@@ -466,8 +466,8 @@
       },
       {
         "question": "They have your heel on their chest and start rotating. What is your immediate response?",
-        "answer": "At this stage the submission is close to completion and you must act immediately. Use both hands to attack their grip—target the cupping hand that holds your heel first, pulling it away from their chest. Simultaneously rotate your trapped knee inward toward your opposite hip to remove rotational slack. If you cannot break the grip within 1-2 seconds, tap immediately. Do not attempt to outrun a locked-in heel hook through rotation, as this accelerates knee damage.",
-        "answer_line": "Strip cupping hand, rotate knee in",
+        "answer": "Tap immediately: the grip is closed and the rotation has started, and heel hooks damage knee ligaments before pain arrives. The time to fight was before the rotation: both hands on the cupping hand that holds your heel, your trapped knee turned inward toward your opposite hip. Do not attempt to outrun a locked-in heel hook through rotation, as this accelerates knee damage.",
+        "answer_line": "Tap at once, the rotation is on",
         "distractors": {
           "plausible": [
             "Pull your leg straight to escape",

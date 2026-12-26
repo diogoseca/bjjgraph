@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice Kimura Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Kimura setup from Shoulder of Justice bottom. Learn recognition cues, arm protection strategies, and escape timing to prevent Kimura Trap establishment."
+description: "Pain in the jaw makes your arm reach out, and the Shoulder of Justice Kimura Setup waits for that. Clamp your near elbow to your ribs and grip your own lapel."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Kimura setup from Shoulder of Justice bottom. Learn rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice Kimura Setup Defender",
-  "description": "Defend the Kimura setup from Shoulder of Justice bottom. Learn recognition cues, arm protection strategies, and escape timing to prevent Kimura Trap establishment.",
+  "description": "Pain in the jaw makes your arm reach out, and the Shoulder of Justice Kimura Setup waits for that. Clamp your near elbow to your ribs and grip your own lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend the Kimura setup from Shoulder of Justice bottom. Learn rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

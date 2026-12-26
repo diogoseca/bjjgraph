@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Knee on Belly Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the armbar from knee on belly. Step-by-step execution guide covering grip control, leg positioning, hip mechanics, and finishing details for this high-percentage submission."
+description: "The Armbar from Knee on Belly punishes a push on your knee: catch that wrist with both hands, swing your far leg over the head, sit back and lift your hips."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
     {
       "@type": "HowToStep",
       "name": "Finish with controlled hip elevation",
-      "text": "With the arm secured and knees tight, finish the armbar by elevating your hips upward into the opponent's elbow joint while keeping their wrist pinned to your chest. The extension should be slow and progressive, applying gradually increasing pressure to the elbow. Your hips are the engine of the finish — push upward through your heels while arching slightly. Control the arm with your chest and hands, not by pulling down with arm strength.",
+      "text": "With the arm secured and knees tight, finish the armbar by elevating your hips upward into the opponent's elbow joint while keeping their wrist pinned to your chest. The extension should be slow and progressive, applying gradually increasing pressure to the elbow. Your hips are the engine of the finish — push upward through your heels while arching slightly. Control the arm with your chest and hands, not by pulling down with arm strength. When the arm is straight, or the elbow gives no more before that, keep your hips at that height and wait for the tap. Then bring your hips down first and open your knees after.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
       "name": "They clasp their hands against your knee-on-belly armbar — what are your two main responses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart using your entire body rather than just finger strength. The second and often more effective response is transitioning to a belly-down armbar by rotating face-down while maintaining the arm. The belly-down position dramatically increases your breaking leverage against clasped hands because your entire body weight rotates into the grip break. Choose belly-down when the standard grip attack fails after two attempts."
+        "text": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart slowly, with your hips still. The second response, when the grip still holds after two attempts, is to let go of the armbar and settle back into knee on belly or side control. Do not turn belly-down onto clasped hands: when they open, the arm shoots straight under your whole weight."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
       "name": "What is the breaking point indicator that tells you the submission is about to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point is indicated by the opponent's elbow clearing your hip line with their arm fully controlled. When their elbow extends past the fulcrum of your hips with their thumb facing the ceiling, progressive hip elevation will create irresistible extension pressure. Tactile indicators include feeling the opponent's arm straighten against your chest pressure, their grip defense weakening, and their body tensing as the joint approaches maximum range. At this point, slow your extension to give adequate tapping time — the joint is seconds from injury."
+        "text": "The breaking point is indicated by the opponent's elbow clearing your hip line with their arm fully controlled. When their elbow extends past the fulcrum of your hips with their thumb facing the ceiling, progressive hip elevation will create irresistible extension pressure. Tactile indicators include feeling the opponent's arm straighten against your chest pressure, their grip defense weakening, and their body tensing as the joint approaches maximum range. At this point, stop the extension, hold, and wait for the tap: the joint is seconds from injury."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
       "name": "How should you apply the finishing extension to minimize injury risk to your training partner?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply the finish by elevating your hips slowly and progressively while keeping the opponent's wrist pinned to your chest. Never jerk, spike, or suddenly extend the arm. Increase pressure gradually over 2-3 seconds, giving your partner adequate time to recognize the submission is locked and tap before reaching the structural limit of the joint. If your partner is not tapping but you feel the arm is near full extension, pause and verbally confirm before continuing. The elbow joint has very limited tolerance for sudden force and can sustain ligament damage in fractions of a second."
+        "text": "Apply the finish by elevating your hips slowly and progressively while keeping the opponent's wrist pinned to your chest. Never jerk, spike, or suddenly extend the arm. Increase pressure gradually over 2-3 seconds, giving your partner adequate time to recognize the submission is locked and tap before reaching the structural limit of the joint. If your partner is not tapping but you feel the arm is near full extension, stop there, hold, and ask them; do not go further. The elbow joint has very limited tolerance for sudden force and can sustain ligament damage in fractions of a second."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Knee on Belly Attacker",
-  "description": "Master attacking the armbar from knee on belly. Step-by-step execution guide covering grip control, leg positioning, hip mechanics, and finishing details for this high-percentage submission.",
+  "description": "The Armbar from Knee on Belly punishes a push on your knee: catch that wrist with both hands, swing your far leg over the head, sit back and lift your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly/Attacker"
     }
   ]
 }
@@ -290,7 +290,7 @@ Attacking the armbar from knee on belly requires converting the opponent's natur
 3. **Step far leg over opponent's head**: While maintaining the two-on-one wrist grip, swing your far leg over the opponent's face and head in one committed arc. Your foot should land on the mat on the far side of their head. Keep your knee close to their ear as you step over, preventing them from turning their head away or sitting up during the transition. (Timing: One fluid motion — hesitation here allows the opponent to retract the arm or turn into you)
 4. **Sit back while pulling arm to chest**: Lower your hips to the mat by sitting back along the opponent's arm, keeping their captured wrist pulled tight to your chest. Your hips should land as close to the opponent's shoulder as possible — any gap between your hips and their shoulder creates space for arm extraction. The arm should be centered across your body with their thumb pointing toward the ceiling. (Timing: Immediately following the leg swing — do not pause between stepping over and sitting back)
 5. **Secure leg position and squeeze knees**: With your hips on the mat, squeeze both knees together tightly around the opponent's upper arm just above the elbow. Your near leg crosses over their torso to prevent them from sitting up, and your far leg presses against the side of their head to prevent them from turning into you. This knee squeeze creates the fulcrum point that makes the finish mechanically sound. (Timing: Simultaneous with sitting back — knees close as hips lower)
-6. **Finish with controlled hip elevation**: With the arm secured and knees tight, finish the armbar by elevating your hips upward into the opponent's elbow joint while keeping their wrist pinned to your chest. The extension should be slow and progressive, applying gradually increasing pressure to the elbow. Your hips are the engine of the finish — push upward through your heels while arching slightly. Control the arm with your chest and hands, not by pulling down with arm strength. (Timing: Slow and progressive — give opponent time to tap before reaching full extension)
+6. **Finish with controlled hip elevation**: With the arm secured and knees tight, finish the armbar by elevating your hips upward into the opponent's elbow joint while keeping their wrist pinned to your chest. The extension should be slow and progressive, applying gradually increasing pressure to the elbow. Your hips are the engine of the finish — push upward through your heels while arching slightly. Control the arm with your chest and hands, not by pulling down with arm strength. When the arm is straight, or the elbow gives no more before that, keep your hips at that height and wait for the tap. Then bring your hips down first and open your knees after. (Timing: Slow and progressive, to a straight arm or the first firm resistance, then hold)
 
 
 </section>
@@ -314,7 +314,7 @@ Attacking the armbar from knee on belly requires converting the opponent's natur
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Knee on Belly?</p>
 
-- **Opponent clasps hands together forming a defensive grip to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. Alternatively, switch to a belly-down armbar rotation by turning face-down, which dramatically increases breaking power against clasped hands. → Leads to [[Positions/Knee on Belly]]
+- **Opponent clasps hands together forming a defensive grip to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. If the grip holds, go back to knee on belly or side control: do not turn face-down onto clasped hands, because the arm shoots straight under your weight when they open. → Leads to [[Positions/Knee on Belly]]
 - **Opponent turns into you and sits up during the leg swing, preventing you from securing the armbar position** (Effectiveness: High) - Your Response: If they sit up early, abandon the armbar and transition back to knee on belly or side control. Use their forward momentum to set up a guillotine or arm triangle if they come forward aggressively. → Leads to [[Positions/Knee on Belly]]
 - **Opponent bridges and rolls toward you during the finishing phase to stack and create space for escape** (Effectiveness: Medium) - Your Response: Keep your near leg heavy across their torso to prevent the roll. If they begin turning, angle your body slightly away from the roll direction and tighten knee squeeze. If they complete the roll, transition to a belly-down armbar finish. → Leads to [[Positions/Closed Guard]]
 - **Opponent retracts arm quickly before wrist capture is secured and recovers guard position** (Effectiveness: Medium) - Your Response: If you lose the arm before committing to the leg swing, do not chase it. Return to knee on belly pressure and wait for the next push reaction. Attempting the armbar without wrist control leads to scrambles and guard recovery. → Leads to [[Positions/Closed Guard]]
@@ -380,7 +380,7 @@ Drill the two-on-one wrist capture and leg swing as isolated movements from stat
 Practice the full sequence from establishing KOB pressure through provoking the push reaction to completing the leg swing. Partner provides the push reaction at realistic timing. Develop the feel for when the arm is committed enough to attack.
 
 **Phase 3: Finishing Mechanics** - Hip elevation and controlled extension
-Focus specifically on the finishing phase: knee squeeze, arm positioning with thumb up, and progressive hip elevation. Partner provides moderate grip defense to develop breaking pressure. Emphasize controlled application speed.
+Focus specifically on the finishing phase: knee squeeze, arm positioning with thumb up, and progressive hip elevation. Partner provides moderate grip defense and lets the grip open slowly, so that the arm never shoots straight. Emphasize controlled application speed.
 
 **Phase 4: Counter Integration** - Responding to defensive reactions during the submission
 Partner defends with realistic counters including clasped hands, bridging, and turning in. Practice grip breaks, belly-down transitions, and knowing when to abandon the armbar and return to positional control.

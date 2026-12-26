@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to 3-4 Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Transition to 3-4 Mount. Learn recognition cues, timing windows for counter-movement, and techniques to prevent the positional adjustment or recover guard."
+description: "Stopping Mount to 3-4 Mount starts when you feel their weight load one side. Frame and hip escape toward the leg coming out, before that foot is posted."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Complete defensive guide against the Transition to 3-4 Mount. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to 3-4 Mount Defender",
-  "description": "Complete defensive guide against the Transition to 3-4 Mount. Learn recognition cues, timing windows for counter-movement, and techniques to prevent the positional adjustment or recover guard.",
+  "description": "Stopping Mount to 3-4 Mount starts when you feel their weight load one side. Frame and hip escape toward the leg coming out, before that foot is posted.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Complete defensive guide against the Transition to 3-4 Mount. Lear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

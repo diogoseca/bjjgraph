@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Recovery to De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Recovery to De La Riva in BJJ. Complete guide to extracting your trapped leg and inserting the DLR hook from leg drag bottom."
+description: "Leg Recovery to De La Riva avoids pulling straight back against the drag. Stiff frames make room, your free leg helps, and the hook goes in without a pause."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Recovery to De La Riva in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Recovery to De La Riva Attacker",
-  "description": "How to execute Leg Recovery to De La Riva in BJJ. Complete guide to extracting your trapped leg and inserting the DLR hook from leg drag bottom.",
+  "description": "Leg Recovery to De La Riva avoids pulling straight back against the drag. Stiff frames make room, your free leg helps, and the hook goes in without a pause.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Recovery to De La Riva in BJJ. Complete guide t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

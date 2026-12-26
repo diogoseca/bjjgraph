@@ -173,6 +173,8 @@ position -> technique -> original position is not a technique self-loop.
   attempt.
   - The emitter prints its classification every run and refuses an examination of zero.
   - It also refuses an absence that would empty its listing's main pass.
+  - In a frame that excludes, a finish that a move lands in while its own origin does not list it is
+    named too: it is reached by its landing and is no card at that origin.
 - Submission family hubs are reference aggregators, not playable technique occurrences.
 
 The intended topology is:
@@ -207,7 +209,9 @@ The compact browser payload can omit a per-frame rate equal to the scalar. Do no
 every generated probability field retains a complete pair just because source uses maps.
 
 Runtime availability is a separate reachability calculation. `frame_reachable` in the Neural
-emitter walks from the standing role nodes. `EXCLUDING_FRAMES` currently applies exclusion to
+emitter walks from the standing role nodes, along the moves a hand deals and into whatever they
+land in: a position or a finish the frame gives a share. `validate:availability` reads every landing
+of a reached move and fails when one leads to a place the frame does not have. `EXCLUDING_FRAMES` currently applies exclusion to
 no-gi; the gi findings are reported rather than used as a blanket legality filter. In the app,
 `rsAllows` and `_rulesetMask` filter consumers. This is not a complete competition-rules engine,
 and a technique's name is not a reliable equipment test.
@@ -669,7 +673,7 @@ artifact it intends to publish.
 - Deploy workflows invoke build steps explicitly rather than calling root `npm run build`.
   Add a new emitted artifact to both workflows as well as the local command.
 - [e2e-full.yml](../.github/workflows/e2e-full.yml) builds one site and runs the complete core
-  suite in five shards on PRs targeting `main` or `dev`, on its weekly schedule, and manually.
+  suite in ten shards on PRs targeting `main` or `dev`, on its weekly schedule, and manually.
 - [ci-validate.yml](../.github/workflows/ci-validate.yml) provides path-filtered PR checks and
   checks on pushes to `dev`. It regenerates Neural data for data-dependent checks but does not
   build the complete Quartz site. Its checks are not interchangeable with deployment checks.

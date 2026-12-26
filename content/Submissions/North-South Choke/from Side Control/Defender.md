@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies."
+description: "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "name": "North-South Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot breathe or feel lightheadedness beginning. Do not wait to see if you can escape — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes."
+        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck. Do not wait to see if you can escape, or for lightheadedness to begin — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "name": "North-South Choke, arm in, no sprawl yet: what's your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Insert your near-side arm inside the choke space to block the carotid compression. Your forearm between the opponent's bicep and your neck prevents the blood choke from engaging. Simultaneously, hip escape aggressively and fight to turn into the attacker to disrupt their base. This is a temporary measure — the arm block buys time but is not sustainable. You must use the window to either escape to guard or force the attacker to abandon the choke and reset to side control."
+        "text": "Insert your near-side arm inside the choke space to block the carotid compression. Your forearm between the opponent's bicep and your neck prevents the blood choke from engaging. Simultaneously, hip escape aggressively and fight to turn into the attacker to disrupt their base. This is a temporary measure: if both sides of your neck are pressed, tap. You must use the window to either escape to guard or force the attacker to abandon the choke and reset to side control."
       }
     }
   ]
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Side Control Defender",
-  "description": "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies.",
+  "description": "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control/Defender"
     }
   ]
 }
@@ -276,7 +276,7 @@ Defending against the North-South Choke from Side Control requires early recogni
 - **When to use**: When the arm thread has already started but is not yet fully locked — you feel the bicep entering under your neck
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Your arm blocks the choking pressure and prevents the blood choke from engaging, buying time to work a more complete escape
-- **Risk**: Your arm may get trapped in an uncomfortable position and the attacker may adjust around it. Not a long-term solution — you must escape the position soon after.
+- **Risk**: Your arm may get trapped in an uncomfortable position and the attacker may adjust around it. Not a long-term solution — use it to get out at once; if both sides of your neck are pressed, tap.
 
 ### 4. Hip escape aggressively toward the attacker's legs and fight to recover closed guard
 
@@ -329,7 +329,7 @@ Frame early against the attacker's hips to prevent the north-south walk. Create 
 ### 1. Waiting too long to defend, attempting to escape only after the choke is locked and pressure applied
 
 - **Consequence**: Once the arm is threaded deep and the attacker is sprawled in position, there are almost no reliable escapes. The blood choke takes effect within seconds, leaving no time for technical escape work.
-- **Correction**: React to the early warning signs — crossface deepening, body rotation starting, near-side arm being cleared. Defend during the transition, not after the lock.
+- **Correction**: React to the early warning signs — crossface deepening, body rotation starting, near-side arm being cleared. Defend during the transition; after the lock, tap.
 
 ### 2. Turning away from the attacker to try to roll out of the choke
 

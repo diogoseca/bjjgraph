@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Shoulder of Justice to Mount transition in BJJ. Complete guide to pressure maintenance, leg stepping mechanics, and securing dominant mount position."
+description: "Shoulder of Justice to Mount pins their near arm and keeps your shoulder pressing while your far leg steps over their torso and your knee finds the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shoulder of Justice to Mount transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice to Mount",
-  "description": "Master the Shoulder of Justice to Mount transition in BJJ. Complete guide to pressure maintenance, leg stepping mechanics, and securing dominant mount position.",
+  "description": "Shoulder of Justice to Mount pins their near arm and keeps your shoulder pressing while your far leg steps over their torso and your knee finds the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Shoulder of Justice to Mount transition in BJJ. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder of Justice to Mount", "item": "https://bjjgraph.org/Transitions/Shoulder-of-Justice-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Shoulder of Justice to Mount transition in BJJ. Complet
   "@type": "DefinedTerm",
   "name": "Shoulder of Justice to Mount",
   "description": "Shoulder of Justice to Mount is a top side-control transition in which the attacker steps the far leg over the supine opponent's torso to secure full mount, exploiting shoulder-pressure-induced defensive collapse to advance into jiu-jitsu's highest-scoring position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pass | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Pass from Half Guard. Complete guide with step-by-step execution, pressure mechanics, and counter strategies for all skill levels."
+description: "For the Underhook Pass, dig under their far arm, put your head on their chest, hold the near hip and flatten them before you pull your trapped leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Pass from Half Guard. Complete guide with ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pass",
-  "description": "Master the Underhook Pass from Half Guard. Complete guide with step-by-step execution, pressure mechanics, and counter strategies for all skill levels.",
+  "description": "For the Underhook Pass, dig under their far arm, put your head on their chest, hold the near hip and flatten them before you pull your trapped leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Underhook Pass from Half Guard. Complete guide with ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Pass", "item": "https://bjjgraph.org/Transitions/Underhook-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Underhook Pass from Half Guard. Complete guide with ste
   "@type": "DefinedTerm",
   "name": "Underhook Pass",
   "description": "The Underhook Pass is a half-guard top guard pass in which the top player secures a deep far-side underhook and crossface to flatten the bottom player, then clears the trapped leg to advance to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

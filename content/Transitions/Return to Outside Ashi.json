@@ -1,6 +1,6 @@
 {
   "name": "Return to Outside Ashi",
-  "description": "Learn Return to Outside Ashi transition from Ushiro. Recapture standard leg entanglement after opponent's inversion. Success: Beginner 30%, Advanced 65%.",
+  "description": "Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. Pin the free leg, then drive the trapped knee back until they face you.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Return to Outside Ashi Attacker",
-    "description": "How to execute Return to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Return to Outside Ashi needs firm inside leg control. Release your outside leg, push their trapped knee back to turn the hips, then cross yours over again.",
     "overview": "Return to Outside Ashi is a positional recapture transition used when an opponent has inverted from a standard ashi-garami position, creating the reversed ushiro configuration. Rather than continuing to attack from the compromised ushiro angle, this technique reverses the opponent's hip rotation and re-establishes the mechanically superior outside ashi-garami position where heel hook and ankle lock mechanics are more straightforward.\n\nThe transition addresses a fundamental problem in leg lock exchanges: when opponents invert to escape, the resulting ushiro configuration changes submission leverage angles and creates escape opportunities. By returning to outside ashi-garami, you restore optimal finishing mechanics while denying the opponent's escape progress. This is particularly valuable when your ushiro control is degrading or when the opponent is successfully working toward turtle recovery.\n\nStrategically, this transition represents a positional improvement rather than a direct submission attempt. While ushiro offers attack opportunities, outside ashi-garami provides superior hip control, clearer heel exposure, and better transition options to saddle or honey hole. Advanced practitioners recognize when maintaining ushiro is disadvantageous and proactively return to outside ashi before losing control entirely. The technique requires understanding both leg entanglement configurations and the biomechanical principles that make outside ashi preferable for most finishing sequences.",
     "key_principles": [
       "Reverse opponent's hip rotation by driving their knee line back toward you rather than following their inversion",
@@ -355,7 +355,7 @@
   },
   "defender": {
     "name": "Return to Outside Ashi Defender",
-    "description": "How to defend against Return to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Halfway out of their leg lock, you face Return to Outside Ashi. Keep spinning, post your free leg on their hip or the mat and guard your heel.",
     "overview": "Defending Return to Outside Ashi requires understanding that your opponent is attempting to reverse your inversion progress and re-establish the mechanically superior outside ashi-garami configuration. As the defender in this scenario, you have partially escaped through inversion from standard ashi-garami into ushiro, and your opponent is now trying to undo that progress by driving your knee line back and repositioning their legs. Your defensive objective is to either maintain the ushiro configuration where their finishing leverage is compromised, complete your escape to turtle or standing, or counter-rotate into 50-50 where you have equal footing.\n\nThe critical defensive window occurs when the attacker releases their outside leg crossing to reposition it. This momentary release of control represents your best opportunity to accelerate escape, extract your trapped leg, or enter counter-entanglement. Recognizing when the attacker begins the transition sequence and responding immediately with continued rotation, posting with your free leg, or counter-gripping their legs determines whether they successfully return to outside ashi or whether you maintain your defensive progress.\n\nDefensive success depends on maintaining the momentum you created during your initial inversion. The attacker's transition relies on your rotation stalling, so continuous movement and active resistance with your free leg prevent them from reversing your hip orientation. Understanding the biomechanical principles that make outside ashi dangerous for you reinforces the urgency of preventing this positional recapture and maintaining whatever escape progress you have achieved.",
     "key_principles": [
       "Maintain continuous rotation momentum from your initial inversion to prevent the attacker from reversing your hip orientation back to standard alignment",

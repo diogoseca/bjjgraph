@@ -4,7 +4,7 @@
 
 ---
 title: "Chair Sit to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Chair Sit to Back in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from turtle."
+description: "To stop Chair Sit to Back from your Turtle, act as their leg threads over your thigh: sit through toward it, drive out or lift their foot off."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Chair Sit to Back in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chair Sit to Back Defender",
-  "description": "How to defend against Chair Sit to Back in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from turtle.",
+  "description": "To stop Chair Sit to Back from your Turtle, act as their leg threads over your thigh: sit through toward it, drive out or lift their foot off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Chair Sit to Back in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

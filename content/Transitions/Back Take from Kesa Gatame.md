@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the scarf hold's inherent back exposure for high-percentage reversals from bottom."
+description: "The Back Take from Kesa Gatame works from underneath, as the pin leaves the top player's back exposed. Frame, hold their far arm, bridge and turn into them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Kesa Gatame",
-  "description": "Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the scarf hold\u0027s inherent back exposure for high-percentage reversals from bottom.",
+  "description": "The Back Take from Kesa Gatame works from underneath, as the pin leaves the top player\u0027s back exposed. Frame, hold their far arm, bridge and turn into them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Kesa-Gatame" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the
   "@type": "DefinedTerm",
   "name": "Back Take from Kesa Gatame",
   "description": "The Back Take from Kesa Gatame is a bottom-player reversal that exploits the scarf hold's exposed back, turning into the opponent and threading behind them to convert one of grappling's most oppressive pins directly into dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Darce Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Front Headlock to Darce in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Front Headlock to Darce, act before the grip locks. Elbows tight, hold their choking arm, and drive into their leg so they cannot circle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Front Headlock to Darce in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Darce Defender",
-  "description": "How to defend against Front Headlock to Darce in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Front Headlock to Darce, act before the grip locks. Elbows tight, hold their choking arm, and drive into their leg so they cannot circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Front Headlock to Darce in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

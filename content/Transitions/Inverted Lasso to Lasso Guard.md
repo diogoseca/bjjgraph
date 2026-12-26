@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso to Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the inverted lasso to lasso guard transition. Step-by-step guide covering grip maintenance, hip mechanics, and safe recovery to upright guard control."
+description: "Inverted Lasso to Lasso Guard is a calm way back upright. Tighten the lasso, place your free foot on their hip and turn your hips toward the lasso side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inverted lasso to lasso guard transition. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso to Lasso Guard",
-  "description": "Master the inverted lasso to lasso guard transition. Step-by-step guide covering grip maintenance, hip mechanics, and safe recovery to upright guard control.",
+  "description": "Inverted Lasso to Lasso Guard is a calm way back upright. Tighten the lasso, place your free foot on their hip and turn your hips toward the lasso side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the inverted lasso to lasso guard transition. Step-by-step 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Lasso to Lasso Guard", "item": "https://bjjgraph.org/Transitions/Inverted-Lasso-to-Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the inverted lasso to lasso guard transition. Step-by-step 
   "@type": "DefinedTerm",
   "name": "Inverted Lasso to Lasso Guard",
   "description": "Inverted Lasso to Lasso Guard is a gi guard-recovery transition where the bottom player rolls from the inverted lasso back to upright standard lasso guard, preserving the shin hook and sleeve grip to reset into fresh sweep and submission angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

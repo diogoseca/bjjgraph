@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand-up Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Technical Stand-up in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Use the Technical Stand-up to get away from an opponent closing in. Watch them the whole time, lift your hips high and finish in a balanced stance."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand-up Attacker",
-  "description": "How to execute Technical Stand-up in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Use the Technical Stand-up to get away from an opponent closing in. Watch them the whole time, lift your hips high and finish in a balanced stance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

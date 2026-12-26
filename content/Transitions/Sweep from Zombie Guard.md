@@ -27,7 +27,7 @@ description: "A sweep from Zombie needs a controlled posting arm and an off-bala
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Zombie Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Zombie-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "A sweep from Zombie needs a controlled posting arm and an off-bala
   "@type": "DefinedTerm",
   "name": "Sweep from Zombie Guard",
   "description": "A sweep from Zombie needs a controlled posting arm and an off-balanced base; the high rubber-guard connection alone does not guarantee a reversal or mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

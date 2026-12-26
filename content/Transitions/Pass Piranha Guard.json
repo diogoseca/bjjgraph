@@ -1,6 +1,6 @@
 {
   "name": "Pass Piranha Guard",
-  "description": "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, posture management, and passing sequences against this advanced lapel-based guard.",
+  "description": "Pass Piranha Guard strips the lapel threaded between their legs. Anchor on the pants, widen your base, clear the most dangerous grip first and pass to the side.",
   "tags": [
     "guard-passing",
     "piranha-guard",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Pass Piranha Guard Attacker",
-    "description": "Complete guide to passing Piranha Guard as the top player. Grip-breaking hierarchy, posture management, and systematic passing methodology against lapel-based guards in gi BJJ.",
+    "description": "Pass Piranha Guard begins by reading the lapel and gripping their pants. Stay wide and low, strip the worst grip, pull the lapel out and step around.",
     "overview": "Passing Piranha Guard from the top position requires a systematic approach that differs fundamentally from standard guard passing. The lapel threading creates a mechanical control system that punishes direct forward pressure and rewards the bottom player's patience. As the passer, you must resist the urge to rush through the guard and instead commit to a disciplined grip-fighting sequence that strips the lapel configuration hierarchically before committing to any passing lane. The key insight is that the pass is won or lost during the grip-fighting phase—once the lapel is cleared, the actual passing mechanics are straightforward lateral passes that most practitioners already possess. Your primary challenge is surviving the sweep and submission threats during the grip-clearing phase while maintaining enough base stability to execute the pass when the window opens.",
     "key_principles": [
       "Strip grips in threat-priority order: neck wraps first, then centerline controls, then leg entanglements, never skip ahead in the hierarchy",
@@ -376,7 +376,7 @@
   },
   "defender": {
     "name": "Pass Piranha Guard Defender",
-    "description": "Defend against Piranha Guard passing in BJJ. Guard retention strategies, sweep timing, and counter-attacks to maintain your lapel guard or reverse position against systematic passers.",
+    "description": "As they try to Pass Piranha Guard, feed the stripped lapel back through your legs. Keep it tight, move your hips and sweep when they commit to one side.",
     "overview": "Defending against a Piranha Guard pass means you are the bottom player maintaining your Piranha Guard while the top player attempts to strip your lapel configuration and pass to side control. Your defensive strategy centers on making the grip-fighting phase as costly as possible for the passer while keeping your attack options active throughout the exchange. The strongest defense is a good offense—constantly threatening sweeps and submissions forces the passer to defend rather than strip grips, extending the engagement in your favor. When the passer does manage to clear your lapel, your recovery plan must activate immediately, transitioning to alternative guards before they can commit to a passing lane. Understanding the passer's grip-clearing hierarchy allows you to predict their next target and pre-position your defenses accordingly.",
     "key_principles": [
       "Maintain constant lapel tension through active grip management and hip positioning, never allowing slack in the collar threading system",

@@ -1,7 +1,7 @@
 {
   "name": "Inside Ashi-Garami to Ushiro Ashi",
   "summary": "Inside Ashi-Garami to Ushiro Ashi is a leg-entanglement transition where the attacker follows the opponent's hip inversion out of standard inside ashi-garami, reorganizing into the reversed ushiro figure-four to preserve heel control and open new finishing angles.",
-  "description": "Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow opponent rotation to maintain leg control and access reversed heel hook finishing angles.",
+  "description": "Inside Ashi-Garami to Ushiro Ashi follows their hips when they roll away. Secure the heel, turn with them and lock your legs again in a reversed figure four.",
   "tags": [
     "leg-entanglement",
     "ashi-garami",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Inside Ashi-Garami to Ushiro Ashi Attacker",
-    "description": "Learn to execute Inside Ashi-Garami to Ushiro Ashi as the attacker. Step-by-step guide covering rotation follow mechanics, heel control retention, and reversed finishing angle establishment.",
+    "description": "With Inside Ashi-Garami to Ushiro Ashi, you turn your body the same way as their hips, cross your outside leg over their knee and slide the inside leg under it.",
     "overview": "The attacker in the Inside Ashi-Garami to Ushiro Ashi transition must convert the opponent's defensive rotation into a positional advancement rather than allowing the escape to succeed. This requires the attacker to read the opponent's hip movement, maintain heel control throughout the rotation, and systematically adapt their leg configuration from the standard inside ashi frame to the reversed ushiro entanglement. The transition rewards sensitivity and timing over explosive movement, as the attacker must flow with the opponent's energy rather than fighting against it. Success depends on maintaining tight leg-to-leg connection and adjusting body angle in real-time as the opponent's hips change orientation.",
     "key_principles": [
       "Follow the rotation rather than fighting it: convert defensive energy into positional advancement by matching opponent's hip movement",
@@ -369,7 +369,7 @@
   },
   "defender": {
     "name": "Inside Ashi-Garami to Ushiro Ashi Defender",
-    "description": "Learn to defend the Inside Ashi-Garami to Ushiro Ashi transition. Recognize the follow attempt, prevent ushiro establishment, and escape to safe positions.",
+    "description": "Meeting Inside Ashi-Garami to Ushiro Ashi, you are rolling out. Turn all the way and fast, reverse the roll or plant your free leg and stand up.",
     "overview": "The defender in the Inside Ashi-Garami to Ushiro Ashi transition faces a critical decision point during their escape from standard inside ashi-garami. The rotation or inversion that initiates this transition is typically a deliberate defensive choice by the trapped person, but when the attacker follows the rotation successfully, the defender ends up in the reversed ushiro entanglement rather than completing their escape. Understanding how to prevent the attacker from establishing ushiro ashi, or how to continue escaping through the reversed position, is essential for any practitioner who uses inversion as a leg lock escape method. The defender must balance the speed of their rotation with awareness of the attacker's follow-through, maintaining heel protection throughout while working systematically to clear the entanglement.",
     "key_principles": [
       "Commit fully to the rotation: halfway inversions are the worst outcome, creating maximum vulnerability with minimum escape progress",

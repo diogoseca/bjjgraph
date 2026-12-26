@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Turtle Bottom position in BJJ. Defensive position with guard recovery focus. Learn escapes, sweeps, and back defense with 45-60% recovery rate at advanced level."
+description: "Turtle Bottom is on hands and knees with the elbows tight to the knees, so no underhook gets in. Leave by Granby Roll to Guard or stand up."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Turtle Bottom position in BJJ. Defensive position with guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Bottom",
-  "description": "Master Turtle Bottom position in BJJ. Defensive position with guard recovery focus. Learn escapes, sweeps, and back defense with 45-60% recovery rate at advanced level.",
+  "description": "Turtle Bottom is on hands and knees with the elbows tight to the knees, so no underhook gets in. Leave by Granby Roll to Guard or stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Turtle Bottom position in BJJ. Defensive position with guar
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Turtle Bottom",
-      "item": "https://bjjgraph.org/Positions/Turtle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Turtle/Bottom"
     }
   ]
 }

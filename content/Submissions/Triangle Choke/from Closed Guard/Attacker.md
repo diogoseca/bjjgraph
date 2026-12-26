@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Triangle Choke from Closed Guard presses your thigh and their own shoulder into the neck. Break their posture, lock your legs and fix your angle."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
     {
       "@type": "HowToStep",
       "name": "Lock the Triangle Configuration",
-      "text": "Bring your shin down in front of opponent's face while maintaining the high position on their shoulder. Your ankle should cross behind your opposite knee to create the triangle lock. The critical detail is that your knee (the choking leg) must be tight against the side of their neck - this creates the choking corner. Pull their trapped arm across their centerline if needed to ensure it's truly isolated inside the triangle. At this point, the triangle is structurally locked but not yet tight.",
+      "text": "Bring your shin down across the back of opponent's neck while maintaining the high position on their shoulder. Your ankle should cross behind your opposite knee to create the triangle lock. The critical detail is that your knee (the choking leg) must be tight against the side of their neck - this creates the choking corner. Pull their trapped arm across their centerline if needed to ensure it's truly isolated inside the triangle. At this point, the triangle is structurally locked but not yet tight.",
       "position": 3
     },
     {
@@ -51,7 +51,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
     {
       "@type": "HowToStep",
       "name": "Final Adjustments and Submission",
-      "text": "If opponent is not tapping, make micro-adjustments: ensure your ankle lock is tight behind your knee, adjust your angle slightly if needed, pull their head lower, or grab your own shin to add more pulling power. Some positions allow you to underhook their far leg to prevent them from standing and to add control. Continue extending your hips and pulling their head until they tap. In training, apply pressure progressively over 5-7 seconds minimum to allow safe tapping. Release immediately upon tap.",
+      "text": "If they are still fighting, make micro-adjustments: ensure your ankle lock is tight behind your knee, adjust your angle slightly if needed, pull their head lower, or grab your own shin to add more pulling power. Some positions allow you to underhook their far leg to prevent them from standing and to add control. Hold with your hips extended and their head pulled down until they tap; if they go limp, let go at once. Apply pressure progressively over 5-7 seconds minimum to allow safe tapping. Release immediately upon tap.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
       "name": "Triangle drilling: what is the release rule when your partner taps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You must release the triangle immediately upon any tap signal - verbal, physical tap with hand or foot, or any distress signal. If your partner goes limp or stops resisting, release immediately even without tap and check their awareness. During application, pressure must be applied progressively over minimum 5-7 seconds in training, never jerking or spiking the choke at full speed. Partner must always have clear access to tap with at least one arm. After release, push opponent's head away gently and allow them to recover posture slowly. Never maintain any pressure after tap or loss of consciousness, and never use competition finishing speed during drilling or positional training."
+        "text": "You must release the triangle immediately upon any tap signal - verbal, physical tap with hand or foot, or any distress signal. If your partner goes limp or stops resisting, release immediately even without tap and check their awareness. During application, pressure must be applied progressively over minimum 5-7 seconds, never jerking or spiking the choke at full speed. Partner must always have clear access to tap with at least one arm. After release, push opponent's head away gently and allow them to recover posture slowly. Never maintain any pressure after tap or loss of consciousness, and never close the triangle fast, in training or in competition."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
       "name": "Triangle, they turn toward your choking leg: what does it expose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent turns toward the choking leg to relieve pressure on their neck, they naturally expose their trapped arm to armbar. To transition: maintain your triangle lock initially, pivot your body to follow their turn while releasing your top leg from across their back, swing that leg over their face and fall back for armbar on the trapped arm. This works because their defensive turn extends and straightens the trapped arm while removing it from defending their neck - they must choose between defending the triangle (keeping arm bent and close) or defending the armbar (keeping arm straight and away). This creates a true submission dilemma where defending one attack opens the other."
+        "text": "When opponent turns toward the choking leg to relieve pressure on their neck, they naturally expose their trapped arm to armbar. To transition: maintain your triangle lock initially, pivot your body to follow their turn while releasing your top leg from across their back, swing that leg over their face and lean back for the armbar without pulling on the trapped arm; straighten it slowly only then. This works because their defensive turn extends and straightens the trapped arm while removing it from defending their neck - they must choose between defending the triangle (keeping arm bent and close) or defending the armbar (keeping arm straight and away). This creates a true submission dilemma where defending one attack opens the other."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Closed Guard Attacker",
-  "description": "How to execute Triangle from Closed Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Triangle Choke from Closed Guard presses your thigh and their own shoulder into the neck. Break their posture, lock your legs and fix your angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard/Attacker"
     }
   ]
 }
@@ -275,10 +275,10 @@ The technical execution of the triangle from closed guard requires precise angle
 
 1. **Control and Dominant Angles**: From closed guard, control opponent's posture with collar grip or hand behind their head. Simultaneously control one arm (typically the one you'll trap inside) with your opposite hand gripping their wrist or sleeve. Begin opening your guard while immediately pivoting your hips to create approximately 45-90 degrees of angle relative to opponent's centerline. This angle is critical - if you stay directly underneath them, they can stack you and defend. (Timing: 1-2 seconds)
 2. **Leg Swing and Initial Triangle Frame**: While maintaining wrist/sleeve control of the arm you're trapping inside, swing your same-side leg high over opponent's shoulder and across their back. Your shin should land across their upper back/shoulder blades. The key is to get your leg high on their shoulder, near their neck, not down on their mid-back. Simultaneously use your other leg to create a frame against their far hip to maintain the angle and prevent them from following your movement or stacking you. (Timing: 1 second - must be quick but controlled)
-3. **Lock the Triangle Configuration**: Bring your shin down in front of opponent's face while maintaining the high position on their shoulder. Your ankle should cross behind your opposite knee to create the triangle lock. The critical detail is that your knee (the choking leg) must be tight against the side of their neck - this creates the choking corner. Pull their trapped arm across their centerline if needed to ensure it's truly isolated inside the triangle. At this point, the triangle is structurally locked but not yet tight. (Timing: 1-2 seconds)
+3. **Lock the Triangle Configuration**: Bring your shin down across the back of opponent's neck while maintaining the high position on their shoulder. Your ankle should cross behind your opposite knee to create the triangle lock. The critical detail is that your knee (the choking leg) must be tight against the side of their neck - this creates the choking corner. Pull their trapped arm across their centerline if needed to ensure it's truly isolated inside the triangle. At this point, the triangle is structurally locked but not yet tight. (Timing: 1-2 seconds)
 4. **Angle Adjustment and Posture Control**: Before finishing, ensure your angle is correct - your spine should be perpendicular to opponent's centerline (forming a 'T' shape from above). If you're not at this angle, walk your shoulders and hips to adjust. Simultaneously break opponent's posture by pulling their head down with both hands - grip behind their head, their collar, or control their far arm and pull it across. Their face should be looking at your belly button, not up toward the ceiling. This posture break is essential for the finish. (Timing: 1-2 seconds)
-5. **Hip Extension and Triangle Tightening**: With opponent's posture broken and your angle correct, elevate your hips by driving them toward the ceiling while simultaneously pulling their head down. The choking pressure comes from this hip extension, not from squeezing your legs together laterally. Think about extending your legs straight rather than squeezing them closed. Your choking knee should drive into one side of their neck while their own trapped shoulder drives into the other side, compressing both carotid arteries. (Timing: 3-5 seconds progressive pressure in training)
-6. **Final Adjustments and Submission**: If opponent is not tapping, make micro-adjustments: ensure your ankle lock is tight behind your knee, adjust your angle slightly if needed, pull their head lower, or grab your own shin to add more pulling power. Some positions allow you to underhook their far leg to prevent them from standing and to add control. Continue extending your hips and pulling their head until they tap. In training, apply pressure progressively over 5-7 seconds minimum to allow safe tapping. Release immediately upon tap. (Timing: 2-5 seconds of sustained pressure)
+5. **Hip Extension and Triangle Tightening**: With opponent's posture broken and your angle correct, elevate your hips by driving them toward the ceiling while simultaneously pulling their head down. The choking pressure comes from this hip extension, not from squeezing your legs together laterally. Think about extending your legs straight rather than squeezing them closed. Your choking knee should drive into one side of their neck while their own trapped shoulder drives into the other side, compressing both carotid arteries. (Timing: 3-5 seconds progressive pressure)
+6. **Final Adjustments and Submission**: If they are still fighting, make micro-adjustments: ensure your ankle lock is tight behind your knee, adjust your angle slightly if needed, pull their head lower, or grab your own shin to add more pulling power. Some positions allow you to underhook their far leg to prevent them from standing and to add control. Hold with your hips extended and their head pulled down until they tap; if they go limp, let go at once. Apply pressure progressively over 5-7 seconds minimum to allow safe tapping. Release immediately upon tap. (Timing: 2-5 seconds of sustained pressure)
 
 
 </section>
@@ -304,7 +304,7 @@ The technical execution of the triangle from closed guard requires precise angle
 
 - **Standing up to stack or slam** (Effectiveness: High) - Your Response: Hook opponent's far leg with your bottom arm immediately as they start to stand, preventing them from achieving the base needed to stack effectively. Alternatively, if already standing, release triangle and transition to armbar or sweep rather than risk injury from slam. → Leads to [[Positions/Side Control]]
 - **Posturing up aggressively with arms pushing on hips/knees** (Effectiveness: High) - Your Response: Instead of fighting their posture directly, release one grip to control their far arm and pull it across, using their defensive posture against them. Alternatively, open to armbar transition when they commit to posting both hands. Never allow sustained upright posture as this makes triangle ineffective. → Leads to [[Positions/Closed Guard]]
-- **Turning toward the choking leg to relieve pressure** (Effectiveness: Medium) - Your Response: Follow their turn by adjusting your angle - move your shoulders in the direction they're turning while maintaining triangle lock. You can also transition to armbar on the trapped arm as they turn, or switch to opposite-side triangle if they fully turn out. → Leads to [[Positions/Closed Guard]]
+- **Turning toward the choking leg to relieve pressure** (Effectiveness: Medium) - Your Response: Follow their turn by adjusting your angle - move your shoulders in the direction they're turning with the legs closed but not squeezed while they turn. You can also transition to armbar on the trapped arm as they turn, or switch to opposite-side triangle if they fully turn out. → Leads to [[Positions/Closed Guard]]
 - **Extracting the trapped arm by pulling elbow back** (Effectiveness: Medium) - Your Response: Immediately switch to armbar when they pull their arm back - their extraction attempt pulls their arm into perfect armbar position. Alternatively, overhook their arm and pull it deeper across their centerline before they can fully extract it. → Leads to [[Positions/Closed Guard]]
 - **Defending the choke by tucking chin or grabbing own lapel** (Effectiveness: Low) - Your Response: These are stalling tactics, not escapes. Maintain position, adjust your angle slightly, and ensure proper hip extension. The structural pressure will eventually overcome chin tuck. Against lapel grab, break the grip and immediately pull head lower while extending hips. → Leads to [[game-over]]
 
@@ -347,10 +347,10 @@ The technical execution of the triangle from closed guard requires precise angle
 - **Consequence**: Partner can lose consciousness leading to potential brain injury, or sustain neck/cervical spine injury from excessive pressure
 - **Correction**: Release triangle immediately upon any tap signal or if partner goes limp/stops resisting; check partner's awareness before continuing training
 
-### 7. Jerking or spiking the triangle finish at full speed in training
+### 7. Jerking or spiking the triangle finish at full speed
 
 - **Consequence**: Can cause neck strain, cervical spine injury, or sudden loss of consciousness without warning
-- **Correction**: Always apply pressure progressively over 5-7 seconds minimum in training; partner needs time to recognize pressure and tap safely
+- **Correction**: Always apply pressure progressively over 5-7 seconds minimum; partner needs time to recognize pressure and tap safely
 
 
 
@@ -369,7 +369,7 @@ Partner allows full setup with no resistance. Focus on leg swing height, ankle-b
 Partner provides 30-40% resistance on posture and arm control. Practice the full entry sequence from closed guard: break posture, control wrist, open guard, pivot hips, swing leg, lock triangle. Focus on smooth transitions between each phase rather than speed. Drill entries from multiple grips including collar, sleeve, wrist, and overhook. Partner gives feedback on telegraphing and timing.
 
 **Phase 3: Finishing Under Resistance** - Completing the submission against active defense
-Start with triangle already locked. Partner defends at 60-70% using posture recovery, chin tuck, hand clasping, and turning. Practice angle adjustments, pulling head down against resistance, hip extension mechanics, and grip changes during the finish. Develop the ability to troubleshoot a locked triangle that isn't producing a tap by systematically checking angle, posture, and arm position.
+Start with triangle already locked but not squeezed, and close it slowly only when partner is still; partner taps as soon as both sides of the neck are pressed. Partner defends at 60-70% using posture recovery, chin tuck, hand clasping, and turning. Practice angle adjustments, pulling head down against resistance, hip extension mechanics, and grip changes during the finish. Develop the ability to troubleshoot a locked triangle that isn't producing a tap by systematically checking angle, posture, and arm position.
 
 **Phase 4: Submission Chain Integration** - Triangle-armbar-omoplata transitions and competition application
 Full resistance positional sparring starting from closed guard. Attack triangle and flow to armbar when opponent turns, omoplata when they posture, or sweep when they stack. Develop the ability to read defensive reactions and select the appropriate follow-up within the submission chain. Practice against opponents who know the common defenses and can exploit errors in your setup or finishing mechanics.

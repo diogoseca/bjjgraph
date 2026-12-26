@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata Setup | BJJ Technique | BJJ Graph"
-description: "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock entry combining omoplata with wrist control for compound submission pressure."
+description: "The Tarikoplata Setup leaves Meathook by swinging your hooking leg over their shoulder. Hold the wrist, turn it and drive your hips into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata Setup",
-  "description": "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock entry combining omoplata with wrist control for compound submission pressure.",
+  "description": "The Tarikoplata Setup leaves Meathook by swinging your hooking leg over their shoulder. Hold the wrist, turn it and drive your hips into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tarikoplata Setup", "item": "https://bjjgraph.org/Transitions/Tarikoplata-Setup" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock e
   "@type": "DefinedTerm",
   "name": "Tarikoplata Setup",
   "description": "The Tarikoplata Setup is a 10th Planet shoulder-lock entry from Meathook that threads a leg over the opponent's trapped arm into omoplata position while securing wrist control to add rotational torque and shut down the rolling escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

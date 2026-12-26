@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
-import { barTakes, journey } from "../dsl"
+import { barTakes, foldPractice, journey } from "../dsl"
+import { holdPrice } from "../price-hold"
 
 /** THE EMPTY CARD FRAME (v1.400.0; U266 a, answered 7 Dec 2026, to the question of what shows in the
  * half second before the first practice card, while the planner works). At once, where the card will be, the card's own sheet
@@ -22,10 +23,14 @@ import { barTakes, journey } from "../dsl"
  *      last answer a No, due tomorrow). The first price opens the first card, its deck held; the rest of the price lands and draws
  *      the rows again; then the deck: it is the same card, and Space answers the one on the page. (Until v1.424.4 the landing put
  *      another card there, and 4 held the first one's deck past that swap.)
- *   WHAT HAS BEEN SHOWN STAYS (v1.424.4): in 2 and 4 to 9 every ask shown since the press is logged (`__asks`), and it is one.
+ *   WHAT HAS BEEN SHOWN STAYS (v1.424.4): in 2 and 4 to 10 every ask shown since the press is logged (`__asks`), and it is one.
  *   5 to 9. 1440x900, a first card LATER THAN THE FRAME'S 3 S (v1.424.1; the frame lifts onto the card while its deck is on its
  *      way, 5 and 7, or onto the list while the planner is, 6, 8 and 9): it takes Space as one that comes sooner (5, 6), and it
  *      takes nothing from a player who is writing meanwhile (7, 8, and 9 with a "Guess the moves" card).
+ *   10. 1440x900, a new player, the plan in and its PRICE later than the 3 s (v1.424.6): the frame waits for the price, then opens the
+ *      first card of the plan as it is, and the price landing leaves that card.
+ *   11. 1440x900, a list practised while the first card's deck is on its way (v1.424.6): that deck, landing late, takes no keys from
+ *      the card on the page, whose row has the same id.
  * Read at every change of the drawer from the press (a MutationObserver, after each batch of changes, before the next paint):
  * the sheet's and the bar's boxes (top, left, width, height) within 1 px of the frame's to the end of the read, and no text on
  * screen in them until the first ask is there.
@@ -39,7 +44,7 @@ import { barTakes, journey } from "../dsl"
  *     a Space between the swap and its card reached no card.
  *   - AN APP RACE, "Space: the answer", 0 shown: a chunk landing after the swap drew the replaced row again and took its id
  *     back (`_miniReg["s0"]`), so the keys acted on a card off the page. Fixed in the app (the session row's deck callback:
- *     a row out of the document draws nothing); 4 pins it.
+ *     a row out of the document draws nothing); 11 pins it (4 did, until v1.424.4).
  *   Proof, against the built page: a scratch copy of this file (never committed) holding `landed`'s poll until the late
  *   swap, the order CI met: the old read red 8 of 8 there with CI's record ("Other cards / Armbar from Armbar Control …
  *   Loading", the frame lifted), this one green 30 of 30 there with Chromium's CPU slowed 4x (CDP); this file 5 times over
@@ -58,7 +63,9 @@ import { barTakes, journey } from "../dsl"
  *   S  (v1.401.3) the replaced row's deck drawn again (app.src.jsx, the session row's deck callback without its `isConnected`
  *      test) → 4 at "Space: the answer of the card on the page", 3 of 3, its premise held (the swapped card in the replaced
  *      row's id; #535's reader M1: without it, content could leave S nothing to act on and 4 green). Again on v1.423.0 with 4's
- *      new player: 3 of 3 red at that claim, and 4 green 8 of 8 on this order and 8 of 8 on the one before it
+ *      new player: 3 of 3 red at that claim, and 4 green 8 of 8 on this order and 8 of 8 on the one before it. SINCE v1.424.4 S
+ *      LEAVES 4 GREEN: the card shown stays, so both rows of 4 wait for one deck and the row on the page is drawn last. The test
+ *      it takes out still matters when another session's first row takes the id → 11 at "Space: the answer of the card on the page"
  *   B  (v1.401.3; #535's reader L2) the bar's wait lifted once the planner is in, the sheet's kept (`_paintFrame`) → 1 and 2
  *      at "no text before the ask, and no wait lifted before it", 3 of 3 each; GREEN 6 of 6 under the read before v1.401.3,
  *      which read the sheet's wait only. (A first form, the bar lifted once the session has keys, was red at "the frame is up
@@ -69,6 +76,11 @@ import { barTakes, journey } from "../dsl"
  *   G5 no focus ever (`_ownFocus` returns) → 1, 2, 5, 6   ·   G6 the pressed control not counted as nowhere → 1, 2, 5, 6
  *   G8 the cloze's opener takes it always (master-cloze.src.js) → 9   ·   G9 the card's opener takes it always → 7, 8
  *   On the app before v1.424.1: 5, 8 and 9 red, 6 and 7 green
+ *   v1.424.4, a shown card stays; this file and plan-start-standing.spec.ts, one fault at a time:
+ *   C1 the page never waits for the first price (`_practiceWaits`) → plan-start-standing "a press before the value is priced" at
+ *      both sizes (another place opens first), and 4 at its premise (opened without a price)
+ *   C3 the 3 s lift the frame and open no card (`_unframe` without its `_masterPaint`) → 10 at "the 3 s run out: a card opens"; all
+ *      the others stay green, which is why 10 is here (v1.424.6)
  * NON-KILL (#535's reader, L4): with multiple choice as the answer mode, the replaced row's late `render()` also spent the
  * page's live choices block (app.src.jsx `_mcBlock`). The guard stops that too, but 4 answers in classic mode, so no test here
  * goes red on that half alone.
@@ -310,6 +322,65 @@ test.describe("1440x900, mouse", () => {
     await barTakes(page); await page.keyboard.press("Space")
     await expect(page.locator(answers), "Space: the answer").toHaveCount(1)
     expect(await page.evaluate(() => (window as W).__neural.practiceOpen()), "and practice still open").toBe(true)
+  })
+
+  test("10: a price later than 3 s: the plan's first card without a price opens then, and stays when the price lands", async ({ page }) => {
+    const priceIn = await holdPrice(page)
+    const j = await boot(page, false)
+    const f = await openFramed(page, j, false)
+    j.releasePayload("app/gameplan.js")
+    const state = () => page.evaluate(() => { const w = window as W, a = w.__neural, s = a._session, v = s.plan && s.plan.visits
+      return { price: s.plan ? s.plan.value.status : "no plan", held: w.__held.length > 0, list: !!s.list, first: v ? v[0].seat : null, open: s.list ? null : s.czOpen ?? a._masterSeatOf(s, s.keys[s.idx]) } })
+    await expect.poll(async () => (await state()).price, { timeout: 10_000, message: "premise: the plan is in, its price is not" }).toBe("pending")
+    const waits = await state()
+    if ((await now(page)).busy !== null) expect([waits.held, waits.list], "premise: the price is held, and the frame waits for it").toEqual([true, true])
+    await expect.poll(async () => { const r = await now(page); return r.ask && r.busy === null && r.barBusy === null }, { timeout: 8_000, message: "the 3 s run out: a card opens" }).toBe(true)
+    const shown = await state()
+    expect([shown.price, shown.held, shown.open], "the first of the plan, still without a price").toEqual(["pending", true, shown.first])
+    const c = await now(page)
+    expect(near(c.sheet, f.sheet) && near(c.bar, f.bar), "in the frame's box").toBe(true)
+    await priceIn()
+    await expect.poll(async () => (await state()).price, { timeout: 30_000, message: "the whole price in" }).toBe("ok")
+    expect(await page.evaluate(() => (window as W).__neural.planSummary().visits[0].seat), "premise: the price puts another place first").not.toBe(shown.open)
+    expect((await state()).open, "the place shown is still the one open").toBe(shown.open)
+    expect(await page.evaluate(() => (window as W).__asks), "one card since the press").toHaveLength(1)
+  })
+
+  test("11: a list practised while the first card's deck is on its way: that deck, landing late, takes no keys from the card on the page", async ({ page }) => {
+    const j = await boot(page, false, true, true), held: (() => void)[] = []
+    let hold = true   // the first card's deck, and what is asked for beside it; a deck asked for later comes at once
+    await page.route(/\/flashcards\/[0-9a-f]{8}\.json/, async (r) => { if (hold) await new Promise<void>((go) => held.push(go)); await r.fallback() })
+    await openFramed(page, j, false)
+    j.releasePayload("app/gameplan.js")
+    const first = () => page.evaluate(() => { const a = (window as W).__neural, s = a._session, m = a._openMini
+      return s && !s.list && m && m.el.isConnected ? { rid: a._focusRow, deck: a.deckStatus(s.keys[s.idx]) } : null })
+    await expect.poll(first, { timeout: 30_000, message: "premise: the first card is open, its deck not in" }).toEqual({ rid: "s0", deck: "loading" })
+    hold = false
+    // a list of one move whose deck nobody has asked for
+    const was = await page.evaluate(() => {
+      const w = window as W, a = w.__neural, key = a._session.keys[a._session.idx]
+      const n = a.nodes.find((x: W, i: number) => { const k = x.ty === "transitions" && a.rsAllowsIdx(i) && a.deckKeyFor(x).key; return k && k !== key && a.deckStatus(k) === "pending" })
+      w.__row = a._openMini.el
+      w.__list = a.newList(); a.addToList(n.id, w.__list)
+      return key as string
+    })
+    // BY A PLAYER'S PRESSES, practice left and the list's own button: the focus goes with them. A call of `openListSession` leaves it on
+    // the Practice button, and Space then presses THAT (the day's practice opens again, on the clean app too: red 3 of 3)
+    await foldPractice(page, false)
+    const id = await page.evaluate(() => (window as W).__list as string), go = page.locator(`[data-list-practice="${id}"]`), door = page.locator(`[data-list-open="${id}"]`)
+    await page.evaluate(() => (window as W).__neural.openPane("explore"))
+    if (!(await go.count())) { await door.scrollIntoViewIfNeeded(); await door.click() }
+    await expect(go, "premise: the open list's own button").toBeVisible(); await go.click()
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { list: !!s.deckList, rid: a._focusRow, deck: a.deckStatus(s.keys[0]), card: !!a._openMini?.el.isConnected, row: (window as W).__row.isConnected } }),
+      { timeout: 30_000, message: "premise: the list's card is on the page, in a row of the same id, and the first card's row is gone" }).toEqual({ list: true, rid: "s0", deck: "ready", card: true, row: false })
+    const shown = page.locator("[data-mini-a]:visible")
+    await expect(shown, "premise: its answer not shown yet").toHaveCount(0)
+    expect(await page.evaluate((k) => (window as W).__neural.deckStatus(k), was), "premise: the first card's deck is still on its way").toBe("loading")
+    held.splice(0).forEach((go) => go())
+    await expect.poll(() => page.evaluate((k) => (window as W).__neural.deckStatus(k), was), { timeout: 30_000, message: "the first card's deck lands" }).toBe("ready")
+    await page.evaluate(() => new Promise((go) => requestAnimationFrame(() => requestAnimationFrame(go))))
+    await page.keyboard.press("Space")
+    await expect(shown, "Space: the answer of the card on the page").toHaveCount(1)
   })
 
   for (const [n, slow, moves] of [["7", "deck", false], ["8", "planner", false], ["9", "planner", true]] as const) test(`${n}: a player who writes meanwhile (the card's ${slow} slow${moves ? ", Guess the moves" : ""}) keeps the focus, and every letter`, async ({ page }) => {

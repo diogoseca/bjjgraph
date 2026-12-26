@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Control | BJJ Position Guide | BJJ Graph"
-description: "Master Anaconda Control in BJJ. Complete guide covering offensive control from top, defensive survival from bottom, and transitions with expert analysis from all perspectives."
+description: "Anaconda Control is a front headlock hold: the top player's arms circle the neck and near arm, and the clasped hands tighten the loop for the anaconda choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Anaconda Control in BJJ. Complete guide covering offensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Control",
-  "description": "Master Anaconda Control in BJJ. Complete guide covering offensive control from top, defensive survival from bottom, and transitions with expert analysis from all perspectives.",
+  "description": "Anaconda Control is a front headlock hold: the top player\u0027s arms circle the neck and near arm, and the clasped hands tighten the loop for the anaconda choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Anaconda Control in BJJ. Complete guide covering offensive 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda Control", "item": "https://bjjgraph.org/Positions/Anaconda-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Anaconda Control in BJJ. Complete guide covering offensive 
   "@type": "DefinedTerm",
   "name": "Anaconda Control",
   "description": "Anaconda Control is a front-headlock submission position where the top player threads an arm under the opponent's near armpit and around the neck, clasping hands into a constricting loop that threatens the anaconda choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

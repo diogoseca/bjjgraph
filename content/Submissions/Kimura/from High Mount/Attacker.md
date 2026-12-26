@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from High Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Attack the Kimura from High Mount with precise figure-four grip mechanics, systematic arm isolation, and counter-strategies for common defensive responses in BJJ."
+description: "For the Kimura from High Mount, pick the most exposed arm. Take the wrist, thread your other hand under that arm, squeeze your elbows in and turn slowly."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure toward the mat",
-      "text": "Begin rotating the defender's wrist toward the mat behind their back using a smooth, progressive arc. The rotation should move their hand in a paintbrush motion toward their hip while their elbow remains pinned to the mat as the fulcrum. Increase pressure gradually in training, allowing your partner time to recognize the submission and tap before the shoulder joint reaches its structural limit.",
+      "text": "Begin rotating the defender's wrist toward the mat behind their back using a smooth, progressive arc. The rotation should move their hand in a paintbrush motion toward their hip while their elbow remains pinned to the mat as the fulcrum. Increase pressure gradually, allowing your partner time to recognize the submission and tap before the shoulder joint reaches its structural limit.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with structural pressure",
-      "text": "Continue the controlled rotation until the opponent taps or you reach the natural endpoint of shoulder internal rotation. Maintain chest pressure on the defender's upper body throughout the entire finishing sequence to prevent them from rolling toward you to relieve rotational pressure on the shoulder. The finishing force comes from your body structure and weight distribution, not from muscular effort in your arms.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Maintain chest pressure on the defender's upper body throughout the entire finishing sequence to prevent them from rolling toward you to relieve rotational pressure on the shoulder. The finishing force comes from your body structure and weight distribution, not from muscular effort in your arms.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "name": "What anatomical structures does the Kimura from High Mount primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura targets the shoulder joint through forced internal rotation, driving the bent forearm and wrist toward the lower back, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The figure-four grip creates a lever that rotates the humerus past its natural range of motion within the glenohumeral socket, with the elbow serving as the fulcrum point. Secondary stress occurs on the bicep tendon and the acromioclavicular joint."
+        "text": "The Kimura targets the shoulder joint through forced internal rotation, driving the bent forearm and wrist toward the lower back, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The figure-four grip creates a lever that rotates the humerus to the end of its range of motion within the glenohumeral socket, with the elbow serving as the fulcrum point. Secondary stress occurs on the bicep tendon and the acromioclavicular joint."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "name": "How do you recognize when the Kimura is approaching the breaking point during application?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point approaches when the defender's forearm passes approximately 90 degrees of rotation behind their back relative to the starting position. You will feel increasing resistance in the figure-four grip as the shoulder capsule tightens, and the defender's body may begin to involuntarily arch or twist. In training, you must slow down significantly before this point and apply pressure progressively, giving your partner clear opportunity to tap before structural damage occurs. Never push through sudden increases in resistance."
+        "text": "The sign to act on is the resistance in the figure-four grip as the shoulder capsule tightens, wherever the defender's forearm is by then. Their body may also begin to arch or twist. Stop there, in competition too, hold, and wait for the tap. Do not go on until the forearm has passed a certain angle: past roughly 90 degrees behind their back the shoulder is close to its breaking point. Never push through sudden increases in resistance."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "name": "Your opponent straightens their arm to break the Kimura angle - what is your immediate response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightened arm is an invitation to transition to the armbar. Immediately step your leg over their head on the trapped arm side while maintaining wrist control, then fall back perpendicular to their body to finish the armbar. The defender has traded one submission threat for another, and the armbar from this position has an even higher success rate because their arm is already extended. Alternatively, if the armbar angle is not available, maintain wrist control and re-bend their arm by driving their elbow back toward the mat."
+        "text": "A straightened arm is an invitation to transition to the armbar. Immediately step your leg over their head on the trapped arm side while maintaining wrist control, then sit back slowly, perpendicular to their body and without lifting: the arm is straight already. The defender has traded one submission threat for another, and the armbar from this position has an even higher success rate because their arm is already extended. Alternatively, if the armbar angle is not available, maintain wrist control and re-bend their arm by pushing their wrist toward their hip. Never press on the elbow of a straight arm: that is an armlock already."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from High Mount Attacker",
-  "description": "Attack the Kimura from High Mount with precise figure-four grip mechanics, systematic arm isolation, and counter-strategies for common defensive responses in BJJ.",
+  "description": "For the Kimura from High Mount, pick the most exposed arm. Take the wrist, thread your other hand under that arm, squeeze your elbows in and turn slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-High-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-High-Mount/Attacker"
     }
   ]
 }
@@ -297,8 +297,8 @@ Attacking the Kimura from High Mount requires securing the figure-four grip on t
 3. **Thread the figure-four grip**: Slide your opposite hand under the defender's trapped arm at the tricep level and grip your own wrist, completing the figure-four lock. Your forearm should press firmly against the back of their tricep near the elbow, creating the lever that will generate rotational force on the shoulder joint. Squeeze your elbows together tightly to eliminate any slack in the grip configuration. (Timing: 1-2 seconds)
 4. **Pin the elbow to the mat as the fulcrum**: Drive the defender's elbow toward the mat beside their head using steady downward pressure through your figure-four grip. This step establishes the critical fulcrum point for the shoulder rotation. Their elbow must be on or near the mat before you begin rotating, otherwise the submission lacks the mechanical advantage needed to finish against a resisting opponent who can still move their arm through space. (Timing: 1-2 seconds)
 5. **Adjust hip position for optimal leverage angle**: Shift your hips slightly toward the trapped arm side, angling your body to maximize rotational leverage while keeping your weight on the defender's chest. This subtle angle change transforms the finish from a muscular pulling motion into a structural rotation where your entire body weight and positioning drive the submission rather than just your arms pulling against the defender's resistance. (Timing: 1 second)
-6. **Apply controlled rotational pressure toward the mat**: Begin rotating the defender's wrist toward the mat behind their back using a smooth, progressive arc. The rotation should move their hand in a paintbrush motion toward their hip while their elbow remains pinned to the mat as the fulcrum. Increase pressure gradually in training, allowing your partner time to recognize the submission and tap before the shoulder joint reaches its structural limit. (Timing: 2-4 seconds)
-7. **Complete the finish with structural pressure**: Continue the controlled rotation until the opponent taps or you reach the natural endpoint of shoulder internal rotation. Maintain chest pressure on the defender's upper body throughout the entire finishing sequence to prevent them from rolling toward you to relieve rotational pressure on the shoulder. The finishing force comes from your body structure and weight distribution, not from muscular effort in your arms. (Timing: 1-2 seconds)
+6. **Apply controlled rotational pressure toward the mat**: Begin rotating the defender's wrist toward the mat behind their back using a smooth, progressive arc. The rotation should move their hand in a paintbrush motion toward their hip while their elbow remains pinned to the mat as the fulcrum. Increase pressure gradually, allowing your partner time to recognize the submission and tap before the shoulder joint reaches its structural limit. (Timing: 2-4 seconds)
+7. **Complete the finish with structural pressure**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Maintain chest pressure on the defender's upper body throughout the entire finishing sequence to prevent them from rolling toward you to relieve rotational pressure on the shoulder. The finishing force comes from your body structure and weight distribution, not from muscular effort in your arms. (Timing: 1-2 seconds)
 
 
 </section>
@@ -322,9 +322,9 @@ Attacking the Kimura from High Mount requires securing the figure-four grip on t
 
 <p class="section-subtitle">How might your opponent defend against Kimura from High Mount?</p>
 
-- **Straightening the trapped arm to break the figure-four angle** (Effectiveness: High) - Your Response: Immediately transition to armbar by stepping over their head and falling back, or switch to a straight armbar from mount since their arm is already extended. The straightened arm is a gift for armbar attacks. → Leads to [[Positions/Mount/High Mount]]
-- **Clasping hands together or gripping own lapel to prevent wrist isolation** (Effectiveness: Medium) - Your Response: Use two-on-one grip breaking by peeling their fingers with both hands, or drive their elbow toward the mat to create a lever that separates the grip. You can also attack the other arm while they commit both hands to defense. → Leads to [[Positions/Mount/High Mount]]
-- **Explosive bridge and roll toward the Kimura side to escape mount** (Effectiveness: Medium) - Your Response: Post your outside foot wide for base when you feel the bridge coming. If they succeed in rolling you, maintain the figure-four grip and finish the Kimura from guard or transition to a sweep from the new position. → Leads to [[Positions/Closed Guard]]
+- **Straightening the trapped arm to break the figure-four angle** (Effectiveness: High) - Your Response: Immediately transition to armbar by stepping over their head and sitting back slowly, or switch to a straight armbar from mount since their arm is already extended. The straightened arm is a gift for armbar attacks. → Leads to [[Positions/Mount/High Mount]]
+- **Clasping hands together or gripping own lapel to prevent wrist isolation** (Effectiveness: Medium) - Your Response: Use two-on-one grip breaking by peeling their fingers with both hands, or drive their elbow toward the mat to create a lever that separates the grip. Stop the moment it opens. You can also attack the other arm while they commit both hands to defense. → Leads to [[Positions/Mount/High Mount]]
+- **Explosive bridge and roll toward the Kimura side to escape mount** (Effectiveness: Medium) - Your Response: Post your outside foot wide for base when you feel the bridge coming. If they succeed in rolling you, maintain the figure-four grip without turning the arm during the roll, and finish the Kimura slowly from guard or transition to a sweep from the new position. → Leads to [[Positions/Closed Guard]]
 - **Tucking the elbow tight to the body and turning away to prevent arm isolation** (Effectiveness: Low) - Your Response: Use your knee to wedge against their elbow and pry the arm away from their body. Alternatively, threaten the back take as they turn away, which forces them to face you and re-expose the arm for the Kimura. → Leads to [[Positions/Mount/High Mount]]
 
 

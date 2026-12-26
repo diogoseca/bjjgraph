@@ -4,7 +4,7 @@
 
 ---
 title: "Back Door Escape from Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Back Door Escape from Half Guard as the bottom player. Step-by-step execution guide with timing, mechanics, and follow-up sequences for escaping flattened half guard to turtle."
+description: "For the Back Door Escape from Half Guard, frame their hip with your forearm and open your legs. Turn away as they shift and post both hands on the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Door Escape from Half Guard Attacker",
-  "description": "Master the Back Door Escape from Half Guard as the bottom player. Step-by-step execution guide with timing, mechanics, and follow-up sequences for escaping flattened half guard to turtle.",
+  "description": "For the Back Door Escape from Half Guard, frame their hip with your forearm and open your legs. Turn away as they shift and post both hands on the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

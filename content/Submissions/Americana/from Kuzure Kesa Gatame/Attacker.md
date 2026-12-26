@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kuzure Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by-step execution, grip mechanics, counter responses, and progressive training drills."
+description: "Your Kuzure Kesa Gatame has isolated the arm, so the Americana needs no fight to separate it. Sit heavy with your hip and pin the wrist by their head."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure and monitor for tap",
-      "text": "Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. Release immediately upon any tap signal and carefully return the arm to neutral.",
+      "text": "Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Leave their hand where the shoulder first gives firm resistance, even if it is not near the hip yet, hold it there and wait for the tap. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. At any tap signal stop the pressure at once, then open the figure-four and carefully return the arm to neutral.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
       "name": "They straighten the trapped arm as you thread the figure-four — what is your adjustment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Abandon the americana and immediately transition to the armbar. Their straightened arm is the exact setup for an armbar finish. Maintain your wrist grip, pivot your hips over their extended arm, and apply downward pressure on the elbow joint. The arm extension that defeats the americana creates a higher-percentage armbar opportunity. This americana-to-armbar chain is the fundamental attacking dilemma from this position."
+        "text": "Abandon the americana and immediately transition to the armbar. Their straightened arm is the exact setup for an armbar finish. Maintain your wrist grip, pivot your hips over their extended arm, and press down on the elbow slowly, until the arm is straight or gives no more before that, where you hold for the tap. The arm extension that defeats the americana creates a higher-percentage armbar opportunity. This americana-to-armbar chain is the fundamental attacking dilemma from this position."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
       "name": "They grab their belt to stop your Kuzure Kesa Gatame Americana — how do you break the grip?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rather than fighting the grip directly with arm strength, use your hip pressure and figure-four leverage to walk their elbow progressively away from their body. As the distance between their hand and belt increases, the grip becomes mechanically unsustainable and breaks under positional pressure. Alternatively, switch your attack angle to the kimura by reversing your grip direction, which exploits their fixed grip commitment by attacking the shoulder from the opposite rotation."
+        "text": "Rather than fighting the grip directly with arm strength, use your hips to walk their elbow slowly away from their body, without turning the arm. As the distance between their hand and belt increases, the grip opens. Stop at that moment, so that the arm does not shoot into the lock. Alternatively, switch your attack angle to the kimura by reversing your grip direction, which exploits their fixed grip commitment by attacking the shoulder from the opposite rotation."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kuzure Kesa Gatame Attacker",
-  "description": "Learn to finish the Americana from Kuzure Kesa Gatame with step-by-step execution, grip mechanics, counter responses, and progressive training drills.",
+  "description": "Your Kuzure Kesa Gatame has isolated the arm, so the Americana needs no fight to separate it. Sit heavy with your hip and pin the wrist by their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kuzure-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kuzure-Kesa-Gatame/Attacker"
     }
   ]
 }
@@ -315,7 +315,7 @@ Attacking with the Americana from Kuzure Kesa Gatame leverages the position's in
 4. **Thread the figure-four grip**: Slide your far-side arm underneath their elbow, threading from the outside inward until you can clasp your own wrist in a figure-four configuration. Keep the wrist pinned with constant downward pressure from your near hand throughout the entire threading process to prevent arm recovery or hitchhiker escape. (Timing: 2-3 seconds for careful threading without losing wrist control)
 5. **Adjust hip angle for optimal leverage**: Shift your hip pressure vector slightly so it drives through their shoulder at approximately 45 degrees toward the mat surface. This angular adjustment maximizes the rotational force you can generate on the glenohumeral joint during the paint and prevents them from absorbing pressure by flattening their shoulder blade. (Timing: 1 second for subtle angle adjustment)
 6. **Paint the arm toward the hip**: Begin sliding their hand along the mat in a controlled arc toward their hip while simultaneously applying upward pressure on their elbow through your figure-four grip. This coordinated dual motion creates external rotation at the shoulder joint that attacks the rotator cuff and capsular ligaments. Move slowly and progressively over three to five seconds. (Timing: 3-5 seconds of progressive pressure)
-7. **Apply finishing pressure and monitor for tap**: Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. Release immediately upon any tap signal and carefully return the arm to neutral. (Timing: Ongoing until tap - maintain controlled pressure throughout)
+7. **Apply finishing pressure and monitor for tap**: Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Leave their hand where the shoulder first gives firm resistance, even if it is not near the hip yet, hold it there and wait for the tap. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. At any tap signal stop the pressure at once, then open the figure-four and carefully return the arm to neutral. (Timing: Slowly to firm resistance, then hold without adding pressure until the tap)
 
 
 </section>
@@ -340,7 +340,7 @@ Attacking with the Americana from Kuzure Kesa Gatame leverages the position's in
 <p class="section-subtitle">How might your opponent defend against Americana from Kuzure Kesa Gatame?</p>
 
 - **Straightening the trapped arm to prevent figure-four threading** (Effectiveness: High) - Your Response: Immediately transition to armbar attack - the extended arm creates a direct armbar entry. Maintain wrist control as you pivot your hips over their arm. The arm extension that defeats the americana is the exact setup for the armbar. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
-- **Gripping own belt, shorts, or opposite wrist to resist the paint** (Effectiveness: Medium) - Your Response: Walk their elbow further from their body using hip pressure and your figure-four leverage to overextend the grip chain. Alternatively, release and attack the kimura by switching your grip direction, which exploits their fixed grip commitment. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
+- **Gripping own belt, shorts, or opposite wrist to resist the paint** (Effectiveness: Medium) - Your Response: Walk their elbow slowly away from their body with your hips, without turning the arm, and stop the moment the grip opens. Alternatively, release and attack the kimura by switching your grip direction, which exploits their fixed grip commitment. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Explosive bridge toward your posting leg to create reversal** (Effectiveness: Medium) - Your Response: Widen your base leg further from their body and drop your head past their far shoulder to redirect bridge force. Maintain hip pressure and let their bridge exhaust their energy while you stay structurally sound. Resume the americana once the bridge subsides. → Leads to [[Positions/Closed Guard]]
 - **Turning into attacker to relieve rotational shoulder pressure** (Effectiveness: Low) - Your Response: Accept their turn as an opportunity - their rotation opens the mount transition. Slide your near knee across their belly while keeping arm control. If they stop turning to prevent mount, resume the americana on the now-repositioned arm. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 

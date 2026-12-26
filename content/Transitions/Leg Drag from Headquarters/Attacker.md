@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the leg drag pass from headquarters. Learn grip sequences, hip mechanics, timing windows, and systematic execution for high-percentage guard passing in BJJ."
+description: "The Leg Drag from Headquarters is driven by your hips, not your arms. Turn your posting foot out, drag as their leg stretches, then close in with your chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the leg drag pass from headquarters. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from Headquarters Attacker",
-  "description": "Complete attacking guide for the leg drag pass from headquarters. Learn grip sequences, hip mechanics, timing windows, and systematic execution for high-percentage guard passing in BJJ.",
+  "description": "The Leg Drag from Headquarters is driven by your hips, not your arms. Turn your posting foot out, drag as their leg stretches, then close in with your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the leg drag pass from headquarters. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

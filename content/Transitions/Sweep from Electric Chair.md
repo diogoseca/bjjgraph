@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Electric Chair | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Electric Chair in BJJ. Complete lockdown sweep guide covering setup, execution mechanics, and defensive counters for all levels."
+description: "In the Sweep from Electric Chair you hold the lockdown, an underhook and their near ankle. Extend your hips, then drive them over and follow them on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Electric Chair in BJJ. Complete lockdown swe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Electric Chair",
-  "description": "Master the Sweep from Electric Chair in BJJ. Complete lockdown sweep guide covering setup, execution mechanics, and defensive counters for all levels.",
+  "description": "In the Sweep from Electric Chair you hold the lockdown, an underhook and their near ankle. Extend your hips, then drive them over and follow them on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Electric Chair in BJJ. Complete lockdown swe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Electric Chair", "item": "https://bjjgraph.org/Transitions/Sweep-from-Electric-Chair" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sweep from Electric Chair in BJJ. Complete lockdown swe
   "@type": "DefinedTerm",
   "name": "Sweep from Electric Chair",
   "description": "The Sweep from Electric Chair is a high-percentage lockdown half-guard reversal that exploits the position's split-or-be-swept dilemma to roll the top player over their trapped leg and arrive in dominant mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

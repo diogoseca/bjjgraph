@@ -39,7 +39,10 @@ test('every available submission has one finish, owned continuations, and named 
     // N4 numbers:480-488,792-800 add the Buggy finish and Invisible Collar Choke.
     // Cross Collar becomes gi-only (:782-790). Net states: gi -1, no-gi 0;
     // keep the complete finish/continuation/defense contract on both frames.
-    assert.equal(subs.length,frame==='gi'?287:254);
+    // no-gi 254 -> 255: Inside Heel Hook from Inside Sankaku, which no position lists in no-gi. The reachability walk now
+    // follows the move that lands in it (Inside Sankaku Heel Hook), so the state a player arrives in exists.
+    assert.equal(subs.length,frame==='gi'?287:255);
+    assert.ok(subs.some(s=>s.t==='Inside Heel Hook from Inside Sankaku'),`${frame}: the finish a no-gi move lands in`);
     for(const s of subs) {
       a.currentPos=s.idx; a.playerRole=s.fromRole;
       const own=a.optionsFor(s.idx);

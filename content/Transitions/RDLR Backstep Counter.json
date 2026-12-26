@@ -1,7 +1,7 @@
 {
   "name": "RDLR Backstep Counter",
   "summary": "The RDLR Backstep Counter is a guard pass where the top player arcs the hooked leg backward to clear the Reverse De La Riva hook, removing its rotational control and establishing Headquarters Position for systematic passing.",
-  "description": "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed guide covering backstep mechanics, hook neutralization, and Headquarters establishment.",
+  "description": "The RDLR Backstep Counter beats the hook on your leg by stepping it back in an arc. Strip the ankle grip, load your other leg and settle into Headquarters.",
   "tags": [
     "bjj",
     "transition",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "RDLR Backstep Counter Attacker",
-    "description": "Master the RDLR Backstep Counter from the attacker perspective. Step-by-step guide to neutralizing the Reverse De La Riva hook through precise backstep mechanics, grip management, and Headquarters establishment for systematic guard passing.",
+    "description": "The RDLR Backstep Counter gets you out of Reverse De La Riva from on top. Control their upper body, free your ankle and circle the hooked leg behind you.",
     "overview": "The attacker in the RDLR Backstep Counter is the top player who uses a controlled backward stepping motion to clear the opponent's Reverse De La Riva hook and establish Headquarters Position. Success requires coordinating three simultaneous priorities: maintaining upper body control to prevent inversions, stripping the ankle grip that steers the hook, and executing a precise backstep arc that completely clears the entanglement. The technique rewards patience and mechanical precision over speed, as controlled backsteps maintain base integrity while explosive retreats create distance that the bottom player can exploit for guard recovery or alternative guard entries.",
     "key_principles": [
       "Break or control the ankle grip before initiating the backstep—the ankle grip is the steering mechanism that directs the hook's rotational force and enables sweeps",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "RDLR Backstep Counter Defender",
-    "description": "Defend against the RDLR Backstep Counter in BJJ. Learn recognition cues, guard retention strategies, and counter-techniques to maintain Reverse De La Riva or sweep during backstep attempts.",
+    "description": "To keep your guard against the RDLR Backstep Counter, hold the ankle and turn your hips with the step. Hook again, invert under them or go to X-Guard.",
     "overview": "Defending against the RDLR Backstep Counter requires early recognition of the top player's weight shift and stepping intention, followed by immediate action to either retain the Reverse De La Riva hook or capitalize on the backstep momentum for a sweep. The defender's primary advantage is that the backstep creates a moment of single-leg balance for the top player, providing a window for counter-attacks through inversions, guard transitions, or sweep entries. Success depends on maintaining ankle grip control as the primary steering tool, tracking the stepping leg with active hip rotation, and having pre-planned responses for each phase of the backstep sequence rather than passively allowing the hook to be cleared.",
     "key_principles": [
       "Maintain the ankle grip as your primary control tool—it steers the backstep and creates the pulling vector needed for sweeps and guard retention",

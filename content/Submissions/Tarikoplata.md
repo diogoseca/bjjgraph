@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks."
+description: "The Tarikoplata is a shoulder lock from guard that grows out of the Omoplata. Wrist control adds a second lever and answers the posture and roll escapes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Tarikoplata",
-  "description": "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks.",
+  "description": "The Tarikoplata is a shoulder lock from guard that grows out of the Omoplata. Wrist control adds a second lever and answers the posture and roll escapes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Tarikoplata", "item": "https://bjjgraph.org/Submissions/Tarikoplata" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@type": "DefinedTerm",
   "name": "Tarikoplata",
   "description": "The Tarikoplata is an advanced compound shoulder lock from guard that fuses omoplata mechanics with a wrist-control lever, torquing the shoulder joint and rotator cuff simultaneously to defeat the posture and roll escapes that beat a standard omoplata.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

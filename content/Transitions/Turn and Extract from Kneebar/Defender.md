@@ -4,7 +4,7 @@
 
 ---
 title: "Turn and Extract from Kneebar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the turn and extract escape from kneebar control. Learn to recognize rotation cues, maintain finishing pressure, and transition to saddle when escape is attempted."
+description: "Hold on to the knee when they try the Turn and Extract from Kneebar. Follow the turn with your hips, never with a jerk, or thread your legs into a saddle."
 ---
 
 
@@ -20,7 +20,7 @@ description: "Counter the turn and extract escape from kneebar control. Learn to
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Tighten grip and drive hips forward aggressively to maintain extension angle",
+      "name": "Tighten grip and follow with your hips, firmly and without a jerk, to maintain extension angle",
       "text": "Immediately upon feeling the initial hip rotation or weight shift signaling the escape attempt If successful: Escape is stopped and kneebar control is maintained or deepened, potentially allowing a finish",
       "position": 1
     },
@@ -67,15 +67,15 @@ description: "Counter the turn and extract escape from kneebar control. Learn to
       "name": "They start rotating out of your kneebar and your grip slips. What adjustment do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately drive your hips forward to increase the extension angle while squeezing your elbows tighter together around the leg. If the grip is truly slipping past recovery, transition to saddle by threading your legs during their rotation rather than fighting a losing grip battle. The rotation actually creates an opportunity for saddle entry because their turning motion opens space for your legs to thread through. Convert their escape attempt into your positional improvement rather than losing everything."
+        "text": "Immediately follow their turn with your hips to keep the extension angle, firmly and without a jerk, while squeezing your elbows tighter together around the leg. If the grip is truly slipping past recovery, transition to saddle by threading your legs during their rotation rather than fighting a losing grip battle. The rotation actually creates an opportunity for saddle entry because their turning motion opens space for your legs to thread through. Convert their escape attempt into your positional improvement rather than losing everything."
       }
     },
     {
       "@type": "Question",
-      "name": "How does your kneebar control differ against a turn and extract versus a straighten leg defense?",
+      "name": "They turn out of your kneebar, to turtle or half guard: what differs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Against a turn and extract, focus on preventing hip rotation by keeping your leg entanglement tight around their thigh and driving hips forward to maintain the extension angle. Against a straighten leg defense, focus on arm grip positioning and breaking their knee bend through pulling mechanics. The key difference is the direction of defensive force: the turn and extract comes from lateral rotation while the straighten leg defense is direct linear resistance. Against the turn, your legs control their hips; against the straighten leg, your arms control the finish angle."
+        "text": "The hold is the same: in both escapes they bend the knee and turn toward you, so keep your hips tight to the knee and follow the turn. Only the way out differs. In the turn and extract they post their hands and go to turtle. In the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name, they come up into half guard top, so let go early and set your guard."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Counter the turn and extract escape from kneebar control. Learn to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn and Extract from Kneebar Defender",
-  "description": "Counter the turn and extract escape from kneebar control. Learn to recognize rotation cues, maintain finishing pressure, and transition to saddle when escape is attempted.",
+  "description": "Hold on to the knee when they try the Turn and Extract from Kneebar. Follow the turn with your hips, never with a jerk, or thread your legs into a saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Counter the turn and extract escape from kneebar control. Learn to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -180,7 +180,7 @@ When your opponent attempts to turn and extract from your kneebar control, your 
 <p class="section-subtitle">What are the key principles for defending Turn and Extract from Kneebar?</p>
 
 - Maintain tight hip connection to the opponent's knee to prevent rotation from collapsing the extension angle
-- Drive hips forward aggressively at the first sign of turning to increase extension pressure and counter the rotation
+- Follow with your hips, firmly and without a jerk, at the first sign of turning: a knee that turns under pressure is easily hurt
 - Control the opponent's free posting arm when possible to limit their base options for the escape
 - Keep grip configuration tight with elbows squeezed together to resist the extraction force
 - Anticipate the turn direction and use it to transition to saddle or alternative leg attacks rather than fighting the rotation head-on
@@ -195,7 +195,7 @@ When your opponent attempts to turn and extract from your kneebar control, your 
 
 <p class="section-subtitle">What can you do to defend against Turn and Extract from Kneebar?</p>
 
-### 1. Tighten grip and drive hips forward aggressively to maintain extension angle
+### 1. Tighten grip and follow with your hips, firmly and without a jerk, to maintain extension angle
 
 - **When to use**: Immediately upon feeling the initial hip rotation or weight shift signaling the escape attempt
 - **Targets**: [[Positions/Kneebar Control]]
@@ -235,7 +235,7 @@ When your opponent attempts to turn and extract from your kneebar control, your 
 
 ### → [[Positions/Kneebar Control]]
 
-Maintain tight grip with elbows squeezed together and drive hips forward aggressively at the first sign of rotation, keeping the extension angle intact and the leg trapped before the opponent can generate enough turning momentum
+Maintain tight grip with elbows squeezed together and follow with your hips, firmly and without a jerk, at the first sign of rotation, keeping the extension angle intact and the leg trapped before the opponent can generate enough turning momentum
 
 ### → [[Positions/Ashi Garami/Saddle]]
 
@@ -254,7 +254,7 @@ Use the opponent's rotation momentum to thread your legs into saddle configurati
 ### 1. Passively holding the kneebar grip without actively driving hips forward when rotation begins
 
 - **Consequence**: Opponent's explosive hip rotation generates enough momentum to overcome the static grip, and the leg is extracted
-- **Correction**: Actively drive hips forward and squeeze elbows tight together at the first tactile cue of hip rotation, matching their movement with increased pressure
+- **Correction**: Follow with your hips and squeeze elbows tight together at the first tactile cue of hip rotation, matching their movement without a jerk
 
 ### 2. Failing to recognize the escape attempt until the rotation is already well underway
 

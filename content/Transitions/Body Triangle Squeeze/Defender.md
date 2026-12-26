@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Squeeze Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and survive the body triangle squeeze submission in BJJ. Recognition cues, breathing management, systematic escape sequences, and defensive positioning strategies."
+description: "Caught in the Body Triangle Squeeze, guard your neck first. Breathe with your chest, turn toward the triangle leg and attack the foot locked behind their knee."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Squeeze Defender",
-  "description": "Defend and survive the body triangle squeeze submission in BJJ. Recognition cues, breathing management, systematic escape sequences, and defensive positioning strategies.",
+  "description": "Caught in the Body Triangle Squeeze, guard your neck first. Breathe with your chest, turn toward the triangle leg and attack the foot locked behind their knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

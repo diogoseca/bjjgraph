@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Double Unders Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Double Unders entry from Open Guard bottom in BJJ. Recognize the scoop, frame before the stack, fight the underhooks, and prevent the dominant control."
+description: "To stop Open Guard to Double Unders, react once your feet are cleared. Keep a foot or knee framing on the passer so both arms cannot get under you."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Double Unders Defender",
-  "description": "How to defend the Double Unders entry from Open Guard bottom in BJJ. Recognize the scoop, frame before the stack, fight the underhooks, and prevent the dominant control.",
+  "description": "To stop Open Guard to Double Unders, react once your feet are cleared. Keep a foot or knee framing on the passer so both arms cannot get under you.",
   "alternateName": ["Double Unders Entry", "Double Underhook Stack Entry"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

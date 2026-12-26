@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Surviving the Rear Naked Choke Setup starts with both your hands on the choking arm. Tuck your chin, slide your hips away or turn in to face them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke Setup Defender",
-  "description": "How to defend against Rear Naked Choke Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Surviving the Rear Naked Choke Setup starts with both your hands on the choking arm. Tuck your chin, slide your hips away or turn in to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

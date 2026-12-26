@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Mounted Crucifix | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from mounted crucifix in BJJ. Complete guide to arm extraction, hip movement timing, and escape sequences from this dominant control."
+description: "Hip Escape from Mounted Crucifix bridges toward your trapped arms, then shifts your hips as you come down, loosening their legs so the arms can slide out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from mounted crucifix in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Mounted Crucifix",
-  "description": "Master the hip escape from mounted crucifix in BJJ. Complete guide to arm extraction, hip movement timing, and escape sequences from this dominant control.",
+  "description": "Hip Escape from Mounted Crucifix bridges toward your trapped arms, then shifts your hips as you come down, loosening their legs so the arms can slide out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip escape from mounted crucifix in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Mounted Crucifix", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Mounted-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the hip escape from mounted crucifix in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Hip Escape from Mounted Crucifix",
   "description": "The Hip Escape from Mounted Crucifix is a bottom escape that pairs an explosive directional bridge with a sharp lateral hip shift to free the leg-trapped arms and downgrade the position back to standard mount bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

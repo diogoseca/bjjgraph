@@ -1,7 +1,7 @@
 {
   "name": "Counter Roll from Matrix",
   "summary": "The Counter Roll from Matrix is a contingency bail-out in Brazilian Jiu-Jitsu that redirects a defended Matrix back take's rotational momentum into capturing the opponent's near leg, recovering to half guard bottom rather than conceding turtle.",
-  "description": "Master the Counter Roll from Matrix in BJJ. Complete guide to redirecting failed back take momentum into half guard recovery with expert analysis.",
+  "description": "Counter Roll from Matrix is the bail out when your back take stalls. Keep the shoulder down, swing your legs low and catch their near leg instead.",
   "tags": [
     "counter roll",
     "matrix escape",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Counter Roll from Matrix Attacker",
-    "description": "Learn to execute the Counter Roll from Matrix. Step-by-step guide to redirecting defended back take attempts into half guard recovery with timing and grip details.",
+    "description": "Counter Roll from Matrix is for when your spin to the back is stopped: pivot on the posted shoulder, swing your legs down and clamp their near thigh.",
     "overview": "The Counter Roll from Matrix attacker executes a mid-rotation redirect when their Matrix back take has been defended. Rather than fighting a losing battle for back control against a prepared opponent, the attacker uses remaining rotational momentum to capture the opponent's near leg and establish half guard bottom. This requires reading the defense in real-time, making a split-second decision to change trajectory, and executing the leg capture with precision while maintaining continuous motion. The technique transforms a defensive failure into an immediate offensive platform, preserving initiative and preventing positional catastrophe that would result from stalling in an inverted position.",
     "key_principles": [
       "Read defensive resistance early and commit to the counter roll the moment your Matrix rotation meets significant opposition rather than forcing a failing path",

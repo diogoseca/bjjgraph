@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Baratoplata Setup in BJJ. Recognition cues, defensive options, and escape strategies from rotational shoulder lock."
+description: "Break up the Baratoplata Setup while their arm is still threading. Straighten yours and posture up, stack into them or turn your shoulder away from the lock."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Baratoplata Setup in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baratoplata Setup Defender",
-  "description": "How to defend against Baratoplata Setup in BJJ. Recognition cues, defensive options, and escape strategies from rotational shoulder lock.",
+  "description": "Break up the Baratoplata Setup while their arm is still threading. Straighten yours and posture up, stack into them or turn your shoulder away from the lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Baratoplata Setup in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

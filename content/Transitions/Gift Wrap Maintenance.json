@@ -1,7 +1,7 @@
 {
   "name": "Gift Wrap Maintenance",
   "summary": "Gift Wrap Maintenance is the back-control retention transition where the attacker continuously readjusts the trapped-arm wrap, hooks, and chest connection to deny limb recovery and keep the dominant Gift Wrap position alive between submission attempts.",
-  "description": "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, control cycling, and systematic methods to prevent escape from this dominant back position.",
+  "description": "Gift Wrap Maintenance keeps their trapped arm high across the chest while you press your hips in, check your hooks and follow each turn they make.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Gift Wrap Maintenance Attacker",
-    "description": "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master arm trap retention, control cycling, counter-escape mechanics, and systematic pressure application methods.",
+    "description": "Gift Wrap Maintenance is active work: hips into their lower back, chest flat on them, hooks checked, and the trapped arm held high across their chest.",
     "overview": "Maintaining the Gift Wrap from top demands continuous micro-adjustments rather than static holding. The attacker must manage multiple control points simultaneously—wrist grip on the trapped arm, arm threading angle, chest-to-back connection, hook depth, and hip pressure—while reading and preempting the opponent's escape attempts. Effective maintenance creates a stable platform from which every Gift Wrap submission and positional advance becomes available, making it the foundational skill for the entire Gift Wrap attacking system. The attacker who masters maintenance converts a fleeting positional advantage into a sustained submission machine, cycling between offensive threats and control resets until the opponent's defenses collapse under accumulated pressure.",
     "key_principles": [
       "Maintenance is active, not passive—constant micro-adjustments prevent control degradation",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Gift Wrap Maintenance Defender",
-    "description": "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize control adjustments, time arm recovery attempts, and create escape opportunities from this dominant position.",
+    "description": "Under Gift Wrap Maintenance, guard your neck with the free arm and stay on your side. As they adjust, turn the trapped shoulder forward and shrimp that way.",
     "overview": "Defending against Gift Wrap Maintenance requires patience, tactical awareness, and precise timing rather than explosive strength. The attacker is cycling through control adjustments designed to prevent escape, so the defender must identify brief windows during these adjustment phases when control temporarily loosens. Rather than fighting continuously against the arm trap, the defender preserves energy and waits for moments when the attacker shifts weight, adjusts grips, or initiates submission attempts—each of which creates a momentary reduction in overall control that can be exploited for arm recovery or positional escape. The defender who understands the attacker's maintenance cycle can predict these windows and prepare escape mechanics in advance, converting the attacker's systematic approach into a vulnerability.",
     "key_principles": [
       "Patience over panic—forced escape attempts against settled maintenance waste energy and create submission openings",

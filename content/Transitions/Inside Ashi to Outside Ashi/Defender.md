@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi to Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Inside Ashi to Outside Ashi transition. Learn recognition cues, escape timing, and counter-strategies to prevent outside angle establishment."
+description: "Countering Inside Ashi to Outside Ashi, you use the moment their leg triangle opens to pull your leg out, or frame on their hip and turn your knee inward."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Inside Ashi to Outside Ashi transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi to Outside Ashi Defender",
-  "description": "Complete guide to defending the Inside Ashi to Outside Ashi transition. Learn recognition cues, escape timing, and counter-strategies to prevent outside angle establishment.",
+  "description": "Countering Inside Ashi to Outside Ashi, you use the moment their leg triangle opens to pull your leg out, or frame on their hip and turn your knee inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the Inside Ashi to Outside Ashi transi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Toreando Pass from De La Riva",
   "summary": "The Toreando Pass from De La Riva is a mobile, bullfighter-style guard pass that strips the DLR hook and ankle grip, pins both legs, and circles dynamically around them to reach side control.",
-  "description": "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-step guide covering DLR hook removal, grip strategies, and explosive passing to side control.",
+  "description": "The Toreando Pass from De La Riva strips their ankle grip before the hook. Then you grip both pant legs, throw the legs to one side and circle past.",
   "tags": [
     "guard-passing",
     "toreando",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Toreando Pass from De La Riva Attacker",
-    "description": "Complete attacking guide for the Toreando Pass from De La Riva Guard. Master DLR hook removal, grip sequencing, explosive footwork, and pass completion to side control.",
+    "description": "Toreando Pass from De La Riva runs in three parts: clear the hook system, take both pant legs, then flatten their hips and circle around their legs.",
     "overview": "The attacker in the Toreando Pass from De La Riva must execute a precise three-phase sequence: neutralize the DLR control structure, establish bilateral leg control, and complete the pass with explosive lateral movement. The critical insight is that DLR guard depends entirely on the hook-plus-grip system, so systematic dismantling of these controls renders the guard ineffective. The attacker must resist the temptation to rush past the hook removal phase, as attempting to toreando with an active DLR hook creates maximum sweep vulnerability. Instead, the pass should be thought of as a controlled demolition followed by an explosive finishing sprint. Once the grips and hook are cleared, commitment to the lateral passing arc must be total and immediate, as any hesitation allows the guard player to recover their control structure or transition to alternative guards like X-Guard, Single Leg X, or butterfly guard.",
     "key_principles": [
       "Strip the ankle grip before addressing the DLR hook, as the grip powers the hook's off-balancing capability and removing it first weakens the entire guard structure",
@@ -421,7 +421,7 @@
   },
   "defender": {
     "name": "Toreando Pass from De La Riva Defender",
-    "description": "Complete defensive guide against the Toreando Pass from De La Riva. Master retention techniques, counter-transitions, and sweep timing to neutralize speed passing.",
+    "description": "Keeping De La Riva against the Toreando Pass, hold the ankle and hook tight. If the hook goes, take Single Leg X or X-Guard, or insert a knee shield.",
     "overview": "Defending the Toreando Pass from De La Riva Guard requires understanding the attacker's three-phase sequence and developing specific countermeasures for each phase. The first defensive priority is grip retention: maintaining the ankle grip and DLR hook tension makes the toreando structurally impossible, so aggressive grip fighting to preserve these controls is the foundation of all defense. When grips are broken and the hook is cleared, the defender must transition immediately to secondary guard positions rather than attempting to re-establish DLR under compromised conditions. The most effective defenders treat the toreando attempt as an opportunity to transition to X-Guard, Single Leg X, or butterfly guard rather than fighting to maintain a weakened DLR structure. Understanding that the attacker's commitment to lateral movement creates predictable angles allows the defender to time counter-sweeps and guard transitions that exploit the passer's momentum.",
     "key_principles": [
       "Prioritize grip retention above all else, as the ankle grip combined with the DLR hook is your primary defensive structure and the toreando cannot be executed while both are intact",

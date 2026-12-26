@@ -1,7 +1,7 @@
 {
   "name": "Sprawl Defense",
   "summary": "The sprawl is a takedown defense where you explosively drive your hips back and down while shooting your legs away from the attacker's grip, stuffing a double or single leg shot and transitioning to front headlock control.",
-  "description": "Master the sprawl defense in BJJ. Essential takedown defense technique with hip drive, cross-face pressure, and front headlock transitions for competition success.",
+  "description": "With the Sprawl Defense you shoot both legs straight back out of their grip, crossface, wrap the head and drop your hips to keep the shooter flat.",
   "tags": [
     "bjj",
     "takedown-defense",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Sprawl Defense Attacker",
-    "description": "How to execute Sprawl Defense in BJJ. Attacking perspective with setup, execution steps, and counters for takedown defense mastery.",
+    "description": "Sprawl Defense is for a shot at your legs: hips back and down, legs kicked straight out, chest on their back, arm around the head and far arm held.",
     "overview": "The sprawl is the fundamental defensive response to takedown attempts in Brazilian Jiu-Jitsu and wrestling. It involves explosively driving the hips back and down while simultaneously shooting the legs back to prevent an opponent from completing a double leg or single leg takedown. This critical defensive technique transforms a potentially vulnerable position into an offensive opportunity, often transitioning to front headlock control or guillotine attacks. The sprawl's effectiveness lies in its ability to redirect an opponent's forward momentum while creating downward pressure that flattens them to the mat. When executed properly, the sprawl not only defends the takedown but establishes dominant top position, forcing the attacker to carry your weight while you control their head and arm. Mastering the sprawl is essential for maintaining standing position in BJJ, preventing takedowns in competition, and creating offensive opportunities from defensive situations.",
     "key_principles": [
       "Explosive hip extension drives weight onto opponent's back",
@@ -526,7 +526,7 @@
   },
   "defender": {
     "name": "Sprawl Defense Defender",
-    "description": "How to counter the sprawl in BJJ. Strategies for completing takedowns against the sprawl, recovering position, and avoiding front headlock submissions.",
+    "description": "When your shot runs into the Sprawl Defense, protect your neck. Switch to a single leg, bring your hips back under and drive, or let go and stand up.",
     "overview": "As the person shooting the takedown, having your attack met with a sprawl is one of the most common and dangerous defensive scenarios you will face. The sprawl defender's objective is to flatten you to the mat, establish front headlock control, and transition to submissions or dominant position. Your task is to prevent this sequence from completing by maintaining your base, protecting your neck, and either finishing the original takedown or recovering to a safe standing position. Understanding the sprawl from the receiving end is critical because nearly every serious takedown attempt will be met with some form of sprawl defense. The ability to work through an opponent's sprawl separates competent grapplers from elite ones. When an opponent sprawls, they are committing their weight forward and downward - this creates specific vulnerabilities you can exploit if you maintain composure and execute proper technique. The key principle is never to accept the flattened position passively. Every moment you spend flattened under a sprawl brings you closer to front headlock submissions or positional loss. Instead, maintain active hips, protect your neck, and work systematically toward either completing your takedown or recovering to neutral standing.",
     "key_principles": [
       "Protect your neck immediately - tuck chin to chest and fight any arm that wraps around your head to prevent guillotine and front headlock control",

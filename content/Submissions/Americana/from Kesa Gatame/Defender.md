@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for surviving and escaping the Americana from Kesa Gatame. Recognition cues, prevention timing, and escape strategies."
+description: "When someone in Kesa Gatame lets go of your head to thread the figure four, that is your escape window on the Americana. Bridge or free your wrist then."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide for surviving and escaping the Americana 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kesa Gatame Defender",
-  "description": "Complete defensive guide for surviving and escaping the Americana from Kesa Gatame. Recognition cues, prevention timing, and escape strategies.",
+  "description": "When someone in Kesa Gatame lets go of your head to thread the figure four, that is your escape window on the Americana. Bridge or free your wrist then.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide for surviving and escaping the Americana 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kesa-Gatame/Defender"
     }
   ]
 }

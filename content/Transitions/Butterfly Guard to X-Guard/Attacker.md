@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In Butterfly Guard to X-Guard, raise them with both hooks while pulling. When a leg posts, slip underneath, lace your legs around it and hold the ankle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to X-Guard Attacker",
-  "description": "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In Butterfly Guard to X-Guard, raise them with both hooks while pulling. When a leg posts, slip underneath, lace your legs around it and hold the ankle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

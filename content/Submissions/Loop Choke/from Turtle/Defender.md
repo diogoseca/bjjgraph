@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues, collar defense, grip stripping, and escape strategies for the turtled practitioner."
+description: "Defending the Loop Choke from Turtle starts with your chin on your chest and your near hand on the collar. As they commit to the roll, sit out the other way."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues,
       "name": "When should you tap to the loop choke from turtle rather than continue attempting to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries after the attacker has completed the rolling motion with a deep grip and the collar loop is fully cinched around your neck. Once the roll completes with proper mechanics, unconsciousness can occur within 8-12 seconds of full compression, and no effective escape exists from this configuration. The rolling motion creates sudden, powerful collar tension that can compress the carotids rapidly. In training, always err on the side of tapping early rather than trying to ride out a locked choke, as the rolling mechanics can cause faster onset of unconsciousness than static chokes due to the sudden rotational tightening."
+        "text": "You should tap immediately when you feel pressure on both sides of your neck, also while you are both still rolling. Once the roll completes with proper mechanics, unconsciousness can occur within 8-12 seconds of full compression, and no effective escape exists from this configuration. The rolling motion creates sudden, powerful collar tension that can compress the carotids rapidly. Always err on the side of tapping early rather than trying to ride out a locked choke, as the rolling mechanics can cause faster onset of unconsciousness than static chokes due to the sudden rotational tightening."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Turtle Defender",
-  "description": "How to defend the Loop Choke from Turtle in BJJ. Recognition cues, collar defense, grip stripping, and escape strategies for the turtled practitioner.",
+  "description": "Defending the Loop Choke from Turtle starts with your chin on your chest and your near hand on the collar. As they commit to the roll, sit out the other way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle/Defender"
     }
   ]
 }
@@ -286,7 +286,7 @@ Defending the loop choke from turtle requires immediate recognition and proactiv
 <p class="section-subtitle">How do you escape Loop Choke from Turtle?</p>
 
 - Sit out toward the opposite side of the attacker's roll direction as they commit their weight, threading your near leg through to turn and face them, recovering to half guard or closed guard before they can re-establish the choke from the new angle
-- Roll with the attacker's motion but continue rotating past the choke position, using your hands to strip the collar grip during the scramble as both bodies are in motion and grip tension is momentarily disrupted
+- Roll with the attacker's motion but continue rotating past the choke position, using your hands to strip the collar grip during the scramble while the collar is still loose; if it closes on both sides of your neck, tap
 - Drive forward into the attacker to collapse the rolling angle, then use the body contact to work into a front headlock defense or scramble back to feet before the collar grip can be converted into a different choke
 
 
@@ -329,7 +329,7 @@ Prevent the deep collar grip from being established through chin tuck and active
 ### 3. Staying completely flat and passive when feeling the collar tighten, hoping the choke will not work rather than actively escaping
 
 - **Consequence**: Guarantees the choke will reach full pressure because the attacker can complete the rolling motion and finishing sequence without any disruption to their mechanics
-- **Correction**: The moment you feel collar tension increasing, execute an immediate escape action: sit out, drive forward, or stand up. Any movement is better than passivity against an advancing choke. Even a partially successful escape disrupts the rolling mechanics enough to create survival opportunities.
+- **Correction**: The moment you feel collar tension increasing, execute an immediate escape action: sit out, drive forward, or stand up. Move while the collar is still loose; once both sides of your neck are pressed, tap. Even a partially successful escape disrupts the rolling mechanics enough to create survival opportunities.
 
 ### 4. Lifting the chin up to try to look at the attacker and assess their positioning rather than maintaining the tucked chin defense
 
@@ -358,7 +358,7 @@ From turtle bottom, partner repeatedly attempts to insert the deep cross-collar 
 Partner establishes the collar grip at controlled speed from turtle top and begins the rolling motion slowly. Practice timing explosive sit-outs to the moment they commit their weight to the roll. Alternate between sit-out escapes, forward drives, and stand-up attempts to develop multiple response options. Partner applies light collar tension but does not finish the choke. Build the ability to read the attacker's weight commitment and choose the correct escape direction.
 
 **Phase 3: Grips Integration Under Pressure** - Combining collar defense, grip fighting, and escape timing against the complete loop choke sequence
-Partner performs the complete loop choke setup and rolling motion at controlled speed while you practice the full defensive sequence: initial collar defense, grip fighting if the grip is established, and escape timing if the roll begins. Partner applies moderate finishing pressure to create urgency without risk. Develop the ability to chain defensive responses and recognize when to abandon grip fighting in favor of positional escapes.
+Partner performs the complete loop choke setup and rolling motion at controlled speed while you practice the full defensive sequence: initial collar defense, grip fighting if the grip is established, and escape timing if the roll begins. Partner stops when the roll is done and does not close the choke; tap as soon as the collar closes. Develop the ability to chain defensive responses and recognize when to abandon grip fighting in favor of positional escapes.
 
 **Phase 4: Live Defensive Sparring from Turtle** - Defending the loop choke against full resistance within turtle defense scenarios
 Start in turtle bottom against a partner who hunts the loop choke along with other turtle attacks like clock choke, back takes, and front headlock submissions. Defend using all trained responses while also working turtle escapes. Partner uses full resistance and chains the loop choke with alternative attacks. Track how often you prevent the collar grip establishment versus how often you must escape a committed rolling attempt. Build the ability to defend the loop choke as part of a complete turtle survival strategy.

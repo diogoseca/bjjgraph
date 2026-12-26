@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Side Control Top | BJJ Position Guide | BJJ Graph"
-description: "Control twister side control from top position with systematic submission chains. Master leg entanglement, shoulder pressure, and finishing mechanics with expert success rates."
+description: "Twister Side Control Top tangles their legs to hold the hips and drives their near shoulder to the mat. Chain submissions rather than look for a better pin."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Control twister side control from top position with systematic sub
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Side Control Top",
-  "description": "Control twister side control from top position with systematic submission chains. Master leg entanglement, shoulder pressure, and finishing mechanics with expert success rates.",
+  "description": "Twister Side Control Top tangles their legs to hold the hips and drives their near shoulder to the mat. Chain submissions rather than look for a better pin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Control twister side control from top position with systematic sub
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister Side Control Top",
-      "item": "https://bjjgraph.org/Positions/Twister-Side-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Twister-Control/Twister-Side-Control/Top"
     }
   ]
 }

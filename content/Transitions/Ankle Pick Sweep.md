@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Pick Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Ankle Pick Sweep from seated guard. Step-by-step execution with grip control and off-balancing mechanics for sweeping standing opponents."
+description: "The Ankle Pick Sweep works from Seated Guard on a standing passer. Pull their upper body across while your free hand scoops the opposite ankle, then come up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ankle Pick Sweep from seated guard. Step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Pick Sweep",
-  "description": "Master the Ankle Pick Sweep from seated guard. Step-by-step execution with grip control and off-balancing mechanics for sweeping standing opponents.",
+  "description": "The Ankle Pick Sweep works from Seated Guard on a standing passer. Pull their upper body across while your free hand scoops the opposite ankle, then come up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ankle Pick Sweep from seated guard. Step-by-step execut
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Pick Sweep", "item": "https://bjjgraph.org/Transitions/Ankle-Pick-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Ankle Pick Sweep from seated guard. Step-by-step execut
   "@type": "DefinedTerm",
   "name": "Ankle Pick Sweep",
   "description": "The Ankle Pick Sweep is a seated-guard reversal where the bottom player traps a standing opponent's ankle while pulling their upper body diagonally, removing the supporting leg's base to dump them to the mat and come up on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

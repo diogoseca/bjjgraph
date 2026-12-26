@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to disengaging leg entanglements and advancing to half guard through pressure-based passing."
+description: "The Pressure Pass from Leg Knot gives up the leg locks to pass. You set a crossface, put your chest weight forward and slide the trapped knee across to get out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass from Leg Knot",
-  "description": "Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to disengaging leg entanglements and advancing to half guard through pressure-based passing.",
+  "description": "The Pressure Pass from Leg Knot gives up the leg locks to pass. You set a crossface, put your chest weight forward and slide the trapped knee across to get out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Pass from Leg Knot", "item": "https://bjjgraph.org/Transitions/Pressure-Pass-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to
   "@type": "DefinedTerm",
   "name": "Pressure Pass from Leg Knot",
   "description": "Pressure Pass from Leg Knot is a top-side guard pass in which the entangled player abandons leg-lock exchanges, drives a crossface and forward chest weight, then methodically extracts the trapped leg to advance into half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

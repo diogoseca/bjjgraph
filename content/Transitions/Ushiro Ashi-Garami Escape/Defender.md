@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ushiro Ashi-Garami Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control."
+description: "Against the Ushiro Ashi-Garami Escape, hold the outside leg cross and watch their foot. When it relaxes, attack the heel hook, or step through to saddle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ushiro Ashi-Garami Escape in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami Escape Defender",
-  "description": "How to defend against Ushiro Ashi-Garami Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control.",
+  "description": "Against the Ushiro Ashi-Garami Escape, hold the outside leg cross and watch their foot. When it relaxes, attack the heel hook, or step through to saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Ushiro Ashi-Garami Escape in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

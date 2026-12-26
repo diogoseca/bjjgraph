@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Ushiro Ashi | BJJ Technique | BJJ Graph"
-description: "Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow opponent rotation to maintain leg control and access reversed heel hook finishing angles."
+description: "Inside Ashi-Garami to Ushiro Ashi follows their hips when they roll away. Secure the heel, turn with them and lock your legs again in a reversed figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Ushiro Ashi",
-  "description": "Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow opponent rotation to maintain leg control and access reversed heel hook finishing angles.",
+  "description": "Inside Ashi-Garami to Ushiro Ashi follows their hips when they roll away. Secure the heel, turn with them and lock your legs again in a reversed figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Ashi-Garami to Ushiro Ashi", "item": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Ushiro-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow
   "@type": "DefinedTerm",
   "name": "Inside Ashi-Garami to Ushiro Ashi",
   "description": "Inside Ashi-Garami to Ushiro Ashi is a leg-entanglement transition where the attacker follows the opponent's hip inversion out of standard inside ashi-garami, reorganizing into the reversed ushiro figure-four to preserve heel control and open new finishing angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

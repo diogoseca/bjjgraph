@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Double Leg Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "A Double Leg Setup works on their reaction. From a collar tie, you step outside their lead foot, push or pull, lower your hips and let go to shoot in."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Double Leg Setup in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Setup Attacker",
-  "description": "How to execute Double Leg Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "A Double Leg Setup works on their reaction. From a collar tie, you step outside their lead foot, push or pull, lower your hips and let go to shoot in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute Double Leg Setup in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

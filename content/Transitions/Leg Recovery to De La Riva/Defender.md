@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Recovery to De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain leg drag control and prevent DLR hook insertion when opponent attempts guard recovery."
+description: "Stopping Leg Recovery to De La Riva as the top player: drive your hips in, drag the freed leg again before the hook lands, or crossface to Side Control."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Recovery to De La Riva Defender",
-  "description": "How to defend against Leg Recovery to De La Riva in BJJ. Maintain leg drag control and prevent DLR hook insertion when opponent attempts guard recovery.",
+  "description": "Stopping Leg Recovery to De La Riva as the top player: drive your hips in, drag the freed leg again before the hook lands, or crossface to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Frame and Turn",
   "summary": "Frame and Turn is the primary escape from Twister Control bottom, using arm frames and an inward hip turn to systematically reduce spinal rotation and recover Turtle or Half Guard before the twister can be finished.",
-  "description": "Learn Frame and Turn escape from Twister Control. Step-by-step technique to reduce spinal rotation and recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Frame and Turn escapes Twister Control. Build the frames before you move, guard the neck, work the trapped leg free and turn through to reach Turtle.",
   "tags": [
     "bjj",
     "transition",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Frame and Turn Attacker",
-    "description": "How to execute Frame and Turn in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Twister Control.",
+    "description": "Frame and Turn begins with your inside arm framing on their neck. Tuck your chin, free the trapped leg and turn your hips into them to reach Turtle.",
     "overview": "Frame and Turn represents the primary defensive escape sequence from Twister Control Bottom, addressing one of the most mechanically compromised positions in Brazilian Jiu-Jitsu. This technique focuses on systematically reducing spinal rotation through coordinated frame creation and hip turning mechanics, ultimately allowing the bottom player to realign their spine and recover a more defensible position such as Turtle or Half Guard.\n\nThe fundamental challenge when escaping Twister Control is that your spine is rotated with shoulders and hips facing different directions, which compromises your core strength and prevents normal explosive escape movements. Frame and Turn addresses this by creating structural frames that prevent the opponent from deepening their control while simultaneously working to reduce the rotational constraint through calculated hip turning movements. Unlike panic-driven explosive escapes that often increase spinal torque, this technique emphasizes methodical progression through small technical adjustments.\n\nStrategically, Frame and Turn works best when executed early in the Twister Control sequence, before the opponent has fully established their leg control and maximized spinal rotation. The technique creates a systematic pathway out of an otherwise extremely dangerous position, buying time to prevent submission while working toward positional recovery. Success requires patience, composure under significant discomfort, and precise understanding of when to frame, when to turn, and when to commit to the escape movement.",
     "key_principles": [
       "Frame creation precedes movement - establish structural barriers before attempting to turn",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Frame and Turn Defender",
-    "description": "How to defend against Frame and Turn escape in BJJ. Recognition cues, counter-strategies, and retention techniques from Twister Control Top.",
+    "description": "Keeping Twister Control against Frame and Turn starts with your legs. Deepen your hold as they frame, and threaten the neck or back when they turn.",
     "overview": "As the Twister Control top player, your opponent's Frame and Turn escape represents the most systematic threat to your position. Understanding how to recognize, counter, and shut down this escape is essential for maintaining the rotational control that makes Twister Control so dangerous. The defender perspective here is that of the top player who must prevent the bottom player from reducing spinal rotation and recovering to Turtle or Half Guard.\n\nThe Frame and Turn escape follows a predictable sequence: frame creation, leg extraction work, hip turn initiation, and position recovery. Each phase presents specific windows where the top player can intervene to maintain or deepen control. The most critical defensive priority is maintaining leg control, as this is the foundation that preserves spinal rotation. If the bottom player frees their trapped leg, the rotational constraint collapses and the escape becomes nearly unstoppable. Secondary priorities include preventing effective frame creation and punishing the turning motion with submission attempts or back control transitions.\n\nSuccessful defense against Frame and Turn requires constant pressure adjustment and the ability to read the bottom player's escape timeline. Early intervention during the framing phase is far more effective than attempting to recapture control after the turn has begun. The top player should maintain offensive pressure throughout, forcing the bottom player to choose between defending submissions and executing their escape, creating the dilemma-based control that characterizes elite Twister Control play.",
     "key_principles": [
       "Maintain leg control as the highest priority - this preserves the spinal rotation that makes Twister Control effective",

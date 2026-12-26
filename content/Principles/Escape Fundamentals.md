@@ -79,7 +79,7 @@ description: "Escape fundamentals combine threat defense, frames, hip movement, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Escape Fundamentals", "item": "https://bjjgraph.org/Principles/Escape-Fundamentals"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Escape fundamentals combine threat defense, frames, hip movement, 
   "@type": "DefinedTerm",
   "name": "Escape Fundamentals",
   "description": "Escape fundamentals are the shared steps of protecting vulnerable areas, building frames, making space, and recovering a safer position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

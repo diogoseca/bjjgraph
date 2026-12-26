@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back Top | BJJ Position Guide | BJJ Graph"
-description: "Master Seat Belt Control from top back position. Dominant 4-point configuration with 75% retention and high submission rates covering grip maintenance and attacking chains."
+description: "Seat Belt Control Top keeps the hands joined, the chest on the back and the hooks deep. From there go for the Rear Naked Choke or an armbar."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back Top",
-  "description": "Master Seat Belt Control from top back position. Dominant 4-point configuration with 75% retention and high submission rates covering grip maintenance and attacking chains.",
+  "description": "Seat Belt Control Top keeps the hands joined, the chest on the back and the hooks deep. From there go for the Rear Naked Choke or an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Seat Belt Control Back Top",
-      "item": "https://bjjgraph.org/Positions/Seat-Belt-Control-Back-Top"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Seat-Belt-Control-Back/Top"
     }
   ]
 }
@@ -194,7 +194,7 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
 
 <section id="overview" class="content-section">
 
-Seat Belt Control Back Top represents the gold standard configuration for back control, characterized by a diagonal over-under grip across opponent's chest and back combined with both legs hooked inside opponent's thighs. This position scores 4 points in IBJJF competition and offers the highest submission success rates in Brazilian Jiu-Jitsu, particularly for the rear naked choke and various armbar attacks. The seat belt grip configuration creates a powerful control structure that prevents opponent's rotation while enabling smooth transitions between multiple submission threats.
+Seat Belt Control Back Top represents the gold standard configuration for back control, characterized by a diagonal over-under grip across opponent's chest and back combined with both legs hooked inside opponent's thighs. With both hooks in, this position scores 4 points in IBJJF competition, and it offers the highest submission success rates in Brazilian Jiu-Jitsu, particularly for the rear naked choke and various armbar attacks. The seat belt grip configuration creates a powerful control structure that prevents opponent's rotation while enabling smooth transitions between multiple submission threats.
 
 The position's strategic value derives from the combination of grip control, hook placement, and body positioning that severely limits opponent's defensive options while maximizing attacker's offensive opportunities. Unlike other back control configurations, the seat belt specifically uses one arm over opponent's shoulder and the other under their armpit, creating diagonal pressure across their body that is extremely difficult to break. This control framework enables the practitioner to maintain dominant position for extended periods while systematically attacking submissions.
 

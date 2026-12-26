@@ -4,7 +4,7 @@
 
 ---
 title: "Hindu Control to Triangle | BJJ Technique | BJJ Graph"
-description: "The bottom Hindu Control holder uses the taught kick-through response to establish a leg triangle around the neck and one arm, stopping at control before a separate finish."
+description: "Hindu Control to Triangle swaps a leg hold on the head for a triangle. The bottom player kicks a leg through, closes it on neck and arm and stops at control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindu Control to Triangle",
-  "description": "The bottom Hindu Control holder uses the taught kick-through response to establish a leg triangle around the neck and one arm, stopping at control before a separate finish.",
+  "description": "Hindu Control to Triangle swaps a leg hold on the head for a triangle. The bottom player kicks a leg through, closes it on neck and arm and stops at control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hindu Control to Triangle", "item": "https://bjjgraph.org/Transitions/Hindu-Control-to-Triangle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
   "@type": "DefinedTerm",
   "name": "Hindu Control to Triangle",
   "description": "The bottom Hindu Control holder uses the taught kick-through response to establish a leg triangle around the neck and one arm, stopping at control before a separate finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

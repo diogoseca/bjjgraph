@@ -5,7 +5,7 @@ import { heldReward, journey } from "../dsl"
  * THE WIN/LOSE BAR IS RETIRED (WINBAR3, v1.415.0). The owner, 2026-12-22, on "The win/lose bar during a roll": "Retire the bar
  * entirely: with your rule it would never show a number anyway. The Win % on each move card stays". So there is no bar in any state
  * and at any size: no element, no style, no timer, nothing a screen reader reads, nothing that takes a press. What the bar printed,
- * the state's own Win % (V(s)), stays on the cards: under max-win the suggested card's Win % IS it (game-value-live.spec.ts), and the
+ * the state's own Win % (V(s)), stays on the cards: under max-win the suggested card's Win % IS it (hand-sorted.spec.ts), and the
  * film's seat row prints it (`currentWinView`, state-win.spec.ts).
  * This file was winbar-states.spec.ts (WINPRAC, PR #551: the bar away in every practice state and with the drawer open); its state
  * drivers are kept, and each state's claim is now "there is no bar". (One was dropped in v1.415.0 without being named, "a landing with

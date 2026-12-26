@@ -79,7 +79,7 @@ description: "Read weight shifts and defensive reactions, then vary pace so tech
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Timing and Rhythm", "item": "https://bjjgraph.org/Principles/Timing-and-Rhythm"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Read weight shifts and defensive reactions, then vary pace so tech
   "@type": "DefinedTerm",
   "name": "Timing and Rhythm",
   "description": "Timing and rhythm mean coordinating movement with an opponent’s weight shifts and varying your pace to create or use brief openings.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

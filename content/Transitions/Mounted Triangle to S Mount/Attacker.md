@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle to S Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the mounted triangle to S mount transition with systematic leg repositioning, continuous arm control, and precise weight distribution to convert triangle pressure into dominant armbar position."
+description: "When the choke is blocked, Mounted Triangle to S Mount keeps the arm you already trapped. Lean on the shoulder, put one leg over their head and turn side on."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the mounted triangle to S mount transition with systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle to S Mount Attacker",
-  "description": "Execute the mounted triangle to S mount transition with systematic leg repositioning, continuous arm control, and precise weight distribution to convert triangle pressure into dominant armbar position.",
+  "description": "When the choke is blocked, Mounted Triangle to S Mount keeps the arm you already trapped. Lean on the shoulder, put one leg over their head and turn side on.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the mounted triangle to S mount transition with systematic
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

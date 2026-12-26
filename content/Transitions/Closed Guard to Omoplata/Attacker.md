@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Closed Guard to Omoplata starts on your back: control their arm, hip escape to an angle, swing a leg over that shoulder and turn toward their head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Omoplata Attacker",
-  "description": "How to execute Closed Guard to Omoplata in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Closed Guard to Omoplata starts on your back: control their arm, hip escape to an angle, swing a leg over that shoulder and turn toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

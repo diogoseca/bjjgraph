@@ -137,19 +137,19 @@ description: "Defend the Rear Naked Choke from Body Triangle with chin protectio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle/Defender"
     }
   ]
 }
@@ -280,7 +280,7 @@ Defending against the Rear Naked Choke from Body Triangle is among the most dema
 - **When to use**: After successfully stalling the choke and when opponent overcommits to a grip break or adjusts their upper body position
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Fully escapes back control and recovers to closed guard, neutralizing both the choke threat and body triangle
-- **Risk**: If body triangle is still fully locked, the turning motion may increase squeeze pressure and worsen the breathing restriction
+- **Risk**: If body triangle is still fully locked, the turning motion may increase squeeze pressure and worsen the breathing restriction; if the choke is closed too, tap
 
 
 
@@ -336,7 +336,7 @@ Successfully defend all choke attempts through disciplined chin tuck and hand fi
 ### 3. Attempting to fight a fully locked RNC instead of preventing the setup
 
 - **Consequence**: Once the RNC is fully locked with the hand behind the head and body triangle preventing hip movement, escape probability drops below 5% — fighting a locked choke wastes the final seconds before unconsciousness
-- **Correction**: Focus all defensive energy on preventing the choking arm from threading under the chin — hand fight the setup aggressively rather than trying to strip a completed choke
+- **Correction**: Focus all defensive energy on preventing the choking arm from threading under the chin — hand fight the setup aggressively rather than trying to strip a completed choke. Once it is complete, tap
 
 ### 4. Extending the neck and lifting the chin trying to create breathing space
 
@@ -354,7 +354,7 @@ Successfully defend all choke attempts through disciplined chin tuck and hand fi
 <p class="section-subtitle">How do you train defense against Rear Naked Choke from Body Triangle?</p>
 
 **Phase 1: Tap Recognition and Safety** - Understanding when to tap and recognizing choke stages
-Partner applies slow, controlled RNC from body triangle at 30% speed. Practice recognizing the point of no return and tapping before pressure becomes dangerous. Build awareness of the difference between arterial compression sensation and air choke discomfort.
+Partner applies slow, controlled RNC from body triangle at 30% speed. Tap as soon as the lock closes behind your head, before the squeeze. If anything presses the front of your throat, tap at once and say so: the arm sits wrong.
 
 **Phase 2: Hand Fighting Defense Patterns** - Preventing the choke setup through grip defense
 Partner attempts to thread choking arm at 50% speed with body triangle locked. Practice two-on-one wrist control, chin tuck maintenance, and systematic grip fighting patterns. Focus on preventing the arm from advancing rather than escaping a locked choke.
@@ -363,7 +363,7 @@ Partner attempts to thread choking arm at 50% speed with body triangle locked. P
 Start in body triangle with partner alternating between choke attempts and squeeze pressure at 60% intensity. Practice one-handed triangle clearing while maintaining neck defense with the other hand. Build the coordination to address both threats without compromising either defense.
 
 **Phase 4: Full Defensive Rounds** - Complete defensive sequences against increasing resistance
-Three-minute rounds starting from body triangle with partner attacking at progressive intensity. Practice complete defensive sequences from initial chin protection through choke defense to triangle clearing and guard recovery. Track survival time and escape success rate across sessions.
+Three-minute rounds starting from body triangle with partner attacking at progressive intensity. Practice complete defensive sequences from initial chin protection through choke defense to triangle clearing and guard recovery. Track how early you tap to a closed choke and your escape success rate across sessions.
 
 
 

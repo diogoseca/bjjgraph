@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break and Face | BJJ Technique | BJJ Graph"
-description: "Master the Grip Break and Face escape from standing back control. Learn systematic grip fighting and hip rotation to face your opponent with 30-65% success rates."
+description: "Grip Break and Face gets you out of Standing Back Control. Both hands pull the choking arm away, the hips turn at once and you meet them in the Clinch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Grip Break and Face escape from standing back control. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break and Face",
-  "description": "Master the Grip Break and Face escape from standing back control. Learn systematic grip fighting and hip rotation to face your opponent with 30-65% success rates.",
+  "description": "Grip Break and Face gets you out of Standing Back Control. Both hands pull the choking arm away, the hips turn at once and you meet them in the Clinch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Grip Break and Face escape from standing back control. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Break and Face", "item": "https://bjjgraph.org/Transitions/Grip-Break-and-Face" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Grip Break and Face escape from standing back control. 
   "@type": "DefinedTerm",
   "name": "Grip Break and Face",
   "description": "Grip Break and Face is a standing back control escape where the bottom player strips the opponent's harness grip with two-on-one control, then explosively rotates their hips to turn and face them in a neutral clinch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -61,3 +61,41 @@ for (const frame of ["gi", "nogi"]) {
     assert.deepEqual(diff, [], "every other seat: the chance is dev's, byte for byte");
   });
 }
+
+// THE BELT'S POOL NEVER LEAVES THE OPPONENT WITHOUT A MOVE (v1.425.4). In a belt test the opponent goes only for finishes of the
+// belt's pool, and prefers positional moves of it. Where they hold finishes alone and none is in the pool, nothing was left: the
+// test ended on the spot, on points. There, and only there, they play what they hold. Counted here per belt and ruleset over
+// every seat; at every other seat the options are the pool's own, compared against the rule as it stood before, written out below.
+const POOL_LEAVES_NOTHING = {
+  gi: { white: ["Positions/Twister-Control/Bottom"], blue: ["Positions/Twister-Control/Bottom"], purple: [], brown: [], black: [] },
+  nogi: {
+    white: ["Positions/Ashi-Garami/Backside-50-50/Bottom", "Positions/Twister-Control/Bottom"],
+    blue: ["Positions/Ashi-Garami/Backside-50-50/Bottom", "Positions/Twister-Control/Bottom"],
+    purple: ["Positions/Ashi-Garami/Backside-50-50/Bottom"], brown: [], black: [],
+  },
+};
+const belts = JSON.parse(read("source/quartz/static/neural/curriculum.json")).belts;
+for (const frame of ["gi", "nogi"]) {
+  test(`a belt's pool (${frame}): the opponent always has a move; where the pool leaves nothing they play what they hold, elsewhere the pool rules as before`, () => {
+    const a = appFor(frame), rsOk = a._rulesetMask();
+    assert.deepEqual(belts.map((b) => b.id), Object.keys(POOL_LEAVES_NOTHING[frame]), "premise: the five belts");
+    for (const belt of belts) {
+      const names = belt.pool[frame], inPool = (k) => names.includes(a.splitName(a.nodes[k].t).main.toLowerCase());
+      assert.ok(names.length > 10, `premise: ${belt.id} has a pool (${names.length})`);
+      const nothing = []; let swept = 0, kept = 0;
+      for (const s of a.nodes.filter((n) => n.ty === "positions" && (n.role === "top" || n.role === "bottom") && rsOk[n.idx])) {
+        a.playerRole = s.role; a.currentPos = a.canonicalState(s.idx, s.role);
+        if (a.submissionNode(a.nodes[a.currentPos])) continue;
+        swept++;
+        a._beltTest = null; const all = a._oppOptions();
+        a._beltTest = { beltId: belt.id, names }; const now = a._oppOptions();
+        const subs = all.subs.filter(inPool), some = all.trans.filter(inPool), trans = some.length ? some : all.trans;
+        assert.ok(now.subs.length + now.trans.length, `${belt.id}, ${s.id}: the opponent has a move`);
+        if (!subs.length && !trans.length) { nothing.push(a.nodes[a.currentPos].id); assert.deepEqual([now.subs, now.trans], [all.subs, all.trans], `${belt.id}, ${s.id}: what they hold`); }
+        else { kept++; assert.deepEqual([now.subs, now.trans], [subs, trans], `${belt.id}, ${s.id}: the pool rules`); }
+      }
+      assert.ok(swept > 200 && kept > 200, `premise: every seat swept (${swept}, ${kept} by the pool)`);
+      assert.deepEqual(nothing.sort(), POOL_LEAVES_NOTHING[frame][belt.id], `${belt.id}: the seats where the pool leaves nothing`);
+    }
+  });
+}

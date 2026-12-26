@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Grip Break and Posture Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel Grip Break and Posture Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Ringworm Guard."
+description: "The Lapel Grip Break and Posture Recovery starts with a wide base and low hips in Ringworm Guard. Use both hands on their grip and keep your back safe."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lapel Grip Break and Posture Recovery in BJJ. Attac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Grip Break and Posture Recovery Attacker",
-  "description": "How to execute Lapel Grip Break and Posture Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Ringworm Guard.",
+  "description": "The Lapel Grip Break and Posture Recovery starts with a wide base and low hips in Ringworm Guard. Use both hands on their grip and keep your back safe.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Lapel Grip Break and Posture Recovery in BJJ. Attac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

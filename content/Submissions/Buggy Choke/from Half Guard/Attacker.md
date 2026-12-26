@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch."
 ---
 
 
@@ -45,13 +45,13 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
     {
       "@type": "HowToStep",
       "name": "Drive Shoulder and Hip Pressure",
-      "text": "Begin applying the choke by driving your shoulder into the side of their neck while simultaneously pulling with your arms and driving your hips forward. The pressure comes from your entire body rotation, not just arm strength. Your trapped leg should extend slightly to create additional leverage while your free leg hooks over their back or maintains half guard control. This coordinated movement compresses the carotid arteries from multiple angles.",
+      "text": "Begin applying the choke by bringing your shoulder slowly against the side of their neck while pulling with your arms and moving your hips forward. The pressure comes from your entire body rotation, not just arm strength. Your trapped leg should extend slightly to create additional leverage while your free leg hooks over their back or maintains half guard control. This coordinated movement compresses the carotid arteries from multiple angles.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Finish with Core Engagement",
-      "text": "Tighten the choke by squeezing your entire core, engaging your lats, and driving continuous pressure through your shoulder into their neck. Maintain the angle by keeping your head position stable and your hips tight. The finish should feel like you're trying to touch your shoulder to your opposite hip while keeping everything compressed. Watch for the tap and release immediately. If they defend by tucking their chin, maintain pressure and wait for fatigue, or transition to other attacks.",
+      "text": "Tighten the choke slowly with your whole core, your lats and the shoulder at the side of their neck. Maintain the angle by keeping your head position stable and your hips tight. The finish should feel like you're trying to touch your shoulder to your opposite hip while keeping everything compressed. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet. If they defend by tucking their chin, the choke is not closed: improve the position or change to another attack.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Half Guard Attacker",
-  "description": "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard/Attacker"
     }
   ]
 }
@@ -235,7 +235,7 @@ The Buggy Choke is a devastating compression choke originating from half guard b
 
 - Create a tight angle between your body and opponent's neck using leg positioning
 - Trap the opponent's arm to prevent defensive hand fighting and neck protection
-- Drive shoulder pressure into the neck while pulling with the choking arm
+- Bring the shoulder slowly against the side of the neck while pulling with the choking arm
 - Use your legs to control opponent's posture and prevent escape routes
 - Maintain connection between your chest and opponent's trapped shoulder throughout
 - Angle your body to maximize compression on the carotid arteries, not the windpipe
@@ -272,8 +272,8 @@ The Buggy Choke is a devastating compression choke originating from half guard b
 2. **Create the Angle and Trap**: Turn your body into your opponent, creating a sharp angle rather than staying flat. As you turn, thread your inside arm (the arm on the side of your trapped leg) around and behind their head, or trap their far arm so it crosses their own neck. Your goal is to create a position where their own arm contributes to the choke. Use your free hand to control their wrist or sleeve, preventing defensive hand fighting. (Timing: 2-3 seconds to establish proper angle)
 3. **Lock the Grip Configuration**: Secure your choking arm position by grabbing your own leg, your opponent's leg, or establishing a gable grip around their head and shoulder. The exact grip varies based on body proportions and positioning, but the critical element is creating a closed loop that prevents them from swimming their trapped arm free. Your grip should feel secure but not yet applying choking pressure. (Timing: 1-2 seconds for grip establishment)
 4. **Adjust Head Position**: Position your head to the opposite side of where you're choking (if choking from the right, your head goes to their left). This creates the correct angle for carotid compression and prevents them from turning into you to escape. Your ear should be pressed against their shoulder or upper back, creating maximum leverage. Ensure your chin is tucked to protect your own neck if they attempt to counter. (Timing: 1 second for optimal head placement)
-5. **Drive Shoulder and Hip Pressure**: Begin applying the choke by driving your shoulder into the side of their neck while simultaneously pulling with your arms and driving your hips forward. The pressure comes from your entire body rotation, not just arm strength. Your trapped leg should extend slightly to create additional leverage while your free leg hooks over their back or maintains half guard control. This coordinated movement compresses the carotid arteries from multiple angles. (Timing: 3-5 seconds progressive pressure increase)
-6. **Finish with Core Engagement**: Tighten the choke by squeezing your entire core, engaging your lats, and driving continuous pressure through your shoulder into their neck. Maintain the angle by keeping your head position stable and your hips tight. The finish should feel like you're trying to touch your shoulder to your opposite hip while keeping everything compressed. Watch for the tap and release immediately. If they defend by tucking their chin, maintain pressure and wait for fatigue, or transition to other attacks. (Timing: 2-4 seconds to full submission)
+5. **Drive Shoulder and Hip Pressure**: Begin applying the choke by bringing your shoulder slowly against the side of their neck while pulling with your arms and moving your hips forward. The pressure comes from your entire body rotation, not just arm strength. Your trapped leg should extend slightly to create additional leverage while your free leg hooks over their back or maintains half guard control. This coordinated movement compresses the carotid arteries from multiple angles. (Timing: 3-5 seconds progressive pressure increase)
+6. **Finish with Core Engagement**: Tighten the choke slowly with your whole core, your lats and the shoulder at the side of their neck. Maintain the angle by keeping your head position stable and your hips tight. The finish should feel like you're trying to touch your shoulder to your opposite hip while keeping everything compressed. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet. If they defend by tucking their chin, the choke is not closed: improve the position or change to another attack. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -297,11 +297,11 @@ The Buggy Choke is a devastating compression choke originating from half guard b
 
 <p class="section-subtitle">How might your opponent defend against Buggy Choke from Half Guard?</p>
 
-- **Posture up and create space by driving forward** (Effectiveness: High) - Your Response: Maintain your angle by turning harder into them and using your legs to break their posture down. If they successfully create space, transition to sweep attempts or deep half guard recovery. → Leads to [[Positions/Half Guard]]
+- **Posture up and create space by driving the hips back** (Effectiveness: High) - Your Response: Maintain your angle by turning harder into them and using your legs to break their posture down. If they successfully create space, transition to sweep attempts or deep half guard recovery. → Leads to [[Positions/Half Guard]]
 - **Free the trapped arm by swimming or pulling it back** (Effectiveness: High) - Your Response: Immediately tighten your grip on their wrist and use your head position to block their arm extraction. If the arm escapes, switch to alternative half guard attacks like the electric chair or old school sweep. → Leads to [[Positions/Half Guard]]
 - **Turn into the choke to relieve pressure** (Effectiveness: Medium) - Your Response: Use their turning motion to transition to back control or maintain the choke while adjusting your angle. Your leg position should prevent them from completing the turn. → Leads to [[Positions/Half Guard]]
 - **Tuck chin and protect neck with free hand** (Effectiveness: Medium) - Your Response: Maintain pressure and wait for their arm to fatigue from the defensive position. Often you can still get carotid compression despite the chin tuck if your angle is correct. Be patient and maintain position control. → Leads to [[game-over]]
-- **Complete the guard pass to escape the choke angle entirely** (Effectiveness: High) - Your Response: Tighten your half guard hooks and use your free leg to prevent the pass. If they begin completing the pass, you must either finish the choke immediately or abandon it to retain guard. Do not hold a losing grip while they consolidate side control. → Leads to [[Positions/Side Control]]
+- **Complete the guard pass to escape the choke angle entirely** (Effectiveness: High) - Your Response: Tighten your half guard hooks and use your free leg to prevent the pass. If they begin completing the pass, abandon the choke to retain guard; finish only if both sides of the neck are closed already, with the same slow squeeze. Do not hold a losing grip while they consolidate side control. → Leads to [[Positions/Side Control]]
 
 
 </section>
@@ -367,7 +367,7 @@ With a cooperative partner, begin applying light progressive pressure after esta
 Begin from half guard bottom with partner at 60-70% intensity attempting to pass. Work on recognizing the correct timing window to initiate the Buggy Choke setup when opponent commits weight forward. Practice transitioning to electric chair or sweeps when the choke is defended. Develop the instinct for when to commit to the finish versus when to transition.
 
 **Phase 4: Live Application** - Full-speed integration into rolling and competition preparation
-Incorporate the Buggy Choke into regular sparring rounds at full intensity. Track success rates and identify which defensive reactions you encounter most frequently. Refine your finishing mechanics under real resistance and develop your personal grip preferences based on body type. Practice the complete attack chain: entry, choke attempt, transition if defended, secondary attack.
+Incorporate the Buggy Choke into regular sparring rounds at full intensity; the choke itself always closes slowly. Track success rates and identify which defensive reactions you encounter most frequently. Refine your finishing mechanics under real resistance and develop your personal grip preferences based on body type. Practice the complete attack chain: entry, choke attempt, transition if defended, secondary attack.
 
 
 

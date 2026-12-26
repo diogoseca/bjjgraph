@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Backside 50-50 | BJJ Technique | BJJ Graph"
-description: "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. Learn rotational mechanics, inside control, and pressure shifting to gain dominant leg entanglement."
+description: "The 50-50 Guard to Backside 50-50 walks your hips behind your partner while your inside leg stays locked. Then settle control of the knee line."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Backside 50-50",
-  "description": "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. Learn rotational mechanics, inside control, and pressure shifting to gain dominant leg entanglement.",
+  "description": "The 50-50 Guard to Backside 50-50 walks your hips behind your partner while your inside leg stays locked. Then settle control of the knee line.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. L
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Guard to Backside 50-50", "item": "https://bjjgraph.org/Transitions/50-50-Guard-to-Backside-50-50" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. L
   "@type": "DefinedTerm",
   "name": "50-50 Guard to Backside 50-50",
   "description": "The 50-50 Guard to Backside 50-50 transition is a rotational advancement in which the top player walks their hips behind the opponent—pivoting on a locked inside leg—to convert the symmetrical 50-50 entanglement into the dominant, back-facing Backside 50-50.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

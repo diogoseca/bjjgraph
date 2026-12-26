@@ -4,7 +4,7 @@
 
 ---
 title: "Baseball Bat Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke from top positions with tight control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Baseball Bat Choke crosses your hands on the collar as if they held a bat. It is a gi choke from side control, knee-on-belly and other pins."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Baseball Bat Choke",
-  "description": "Master the Baseball Bat Choke in BJJ. Devastating collar choke from top positions with tight control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Baseball Bat Choke crosses your hands on the collar as if they held a bat. It is a gi choke from side control, knee-on-belly and other pins.",
   "alternateName": ["Baseball Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Baseball Bat Choke", "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke" }
   ]
 }
@@ -89,7 +89,7 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
   "@type": "DefinedTerm",
   "name": "Baseball Bat Choke",
   "description": "The Baseball Bat Choke is a gi blood choke that scissors the carotid arteries using crossed, baseball-bat-style collar grips, finished from dominant top pins such as side control, knee-on-belly, north-south, and turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

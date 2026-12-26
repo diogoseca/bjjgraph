@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Learn posture recovery from diamond guard in BJJ. Systematic approach to breaking the overhook-head control frame, restoring upright posture, and neutralizing closed guard offense."
+description: "Posture Recovery from Diamond Guard breaks the head control before the overhook. Circle your head out, post on their hip and drive your hips back to sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn posture recovery from diamond guard in BJJ. Systematic appro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Diamond Guard",
-  "description": "Learn posture recovery from diamond guard in BJJ. Systematic approach to breaking the overhook-head control frame, restoring upright posture, and neutralizing closed guard offense.",
+  "description": "Posture Recovery from Diamond Guard breaks the head control before the overhook. Circle your head out, post on their hip and drive your hips back to sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn posture recovery from diamond guard in BJJ. Systematic appro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn posture recovery from diamond guard in BJJ. Systematic appro
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Diamond Guard",
   "description": "Posture Recovery from Diamond Guard is the top player's defensive sequence to break the overhook and head-control frame, restore upright posture, and escape the diamond's converging pulls back to closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

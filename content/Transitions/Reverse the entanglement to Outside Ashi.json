@@ -1,6 +1,6 @@
 {
   "name": "Reverse the entanglement to Outside Ashi",
-  "description": "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform defensive entanglement into attacking position with systematic hip rotation mechanics.",
+  "description": "Reverse the entanglement to Outside Ashi starts by gripping their far leg. Pump your knee toward your chest and switch your hips to free the trapped leg.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Reverse the entanglement to Outside Ashi Attacker",
-    "description": "How to execute Reverse the entanglement to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Reverse the entanglement to Outside Ashi turns Leg Knot defense into attack. Protect your heel, clear the leg, spin your hips and hook behind their knee.",
     "overview": "Reversing the entanglement to Outside Ashi represents one of the most critical defensive counters in modern leg lock warfare. When caught in Leg Knot Bottom, the practitioner faces immediate submission threats while simultaneously having unique opportunities to invert the positional hierarchy. This technique capitalizes on the inherent instability of the Leg Knot configuration, where neither player has achieved complete dominance, to execute a systematic reversal that transforms defensive crisis into offensive opportunity.\n\nThe reversal mechanics rely on exploiting the transitional nature of Leg Knot position. By controlling the opponent's attacking leg while simultaneously clearing your own trapped leg through precise hip rotation, you create the angle necessary to establish Outside Ashi-Garami. This position grants superior attacking capability with access to heel hooks, ankle locks, and kneebar entries while neutralizing the opponent's previous offensive momentum.\n\nStrategic timing is paramount for this technique. The optimal window occurs when the opponent commits weight forward for a submission attempt or during their transition between leg lock setups. Attempting the reversal while the opponent maintains neutral balance significantly reduces success probability. Advanced practitioners recognize micro-transitions in the opponent's weight distribution and capitalize on these brief windows to execute the reversal with maximum efficiency.",
     "key_principles": [
       "Control the opponent's far leg before initiating any reversal movement to prevent their counter-rotation",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Reverse the entanglement to Outside Ashi Defender",
-    "description": "How to defend against Reverse the entanglement to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Holding Leg Knot Top, you counter Reverse the entanglement to Outside Ashi by hiding your far leg, posting wide, stacking them or moving on to Saddle.",
     "overview": "Defending against the Leg Knot reversal to Outside Ashi requires understanding both the mechanical triggers that enable the reversal and the specific windows where your attacking position becomes vulnerable. As the Leg Knot Top player, you hold the offensive initiative with submission threats, but this advantage can evaporate if you allow the bottom player to control your far leg, establish a hip angle, and execute the hip switch rotation that transforms them from defender to attacker.\n\nThe primary defensive strategy centers on maintaining your entanglement control while denying the bottom player the grips and angles they need. Your leg crossing configuration, forward pressure, and upper body positioning all serve as barriers to the reversal. When you recognize reversal attempts early through specific tactile and visual cues, you can shut them down before they develop momentum. The key insight is that most reversals succeed because the top player was focused exclusively on their own submission attempts and failed to monitor the bottom player's preparatory movements.\n\nEffective defense also requires having contingency plans when partial reversals occur. If the bottom player manages to clear their trapped leg or establish a hip angle, you must decide quickly between re-consolidating your Leg Knot control, advancing to a more dominant position like Saddle, or disengaging to reset. Each response carries different risks, and the correct choice depends on how far the reversal has progressed and what grips remain intact.",
     "key_principles": [
       "Deny the far leg grip by keeping your legs tight and your far knee away from the bottom player's reaching hand",

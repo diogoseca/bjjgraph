@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Overhook Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to overhook guard from closed guard in BJJ. Complete guide covering grip establishment, posture breaking, and offensive control setup."
+description: "Closed Guard to Overhook Guard starts by breaking their posture. When an arm comes forward, wrap over it deeply, grip their back and angle your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to overhook guard from closed guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Overhook Guard",
-  "description": "Master the transition to overhook guard from closed guard in BJJ. Complete guide covering grip establishment, posture breaking, and offensive control setup.",
+  "description": "Closed Guard to Overhook Guard starts by breaking their posture. When an arm comes forward, wrap over it deeply, grip their back and angle your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to overhook guard from closed guard in BJJ. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard to Overhook Guard", "item": "https://bjjgraph.org/Transitions/Closed-Guard-to-Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to overhook guard from closed guard in BJJ. 
   "@type": "DefinedTerm",
   "name": "Closed Guard to Overhook Guard",
   "description": "Closed Guard to Overhook Guard is a grip-change transition where the bottom player threads a deep overhook over one of the top player's arms, converting a neutral closed guard into an asymmetric offensive platform for sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

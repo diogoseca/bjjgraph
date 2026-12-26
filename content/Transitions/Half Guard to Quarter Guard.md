@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Quarter Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, pressure application, and passing progression to advance position."
+description: "Half Guard to Quarter Guard inches your trapped leg past their hips. Crossface, push down the knee shield and use the trapped knee as a wedge against them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Quarter Guard from Half Guard Top. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Quarter Guard",
-  "description": "Master the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, pressure application, and passing progression to advance position.",
+  "description": "Half Guard to Quarter Guard inches your trapped leg past their hips. Crossface, push down the knee shield and use the trapped knee as a wedge against them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Quarter Guard from Half Guard Top. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Quarter Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Quarter-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to Quarter Guard from Half Guard Top. Learn 
   "@type": "DefinedTerm",
   "name": "Half Guard to Quarter Guard",
   "description": "Half Guard to Quarter Guard is a top-side passing transition where the half guard passer incrementally extracts their trapped leg past the bottom player's hip line, reducing the leg entanglement to roughly a quarter and setting up pass completion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

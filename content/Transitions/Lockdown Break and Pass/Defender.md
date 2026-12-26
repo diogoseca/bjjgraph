@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break and Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lockdown Break and Pass in BJJ. Recognition cues, defensive options, and strategies to maintain lockdown control."
+description: "Stopping the Lockdown Break and Pass from the bottom, you guard the foot triangle, threaten the Old School sweep or move under into Deep Half Guard."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Lockdown Break and Pass in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break and Pass Defender",
-  "description": "How to defend against Lockdown Break and Pass in BJJ. Recognition cues, defensive options, and strategies to maintain lockdown control.",
+  "description": "Stopping the Lockdown Break and Pass from the bottom, you guard the foot triangle, threaten the Old School sweep or move under into Deep Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Lockdown Break and Pass in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

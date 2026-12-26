@@ -67,7 +67,7 @@ description: "Defend the cross collar choke from 3-4 mount with proven grip-stri
       "name": "What is the safest approach to tapping when caught in a cross collar choke from 3-4 mount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately and clearly as soon as you feel choking pressure compressing your carotid arteries or when you recognize that both grips are set deep and you cannot strip them. Use a firm, repeated hand tap on the attacker's body or the mat, combined with a verbal tap saying 'tap.' Blood chokes can cause unconsciousness within 5-10 seconds of full application, so there is no benefit to enduring a fully locked choke. Tap early in training to protect long-term brain health."
+        "text": "Tap immediately and clearly as soon as you feel choking pressure compressing your carotid arteries or when you recognize that both grips are set deep and you cannot strip them. Use a firm, repeated hand tap on the attacker's body or the mat, combined with a verbal tap saying 'tap.' Blood chokes can cause unconsciousness within 5-10 seconds of full application, so there is no benefit to enduring a fully locked choke. Tap early to protect long-term brain health."
       }
     },
     {
@@ -121,19 +121,19 @@ description: "Defend the cross collar choke from 3-4 mount with proven grip-stri
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from 3-4 Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-3-4-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-3-4-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-3-4-Mount/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slide from Jailbreak in BJJ. Complete passing guide with execution steps, defensive counters, and training drills for this advanced technique."
+description: "The Knee Slide from Jailbreak passes by driving your angled knee across the thigh line of their extended leg, pinning with your hips and ending in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slide from Jailbreak in BJJ. Complete passing guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Jailbreak",
-  "description": "Master the Knee Slide from Jailbreak in BJJ. Complete passing guide with execution steps, defensive counters, and training drills for this advanced technique.",
+  "description": "The Knee Slide from Jailbreak passes by driving your angled knee across the thigh line of their extended leg, pinning with your hips and ending in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Slide from Jailbreak in BJJ. Complete passing guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slide from Jailbreak", "item": "https://bjjgraph.org/Transitions/Knee-Slide-from-Jailbreak" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Knee Slide from Jailbreak in BJJ. Complete passing guid
   "@type": "DefinedTerm",
   "name": "Knee Slide from Jailbreak",
   "description": "The Knee Slide from Jailbreak is a half-guard pass where the top player threads a diagonally-angled knee through the bottom player's extended-leg Jailbreak configuration to clear the legs and consolidate side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

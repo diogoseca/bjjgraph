@@ -1,7 +1,7 @@
 {
   "name": "SLX to Ashi Garami",
   "summary": "SLX to Ashi Garami is a leg-entanglement transition that converts Single Leg X-Guard control into Inside Ashi-Garami by securing heel control before threading the inside leg across the opponent's hip, opening direct leg-lock attacks.",
-  "description": "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning from Single Leg X-Guard to Inside Ashi-Garami for systematic leg lock attack entries.",
+  "description": "SLX to Ashi Garami leaves Single Leg X for a leg lock position. You take their heel, release your hip hook, fall to your side and lay a leg across their hip.",
   "tags": [
     "bjj",
     "transition",
@@ -125,7 +125,7 @@
   ],
   "attacker": {
     "name": "SLX to Ashi Garami Attacker",
-    "description": "Complete attacker guide for the SLX to Ashi Garami transition. Step-by-step execution, grip transfers, timing windows, and follow-up attacks from Inside Ashi-Garami.",
+    "description": "SLX to Ashi Garami turns a sweeping guard into a leg attack. Control their heel before your hip hook lets go, then fall to your side and clamp their leg.",
     "overview": "As the attacker executing the SLX to Ashi Garami transition, your objective is to convert your Single Leg X-Guard control into a dedicated leg attack position. You are shifting from a position primarily designed for sweeping into one optimized for leg lock submissions. The critical challenge is maintaining continuous control of the opponent's trapped leg throughout the positional change, particularly during the brief window when your hip hook is removed and your legs are being repositioned. Success depends on precise grip sequencing—securing heel control before releasing structural hooks—and on reading the opponent's weight distribution to select the optimal moment for transition. The transition opens the entire leg lock system for follow-up attacks, making the quality of your initial ashi garami establishment directly determine your submission success rate.",
     "key_principles": [
       "Secure heel control before removing hip hook—never release structural control without first establishing grip control on the target leg",
@@ -406,7 +406,7 @@
   },
   "defender": {
     "name": "SLX to Ashi Garami Defender",
-    "description": "Complete defensive guide against SLX to Ashi Garami. Recognition cues, prevention tactics, and escape strategies to avoid leg lock entanglements from Single Leg X-Guard.",
+    "description": "As they go from SLX to Ashi Garami on your leg, strip the heel grip with both hands, drop your hips when the hip hook leaves or step over to pass.",
     "overview": "As the defender against the SLX to Ashi Garami transition, you are in Single Leg X-Guard Top with one leg trapped in the opponent's hooks. Your opponent is attempting to convert their SLX control into Inside Ashi-Garami, which would give them direct access to dangerous leg lock submissions. Your defensive priorities are hierarchical: first, prevent the heel grip from being established; second, if the grip is secured, prevent the leg repositioning that converts SLX to ashi; third, if the transition begins, extract your leg before the entanglement is completed. Understanding the attacker's sequencing allows you to target the weakest moments in their transition—particularly the brief window when they remove their hip hook and their structural control is temporarily compromised. Proactive defense that disrupts the transition before it begins is far more effective than reactive escapes after ashi garami is established.",
     "key_principles": [
       "Address heel control immediately—once the opponent grips your heel, every subsequent defense becomes exponentially harder",

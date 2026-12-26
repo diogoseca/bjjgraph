@@ -1,7 +1,7 @@
 {
   "name": "Williams Shoulder Lock from Williams Guard",
-  "summary": "The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into external (posterior) rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.",
-  "description": "Master the Williams Shoulder Lock from Williams Guard. Learn finishing mechanics, grip details, defensive counters, and safety protocols for this shoulder lock.",
+  "summary": "The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into internal rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.",
+  "description": "The Williams Shoulder Lock from Williams Guard traps their arm in a figure four overhook. Angle your hips, pin the elbow and rotate the shoulder slowly.",
   "tags": [
     "bjj",
     "submission",
@@ -21,7 +21,7 @@
     "gi": 52,
     "nogi": 52
   },
-  "overview": "The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled external (posterior) rotation using the unique overhook figure-four grip inherent to the Williams Guard position. Mechanically it shares the kimura/omoplata family direction, driving the forearm upward and rotating the humerus rearward rather than the medial direction an Americana exploits. The guard player secures the opponent's arm in a figure-four configuration behind the tricep, pins the elbow against their own chest to create a rotational fulcrum, then uses hip angle and full body mechanics to generate progressive shoulder torque. This submission integrates seamlessly with the Williams Guard control system, functioning as both the primary finishing threat and the central mechanism that forces defensive reactions exploitable through sweep chains.\n\nWhat distinguishes this variant from standing or top-position shoulder locks is the mechanical integration with guard retention. The same leg frames that maintain guard structure also prevent the opponent from changing angle to relieve shoulder pressure. The opponent faces a compounding dilemma: defending the shoulder lock requires movements that feed omoplata and triangle transitions, while maintaining posture to prevent those transitions increases shoulder lock vulnerability. This creates a systematic attacking environment where each defensive choice opens specific offensive opportunities.\n\nAt the competition level, the Williams Shoulder Lock from Williams Guard functions best as the anchor of a submission chain rather than an isolated technique. The lock itself forces reactions—pulling back opens armbar, driving forward feeds omoplata, circling away creates back take opportunities. Understanding this chain logic transforms the shoulder lock from a single submission into a complete positional attacking system built around shoulder joint vulnerability and predictable defensive patterns.",
+  "overview": "The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled internal rotation using the unique overhook figure-four grip inherent to the Williams Guard position. Mechanically it shares the kimura/omoplata family direction, driving the forearm upward and rotating the humerus rearward rather than the outward direction an Americana exploits. The guard player secures the opponent's arm in a figure-four configuration behind the tricep, pins the elbow against their own chest to create a rotational fulcrum, then uses hip angle and full body mechanics to generate progressive shoulder torque. This submission integrates seamlessly with the Williams Guard control system, functioning as both the primary finishing threat and the central mechanism that forces defensive reactions exploitable through sweep chains.\n\nWhat distinguishes this variant from standing or top-position shoulder locks is the mechanical integration with guard retention. The same leg frames that maintain guard structure also prevent the opponent from changing angle to relieve shoulder pressure. The opponent faces a compounding dilemma: defending the shoulder lock requires movements that feed omoplata and triangle transitions, while maintaining posture to prevent those transitions increases shoulder lock vulnerability. This creates a systematic attacking environment where each defensive choice opens specific offensive opportunities.\n\nAt the competition level, the Williams Shoulder Lock from Williams Guard functions best as the anchor of a submission chain rather than an isolated technique. The lock itself forces reactions—pulling back opens armbar, driving forward feeds omoplata, circling away creates back take opportunities. Understanding this chain logic transforms the shoulder lock from a single submission into a complete positional attacking system built around shoulder joint vulnerability and predictable defensive patterns.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -121,7 +121,7 @@
     {
       "variation_name": "Leg-Assisted Shoulder Torque",
       "description": "Uses the inside leg to hook over the opponent's shoulder on the controlled arm side, adding leg drive to the rotational force and preventing the opponent from posturing to relieve pressure.",
-      "when_to_use": "Against strong opponents who can resist hip-generated torque alone, or when you want to accelerate the finish while maintaining control"
+      "when_to_use": "Against strong opponents who can resist hip-generated torque alone, while the arm still turns freely. It is no way to make the finish faster"
     }
   ],
   "outcomes": [
@@ -152,8 +152,8 @@
   ],
   "attacker": {
     "name": "Williams Shoulder Lock from Williams Guard Attacker",
-    "description": "Learn to attack with the Williams Shoulder Lock from Williams Guard. Step-by-step execution, grip mechanics, common counters, and training drills.",
-    "overview": "The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled external (posterior) rotation while maintaining bottom guard position. The figure-four overhook grip isolates the opponent's arm and creates progressive rotational torque, driving the forearm up and the humerus rearward in the kimura/omoplata direction, that compounds as you angle your hips and engage your full body structure. Unlike standing or top shoulder locks, this bottom-position variant uses guard retention mechanics to prevent escape while simultaneously applying submission pressure, creating a scenario where the opponent must choose between defending the lock and maintaining their passing position.",
+    "description": "The Williams Shoulder Lock from Williams Guard rotates the shoulder inward from the bottom. Use your legs to stop them stacking, and release with care.",
+    "overview": "The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled internal rotation while maintaining bottom guard position. The figure-four overhook grip isolates the opponent's arm and creates progressive rotational torque, driving the forearm up and the humerus rearward in the kimura/omoplata direction, that compounds as you angle your hips and engage your full body structure. Unlike standing or top shoulder locks, this bottom-position variant uses guard retention mechanics to prevent escape while simultaneously applying submission pressure, creating a scenario where the opponent must choose between defending the lock and maintaining their passing position.",
     "key_principles": [
       "Maintain figure-four overhook integrity as the foundation of all control and finishing mechanics",
       "Generate rotational pressure through hip angle and core engagement rather than arm strength alone",
@@ -186,13 +186,13 @@
       {
         "step_number": 3,
         "action": "Pin Elbow to Chest",
-        "description": "Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates externally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure.",
+        "description": "Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates internally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 4,
         "action": "Engage Core and Begin Rotation",
-        "description": "Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder externally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone.",
+        "description": "Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder internally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone.",
         "timing": "5-8 seconds"
       },
       {
@@ -204,7 +204,7 @@
       {
         "step_number": 6,
         "action": "Finish with Progressive Pressure",
-        "description": "Complete the submission by continuing gradual external (posterior) rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap.",
+        "description": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner.",
         "timing": "8-15 seconds"
       },
       {
@@ -218,7 +218,7 @@
       {
         "counter": "Posture and stack to compress guard space and relieve shoulder pressure",
         "effectiveness": "High",
-        "your_response": "Use outside leg to push their hip and restore distance, then re-angle hips further to restore shoulder lock torque before they can settle",
+        "your_response": "Use outside leg to push their hip and restore distance, then re-angle your hips and take up the shoulder lock again slowly",
         "targets_outcome": "Williams Guard/Bottom"
       },
       {
@@ -230,7 +230,7 @@
       {
         "counter": "Drive forward aggressively to bulldoze through guard structure",
         "effectiveness": "Medium",
-        "your_response": "Use their forward momentum to accelerate omoplata or triangle transition rather than fighting the pressure directly—forward drive feeds your attack chains",
+        "your_response": "Use their forward momentum to accelerate omoplata or triangle transition without turning the trapped arm while they drive, rather than fighting the pressure directly—forward drive feeds your attack chains",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -302,9 +302,9 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
-        "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced external (posterior) rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal external rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
+        "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that take it to the end of its internal rotation, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
         "safety_critical": false,
-        "answer_line": "Shoulder joint, external rotation",
+        "answer_line": "Shoulder joint, internal rotation",
         "distractors": {
           "plausible": [
             "Elbow hinge overextension",
@@ -332,7 +332,7 @@
       },
       {
         "question": "What indicators signal the shoulder lock has reached the point of no escape for the defender?",
-        "answer": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its external rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately.",
+        "answer": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its internal rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately.",
         "safety_critical": false,
         "answer_line": "Elbow pinned to chest, hips set",
         "distractors": {
@@ -377,7 +377,7 @@
       },
       {
         "question": "They drive forward instead of pulling back in Williams guard — how do you convert that to a finish?",
-        "answer": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, converting their force into rotational energy that either finishes the original shoulder lock at a sharper angle or transitions directly to omoplata control. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you.",
+        "answer": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, without turning the trapped arm while they drive, because that loads the shoulder suddenly. Settle in omoplata control, or go back slowly to the original shoulder lock. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you.",
         "safety_critical": false,
         "answer_line": "Redirect into omoplata",
         "distractors": {
@@ -392,7 +392,7 @@
       },
       {
         "question": "What is the minimum safe application speed for this submission in training and why?",
-        "answer": "The Williams Shoulder Lock should be applied over a minimum of 5-7 seconds of progressive pressure and never spiked or jerked. The shoulder joint has significantly less structural reinforcement than the elbow or knee, making it extremely vulnerable to sudden rotational forces. In training always err on the side of slower application. If your partner does not tap within 7-10 seconds of progressive pressure, reassess your position mechanics rather than rapidly increasing force.",
+        "answer": "The Williams Shoulder Lock should be applied over a minimum of 5-7 seconds of progressive pressure and never spiked or jerked. The shoulder joint has significantly less structural reinforcement than the elbow or knee, making it extremely vulnerable to sudden rotational forces. In training always err on the side of slower application. If your partner does not tap within 7-10 seconds of progressive pressure, let go and check your position rather than increasing force.",
         "safety_critical": true,
         "answer_line": "Build over 5-7 seconds",
         "distractors": {
@@ -437,16 +437,16 @@
       },
       {
         "question": "What differentiates the Williams Shoulder Lock from a standard Americana in terms of mechanics?",
-        "answer": "The Williams Shoulder Lock applies external (posterior) rotation from bottom guard position using an overhook figure-four grip, sharing the kimura/omoplata direction, while the Americana applies internal (medial) rotation from top position using a figure-four on the wrist. The key mechanical difference is rotation direction and body positioning—the Williams Lock drives the forearm up and rotates the humerus rearward using hip angle and full body engagement from bottom, while the Americana cranks the forearm down toward the mat relying on top pressure and gravity. The Williams Lock uniquely integrates guard retention with submission threat.",
+        "answer": "The Williams Shoulder Lock applies internal rotation from bottom guard position using an overhook figure-four grip, sharing the kimura/omoplata direction, while the Americana applies external rotation from top position using a figure-four on the wrist. The key mechanical difference is rotation direction and body positioning—the Williams Lock drives the forearm up and rotates the humerus rearward using hip angle and full body engagement from bottom, while the Americana cranks the forearm down toward the mat relying on top pressure and gravity. The Williams Lock uniquely integrates guard retention with submission threat.",
         "safety_critical": false,
-        "answer_line": "External rotation, from bottom",
+        "answer_line": "Internal rotation, from bottom",
         "distractors": {
           "plausible": [
-            "Internal rotation, from bottom",
+            "External rotation, from bottom",
             "Same rotation, different grip"
           ],
           "trap": [
-            "Crank it inward from the bottom"
+            "Crank the forearm down to the mat"
           ]
         }
       }
@@ -467,9 +467,9 @@
   "defender": {
     "name": "Williams Shoulder Lock from Williams Guard Defender",
     "description": "Defend the Williams Shoulder Lock from Williams Guard. Recognition cues, escape techniques, defensive options, and safety awareness for this shoulder lock.",
-    "overview": "Defending the Williams Shoulder Lock from Williams Guard requires immediate recognition of the overhook figure-four grip configuration and understanding of shoulder joint vulnerability during external (posterior) rotation. The defender must prioritize joint protection above all else—posture recovery and arm extraction are secondary to preventing the submission from reaching its mechanical breaking point. Effective defense combines proper shoulder alignment to reduce rotational vulnerability with systematic grip breaking and base recovery techniques that address the lock's structure rather than fighting its force directly. The most dangerous aspect of this submission is that it chains seamlessly into omoplata, triangle, and armbar attacks, meaning defensive actions that relieve shoulder pressure may inadvertently open alternative submission pathways.",
+    "overview": "Defending the Williams Shoulder Lock from Williams Guard requires immediate recognition of the overhook figure-four grip configuration and understanding of shoulder joint vulnerability during internal rotation. The defender must prioritize joint protection above all else—posture recovery and arm extraction are secondary to preventing the submission from reaching its mechanical breaking point. Effective defense combines proper shoulder alignment to reduce rotational vulnerability with systematic grip breaking and base recovery techniques that address the lock's structure rather than fighting its force directly. The most dangerous aspect of this submission is that it chains seamlessly into omoplata, triangle, and armbar attacks, meaning defensive actions that relieve shoulder pressure may inadvertently open alternative submission pathways.",
     "key_principles": [
-      "Protect shoulder alignment first—keep elbow close to body and prevent full external rotation before addressing anything else",
+      "Protect shoulder alignment first—keep elbow close to body and prevent full internal rotation before addressing anything else",
       "Address the grip structure through circular extraction rather than fighting the rotational force directly",
       "Maintain posture and base to prevent the guard player from establishing optimal hip angle for the lock",
       "Recognize transition triggers early since the shoulder lock chains to omoplata, triangle, and armbar",
@@ -494,7 +494,7 @@
       },
       {
         "action": "Circle toward controlled arm using small steps to reduce the rotation angle",
-        "when_to_use": "During lock application before the point of no escape, when you still have base mobility",
+        "when_to_use": "As soon as the figure-four closes, before your arm turns: one try. Once it turns, tap",
         "targets_outcome": "Williams Guard/Bottom",
         "if_successful": "Reduces rotational leverage on shoulder and creates arm extraction opportunity through angle change",
         "risk": "Over-committing to the circle exposes your back and opens back take transition for the bottom player"
@@ -508,7 +508,7 @@
       },
       {
         "action": "Drive forward with controlled pressure to collapse guard structure",
-        "when_to_use": "When opponent's leg frames are weak and cannot maintain distance effectively",
+        "when_to_use": "When opponent's leg frames are weak and cannot maintain distance effectively, and your arm is not in the lock yet: driving forward with the lock on loads your own shoulder",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Guard structure breaks down and shoulder lock loses the distance needed for effective rotation",
         "risk": "Forward drive directly feeds omoplata and triangle transitions if opponent's legs remain active"
@@ -544,7 +544,7 @@
       {
         "error": "Staying static without creating movement or angle changes while trapped",
         "consequence": "Opponent settles into optimal finishing position and progressively tightens submission without facing any resistance or disruption",
-        "correction": "Create constant small movements and angle changes to disrupt opponent's control mechanics and generate extraction opportunities"
+        "correction": "Create constant small movements and angle changes while the lock is not closed yet, to disrupt opponent's control mechanics and generate extraction opportunities. Once your arm turns, stop moving and tap"
       }
     ],
     "flashcards": [
@@ -565,13 +565,13 @@
       },
       {
         "question": "When should you tap to the Williams Shoulder Lock to prevent injury?",
-        "answer": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before pain becomes sharp. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability.",
+        "answer": "Tap immediately when you feel progressive rotational pressure on your shoulder and one quick try has not freed you. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel the pressure building, tap before it hurts. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability.",
         "safety_critical": true,
-        "answer_line": "When rotation can't be defended",
+        "answer_line": "When it turns and one try fails",
         "distractors": {
           "plausible": [
             "When the elbow starts to hurt",
-            "As soon as the grip is set"
+            "After one more pull on the arm"
           ],
           "trap": [
             "When sharp pain hits the shoulder"
@@ -580,7 +580,7 @@
       },
       {
         "question": "What defensive options are available at different stages of the Williams Shoulder Lock?",
-        "answer": "Early stage when grip is being established: strip grips immediately before figure-four locks, maintain strong posture to prevent hip angle. Middle stage when lock is applied but hip angle developing: circle toward controlled arm to reduce rotation, use circular arm extraction while maintaining base. Late stage with full lock and hip angle set: if you cannot relieve pressure through movement, tap immediately. Each stage offers fewer options—early recognition and response dramatically increases defensive success rate.",
+        "answer": "Early stage when grip is being established: strip grips immediately before figure-four locks, maintain strong posture to prevent hip angle. Middle stage when lock is applied but hip angle developing: circle toward controlled arm to reduce rotation, use circular arm extraction while maintaining base. Late stage with full lock and hip angle set: tap immediately. Each stage offers fewer options—early recognition and response dramatically increases defensive success rate.",
         "safety_critical": false,
         "answer_line": "Strip grips before figure-four",
         "distractors": {

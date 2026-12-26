@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Leg Lasso | BJJ Position Guide | BJJ Graph"
-description: "Master Russian Leg Lasso position in BJJ. Strategic guide covering both bottom guard retention and top passing strategies with systematic technical analysis."
+description: "Russian Leg Lasso is a gi guard with a deep lasso behind the opponent's arm, backed by collar and sleeve grips that work together like a pulley for sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Russian Leg Lasso position in BJJ. Strategic guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Leg Lasso",
-  "description": "Master Russian Leg Lasso position in BJJ. Strategic guide covering both bottom guard retention and top passing strategies with systematic technical analysis.",
+  "description": "Russian Leg Lasso is a gi guard with a deep lasso behind the opponent\u0027s arm, backed by collar and sleeve grips that work together like a pulley for sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Russian Leg Lasso position in BJJ. Strategic guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Russian Leg Lasso", "item": "https://bjjgraph.org/Positions/Russian-Leg-Lasso" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Russian Leg Lasso", "item": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Russian Leg Lasso position in BJJ. Strategic guide covering
   "@type": "DefinedTerm",
   "name": "Russian Leg Lasso",
   "description": "Russian Leg Lasso is an advanced gi open-guard variation where the bottom player threads a deep lasso behind the opponent's arm and reinforces it with collar and sleeve grips, forming a rotational pulley system for sweeps and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

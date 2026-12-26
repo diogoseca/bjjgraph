@@ -1,6 +1,6 @@
 {
   "name": "Guard Recovery from Guillotine Control",
-  "description": "Master guard recovery from guillotine control in BJJ. Step-by-step guide to reestablishing open guard with frames and hip movement after a failed guillotine.",
+  "description": "Guard Recovery from Guillotine Control gives up a failing choke. You set your legs as a barrier first, then let go, frame with your hands and shrimp out.",
   "tags": [
     "bjj",
     "transition",
@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Guillotine Control Attacker",
-    "description": "Learn to recover guard from guillotine control as the bottom player in BJJ. Complete guide covering grip transition timing, hip repositioning, and open guard reestablishment after a failed guillotine.",
+    "description": "Guard Recovery from Guillotine Control sets your feet or hooks before letting go. Your choking hands become frames, you shrimp and put a knee inside.",
     "overview": "As the bottom player releasing or losing guillotine control, your primary objective is to smoothly transition from head control into a functional open guard before the opponent capitalizes on the grip change to advance position. The critical challenge is that releasing the guillotine frees both your arms from head control but simultaneously removes the primary mechanism keeping the opponent's posture broken. You must immediately redirect your hands from choking grips into defensive frames and offensive guard grips while your legs work to reestablish hooks, feet-on-hips, or collar-sleeve distance management. The transition window is narrow—hesitation after releasing the guillotine invites the opponent to posture up and initiate passing sequences that lead to side control.",
     "key_principles": [
       "Release the guillotine grip proactively when the choke is clearly failing rather than waiting until the opponent fully extracts, preserving your ability to control the transition timing",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Guillotine Control Defender",
-    "description": "Prevent guard recovery from guillotine control as the top player in BJJ. Guide to capitalizing on guillotine release by advancing position through pressure, grip fighting, and passing before guard recomposition.",
+    "description": "Guard Recovery from Guillotine Control leaves a gap while their hands go from choke to frames. Drive your shoulder in, swim past the wrists and hold the hips.",
     "overview": "As the top player escaping or defending against guillotine control, the moment the bottom player releases or loses their guillotine grip represents your best opportunity to advance position. Your objective is to capitalize on the grip transition window—the brief period when the bottom player's arms are switching from choking to framing—by driving forward with pressure, establishing passing grips, and advancing past their legs before they can recompose open guard. Understanding the bottom player's recovery sequence allows you to time your advancement to exploit the moment of weakest guard structure, converting a defensive escape from the guillotine into an offensive passing opportunity.",
     "key_principles": [
       "Capitalize immediately on the guillotine release—the transition window is your highest-percentage moment to advance position",

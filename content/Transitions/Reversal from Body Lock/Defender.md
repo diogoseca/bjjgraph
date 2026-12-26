@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Body Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Reversal from Body Lock in BJJ. Maintain body lock control, counter grip break attempts, and convert failed reversals into dominant positions."
+description: "When they fight your grip in the Reversal from Body Lock, act at once. Keep your chest on their back, press the hips in and take them down before it breaks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Reversal from Body Lock in BJJ. Maintain body l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Body Lock Defender",
-  "description": "Defend against the Reversal from Body Lock in BJJ. Maintain body lock control, counter grip break attempts, and convert failed reversals into dominant positions.",
+  "description": "When they fight your grip in the Reversal from Body Lock, act at once. Keep your chest on their back, press the hips in and take them down before it breaks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Reversal from Body Lock in BJJ. Maintain body l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Reverse Mount Transition in BJJ. Recognition cues, defensive options, and escape strategies from North-South bottom."
+description: "Stopping the Reverse Mount Transition is a matter of timing. As they leave North-South, bridge, frame on their hips or knee your way into half guard."
 ---
 
 
@@ -21,25 +21,25 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
     {
       "@type": "HowToStep",
       "name": "Bridge and hip escape during the weight transfer: As the opponent shifts from chest pressure toward your hips, bridge explosively and shrimp your hips away to create distance and prevent them from settling into the mounted position",
-      "text": "Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the spin is completed If successful: You recover half guard by inserting a knee during the scramble created by your bridge, resetting to a more defensible position with established frames",
+      "text": "Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the slide is completed If successful: You recover half guard by inserting a knee during the scramble created by your bridge, resetting to a more defensible position with established frames",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Forearm frame against hips: Establish strong forearm frames against the opponent's hips as they slide toward your waist, creating a structural barrier that prevents them from completing the seated mount position",
-      "text": "When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full spin If successful: The opponent cannot complete the transition and must either return to North-South or attempt to strip your frames, buying you time and creating further escape opportunities",
+      "text": "When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full slide If successful: The opponent cannot complete the transition and must either return to North-South or attempt to strip your frames, buying you time and creating further escape opportunities",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Knee insertion to half guard: As the opponent spins, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount",
-      "text": "During the middle of the opponent's spinning motion when there is momentary space between your torso and their rotating body If successful: You catch their leg in half guard, converting a potential reverse mount into a far more defensible half guard bottom position with sweep and recovery options",
+      "name": "Knee insertion to half guard: As the opponent slides, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount",
+      "text": "During the middle of the opponent's sliding motion when there is momentary space between your torso and their moving body If successful: You catch their leg in half guard, converting a potential reverse mount into a far more defensible half guard bottom position with sweep and recovery options",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Turn and turtle: Roll to your stomach and establish turtle position during the transition window, denying the opponent a flat surface to mount",
-      "text": "When the bridge and frame options have failed and the opponent is about to complete the spin, as a last resort to deny the reverse mount If successful: You avoid reverse mount and establish turtle, which offers different escape pathways including granby rolls and sit-out escapes",
+      "text": "When the bridge and frame options have failed and the opponent is about to complete the slide, as a last resort to deny the reverse mount If successful: You avoid reverse mount and establish turtle, which offers different escape pathways including granby rolls and sit-out escapes",
       "position": 4
     }
   ],
@@ -59,7 +59,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
       "name": "What is the primary defensive window during the Reverse Mount Transition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defensive window occurs during the opponent's weight transfer from North-South chest pressure to the spinning mount entry. This is when their pressure is lightest and most distributed across your body, creating brief opportunities for bridging, frame establishment, and hip escape before they complete the rotation and settle into reverse mount."
+        "text": "The primary defensive window occurs during the opponent's weight transfer from North-South chest pressure to the sliding mount entry. This is when their pressure is lightest and most distributed across your body, creating brief opportunities for bridging, frame establishment, and hip escape before they complete the slide and settle into reverse mount."
       }
     },
     {
@@ -67,7 +67,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
       "name": "From north-south bottom, what are the earliest cues of a reverse mount transition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The earliest cues are a shift in chest pressure from your sternum toward your abdomen as the opponent slides their weight toward your hips, a loosening of their arm control from North-South as they prepare hands for the spin, and the feeling of their knees and legs beginning to move around your head and shoulder area as they initiate the rotation."
+        "text": "The earliest cues are a shift in chest pressure from your sternum toward your abdomen as the opponent slides their weight toward your hips, a loosening of their arm control from North-South as they prepare hands for the slide, and the feeling of their knees and legs beginning to move around your head and shoulder area as they initiate the rotation."
       }
     },
     {
@@ -80,7 +80,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Your opponent completes the spin into reverse mount. What is your immediate priority?",
+      "name": "Your opponent completes the slide into reverse mount. What is your immediate priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is arm protection. Bring your arms tight to your chest with elbows pinched to your ribs to deny the opponent easy armbar targets. Once arms are protected, begin working to turn and face the opponent by hip escaping and creating angles. Do not attempt explosive bridges from established reverse mount as they are easily absorbed by the seated opponent."
@@ -91,7 +91,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
       "name": "How does knee insertion defense work during the Reverse Mount Transition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the opponent's spinning motion, there is a momentary gap between your torso and their rotating body. Drive your near knee upward into this gap to catch their leg before they can fully seat in the mount. This converts the potential reverse mount into half guard bottom, a far more defensible position with established sweep and recovery systems. Timing is critical - too early and the knee gets cleared, too late and they seat over it."
+        "text": "During the opponent's sliding motion, there is a momentary gap between your torso and their moving body. Drive your near knee upward into this gap to catch their leg before they can fully seat in the mount. This converts the potential reverse mount into half guard bottom, a far more defensible position with established sweep and recovery systems. Timing is critical - too early and the knee gets cleared, too late and they seat over it."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
       "name": "Which habits from north-south bottom make the reverse mount transition harder to initiate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintaining active forearm frames against the opponent's chest, performing continuous small hip escapes to prevent them from settling comfortably, keeping elbows tight to deny arm isolation, and threatening escapes that force the opponent to focus on maintaining North-South rather than advancing. A defensive active bottom player creates an unstable platform that makes the precise weight transfer required for the spin much more difficult."
+        "text": "Maintaining active forearm frames against the opponent's chest, performing continuous small hip escapes to prevent them from settling comfortably, keeping elbows tight to deny arm isolation, and threatening escapes that force the opponent to focus on maintaining North-South rather than advancing. A defensive active bottom player creates an unstable platform that makes the precise weight transfer required for the slide much more difficult."
       }
     }
   ]
@@ -112,7 +112,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Transition Defender",
-  "description": "How to defend against the Reverse Mount Transition in BJJ. Recognition cues, defensive options, and escape strategies from North-South bottom.",
+  "description": "Stopping the Reverse Mount Transition is a matter of timing. As they leave North-South, bridge, frame on their hips or knee your way into half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -164,11 +164,11 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
 
 <section id="overview" class="content-section">
 
-Defending the Reverse Mount Transition requires early recognition and immediate action during the narrow window when the opponent shifts from North-South chest pressure to the spinning mount entry. The defender is already in a disadvantaged North-South bottom position, so the primary goal is to prevent the positional deterioration from North-South to reverse mount, where armbar threats become immediate and escape options narrow significantly.
+Defending the Reverse Mount Transition requires early recognition and immediate action during the narrow window when the opponent shifts from North-South chest pressure to the sliding mount entry. The defender is already in a disadvantaged North-South bottom position, so the primary goal is to prevent the positional deterioration from North-South to reverse mount, where armbar threats become immediate and escape options narrow significantly.
 
 The critical defensive window occurs during the opponent's weight transfer from chest to hips. This is the moment when their pressure is lightest and most distributed, creating brief opportunities for bridging, frame establishment, and hip escape. A defender who recognizes the transition early can exploit this vulnerability to recover guard, establish half guard through knee insertion, or at minimum force the opponent to abort the transition and return to North-South.
 
-Defense against this transition relies on three pillars: maintaining active arm positioning that prevents easy isolation, timing explosive defensive movements to coincide with the opponent's weight shift, and using hip mobility to create angles that disrupt the spinning motion. Passive defense from North-South bottom virtually guarantees the opponent will complete the transition, so the defender must stay proactive with continuous frame creation and escape attempts even before the transition is initiated.
+Defense against this transition relies on three pillars: maintaining active arm positioning that prevents easy isolation, timing explosive defensive movements to coincide with the opponent's weight shift, and using hip mobility to create angles that disrupt the sliding motion. Passive defense from North-South bottom virtually guarantees the opponent will complete the transition, so the defender must stay proactive with continuous frame creation and escape attempts even before the transition is initiated.
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
@@ -185,8 +185,8 @@ Defense against this transition relies on three pillars: maintaining active arm 
 <p class="section-subtitle">How do you know when someone is attempting Reverse Mount Transition?</p>
 
 - Opponent's chest pressure shifts from your sternum toward your abdomen, indicating they are sliding their weight toward your hips
-- You feel the opponent's knees and legs beginning to move around your head and shoulder area as they initiate the rotation
-- The opponent releases or loosens their arm control from North-South, indicating they are preparing to use their hands for the spinning transition
+- You feel the opponent's knees and legs beginning to move around your head and shoulder area as they initiate the slide
+- The opponent releases or loosens their arm control from North-South, indicating they are preparing to use their hands for the sliding transition
 - Chest-to-chest pressure momentarily decreases as the opponent transfers weight from their upper body to their hips during the slide
 
 
@@ -199,11 +199,11 @@ Defense against this transition relies on three pillars: maintaining active arm 
 <p class="section-subtitle">What are the key principles for defending Reverse Mount Transition?</p>
 
 - Maintain active arms with elbows tight to prevent isolation - free arms are your primary tool for frames during the transition window
-- Time your bridge and hip escape to coincide with the opponent's weight shift, when their pressure is lightest during the spin
+- Time your bridge and hip escape to coincide with the opponent's weight shift, when their pressure is lightest during the slide
 - Create frames against their hips immediately when you feel them sliding toward your waist from North-South
-- Insert a knee between your bodies during the spin to prevent them from completing the mount and recover half guard
+- Insert a knee between your bodies during the slide to prevent them from completing the mount and recover half guard
 - Never remain passive in North-South bottom - continuous defensive activity makes the transition harder to initiate
-- Turn toward the opponent during the spin rather than away, as turning away exposes your back for potential back takes
+- Turn toward the opponent during the slide rather than away, as turning away exposes your back for potential back takes
 
 
 </section>
@@ -216,28 +216,28 @@ Defense against this transition relies on three pillars: maintaining active arm 
 
 ### 1. Bridge and hip escape during the weight transfer: As the opponent shifts from chest pressure toward your hips, bridge explosively and shrimp your hips away to create distance and prevent them from settling into the mounted position
 
-- **When to use**: Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the spin is completed
+- **When to use**: Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the slide is completed
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You recover half guard by inserting a knee during the scramble created by your bridge, resetting to a more defensible position with established frames
-- **Risk**: If poorly timed, the bridge may be absorbed and the opponent completes the spin with momentum, landing in reverse mount with your hips already displaced
+- **Risk**: If poorly timed, the bridge may be absorbed and the opponent completes the slide with momentum, landing in reverse mount with your hips already displaced
 
 ### 2. Forearm frame against hips: Establish strong forearm frames against the opponent's hips as they slide toward your waist, creating a structural barrier that prevents them from completing the seated mount position
 
-- **When to use**: When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full spin
+- **When to use**: When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full slide
 - **Targets**: [[Positions/North-South]]
 - **If successful**: The opponent cannot complete the transition and must either return to North-South or attempt to strip your frames, buying you time and creating further escape opportunities
-- **Risk**: Extending arms for frames exposes them to potential wrist control or kimura grip if the opponent abandons the spin and attacks your extended arm
+- **Risk**: Extending arms for frames exposes them to potential wrist control or kimura grip if the opponent abandons the slide and attacks your extended arm
 
-### 3. Knee insertion to half guard: As the opponent spins, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount
+### 3. Knee insertion to half guard: As the opponent slides, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount
 
-- **When to use**: During the middle of the opponent's spinning motion when there is momentary space between your torso and their rotating body
+- **When to use**: During the middle of the opponent's sliding motion when there is momentary space between your torso and their moving body
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You catch their leg in half guard, converting a potential reverse mount into a far more defensible half guard bottom position with sweep and recovery options
 - **Risk**: If the knee insertion is too late, the opponent may land in reverse mount with your knee partially elevated, which can be cleared and may expose you to immediate armbar attacks
 
 ### 4. Turn and turtle: Roll to your stomach and establish turtle position during the transition window, denying the opponent a flat surface to mount
 
-- **When to use**: When the bridge and frame options have failed and the opponent is about to complete the spin, as a last resort to deny the reverse mount
+- **When to use**: When the bridge and frame options have failed and the opponent is about to complete the slide, as a last resort to deny the reverse mount
 - **Targets**: [[Positions/North-South]]
 - **If successful**: You avoid reverse mount and establish turtle, which offers different escape pathways including granby rolls and sit-out escapes
 - **Risk**: Turning to turtle from North-South can expose your back to immediate back control attempts, and the opponent may secure hooks rather than completing the reverse mount
@@ -254,11 +254,11 @@ Defense against this transition relies on three pillars: maintaining active arm 
 
 ### → [[Positions/North-South]]
 
-Establish strong forearm frames against the opponent's hips as they initiate the transition, preventing them from completing the spin. Combined with active hip escape and continuous frame pressure, force the opponent to abandon the transition and return to North-South where you can continue your standard escape sequence.
+Establish strong forearm frames against the opponent's hips as they initiate the transition, preventing them from completing the slide. Combined with active hip escape and continuous frame pressure, force the opponent to abandon the transition and return to North-South where you can continue your standard escape sequence.
 
 ### → [[Positions/Half Guard]]
 
-Time a bridge and hip escape to coincide with the opponent's weight shift during the spin. During the momentary space created, drive your knee between your bodies to catch their leg and establish half guard. From half guard bottom, you have established sweeping, back take, and guard recovery options that are far more developed than defending reverse mount.
+Time a bridge and hip escape to coincide with the opponent's weight shift during the slide. During the momentary space created, drive your knee between your bodies to catch their leg and establish half guard. From half guard bottom, you have established sweeping, back take, and guard recovery options that are far more developed than defending reverse mount.
 
 
 
@@ -272,10 +272,10 @@ Time a bridge and hip escape to coincide with the opponent's weight shift during
 
 ### 1. Remaining passive and flat during North-South, allowing the opponent to initiate the transition unopposed
 
-- **Consequence**: Opponent completes the spin with no resistance and achieves a fully consolidated reverse mount with arm control, leaving minimal escape options
+- **Consequence**: Opponent completes the slide with no resistance and achieves a fully consolidated reverse mount with arm control, leaving minimal escape options
 - **Correction**: Maintain continuous defensive activity in North-South bottom with active frames, hip escapes, and bridge attempts. Make every transition attempt difficult by never allowing the opponent to settle comfortably.
 
-### 2. Extending arms away from body in panic when feeling the spin begin
+### 2. Extending arms away from body in panic when feeling the slide begin
 
 - **Consequence**: Extended arms are immediately trapped during the transition, giving the opponent both reverse mount and arm isolation for immediate armbar attacks
 - **Correction**: Keep elbows tight to your ribs throughout. Use forearm frames with elbows connected to your body rather than pushing with extended arms. Compact positioning protects your arms while still allowing frame creation.
@@ -285,10 +285,10 @@ Time a bridge and hip escape to coincide with the opponent's weight shift during
 - **Consequence**: Instead of reverse mount, the opponent may transition directly to back control with hooks, which is an even more dangerous position
 - **Correction**: Turn toward the opponent when escaping, not away. Face them as you hip escape so that any scramble results in a guard recovery rather than back exposure.
 
-### 4. Attempting to bridge after the opponent has fully completed the spin and seated in reverse mount
+### 4. Attempting to bridge after the opponent has fully completed the slide and seated in reverse mount
 
 - **Consequence**: Bridge from reverse mount bottom is ineffective because the opponent's weight is centered on your hips with legs framing your upper body, making the bridge easily absorbed
-- **Correction**: Time your bridge during the transition, not after completion. The defensive window is during the weight shift and spin, not once reverse mount is established. After completion, switch to reverse mount escape strategies instead.
+- **Correction**: Time your bridge during the transition, not after completion. The defensive window is during the weight shift and slide, not once reverse mount is established. After completion, switch to reverse mount escape strategies instead.
 
 ### 5. Failing to protect arms once reverse mount is established
 
@@ -312,7 +312,7 @@ Partner performs the Reverse Mount Transition at slow speed from North-South. Fo
 Partner performs the transition at moderate speed. Practice establishing forearm frames against their hips during the weight shift and timing your bridge to coincide with their lightest pressure moment. Focus on the defensive window rather than escape completion.
 
 **Week 5-6** - Knee insertion and guard recovery
-Partner performs the transition at near-full speed. Practice combining the bridge with knee insertion to catch their leg during the spin. Work on converting the scramble into established half guard bottom with proper frames and underhook positioning.
+Partner performs the transition at near-full speed. Practice combining the bridge with knee insertion to catch their leg during the slide. Work on converting the scramble into established half guard bottom with proper frames and underhook positioning.
 
 **Week 7+** - Live defense integration
 Positional sparring starting from North-South bottom where the top player can choose any attack including the Reverse Mount Transition. Develop the ability to read which attack is coming and apply the appropriate defense under full resistance and unpredictable conditions.

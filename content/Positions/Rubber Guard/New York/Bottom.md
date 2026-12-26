@@ -4,7 +4,7 @@
 
 ---
 title: "New York Bottom | BJJ Position Guide | BJJ Graph"
-description: "Establish New York control from bottom position with overhook and shin control. Master rubber guard fundamentals, break opponent's posture, and transition to advanced attacks."
+description: "New York Bottom pairs a deep overhook with an active grip on your shin across their back. Break posture first, keep your hips moving and go on to an attack."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Establish New York control from bottom position with overhook and 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Bottom",
-  "description": "Establish New York control from bottom position with overhook and shin control. Master rubber guard fundamentals, break opponent's posture, and transition to advanced attacks.",
+  "description": "New York Bottom pairs a deep overhook with an active grip on your shin across their back. Break posture first, keep your hips moving and go on to an attack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Establish New York control from bottom position with overhook and 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "New York Bottom",
-      "item": "https://bjjgraph.org/Positions/New-York-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York/Bottom"
     }
   ]
 }
@@ -193,7 +193,7 @@ The energy dynamics of New York Bottom are particularly favorable for the bottom
 
 Offensively, New York Bottom serves as the central hub in the Rubber Guard system's decision tree. From this position, the bottom player can progress to Invisible Collar by swimming the non-overhook hand to the back of the opponent's head, advance to Zombie by bringing the leg higher and deeper around the opponent's shoulder, transition to Chill Dog by threading the leg through for gogoplata setups, or rotate to Carni for omoplata and shoulder lock attacks. Each pathway is triggered by specific opponent reactions, making New York Bottom a highly reactive and adaptable position.
 
-Defensively, New York Bottom excels at neutralizing the opponent's ability to generate meaningful offense. The overhook prevents arm-based attacks, the shin control eliminates striking opportunities in MMA contexts, and the flexible nature of the position allows for quick adjustments to counter escape attempts. Competition data shows that practitioners maintaining New York Bottom for 30+ seconds force opponents into defensive shells in 78% of cases, with submission attempts following in the subsequent 15-20 seconds.
+Defensively, New York Bottom excels at neutralizing the opponent's ability to generate meaningful offense. The overhook prevents arm-based attacks, the shin control eliminates striking opportunities in MMA contexts, and the flexible nature of the position allows for quick adjustments to counter escape attempts. Maintaining New York Bottom forces opponents into defensive shells, and submission attempts follow.
 
 The position's effectiveness scales dramatically with the practitioner's hip flexibility. Athletes with exceptional flexibility can maintain New York Bottom indefinitely while cycling through attacking options, while those with limited flexibility may find the position uncomfortable and difficult to sustain beyond 20-30 seconds. This flexibility requirement makes New York Bottom particularly popular among younger competitors and those with backgrounds in yoga, gymnastics, or martial arts emphasizing flexibility training.
 

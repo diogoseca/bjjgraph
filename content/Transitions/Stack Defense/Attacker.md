@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Stack Defense in BJJ. Attacking perspective with setup, execution steps, and counters for the guard player defending the stack pass."
+description: "Stack Defense has to start early, with both hands on their hips before you are folded. Escape sideways, not straight back, then take new grips at once."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense Attacker",
-  "description": "How to execute Stack Defense in BJJ. Attacking perspective with setup, execution steps, and counters for the guard player defending the stack pass.",
+  "description": "Stack Defense has to start early, with both hands on their hips before you are folded. Escape sideways, not straight back, then take new grips at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

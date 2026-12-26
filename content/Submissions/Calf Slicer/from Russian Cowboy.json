@@ -1,7 +1,7 @@
 {
   "name": "Calf Slicer from Russian Cowboy",
   "summary": "The Calf Slicer from Russian Cowboy is a leg-compression submission where the attacker wedges their shin behind the opponent's bent knee from single-hook back control and folds the lower leg over it, crushing the calf against the shin bone.",
-  "description": "Master the calf slicer from Russian Cowboy in BJJ. Complete guide to setup, execution, and defense of this powerful compression lock from back control.",
+  "description": "The Calf Slicer from Russian Cowboy works from single-hook back control. Drive the hooking shin deeper behind their knee, catch the foot and fold the leg.",
   "tags": [
     "bjj",
     "submission",
@@ -47,7 +47,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency fasciotomy"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum to full pressure in training. Never spike, jerk, or bounce the compression. Gradual hip extension only.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum until the calf is firmly pressed. Never spike, jerk, or bounce the compression. Gradual hip extension only.",
     "tap_signals": [
       "Verbal tap strongly encouraged due to leg entanglement limiting hand mobility",
       "Physical hand tap on partner, their leg, or the mat",
@@ -143,13 +143,13 @@
     },
     {
       "variation_name": "Flattening Calf Slicer",
-      "description": "Drive opponent flat to the mat from Russian Cowboy, then use your body weight and the mat as additional compression surfaces while threading the shin behind their knee.",
+      "description": "Drive opponent flat to the mat from Russian Cowboy, then use your body weight and the mat as additional compression surfaces while threading the shin behind their knee. All your weight is behind it, so press slowly and stop at the first firm resistance.",
       "when_to_use": "Against opponents who flatten out to relieve hook pressure, inadvertently exposing the calf slicer angle"
     }
   ],
   "attacker": {
     "name": "from Russian Cowboy Attacker",
-    "description": "Learn to attack with the calf slicer from Russian Cowboy. Step-by-step execution guide covering setup, grip mechanics, and finishing details for BJJ.",
+    "description": "For the Calf Slicer from Russian Cowboy, your hook leg is already partly placed. Stay chest to back, make the shin a wedge and pull the foot to you.",
     "overview": "Attacking with the calf slicer from Russian Cowboy requires precise timing of the transition from back control hook to compression lock positioning. The key advantage of this entry is that your leg is already partially in position from the Russian Cowboy hook, reducing the number of movements needed to secure the submission compared to entries from neutral or guard positions. Success depends on maintaining upper body control while repositioning the hook into a compression fulcrum behind the opponent's knee, then controlling their foot to complete the lock. The element of surprise is significant because most defenders prioritize protecting their neck from Russian Cowboy rather than monitoring the hook, creating a reliable window for the transition.",
     "key_principles": [
       "Maintain chest-to-back connection throughout the entire transition from hook to compression position to prevent escape or counter",
@@ -200,21 +200,21 @@
       {
         "step_number": 6,
         "action": "Finish with Controlled Hip Extension",
-        "description": "Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. Continue extending until you feel the tap or verbal submission, then release immediately following the protocol.",
-        "timing": "3-5 seconds of gradual pressure increase, stop immediately on tap"
+        "description": "Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. When the calf is fully compressed, hold there and wait for the tap or verbal submission, then release immediately following the protocol.",
+        "timing": "5-7 seconds of gradual pressure increase, then hold; let go immediately on tap"
       }
     ],
     "common_counters": [
       {
         "counter": "Straightening the trapped leg before fulcrum is established",
         "effectiveness": "High",
-        "your_response": "Anticipate the extension by securing foot control early and using your free leg to block their knee from straightening. If they begin extending, quickly hook their ankle with your arm and pull it back toward the fold before they achieve full extension.",
+        "your_response": "Anticipate the extension by securing foot control early and using your free leg to block their knee from straightening. If they begin extending, hook their ankle with your arm and hold it there, without folding it further. If the leg comes straight, let it go and keep the back.",
         "targets_outcome": "Russian Cowboy/Top"
       },
       {
         "counter": "Rolling through toward attacker to relieve compression angle",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by maintaining chest contact and adjusting your hip angle to preserve the compression. Use the roll momentum to deepen your shin placement rather than fighting against the rotation. Often the roll actually tightens the slicer if you stay connected.",
+        "your_response": "Follow the roll by maintaining chest contact and adjusting your hip angle to preserve the compression. Add no compression while you both roll, because the roll itself tightens the slicer. Go on slowly once you have settled.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -244,7 +244,7 @@
       {
         "error": "Jerking or spiking the finish instead of applying gradual pressure",
         "consequence": "Risk of serious injury to training partner including calf tears, Achilles damage, or knee ligament injuries. Also makes the technique less controlled and easier to escape.",
-        "correction": "Always extend hips slowly and steadily over 3-5 seconds. Think of it as a squeeze rather than a pop. In training, apply at no more than 50% speed."
+        "correction": "Always extend hips slowly and steadily over at least 5-7 seconds, in competition too. Think of it as a squeeze rather than a pop, and stop when the calf is fully compressed: hold there and wait for the tap."
       },
       {
         "error": "Failing to control the opponent's foot, allowing them to straighten the leg",
@@ -276,7 +276,7 @@
       {
         "phase": "Phase 3: Defensive Resistance",
         "focus": "Overcoming common counters",
-        "description": "Partner provides progressive resistance, attempting the three main defenses: leg straightening, rolling through, and pushing the knee away. Practice maintaining the attack through each defense and recognizing when to abandon and reset versus when to persist."
+        "description": "Partner provides progressive resistance, attempting the three main defenses: leg straightening, rolling through, and pushing the knee away. Practice keeping the position through each defense, without pressing while your partner moves, and recognizing when to abandon and reset versus when to persist."
       },
       {
         "phase": "Phase 4: Chain Integration",
@@ -307,7 +307,7 @@
       },
       {
         "question": "What signs show the calf slicer has reached the breaking point and you must add no more pressure?",
-        "answer": "Key indicators include the opponent's body going rigid with involuntary tension, sudden vocalization or grunting that differs from normal exertion sounds, visible blanching of the skin around the compression point, and the opponent's free limbs flailing rather than making purposeful defensive movements. Any of these signals means you are at or past the threshold for tissue damage. In training, you should never reach this point because the opponent should be tapping well before these signs appear. If you see these signs without a tap, release immediately.",
+        "answer": "Key indicators include the opponent's body going rigid with involuntary tension, sudden vocalization or grunting that differs from normal exertion sounds, visible blanching of the skin around the compression point, and the opponent's free limbs flailing rather than making purposeful defensive movements. Any of these signals means you are at or past the threshold for tissue damage. You should never reach this point: stop at the first firm resistance, well before these signs appear. If you see these signs without a tap, release immediately.",
         "safety_critical": true,
         "answer_line": "Rigid body, blanching, flailing",
         "distractors": {
@@ -361,7 +361,7 @@
             "Roll them to their other side"
           ],
           "trap": [
-            "Let go and spring away fast"
+            "Pull the foot in once more"
           ]
         },
         "id": "e089700f"
@@ -510,7 +510,7 @@
         "when_to_use": "When the attacker has shin behind your knee, controls your foot, and begins hip extension — do not wait",
         "targets_outcome": "Russian Cowboy/Top",
         "if_successful": "Prevents serious calf, Achilles, or knee injury that could sideline you for months",
-        "risk": "None — this is always the correct decision when the submission is locked in during training"
+        "risk": "None — this is always the correct decision when the submission is locked in, in competition too"
       }
     ],
     "escape_paths": [

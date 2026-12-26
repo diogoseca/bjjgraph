@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master overhook control from bottom positions. Guard-based whizzer applications for sweeps, submissions, and defensive control. Success rates: Beginner 35%, Intermediate 50%, Advanced 68%."
+description: "Overhook Control Bottom uses the whizzer from your guard. It stops the pass and holds the arm for the Overhook Sweep, the triangle or the omoplata."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master overhook control from bottom positions. Guard-based whizzer
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Control Bottom",
-  "description": "Master overhook control from bottom positions. Guard-based whizzer applications for sweeps, submissions, and defensive control. Success rates: Beginner 35%, Intermediate 50%, Advanced 68%.",
+  "description": "Overhook Control Bottom uses the whizzer from your guard. It stops the pass and holds the arm for the Overhook Sweep, the triangle or the omoplata.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master overhook control from bottom positions. Guard-based whizzer
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Overhook-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Overhook-Control/Bottom"
     }
   ]
 }

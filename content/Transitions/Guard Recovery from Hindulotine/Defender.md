@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Hindulotine Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from Hindulotine as the top player in BJJ. Guide to exploiting the angular hip position to advance past guard through circling, pressure, and denying hip realignment."
+description: "Against Guard Recovery from Hindulotine, circle toward the exposed side of their back. Pin the near hip so they cannot turn square, and add a crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent guard recovery from Hindulotine as the top player in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Hindulotine Defender",
-  "description": "Prevent guard recovery from Hindulotine as the top player in BJJ. Guide to exploiting the angular hip position to advance past guard through circling, pressure, and denying hip realignment.",
+  "description": "Against Guard Recovery from Hindulotine, circle toward the exposed side of their back. Pin the near hip so they cannot turn square, and add a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Prevent guard recovery from Hindulotine as the top player in BJJ. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

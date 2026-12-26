@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Half Butterfly Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Transition to Half Butterfly in BJJ. Maintain butterfly guard hooks and prevent the passer from reaching half butterfly."
+description: "Defend your hooks in Butterfly Guard to Half Butterfly. Sweep where their weight goes, scoot back to replace the hook or frame and slip it in again."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against the Transition to Half Butterfly in BJJ. Mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Half Butterfly Defender",
-  "description": "How to defend against the Transition to Half Butterfly in BJJ. Maintain butterfly guard hooks and prevent the passer from reaching half butterfly.",
+  "description": "Defend your hooks in Butterfly Guard to Half Butterfly. Sweep where their weight goes, scoot back to replace the hook or frame and slip it in again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against the Transition to Half Butterfly in BJJ. Mai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

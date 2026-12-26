@@ -4,7 +4,7 @@
 
 ---
 title: "Kouchi Gari | BJJ Technique | BJJ Graph"
-description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing clinch with diagonal off-balancing. Complete guide with execution steps and combinations."
+description: "Kouchi Gari from the Clinch is a small inner reap. Off balance them diagonally backward, hook behind their near ankle and drive them down to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kouchi Gari",
-  "description": "Master Kouchi Gari in BJJ. Small inner reap takedown from standing clinch with diagonal off-balancing. Complete guide with execution steps and combinations.",
+  "description": "Kouchi Gari from the Clinch is a small inner reap. Off balance them diagonally backward, hook behind their near ankle and drive them down to Side Control.",
   "alternateName": ["Minor Inner Reap", "Ko Uchi Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kouchi Gari", "item": "https://bjjgraph.org/Transitions/Kouchi-Gari" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing
   "@type": "DefinedTerm",
   "name": "Kouchi Gari",
   "description": "Kouchi Gari is a standing small inner-reap takedown executed from the clinch, hooking the back of the opponent's near ankle while off-balancing them diagonally backward to drop them and establish a dominant top pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

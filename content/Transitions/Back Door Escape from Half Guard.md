@@ -4,7 +4,7 @@
 
 ---
 title: "Back Door Escape from Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Back Door Escape from Half Guard in BJJ. Complete guide to escaping flattened half guard by turning out to turtle with step-by-step technique."
+description: "The Back Door Escape from Half Guard gives up the underhook fight when you are being flattened. Frame the hip, free their leg, turn away and rise to turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Door Escape from Half Guard in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Door Escape from Half Guard",
-  "description": "Master the Back Door Escape from Half Guard in BJJ. Complete guide to escaping flattened half guard by turning out to turtle with step-by-step technique.",
+  "description": "The Back Door Escape from Half Guard gives up the underhook fight when you are being flattened. Frame the hip, free their leg, turn away and rise to turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Door Escape from Half Guard in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Door Escape from Half Guard", "item": "https://bjjgraph.org/Transitions/Back-Door-Escape-from-Half-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Back Door Escape from Half Guard in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Back Door Escape from Half Guard",
   "description": "The Back Door Escape from Half Guard is a bottom-player escape that abandons the underhook battle, turns away from a flattening top opponent, releases the leg entanglement, and exits to turtle to reset the positional exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

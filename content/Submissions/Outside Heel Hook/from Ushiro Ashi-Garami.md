@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from ushiro ashi-garami. Expert guide covering reversed-angle grip mechanics, finishing details, and safety for this leg lock."
+description: "The Outside Heel Hook from Ushiro Ashi-Garami strikes while they invert to escape. Pin their free leg, seat the heel in a figure four and extend slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from ushiro ashi-garami. Expert guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the outside heel hook from ushiro ashi-garami. Expert guide covering reversed-angle grip mechanics, finishing details, and safety for this leg lock.",
+  "description": "The Outside Heel Hook from Ushiro Ashi-Garami strikes while they invert to escape. Pin their free leg, seat the heel in a figure four and extend slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from ushiro ashi-garami. Expert guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the outside heel hook from ushiro ashi-garami. Expert guide
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Ushiro Ashi-Garami",
   "description": "A rotational leg-lock finish that captures the opponent's heel from the inverted ushiro entanglement, twisting it laterally to torque the knee's ligaments — exploiting the brief exposure window created during an opponent's inversion escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -96,7 +96,7 @@ The outside heel hook from ushiro ashi-garami is an advanced leg lock finish tha
 
 From ushiro ashi-garami, the attacker must account for the opponent's inverted hip orientation, which shifts the optimal heel cup placement and changes the line along which breaking pressure must travel. The figure-four grip or palm-to-palm configuration needs to accommodate the reversed angle, and the attacker's hips must drive extension along a modified vector compared to standard outside ashi positions. This submission commonly emerges during dynamic leg lock exchanges at purple belt and above, where opponents use sophisticated inversion escapes that create the ushiro configuration mid-scramble.
 
-The strategic value lies in converting escape attempts into finishing opportunities. Many defenders believe inverting from standard ashi-garami creates safety, but practitioners who understand ushiro heel hook mechanics capitalize on the brief transition window where defensive attention shifts from submission prevention to positional escape. The reversed angle can generate breaking pressure faster than anticipated, making this one of the most dangerous submissions in the modern leg lock arsenal and demanding strict safety awareness during all training.
+The strategic value lies in converting escape attempts into finishing opportunities. Many defenders believe inverting from standard ashi-garami creates safety, but practitioners who understand ushiro heel hook mechanics capitalize on the brief transition window where defensive attention shifts from submission prevention to positional escape. The reversed angle can generate breaking pressure faster than anticipated, making this one of the most dangerous submissions in the modern leg lock arsenal and demanding strict safety awareness.
 
 **Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] · **From**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
@@ -186,7 +186,7 @@ The strategic value lies in converting escape attempts into finishing opportunit
 
 - **Apply progressive rotational torque**: Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The t...
 
-- **Complete the finish with hip bridge**: If the initial torque does not produce a tap, add a controlled hip bridge to increase extension forc...
+- **Complete the finish with hip bridge**: The bridge is only for slack that is still left: raise your hips slowly, straight up rather than arc...
 
 
 ### Common Mistakes
@@ -202,7 +202,7 @@ The strategic value lies in converting escape attempts into finishing opportunit
 
 - **Applying rotational force suddenly or explosively instead of progressively**
   - Consequence: Causes serious knee injury before the defender can tap—potential ACL or MCL tear with career-ending consequences
-  - Correction: Always apply rotation over a minimum of five seconds in training, increasing pressure gradually and pausing at any resistance to allow the tap
+  - Correction: Always apply rotation over a minimum of five seconds, in competition too, and stop at the first resistance: hold there for the tap
 
 
 </section>
@@ -224,7 +224,7 @@ The strategic value lies in converting escape attempts into finishing opportunit
 
 - Recognize the point of no return and tap immediately when rotational pressure establishes on the knee
 
-- Prioritize completing escape rotation to turtle over fighting the grip from a static inverted position
+- While nobody holds your heel, prioritize completing escape rotation to turtle over fighting the grip from a static inverted position
 
 - Control the attacker's inside wrist with both hands to prevent them from threading under the heel
 

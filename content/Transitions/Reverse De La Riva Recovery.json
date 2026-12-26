@@ -1,6 +1,6 @@
 {
   "name": "Reverse De La Riva Recovery",
-  "description": "Master Reverse De La Riva Recovery in BJJ. Learn how to re-establish guard control from compromised positions using hip escapes and hook reinsertion.",
+  "description": "Reverse De La Riva Recovery saves a guard that is about to be passed. Frame at once, shrimp from the pressure, thread your inside leg back and grip their leg.",
   "tags": [
     "bjj",
     "guard-recovery",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Reverse De La Riva Recovery Attacker",
-    "description": "How to execute Reverse De La Riva Recovery in BJJ. Step-by-step guide to re-establishing RDLR guard through hip escapes, framing, and hook reinsertion.",
+    "description": "Reverse De La Riva Recovery keeps at least a hook or grip on them as you rebuild. Restore the inside hook first, then the other controls, and lift your hips.",
     "overview": "As the bottom player executing RDLR Recovery, your role is to recognize when your guard structure has been compromised and immediately initiate a systematic sequence to rebuild it. This is not a passive process—recovery demands dynamic hip movement, strategic framing, and disciplined grip management happening simultaneously under pressure. The critical insight is that recovery begins the instant you feel your hook weakening or your grip being stripped, not after the position is fully lost.\n\nThe recovery sequence follows a clear hierarchy: establish emergency frames to arrest the pass, hip escape to create the angle, recover the primary RDLR hook, then rebuild secondary controls. Each step depends on the previous one, and skipping ahead—such as fighting for grips before recovering your hook—leads to guard passage. Your connection point management is the thread that holds the sequence together; maintaining at least one grip or partial hook throughout gives you a reference to work from and prevents the opponent from freely advancing.\n\nAdvanced practitioners turn recovery into offense by using the hip escape momentum to create angles that feed directly into Kiss of the Dragon entries, X-Guard transitions, or berimbolo setups. This transforms a defensive situation into an attacking opportunity, which is the hallmark of elite guard retention.",
     "key_principles": [
       "Maintain at least one point of contact (hook or grip) at all times during recovery to preserve a structural reference",
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "Reverse De La Riva Recovery Defender",
-    "description": "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cues for when the bottom player is attempting to recover guard, and strategies to complete the pass.",
+    "description": "Deny Reverse De La Riva Recovery while their guard is partly cleared: drive your shoulder in, block the near knee or backstep and return to Headquarters.",
     "overview": "As the top player defending against RDLR Recovery, your objective is to recognize when the bottom player is attempting to rebuild their compromised guard and prevent them from re-establishing the hook structure that gives RDLR its power. You have already gained an advantage by partially clearing their guard—the critical challenge is converting that partial success into a completed pass before they can recover. This requires maintaining forward pressure, controlling their hip escape pathways, and systematically denying the space they need to reinsert their hook.\n\nThe defender's strategic framework centers on three pillars: pressure consolidation to prevent the hip escape, leg control to block hook reinsertion, and grip denial to prevent them from rebuilding secondary controls. When you feel the bottom player begin to shrimp, that is your cue to accelerate your passing progression rather than pause. Every second you give them to reorganize increases the probability that their recovery succeeds. The most common error from the top perspective is assuming a partially cleared guard is equivalent to a passed guard—this complacency allows skilled guard players to rebuild their position from the smallest remaining connection.",
     "key_principles": [
       "Maintain constant forward pressure to deny the hip escape space needed for hook reinsertion",

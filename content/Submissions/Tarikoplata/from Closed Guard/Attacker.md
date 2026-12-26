@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Tarikoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Tarikoplata from Closed Guard adds a second lever to the Omoplata. Your hips drive the shoulder while your grip on the wrist stops them rolling free."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
     {
       "@type": "HowToStep",
       "name": "Final Pressure",
-      "text": "Continue hip extension while maintaining wrist rotation until opponent taps. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
+      "text": "Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there and wait for the tap. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
       "position": 6
     },
     {
@@ -101,7 +101,7 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
       "name": "How does tarikoplata wrist control stop the forward roll escape that beats a normal omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The wrist control prevents rolling escape by creating rotational torque on the shoulder joint that makes rolling forward extremely dangerous and painful. When the wrist is gripped and rotated, any attempt to roll forward amplifies the rotational stress on the shoulder dramatically, typically forcing an immediate tap. Additionally, the wrist grip allows you to follow and control the opponent's movement if they attempt to roll, maintaining the submission throughout the escape attempt. This transforms what would be an effective escape into a path of increased danger for the opponent."
+        "text": "The wrist control prevents rolling escape by creating rotational torque on the shoulder joint that makes rolling forward extremely dangerous and painful. When the wrist is gripped and rotated, any attempt to roll forward amplifies the rotational stress on the shoulder dramatically, and the damage can come before the tap. So take the rotation off the wrist as soon as they start to roll, and follow and control their movement with the grip alone. This transforms what would be an effective escape into a path of increased danger for the opponent."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata from Closed Guard Attacker",
-  "description": "How to execute Tarikoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Tarikoplata from Closed Guard adds a second lever to the Omoplata. Your hips drive the shoulder while your grip on the wrist stops them rolling free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Tarikoplata from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard/Attacker"
     }
   ]
 }
@@ -318,7 +318,7 @@ The Tarikoplata is an advanced shoulder lock submission that combines the mechan
 3. **Adjust Hip Position**: Sit up slightly and adjust your hips to be perpendicular to the opponent's body. Your leg over their shoulder should have your shin bone making firm contact across their upper back. This angle is critical - too parallel reduces pressure, too perpendicular allows escape. (Timing: 1-2 seconds)
 4. **Initiate Wrist Rotation**: Begin rotating the opponent's wrist counterclockwise (if controlling their right arm) or clockwise (if controlling their left arm). The rotation should turn their palm toward their head while maintaining the trapped arm position. This rotation pre-loads tension into the shoulder joint. (Timing: 2-3 seconds progressive rotation)
 5. **Drive Hips Forward**: Slowly extend your hips forward and upward, driving into the opponent's shoulder while maintaining wrist rotation. The combination of hip drive and wrist torque creates compound pressure on the shoulder joint. Your shin should remain tight across their upper back throughout. (Timing: 3-4 seconds progressive pressure)
-6. **Final Pressure**: Continue hip extension while maintaining wrist rotation until opponent taps. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly. (Timing: 2-3 seconds to tap)
+6. **Final Pressure**: Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there and wait for the tap. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly. (Timing: 3-5 seconds, slowly, then hold)
 7. **Immediate Release Protocol**: Upon tap signal, immediately release wrist grip first, then gradually remove leg from shoulder. Allow opponent to extract their arm naturally. Check for injury and ensure partner is safe before continuing training. (Timing: 1-2 seconds)
 
 
@@ -343,10 +343,10 @@ The Tarikoplata is an advanced shoulder lock submission that combines the mechan
 
 <p class="section-subtitle">How might your opponent defend against Tarikoplata from Closed Guard?</p>
 
-- **Rolling forward to escape omoplata pressure** (Effectiveness: Low) - Your Response: The wrist control specifically prevents this escape. Maintain wrist torque while following their roll attempt with your hips. The wrist grip makes rolling extremely dangerous for them and typically forces immediate tap. → Leads to [[game-over]]
+- **Rolling forward to escape omoplata pressure** (Effectiveness: Low) - Your Response: The wrist control makes this roll dangerous for them: their own weight twists the shoulder, and the damage can come before the tap. As soon as they start to roll, take the rotation off the wrist and follow with your hips. Go on slowly once you both lie still. → Leads to [[game-over]]
 - **Posting free hand to create base and prevent forward pressure** (Effectiveness: Medium) - Your Response: Control their free arm before establishing wrist control. Use your free hand to grip their belt or pants, preventing the post. If they establish base, sweep them forward using your bottom leg hook before applying final pressure. → Leads to [[Positions/Closed Guard]]
-- **Straightening trapped arm to remove shoulder pressure** (Effectiveness: Low) - Your Response: Wrist rotation makes arm straightening extremely difficult. Increase wrist torque slightly while maintaining hip pressure. The compound lock prevents effective arm extension. → Leads to [[game-over]]
-- **Sitting back to create space and extract shoulder** (Effectiveness: Medium) - Your Response: Follow their backward movement with your hips, maintaining perpendicular angle. Use your bottom leg to prevent them from creating distance. Increase wrist rotation as they attempt to sit back - this often accelerates the tap. → Leads to [[Positions/Standing Position]]
+- **Straightening trapped arm to remove shoulder pressure** (Effectiveness: Low) - Your Response: Wrist rotation makes arm straightening extremely difficult. Keep the wrist where it is, without adding torque while they pull, and keep your hips close. The compound lock prevents effective arm extension. → Leads to [[game-over]]
+- **Sitting back to create space and extract shoulder** (Effectiveness: Medium) - Your Response: Follow their backward movement with your hips, maintaining perpendicular angle. Use your bottom leg to prevent them from creating distance. Do not add to the wrist rotation while they sit back - their movement loads the shoulder by itself. → Leads to [[Positions/Standing Position]]
 
 
 </section>

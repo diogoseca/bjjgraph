@@ -1,7 +1,7 @@
 {
   "name": "Lockdown Whizzer Pass",
   "summary": "The Lockdown Whizzer Pass is a half guard pass where the top player accepts the bottom player's underhook, counters it with an overhook (whizzer), drives shoulder pressure to flatten them, and frees the trapped leg to complete the pass to side control.",
-  "description": "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to counter the lockdown underhook, flatten your opponent, and complete the pass to side control.",
+  "description": "The Lockdown Whizzer Pass lets the bottom player take the underhook, then traps it with an overhook. Flatten them, free your leg and settle in Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Lockdown Whizzer Pass Attacker",
-    "description": "Complete guide to executing the Lockdown Whizzer Pass from top position. Learn to counter the lockdown underhook with overhook control, flatten your opponent, and extract your trapped leg for a clean pass to side control.",
+    "description": "The Lockdown Whizzer Pass turns their underhook against them. Drive the whizzer elbow toward the mat, drop your hip on the trapped side and circle the leg out.",
     "overview": "As the attacker executing the Lockdown Whizzer Pass, your objective is to neutralize the bottom player's primary offensive weapon, the underhook, by accepting it and immediately countering with a whizzer overhook. This counterintuitive approach transforms their best grip into a liability. By driving the whizzer elbow downward and applying heavy shoulder pressure, you flatten the bottom player onto their back, eliminating the hip angle required for whip-up sweeps, Old School attempts, and Electric Chair entries. Once flattened, systematic leg extraction through hip pressure and circular knee motion frees the trapped leg, allowing you to complete the pass to side control. The entire sequence demands patience, precise weight distribution, and the discipline to flatten completely before attempting extraction.",
     "key_principles": [
       "Accept the underhook rather than fighting it directly, then immediately counter with a tight whizzer to convert their offensive grip into a control point",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Lockdown Whizzer Pass Defender",
-    "description": "Complete guide to defending the Lockdown Whizzer Pass from lockdown bottom. Learn to recognize the overhook counter, maintain offensive underhook position, and prevent being flattened to preserve your lockdown attacks.",
+    "description": "Defending the Lockdown Whizzer Pass, stay on your side and react early. Dig the underhook past their back, whip up as they shift or drop to Deep Half Guard.",
     "overview": "As the defender against the Lockdown Whizzer Pass, your primary challenge is preventing the top player from converting your underhook into a liability through the whizzer overhook. The whizzer pass specifically targets the underhook that powers your lockdown offense, making early recognition and immediate reaction essential. Your defensive priorities follow a clear hierarchy: first prevent the flattening that kills all lockdown attacks, second maintain or recover your underhook angle, and third use the top player's whizzer commitment to create sweep or transition opportunities. The pass is most dangerous when the bottom player fails to recognize the whizzer establishment and allows themselves to be flattened progressively. Active defense through underhook depth management, hip mobility maintenance, and timely transitions to alternative positions gives the lockdown player multiple pathways to neutralize this passing strategy.",
     "key_principles": [
       "Recognize whizzer establishment immediately and react before the top player can drive shoulder pressure to flatten you",

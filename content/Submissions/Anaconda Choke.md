@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies."
+description: "The Anaconda Choke traps their head and near arm in a figure four. Their own shoulder presses one side of the neck while your forearm presses the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Anaconda Choke",
-  "description": "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies.",
+  "description": "The Anaconda Choke traps their head and near arm in a figure four. Their own shoulder presses one side of the neck while your forearm presses the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda Choke", "item": "https://bjjgraph.org/Submissions/Anaconda-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@type": "DefinedTerm",
   "name": "Anaconda Choke",
   "description": "The Anaconda Choke is a front-headlock blood choke that traps the opponent's head and near arm in a figure-four, driving their own shoulder into one carotid while your forearm compresses the other.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

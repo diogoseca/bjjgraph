@@ -1,6 +1,6 @@
 {
   "name": "Back Step",
-  "description": "Master the Back Step pass in BJJ. Essential leg entanglement counter and pressure passing technique from outside ashi-garami to side control.",
+  "description": "The Back Step breaks Outside Ashi-Garami from on top. Your chest drives forward as the trapped leg circles back over their body, and you land in Side Control.",
   "tags": [
     "bjj",
     "guard passing",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Back Step Attacker",
-    "description": "How to execute Back Step in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Back Step clears Outside Ashi-Garami. Control the near arm, push their top leg off, swing your trapped leg back over them and settle with a crossface.",
     "overview": "The Back Step is a fundamental leg entanglement escape and guard pass that creates immediate pressure passing opportunities when an opponent attempts to enter outside ashi-garami or other leg entanglement positions. By stepping the trapped leg backward over the opponent's body while maintaining heavy chest pressure, you simultaneously break their leg entanglement structure and establish dominant top position. This technique is essential in modern BJJ, particularly in no-gi competition where leg locks are prevalent. The back step exemplifies the principle of using aggressive forward movement to counter defensive guard retention, turning a potentially dangerous leg entanglement situation into a dominant passing position. When executed properly, the back step not only neutralizes the leg attack but also creates a direct path to side control or knee on belly, often catching opponents off-guard as they transition from offensive to defensive positioning.",
     "key_principles": [
       "Maintain constant forward chest pressure throughout the pass",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Back Step Defender",
-    "description": "How to defend against Back Step in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Holding Outside Ashi-Garami against the Back Step, tighten your leg triangle and threaten a heel hook, or sit up and post on your far hand to stay upright.",
     "overview": "Defending the back step requires the bottom player to recognize early that their opponent is abandoning the leg entanglement in favor of a pressure pass. As the person playing outside ashi-garami bottom, your leg attacks rely on maintaining the entanglement structure - once the opponent begins driving forward with chest pressure and clearing your top leg, your offensive position is rapidly deteriorating. The defensive priority shifts from finishing your leg attack to retaining your guard structure, recovering leg entanglement, or at minimum preventing the pass to side control. Successful defense against the back step centers on three principles: maintaining your seated posture against forward pressure, keeping your leg configuration tight so the opponent cannot free their trapped leg, and having a contingency plan for guard recovery if the entanglement is broken. The timing window for defense is narrow - once the opponent's leg clears over your body and their shoulder drives into your chest, recovery becomes exponentially more difficult. Early recognition and immediate response are essential.",
     "key_principles": [
       "Maintain seated or upright posture against forward chest pressure to preserve leg entanglement structure and offensive threats",

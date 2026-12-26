@@ -27,13 +27,13 @@ description: "Defend the toe hold from Inside Sankaku with grip fighting, body r
     {
       "@type": "HowToStep",
       "name": "Body rotation in the direction of the toe hold twist to neutralize rotational force on the ankle joint",
-      "text": "When the toe hold grip is established and you feel initial rotational pressure beginning on your ankle If successful: Neutralizes the toe hold pressure and may create an opportunity to strip the grip or transition to escape",
+      "text": "As soon as the grip closes, before the foot turns: one try. Once it turns, tap at once If successful: Neutralizes the toe hold pressure and may create an opportunity to strip the grip or transition to escape",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Explosive leg extraction by pushing opponent's hips away with free leg while their hands are committed to the toe hold grip",
-      "text": "When opponent is fully committed to the toe hold finish and has relaxed their Inside Sankaku leg control If successful: Full escape from the leg entanglement into guard recovery where you can establish closed guard",
+      "name": "Explosive leg extraction by pushing opponent's hips away with free leg as their hands reach for the toe hold grip",
+      "text": "When opponent reaches for the toe hold and has relaxed their Inside Sankaku leg control; once the figure-four is locked on your foot, do not kick If successful: Full escape from the leg entanglement into guard recovery where you can establish closed guard",
       "position": 3
     }
   ],
@@ -69,7 +69,7 @@ description: "Defend the toe hold from Inside Sankaku with grip fighting, body r
       "name": "What defensive options are available against the toe hold from Inside Sankaku?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary defenses exist: early grip stripping before the figure-four locks using both hands to pry the opponent's fingers off your toes, body rotation in the direction of the twisting pressure to neutralize the rotational force on your ankle, and leg extraction by pushing the opponent's hips away with your free leg to break the Inside Sankaku entanglement while their hands are committed to the toe hold grip rather than leg control."
+        "text": "Three primary defenses exist: early grip stripping before the figure-four locks using both hands to pry the opponent's fingers off your toes, body rotation in the direction of the twist as the grip closes, before the foot turns, and leg extraction by pushing the opponent's hips away with your free leg to break the Inside Sankaku entanglement as their hands leave your leg to reach for the toe hold grip. Once the foot turns, none of the three is left: tap."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend the toe hold from Inside Sankaku with grip fighting, body r
       "name": "When trapped in Inside Sankaku, how do you defend both the heel hook and toe hold simultaneously?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Adopt a combined defensive posture by hiding your heel against your own hip while simultaneously curling your toes and pointing your foot downward to deny toe hold grip access. Keep your near-side hand ready to fight grips on either your heel or toes depending on which attack the opponent pursues. This combined posture is energy-intensive to maintain, so use it to buy time while working positional escape protocols."
+        "text": "Adopt a combined defensive posture by hiding your heel against your own hip while simultaneously curling your toes and pulling your foot up toward your shin to deny toe hold grip access. Keep your near-side hand ready to fight grips on either your heel or toes depending on which attack the opponent pursues. This combined posture is energy-intensive to maintain, so use it to buy time while working positional escape protocols."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend the toe hold from Inside Sankaku with grip fighting, body r
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Sankaku/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Sankaku/Defender"
     }
   ]
 }
@@ -221,12 +221,12 @@ Defending the toe hold from Inside Sankaku demands immediate recognition and pro
 
 <p class="section-subtitle">What are the key principles for defending Toe Hold from Inside Sankaku?</p>
 
-- Deny the figure-four grip by curling toes and pointing your foot downward before the opponent can wrap your forefoot
+- Deny the figure-four grip by curling your toes and pulling the foot up toward your shin before the opponent can wrap your forefoot
 - Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four
-- Rotate your body in the direction of the toe hold pressure to neutralize rotational force on the ankle
+- Rotate your body in the direction of the toe hold as the grip closes: one try, before the foot turns. Once it turns, tap at once
 - Maintain awareness of both heel hook and toe hold threats simultaneously to avoid defending one and exposing the other
-- Prioritize grip fighting over positional escape when the toe hold is being applied to prevent ankle damage
-- Tap early when rotational pressure reaches your ankle in training - toe holds cause rapid multi-joint damage with minimal warning
+- Prioritize grip fighting over positional escape as soon as a hand takes your foot, and tap once the foot turns
+- Tap early when rotational pressure reaches your ankle - toe holds cause rapid multi-joint damage with minimal warning
 
 
 </section>
@@ -248,14 +248,14 @@ Defending the toe hold from Inside Sankaku demands immediate recognition and pro
 
 ### 2. Body rotation in the direction of the toe hold twist to neutralize rotational force on the ankle joint
 
-- **When to use**: When the toe hold grip is established and you feel initial rotational pressure beginning on your ankle
+- **When to use**: As soon as the grip closes, before the foot turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Inside Sankaku]]
 - **If successful**: Neutralizes the toe hold pressure and may create an opportunity to strip the grip or transition to escape
 - **Risk**: Rotation may expose your heel to the inside heel hook as your foot position changes during the turn
 
-### 3. Explosive leg extraction by pushing opponent's hips away with free leg while their hands are committed to the toe hold grip
+### 3. Explosive leg extraction by pushing opponent's hips away with free leg as their hands reach for the toe hold grip
 
-- **When to use**: When opponent is fully committed to the toe hold finish and has relaxed their Inside Sankaku leg control
+- **When to use**: When opponent reaches for the toe hold and has relaxed their Inside Sankaku leg control; once the figure-four is locked on your foot, do not kick
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Full escape from the leg entanglement into guard recovery where you can establish closed guard
 - **Risk**: If the entanglement still holds, the explosive movement may increase toe hold pressure and cause injury
@@ -271,7 +271,7 @@ Defending the toe hold from Inside Sankaku demands immediate recognition and pro
 <p class="section-subtitle">How do you escape Toe Hold from Inside Sankaku?</p>
 
 - Strip the figure-four grip early using both hands, then immediately work Inside Sankaku escape protocols before opponent reattacks
-- Rotate body with the toe hold pressure to neutralize force, then use the momentum to create space and extract the trapped leg
+- Before the foot turns, rotate your body with the hold to take the force away, then create space and extract the trapped leg
 - Push opponent's hips away with free leg to break Inside Sankaku connection, then retract trapped leg once entanglement loosens
 
 
@@ -315,7 +315,7 @@ Strip the toe hold grip and use the scramble window to extract your leg from Ins
 ### 4. Tapping too late after first feeling rotational pressure on the ankle
 
 - **Consequence**: Toe holds attack multiple small joints simultaneously and damage can occur within milliseconds after initial pressure sensation
-- **Correction**: Tap as soon as you feel rotational pressure on your ankle in training - always err on the side of caution with foot locks
+- **Correction**: Tap as soon as you feel rotational pressure on your ankle, in training and in competition - always err on the side of caution with foot locks
 
 
 

@@ -1,6 +1,6 @@
 {
   "name": "Leg Extraction Escape from Entanglement",
-  "description": "Master the Leg Extraction Escape from leg entanglements in BJJ. Step-by-step guide to freeing your trapped leg, protecting the heel, and recovering guard.",
+  "description": "Leg Extraction Escape from Entanglement clears their hold one point at a time: guard your heel, strip the grip, clear the inside hook and pull the leg out.",
   "tags": [
     "bjj",
     "transition",
@@ -127,7 +127,7 @@
   ],
   "attacker": {
     "name": "Leg Extraction Escape from Entanglement Attacker",
-    "description": "Master the Leg Extraction Escape execution from leg entanglements. Systematic guide to clearing hooks, stripping grips, and recovering guard position safely.",
+    "description": "The Leg Extraction Escape from Entanglement ends with a push from your free foot and a sharp knee pull to your chest. Keep the trapped leg straight until then.",
     "overview": "As the person executing the Leg Extraction Escape, your objective is to systematically dismantle the opponent's leg entanglement structure by clearing each connection point in sequence, then withdrawing your trapped leg to recover a safe guard position. The escape demands precise hand fighting to address the opponent's grips on your foot and hooks behind your knee, combined with coordinated hip movement to create extraction angles. Success requires recognizing the specific entanglement configuration you are trapped in, identifying which connection points are weakest, and attacking those first to create a cascading failure in the opponent's control structure. The attacker must maintain heel protection throughout the entire extraction sequence, as any moment where the heel becomes exposed during the escape creates a finishing opportunity for the opponent that is far more dangerous than the original entanglement.",
     "key_principles": [
       "Address connection points sequentially from most accessible to deepest rather than trying to rip free all at once",
@@ -440,7 +440,7 @@
   },
   "defender": {
     "name": "Leg Extraction Escape from Entanglement Defender",
-    "description": "Defend against the Leg Extraction Escape from your leg entanglement. Counter-strategies for maintaining control when opponent attempts to clear hooks and withdraw.",
+    "description": "Against the Leg Extraction Escape from Entanglement you are the one holding the leg. Follow their hips with yours, and put back each hook as soon as it goes.",
     "overview": "As the defender (the person maintaining the leg entanglement while the opponent attempts to extract), your objective is to preserve your control structure by preventing the systematic clearing of connection points that makes extraction possible. You must maintain the integrity of your inside hook, foot grip, and hip pressure while simultaneously looking for opportunities to advance to a deeper entanglement or finish a submission when the opponent's escape attempt creates momentary heel exposure. The defender's mindset combines patient retention of existing control with opportunistic advancement, recognizing that each failed extraction attempt depletes the opponent's energy and erodes their defensive composure. Understanding the escaping practitioner's clearing sequence allows you to anticipate and counter each step before it compromises your position.",
     "key_principles": [
       "Maintain constant hip pressure against the trapped leg to prevent the space creation that enables extraction",

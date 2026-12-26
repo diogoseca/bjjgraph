@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Knot Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Knot Bottom in BJJ. Defensive leg entanglement with systematic escape routes, counter-attack options, and reversal pathways for advanced practitioners."
+description: "Leg Knot Bottom is the defending side. Hide your heel, keep the trapped knee pointing inward, frame with the free leg and keep your hips ready to turn."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Leg Knot Bottom in BJJ. Defensive leg entanglement with sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Knot Bottom",
-  "description": "Master Leg Knot Bottom in BJJ. Defensive leg entanglement with systematic escape routes, counter-attack options, and reversal pathways for advanced practitioners.",
+  "description": "Leg Knot Bottom is the defending side. Hide your heel, keep the trapped knee pointing inward, frame with the free leg and keep your hips ready to turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Leg Knot Bottom in BJJ. Defensive leg entanglement with sys
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Knot Bottom",
-      "item": "https://bjjgraph.org/Positions/Leg-Knot-Bottom"
+      "item": "https://bjjgraph.org/Positions/Leg-Knot/Bottom"
     }
   ]
 }

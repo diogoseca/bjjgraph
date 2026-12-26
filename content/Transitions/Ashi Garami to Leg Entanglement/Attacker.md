@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the transition to leg entanglement from Ashi Garami top position. Systematic counter-entanglement entries, inside space competition, and positional conversion."
+description: "Ashi Garami to Leg Entanglement answers a caught leg with a tangle of your own. Wait until they move, step the free leg in and take the inside space."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the transition to leg entanglement from Ashi Garami top po
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Leg Entanglement Attacker",
-  "description": "Execute the transition to leg entanglement from Ashi Garami top position. Systematic counter-entanglement entries, inside space competition, and positional conversion.",
+  "description": "Ashi Garami to Leg Entanglement answers a caught leg with a tangle of your own. Wait until they move, step the free leg in and take the inside space.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the transition to leg entanglement from Ashi Garami top po
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

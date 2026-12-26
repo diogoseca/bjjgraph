@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inside Sankaku Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master attacking the Sweep from Inside Sankaku. Learn hip mechanics, timing windows, grip requirements, and execution details for reversing the Inside Sankaku entanglement into mount."
+description: "While they reach for your heel, the Sweep from Inside Sankaku uses the joined legs as a lever. You arrive on top and start to free your trapped leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master attacking the Sweep from Inside Sankaku. Learn hip mechanic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inside Sankaku Attacker",
-  "description": "Master attacking the Sweep from Inside Sankaku. Learn hip mechanics, timing windows, grip requirements, and execution details for reversing the Inside Sankaku entanglement into mount.",
+  "description": "While they reach for your heel, the Sweep from Inside Sankaku uses the joined legs as a lever. You arrive on top and start to free your trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master attacking the Sweep from Inside Sankaku. Learn hip mechanic
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

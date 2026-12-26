@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Standing | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Standing escape in BJJ. Learn systematic standup technique from turtle position with proper base, timing, and defensive posture."
+description: "Turtle to Standing posts a hand, lunges a leg forward and drives your hips up in one motion, then circles you away with your neck protected."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Standing escape in BJJ. Learn systematic stan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Standing",
-  "description": "Master the Turtle to Standing escape in BJJ. Learn systematic standup technique from turtle position with proper base, timing, and defensive posture.",
+  "description": "Turtle to Standing posts a hand, lunges a leg forward and drives your hips up in one motion, then circles you away with your neck protected.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turtle to Standing escape in BJJ. Learn systematic stan
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Standing", "item": "https://bjjgraph.org/Transitions/Turtle-to-Standing" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Turtle to Standing escape in BJJ. Learn systematic stan
   "@type": "DefinedTerm",
   "name": "Turtle to Standing",
   "description": "The Turtle to Standing escape is a defensive transition where the bottom player explosively posts a hand, drives a leg forward, and extends the hips to rise from turtle back to neutral standing before the opponent can secure the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

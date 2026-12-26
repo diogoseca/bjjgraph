@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Whizzer Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Lockdown Whizzer Pass from top position. Learn to counter the lockdown underhook with overhook control, flatten your opponent, and extract your trapped leg for a clean pass to side control."
+description: "The Lockdown Whizzer Pass turns their underhook against them. Drive the whizzer elbow toward the mat, drop your hip on the trapped side and circle the leg out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Lockdown Whizzer Pass from top pos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Whizzer Pass Attacker",
-  "description": "Complete guide to executing the Lockdown Whizzer Pass from top position. Learn to counter the lockdown underhook with overhook control, flatten your opponent, and extract your trapped leg for a clean pass to side control.",
+  "description": "The Lockdown Whizzer Pass turns their underhook against them. Drive the whizzer elbow toward the mat, drop your hip on the trapped side and circle the leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Lockdown Whizzer Pass from top pos
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

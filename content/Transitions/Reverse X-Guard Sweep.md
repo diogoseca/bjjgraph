@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevation sweep mechanics from Reverse X-Guard to Mount with hook placement and timing."
+description: "The Reverse X-Guard Sweep stacks both hooks on one of their legs. Pull the near sleeve, drive your hips up and turn to topple them, then come up into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Sweep",
-  "description": "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevation sweep mechanics from Reverse X-Guard to Mount with hook placement and timing.",
+  "description": "The Reverse X-Guard Sweep stacks both hooks on one of their legs. Pull the near sleeve, drive your hips up and turn to topple them, then come up into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevati
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard Sweep", "item": "https://bjjgraph.org/Transitions/Reverse-X-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevati
   "@type": "DefinedTerm",
   "name": "Reverse X-Guard Sweep",
   "description": "The Reverse X-Guard Sweep is an inverted-guard elevation sweep in which the bottom player stacks both hooks on one of the opponent's legs, then lifts and rotates to off-balance a standing or based opponent and come up directly into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

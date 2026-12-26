@@ -4,7 +4,7 @@
 
 ---
 title: "Chair Sit to Back | BJJ Technique | BJJ Graph"
-description: "Master the Chair Sit to Back Take in BJJ. Control opponent from turtle, establish seatbelt grip, and climb to dominant back control with hooks."
+description: "Chair Sit to Back wedges your shin across their near thigh. Sit beside the turtled player, take a seatbelt grip, then pull them over and add hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Chair Sit to Back Take in BJJ. Control opponent from tu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chair Sit to Back",
-  "description": "Master the Chair Sit to Back Take in BJJ. Control opponent from turtle, establish seatbelt grip, and climb to dominant back control with hooks.",
+  "description": "Chair Sit to Back wedges your shin across their near thigh. Sit beside the turtled player, take a seatbelt grip, then pull them over and add hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Chair Sit to Back Take in BJJ. Control opponent from tu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Chair Sit to Back", "item": "https://bjjgraph.org/Transitions/Chair-Sit-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Chair Sit to Back Take in BJJ. Control opponent from tu
   "@type": "DefinedTerm",
   "name": "Chair Sit to Back",
   "description": "Chair Sit to Back is a turtle-attack transition where you wedge your shin across the opponent's near thigh, sit beside them to block rotation, secure a seatbelt grip, and climb to dominant back control with hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

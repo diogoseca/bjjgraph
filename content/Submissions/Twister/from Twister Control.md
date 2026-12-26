@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the Twister submission from Twister Control. Complete guide covering spinal lock mechanics, safety protocols, and finishing details for advanced practitioners."
+description: "The Twister from Twister Control joins a leg hold on their lower body with a chin strap on the head. Check your legs first, then twist the spine slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Twister Control",
-  "description": "Master the Twister submission from Twister Control. Complete guide covering spinal lock mechanics, safety protocols, and finishing details for advanced practitioners.",
+  "description": "The Twister from Twister Control joins a leg hold on their lower body with a chin strap on the head. Check your legs first, then twist the spine slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister from Twister Control", "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister from Twister Control", "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@type": "DefinedTerm",
   "name": "Twister from Twister Control",
   "description": "The Twister from Twister Control is a no-gi spinal lock that pairs leg-entanglement rotation with a chin-strap crank, torquing the cervical and thoracic spine into lateral flexion to force the tap from a back-exposed, leg-trapped opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -205,7 +205,7 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 - **Apply controlled rotational pressure**: Begin the finishing sequence by driving your hips forward while simultaneously pulling the head cont...
 
-- **Complete controlled finish or transition**: Continue slow, controlled rotation until the opponent taps verbally or physically. The finish combin...
+- **Complete controlled finish or transition**: Rotate slowly; as soon as the trunk resists, hold there and wait for a verbal or physical tap. If no...
 
 
 ### Common Mistakes
@@ -241,9 +241,9 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 - Use frames against the opponent's shoulder and hip to prevent them from closing distance and deepening controls
 
-- Maintain composure despite significant discomfort - panicked explosive movements increase spinal torque and accelerate submission
+- Stay calm, and do not sit out discomfort in the spine: tap. Panicked explosive movements increase spinal torque and accelerate submission
 
-- Recognize when escape is no longer possible and tap early to protect cervical spine from permanent damage
+- Tap as soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts
 
 - Work to reduce spinal rotation through systematic hip and shoulder alignment before attempting full escapes
 
@@ -271,7 +271,7 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 - Free the trapped leg through systematic extraction to eliminate rotational base, then turn to recover closed guard or half guard
 
-- Turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery
+- Before the chin strap is tight, turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery
 
 - Hand fight the chin strap grip to prevent completion while simultaneously working leg extraction for combined defense
 

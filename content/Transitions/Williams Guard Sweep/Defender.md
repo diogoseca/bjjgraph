@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Williams Guard Sweep in BJJ. Recognition cues, base defense, and counter-techniques to prevent being swept to mount from shoulder lock guard."
+description: "Against the Williams Guard Sweep, stay low on a wide base or step your near leg back from the hook. Keep the trapped shoulder safe as you work the grip off."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Williams Guard Sweep in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard Sweep Defender",
-  "description": "Learn to defend and counter the Williams Guard Sweep in BJJ. Recognition cues, base defense, and counter-techniques to prevent being swept to mount from shoulder lock guard.",
+  "description": "Against the Williams Guard Sweep, stay low on a wide base or step your near leg back from the hook. Keep the trapped shoulder safe as you work the grip off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the Williams Guard Sweep in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

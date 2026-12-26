@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Seated Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Bull Pass from Seated Guard effectively. Recognition cues, defensive responses, and counter-techniques for maintaining guard against direct pressure passes."
+description: "When the Bull Pass from Seated comes, keep your feet on their hips and scoot back so they find no leg grip. If they drive, add a butterfly hook or knee shield."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Bull Pass from Seated Guard effectively. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Seated Defender",
-  "description": "Defend the Bull Pass from Seated Guard effectively. Recognition cues, defensive responses, and counter-techniques for maintaining guard against direct pressure passes.",
+  "description": "When the Bull Pass from Seated comes, keep your feet on their hips and scoot back so they find no leg grip. If they drive, add a butterfly hook or knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Bull Pass from Seated Guard effectively. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

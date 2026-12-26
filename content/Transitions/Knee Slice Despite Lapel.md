@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Despite Lapel | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to cutting through lapel guard configurations with precise angles and timing."
+description: "Knee Slice Despite Lapel passes a lapel guard without stripping it all. Loosen the fabric just enough, crossface and cut your knee across the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Despite Lapel",
-  "description": "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to cutting through lapel guard configurations with precise angles and timing.",
+  "description": "Knee Slice Despite Lapel passes a lapel guard without stripping it all. Loosen the fabric just enough, crossface and cut your knee across the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice Despite Lapel", "item": "https://bjjgraph.org/Transitions/Knee-Slice-Despite-Lapel" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Knee Slice Despite Lapel",
   "description": "Knee Slice Despite Lapel is a gi guard pass that completes a knee cut through worm, squid, or hybrid lapel configurations by partially clearing the fabric, then slicing tangent to the remaining restriction rather than fighting straight through it.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

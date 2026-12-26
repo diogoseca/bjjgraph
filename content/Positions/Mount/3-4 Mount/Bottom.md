@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from 3-4 Mount Bottom. Complete escape guide with frames, hip movement, and guard recovery techniques. Success rates by skill level included."
+description: "3-4 Mount Bottom starts with finding the lighter side. Keep your elbows in, bridge toward the heavier side to upset their base, then escape the other way."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from 3-4 Mount Bottom. Complete escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount Bottom",
-  "description": "Master defensive strategies from 3-4 Mount Bottom. Complete escape guide with frames, hip movement, and guard recovery techniques. Success rates by skill level included.",
+  "description": "3-4 Mount Bottom starts with finding the lighter side. Keep your elbows in, bridge toward the heavier side to upset their base, then escape the other way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive strategies from 3-4 Mount Bottom. Complete escape
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "3-4 Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/3-4-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/3-4-Mount/Bottom"
     }
   ]
 }

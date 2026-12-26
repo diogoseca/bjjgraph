@@ -1,6 +1,6 @@
 {
   "name": "Straight Ankle Lock Entry",
-  "description": "Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-by-step leg capture to ankle lock control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Straight Ankle Lock Entry starts in Inverted Guard. High hips carry you to the ankle: catch it with both hands and close your legs around it.",
   "tags": [
     "bjj",
     "transition",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Straight Ankle Lock Entry Attacker",
-    "description": "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For the Straight Ankle Lock Entry, your outside leg first crosses their hip line to block retreat. The inside leg then threads behind their far knee.",
     "overview": "The Straight Ankle Lock Entry from Inverted Guard exploits the inverted positioning to capture the opponent's ankle before they can clear your legs or establish a passing sequence. From the inverted configuration, your elevated hips and active leg engagement create natural pathways to thread under the opponent's lead leg and isolate the ankle joint for a straight footlock attack.\n\nThis entry capitalizes on the opponent's standing posture above your inverted guard. When they commit weight forward or step into your leg range, you shoot your outside leg across their hip line while the inside leg hooks behind their far knee, creating the figure-four clamp necessary for ankle lock control. The transition leverages the same hip elevation mechanics that make inverted guard dangerous for sweeps, redirecting that energy into limb isolation rather than positional reversal.\n\nStrategically, the Straight Ankle Lock Entry serves as the primary submission-oriented exit from inverted guard when sweep opportunities stall. It pairs naturally with kneebar attacks from the same position, forcing the opponent to defend both the knee and ankle simultaneously. Against opponents who stand tall and wide to neutralize your sweeping game, the ankle lock entry punishes their conservative posture by attacking the most exposed target - the lead foot planted closest to your inverted body.",
     "key_principles": [
       "Use hip elevation from inverted to generate the lateral movement needed to capture the ankle",
@@ -389,12 +389,12 @@
         "id": "9cfdda10"
       }
     ],
-    "safety_considerations": "The straight ankle lock targets the Achilles tendon and ankle joint, which are vulnerable to acute injury if excessive force is applied or if the technique is executed with poor alignment. Always apply finishing pressure gradually during training, allowing your partner time to tap before the joint reaches its end range. Avoid explosive cranking motions that can cause ligament damage faster than your partner can signal submission. Partners with pre-existing ankle, foot, or Achilles tendon injuries should communicate these before drilling. The inverted inverted position also carries neck and cervical spine risk if you are stacked while inverted - tap immediately if your neck is compressed during a failed entry rather than fighting through the stack. Release all pressure instantly when your partner taps and reset cleanly before the next repetition.",
+    "safety_considerations": "The straight ankle lock targets the Achilles tendon and ankle joint, which are vulnerable to acute injury if excessive force is applied or if the technique is executed with poor alignment. Always apply finishing pressure gradually during training, allowing your partner time to tap before the joint reaches its end range. Avoid explosive cranking motions that can cause ligament damage faster than your partner can signal submission. Partners with pre-existing ankle, foot, or Achilles tendon injuries should communicate these before drilling. The inverted position also carries neck and cervical spine risk if you are stacked while inverted - tap immediately if your neck is compressed during a failed entry rather than fighting through the stack. Release all pressure instantly when your partner taps and reset cleanly before the next repetition.",
     "clips": []
   },
   "defender": {
     "name": "Straight Ankle Lock Entry Defender",
-    "description": "How to defend against Straight Ankle Lock Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Facing a Straight Ankle Lock Entry, step back as their outside leg crosses your hips, stack them or use both hands to peel their grip off your heel.",
     "overview": "Defending the Straight Ankle Lock Entry from inverted guard requires understanding that the attacker's inverted position is both their weapon and their vulnerability. The entry depends on precise timing, hip elevation, and a multi-step leg framing sequence that creates several distinct windows where defensive action can shut down the attack entirely. Your defensive priority hierarchy is: first, deny the initial leg frame by managing distance and base width; second, strip the ankle grip before the figure-four closes; third, extract your foot and disengage to a safe passing position if control is partially established.\n\nThe most critical defensive concept is that the inverted ankle lock entry is a sequential chain where each step depends on the previous one succeeding. If you disrupt any link in the chain - the hip elevation, the outside leg crossing your hip line, the inside leg threading behind your knee, or the ankle grip - the entire entry collapses and the attacker must reset from a disadvantaged inverted position. This means early recognition and immediate response are far more effective than late-stage defense once the figure-four and grip are consolidated.\n\nFrom the top position facing inverted guard, you hold inherent advantages in base stability, gravity, and the ability to disengage. The attacker is inverted, burning significant energy to maintain hip elevation, and committed to a narrow attack corridor. Your defensive strategy should exploit these asymmetries by forcing the attacker to sustain their inverted position longer than they can maintain it, while staying alert to the specific moments when their legs begin the entry sequence so you can act decisively.",
     "key_principles": [
       "Deny the entry early by managing distance and base width - staying outside the attacker's leg range eliminates the attack before it begins",
@@ -447,7 +447,7 @@
       },
       {
         "outcome": "Open Guard/Bottom",
-        "how": "Drive forward with a committed stack pass that collapses the attacker's hip elevation, or drop to your knees to eliminate the standing angle entirely. Both responses force the attacker out of their inverted inverted configuration into a more neutral open guard where your passing tools are effective and their leg attack options are significantly reduced"
+        "how": "Drive forward with a committed stack pass that collapses the attacker's hip elevation, or drop to your knees to eliminate the standing angle entirely. Both responses force the attacker out of their inverted configuration into a more neutral open guard where your passing tools are effective and their leg attack options are significantly reduced"
       }
     ],
     "common_errors": [

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap | BJJ Position Guide | BJJ Graph"
-description: "Master Kimura Trap position in BJJ. Complete guide covering bottom defensive control and top offensive pressure, with systematic sweeps, submissions, and transitions."
+description: "The Kimura Trap is a figure-four grip on one arm that controls the shoulder. It works from top or bottom for sweeps, back takes and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura Trap position in BJJ. Complete guide covering bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap",
-  "description": "Master Kimura Trap position in BJJ. Complete guide covering bottom defensive control and top offensive pressure, with systematic sweeps, submissions, and transitions.",
+  "description": "The Kimura Trap is a figure-four grip on one arm that controls the shoulder. It works from top or bottom for sweeps, back takes and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Kimura Trap position in BJJ. Complete guide covering bottom
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Trap", "item": "https://bjjgraph.org/Positions/Kimura-Trap" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Kimura Trap position in BJJ. Complete guide covering bottom
   "@type": "DefinedTerm",
   "name": "Kimura Trap",
   "description": "The Kimura Trap is a grip-based control system in BJJ where a figure-four grip on the opponent's arm dominates their shoulder and inverts positional hierarchy, enabling sweeps, back takes, and submissions from either the top or bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

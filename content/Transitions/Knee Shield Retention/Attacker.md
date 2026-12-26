@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Retention Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Knee Shield Retention in BJJ. Attacking perspective with setup, execution steps, and counters for maintaining half guard structure."
+description: "Knee Shield Retention puts your top shin across their torso. Change its angle as they drive, push them away and attack once the first pass stalls."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Knee Shield Retention in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Retention Attacker",
-  "description": "How to execute Knee Shield Retention in BJJ. Attacking perspective with setup, execution steps, and counters for maintaining half guard structure.",
+  "description": "Knee Shield Retention puts your top shin across their torso. Change its angle as they drive, push them away and attack once the first pass stalls.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Knee Shield Retention in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

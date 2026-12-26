@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Roll to Top Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Counter Roll to Top in BJJ. Recognition cues, weight management, and strategies to maintain Gift Wrap control."
+description: "Holding Gift Wrap against the Counter Roll to Top, drop your hips flat, post a hand where they are rolling, or give up the wrap for a seatbelt."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Counter Roll to Top in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Roll to Top Defender",
-  "description": "How to defend against Counter Roll to Top in BJJ. Recognition cues, weight management, and strategies to maintain Gift Wrap control.",
+  "description": "Holding Gift Wrap against the Counter Roll to Top, drop your hips flat, post a hand where they are rolling, or give up the wrap for a seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Counter Roll to Top in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

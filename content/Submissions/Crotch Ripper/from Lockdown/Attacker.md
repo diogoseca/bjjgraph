@@ -4,7 +4,7 @@
 
 ---
 title: "Crotch Ripper from Lockdown Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Crotch Ripper in BJJ. Attacking perspective with setup, execution, and finishing mechanics from lockdown position."
+description: "For the Crotch Ripper from Lockdown, your free leg puts its knee in their groin while the lockdown holds. It squeezes muscle rather than bending a joint."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
     {
       "@type": "HowToStep",
       "name": "Adjust and finish with controlled pressure",
-      "text": "Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips more and pulling with your underhook. The submission creates intense muscular compression that becomes increasingly painful. Watch for the tap and release immediately when it occurs. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure.",
+      "text": "Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips and pulling with your underhook. The compression has no hard end you can feel, so stop early: as soon as the muscle is firmly pressed, add nothing, hold and wait for the tap. Release immediately when it comes. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
       "name": "What does the Crotch Ripper target, and why does that differ from a joint lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means the submission relies on pain compliance from muscle tissue being compressed, which can be damaged without obvious warning signs beyond increasing pain."
+        "text": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means nothing stops you mechanically, and the muscle can be damaged without an obvious warning: apply it slowly, stop adding pressure early, hold, and wait for the tap."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crotch Ripper from Lockdown Attacker",
-  "description": "How to execute Crotch Ripper in BJJ. Attacking perspective with setup, execution, and finishing mechanics from lockdown position.",
+  "description": "For the Crotch Ripper from Lockdown, your free leg puts its knee in their groin while the lockdown holds. It squeezes muscle rather than bending a joint.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crotch Ripper from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown/Attacker"
     }
   ]
 }
@@ -292,8 +292,8 @@ The Crotch Ripper is a compression-based submission executed from the lockdown p
 2. **Establish underhook control**: Secure a deep underhook on the same side as your lockdown, driving your shoulder into opponent's armpit. This underhook is critical for creating the angle necessary for the submission and preventing opponent from flattening you completely. Your underhook hand should grip behind their back or their far lat muscle. (Timing: Maintain constant underhook pressure throughout)
 3. **Create the angle and turn to your side**: Use your underhook to turn your body toward the underhook side, rotating onto your side rather than staying flat on your back. This angle is essential - you want to create approximately 45-90 degrees of rotation. Your lockdown should stretch opponent's trapped leg as you turn, and your hips should be mobile, not pinned flat. (Timing: Smooth rotation over 1-2 seconds)
 4. **Position attacking knee on groin**: Your free leg (top leg, not the one in lockdown) now becomes the attacking tool. Bring your knee across and position it directly on opponent's groin area where their inner thigh meets their hip. The bony part of your knee creates the compression point. Your shin should be angled across their groin with your foot potentially hooking behind their far hip. (Timing: Place knee carefully over 1-2 seconds)
-5. **Extend hips and apply compression**: While maintaining lockdown control and underhook, extend your hips forward and slightly upward. This hip extension drives your knee deeper into opponent's groin while the lockdown prevents their leg from escaping. The compression comes from the combination of your knee pressure and their inability to move away due to the lockdown. Keep your chest connected to them via the underhook. (Timing: Progressive pressure application over 3-4 seconds minimum)
-6. **Adjust and finish with controlled pressure**: Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips more and pulling with your underhook. The submission creates intense muscular compression that becomes increasingly painful. Watch for the tap and release immediately when it occurs. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure. (Timing: Hold pressure until tap, typically within 2-5 seconds of full application)
+5. **Extend hips and apply compression**: While maintaining lockdown control and underhook, extend your hips forward and slightly upward. This hip extension drives your knee deeper into opponent's groin while the lockdown prevents their leg from escaping. The compression comes from the combination of your knee pressure and their inability to move away due to the lockdown. Keep your chest connected to them via the underhook. (Timing: Progressive pressure application over 4-6 seconds minimum)
+6. **Adjust and finish with controlled pressure**: Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips and pulling with your underhook. The compression has no hard end you can feel, so stop early: as soon as the muscle is firmly pressed, add nothing, hold and wait for the tap. Release immediately when it comes. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure. (Timing: Stop early and hold; the tap typically comes within 2-5 seconds)
 
 
 </section>
@@ -318,7 +318,7 @@ The Crotch Ripper is a compression-based submission executed from the lockdown p
 <p class="section-subtitle">How might your opponent defend against Crotch Ripper from Lockdown?</p>
 
 - **Opponent drives weight forward to flatten you and remove angle** (Effectiveness: High) - Your Response: Use your lockdown to off-balance them backward while strengthening your underhook. If they flatten you completely, transition to Electric Chair sweep or release and re-establish angle before attempting submission again. → Leads to [[Positions/Half Guard/Lockdown]]
-- **Opponent sprawls their hips back to create distance from knee pressure** (Effectiveness: Medium) - Your Response: Follow their hips with your knee by extending your attacking leg further. Use lockdown to prevent full hip escape. If they create too much distance, switch to Old School sweep or other lockdown attacks. → Leads to [[Positions/Half Guard/Lockdown]]
+- **Opponent sprawls their hips back to create distance from knee pressure** (Effectiveness: Medium) - Your Response: Follow their hips with your knee, slowly and without a thrust. Use lockdown to prevent full hip escape. If they create too much distance, switch to Old School sweep or other lockdown attacks. → Leads to [[Positions/Half Guard/Lockdown]]
 - **Opponent grabs your attacking leg to control the knee position** (Effectiveness: Medium) - Your Response: Use this grip against them by switching to Electric Chair position - their grip on your leg actually helps you load them onto your hip for the sweep. Alternatively, fight the grip by circling your knee while maintaining underhook control. → Leads to [[Positions/Half Guard/Lockdown]]
 - **Opponent attempts to break lockdown by stepping over or ankle lock counter** (Effectiveness: Low) - Your Response: Tighten lockdown immediately and use underhook to prevent them from generating the angle needed to attack your lockdown. If they successfully attack lockdown, release submission and defend lockdown break first, then reset position. → Leads to [[Positions/Half Guard]]
 - **Opponent turns away from underhook to remove angle** (Effectiveness: Medium) - Your Response: Follow their turn while maintaining lockdown. If they give you their back, release submission and transition to back take. If they turn but don't expose back, use their movement to enter Electric Chair sweep position. → Leads to [[Positions/Half Guard]]
@@ -345,12 +345,12 @@ The Crotch Ripper is a compression-based submission executed from the lockdown p
 ### 3. Placing knee on opponent's thigh or hip bone instead of groin muscle
 
 - **Consequence**: No pain compliance achieved, wasted energy, opponent is not threatened by submission
-- **Correction**: Position knee specifically on the soft tissue of groin where inner thigh meets hip. You should feel muscular tissue, not bone. Adjust position based on opponent's reaction - sensitive area will cause immediate discomfort.
+- **Correction**: Position knee specifically on the soft tissue of groin where inner thigh meets hip. You should feel muscular tissue, not bone. Adjust the position before you press, not by how much it hurts them.
 
 ### 4. Applying pressure too quickly without allowing tap time
 
 - **Consequence**: RISK OF MUSCLE TEAR OR GROIN STRAIN - muscular injuries can be severe and long-lasting
-- **Correction**: Apply pressure progressively over 4-6 seconds minimum. Watch opponent's face for signs of distress and listen for verbal tap. This is a pain compliance submission, not a joint lock, so speed is never necessary.
+- **Correction**: Apply pressure progressively over 4-6 seconds minimum. Watch opponent's face for signs of distress and listen for verbal tap. Stop at the first firm resistance and hold there for the tap. This is a compression, not a joint lock, so speed is never necessary.
 
 ### 5. Losing underhook control during submission attempt
 
@@ -384,10 +384,10 @@ Practice establishing and maintaining the lockdown figure-four from half guard b
 With lockdown and underhook secured, practice turning onto your side and placing the attacking knee on the correct anatomical target. Partner provides feedback on knee placement accuracy. Drill hip extension mechanics without applying real pressure - focus entirely on the movement pattern of extending hips forward and slightly upward while maintaining lockdown and underhook connection.
 
 **Phase 3: Controlled Pressure and Safety Protocol** - Progressive pressure, tap recognition, and immediate release protocol
-Apply submission with controlled progressive pressure over 4-6 seconds. Partner communicates verbally about pressure level and taps at approximately 50% intensity. Immediately practice full release protocol upon every tap. Drill the entire sequence from lockdown entry through release at least 20 repetitions per side. Emphasis on making the release as instinctive as the application.
+Apply submission with controlled progressive pressure over 4-6 seconds. Partner taps as soon as the knee presses, before it hurts. Immediately practice full release protocol upon every tap. Drill the entire sequence from lockdown entry through release at least 20 repetitions per side. Emphasis on making the release as instinctive as the application.
 
 **Phase 4: Dilemma Integration and Live Application** - Combining Crotch Ripper with Electric Chair sweep in live positional sparring
-Practice the full attack system against progressive resistance. When partner defends Crotch Ripper by grabbing attacking leg, transition to Electric Chair sweep. When partner defends Electric Chair by basing out, return to Crotch Ripper. Positional sparring starts from lockdown bottom with partner at 60-70% resistance, increasing over sessions. Track successful taps versus successful defenses to calibrate timing and pressure.
+Practice the full attack system against progressive resistance. When partner defends Crotch Ripper by grabbing attacking leg, transition to Electric Chair sweep. When partner defends Electric Chair by basing out, return to Crotch Ripper. Positional sparring starts from lockdown bottom with partner at 60-70% resistance, increasing over sessions. Track successful taps versus successful defenses to calibrate timing and pressure. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

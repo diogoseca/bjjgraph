@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Triangle Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the reversal from triangle escape in BJJ. Learn stack-to-pass mechanics, timing windows, and lateral pressure vectors to convert triangle defense into dominant side control."
+description: "Reversal from Triangle Escape begins with a deep stack from your legs. Step around as the choke loosens, pull your arm out and put your chest across theirs."
 ---
 
 
@@ -77,7 +77,7 @@ description: "Complete guide to executing the reversal from triangle escape in B
       "name": "What tells you the triangle is weak enough to attempt the stack reversal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicator is a noticeable decrease in leg pressure around your neck combined with your opponent's hips being elevated and loaded onto their shoulders from your stacking pressure. You should be able to breathe comfortably and feel space between the choking leg and your neck. If the squeeze is still tight and your blood flow is compromised, the triangle has not been sufficiently weakened and you must continue stacking before attempting the lateral pass."
+        "text": "The primary indicator is a noticeable decrease in leg pressure around your neck combined with your opponent's hips being elevated and loaded onto their shoulders from your stacking pressure. You should feel space between the choking leg and your neck; that you can breathe proves nothing, because a triangle stops the blood, not the breath. If the squeeze is still tight, do not attempt the lateral pass: keep stacking, and tap if the stacking does not relieve it at once."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Complete guide to executing the reversal from triangle escape in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Triangle Escape Attacker",
-  "description": "Complete guide to executing the reversal from triangle escape in BJJ. Learn stack-to-pass mechanics, timing windows, and lateral pressure vectors to convert triangle defense into dominant side control.",
+  "description": "Reversal from Triangle Escape begins with a deep stack from your legs. Step around as the choke loosens, pull your arm out and put your chest across theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the reversal from triangle escape in B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -255,7 +255,7 @@ As the attacker executing the Reversal from Triangle Escape, your objective is t
 <p class="section-subtitle">What do you need before attempting Reversal from Triangle Escape?</p>
 
 - Triangle lock has been partially compromised through sustained stacking pressure with measurable decrease in neck compression
-- Sufficient space exists at the neck to breathe and maintain full consciousness while executing the lateral movement
+- There is space between the choking leg and your neck, and the pressure on both sides of the neck is gone
 - Strong base has been established through proper knee positioning with weight distributed forward over the opponent
 - Free hand has secured firm control on opponent's far hip or thigh preventing them from scooting away
 - Opponent's hips are elevated and loaded onto their shoulders from stacking, limiting their ability to re-angle
@@ -331,7 +331,7 @@ As the attacker executing the Reversal from Triangle Escape, your objective is t
 ### 4. Attempting the reversal before the triangle is sufficiently compromised
 
 - **Consequence**: The lateral movement tightens the choke rather than opening it, potentially accelerating unconsciousness rather than creating an escape
-- **Correction**: Verify that neck pressure has decreased significantly and you can breathe comfortably before committing to the lateral pass. Prioritize escape safety over passing ambition.
+- **Correction**: Verify that the pressure on both sides of your neck is gone before committing to the lateral pass. Prioritize escape safety over passing ambition.
 
 ### 5. Standing too tall during the lateral movement creating space underneath
 
@@ -377,7 +377,7 @@ Execute the complete reversal against progressively increasing resistance from 5
 
 <p class="section-subtitle">What are the safety concerns for Reversal from Triangle Escape?</p>
 
-Triangle escape scenarios involve active choking pressure on the neck and carotid arteries. Never continue attempting the reversal if you feel lightheaded, experience vision changes, or notice decreased awareness. Tap immediately if the triangle tightens beyond your ability to maintain adequate blood flow and breathing. During training, communicate clearly with your partner about pressure levels and always prioritize safety over completing the technique. Partners applying the triangle should release immediately upon tap and monitor for signs of consciousness changes. When drilling the reversal, begin with light triangle pressure and increase gradually as the escaping practitioner develops proficiency with the stacking and lateral passing mechanics.
+Triangle escape scenarios involve active choking pressure on the neck and carotid arteries. Tap as soon as the triangle tightens again and you cannot relieve it. If you feel lightheaded or your vision changes, you are late: tap at once. During training, communicate clearly with your partner about pressure levels and always prioritize safety over completing the technique. Partners applying the triangle should release immediately upon tap and monitor for signs of consciousness changes. When drilling the reversal, begin with light triangle pressure and increase gradually as the escaping practitioner develops proficiency with the stacking and lateral passing mechanics.
 
 </section>
 

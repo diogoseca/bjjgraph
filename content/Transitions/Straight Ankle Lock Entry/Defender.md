@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Straight Ankle Lock Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing a Straight Ankle Lock Entry, step back as their outside leg crosses your hips, stack them or use both hands to peel their grip off your heel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Straight Ankle Lock Entry in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Entry Defender",
-  "description": "How to defend against Straight Ankle Lock Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing a Straight Ankle Lock Entry, step back as their outside leg crosses your hips, stack them or use both hands to peel their grip off your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Straight Ankle Lock Entry in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -250,7 +250,7 @@ Execute an early back step when the outside leg crosses your hip line, or strip 
 
 ### → [[Positions/Open Guard]]
 
-Drive forward with a committed stack pass that collapses the attacker's hip elevation, or drop to your knees to eliminate the standing angle entirely. Both responses force the attacker out of their inverted inverted configuration into a more neutral open guard where your passing tools are effective and their leg attack options are significantly reduced
+Drive forward with a committed stack pass that collapses the attacker's hip elevation, or drop to your knees to eliminate the standing angle entirely. Both responses force the attacker out of their inverted configuration into a more neutral open guard where your passing tools are effective and their leg attack options are significantly reduced
 
 
 

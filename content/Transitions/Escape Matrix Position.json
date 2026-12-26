@@ -1,6 +1,6 @@
 {
   "name": "Escape Matrix Position",
-  "description": "Master escaping the Matrix position in BJJ. Technical guide to recovering from stalled rotations, transitioning safely to turtle, and preventing back takes.",
+  "description": "The Escape Matrix Position is your way out when the back take roll gets blocked: tuck your chin, drop your hips, post your hands and turtle up.",
   "summary": "The Escape Matrix Position is the defensive bail-out from a stalled or defended Matrix back-take rotation, redirecting the failed inversion into turtle or guard recovery before the opponent capitalizes on the exposed back.",
   "tags": [
     "escape",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Escape Matrix Position Attacker",
-    "description": "Execute the Matrix escape when your back take rotation stalls. Step-by-step guide to recognizing failed rotations, recovering to turtle, and preventing opponent capitalization.",
+    "description": "Once your rotation is blocked, Escape Matrix Position needs full commitment. Guard your neck, pull your hips down and use the rest of the roll to reach Turtle.",
     "overview": "From the attacker perspective, escaping the Matrix position is fundamentally about damage control and position recovery when your primary back take attack has been defended. The central challenge is transitioning from a compromised inverted or partially rotated state back to a viable defensive structure while your opponent actively seeks to capitalize on your vulnerability. Success depends on early recognition of the stall, immediate commitment to the escape path, and disciplined execution of the recovery sequence rather than desperate scrambling that exposes you to worse outcomes. The escape must be treated as a pre-planned contingency—something drilled and automatic—not an improvised reaction to failure.",
     "key_principles": [
       "Recognize the stall within the first half-second of blocked rotation—delayed recognition exponentially increases risk of back take",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Escape Matrix Position Defender",
-    "description": "Prevent the Matrix escape and capitalize on your opponent's stalled rotation. Guide to maintaining pressure, following transitions, and converting defensive wins into back control.",
+    "description": "You have blocked the roll, and Escape Matrix Position is their retreat. Press your hips into their back, crossface to stop the turn or hook in as they turtle.",
     "overview": "From the defender perspective, preventing the Matrix escape represents a critical opportunity to convert your successful Matrix defense into dominant offensive positioning. Having already defended the initial Matrix rotation through base adjustments, sprawling, or counter-pressure, you must now capitalize on your opponent's vulnerable transitional state by maintaining pressure, following their recovery motion, and seeking either back control establishment or positional advancement. The window to capitalize is brief—once the opponent establishes a tight turtle structure, your advantage shifts back toward neutral and you face the standard challenges of attacking turtle rather than exploiting a compromised opponent. The key is continuous forward pressure that denies them the space and time needed to complete their positional recovery.",
     "key_principles": [
       "Maintain constant forward pressure throughout the opponent's escape attempt to deny them space for recovery",

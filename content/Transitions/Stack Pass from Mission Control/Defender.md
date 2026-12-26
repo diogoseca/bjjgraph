@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Mission Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Stack Pass while maintaining Mission Control. Learn recognition cues, defensive transitions, and how to convert stacking attempts into submission opportunities."
+description: "From Mission Control, a Stack Pass brings their weight onto you. Turn that drive into an omoplata or triangle, or shrimp out and take your grips again."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Stack Pass while maintaining Missi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Mission Control Defender",
-  "description": "Complete guide to defending the Stack Pass while maintaining Mission Control. Learn recognition cues, defensive transitions, and how to convert stacking attempts into submission opportunities.",
+  "description": "From Mission Control, a Stack Pass brings their weight onto you. Turn that drive into an omoplata or triangle, or shrimp out and take your grips again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending the Stack Pass while maintaining Missi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

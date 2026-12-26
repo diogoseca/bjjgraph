@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turtle to Back Take in BJJ. Attacking perspective covering seatbelt control, hook insertion sequence, and counters to common turtle defenses."
+description: "The Turtle to Back Take works in layers: chest on their upper back, then the seatbelt, then a leg over the near hip. The bottom hook comes before the top one."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Take Attacker",
-  "description": "How to execute Turtle to Back Take in BJJ. Attacking perspective covering seatbelt control, hook insertion sequence, and counters to common turtle defenses.",
+  "description": "The Turtle to Back Take works in layers: chest on their upper back, then the seatbelt, then a leg over the near hip. The bottom hook comes before the top one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

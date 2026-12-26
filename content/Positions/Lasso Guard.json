@@ -1,7 +1,7 @@
 {
   "name": "Lasso Guard",
   "slug": "lasso-guard",
-  "description": "Master Lasso Guard in BJJ. Complete guide covering setup mechanics, sweeps, submissions, and transitions. Learn advanced control systems and techniques.",
+  "description": "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside one arm and loads the shoulder, controlling one side for sweeps and submissions.",
   "variant_uniqueness": "Sleeve extension trades mobility for sweeps",
   "summary": "Lasso Guard is a gi open guard in which the bottom player wraps a shin around the outside of the opponent's arm and grips the same-side sleeve, trapping the limb to manage distance and set up sweeps and submissions.",
   "overview": "Within the gi open-guard family, Lasso Guard sits alongside spider guard as a sleeve-dependent control system, distinguished by the leg-threading mechanism that converts an ordinary sleeve grip into a shoulder-loading trap. This dominance over one side of the opponent's body lets you attack with sweeps, submissions, and transitions while continuously dictating distance and posture.\n\nThe mechanical advantage of Lasso Guard comes from the biomechanical stress placed on the opponent's shoulder and arm. By pulling the trapped sleeve while pushing your shin against their tricep, you create a fulcrum that makes it extremely difficult for them to maintain base or generate forward pressure. This control allows you to manipulate their weight distribution and create opportunities for off-balancing attacks.\n\nLasso Guard is particularly effective in gi-based Brazilian Jiu-Jitsu where sleeve grips provide the necessary control foundation. The position can be played from various configurations - with the non-lasso leg establishing hooks, creating distance with foot placement on the hip or bicep, or combining with other guard elements like collar control or De La Riva hooks. Advanced practitioners often use Lasso Guard as a transitional position, flowing between different open guard systems while maintaining constant pressure on the opponent.\n\nThe guard's effectiveness lies in its ability to control distance while simultaneously threatening with attacks. When the opponent attempts to stand or pass, the lasso creates immediate off-balancing opportunities. When they stay low to avoid sweeps, the position opens up submission opportunities including triangles, omoplatas, and armbar variations. This dual threat system forces opponents into constant defensive reactions, making it a high-percentage control position for both sport competition and self-defense scenarios.\n\nHistorically, Lasso Guard gained prominence through Brazilian competitors in the early 2000s, who demonstrated its effectiveness at the highest levels of competition. The position has since evolved to include numerous variations, entry methods, and integration with modern guard systems. Contemporary competitors continue to develop new applications, particularly in no-gi adaptations using overhook control instead of sleeve grips.\n\nUnderstanding Lasso Guard requires appreciation for both its strengths and limitations. While it offers tremendous control over one arm, it commits your leg to a specific position that can be vulnerable to certain passing methods. Successful application demands constant grip management, hip mobility, and the ability to transition fluidly when the opponent begins to counter the position. Mastery involves developing the sensitivity to recognize when to maintain the lasso and when to abandon it for superior positions.",
@@ -370,7 +370,7 @@
       "average_time": "60-120 seconds typically required to systematically clear lasso and complete passing sequence"
     },
     "name": "Lasso Guard Top",
-    "description": "Master passing Lasso Guard from top position. Learn systematic clearing methods, grip breaks, pressure passing, and counter-attacking with expert analysis.",
+    "description": "Lasso Guard Top has one of your arms tied by their shin and sleeve grip. Clear the lasso first, control the free leg and step to angles that weaken it.",
     "tags": [
       "lasso guard passing",
       "open guard passing techniques",
@@ -703,7 +703,7 @@
       "average_time": "45-90 seconds before transition to sweep, submission attempt, or position change"
     },
     "name": "Lasso Guard Bottom",
-    "description": "Master Lasso Guard from bottom position. Learn sweep mechanics, submission entries, grip control, distance management, and transitions to dominant positions.",
+    "description": "Lasso Guard Bottom wraps your shin around the outside of their arm while you hold the sleeve. Extend that leg to manage distance and set up sweeps.",
     "tags": [
       "lasso guard bottom",
       "open guard techniques",

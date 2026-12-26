@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Complete finishing guide covering setup, execution, counters, and safety protocols."
+description: "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin the wrist beside their head, thread a figure four and paint their knuckles along the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Ushiro Kesa Gatame",
-  "description": "Master the Americana shoulder lock from Ushiro Kesa Gatame. Complete finishing guide covering setup, execution, counters, and safety protocols.",
+  "description": "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin the wrist beside their head, thread a figure four and paint their knuckles along the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Comple
   "@type": "DefinedTerm",
   "name": "Americana from Ushiro Kesa Gatame",
   "description": "The Americana from Ushiro Kesa Gatame is a figure-four shoulder lock applied from the reverse scarf-hold pin, where the top player isolates the far arm and rotates the shoulder against the mat for a high-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -224,7 +224,7 @@ Strategically, this Americana integrates into a powerful submission chain from r
 
 - Time bridge and hip escape attempts for moments when the attacker lifts chest pressure to work on arm control
 
-- Tap early and clearly when the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity in training
+- Tap early and clearly before the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity
 
 - Combine grip defense with systematic hip escapes rather than relying on either strategy in isolation
 
@@ -250,7 +250,7 @@ Strategically, this Americana integrates into a powerful submission chain from r
 
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
 
-- If figure-four is locked but rotation has not begun, straighten the arm explosively while bridging simultaneously to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
 
 
 </section>

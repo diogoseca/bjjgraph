@@ -4,7 +4,7 @@
 
 ---
 title: "Break Clinch | BJJ Technique | BJJ Graph"
-description: "Master the clinch break in BJJ. Complete guide to grip fighting, frame creation, and separation techniques to escape clinch control and return to standing."
+description: "To Break Clinch, win inside position, strip their strongest grip and wedge both forearms into their chest, then push off and circle out to an angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the clinch break in BJJ. Complete guide to grip fighting, f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Clinch",
-  "description": "Master the clinch break in BJJ. Complete guide to grip fighting, frame creation, and separation techniques to escape clinch control and return to standing.",
+  "description": "To Break Clinch, win inside position, strip their strongest grip and wedge both forearms into their chest, then push off and circle out to an angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the clinch break in BJJ. Complete guide to grip fighting, f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Break Clinch", "item": "https://bjjgraph.org/Transitions/Break-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the clinch break in BJJ. Complete guide to grip fighting, f
   "@type": "DefinedTerm",
   "name": "Break Clinch",
   "description": "The clinch break is a defensive standing transition where the controlled grappler strips the opponent's grips, drives inside forearm frames, and uses explosive backward and lateral footwork to separate from clinch control and reset at neutral standing range.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

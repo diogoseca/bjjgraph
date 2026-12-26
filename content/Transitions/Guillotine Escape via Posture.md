@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape via Posture | BJJ Technique | BJJ Graph"
-description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mechanics, grip breaking, and head extraction to escape guillotine chokes from bottom guard."
+description: "The Guillotine Escape via Posture tucks your chin, holds the choking wrist and walks your knees past their hips so you can straighten up and slip out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape via Posture",
-  "description": "Learn the Guillotine Escape via Posture in BJJ. Master posture mechanics, grip breaking, and head extraction to escape guillotine chokes from bottom guard.",
+  "description": "The Guillotine Escape via Posture tucks your chin, holds the choking wrist and walks your knees past their hips so you can straighten up and slip out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Escape via Posture", "item": "https://bjjgraph.org/Transitions/Guillotine-Escape-via-Posture" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mec
   "@type": "DefinedTerm",
   "name": "Guillotine Escape via Posture",
   "description": "Guillotine Escape via Posture is a defensive transition where the trapped top player walks the knees past the opponent's hips and extends the spine to strip the choking grip and free the head into a top passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -193,7 +193,7 @@ Timing is critical. The escape becomes exponentially harder the longer you remai
   - Correction: Drive forward and up—walk knees past hips and extend spine upward. The escape direction is into and through the opponent, not away from them. Think of driving your shoulder into their sternum as you posture.
 
 - **Failing to tuck chin before beginning the escape sequence**
-  - Consequence: Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may force a premature tap before the escape can develop
+  - Consequence: Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may end the escape before it can develop
   - Correction: Chin tuck is always step one—make it reflexive through drilling. Press chin firmly to chest before initiating any other escape movement to protect the airway
 
 - **Attempting to pry apart the opponent's clasped hands instead of targeting the choking wrist**

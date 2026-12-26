@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Break from Mission Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the posture break from Mission Control as the top player. Step-by-step grip stripping, posture recovery mechanics, and escape strategies against rubber guard control."
+description: "The Posture Break from Mission Control frees you from rubber guard. Strip their hand from your head, post on the hip, rise and push the high leg down."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the posture break from Mission Control as the top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Break from Mission Control Attacker",
-  "description": "Learn to execute the posture break from Mission Control as the top player. Step-by-step grip stripping, posture recovery mechanics, and escape strategies against rubber guard control.",
+  "description": "The Posture Break from Mission Control frees you from rubber guard. Strip their hand from your head, post on the hip, rise and push the high leg down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the posture break from Mission Control as the top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

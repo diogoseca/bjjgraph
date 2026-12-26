@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Front Headlock to Back Take in BJJ. Recognition cues, defensive options, and escape strategies to prevent back control."
+description: "When Front Headlock to Back starts, turn with them so your back stays hidden. Block their far hip with your hand, or sit back and pull them to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Front Headlock to Back Take in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Back Defender",
-  "description": "How to defend against Front Headlock to Back Take in BJJ. Recognition cues, defensive options, and escape strategies to prevent back control.",
+  "description": "When Front Headlock to Back starts, turn with them so your back stays hidden. Block their far hip with your hand, or sit back and pull them to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Front Headlock to Back Take in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

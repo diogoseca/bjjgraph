@@ -4,7 +4,7 @@
 
 ---
 title: "Bodylock Pass from Seated Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Bodylock Pass from Seated Guard. Step-by-step mechanics, grip strategies, timing windows, and common errors for passing to side control."
+description: "The Bodylock Pass from Seated needs a sharp level change, shoulder to their chest. Lock low on the ribs, leave no space and flatten them before you pass."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Bodylock Pass from Seated Guard. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bodylock Pass from Seated Attacker",
-  "description": "Complete guide to executing the Bodylock Pass from Seated Guard. Step-by-step mechanics, grip strategies, timing windows, and common errors for passing to side control.",
+  "description": "The Bodylock Pass from Seated needs a sharp level change, shoulder to their chest. Lock low on the ribs, leave no space and flatten them before you pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Bodylock Pass from Seated Guard. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

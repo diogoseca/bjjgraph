@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Standing",
   "summary": "The Kimura from Standing is an upright shoulder lock that traps the opponent's extended arm in a figure-four grip and rotates it behind their back, forcing a tap or funneling them into a takedown or back take.",
-  "description": "Master the Kimura from Standing in BJJ. Complete safety guide with takedown integration, shoulder lock mechanics, control transitions. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kimura from Standing catches the wrist and locks the figure-four on your feet. Lift the elbow to bend the posture, then finish or take them down.",
   "tags": [
     "bjj",
     "submission",
@@ -169,13 +169,13 @@
   ],
   "attacker": {
     "name": "Kimura from Standing Attacker",
-    "description": "How to execute Kimura from Standing in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "A Standing Kimura can start from a collar tie or clinch. Keep a wide staggered base, raise their elbow and go to the ground with control of the arm.",
     "overview": "The Kimura from Standing represents one of the most versatile shoulder lock applications in Brazilian Jiu-Jitsu, bridging the gap between takedown control and submission finish. This technique capitalizes on the standing position's dynamic nature, where opponents are often less defensive against upper body attacks while focused on maintaining balance and preventing takedowns. The standing Kimura serves multiple strategic purposes: it can force an immediate tap, create a dominant takedown opportunity, or establish superior positional control as both fighters transition to the ground. Unlike ground-based Kimura applications, the standing version requires acute awareness of weight distribution, base management, and the ability to control an opponent who maintains full mobility. The technique's effectiveness stems from its integration with wrestling fundamentals—using the Kimura grip to break down posture, compromise base, and create cascading defensive dilemmas. Advanced practitioners use the standing Kimura as a systematic entry point, recognizing that even when the submission doesn't finish, the control gained opens pathways to dominant positions including back takes, side control entries, and turtle attacks. The standing application demands precise technical execution combined with strategic timing, making it a cornerstone technique for practitioners transitioning between standing and ground phases of combat.",
     "key_principles": [
       "**Figure-four grip construction** - Lock wrist control with opposite hand creating unbreakable mechanical advantage before attempting rotation",
       "**Elbow height control** - Elevate opponent's elbow above shoulder height to maximize rotational leverage and prevent defensive posturing",
       "**Hip positioning and base** - Maintain wide, staggered stance with hips lower than opponent's to generate upward lifting pressure while staying balanced",
-      "**Controlled descent management** - Use Kimura control to guide opponent safely to ground, transitioning submission pressure throughout the takedown",
+      "**Controlled descent management** - Use Kimura control to guide opponent safely to ground, with the grip kept and the rotation off until you both land",
       "**Progressive rotation application** - Apply shoulder rotation incrementally in 10-15 degree segments, monitoring resistance and tap signals constantly",
       "**Integration with takedown threats** - Combine Kimura grip with forward pressure, trips, and off-balancing to create submission-or-takedown dilemmas",
       "**Grip security over speed** - Prioritize unbreakable grip establishment and control maintenance rather than rushing to finishing position"
@@ -217,7 +217,7 @@
       {
         "step_number": 5,
         "action": "Takedown integration or submission finish",
-        "description": "As rotation pressure increases, opponent typically attempts to relieve pressure by lowering their body or turning away. Follow their movement by stepping through with inside leg, driving forward pressure, or executing outside trip. Control their descent using Kimura grip as handle, maintaining submission pressure throughout fall. Alternative: if standing finish is appropriate (competition, defensive scenario), continue progressive rotation until tap - NEVER SPIKE.",
+        "description": "As rotation pressure increases, opponent typically attempts to relieve pressure by lowering their body or turning away. Follow their movement by stepping through with inside leg, driving forward pressure, or executing outside trip. Control their descent using the Kimura grip as a handle, and take the rotation off while they fall. Alternative: if standing finish is appropriate (competition, defensive scenario), rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap - NEVER SPIKE.",
         "timing": "2-3 seconds - transition or finish phase"
       },
       {
@@ -243,7 +243,7 @@
       {
         "counter": "Counter-rotation by spinning toward trapped arm",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation by circling in same direction while lifting elbow higher. Use their rotational momentum to elevate them onto toes and off-balance. Transition to back take opportunity if they over-rotate.",
+        "your_response": "Follow their rotation by circling in the same direction with the grip closed, without turning the arm or lifting the elbow further. Use their momentum to take them off balance. Transition to back take opportunity if they over-rotate.",
         "targets_outcome": "Standing Position/Top"
       },
       {
@@ -255,7 +255,7 @@
       {
         "counter": "Free hand grabbing their own wrist/hand (defensive grip)",
         "effectiveness": "Low",
-        "your_response": "This defense only delays the submission. Continue rotation pressure which forces them to choose between maintaining grip or tapping. Often breaks their defensive grip through leverage. Can also attack with forward pressure or trips while they're focused on grip battle.",
+        "your_response": "This defense only delays the submission. Hold the figure-four still and peel the grip; do not turn the arm against it, because the arm shoots into the lock when the grip gives way. Can also attack with forward pressure or trips while they're focused on grip battle.",
         "targets_outcome": "game-over"
       },
       {
@@ -295,7 +295,7 @@
       {
         "error": "Failing to control opponent's descent when they drop to knees/ground",
         "consequence": "Opponent crashes uncontrolled to mat potentially causing head, neck, or spine injury from standing height. Lost positional control and submission opportunity",
-        "correction": "Anticipate opponent's descent and actively guide them to ground using Kimura grip as steering mechanism. Maintain submission pressure throughout controlled descent, landing in dominant position with grip intact."
+        "correction": "Anticipate opponent's descent and actively guide them to ground using Kimura grip as steering mechanism. Keep the grip but take the rotation off during the descent, and land in a dominant position with the grip intact."
       },
       {
         "error": "Releasing Kimura grip during scramble or transition",
@@ -353,7 +353,7 @@
       },
       {
         "question": "How slowly should you apply rotation in a standing Kimura in training, and why that long?",
-        "answer": "Minimum 5-7 seconds of progressive, incremental rotation is required in training for standing Kimura applications. This extended timeframe (longer than ground Kimuras) is essential because: standing position increases fall risk and impact injury potential, shoulder joint damage occurs rapidly under rotational stress, tap signal visibility and recognition is more difficult in standing exchanges, and partner has less ability to verbally communicate distress while maintaining balance. The standing environment amplifies all injury risks, requiring proportionally slower application speeds and heightened awareness.",
+        "answer": "Minimum 5-7 seconds of progressive, incremental rotation is required for standing Kimura applications. This extended timeframe (longer than ground Kimuras) is essential because: standing position increases fall risk and impact injury potential, shoulder joint damage occurs rapidly under rotational stress, tap signal visibility and recognition is more difficult in standing exchanges, and partner has less ability to verbally communicate distress while maintaining balance. The standing environment amplifies all injury risks, requiring proportionally slower application speeds and heightened awareness.",
         "safety_critical": true,
         "answer_line": "5-7 sec, slow due to fall risk",
         "distractors": {
@@ -373,17 +373,17 @@
         "answer_line": "Guide down, release wrist first",
         "distractors": {
           "plausible": [
-            "Let go immediately, no guide",
+            "Take them down first, then stop",
             "Release shoulder before wrist"
           ],
           "trap": [
-            "Yank arm free the instant they tap"
+            "Turn a little more, then let go"
           ]
         }
       },
       {
         "question": "They counter-rotate toward the trapped arm in a standing Kimura. What are the best two responses?",
-        "answer": "The two highest percentage responses are: (1) Follow their rotation while increasing elbow elevation and transition to back take by stepping behind them as they turn, converting their defensive rotation into back control entry with Kimura grip maintained, or (2) Use their rotational momentum to off-balance them with outside trip or inside trip, taking them to ground in dominant position with submission intact. Both responses capitalize on opponent's committed movement rather than fighting against it, exemplifying the principle of using opponent's energy and reactions to create submission-or-position dilemmas. Attempting to stop or reverse their rotation typically fails against determined defense.",
+        "answer": "The two highest percentage responses are: (1) Follow their rotation without lifting the elbow further and transition to back take by stepping behind them as they turn, converting their defensive rotation into back control entry with Kimura grip maintained, or (2) Use their rotational momentum to off-balance them with outside trip or inside trip, taking them to ground in dominant position with the grip closed and the rotation off. Both responses capitalize on opponent's committed movement rather than fighting against it, exemplifying the principle of using opponent's energy and reactions to create submission-or-position dilemmas. Attempting to stop or reverse their rotation typically fails against determined defense.",
         "safety_critical": false,
         "answer_line": "Follow rotation into back take",
         "distractors": {
@@ -488,9 +488,9 @@
       },
       {
         "question": "How often does a standing Kimura tap versus advance position, and how should that guide you?",
-        "answer": "In competition, approximately 70-80% of standing Kimura attempts result in positional advancement (takedown, back take, or ground transition) rather than direct standing tap. This statistic should inform strategy significantly: prioritize the Kimura as a control mechanism that creates dilemmas rather than expecting immediate submission finish. When opponent begins escaping standing pressure, immediately transition to takedown or back take rather than fighting to maintain failing submission. The standing Kimura's true value is forcing opponents to choose between defending the arm (allowing takedown) or defending takedown (allowing submission progress). Success means capitalizing on whichever option opponent abandons.",
+        "answer": "A standing Kimura leads to positional advancement (takedown, back take, or ground transition) more often than to a direct standing tap. Prioritize the Kimura as a control mechanism that creates dilemmas rather than expecting immediate submission finish. When opponent begins escaping standing pressure, immediately transition to takedown or back take rather than fighting to maintain failing submission. The standing Kimura's true value is forcing opponents to choose between defending the arm (allowing takedown) or defending takedown (allowing submission progress). Success means capitalizing on whichever option opponent abandons.",
         "safety_critical": false,
-        "answer_line": "~75% advance position, not tap",
+        "answer_line": "More often position than a tap",
         "distractors": {
           "plausible": [
             "Most attempts end in submission",
@@ -539,7 +539,7 @@
   },
   "defender": {
     "name": "Kimura from Standing Defender",
-    "description": "How to defend against Kimura from Standing in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Stopping a Standing Kimura, pinch your elbow to your ribs and pull the arm out early. If caught, turn toward that arm or pull closed guard to avoid a fall.",
     "overview": "Defending the Kimura from Standing demands early recognition and immediate action because the standing environment amplifies both the submission danger and the risk of uncontrolled falls. Unlike ground-based Kimura defense where the mat provides bracing and friction, standing defense must account for balance disruption, gravity-assisted rotation, and the attacker's ability to combine shoulder lock pressure with takedown threats. The defender faces a cascading dilemma: defending the shoulder rotation opens vulnerability to trips and takedowns, while defending the takedown exposes the shoulder to increased rotational pressure. Successful defense requires understanding the critical windows where intervention is most effective. The highest percentage defensive moment occurs before the figure-four grip is fully locked - once the attacker establishes a tight figure-four with elbow elevation, defensive options narrow dramatically. Defenders must prioritize arm retraction and elbow pinning in the early phase, then shift to counter-rotation, guard pulling, or explosive forward pressure if the grip is established. Advanced defenders treat the standing Kimura as a positional problem rather than purely a submission defense, recognizing that escaping to closed guard or neutral standing resets the engagement entirely. The willingness to sacrifice standing position by pulling guard is often the highest percentage escape, converting a dangerous standing submission scenario into a manageable ground position where the defender has more defensive tools available.",
     "key_principles": [
       "**Early recognition and prevention** - Identify wrist isolation attempts before the figure-four grip locks, making defense exponentially easier by addressing the threat at its earliest stage",
@@ -587,7 +587,7 @@
     ],
     "escape_paths": [
       "Strip wrist control using two-on-one grip break (both hands peel attacker's grip finger by finger) before figure-four is established, then retract elbow tight to ribs and circle away to reset standing position",
-      "Counter-rotate toward trapped arm side while lowering base, then explosively straighten the trapped arm downward to break the figure-four structure, following with immediate distance creation and stance reset",
+      "Counter-rotate toward trapped arm side while lowering base, then, before they begin to rotate, straighten the trapped arm steadily downward to break the figure-four structure, following with immediate distance creation and stance reset",
       "Pull guard deliberately to closed guard by sitting and wrapping legs around attacker's waist, removing standing fall risk and transitioning defense to ground-based Kimura escape protocols where mat provides bracing"
     ],
     "favorable_outcomes": [
@@ -619,7 +619,7 @@
       {
         "error": "Failing to tap or signal distress when caught in standing position",
         "consequence": "Standing Kimura finishes faster than ground versions due to gravity, lack of mat bracing, and balance disruption. Delayed tap in standing causes catastrophic shoulder injury including rotator cuff tears and dislocations with 6-12 month recovery.",
-        "correction": "CRITICAL SAFETY: Tap early and decisively when caught in standing Kimura with full grip lock and rotation beyond comfortable range. Use loud verbal tap combined with physical tap. Pride-based refusal to tap in standing submissions causes the most severe preventable injuries in training."
+        "correction": "CRITICAL SAFETY: Tap early and decisively when caught in standing Kimura: as soon as the grip is locked and the arm begins to turn and you cannot stop it at once. Use loud verbal tap combined with physical tap. Pride-based refusal to tap in standing submissions causes the most severe preventable injuries in training."
       }
     ],
     "flashcards": [
@@ -713,7 +713,7 @@
       {
         "phase": "Phase 3: Dynamic Defense with Resistance",
         "focus": "Defending against committed attacks with takedown threats",
-        "description": "Partner applies standing Kimura at 50-70% intensity combining shoulder lock pressure with trips, forward drives, and controlled descent attempts. Defender chains defensive options: attempt arm retraction, transition to counter-rotation, forward drive to disrupt base, or pull guard when other options fail. Develop the ability to flow between defensive layers without freezing or panicking. Partner varies attack speed and direction to build adaptive defense."
+        "description": "Partner holds the standing Kimura grip without turning the arm and works at 50-70% intensity with trips, forward drives, and controlled descent attempts. Defender chains defensive options: attempt arm retraction, transition to counter-rotation, forward drive to disrupt base, or pull guard when other options fail. Develop the ability to flow between defensive layers without freezing or panicking. Partner varies attack speed and direction to build adaptive defense."
       },
       {
         "phase": "Phase 4: Live Situational Defense Sparring",
@@ -747,7 +747,7 @@
     },
     {
       "variation_name": "Standing Kimura to Back Take Transition",
-      "description": "When opponent defends standing Kimura by counter-rotating toward their trapped arm, follow their rotation while maintaining figure-four grip. As they turn, step behind them and establish seat belt control or harness position. Kimura grip transitions seamlessly to back control with submission threat maintained.",
+      "description": "When opponent defends standing Kimura by counter-rotating toward their trapped arm, follow their rotation with the figure-four grip closed but without turning the arm. As they turn, step behind them and establish seat belt control or harness position. Kimura grip transitions seamlessly to back control with submission threat maintained.",
       "when_to_use": "Use when opponent shows strong rotational defense or attempts to spin out of standing Kimura. High-level competitors often prefer this back take entry over forcing standing finish."
     },
     {

@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Smash Pass from X-Guard. Learn pressure-based passing mechanics, weight distribution, hook destruction, and passing chains for advanced guard passing."
+description: "The Smash Pass from X-Guard starts with head or upper body control. You lower your hips through the hooks, flatten the inside one, then clear the other."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Smash Pass from X-Guard. Learn pre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from X-Guard Attacker",
-  "description": "Complete guide to executing the Smash Pass from X-Guard. Learn pressure-based passing mechanics, weight distribution, hook destruction, and passing chains for advanced guard passing.",
+  "description": "The Smash Pass from X-Guard starts with head or upper body control. You lower your hips through the hooks, flatten the inside one, then clear the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Smash Pass from X-Guard. Learn pre
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

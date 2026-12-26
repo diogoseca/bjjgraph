@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Clamp Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Transition to Clamp Guard. Recognition cues, arm extraction techniques, and passing strategies when opponent attempts clamp entry."
+description: "Stopping the Transition to Clamp Guard, keep your elbows close. When shin meets bicep, pull the arm back, drive in or circle it out before they close."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Learn to defend and counter the Transition to Clamp Guard. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Clamp Guard Defender",
-  "description": "Learn to defend and counter the Transition to Clamp Guard. Recognition cues, arm extraction techniques, and passing strategies when opponent attempts clamp entry.",
+  "description": "Stopping the Transition to Clamp Guard, keep your elbows close. When shin meets bicep, pull the arm back, drive in or circle it out before they close.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,7 +107,7 @@ description: "Learn to defend and counter the Transition to Clamp Guard. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

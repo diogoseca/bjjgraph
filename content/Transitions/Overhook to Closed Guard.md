@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the Overhook to Closed Guard transition in BJJ. Learn guard consolidation techniques using overhook control to lock closed guard and expand your offense."
+description: "Overhook to Closed Guard trades a threatened overhook for locked legs. Pull their posture down, control the free arm, walk your hips in and cross your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook to Closed Guard transition in BJJ. Learn guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Closed Guard",
-  "description": "Master the Overhook to Closed Guard transition in BJJ. Learn guard consolidation techniques using overhook control to lock closed guard and expand your offense.",
+  "description": "Overhook to Closed Guard trades a threatened overhook for locked legs. Pull their posture down, control the free arm, walk your hips in and cross your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Overhook to Closed Guard transition in BJJ. Learn guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook to Closed Guard", "item": "https://bjjgraph.org/Transitions/Overhook-to-Closed-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Overhook to Closed Guard transition in BJJ. Learn guard
   "@type": "DefinedTerm",
   "name": "Overhook to Closed Guard",
   "description": "Overhook to Closed Guard is a bottom-player guard consolidation that converts deep overhook (whizzer) arm control into a locked closed guard by breaking the opponent's posture, walking the hips in, and crossing the ankles behind their back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

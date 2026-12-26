@@ -4,7 +4,7 @@
 
 ---
 title: "Standing up in Base | BJJ Technique | BJJ Graph"
-description: "Master the technical standup from turtle bottom in BJJ. Step-by-step base-building sequence to safely return to standing with defensive posture intact."
+description: "Standing up in Base posts a hand in Turtle, frames on their chest, plants a foot and raises your hips so the other leg can come through and you rise."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the technical standup from turtle bottom in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing up in Base",
-  "description": "Master the technical standup from turtle bottom in BJJ. Step-by-step base-building sequence to safely return to standing with defensive posture intact.",
+  "description": "Standing up in Base posts a hand in Turtle, frames on their chest, plants a foot and raises your hips so the other leg can come through and you rise.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the technical standup from turtle bottom in BJJ. Step-by-st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing up in Base", "item": "https://bjjgraph.org/Transitions/Standing-up-in-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the technical standup from turtle bottom in BJJ. Step-by-st
   "@type": "DefinedTerm",
   "name": "Standing up in Base",
   "description": "Standing up in Base is a fundamental turtle-bottom escape where the bottom player posts a hand, frames for distance, and sequentially builds base to rise into standing guard while defending the back take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing the hip escape from Russian Cowboy top. Learn control maintenance, escape anticipation, and counter-techniques for position retention."
+description: "From Russian Cowboy, stop their Hip Escape by pressing your chest forward and following their hips. Threaten the neck so their hands go back to defence."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Complete guide to preventing the hip escape from Russian Cowboy to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Russian Cowboy Defender",
-  "description": "Complete guide to preventing the hip escape from Russian Cowboy top. Learn control maintenance, escape anticipation, and counter-techniques for position retention.",
+  "description": "From Russian Cowboy, stop their Hip Escape by pressing your chest forward and following their hips. Threaten the neck so their hands go back to defence.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Complete guide to preventing the hip escape from Russian Cowboy to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

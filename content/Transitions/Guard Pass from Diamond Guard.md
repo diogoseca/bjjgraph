@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Guard Pass from Diamond Guard in BJJ. Systematic techniques for breaking the overhook-head control frame and passing to dominant side control."
+description: "Guard Pass from Diamond Guard goes in order: circle your head free, strip the overhook, then stand to open their legs and drive into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guard Pass from Diamond Guard in BJJ. Systematic techni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Diamond Guard",
-  "description": "Master the Guard Pass from Diamond Guard in BJJ. Systematic techniques for breaking the overhook-head control frame and passing to dominant side control.",
+  "description": "Guard Pass from Diamond Guard goes in order: circle your head free, strip the overhook, then stand to open their legs and drive into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Guard Pass from Diamond Guard in BJJ. Systematic techni
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Guard Pass from Diamond Guard in BJJ. Systematic techni
   "@type": "DefinedTerm",
   "name": "Guard Pass from Diamond Guard",
   "description": "Guard Pass from Diamond Guard is a sequential top passing method that neutralizes the overhook-and-head-control frame in order — circling the head free, stripping the overhook, then opening the closed guard — to advance into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

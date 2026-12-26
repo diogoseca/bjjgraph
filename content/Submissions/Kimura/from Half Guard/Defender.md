@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Half Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Kimura from Half Guard starts with your elbow tight to your ribs. Peel their grip off your wrist, crossface them flat or grab your own thigh."
 ---
 
 
@@ -83,7 +83,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
       "name": "Kimura, rotation starting, you can't break the grip: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If rotation has started and grip breaks have failed, you must tap immediately if you feel sharp pain or sense the joint reaching its limit. In a training context, tap early rather than risking a rotator cuff tear or shoulder dislocation. If there is still room before damage, turn your body to face the attacker (rotating toward them, not away) while pulling your elbow aggressively toward your hip. This can create momentary slack. However, never attempt to endure rotation past the pain point - the shoulder joint can suffer permanent damage within fractions of a second once the rotational limit is reached."
+        "text": "If rotation has started, grip breaks have failed and you cannot stop it, tap immediately; do not wait for sharp pain. In a training context, tap early rather than risking a rotator cuff tear or shoulder dislocation. Only while you can still stop the rotation, turn your body to face the attacker (rotating toward them, not away) while pulling your elbow aggressively toward your hip. This can create momentary slack. However, never attempt to endure the rotation - the shoulder joint can suffer permanent damage within fractions of a second once the rotational limit is reached."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Half Guard Defender",
-  "description": "How to defend against Kimura from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Kimura from Half Guard starts with your elbow tight to your ribs. Peel their grip off your wrist, crossface them flat or grab your own thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Half-Guard/Defender"
     }
   ]
 }
@@ -313,7 +313,7 @@ Defending the **Kimura from Half Guard** requires early recognition, disciplined
 
 - Strip figure-four grip by peeling their hand off your wrist with your free hand, then immediately retract your arm to your centerline and drive forward with crossface pressure to re-establish top control
 - Circle your trapped arm in a large arc (up and over their grip) to break the figure-four configuration while driving your shoulder into their chest to prevent them from following your arm movement
-- If rotation has begun, turn your body in the same direction as the rotation (rolling with it) while explosively pulling your elbow to your hip - this can create enough slack to extract your arm before damage occurs
+- If rotation has begun, turn your body in the same direction as the rotation (rolling with it) while pulling your elbow to your hip - this can create enough slack to extract your arm; if you cannot stop the rotation at once, tap
 - Accept the position change by deliberately posturing up and extracting your leg from half guard, standing to break the angle and using your standing base to peel their grips systematically
 
 
@@ -331,7 +331,7 @@ Strip the figure-four grip early in the sequence before rotation begins. Break t
 
 ### → [[Positions/Closed Guard]]
 
-When the Kimura is deeply established and you cannot strip the grip, create distance by hip escaping backward while fighting the grip. The bottom player may release half guard control during the scramble, allowing you to extract your leg. You end up in their closed guard, losing your passing position but safely out of the submission threat. Reset and work to pass from closed guard.
+When you cannot strip the grip and the arm is not turning yet, create distance by hip escaping backward while fighting the grip. Once the arm turns and you cannot stop it, tap. The bottom player may release half guard control during the scramble, allowing you to extract your leg. You end up in their closed guard, losing your passing position but safely out of the submission threat. Reset and work to pass from closed guard.
 
 
 
@@ -377,10 +377,10 @@ When the Kimura is deeply established and you cannot strip the grip, create dist
 Partner initiates Kimura setup from bottom half guard at slow speed. Practice recognizing the 2-on-1 wrist control transition and immediately stripping grips before figure-four is established. Perform 20 repetitions per side focusing on reaction speed and proper arm retraction mechanics. No resistance on grip breaks initially.
 
 **Phase 2: Positional Defense Against Locked Figure-Four** - Defending once the figure-four is fully established with progressive resistance
-Start with the attacker's figure-four already locked in half guard. Practice the defensive sequence: grab your own thigh to stall, work grip breaks with free hand, drive crossface pressure forward, and extract arm. Partner provides 40-60% resistance. Drill each defensive option separately before combining them into a flowing response.
+Start with the attacker's figure-four already locked in half guard. Practice the defensive sequence: grab your own thigh to stall, work grip breaks with free hand, drive crossface pressure forward, and extract arm. Partner provides 40-60% resistance. Drill each defensive option separately before combining them into a flowing response. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Defending the Trilemma** - Recognizing and responding to submission, sweep, and back take branches
-Attacker has Kimura locked and actively pursues all three branches based on your defense. Practice defending each branch without exposing the others: defend submission without posting (prevents sweep), maintain base without rolling forward (prevents back take). Partner provides 70% resistance. Score points for clean escapes back to half guard top.
+Attacker has Kimura locked and actively pursues all three branches based on your defense. Practice defending each branch without exposing the others: defend submission without posting (prevents sweep), maintain base without rolling forward (prevents back take). Partner provides 70% resistance. Score points for clean escapes back to half guard top. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Integration and Prevention Focus** - Preventing Kimura entries during live half guard passing
 Full positional sparring from half guard top with emphasis on preventing Kimura entries through proactive arm discipline and crossface maintenance. Track how often you get caught in the Kimura sequence versus successfully preventing entry. Goal is reducing successful Kimura entries to below 20% while maintaining aggressive passing. Rounds of 3 minutes with resets.

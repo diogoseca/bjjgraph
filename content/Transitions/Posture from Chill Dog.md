@@ -27,7 +27,7 @@ description: "Posture recovery from Chill Dog frees the isolated arm and high-le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture from Chill Dog", "item": "https://bjjgraph.org/Transitions/Posture-from-Chill-Dog" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Posture recovery from Chill Dog frees the isolated arm and high-le
   "@type": "DefinedTerm",
   "name": "Posture from Chill Dog",
   "description": "Posture recovery from Chill Dog frees the isolated arm and high-leg connection before the top player raises the chest.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

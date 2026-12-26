@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Inverted Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend your inverted lasso guard against passing attempts. Recognition cues, guard retention strategies, berimbolo counters, and recovery options for maintaining bottom position."
+description: "If they try to Pass Inverted Lasso Guard, keep your lasso hook tight and your free leg busy. When the lasso is cleared, bring a knee shield in for half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend your inverted lasso guard against passing attempts. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Inverted Lasso Guard Defender",
-  "description": "Defend your inverted lasso guard against passing attempts. Recognition cues, guard retention strategies, berimbolo counters, and recovery options for maintaining bottom position.",
+  "description": "If they try to Pass Inverted Lasso Guard, keep your lasso hook tight and your free leg busy. When the lasso is cleared, bring a knee shield in for half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend your inverted lasso guard against passing attempts. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke mechanics, grip threading sequences, and finishing details from seatbelt back control."
+description: "With the Short Choke from Harness, you tie up their defending hand. Your forearm crosses the neck, and gripping your own sleeve stops it being peeled away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Harness",
-  "description": "Learn the Short Choke from Harness in BJJ. Master gi lapel choke mechanics, grip threading sequences, and finishing details from seatbelt back control.",
+  "description": "With the Short Choke from Harness, you tie up their defending hand. Your forearm crosses the neck, and gripping your own sleeve stops it being peeled away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Harness", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Harness", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@type": "DefinedTerm",
   "name": "Short Choke from Harness",
   "description": "The Short Choke from Harness is a gi blood choke from back control where the attacker drives a forearm across the neck and feeds the hand into their own opposite sleeve, compressing both carotids without needing to clear the chin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -116,7 +116,7 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
 
 Few back-control finishes solve the chin-tuck problem as cleanly as this attack. When an opponent buries their chin and fights the choking arm with both hands, the traditional Rear Naked Choke stalls because it must thread fully behind the head to lock the figure-four. By feeding the choking hand into the opposite gi sleeve instead of reaching for the far shoulder, the attacker converts the fabric into a structural anchor and shortens the lever, so the carotid compression survives even a committed defensive frame.
 
-This makes it most valuable precisely when the opponent has invested everything in classic RNC defense. The sleeve connection prevents the choking arm from being stripped no matter how hard they two-on-one the wrist, and because the forearm only needs to ride across the throat rather than circle the head, there is far less travel for the defender to interrupt. The result is a short, tight loop that compresses both carotid arteries while the attacker retains every layer of back control.
+This makes it most valuable precisely when the opponent has invested everything in classic RNC defense. The sleeve connection prevents the choking arm from being stripped no matter how hard they two-on-one the wrist, and because the forearm only needs to reach past the windpipe to the side of the neck rather than circle the head, there is far less travel for the defender to interrupt. The result is a short, tight loop that compresses both carotid arteries while the attacker retains every layer of back control.
 
 From the Harness position specifically, the seatbelt grip provides the ideal starting configuration. The over-arm already sits near the neck, so the transition demands minimal positional adjustment, and chest-to-back connection plus hook control are maintained throughout. That preservation of position is what makes the Short Choke a low-risk, high-reward attack: a failed attempt almost always returns to dominant Harness control rather than surrendering the back.
 
@@ -216,11 +216,11 @@ From the Harness position specifically, the seatbelt grip provides the ideal sta
 
 - **Control opponent's defensive hand**: Use your under-arm to momentarily trap or redirect the opponent's primary defensive hand. Pull their...
 
-- **Thread the choking arm across the neck**: With the defensive hand controlled, slide your forearm blade across the opponent's throat, positioni...
+- **Thread the choking arm across the neck**: With the defensive hand controlled, slide your forearm under the opponent's chin and past the windpi...
 
 - **Feed hand into opposite sleeve**: Once the forearm is across the neck, insert your choking hand into the opening of your opposite gi s...
 
-- **Secure the connection and close gaps**: Pull your sleeve-gripping hand slightly back while driving the choking forearm forward into the neck...
+- **Secure the connection and close gaps**: Pull your sleeve-gripping hand slightly back while bringing the choking forearm slowly against the s...
 
 - **Finish with body mechanics**: Complete the choke by expanding your chest against their back while simultaneously squeezing your ar...
 

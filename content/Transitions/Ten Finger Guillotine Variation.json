@@ -1,7 +1,7 @@
 {
   "name": "Ten Finger Guillotine Variation",
   "summary": "The Ten Finger Guillotine Variation is a front-headlock choke finish that locks both hands in a fully interlaced ten-finger grip around the opponent's neck, producing cage-like compression that resists hand-fighting defenses far better than standard palm-to-palm or gable grips.",
-  "description": "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense.",
+  "description": "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish.",
   "tags": [
     "bjj",
     "transition",
@@ -43,17 +43,17 @@
     "gi": 55,
     "nogi": 55
   },
-  "overview": "The Ten Finger Guillotine Variation is a specialized choking technique from top guillotine control that replaces traditional grip configurations with a fully interlaced ten-finger grip around the opponent's neck. This grip structure creates a cage-like compression mechanism that distributes squeezing force across all ten digits, producing intense and sustainable pressure against the trachea and carotid arteries. The variation is particularly effective against opponents who have developed strong hand-fighting defenses against standard palm-to-palm or gable grip guillotines, as the interlaced fingers create a lock that is significantly harder to peel apart.\n\nStrategically, the ten finger variation functions as a secondary option within the guillotine finishing chain. When the initial guillotine grip is being effectively defended through chin tucking or grip fighting, the practitioner can transition to the ten finger configuration to change the pressure angle and grip mechanics. The transition itself requires careful timing and positional stability—releasing the current grip creates a brief window of vulnerability that skilled opponents will exploit. This makes the technique higher risk than maintaining the original grip but potentially higher reward when the standard finish has stalled.\n\nThe finishing mechanics rely on structural compression rather than muscular strength. Once the fingers are fully interlaced, the practitioner drives pressure through back arch and hip drive while pulling the locked grip toward the sternum. This creates a closing mechanism that is energy-efficient and difficult for the defender to outlast. The technique is equally applicable in gi and no-gi contexts, though it sees more frequent use in no-gi where the absence of collar grips makes front headlock systems a primary attacking pathway.",
+  "overview": "The Ten Finger Guillotine Variation is a specialized choking technique from top guillotine control that replaces traditional grip configurations with a fully interlaced ten-finger grip around the opponent's neck. This grip structure creates a cage-like compression mechanism that distributes squeezing force across all ten digits, producing intense and sustainable pressure against the two sides of the neck. The variation is particularly effective against opponents who have developed strong hand-fighting defenses against standard palm-to-palm or gable grip guillotines, as the interlaced fingers create a lock that is significantly harder to peel apart.\n\nStrategically, the ten finger variation functions as a secondary option within the guillotine finishing chain. When the initial guillotine grip is being effectively defended through chin tucking or grip fighting, the practitioner can transition to the ten finger configuration to change the pressure angle and grip mechanics. The transition itself requires careful timing and positional stability—releasing the current grip creates a brief window of vulnerability that skilled opponents will exploit. This makes the technique higher risk than maintaining the original grip but potentially higher reward when the standard finish has stalled.\n\nThe finishing mechanics rely on structural compression rather than muscular strength. Once the fingers are fully interlaced, the practitioner closes the choke slowly with hips forward and chest tall while pulling the locked grip toward the sternum. This creates a closing mechanism that is energy-efficient. The technique is equally applicable in gi and no-gi contexts, though it sees more frequent use in no-gi where the absence of collar grips makes front headlock systems a primary attacking pathway.",
   "conditions": [
     "Established guillotine control from top position with opponent's head trapped and posture broken",
-    "Choking arm threaded deep enough around opponent's neck for forearm blade to sit across trachea",
+    "Choking arm threaded deep enough around opponent's neck for the wrist to pass the windpipe",
     "Stable positional base allowing momentary grip release without losing top control",
     "Opponent's defensive attention engaged with current choke threat rather than positional escape"
   ],
   "variants_and_adaptations": [
     {
       "variant_name": "Standing Ten Finger Guillotine",
-      "description": "Applied while standing over a turtled or bent-over opponent, using gravity and full bodyweight to enhance compression. The standing position allows maximum back arch and unrestricted downward pull, creating finishing angles unavailable from the ground.",
+      "description": "Applied while standing over a turtled or bent-over opponent, with your weight on your own feet. The standing position lets you bring your hips in and your chest up; never hang on the neck or pull it down with your weight.",
       "when_to_use": "When you catch the guillotine from a sprawl and remain standing with opponent bent forward at the waist"
     },
     {
@@ -63,8 +63,8 @@
     },
     {
       "variant_name": "Walking Ten Finger Finish",
-      "description": "From top guillotine control, the practitioner walks feet progressively toward the opponent's hips while applying ten finger compression. Each step incrementally tightens the choke angle and increases downward pressure without requiring explosive effort, creating a ratcheting finish.",
-      "when_to_use": "When initial compression is insufficient and the opponent is surviving by a small margin, requiring progressive tightening"
+      "description": "From top guillotine control, the practitioner walks feet progressively toward the opponent's hips before closing the ten finger grip fully. Each step improves the angle of the choke without requiring explosive effort. Once the choke is closed, stop walking and hold it; do not add to it.",
+      "when_to_use": "When the choke does not close yet and you need a better angle"
     }
   ],
   "position_integration": "The Ten Finger Guillotine Variation occupies a specialized niche within the front headlock and guillotine control system. It serves as an alternative finishing grip when standard palm-to-palm, gable, or S-grip configurations are being effectively defended through hand fighting. The interlaced finger structure provides a grip that is exceptionally difficult to break, making it valuable against opponents with strong grip-fighting defense. This variation integrates with the broader guillotine chain—when the standard guillotine finish is defended, the practitioner can switch to the ten finger variation as a secondary attack. If the ten finger grip is also defended, the system flows to positional advancements like mount or side control, or alternative submissions such as anaconda and darce chokes from the maintained front headlock control.",
@@ -100,19 +100,19 @@
   ],
   "attacker": {
     "name": "Ten Finger Guillotine Variation Attacker",
-    "description": "Master the attacking mechanics of the Ten Finger Guillotine Variation. Step-by-step grip transition, finishing compression, and counters to common defensive responses from top guillotine control.",
+    "description": "The Ten Finger Guillotine Variation means letting go of a grip to lace your fingers. Sprawl harder first, with your hips pressing and their head controlled.",
     "overview": "The Ten Finger Guillotine Variation from the attacker's perspective requires precise grip mechanics, positional stability, and timing. The attacker must manage the inherent risk of releasing an established grip to reconfigure into the interlaced ten-finger position, balancing the potential for a higher-percentage finish against the vulnerability created during transition. Successful execution demands that the attacker maintain constant hip pressure and head control throughout the grip change, using body weight and sprawl to compensate for the momentary loss of hand control. The ten finger grip, once locked, provides exceptional squeezing power and durability—the interlaced structure strengthens under load and resists hand-fighting attempts, making it a powerful finishing tool when properly applied from top guillotine control.",
     "key_principles": [
       "Maintain constant head control and hip pressure throughout the grip transition to prevent any escape opportunity",
-      "Interlace fingers deeply past the second knuckle with wrist blade positioned across the trachea before beginning compression",
+      "Interlace fingers deeply past the second knuckle with the wrist past the windpipe and under the jaw before beginning compression",
       "Stabilize base with increased sprawl pressure before committing to the grip change to ensure positional security",
-      "Apply finishing pressure through back arch and hip drive rather than isolated arm strength for sustainable compression",
+      "Close the choke slowly with hips forward and chest tall rather than isolated arm strength; once it is closed, hold it and do not add to it",
       "Keep elbows tight to your body to eliminate space between the grip cage and the opponent's neck",
       "Time the grip switch when opponent's defensive attention is focused on the current choke threat rather than position"
     ],
     "setup_requirements": [
       "Established guillotine control from top position with opponent's head securely trapped below hip level",
-      "Choking arm positioned deep enough that the forearm blade sits directly across the front of the throat",
+      "Choking arm positioned deep enough that the wrist is past the windpipe on the far side of the neck",
       "Stable base with hips driving forward and legs sprawled back to prevent opponent movement during grip change",
       "Opponent's posture fully broken with defensive focus on the existing choke rather than positional escape"
     ],
@@ -125,7 +125,7 @@
       {
         "step_number": 2,
         "action": "Position choking arm depth",
-        "description": "Adjust your choking arm so the blade of the wrist or forearm sits directly across the front of the opponent's throat, targeting the trachea. Ensure the arm is threaded deep enough that your bicep contacts the side of their neck, creating the proper channel for the ten finger cage."
+        "description": "Adjust your choking arm so that the wrist passes the opponent's windpipe and lies under the jaw on the far side of the neck. Ensure the arm is threaded deep enough that your bicep contacts the near side of their neck, creating the proper channel for the ten finger cage."
       },
       {
         "step_number": 3,
@@ -135,7 +135,7 @@
       {
         "step_number": 4,
         "action": "Release and reconfigure grip",
-        "description": "Release your current grip configuration while maintaining forearm pressure against the throat. Bring both hands together on the far side of the opponent's neck, interlacing all ten fingers in a tight ball with fingers meshing past the second knuckle and palms facing each other."
+        "description": "Release your current grip configuration while the forearm stays in place under the chin. Bring both hands together on the far side of the opponent's neck, interlacing all ten fingers in a tight ball with fingers meshing past the second knuckle and palms facing each other."
       },
       {
         "step_number": 5,
@@ -145,7 +145,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing compression",
-        "description": "Arch your back while driving your hips forward and pulling the locked grip toward your sternum. The compression comes from the combination of structural grip tightness and full-body mechanical advantage. Walk your feet toward the opponent if needed to tighten the closing angle of the choke."
+        "description": "Bring your hips forward and your chest up while slowly pulling the locked grip toward your sternum. The compression comes from the combination of structural grip tightness and full-body mechanical advantage. Walk your feet toward the opponent first if you need a better angle. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       },
       {
         "step_number": 7,
@@ -169,13 +169,13 @@
       {
         "counter": "Opponent tucks chin deeply to block trachea access and reduce choking surface area",
         "effectiveness": "Medium",
-        "your_response": "The ten finger grip can still apply significant compression even against a chin tuck because the cage structure wraps around the entire neck circumference. Drive your forearm blade behind the chin crease and increase back arch to compress the carotid arteries rather than the trachea.",
+        "your_response": "The ten finger grip can still apply significant compression even against a chin tuck because the cage structure wraps around the entire neck circumference. Bring your forearm behind the chin crease to the side of the neck, so that it compresses the carotid arteries rather than the trachea. If it does not get there, change the grip instead of pulling on the chin.",
         "targets_outcome": "Guillotine Control/Top"
       },
       {
         "counter": "Opponent turns shoulder into you and drives forward to relieve angle of choking pressure",
         "effectiveness": "Low",
-        "your_response": "Follow their rotation with hip adjustment and use their forward drive against them by pulling the ten finger grip tighter as they compress into you. Their turn may also expose them to anaconda or darce transitions if the guillotine grip is compromised.",
+        "your_response": "Follow their rotation with hip adjustment and keep the ten finger grip in place without adding to it while they drive into you. Their turn may also expose them to anaconda or darce transitions if the guillotine grip is compromised.",
         "targets_outcome": "Guillotine Control/Top"
       }
     ],
@@ -191,26 +191,26 @@
         "correction": "Mesh fingers deeply past the second knuckle so the grip creates a solid structural lock. Practice the interlace motion repeatedly so it becomes automatic and complete in under one second."
       },
       {
-        "error": "Pulling upward on the locked grip instead of compressing toward the sternum with back arch",
+        "error": "Pulling upward on the locked grip instead of bringing it toward the sternum",
         "consequence": "Reduces mechanical advantage and allows the opponent to breathe by creating space beneath the forearm. Upward pull also lifts your own center of gravity, compromising base stability.",
-        "correction": "Direct the pulling force backward toward your own sternum while simultaneously arching your back. Think of closing the gap between the grip and your chest rather than lifting the opponent's head."
+        "correction": "Direct the pulling force backward toward your own sternum while keeping your chest tall. Think of closing the gap between the grip and your chest rather than lifting the opponent's head."
       },
       {
         "error": "Allowing a gap between the choking arm and torso during grip reconfiguration",
         "consequence": "The opponent slides their chin into the gap, dramatically reducing choking effectiveness and allowing them to breathe while they work positional escapes",
-        "correction": "Maintain forearm contact against the throat throughout the grip change by keeping your elbow pinned to your ribs. The arm should never separate from your body during the transition."
+        "correction": "Keep the forearm in place under the chin throughout the grip change by keeping your elbow pinned to your ribs. The arm should never separate from your body during the transition."
       },
       {
-        "error": "Neglecting to verify forearm blade position across the throat after completing the grip change",
-        "consequence": "Pressure applies against the chin or jaw rather than the neck structures, causing discomfort without actual choking effect and allowing the opponent to survive indefinitely",
-        "correction": "After locking the ten finger grip, confirm by feel that the wrist blade sits across the front of the throat. Make small adjustments to seat the forearm properly before committing full compression."
+        "error": "Neglecting to verify where the wrist lies after completing the grip change",
+        "consequence": "Pressure applies against the chin, the jaw or the windpipe rather than the sides of the neck, causing pain without actual choking effect and allowing the opponent to survive indefinitely",
+        "correction": "After locking the ten finger grip, confirm by feel that the wrist is past the windpipe and that your arm lies against the two sides of the neck. Make small adjustments to seat the forearm properly before committing full compression."
       }
     ],
     "training_progressions": [
       {
         "phase": "Phase 1: Grip Mechanics",
         "focus": "Finger interlace technique and structural compression",
-        "description": "Practice the ten finger interlace in isolation—rapidly interlacing all fingers past the second knuckle from various starting positions. Drill on a heavy bag or grappling dummy to develop the squeezing mechanics and back arch finishing motion without positional concerns."
+        "description": "Practice the ten finger interlace in isolation—rapidly interlacing all fingers past the second knuckle from various starting positions. Drill on a heavy bag or grappling dummy to develop the squeezing mechanics and the finishing motion, hips forward and chest tall, without positional concerns."
       },
       {
         "phase": "Phase 2: Positional Stability",
@@ -245,7 +245,7 @@
       },
       {
         "question": "What prerequisites must exist before attempting the ten finger grip switch from guillotine control?",
-        "answer": "You need stable top position with hip pressure preventing opponent movement, your choking arm must be deep enough that the forearm blade sits across the throat, the opponent's posture must be fully broken with head below hip level, and you need sufficient positional control that a momentary grip release will not allow them to posture up or extract their head.",
+        "answer": "You need stable top position with hip pressure preventing opponent movement, your choking arm must be deep enough that the wrist is past the windpipe, the opponent's posture must be fully broken with head below hip level, and you need sufficient positional control that a momentary grip release will not allow them to posture up or extract their head.",
         "answer_line": "Posture broken, head below hip",
         "distractors": {
           "plausible": [
@@ -259,7 +259,7 @@
       },
       {
         "question": "Which mechanical detail of the ten finger interlace most determines whether you finish?",
-        "answer": "The depth of the finger interlace is paramount. Fingers should mesh together past the second knuckle, creating a solid structural cage rather than a superficial fingertip connection. Shallow interlace allows the grip to slip under pressure, while deep interlace creates a lock that actually strengthens under load. The grip should be compact and tight against the throat before any squeezing begins.",
+        "answer": "The depth of the finger interlace is paramount. Fingers should mesh together past the second knuckle, creating a solid structural cage rather than a superficial fingertip connection. Shallow interlace allows the grip to slip under pressure, while deep interlace creates a lock that actually strengthens under load. The grip should be compact and close to the neck before any squeezing begins.",
         "answer_line": "Interlace past the second knuckle",
         "distractors": {
           "plausible": [
@@ -273,7 +273,7 @@
       },
       {
         "question": "What are the most common failure points when attempting this variation?",
-        "answer": "The three primary failure points are releasing the original grip before stabilizing position with hip pressure, allowing the opponent to posture during the grip transition window, and interlacing fingers too shallow so the grip slides apart under resistance. A fourth common failure is neglecting to re-seat the forearm blade against the throat after the grip change, resulting in pressure against the chin or jaw rather than the neck structures.",
+        "answer": "The three primary failure points are releasing the original grip before stabilizing position with hip pressure, allowing the opponent to posture during the grip transition window, and interlacing fingers too shallow so the grip slides apart under resistance. A fourth common failure is neglecting to re-seat the forearm under the chin after the grip change, resulting in pressure against the chin, the jaw or the windpipe rather than the sides of the neck.",
         "answer_line": "Releasing grip before stabilizing",
         "distractors": {
           "plausible": [
@@ -301,8 +301,8 @@
       },
       {
         "question": "In which direction should the primary finishing force be applied?",
-        "answer": "The primary force vector is a backward pull toward your own sternum combined with an upward arch of your back. This creates a closing mechanism where the forearm blade drives into the throat while the interlaced grip acts as the anchor point. Avoid pulling sideways or lifting away from your body, as this reduces the mechanical advantage and allows space for the opponent to breathe or adjust their defensive position.",
-        "answer_line": "Pull to sternum, arch the back",
+        "answer": "The primary force vector is a backward pull toward your own sternum combined with your hips forward and your chest tall, slowly. This closes your forearm and upper arm on the two sides of the neck while the interlaced grip acts as the anchor point. Avoid pulling sideways or lifting away from your body, as this brings the forearm onto the windpipe and allows the opponent to adjust their defensive position.",
+        "answer_line": "Pull to sternum, chest tall",
         "distractors": {
           "plausible": [
             "Lift straight up and away",
@@ -342,7 +342,7 @@
         }
       }
     ],
-    "safety_considerations": "The ten finger guillotine applies intense compression to the trachea and carotid arteries. Training partners must tap immediately when choking pressure is felt on the neck. The interlaced grip creates rapid, powerful compression that can escalate quickly, making controlled application and immediate release upon tap essential. Never apply rotational or lateral force to the cervical spine—pressure should follow a straight compression axis along the throat. Allow adequate recovery time between repetitions during drilling to prevent cumulative neck strain.",
+    "safety_considerations": "The ten finger guillotine applies intense compression to the two sides of the neck. Keep the wrist off the windpipe. Training partners must tap immediately when choking pressure is felt on the neck. The interlaced grip creates rapid, powerful compression that can escalate quickly, making controlled application and immediate release upon tap essential. Never apply rotational or lateral force to the cervical spine—pressure goes to the sides of the neck, without a twist. Allow adequate recovery time between repetitions during drilling to prevent cumulative neck strain.",
     "clips": [
       {
         "id": "bl3qgsV-l04",
@@ -358,14 +358,14 @@
   },
   "defender": {
     "name": "Ten Finger Guillotine Variation Defender",
-    "description": "Complete defensive guide against the Ten Finger Guillotine Variation. Recognition cues, escape timing during grip transition, and survival strategies when the interlaced grip locks.",
-    "overview": "Defending the Ten Finger Guillotine Variation requires early recognition and precise timing. The defender's best opportunity comes during the grip transition—the brief one-to-two-second window when the attacker releases their original grip and reconfigures to the interlaced finger position. During this window, the attacker's control is at its weakest because neither grip is fully secured, and explosive posture recovery can break the submission threat entirely. If the interlaced grip locks before the defender responds, defense shifts from escape to survival, using chin tuck, framing, and incremental position improvement to prevent the finish while working toward guard closure or grip separation. Understanding the mechanical differences between this grip and standard guillotine configurations is essential for developing effective defensive responses.",
+    "description": "Your chance against the Ten Finger Guillotine Variation is the moment they change grips. Tuck your chin and pull their fingers apart before they lock.",
+    "overview": "Defending the Ten Finger Guillotine Variation requires early recognition and precise timing. The defender's best opportunity comes during the grip transition—the brief one-to-two-second window when the attacker releases their original grip and reconfigures to the interlaced finger position. During this window, the attacker's control is at its weakest because neither grip is fully secured, and explosive posture recovery can break the submission threat entirely. If the interlaced grip locks before the defender responds, there is one quick try left: chin tucked, frames on the hips, neck turned out of the grip. If the pressure on both sides of the neck does not ease at once, tap. Understanding the mechanical differences between this grip and standard guillotine configurations is essential for developing effective defensive responses.",
     "key_principles": [
       "Tuck chin immediately upon recognizing the grip change to deny trachea access and reduce choking surface area",
       "Create frames against the opponent's hips to generate space and prevent full compression of the interlaced cage",
       "Focus hand fighting on separating the interlaced fingers before the grip fully locks past the second knuckle",
       "Use hip movement and guard retention to prevent opponent from establishing a stable finishing platform",
-      "Maintain breathing composure and avoid panic, which increases oxygen consumption and accelerates the submission effect",
+      "Maintain breathing composure and avoid panic, and tap once the grip is closed on both sides of your neck; do not wait until you feel dizzy",
       "Time escape attempts to the moment of grip transition when the attacker's control is at its weakest"
     ],
     "recognition_cues": [
@@ -380,7 +380,7 @@
         "when_to_use": "The moment you feel the original grip release and before the new interlace locks—this one-to-two-second window is your highest-percentage escape opportunity",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Head extracts from the choke entirely, opponent falls into your closed guard without submission threat",
-        "risk": "If posture attempt fails, you burn energy and may end up in a worse position with the ten finger grip now locked"
+        "risk": "If posture attempt fails, you burn energy and may end up in a worse position with the ten finger grip now locked: if it closes on both sides of your neck, tap"
       },
       {
         "action": "Hand fight to prevent finger interlace completion",
@@ -401,7 +401,7 @@
         "when_to_use": "During the grip release moment when the forearm is held in place by pressure alone without a reinforcing hand grip",
         "targets_outcome": "Guillotine Control/Top",
         "if_successful": "Forearm displacement eliminates the choking structure entirely, forcing opponent to re-establish the guillotine from scratch",
-        "risk": "If peel attempt is too slow, opponent completes the interlace around your hands, trapping them against your own neck"
+        "risk": "If peel attempt is too slow, opponent completes the interlace around your hands, trapping them against your own neck; then tap with a foot or say it"
       }
     ],
     "favorable_outcomes": [
@@ -428,7 +428,7 @@
       {
         "error": "Panicking and using explosive undirected energy against the locked grip",
         "consequence": "Burns oxygen rapidly and increases heart rate, accelerating blood flow restriction effects. Undirected movement often tightens the interlaced grip rather than loosening it.",
-        "correction": "Maintain breathing composure and apply calm, technical responses. Focus on one defensive action at a time—chin tuck, then frame, then hand fight—rather than trying everything simultaneously in a burst of panic."
+        "correction": "Maintain breathing composure and apply calm, technical responses. Focus on one defensive action at a time—chin tuck, then frame, then hand fight—rather than trying everything simultaneously in a burst of panic. If the first one does not ease your neck at once, tap."
       },
       {
         "error": "Ignoring guard retention while focusing exclusively on hand fighting the grip",
@@ -467,8 +467,8 @@
       },
       {
         "question": "What happens if you fail to defend before the ten finger grip is fully locked?",
-        "answer": "Once the interlaced grip locks past the second knuckle, breaking the grip through hand fighting becomes extremely difficult because the structure strengthens under load. Your defense must shift from grip prevention to pressure mitigation—tuck your chin deeply, create frames against the opponent's hips, and work to close your guard to limit their ability to arch and apply finishing pressure. Survival becomes the priority while working for incremental improvements.",
-        "answer_line": "Survive—frame hips, close guard",
+        "answer": "Once the interlaced grip locks past the second knuckle, breaking the grip through hand fighting becomes extremely difficult because the structure strengthens under load. You have one quick try: tuck your chin, frame against the opponent's hips and turn your neck out of the grip. If the pressure on both sides does not ease at once, tap. Do not wait until you feel dizzy.",
+        "answer_line": "One quick try, then you tap",
         "distractors": {
           "plausible": [
             "Keep hand-fighting to break grip",
@@ -481,7 +481,7 @@
       },
       {
         "question": "How should you prioritize your defensive responses when caught in a ten finger guillotine?",
-        "answer": "First priority is chin tuck to protect the trachea and reduce choking surface area. Second, frame against the opponent's hips to prevent full compression and create space. Third, work hand fighting to separate the interlaced fingers, targeting the weakest connection points. Fourth, use hip movement to change your angle relative to the choke. Layer these defenses in sequence rather than attempting all four simultaneously.",
+        "answer": "First priority is chin tuck to protect the trachea and reduce choking surface area. Second, frame against the opponent's hips to prevent full compression and create space. Third, work hand fighting to separate the interlaced fingers, targeting the weakest connection points. Fourth, use hip movement to change your angle relative to the choke. Work in this order rather than attempting all four simultaneously, and only until the fingers are locked: once the choke is closed, tap.",
         "answer_line": "Chin tuck, frame, hand fight, angle",
         "distractors": {
           "plausible": [
@@ -495,7 +495,7 @@
       },
       {
         "question": "Why is panicking particularly dangerous when caught in this choke variation?",
-        "answer": "Panicked movement increases oxygen consumption and heart rate, accelerating the effect of any blood flow restriction to the brain from carotid compression. Explosive undirected escape attempts also tend to tighten the opponent's interlaced grip rather than create escape opportunities, as sudden movement causes the meshed fingers to cinch tighter. Calm, technical responses preserve energy and allow you to identify genuine openings.",
+        "answer": "Panicked movement increases oxygen consumption and heart rate, accelerating the effect of any blood flow restriction to the brain from carotid compression. Explosive undirected escape attempts also tend to tighten the opponent's interlaced grip rather than create escape opportunities, as sudden movement causes the meshed fingers to cinch tighter. Calm, technical responses preserve energy, allow you to identify genuine openings, and leave you time to tap.",
         "answer_line": "Burns oxygen, tightens the grip",
         "distractors": {
           "plausible": [
@@ -520,14 +520,14 @@
         "description": "Partner attempts slow ten finger switches while you practice posturing up and escaping during the grip transition window. Gradually increase switching speed and add hip pressure. Focus on timing your defensive burst to the exact moment of grip release."
       },
       {
-        "phase": "Phase 3: Locked Grip Survival",
+        "phase": "Phase 3: Locked Grip, Tap in Time",
         "focus": "Defending against a fully established ten finger grip",
-        "description": "Start with the ten finger grip already locked. Practice chin tuck, framing, and incremental escape sequences under gradually increasing compression pressure. Develop comfort and composure under maximum choking pressure without panicking."
+        "description": "Start with the ten finger grip closed but not squeezed. Practice chin tuck, framing, and one quick escape. Then your partner closes the choke slowly, and you practice tapping as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Phase 4: Live Defense Integration",
         "focus": "Full resistance defense in realistic scenarios",
-        "description": "Positional sparring starting from guillotine control with opponent free to use any guillotine variation including ten finger. Develop real-time decision-making about when to escape during transition versus when to survive and work incremental defense against the locked grip."
+        "description": "Positional sparring starting from guillotine control with opponent free to use any guillotine variation including ten finger. Develop real-time decision-making about when to escape during transition versus when to tap to the locked grip."
       }
     ],
     "clips": [

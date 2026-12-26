@@ -4,7 +4,7 @@
 
 ---
 title: "Hook Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide covering angle creation, hook placement, and sweep execution to Side Control."
+description: "For the Hook Sweep, angle your hips in Butterfly Guard, load one hook deep under their thigh, then lift with that leg as your grips pull them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hook Sweep",
-  "description": "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide covering angle creation, hook placement, and sweep execution to Side Control.",
+  "description": "For the Hook Sweep, angle your hips in Butterfly Guard, load one hook deep under their thigh, then lift with that leg as your grips pull them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hook Sweep", "item": "https://bjjgraph.org/Transitions/Hook-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Hook Sweep",
   "description": "The Hook Sweep is a high-percentage butterfly guard sweep where the bottom player creates a 45-degree angle, loads a deep hook under the opponent's thigh, and pairs an upward lift with an upper-body pull to topple them into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

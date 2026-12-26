@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Banana Split compression submission from the truck in BJJ. Complete guide covering the twister-hook setup, execution, and safety. 48% success rate."
+description: "The Banana Split from Truck pins one leg with the twister hook while both hands pull the far leg away. Keep your hips glued to them and go slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Banana Split compression submission from the truck in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck",
-  "description": "Master the Banana Split compression submission from the truck in BJJ. Complete guide covering the twister-hook setup, execution, and safety. 48% success rate.",
+  "description": "The Banana Split from Truck pins one leg with the twister hook while both hands pull the far leg away. Keep your hips glued to them and go slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Banana Split compression submission from the truck in B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Banana Split from Truck", "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Banana Split from Truck", "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck" }
   ]
 }
 </script>
@@ -87,8 +87,8 @@ description: "Master the Banana Split compression submission from the truck in B
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Banana Split from Truck",
-  "description": "The Banana Split from Truck is a compression submission where the twister hook pins one leg while the hands isolate and drive the far leg apart, overstretching the opponent's groin and hip adductors until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Banana Split from Truck is a compression submission where the twister hook pins one leg while the hands isolate and drive the far leg apart, stretching the opponent's groin and hip adductors to firm resistance, held there for the tap.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -97,7 +97,7 @@ description: "Master the Banana Split compression submission from the truck in B
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Banana Split from Truck is a compression submission where the twister hook pins one leg while the hands isolate and drive the far leg apart, overstretching the opponent's groin and hip adductors until they tap.**
+**The Banana Split from Truck is a compression submission where the twister hook pins one leg while the hands isolate and drive the far leg apart, stretching the opponent's groin and hip adductors to firm resistance, held there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Compression</span>
 <span class="meta-chip">Groin Stretch</span>
@@ -232,7 +232,7 @@ The Banana Split integrates naturally into the truck attacking system alongside 
 
 - **Applying splitting pressure too quickly or explosively**
   - Consequence: High risk of causing groin muscle tears or severe strains before partner can tap
-  - Correction: Always apply pressure progressively over minimum 5-7 seconds. The banana split should feel like slowly increasing discomfort, not sudden pain. Communication with training partners is essential.
+  - Correction: Always apply pressure progressively over minimum 5-7 seconds. Do not use your partner's discomfort as the gauge: as soon as the legs resist, hold there and wait for the tap. Communication with training partners is essential.
 
 - **Failing to stay connected to the opponent's hips before loading the split**
   - Consequence: Opponent rolls or squares out of the truck and escapes the position entirely
@@ -266,7 +266,7 @@ The Banana Split integrates naturally into the truck attacking system alongside 
 
 - Recognize the setup before the split is loaded, when defense is still high-percentage
 
-- Use a forward roll or granby to escape the truck entanglement when trapped late
+- Use a forward roll or granby to escape the truck entanglement early, before your legs are stretched; once they are, do not roll: tap
 
 
 ### Recognition Cues
@@ -290,7 +290,7 @@ The Banana Split integrates naturally into the truck attacking system alongside 
 
 - Strip the twister hook by prying their hooking foot off your shin, then extract your near leg and post your free leg wide to neutralize the split while they hold the truck
 
-- Forward roll or granby over the attacker's body to clear the truck entanglement and recover a guard, accepting a degraded position rather than groin injury
+- Before the split stretches your legs: forward roll or granby over the attacker's body to clear the truck entanglement and recover a guard, accepting a degraded position rather than groin injury
 
 - Walk your hips toward the attacker to close the splitting angle, then use your far leg to post and establish base before they can readjust their wedge position
 

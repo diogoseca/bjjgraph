@@ -20,7 +20,7 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Boot defense with immediate grip fighting - point toes, rotate foot inward, and use both hands to strip the attacker's grip off the ankle",
+      "name": "Boot defense with immediate grip fighting - pull your toes toward your shin, rotate foot inward, and use both hands to strip the attacker's grip off the ankle",
       "text": "As soon as you feel the forearm making contact with the Achilles tendon, before the attacker can clamp the foot and establish a locked grip If successful: Prevents the submission finish and creates time to work a full escape sequence from the control position",
       "position": 1
     },
@@ -61,7 +61,7 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
       "name": "What is the safest way to tap to the straight ankle lock and when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and decisively using verbal signal, physical hand tap on the opponent or mat with at least two firm taps, or foot tap with the free leg. Tap as soon as you feel sharp pain in the Achilles tendon area or recognize that the attacker has achieved full control with the breaking mechanics engaged and your defensive options are exhausted. Do not wait until the pain becomes severe—the ankle lock can cause Achilles tendon damage that requires months of recovery. Tapping early preserves your ability to train the next day."
+        "text": "Tap clearly and decisively using verbal signal, physical hand tap on the opponent or mat with at least two firm taps, or foot tap with the free leg. Tap as soon as you recognize that the attacker has achieved full control with the breaking mechanics engaged and you cannot relieve the pressure at once. Do not wait for pain—the ankle lock can cause Achilles tendon damage that requires months of recovery. Tapping early preserves your ability to train the next day."
       }
     },
     {
@@ -131,19 +131,19 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Straight Ankle Lock from Straight Ankle Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control/Defender"
     }
   ]
 }
@@ -230,7 +230,7 @@ Defending the straight ankle lock from ankle lock control requires immediate rec
 <p class="section-subtitle">What are the key principles for defending Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
 - Address the submission threat immediately—every second of delay allows the attacker to improve grip placement and tighten leg control
-- Activate boot defense by pointing toes and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon
+- Activate boot defense by pulling your toes toward your shin and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon
 - Fight the controlling grip with two-on-one grip breaks targeting the thumb line before the attacker can establish the figure-four or Gable grip
 - Maintain bent knee position throughout all defensive actions to preserve hip rotation capability and prevent dangerous full leg extension
 - Rotate hips in the direction that complicates the attacker's planned transitions rather than facilitating advancement to worse positions
@@ -247,7 +247,7 @@ Defending the straight ankle lock from ankle lock control requires immediate rec
 
 <p class="section-subtitle">What can you do to defend against Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
-### 1. Boot defense with immediate grip fighting - point toes, rotate foot inward, and use both hands to strip the attacker's grip off the ankle
+### 1. Boot defense with immediate grip fighting - pull your toes toward your shin, rotate foot inward, and use both hands to strip the attacker's grip off the ankle
 
 - **When to use**: As soon as you feel the forearm making contact with the Achilles tendon, before the attacker can clamp the foot and establish a locked grip
 - **Targets**: [[Positions/Straight Ankle Lock Control]]
@@ -341,7 +341,7 @@ Partner establishes straight ankle lock control at slow speed while you practice
 Practice boot defense, two-on-one grip fighting, hip rotation, and knee extraction as isolated techniques with a partner providing 30-50% resistance. Focus on proper mechanics of each defensive tool before combining them. Repeat each technique 15-20 times per session until the movement pattern becomes automatic.
 
 **Integrated Defense Phase** - Combining defensive tools into complete escape sequences under full resistance
-Positional sparring starting from established straight ankle lock control with full resistance. Practice chaining boot defense into grip fighting into hip rotation escape as a continuous sequence. Track escape success rate and average time to escape to measure improvement and identify which defensive stage needs the most development.
+Positional sparring starting from established straight ankle lock control with full resistance. Practice chaining boot defense into grip fighting into hip rotation escape as a continuous sequence. Track escape success rate and average time to escape to measure improvement and identify which defensive stage needs the most development. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

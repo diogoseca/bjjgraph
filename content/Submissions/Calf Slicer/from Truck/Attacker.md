@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Calf Slicer from Truck crushes the calf and strains the knee. Draw their heel toward their own hamstring, building the force over several seconds."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Pressure",
-      "text": "Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. Monitor constantly for tap signals - calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission.",
+      "text": "Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. At firm resistance, hold there and wait for the tap: calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
       "name": "What are the three main calf slicer injury risks, and why is progressive application critical?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three primary risks are calf muscle tear, posterior knee ligament (PCL) damage, and compartment syndrome from extreme compression. Specifically: (1) tear or rupture of the gastrocnemius/soleus from excessive compression force, (2) posterior knee ligament damage, particularly to the PCL, from hyperflexion under load, and (3) compartment syndrome from extreme muscle compression causing swelling within the fascial compartment. Progressive application over 5-7 seconds is critical because muscle and nerve tissue need time to signal distress to the brain; sudden, explosive application can cause tissue damage before pain signals register, meaning the opponent taps after injury has already occurred rather than before. Slow application allows the pain response to build proportionally with the mechanical stress, ensuring the tap occurs before the tissue failure threshold is reached."
+        "text": "The three primary risks are calf muscle tear, posterior knee ligament (PCL) damage, and compartment syndrome from extreme compression. Specifically: (1) tear or rupture of the gastrocnemius/soleus from excessive compression force, (2) posterior knee ligament damage, particularly to the PCL, from hyperflexion under load, and (3) compartment syndrome from extreme muscle compression causing swelling within the fascial compartment. Progressive application over 5-7 seconds is critical because the tissue can be damaged before pain signals register: a tap that waits for pain comes too late. Slow application gives your partner time to tap as soon as the slicer is locked, and gives you time to stop."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Truck Attacker",
-  "description": "How to execute Calf Slicer from Truck in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Calf Slicer from Truck crushes the calf and strains the knee. Draw their heel toward their own hamstring, building the force over several seconds.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Truck",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck/Attacker"
     }
   ]
 }
@@ -280,7 +280,7 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 3. **Insert Shin Behind Calf**: Carefully slide your shin (of your bottom leg) behind their calf muscle, positioning the bone directly across the belly of their gastrocnemius. Your shin should be perpendicular to their lower leg, creating a wedge. This requires you to adjust your hip angle slightly - rotate your hips toward their legs while maintaining upper body control. The precise placement is critical: too high (behind the knee) risks joint damage without the compression component; too low (near the achilles) loses effectiveness. (Timing: 2-3 seconds for precise placement)
 4. **Control the Heel**: Reach down with your outside arm (the arm on the same side as your top leg) and grip their heel or foot firmly. Your grip should be on the heel itself or across the top of the foot, never pulling on the toes alone. Maintain your upper body pressure with your other arm posted or controlling their shoulder. This heel control is what allows you to create the compression angle by pulling their foot toward their hamstring. (Timing: 1-2 seconds)
 5. **Create Compression Angle**: Begin pulling their heel toward their own hamstring while simultaneously driving your shin deeper into their calf muscle. This creates the characteristic compression that defines the calf slicer. Your shin acts as a wedge, and their calf muscle is compressed between your shin bone and their own hamstring. Maintain hip pressure with your top leg to prevent them from straightening their leg, which would relieve the pressure. The angle should feel like you're trying to fold their lower leg onto their upper leg. (Timing: 3-5 seconds progressive application)
-6. **Apply Progressive Pressure**: Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. Monitor constantly for tap signals - calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission. (Timing: 5-7 seconds minimum)
+6. **Apply Progressive Pressure**: Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. At firm resistance, hold there and wait for the tap: calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission. (Timing: 5-7 seconds minimum)
 7. **Finish or Transition**: If opponent taps, immediately release following the safety protocol. If they begin straightening their leg or extracting their calf from your shin wedge, transition immediately to alternative submissions: rotate to Twister control, switch to a Banana Split, or transition to back control with both hooks. Never chase a failing calf slicer by adding explosive pressure - the injury risk is too high. Successful finishes occur within 7-8 seconds of proper setup; resistance beyond this indicates positional adjustment is needed. (Timing: Immediate response to tap or resistance)
 
 
@@ -307,9 +307,9 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 
 - **Straightening the trapped leg forcefully** (Effectiveness: High) - Your Response: Don't fight the straightening - instead, transition immediately to Twister control by rotating your hips higher on their back and controlling their head, or switch to Banana Split by adjusting your leg configuration to spread their legs apart. → Leads to [[Positions/Twister Control/Truck]]
 - **Rolling toward you to relieve hip twist** (Effectiveness: Medium) - Your Response: Use their roll momentum to transition to back control. As they turn toward you, establish your hooks and seat belt grip, abandoning the calf slicer for the higher-percentage back position. Alternatively, if they roll aggressively, you can switch to an inverted triangle or omoplata. → Leads to [[Positions/Half Guard]]
-- **Tucking their heel tight to their hamstring defensively** (Effectiveness: Low) - Your Response: This actually helps your submission. If they tuck their own heel, they're doing part of your work. Simply maintain your shin wedge and add hip pressure - their defensive tuck often accelerates the tap as it increases compression. → Leads to [[game-over]]
+- **Tucking their heel tight to their hamstring defensively** (Effectiveness: Low) - Your Response: This actually helps your submission. If they tuck their own heel, they're doing part of your work. Keep your shin wedge and add nothing while they tuck - their own fold already increases the compression. → Leads to [[game-over]]
 - **Posting hand and creating space under hips** (Effectiveness: Medium) - Your Response: Increase your upper body weight distribution immediately. Drop your chest lower on their back, or transition your upper body control to a crossface or harness grip. Remove their ability to create space by flattening them completely before continuing the submission attempt. → Leads to [[Positions/Twister Control/Truck]]
-- **Flexing calf muscle and resisting compression** (Effectiveness: Low) - Your Response: Maintain steady pressure without increasing intensity. Flexing the calf muscle actually increases fatigue and makes the muscle more susceptible to compression. Wait 3-5 seconds for muscle fatigue, then progressively increase pressure. Do not spike the submission in response to muscular resistance. → Leads to [[game-over]]
+- **Flexing calf muscle and resisting compression** (Effectiveness: Low) - Your Response: Hold where you are and add nothing: the flexed calf is the first firm resistance. When the muscle tires it gives all at once, and more pressure would land on the calf and the knee. If no tap comes, change to another attack. → Leads to [[game-over]]
 
 
 </section>
@@ -328,7 +328,7 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 ### 2. Jerking or spiking the heel pull instead of progressive application
 
 - **Consequence**: Can cause immediate muscle rupture before opponent can tap; creates training injuries and breaks trust with partners
-- **Correction**: Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression. Monitor your training partner's face and breathing for distress signals.
+- **Correction**: Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression until the first firm resistance. Hold there and wait for the tap; a sound of distress is a tap.
 
 ### 3. Losing upper body control while focusing on the leg attack
 
@@ -378,7 +378,7 @@ Partner defends the calf slicer using specific counters: leg straightening, roll
 Positional sparring starting from established truck. Top player hunts calf slicer and all associated chains (Twister, Banana Split, back control). Bottom player works full escape sequences. Reset on submission or escape. Develop timing, pressure sensitivity, and the ability to read defensive reactions in real time. Maintain training-speed application even under competitive intensity.
 
 **Phase 5: Competition Simulation** - Entry-to-finish sequences under full resistance
-Begin from neutral positions (standing, open guard, turtle). Work the complete chain: establish truck position from various entries, identify calf slicer opportunity, execute with full chain awareness. Partner provides competition-level resistance. Develop the ability to recognize when truck position presents itself organically during rolling and capitalize with the calf slicer or its transitions. Track finish rates and identify which defensive reactions you struggle to counter.
+Begin from neutral positions (standing, open guard, turtle). Work the complete chain: establish truck position from various entries, identify calf slicer opportunity, execute with full chain awareness. Partner provides competition-level resistance. Develop the ability to recognize when truck position presents itself organically during rolling and capitalize with the calf slicer or its transitions. Track finish rates and identify which defensive reactions you struggle to counter. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

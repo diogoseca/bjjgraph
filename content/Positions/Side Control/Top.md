@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Side Control Top in BJJ. Complete guide to submissions, transitions, pressure control, and positional advancement from the dominant side position."
+description: "Side Control Top pins across their torso with a crossface. Your near hand blocks the far hip so a knee cannot slip back in, and your weight stays low."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Side Control Top in BJJ. Complete guide to submissions, tra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control Top",
-  "description": "Master Side Control Top in BJJ. Complete guide to submissions, transitions, pressure control, and positional advancement from the dominant side position.",
+  "description": "Side Control Top pins across their torso with a crossface. Your near hand blocks the far hip so a knee cannot slip back in, and your weight stays low.",
   "alternateName": ["Side Mount", "Yoko Shiho Gatame", "100 Kilos", "Cem Quilos"],
   "disambiguatingDescription": "Often confused with Shoulder of Justice \u2014 Shoulder of Justice is a high-pressure cross-face/jaw variant, not the general side-control position.",
   "isPartOf": {
@@ -142,13 +142,13 @@ description: "Master Side Control Top in BJJ. Complete guide to submissions, tra
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Side Control Top",
-      "item": "https://bjjgraph.org/Positions/Side-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Top"
     }
   ]
 }

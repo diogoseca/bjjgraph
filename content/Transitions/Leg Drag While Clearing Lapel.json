@@ -1,7 +1,7 @@
 {
   "name": "Leg Drag While Clearing Lapel",
   "summary": "Leg Drag While Clearing Lapel is a gi guard pass that strips an opponent's lapel-guard wrap and drags their legs across the body in one motion, converting lapel control directly into dominant leg drag passing position.",
-  "description": "Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous lapel clearing and leg drag technique for passing modern lapel guard systems.",
+  "description": "Leg Drag While Clearing Lapel passes Lapel Guard in one motion. You hold their lapel hand, grip the pants and pull the legs across as the wrap comes off.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Leg Drag While Clearing Lapel Attacker",
-    "description": "How to execute Leg Drag While Clearing Lapel in BJJ. Attacking perspective with setup, execution steps, and counters for passing lapel guard systems.",
+    "description": "Leg Drag While Clearing Lapel uses the drag itself to help strip the wrap. Finish with your chest on their near hip and take a crossface or underhook.",
     "overview": "The Leg Drag While Clearing Lapel is a sophisticated guard passing technique that addresses two critical problems simultaneously: neutralizing the opponent's lapel configuration and establishing dominant passing position. This technique recognizes that attempting to clear lapel grips separately from passing often allows the bottom player to re-establish control during the transition.\n\nThe fundamental insight is that the leg drag motion naturally creates the angle and momentum needed to strip lapel configurations while advancing position. As you drag the opponent's legs across your body, the rotational force combined with your grip work strips the lapel from around your limbs. This turns a defensive problem (clearing lapel control) into an offensive opportunity (completing the pass).\n\nStrategically, this technique excels against opponents who rely heavily on lapel guard systems. Rather than engaging in extended grip battles that favor the bottom player's energy efficiency, you convert directly to a passing position. The leg drag position achieved offers immediate submission threats including leg attacks and back exposure, making this a high-value transition that changes the entire complexion of the exchange.",
     "key_principles": [
       "Combine lapel clearing and passing into one continuous motion rather than sequential actions",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Leg Drag While Clearing Lapel Defender",
-    "description": "How to defend against Leg Drag While Clearing Lapel in BJJ. Recognition cues, defensive options, and escape strategies for lapel guard players.",
+    "description": "Against Leg Drag While Clearing Lapel, frame on their shoulder and shrimp toward the drag, grip the lapel again or invert to get your legs between you.",
     "overview": "Defending the Leg Drag While Clearing Lapel requires understanding that this technique combines two actions—lapel stripping and guard passing—into a single explosive motion. The defender's primary advantage is that the attacker must coordinate grip work, footwork, and rotational force simultaneously, creating windows where any single element can be disrupted to collapse the entire sequence. Early recognition is the most critical defensive skill, because once the drag is completed and shoulder contact is established on your hip, recovery options diminish rapidly.\n\nThe defensive framework centers on three priorities in order: maintain your lapel configuration to preserve guard structure, prevent the completion of the leg drag across your body, and if both fail, recover to half guard before the passer consolidates. Your lapel grips represent invested positional capital—losing them means starting your guard game from scratch against a now-advancing opponent. Every defensive action should aim to preserve or re-establish that control while preventing the lateral movement of your legs.\n\nThe most dangerous moment is when the attacker has controlled your gripping hand and secured a low pant grip. At this point, you must immediately activate your defense rather than waiting for the drag to begin. Framing on the shoulder, hip escaping to recover angle, or inverting to leg entanglements are all viable responses, but each must be initiated proactively. Reactive defense after the drag motion has started is significantly less effective because the attacker's rotational momentum compounds with each second of uncontested movement.",
     "key_principles": [
       "Recognize the passing attempt before the drag motion begins—the sleeve and pant grip combination is the primary telegraph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Piranha Guard Bottom in BJJ. Aggressive lapel-based guard with 65% sweep success. Learn grips, transitions, and attacks from this innovative position."
+description: "Piranha Guard Bottom pulls the opponent's lapel through your legs and keeps it tight. Add a hook and an angle for the Pendulum Sweep or the berimbolo."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Piranha Guard Bottom in BJJ. Aggressive lapel-based guard w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha Guard Bottom",
-  "description": "Master Piranha Guard Bottom in BJJ. Aggressive lapel-based guard with 65% sweep success. Learn grips, transitions, and attacks from this innovative position.",
+  "description": "Piranha Guard Bottom pulls the opponent's lapel through your legs and keeps it tight. Add a hook and an angle for the Pendulum Sweep or the berimbolo.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Piranha Guard Bottom in BJJ. Aggressive lapel-based guard w
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Piranha Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Piranha-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Piranha-Guard/Bottom"
     }
   ]
 }

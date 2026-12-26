@@ -1,7 +1,7 @@
 {
   "name": "Smash from Butterfly Hook Control",
   "summary": "Smash from Butterfly Hook Control is a pressure-passing transition where the top player drives diagonal weight and one knee through a single butterfly hook to collapse it, halving the guard's elevation power and entering Half Guard Top.",
-  "description": "Master the Butterfly Smash in BJJ. Learn to collapse butterfly hooks with pressure passing, transitioning to half guard for systematic guard passing success.",
+  "description": "Smash from Butterfly Hook Control loads your weight onto one hook and drives your knee down along the mat past it, collapsing the hook into Half Guard.",
   "tags": [
     "butterfly guard passing",
     "pressure passing",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Smash from Butterfly Hook Control Attacker",
-    "description": "Master the Butterfly Smash attack in BJJ. Step-by-step guide to collapsing butterfly hooks through pressure, weight distribution, and systematic hook neutralization for guard passing.",
+    "description": "Smash from Butterfly Hook Control secures the head or collar, picks one hook and loads it, then drives your knee through to settle into Half Guard.",
     "overview": "The Butterfly Smash from the attacker's perspective is a pressure-based guard neutralization technique that converts an active butterfly guard into a more manageable half guard passing position. As the attacker, your primary objective is to drive your weight through one of the opponent's hooks while maintaining upper body control, effectively halving their guard's offensive capability. Success requires coordinating upper body pressure with directional knee drive, ensuring the opponent cannot create the elevation angles needed for butterfly sweeps. The technique rewards patience and systematic weight transfer over explosive movement, making it accessible to practitioners regardless of athletic attributes. Mastery of the butterfly smash transforms the challenging butterfly guard passing problem into a series of manageable half guard exchanges.",
     "key_principles": [
       "Drive weight diagonally through one hook rather than straight forward, as diagonal pressure prevents the opponent from redirecting force into sweep momentum",
@@ -369,7 +369,7 @@
   },
   "defender": {
     "name": "Smash from Butterfly Hook Control Defender",
-    "description": "Defend against the Butterfly Smash in BJJ. Recognition cues, defensive responses, and recovery techniques to maintain butterfly guard against pressure passing attempts.",
+    "description": "The Smash from Butterfly Hook Control collapses a passive hook. Keep yours lifting, frame early against the crossface, or get a shoulder under their hips.",
     "overview": "Defending the Butterfly Smash requires the bottom player to recognize early indicators of the smash attempt and respond with preventive measures before the top player's weight commits through the hook. The defender's primary objective is to maintain hook elevation and prevent the top player's knee from driving past the hook line. When prevention fails, the defender must transition to secondary defensive positions—typically deep half guard, knee shield half guard, or complete hook recovery—before the top player consolidates the half guard passing position. Early recognition and immediate response are critical because once the hook is fully collapsed and pinned by the shin, recovery becomes significantly more difficult and energy-intensive. The most effective defense combines active hook management with upper body grip fighting that denies the attacker the crossface and collar controls that enable the smash.",
     "key_principles": [
       "Maintain active hook elevation with constant upward pressure to prevent the top player from loading weight onto a single hook for the smash",

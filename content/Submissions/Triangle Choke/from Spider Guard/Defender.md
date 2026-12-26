@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from Spider Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Triangle Choke from Spider Guard means never giving up both arms. Recover posture and strip grips, or stack pass through to Side Control."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
     {
       "@type": "HowToStep",
       "name": "Walk hips back to square alignment then stand to break triangle open",
-      "text": "When fully locked in the triangle with opponent maintaining angle. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure. If successful: Removing the angle drastically reduces choking effectiveness and creates opportunity to work arm extraction and posture to eventually break the triangle open",
+      "text": "As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure. If successful: Removing the angle drastically reduces choking effectiveness and creates opportunity to work arm extraction and posture to eventually break the triangle open",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
       "name": "Caught in a fully locked, angled triangle, what is the correct order of defensive priorities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The correct defensive sequence is: (1) Protect your neck by tucking your chin and preventing the arm from being pulled across your body—keep the trapped arm straight and posted on their hip. (2) Address the angle by walking your knees and hips back to square your body with the attacker, which reduces the diagonal compression on your carotid arteries. (3) Recover posture by driving your hips back and looking upward, creating distance between your head and their hips. (4) Extract the trapped arm by straightening it toward their hip once the angle is neutralized. (5) Break the triangle open by controlling their top leg and pushing it over your head. This sequence must be followed in order—skipping steps wastes energy and rarely succeeds."
+        "text": "The correct defensive sequence is: (1) Protect your neck by tucking your chin and preventing the arm from being pulled across your body—keep the trapped arm straight and posted on their hip. (2) Address the angle by walking your knees and hips back to square your body with the attacker, which reduces the diagonal compression on your carotid arteries. (3) Recover posture by driving your hips back and looking upward, creating distance between your head and their hips. (4) Extract the trapped arm by straightening it toward their hip once the angle is neutralized. (5) Break the triangle open by controlling their top leg and pushing it over your head. This sequence must be followed in order, and it is no list to work through under a closed choke: if the first of these does not ease the pressure at once, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Spider Guard Defender",
-  "description": "How to defend against Triangle from Spider Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Triangle Choke from Spider Guard means never giving up both arms. Recover posture and strip grips, or stack pass through to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard/Defender"
     }
   ]
 }
@@ -277,21 +277,21 @@ Defending the triangle from spider guard requires understanding both the spider 
 - **When to use**: When triangle is partially locked but opponent has not yet secured proper angle or arm control. Drive your weight forward immediately to prevent them from pivoting their hips perpendicular.
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: You pass directly through the triangle to side control as opponent's guard structure collapses under the stack pressure
-- **Risk**: If opponent has good angle already, stacking drives your neck deeper into the choke. Only effective before angle is established.
+- **Risk**: If opponent has good angle already, stacking drives your neck deeper into the choke. Only effective before angle is established; after that, tap once both sides of your neck are pressed.
 
 ### 3. Arm extraction with posture and base—straighten trapped arm and drive it toward their hip
 
 - **When to use**: When triangle is fully locked but opponent has not yet pulled your arm across their body. Immediately straighten your trapped arm and post it on their hip to create a frame that prevents them from completing the arm-across finish.
 - **Targets**: [[Positions/Spider Guard]]
 - **If successful**: Extracting the trapped arm eliminates the 'one arm in, one arm out' configuration needed for the choke, allowing you to work toward opening the triangle
-- **Risk**: Opponent may transition to armbar on your straightened arm if you extend it carelessly without maintaining posture
+- **Risk**: Opponent may transition to armbar on your straightened arm if you extend it carelessly without maintaining posture. One try: once both sides of your neck are pressed, tap
 
 ### 4. Walk hips back to square alignment then stand to break triangle open
 
-- **When to use**: When fully locked in the triangle with opponent maintaining angle. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure.
+- **When to use**: As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure.
 - **Targets**: [[Positions/Spider Guard]]
 - **If successful**: Removing the angle drastically reduces choking effectiveness and creates opportunity to work arm extraction and posture to eventually break the triangle open
-- **Risk**: Opponent will actively re-angle by hip escaping. You must be persistent and combine alignment correction with posture and arm defense.
+- **Risk**: Opponent will actively re-angle by hip escaping. Combine alignment correction with posture and arm defense in the one try you have; then tap.
 
 
 
@@ -303,9 +303,9 @@ Defending the triangle from spider guard requires understanding both the spider 
 
 <p class="section-subtitle">How do you escape Triangle Choke from Spider Guard?</p>
 
-- Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared, stand with wide base and work to pry the triangle open by pushing their top leg off your neck.
+- Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared and the pressure is off, stand up under control with wide base and push their top leg off your neck. If both sides of your neck stay pressed, tap.
 - When stacking is available (before full angle), drive your weight forward through your shoulder into their face and chest. Pin their hips flat to the mat with your pressure, then use your free hand to control their top leg and push it over your head. As the triangle opens, immediately pass to side control before they can recover guard.
-- If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip.
+- If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip. If this does not open the triangle at once, tap.
 
 
 </section>
@@ -352,7 +352,7 @@ Stack through the triangle before angle is established by driving shoulder press
 ### 4. Trying to rip the trapped arm out with brute force while opponent has proper angle
 
 - **Consequence**: Wastes enormous energy, rarely succeeds against a properly locked triangle, and can expose you to armbar if your arm extends. The angle must be addressed before arm extraction becomes viable.
-- **Correction**: Eliminate the angle first by walking your body back to square alignment. Only after you've reduced the choking pressure by squaring up should you attempt to extract the arm. Work systematically rather than explosively.
+- **Correction**: Eliminate the angle first by walking your body back to square alignment. Only after you've reduced the choking pressure by squaring up should you attempt to extract the arm. Work systematically rather than explosively, and tap once both sides of your neck are pressed.
 
 ### 5. Ignoring spider guard grip fighting and allowing opponent to establish full sleeve control
 
@@ -376,10 +376,10 @@ Partner attacks triangle from spider guard at 30% speed. Defender focuses on rec
 Partner locks a full triangle with proper angle and holds position without actively finishing. Defender practices the escape sequence in order: straight arm post on hip, walk hips back to square, recover posture, extract arm, break triangle open. Partner provides feedback on which steps are effective. 10 repetitions per side with partner adjusting triangle depth based on defender's skill level.
 
 **Phase 3: Escape Under Progressive Finishing Pressure** - Executing escapes while partner actively works to finish the triangle
-Partner locks triangle and applies progressive finishing pressure—adjusting angle, pulling head down, controlling arm. Defender must execute the escape sequence under active resistance. Start at 50% finishing intensity, increase to 75% over sessions. If defender cannot escape within 15 seconds, tap and reset. Emphasizes urgency and correct prioritization under pressure.
+Partner locks triangle and works for the finish—adjusting angle, holding the head down, controlling arm—at 50% speed, later 75%, and closes the legs slowly. Defender makes one escape try and taps as soon as both sides of the neck are pressed, then reset. Emphasizes the right order and an early tap.
 
 **Phase 4: Live Positional Defense** - Full-speed defense starting from spider guard with attacker hunting triangle
-Start in spider guard with attacker having full grips. Attacker hunts the triangle and all chain attacks at full speed. Defender works prevention, early escapes, and locked-triangle escapes as the situation demands. 3-minute rounds with resets on submission, pass, or sweep. Track how often the triangle is locked versus prevented, and escape success rate when locked.
+Start in spider guard with attacker having full grips. Attacker hunts the triangle and all chain attacks at full speed, but closes a choke slowly. Defender works prevention, early escapes, and locked-triangle escapes as the situation demands. 3-minute rounds with resets on submission, pass, or sweep. Track how often the triangle is locked versus prevented, and escape success rate when locked.
 
 
 

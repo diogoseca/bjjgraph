@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Gogoplata",
-  "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata", "item": "https://bjjgraph.org/Submissions/Gogoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@type": "DefinedTerm",
   "name": "Gogoplata",
   "description": "The Gogoplata is an advanced shin choke—most associated with the 10th Planet rubber guard system—in which the attacker threads a shin bone across the opponent's throat while pulling the head forward to compress the trachea.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -166,7 +166,7 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 <details class="mechanical-variations">
 <summary>Mechanical variations (how the choke is finished)</summary>
 
-- **Gogoplata from High Mount**: When you have secured high mount position, opponent's defensive posture often creates an opening for the gogoplata. Thread your shin across their throat from the top position, using your body weight to drive the pressure down rather than pulling their head up. This variation requires even more flexibility but can be highly effective against defensive opponents who tuck their elbows in mount. (When to use: When you have high mount and opponent is defending with elbows tight to their body, creating space near their neck. Particularly effective when opponent turns to their side attempting to escape mount.)
+- **Gogoplata from High Mount**: When you have secured high mount position, opponent's defensive posture often creates an opening for the gogoplata. Thread your shin across their throat from the top position, letting it rest there without your body weight on it, and close it slowly by lifting their head toward the shin. This variation requires even more flexibility but can be highly effective against defensive opponents who tuck their elbows in mount. (When to use: When you have high mount and opponent is defending with elbows tight to their body, creating space near their neck. Particularly effective when opponent turns to their side attempting to escape mount.)
 - **Gogoplata from Mission Control**: From mission control position (a specific rubber guard configuration), the gogoplata becomes more accessible. With opponent's arm trapped and their posture already compromised, thread your shin across while maintaining the mission control structure. This setup provides better control and makes the shin placement easier due to the arm trap. (When to use: When you have successfully entered mission control and opponent's posture is broken. This is often the highest-percentage gogoplata setup for practitioners of the rubber guard system.)
 - **Gogoplata from Failed Triangle Attempt**: If your triangle choke attempt is defended (opponent pulls their arm out), you can transition directly to gogoplata by adjusting your leg position. The transition is smooth because opponent's head is already controlled and their posture is broken from the triangle attempt. Simply adjust the choking leg's position to bring the shin across instead of the traditional triangle leg configuration. (When to use: When opponent defends your triangle by pulling their trapped arm free. The defensive motion often leaves their head in perfect position for gogoplata. This creates a powerful triangle-to-gogoplata combination attack.)
 - **Inverted Gogoplata from Inverted Guard**: From inverted guard positions, you can attack the gogoplata with your shin coming across from the opposite direction. This variation is even more flexibility-dependent but can catch opponents completely by surprise. Your shin crosses their throat from underneath rather than from above, creating a different angle of attack. (When to use: When you are comfortable in inverted guard positions and opponent drives forward into your space. Advanced variation primarily used by extremely flexible grapplers with extensive rubber guard training.)

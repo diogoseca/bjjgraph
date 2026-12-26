@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck Entry | BJJ Technique | BJJ Graph"
-description: "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertion from Turtle to Truck position with complete attacker and defender perspectives."
+description: "The Turtle to Truck Entry is the hook stage of the Truck: reach for their far leg while threading your near leg behind the thigh, then start the triangle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck Entry",
-  "description": "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertion from Turtle to Truck position with complete attacker and defender perspectives.",
+  "description": "The Turtle to Truck Entry is the hook stage of the Truck: reach for their far leg while threading your near leg behind the thigh, then start the triangle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Truck Entry", "item": "https://bjjgraph.org/Transitions/Turtle-to-Truck-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertio
   "@type": "DefinedTerm",
   "name": "Turtle to Truck Entry",
   "description": "The Turtle to Truck Entry is the initial hook-threading phase of establishing the Truck from behind a turtled opponent, weaving the near-side leg through their legs to lock the leg entanglement that opens the Twister system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

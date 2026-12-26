@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master sweeps against Combat Base in BJJ. Complete guide to exploiting the asymmetric stance with hook elevation, ankle picks, and grip-based reversals."
+description: "The Sweep from Combat Base hooks under their posted knee, pulls their weight onto that hook, then lifts and tips them toward their planted foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master sweeps against Combat Base in BJJ. Complete guide to exploi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Combat Base",
-  "description": "Master sweeps against Combat Base in BJJ. Complete guide to exploiting the asymmetric stance with hook elevation, ankle picks, and grip-based reversals.",
+  "description": "The Sweep from Combat Base hooks under their posted knee, pulls their weight onto that hook, then lifts and tips them toward their planted foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master sweeps against Combat Base in BJJ. Complete guide to exploi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Combat Base", "item": "https://bjjgraph.org/Transitions/Sweep-from-Combat-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master sweeps against Combat Base in BJJ. Complete guide to exploi
   "@type": "DefinedTerm",
   "name": "Sweep from Combat Base",
   "description": "Sweep from Combat Base is a bottom-player reversal that exploits the asymmetric stance's diagonal weakness by loading the passer's weight onto the posted knee or planted foot, then removing that support to topple them into a top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

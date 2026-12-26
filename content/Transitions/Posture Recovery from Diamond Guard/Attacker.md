@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master posture recovery from diamond guard as the top player. Step-by-step guide to breaking the overhook and head control frame, restoring structural posture, and escaping submission threats."
+description: "Posture Recovery from Diamond Guard is your way up from inside it. Spread your knees, free your head from the pull, then draw the arm out of the overhook."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master posture recovery from diamond guard as the top player. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Diamond Guard Attacker",
-  "description": "Master posture recovery from diamond guard as the top player. Step-by-step guide to breaking the overhook and head control frame, restoring structural posture, and escaping submission threats.",
+  "description": "Posture Recovery from Diamond Guard is your way up from inside it. Spread your knees, free your head from the pull, then draw the arm out of the overhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master posture recovery from diamond guard as the top player. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

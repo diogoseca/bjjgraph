@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs through the opponent's to consolidate the knotted entanglement and open heel hook and saddle attacks."
+description: "Outside Ashi to Leg Knot weaves your legs through theirs. Pinch the trapped leg, step your free leg over their far leg and hook that foot back underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Leg Knot",
-  "description": "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs through the opponent\u0027s to consolidate the knotted entanglement and open heel hook and saddle attacks.",
+  "description": "Outside Ashi to Leg Knot weaves your legs through theirs. Pinch the trapped leg, step your free leg over their far leg and hook that foot back underneath.",
   "alternateName": ["Leg Weave to Leg Knot", "Cross-Leg Entry to Leg Knot"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Ashi to Leg Knot", "item": "https://bjjgraph.org/Transitions/Outside-Ashi-to-Leg-Knot" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs 
   "@type": "DefinedTerm",
   "name": "Outside Ashi to Leg Knot",
   "description": "The Outside Ashi to Leg Knot is a leg-lock entry in which the top player, controlling the opponent's leg in outside ashi-garami, weaves their own legs across and through the opponent's to consolidate the knotted crossed-leg entanglement and unlock heel hook and saddle attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

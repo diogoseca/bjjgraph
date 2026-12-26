@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Guillotine Control Top position in BJJ. Dominant control with high-percentage finishing options and multiple advancement paths with 65% finish rate."
+description: "Guillotine Control Top has the neck wrapped from above. Keep the head lower than the hips and leave no gap at the choking arm, then finish the choke."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Guillotine Control Top position in BJJ. Dominant control wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Control Top",
-  "description": "Master Guillotine Control Top position in BJJ. Dominant control with high-percentage finishing options and multiple advancement paths with 65% finish rate.",
+  "description": "Guillotine Control Top has the neck wrapped from above. Keep the head lower than the hips and leave no gap at the choking arm, then finish the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Guillotine Control Top position in BJJ. Dominant control wi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Control Top",
-      "item": "https://bjjgraph.org/Positions/Guillotine-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Guillotine-Control/Top"
     }
   ]
 }

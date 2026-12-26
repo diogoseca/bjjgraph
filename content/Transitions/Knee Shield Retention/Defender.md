@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Retention Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, passing strategies, and methods to collapse or bypass the knee shield frame from top half guard."
+description: "To beat Knee Shield Retention, angle in at the shield instead of driving straight. Crossface, then collapse it, cut over it or backstep around it."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Retention Defender",
-  "description": "How to defeat Knee Shield Retention in BJJ. Recognition cues, passing strategies, and methods to collapse or bypass the knee shield frame from top half guard.",
+  "description": "To beat Knee Shield Retention, angle in at the shield instead of driving straight. Crossface, then collapse it, cut over it or backstep around it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,7 +135,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

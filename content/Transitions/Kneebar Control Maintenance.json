@@ -1,6 +1,6 @@
 {
   "name": "Kneebar Control Maintenance",
-  "description": "Master kneebar control maintenance in BJJ. Learn grip adjustments, hip positioning, and pressure mechanics to retain top kneebar control against escape attempts.",
+  "description": "Kneebar Control Maintenance keeps their leg yours while they fight. Check your grips, close the gap from your hips to their knee and break down their frames.",
   "summary": "Kneebar Control Maintenance is the top-position skill of retaining an isolated-leg kneebar against active escapes by constantly re-closing the hip-to-knee gap, re-tightening grips, and cycling between extension pressure and consolidation.",
   "tags": [
     "bjj",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Kneebar Control Maintenance Attacker",
-    "description": "Complete guide to maintaining top kneebar control in BJJ. Covers grip retention, hip adjustments, pressure cycling, and transition decision-making against active escape attempts.",
+    "description": "Kneebar Control Maintenance is the work of keeping a kneebar. Alternate short bursts of pressure with settling your grips and watch which way they turn.",
     "overview": "As the attacker maintaining kneebar control from top, your objective is to preserve the positional configuration that enables either a high-percentage finish or intelligent transition to alternative attacks. This is not a passive holding position - it requires continuous micro-adjustments to grip, hip angle, and weight distribution as the opponent cycles through escape patterns. The fundamental challenge is preventing the opponent from creating enough rotational freedom or linear distance to extract their knee from danger while simultaneously maintaining the base needed to survive their explosive escape attempts. Your grip endurance, proprioceptive awareness of hip-to-knee proximity, and ability to read the opponent's escape direction determine whether you retain the position or lose it.",
     "key_principles": [
       "Hip-to-knee proximity is the primary control metric - any gap between your hips and their knee joint signals deteriorating control that must be immediately corrected",
@@ -188,9 +188,9 @@
         "targets_outcome": "Open Guard/Top"
       },
       {
-        "counter": "Opponent straightens the trapped leg completely and uses flexibility to point the toes, eliminating the bend needed for hyperextension",
+        "counter": "Opponent straightens the trapped leg completely and points the toes to pull the foot out",
         "effectiveness": "Medium",
-        "your_response": "Redirect attack from kneebar extension to straight ankle lock or toe hold by adjusting grip position from knee area to foot and ankle. Their straight leg actually makes ankle attacks more accessible while their knee defense removes the kneebar threat.",
+        "your_response": "Stay on the knee: a straight leg is what the kneebar needs. Close every gap between your hips and the knee and hold the lower leg tight to your chest. If the leg still slips, take the foot for a straight ankle lock or toe hold.",
         "targets_outcome": "Kneebar Control/Top"
       }
     ],
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Kneebar Control Maintenance Defender",
-    "description": "Complete guide to escaping kneebar control maintenance in BJJ. Learn recognition cues, escape timing, defensive frames, and counter strategies against sustained top kneebar pressure.",
+    "description": "Defending Kneebar Control Maintenance means keeping your knee bent. Rotate your hips off the pressure and push a frame into their hip with your free leg.",
     "overview": "As the defender trapped in bottom kneebar control, your immediate priority is preventing the attacker from consolidating their position to the point where finishing becomes inevitable. The attacker's maintenance cycle creates brief windows of reduced control - during grip adjustments, base repositioning, and pressure burst recovery phases - that represent your best escape opportunities. Understanding the rhythm of their maintenance allows you to time your escape attempts for moments of maximum vulnerability rather than fighting against fully consolidated control. Your defensive strategy combines active resistance to prevent consolidation, patient identification of escape windows, and explosive commitment when those windows appear.",
     "key_principles": [
       "Bend your knee aggressively and continuously to deny the attacker the straight-leg configuration needed for hyperextension finish",

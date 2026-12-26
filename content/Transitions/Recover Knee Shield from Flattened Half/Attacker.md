@@ -4,7 +4,7 @@
 
 ---
 title: "Recover Knee Shield from Flattened Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover knee shield from flattened half guard as the bottom player. Systematic frame recovery, hip escape sequences, and shield reinsertion under heavy top pressure."
+description: "Recover Knee Shield from Flattened Half is built in small hip escapes. Post an elbow on their hip or ribs, fill each gap and finally drive the knee over."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recover Knee Shield from Flattened Half Attacker",
-  "description": "Learn to recover knee shield from flattened half guard as the bottom player. Systematic frame recovery, hip escape sequences, and shield reinsertion under heavy top pressure.",
+  "description": "Recover Knee Shield from Flattened Half is built in small hip escapes. Post an elbow on their hip or ribs, fill each gap and finally drive the knee over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Shin to Shin Pull Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Shin to Shin Pull in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Shin to Shin Pull puts your shin on their same-side shin as you sit. Draw them forward and down with the grip and keep the other leg ready to hook or post."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Shin to Shin Pull in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin to Shin Pull Attacker",
-  "description": "How to execute Shin to Shin Pull in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Shin to Shin Pull puts your shin on their same-side shin as you sit. Draw them forward and down with the grip and keep the other leg ready to hook or post.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Shin to Shin Pull in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

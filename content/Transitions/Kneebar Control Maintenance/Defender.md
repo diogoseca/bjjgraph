@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to escaping kneebar control maintenance in BJJ. Learn recognition cues, escape timing, defensive frames, and counter strategies against sustained top kneebar pressure."
+description: "Defending Kneebar Control Maintenance means keeping your knee bent. Rotate your hips off the pressure and push a frame into their hip with your free leg."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Maintenance Defender",
-  "description": "Complete guide to escaping kneebar control maintenance in BJJ. Learn recognition cues, escape timing, defensive frames, and counter strategies against sustained top kneebar pressure.",
+  "description": "Defending Kneebar Control Maintenance means keeping your knee bent. Rotate your hips off the pressure and push a frame into their hip with your free leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

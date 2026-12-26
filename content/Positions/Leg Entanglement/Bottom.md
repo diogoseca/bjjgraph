@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Entanglement Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions."
+description: "Leg Entanglement Bottom starts with knowing your variant, since it decides which submissions are live. Keep your hips close and their leg under pressure."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Entanglement Bottom",
-  "description": "Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions.",
+  "description": "Leg Entanglement Bottom starts with knowing your variant, since it decides which submissions are live. Keep your hips close and their leg under pressure.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi g
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Entanglement Bottom",
-      "item": "https://bjjgraph.org/Positions/Leg-Entanglement-Bottom"
+      "item": "https://bjjgraph.org/Positions/Leg-Entanglement/Bottom"
     }
   ]
 }

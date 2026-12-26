@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for the SLX to Ashi Garami transition. Step-by-step execution, grip transfers, timing windows, and follow-up attacks from Inside Ashi-Garami."
+description: "SLX to Ashi Garami turns a sweeping guard into a leg attack. Control their heel before your hip hook lets go, then fall to your side and clamp their leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete attacker guide for the SLX to Ashi Garami transition. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to Ashi Garami Attacker",
-  "description": "Complete attacker guide for the SLX to Ashi Garami transition. Step-by-step execution, grip transfers, timing windows, and follow-up attacks from Inside Ashi-Garami.",
+  "description": "SLX to Ashi Garami turns a sweeping guard into a leg attack. Control their heel before your hip hook lets go, then fall to your side and clamp their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete attacker guide for the SLX to Ashi Garami transition. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

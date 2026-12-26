@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Omoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Omoplata from Guard depends on how far it has gone. Posture up before the leg crosses, roll over the shoulder, or stack them before they sit up."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
     {
       "@type": "HowToStep",
       "name": "Turn palm up and hitchhiker escape to reduce shoulder rotation",
-      "text": "When Omoplata is nearly locked and other escapes have failed - this is a last-resort technique that reduces immediate injury risk while you work to create an escape angle If successful: Reduce shoulder pressure enough to create time for forward roll or arm extraction",
+      "text": "When the omoplata is nearly locked - one last try to create an escape angle; if the pressure stays, tap If successful: Reduce shoulder pressure enough to create time for forward roll or arm extraction",
       "position": 4
     }
   ],
@@ -59,7 +59,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "name": "What are the three defensive windows against the omoplata, and which offers the best escape odds?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where options narrow to emergency roll or tap. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability."
+        "text": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where only the tap is left. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "name": "How does turning your palm up ease omoplata pressure, and why is it not an escape by itself?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying additional time before the tap threshold. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape."
+        "text": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying a moment, no more: if the pressure stays, tap. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "name": "What posture maintenance habits prevent the Omoplata from being initiated in the first place?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent threading under your arm. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs."
+        "text": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent wrapping their arm over yours. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "name": "Which signals mean you should tap to a locked omoplata instead of continuing to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when: you feel sharp pain at the shoulder joint line rather than just muscle stretch; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Never push through shoulder pain hoping it will resolve - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
+        "text": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve at once; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
       }
     }
   ]
@@ -112,7 +112,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Guard Defender",
-  "description": "How to defend against Omoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Omoplata from Guard depends on how far it has gone. Posture up before the leg crosses, roll over the shoulder, or stack them before they sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard/Defender"
     }
   ]
 }
@@ -224,7 +224,7 @@ Defending the Omoplata from Guard requires early recognition, immediate posture 
 - Opponent breaks your posture and begins shifting their hips to an angle while controlling your sleeve or wrist with an overhook - this is the initial setup phase indicating Omoplata entry
 - You feel opponent's leg swinging upward and over your shoulder while their opposite leg hooks under your torso - this is the leg insertion phase and your last high-percentage escape window
 - Opponent begins sitting up perpendicular to you while their legs squeeze your trapped arm against their hip - this signals they are establishing the finishing position and escape difficulty increases dramatically
-- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap or execute emergency escape immediately
+- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap immediately
 - Opponent releases their closed guard and creates a significant hip angle while maintaining overhook control on one of your arms - pre-entry warning sign
 
 
@@ -278,7 +278,7 @@ Defending the Omoplata from Guard requires early recognition, immediate posture 
 
 ### 4. Turn palm up and hitchhiker escape to reduce shoulder rotation
 
-- **When to use**: When Omoplata is nearly locked and other escapes have failed - this is a last-resort technique that reduces immediate injury risk while you work to create an escape angle
+- **When to use**: When the omoplata is nearly locked - one last try to create an escape angle; if the pressure stays, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reduce shoulder pressure enough to create time for forward roll or arm extraction
 - **Risk**: Does not escape the position on its own - only buys time. If opponent recognizes and adjusts grip, they can re-establish full pressure. Must be combined with another escape.
@@ -328,7 +328,7 @@ Stack opponent flat by driving weight forward to prevent the sit-up, then system
 ### 1. Attempting to pull the arm out after the leg triangle is fully secured
 
 - **Consequence**: The leg triangle creates a mechanical lock that makes arm extraction nearly impossible. Pulling aggressively against this lock can self-inflict shoulder strain and wastes energy while opponent establishes finishing position.
-- **Correction**: If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape.
+- **Correction**: If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense, while your shoulder is not under pressure yet; once it is, tap. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape.
 
 ### 2. Rolling forward without commitment or proper timing
 

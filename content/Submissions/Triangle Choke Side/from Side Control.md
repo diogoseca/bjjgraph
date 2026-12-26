@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke Side from Side Control | BJJ Submission | BJJ Graph"
-description: "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns."
+description: "The Triangle Choke Side from Side Control traps their near arm across the neck. Swing your leg over the head and lock a figure-four at a right angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke Side from Side Control",
-  "description": "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns.",
+  "description": "The Triangle Choke Side from Side Control traps their near arm across the neck. Swing your leg over the head and lock a figure-four at a right angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke Side from Side Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke Side from Side Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@type": "DefinedTerm",
   "name": "Triangle Choke Side from Side Control",
   "description": "The Triangle Choke Side from Side Control is a blood choke where the top player traps the opponent's near arm across their neck and locks a figure-four from a perpendicular angle, compressing both carotid arteries to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -222,13 +222,13 @@ The side triangle is particularly valuable in no-gi grappling and MMA contexts w
 
 - Early intervention priority - the best defense occurs before the triangle locks; once the figure-four is established, escape difficulty increases exponentially with each second
 
-- Create space inside the triangle - if locked, immediately work to insert your free hand between your neck and the attacker's thigh to relieve carotid compression and buy time
+- Create space inside the triangle - if locked, immediately work to insert your free hand between your neck and the attacker's thigh to relieve carotid compression; if the pressure on both sides does not ease at once, tap
 
-- Address the perpendicular angle - turn your body toward or away from the attacker to disrupt their 90-degree alignment, which weakens the choking pressure significantly
+- Address the perpendicular angle - turn your body toward the attacker, never away, to disrupt their 90-degree alignment, which weakens the choking pressure significantly
 
 - Protect the free arm at all costs - your free hand is your primary escape tool; if both arms are controlled, escape options become extremely limited and submission is imminent
 
-- Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling
+- Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling, as long as the choke is not closed; then tap
 
 
 ### Recognition Cues
@@ -250,7 +250,7 @@ The side triangle is particularly valuable in no-gi grappling and MMA contexts w
 
 - Arm retraction to side control bottom: Pull trapped arm back past centerline before triangle locks, using elbow retraction and shoulder rotation to clear the arm from the choking position
 
-- Free hand insertion and head extraction: Insert free hand as a wedge into the triangle space, create separation between neck and thigh, then systematically work head out of the opening by turning and ducking
+- Free hand insertion and head extraction: Insert free hand as a wedge into the triangle space, create separation between neck and thigh, then work the head out of the opening by turning and ducking, as long as the choke is not closed
 
 - Bridge and angle disruption to guard recovery: Explosive bridge toward attacker to break perpendicular alignment, then turn into them and work legs between bodies to recover half guard or closed guard
 

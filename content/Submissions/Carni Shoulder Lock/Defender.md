@@ -113,7 +113,7 @@ description: "Recognize Carni Shoulder Lock and interrupt its required connectio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Squeeze | BJJ Technique | BJJ Graph"
-description: "Master the mounted triangle squeeze in BJJ. Expert guide to tightening triangle pressure, optimizing angle mechanics, and building finishing pressure from top."
+description: "The Mounted Triangle Squeeze tightens a triangle from on top. Check the lock, pull their head toward the trapped arm, angle your hips and squeeze bit by bit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mounted triangle squeeze in BJJ. Expert guide to tighte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Squeeze",
-  "description": "Master the mounted triangle squeeze in BJJ. Expert guide to tightening triangle pressure, optimizing angle mechanics, and building finishing pressure from top.",
+  "description": "The Mounted Triangle Squeeze tightens a triangle from on top. Check the lock, pull their head toward the trapped arm, angle your hips and squeeze bit by bit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the mounted triangle squeeze in BJJ. Expert guide to tighte
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Triangle Squeeze", "item": "https://bjjgraph.org/Transitions/Mounted-Triangle-Squeeze" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the mounted triangle squeeze in BJJ. Expert guide to tighte
   "@type": "DefinedTerm",
   "name": "Mounted Triangle Squeeze",
   "description": "The Mounted Triangle Squeeze is the consolidation phase from a mounted triangle where the attacker progressively tightens the figure-four lock, cuts the hip angle, and breaks posture to build finishing carotid pressure before committing to the choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

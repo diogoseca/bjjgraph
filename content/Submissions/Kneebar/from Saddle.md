@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Saddle position in BJJ. Expert guide covering finishing mechanics, hip extension technique, and comprehensive safety protocols."
+description: "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle",
-  "description": "Master the kneebar from Saddle position in BJJ. Expert guide covering finishing mechanics, hip extension technique, and comprehensive safety protocols.",
+  "description": "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Saddle", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Saddle", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kneebar from Saddle",
-  "description": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips slowly until the leg is straight or gives no more.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.**
+**The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips slowly until the leg is straight or gives no more.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>
@@ -96,7 +96,7 @@ The kneebar from Saddle exploits one of the most mechanically advantageous leg e
 
 The technical pathway from Saddle to kneebar involves repositioning the trapped leg so the knee joint sits above the attacker's hip line as a fulcrum point. This transition is particularly effective as part of a submission dilemma system. When the opponent defends heel hook attacks by hiding their heel and rotating their knee inward, they inadvertently expose the knee to hyperextension pressure. The kneebar thus serves as a secondary finishing option that punishes common heel hook defenses, making the overall Saddle attacking system significantly more difficult to defend. This creates the kind of lose-lose scenario that characterizes elite leg lock systems where every defensive action opens a new vulnerability.
 
-Safety awareness is paramount when training this technique. The combination of the Saddle's structural control and the kneebar's hyperextension mechanics creates an extremely dangerous finishing position where the margin between controlled pressure and catastrophic ligament damage is razor-thin. The knee has minimal tolerance for hyperextension compared to other joints, and the Saddle's control means the opponent cannot easily relieve pressure through positional movement. Progressive pressure application over a minimum of 5-7 seconds is mandatory in training, and both partners must understand the tap-and-release protocol specific to knee joint attacks.
+Safety awareness is paramount when training this technique. The combination of the Saddle's structural control and the kneebar's hyperextension mechanics creates an extremely dangerous finishing position where the margin between controlled pressure and catastrophic ligament damage is razor-thin. The knee has minimal tolerance for hyperextension compared to other joints, and the Saddle's control means the opponent cannot easily relieve pressure through positional movement. Progressive pressure application over a minimum of 5-7 seconds is mandatory, and both partners must understand the tap-and-release protocol specific to knee joint attacks.
 
 **Starting Position**: [[Positions/Ashi Garami/Saddle]] · **From**: [[Positions/Ashi Garami/Saddle]] (Top)
 
@@ -168,7 +168,7 @@ Safety awareness is paramount when training this technique. The combination of t
 
 - Maintain your Saddle leg configuration during the kneebar transition to prevent the opponent from extracting their leg during the grip change
 
-- Apply finishing pressure over a minimum of 5-7 seconds in training - the knee has minimal tolerance between safe pressure and catastrophic injury
+- Apply finishing pressure over a minimum of 5-7 seconds - the knee has minimal tolerance between safe pressure and catastrophic injury
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -228,7 +228,7 @@ Safety awareness is paramount when training this technique. The combination of t
 
 - Use your free leg to frame on the opponent's hips and create rotational angles that disrupt their perpendicular Saddle alignment
 
-- Tap immediately if the opponent achieves full kneebar control with prayer grip and begins hip extension - late escapes risk catastrophic knee injury
+- Tap immediately if the opponent achieves full kneebar control with prayer grip and pulls your leg straight - late escapes risk catastrophic knee injury
 
 
 ### Recognition Cues
@@ -267,7 +267,7 @@ Safety awareness is paramount when training this technique. The combination of t
 **Kneebar Transition from Heel Hook Defense**: When the opponent defends your heel hook by hiding their heel and rotating their knee inward, their defensive rotation positions the knee perfectly for kneebar attack. Release the heel grip and immediately transition to controlling the ankle and shin, leveraging the opponent's own defensive knee rotation to create the hyperextension angle. The timing must be precise to capitalize on the brief window when their knee is exposed during the defensive rotation. (When to use: Specifically when the opponent successfully hides their heel during heel hook attempts. This creates a submission dilemma where heel hook defense opens kneebar vulnerability, and kneebar defense re-exposes the heel.)
 
 
-**Belly-Down Kneebar from Saddle**: From Saddle control, roll to a belly-down position while maintaining the leg entanglement. This variation places your bodyweight directly on the back of the opponent's trapped leg, creating gravity-assisted hyperextension pressure. The belly-down position also makes it significantly harder for the opponent to sit up or create frames, as your entire body mass pins their leg. Control the ankle tightly and use hip pressure against the mat to finish. (When to use: When the opponent has strong upper body defenses that prevent the standard supine kneebar finish. The belly-down transition changes the angle of pressure and eliminates their ability to use frames effectively.)
+**Belly-Down Kneebar from Saddle**: From Saddle control, roll to a belly-down position while maintaining the leg entanglement. This variation puts your bodyweight on the front of the opponent's trapped leg, just above the kneecap, so gravity adds to the hyperextension pressure. The belly-down position also makes it significantly harder for the opponent to sit up or create frames, as your entire body mass pins their leg. Control the ankle tightly, press your hips toward the mat slowly until the leg is straight, and hold there for the tap. (When to use: When the opponent has strong upper body defenses that prevent the standard supine kneebar finish. The belly-down transition changes the angle of pressure and eliminates their ability to use frames effectively.)
 
 
 **Kneebar with Cross-Body Leg Pin**: From Saddle, thread your top leg across the opponent's body to pin their far hip, preventing them from turning toward you. This cross-body leg creates a secondary control point that addresses the most common Saddle kneebar escape of sitting up and facing the attacker. With the hip pinned, the opponent cannot generate the rotational force needed to close distance and strip your grips, creating a much tighter finishing position. (When to use: Against opponents who are strong at sitting up into the kneebar or who have good hip mobility. The cross-body pin eliminates their primary escape path and creates time to set the finishing grip.)

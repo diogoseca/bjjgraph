@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Jump | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Double Jump in BJJ. Explosive technique converting bottom leg insertion into mount through systematic hip elevation and sweep mechanics."
+description: "The Sweep from Double Jump grips their near arm while both your legs sit under their hips. Bridge up, turn the force sideways and follow them into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Double Jump in BJJ. Explosive technique conv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Jump",
-  "description": "Master the Sweep from Double Jump in BJJ. Explosive technique converting bottom leg insertion into mount through systematic hip elevation and sweep mechanics.",
+  "description": "The Sweep from Double Jump grips their near arm while both your legs sit under their hips. Bridge up, turn the force sideways and follow them into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Double Jump in BJJ. Explosive technique conv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Double Jump", "item": "https://bjjgraph.org/Transitions/Sweep-from-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from Double Jump in BJJ. Explosive technique conv
   "@type": "DefinedTerm",
   "name": "Sweep from Double Jump",
   "description": "Sweep from Double Jump is an explosive bottom reversal that elevates a forward-committed passer off their compromised base via bilateral leg insertion and near-arm control, rolling them directly to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

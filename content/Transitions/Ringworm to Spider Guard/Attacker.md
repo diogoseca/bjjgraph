@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm to Spider Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Ringworm to Spider Guard transition. Step-by-step guide for converting lapel control to sleeve grips and establishing Spider Guard bicep hooks from bottom."
+description: "For Ringworm to Spider Guard, keep the lapel tight while your free hand takes a sleeve. Put one foot on the bicep, then swap the lapel for the other sleeve."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Ringworm to Spider Guard transition. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm to Spider Guard Attacker",
-  "description": "Execute the Ringworm to Spider Guard transition. Step-by-step guide for converting lapel control to sleeve grips and establishing Spider Guard bicep hooks from bottom.",
+  "description": "For Ringworm to Spider Guard, keep the lapel tight while your free hand takes a sleeve. Put one foot on the bicep, then swap the lapel for the other sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Ringworm to Spider Guard transition. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

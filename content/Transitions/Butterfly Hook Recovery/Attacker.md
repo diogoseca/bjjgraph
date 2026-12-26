@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Butterfly Hook Recovery in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Butterfly Hook Recovery starts under Double Unders: you frame your forearm on their jaw or neck, shrimp away and thread your instep inside their thigh."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Butterfly Hook Recovery in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Recovery Attacker",
-  "description": "How to execute Butterfly Hook Recovery in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Butterfly Hook Recovery starts under Double Unders: you frame your forearm on their jaw or neck, shrimp away and thread your instep inside their thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Butterfly Hook Recovery in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

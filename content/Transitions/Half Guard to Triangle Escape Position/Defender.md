@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Triangle Escape Position Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent the triangle escape position transition in BJJ. Recognition cues, defensive options, and strategies for maintaining triangle control during opponent's escape attempts."
+description: "Against Half Guard to Triangle Escape Position, you hold the triangle from the bottom. Pull their head down, squeeze your knees and shift your hips sideways."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent the triangle escape position transition in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Triangle Escape Position Defender",
-  "description": "How to prevent the triangle escape position transition in BJJ. Recognition cues, defensive options, and strategies for maintaining triangle control during opponent's escape attempts.",
+  "description": "Against Half Guard to Triangle Escape Position, you hold the triangle from the bottom. Pull their head down, squeeze your knees and shift your hips sideways.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to prevent the triangle escape position transition in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

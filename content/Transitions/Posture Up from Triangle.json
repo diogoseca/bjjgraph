@@ -1,7 +1,7 @@
 {
   "name": "Posture Up from Triangle",
   "summary": "Posture Up from Triangle is a top-position triangle escape where the trapped player connects their hands behind the opponent's hips and drives spinal extension through the posterior chain to relieve carotid pressure and recover to open guard top.",
-  "description": "Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively.",
+  "description": "Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Posture Up from Triangle Attacker",
-    "description": "Execute the Posture Up from Triangle escape in BJJ. Step-by-step guide to recovering posture through hip drive, connected grips, and systematic spine extension against triangle control.",
+    "description": "Posture Up from Triangle lifts you with your hips, not your neck. Square your shoulders to their hips and stack them, and tap if the pressure does not ease.",
     "overview": "As the player caught in the triangle, your primary objective is recovering spinal alignment to relieve arterial compression and create a pathway out of the submission. The posture-up is the most direct approach to triangle defense, using the powerful posterior chain muscles to overcome the leg compression that maintains the choke. This technique requires disciplined grip establishment before generating force, systematic hip-driven extension rather than neck-based pulling, and constant attention to the opponent's angle adjustment that determines choking efficiency. Success depends on addressing both the vertical component (posture height) and the angular component (squaring your shoulders to opponent's hips) simultaneously, as partial solutions in either dimension leave the choke effective enough to threaten consciousness.",
     "key_principles": [
       "Drive posture through hip extension rather than pulling head up with neck muscles—the posterior chain generates far more force than the cervical extensors",
@@ -352,8 +352,8 @@
       },
       {
         "question": "What is the most critical safety consideration when attempting to posture up from a tight triangle?",
-        "answer": "The most critical safety consideration is recognizing when the choke is tight enough to cause unconsciousness and tapping before losing consciousness. A properly locked triangle with optimal angle and hip extension compresses the carotid arteries, and unconsciousness can occur in 4-8 seconds without warning signs. If you feel significant bilateral neck pressure, tunnel vision, lightheadedness, or visual changes, tap immediately. Never fight a fully locked triangle past the point of safety—the posture-up is an early-to-mid-stage escape, not a survival technique against a fully sunk choke.",
-        "answer_line": "Tap before losing consciousness",
+        "answer": "The most critical safety consideration is to tap as soon as the choke is sealed and posture does not relieve it. A properly locked triangle with optimal angle and hip extension compresses the carotid arteries, and unconsciousness can occur in 4-8 seconds without warning signs. Once it presses on both sides of your neck and you cannot relieve it, tap immediately; tunnel vision or lightheadedness come too late. Never fight a fully locked triangle past the point of safety—the posture-up is an early-to-mid-stage escape, not a survival technique against a fully sunk choke.",
+        "answer_line": "Tap as soon as the choke is sealed",
         "distractors": {
           "plausible": [
             "Rely on warning signs first",
@@ -365,7 +365,7 @@
         }
       }
     ],
-    "safety_considerations": "The triangle choke compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Always tap early if you feel significant bilateral neck pressure, tunnel vision, or lightheadedness. When drilling, communicate with your partner about pressure levels and establish clear tap signals. Never attempt to fight through a fully locked triangle with maximum pressure—recognize when the choke has progressed past the escape window and accept the tap. Training safety requires honest assessment of position severity and willingness to reset rather than risk injury or loss of consciousness.",
+    "safety_considerations": "The triangle choke compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Tap as soon as the triangle presses on both sides of your neck and posture does not relieve it; tunnel vision or lightheadedness mean you are late. When drilling, communicate with your partner about pressure levels and establish clear tap signals. Never attempt to fight through a fully locked triangle with maximum pressure—recognize when the choke has progressed past the escape window and accept the tap. Training safety requires honest assessment of position severity and willingness to reset rather than risk injury or loss of consciousness.",
     "clips": [
       {
         "id": "HLWwfq8FNMI",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Posture Up from Triangle Defender",
-    "description": "Defend against the Posture Up from Triangle in BJJ. Maintain triangle control by preventing posture recovery through angle management, head control, and active hip extension.",
+    "description": "Against Posture Up from Triangle, pull the head down and squeeze your knees. Walk your hips to keep the angle, or go for the armbar if the lock gets loose.",
     "overview": "As the triangle holder, your primary defensive objective against the posture-up attempt is maintaining broken posture and preventing your opponent from recovering spinal alignment. The posture-up represents the most fundamental escape your opponent will attempt, making your response to it a critical skill for finishing triangles consistently. Your defensive system relies on three interconnected mechanisms: active head control that resists the upward drive, hip extension that maintains choking pressure, and angle preservation that ensures optimal compression geometry even as the opponent fights for posture. Understanding that the opponent's posture-up is hip-driven rather than neck-driven informs your response—you must address their hip movement and connected grip rather than simply pulling their head down. The most effective defense combines constant downward pull on the head with sustained hip extension and rapid angle adjustment to make posture recovery progressively more difficult and energy-expensive for the escaping player.",
     "key_principles": [
       "Maintain constant downward pull on opponent's head using grips on the back of the head, neck, or gi collar to resist their hip-driven posture attempt",

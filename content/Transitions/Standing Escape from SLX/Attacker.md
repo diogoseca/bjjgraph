@@ -155,7 +155,7 @@ description: "Execute the Standing Escape from Single Leg X-Guard with proper ba
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

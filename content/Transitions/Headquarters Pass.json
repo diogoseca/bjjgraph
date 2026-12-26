@@ -1,7 +1,7 @@
 {
   "name": "Headquarters Pass",
   "summary": "The Headquarters Pass is a half-guard passing sequence in which the top player consolidates crossface and near-leg control from the headquarters platform, clears both legs, and advances to side control while shutting down knee shield and deep half retention.",
-  "description": "Learn Headquarters Pass in BJJ. Step-by-step execution from headquarters position to side control. Success: Beginner 45%, Intermediate 65%, Advanced 80%.",
+  "description": "The Headquarters Pass goes from Headquarters Position to Side Control. The crossface stops the head, then you clear the far leg and free your own.",
   "tags": [
     "bjj",
     "transition",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Headquarters Pass Attacker",
-    "description": "How to execute Headquarters Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Headquarters Pass is your way from the top past Half Guard. Keep shoulder pressure and control the near leg to stop them turning back into guard.",
     "overview": "The Headquarters Pass is a fundamental position and passing sequence that establishes dominant control over the half guard player before advancing to side control. This position, popularized by modern no-gi grapplers, creates a stable platform where the passer controls the opponent's legs while maintaining strong shoulder pressure and crossface control. The headquarters position neutralizes most half guard retention strategies by controlling the opponent's bottom leg and preventing them from creating frames or recovering full guard. From this controlling position, the passer can systematically break down the opponent's defenses and transition to side control with minimal risk of being swept or re-guarded. The headquarters pass is particularly effective because it allows the passer to pause, assess the opponent's defensive reactions, and choose from multiple finishing options based on how the opponent responds.",
     "key_principles": [
       "Establish crossface control to prevent opponent's head movement and frame creation",
@@ -434,7 +434,7 @@
   },
   "defender": {
     "name": "Headquarters Pass Defender",
-    "description": "How to defend against Headquarters Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping the Headquarters Pass means staying on your side from underneath. Win the underhook before the crossface lands, or wedge a knee against their chest.",
     "overview": "Defending the Headquarters Pass requires understanding that your opponent has reached a critical control platform from which multiple high-percentage passes become available. As the bottom player in half guard facing a consolidated headquarters position, your defensive window narrows rapidly once the passer establishes crossface control, near leg pressure, and their free leg in the posted headquarters stance. Effective defense demands immediate action to disrupt at least one of these three control pillars before the passer can begin their leg clearing and extraction sequence. The defensive hierarchy prioritizes maintaining your underhook or knee shield to prevent the passer from flattening you, recovering frames when control is established, and creating angles through hip movement that force the passer to reset their headquarters platform. Passivity is the greatest enemy in this position - every second spent flat on your back with the passer's crossface established makes escape exponentially more difficult as they systematically eliminate your remaining defensive structures.",
     "key_principles": [
       "Never allow the passer to flatten your shoulders to the mat - stay on your side with your hips angled toward the passer to maintain defensive structure and mobility",

@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Transition | BJJ Technique | BJJ Graph"
-description: "Master Single Leg X Transition from Inverted Guard in BJJ. Complete guide to entry mechanics, leg threading, and X configuration with sweep and leg lock pathways."
+description: "The Single Leg X Transition leaves Inverted Guard. You grip their near ankle, hook your outside leg behind the knee and set your other foot on their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X Transition from Inverted Guard in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Transition",
-  "description": "Master Single Leg X Transition from Inverted Guard in BJJ. Complete guide to entry mechanics, leg threading, and X configuration with sweep and leg lock pathways.",
+  "description": "The Single Leg X Transition leaves Inverted Guard. You grip their near ankle, hook your outside leg behind the knee and set your other foot on their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Single Leg X Transition from Inverted Guard in BJJ. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X Transition", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Transition" }
   ]
 }
@@ -43,8 +43,8 @@ description: "Master Single Leg X Transition from Inverted Guard in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Single Leg X Transition",
-  "description": "The Single Leg X Transition is a leg-entanglement entry from inverted Inverted Guard in which the bottom player threads their legs around the opponent's trapped leg to establish the sweep-and-leglock platform of Single Leg X-Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Single Leg X Transition is a leg-entanglement entry from Inverted Guard in which the bottom player threads their legs around the opponent's trapped leg to establish the sweep-and-leglock platform of Single Leg X-Guard.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -61,7 +61,7 @@ description: "Master Single Leg X Transition from Inverted Guard in BJJ. Complet
 
 <section id="overview" class="content-section">
 
-**The Single Leg X Transition is a leg-entanglement entry from inverted Inverted Guard in which the bottom player threads their legs around the opponent's trapped leg to establish the sweep-and-leglock platform of Single Leg X-Guard.**
+**The Single Leg X Transition is a leg-entanglement entry from Inverted Guard in which the bottom player threads their legs around the opponent's trapped leg to establish the sweep-and-leglock platform of Single Leg X-Guard.**
 
 The Single Leg X Transition represents a fundamental pathway from inverted guard positions into one of the most versatile leg entanglement platforms in modern grappling. When executed from Inverted Guard, this transition capitalizes on the elevated hip positioning and leg control inherent to the inverted posture, converting it into the stable Single Leg X-Guard configuration that offers both sweeping and submission opportunities.
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Half Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Half Guard Sweep in BJJ. Learn setup, execution, and timing for this high-percentage sweep combining butterfly hook elevation with half guard control."
+description: "The Butterfly Half Guard Sweep hooks under their free leg while your half guard traps the other, tipping them over the trapped side into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Half Guard Sweep in BJJ. Learn setup, executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Half Guard Sweep",
-  "description": "Master the Butterfly Half Guard Sweep in BJJ. Learn setup, execution, and timing for this high-percentage sweep combining butterfly hook elevation with half guard control.",
+  "description": "The Butterfly Half Guard Sweep hooks under their free leg while your half guard traps the other, tipping them over the trapped side into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Butterfly Half Guard Sweep in BJJ. Learn setup, executi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Half Guard Sweep", "item": "https://bjjgraph.org/Transitions/Butterfly-Half-Guard-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Butterfly Half Guard Sweep in BJJ. Learn setup, executi
   "@type": "DefinedTerm",
   "name": "Butterfly Half Guard Sweep",
   "description": "The Butterfly Half Guard Sweep is a bottom-position sweep that combines a butterfly hook under the opponent's free leg with a half-guard trap on their other leg, elevating and toppling them over the trapped leg into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

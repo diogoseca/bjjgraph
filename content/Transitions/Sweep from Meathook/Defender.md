@@ -121,7 +121,7 @@ description: "Defend the Sweep from Meathook in BJJ. Learn base recovery, weight
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -264,7 +264,7 @@ Post your free arm wide immediately upon feeling hip elevation, driving your wei
 ### 3. Leaning toward the trapped arm side in response to feeling off-balance, which feeds directly into the sweep direction
 
 - **Consequence**: Accelerates the sweep by adding your own momentum to the directional force the bottom player is applying. Essentially assists the bottom player in sweeping you.
-- **Correction**: Counter-intuitively, shift weight toward the non-trapped arm side when you feel the sweep loading. Your instinct to lean toward the pull must be overridden with trained response to widen base in the opposite direction.
+- **Correction**: Counter-intuitively, shift weight toward the non-trapped arm side when you feel the sweep loading. Your instinct to lean toward the pull must be overridden with trained response to sit your weight back, away from the pull, with the free hand posted on the side of the sweep.
 
 ### 4. Driving forward aggressively as a sweep defense without considering the gogoplata threat
 

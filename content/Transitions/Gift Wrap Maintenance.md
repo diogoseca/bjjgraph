@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, control cycling, and systematic methods to prevent escape from this dominant back position."
+description: "Gift Wrap Maintenance keeps their trapped arm high across the chest while you press your hips in, check your hooks and follow each turn they make."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Maintenance",
-  "description": "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, control cycling, and systematic methods to prevent escape from this dominant back position.",
+  "description": "Gift Wrap Maintenance keeps their trapped arm high across the chest while you press your hips in, check your hooks and follow each turn they make.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, con
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Maintenance", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, con
   "@type": "DefinedTerm",
   "name": "Gift Wrap Maintenance",
   "description": "Gift Wrap Maintenance is the back-control retention transition where the attacker continuously readjusts the trapped-arm wrap, hooks, and chest connection to deny limb recovery and keep the dominant Gift Wrap position alive between submission attempts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

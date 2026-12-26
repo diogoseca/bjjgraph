@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kimura Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from Closed Guard to Mount."
+description: "The Kimura Sweep starts by gripping their wrist from Closed Guard. Lock the figure four before sweeping, then drive the shoulder and follow to Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Sweep Attacker",
-  "description": "How to execute Kimura Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from Closed Guard to Mount.",
+  "description": "The Kimura Sweep starts by gripping their wrist from Closed Guard. Lock the figure four before sweeping, then drive the shoulder and follow to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

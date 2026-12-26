@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Double Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to Double Sleeve Guard in BJJ. Learn grip sequencing, foot placement, and distance control to establish bilateral sleeve dominance from open guard."
+description: "Open Guard to Double Sleeve Guard takes one cuff and then the other while your feet frame on their hips. With both held, you pull your elbows tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Double Sleeve Guard in BJJ. Learn grip se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Double Sleeve Guard",
-  "description": "Master the transition to Double Sleeve Guard in BJJ. Learn grip sequencing, foot placement, and distance control to establish bilateral sleeve dominance from open guard.",
+  "description": "Open Guard to Double Sleeve Guard takes one cuff and then the other while your feet frame on their hips. With both held, you pull your elbows tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to Double Sleeve Guard in BJJ. Learn grip se
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Double Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Double-Sleeve-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to Double Sleeve Guard in BJJ. Learn grip se
   "@type": "DefinedTerm",
   "name": "Open Guard to Double Sleeve Guard",
   "description": "Open Guard to Double Sleeve Guard is a gi guard-establishment transition where the bottom player sequentially secures both of the opponent's sleeve cuffs while framing on the hips, converting neutral open guard into a controlling double sleeve attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

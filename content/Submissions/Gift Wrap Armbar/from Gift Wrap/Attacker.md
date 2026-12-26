@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Armbar from Gift Wrap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation mechanics, transitional timing, finishing details, and submission chains from gift wrap control."
+description: "The Gift Wrap Armbar asks you to hold their trapped arm while your hips move under the other elbow. Draw that wrist to your chest and extend the arm."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Armbar Extension",
-      "text": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively, creating hyperextension pressure against the elbow joint. Maintain the hip bridge and wait for the tap without bouncing or jerking the extension.",
+      "text": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap without bouncing or jerking.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
       "name": "During the gift wrap armbar extension, what visible signs show the elbow is near breaking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, slow your hip elevation immediately and allow time for the tap—continuing aggressive extension past these signs risks injury."
+        "text": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, stop lifting your hips, hold, and wait for the tap: going on past these signs risks injury. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Armbar from Gift Wrap Attacker",
-  "description": "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation mechanics, transitional timing, finishing details, and submission chains from gift wrap control.",
+  "description": "The Gift Wrap Armbar asks you to hold their trapped arm while your hips move under the other elbow. Draw that wrist to your chest and extend the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gift Wrap Armbar from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap/Attacker"
     }
   ]
 }
@@ -297,7 +297,7 @@ The Gift Wrap Armbar from the attacker's perspective demands precise coordinatio
 4. **Begin Hip Transition to Armbar Angle**: Shift your hips toward the side of the free arm you are attacking, sliding laterally while keeping the wrist secured tight to your chest. Your hips need to travel underneath the opponent's elbow joint. If coming from back control, begin rotating your body to face the same direction as the opponent while maintaining leg contact. (Timing: 2-3 seconds for the hip shift)
 5. **Swing Far Leg Over Opponent's Head**: Bring your far-side leg across the opponent's face and jaw, placing the hamstring snug across their cheekbone or forehead. This leg acts as the upper barrier preventing the opponent from sitting up or posturing out of the armbar. Keep the leg heavy and the knee slightly bent to maintain pressure on the head throughout the movement. (Timing: 1-2 seconds for the leg swing—commit decisively)
 6. **Clamp Legs and Position Hips as Fulcrum**: Squeeze both knees together with the opponent's arm trapped between your thighs, their thumb pointing toward the ceiling to ensure the elbow faces your hips. Position your hip bones directly beneath their elbow joint. Your bottom leg should press against their ribcage or shoulder to prevent them from rolling toward you to relieve pressure. (Timing: 1-2 seconds to finalize clamping position)
-7. **Apply Progressive Armbar Extension**: Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively, creating hyperextension pressure against the elbow joint. Maintain the hip bridge and wait for the tap without bouncing or jerking the extension. (Timing: 2-4 seconds of progressive pressure—never rush the finish)
+7. **Apply Progressive Armbar Extension**: Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap without bouncing or jerking. (Timing: 2-4 seconds, slowly, then hold)
 
 
 </section>
@@ -323,8 +323,8 @@ The Gift Wrap Armbar from the attacker's perspective demands precise coordinatio
 
 - **Opponent clasps hands together or grabs own gi to prevent arm isolation** (Effectiveness: High) - Your Response: Peel the grip using a wrist-to-wrist break or transition to a kimura grip to separate the hands. Alternatively, maintain position and threaten the choke until they release the clasp to defend the neck, then immediately re-attack the armbar. → Leads to [[Positions/Gift Wrap]]
 - **Opponent stacks forward and drives weight onto you during the armbar transition** (Effectiveness: Medium) - Your Response: Angle your body away from the stack to maintain distance and keep the arm extended. Use the leg across the face to push their head and prevent further forward pressure. If the stack is deep, transition to a belly-down armbar by swinging your top leg over and rotating face-down. → Leads to [[Positions/Gift Wrap]]
-- **Opponent performs hitchhiker escape by rotating toward the trapped arm and spinning out** (Effectiveness: Medium) - Your Response: Follow the rotation by switching your hips and maintaining leg pressure on the head. The gift wrap trap on the opposite arm significantly limits their ability to complete the hitchhiker compared to a standard armbar because they cannot post or frame with the trapped arm. Keep squeezing knees and adjust angle to match their rotation. → Leads to [[Positions/Closed Guard]]
-- **Opponent explosively bridges and rolls toward the armbar side to escape** (Effectiveness: Low) - Your Response: Ride the bridge by maintaining tight leg clamp and following the rotation. The gift wrap prevents them from using the trapped arm to complete a full reversal. If they do roll, transition to a mounted armbar or belly-down armbar position to maintain the submission threat through the scramble. → Leads to [[Positions/Closed Guard]]
+- **Opponent performs hitchhiker escape by rotating toward the trapped arm and spinning out** (Effectiveness: Medium) - Your Response: Follow the rotation by switching your hips and maintaining leg pressure on the head. The gift wrap trap on the opposite arm significantly limits their ability to complete the hitchhiker compared to a standard armbar because they cannot post or frame with the trapped arm. Keep your knees closed, adjust your angle to match their rotation, and do not lift your hips while they turn. → Leads to [[Positions/Closed Guard]]
+- **Opponent explosively bridges and rolls toward the armbar side to escape** (Effectiveness: Low) - Your Response: Ride the bridge with the leg clamp closed and follow the rotation without lifting your hips. The gift wrap prevents them from using the trapped arm to complete a full reversal. If they do roll, transition to a mounted armbar or belly-down armbar position, and straighten the arm slowly only once you both lie still. → Leads to [[Positions/Closed Guard]]
 
 
 </section>

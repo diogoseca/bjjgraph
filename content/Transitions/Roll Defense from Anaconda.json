@@ -1,6 +1,6 @@
 {
   "name": "Roll Defense from Anaconda",
-  "description": "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda roll-through finish with proper posting, hip positioning, and escape timing to recover turtle.",
+  "description": "The Roll Defense from Anaconda stops the finishing roll as it starts. Post your free hand on the side they roll to, sprawl wide and push your hips away.",
   "tags": [
     "bjj",
     "transition",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Roll Defense from Anaconda Attacker",
-    "description": "Learn to execute the Roll Defense from Anaconda as the defender caught in anaconda control. Master posting timing, hip positioning, and base mechanics to deny the roll-through finish.",
+    "description": "Roll Defense from Anaconda starts as their weight shifts to roll you over. Plant your free hand on that side, spread your knees and drive your hips away.",
     "overview": "As the person caught in anaconda control, executing the Roll Defense requires precise timing and mechanical awareness to deny the opponent's roll-through finishing sequence. Your primary weapons are your free hand for posting, your hip positioning to resist rotation, and your base structure to anchor against the rolling momentum. The roll-through is the anaconda attacker's highest-percentage finishing method, so successfully defending it often forces them to abandon the submission attempt or settle for maintaining control without the dominant finishing angle. This defense demands reading your opponent's intentions through their weight shifts and hip positioning, then deploying the correct counter-movement within a narrow timing window.",
     "key_principles": [
       "Post timing is everything - the defense must activate the instant the roll is initiated, not after momentum builds",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Roll Defense from Anaconda Defender",
-    "description": "Learn to counter the Roll Defense from Anaconda as the attacker with the anaconda grip. Overcome posting defense, complete the roll-through finish, and maintain control when the defense succeeds.",
+    "description": "Roll Defense from Anaconda is what stalls your finishing roll. Trap their free wrist first, commit to a fast roll, or stay put and squeeze or switch grips.",
     "overview": "As the person holding the anaconda grip and attempting the roll-through finish, you will frequently encounter the roll defense from experienced opponents. Understanding how the defense works allows you to counter it effectively or adjust your finishing strategy when the defense is deployed. The roll defense relies on posting, base widening, and directional hip resistance to deny your rotation. Your counter-strategies focus on eliminating the post before rolling, using explosive commitment to overwhelm the base, or transitioning to alternative finishes when the roll is successfully defended. Recognizing the defense early allows you to maintain control and continue your offensive pressure rather than losing position.",
     "key_principles": [
       "Control the opponent's free hand before initiating the roll to eliminate their primary posting defense",

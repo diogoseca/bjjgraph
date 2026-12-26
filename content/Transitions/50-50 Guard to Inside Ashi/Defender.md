@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Inside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against 50-50 Guard to Inside Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the 50-50 Guard to Inside Ashi, follow their hip escape with your own and strip the grip on your heel, or counter with a heel hook on theirs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against 50-50 Guard to Inside Ashi in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Inside Ashi Defender",
-  "description": "How to defend against 50-50 Guard to Inside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the 50-50 Guard to Inside Ashi, follow their hip escape with your own and strip the grip on your heel, or counter with a heel hook on theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against 50-50 Guard to Inside Ashi in BJJ. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and lower your weight slowly."
 ---
 
 
@@ -45,13 +45,13 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
     {
       "@type": "HowToStep",
       "name": "Elevate the elbow while maintaining wrist control",
-      "text": "Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently.",
+      "text": "Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. If the shoulder resists firmly here, stop and hold. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure through body weight",
-      "text": "While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds in training, monitoring for the tap continuously. In training, stop at the first sign of discomfort well before structural damage occurs.",
+      "text": "While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds, monitoring for the tap continuously. At the first firm resistance in the shoulder stop, hold there and wait for the tap: from there to damage is a very short way.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
       "name": "How slowly must the Mir Lock be applied in training, and with what pressure progression?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Mir Lock must be applied over a minimum of 5-7 seconds with progressive pressure in training environments. The pressure should start light and gradually increase while constantly monitoring for tap signals. This slow application allows the training partner to recognize the submission and tap before any structural damage occurs to the shoulder joint. Competition application may be faster, but training must always prioritize safety over speed."
+        "text": "The Mir Lock must be applied over a minimum of 5-7 seconds with progressive pressure. The pressure should start light and gradually increase while constantly monitoring for tap signals, and stop at the first firm resistance. This slow application allows the training partner to recognize the submission and tap before any structural damage occurs to the shoulder joint. In competition the pace and the end are the same."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
       "name": "How do you respond when your opponent grabs their own gi or belt to defend the Mir Lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent grabs their own gi or belt to create a defensive frame, you should break the grip by driving your weight through their elbow while using your free hand to peel their defensive grip open. Once the grip is broken, immediately re-establish your figure-four control before they can re-grip. The key is to use your body weight and positioning to make maintaining their grip mechanically exhausting, rather than engaging in a pure strength battle. If the grip proves too strong, consider transitioning to alternative attacks from the same position."
+        "text": "When the opponent grabs their own gi or belt to create a defensive frame, you should keep the arm pinned with your weight and peel their defensive grip open with your free hand, without driving through the elbow: when the grip gives, all of that weight would land on the shoulder. Once the grip is broken, immediately re-establish your figure-four control before they can re-grip. The key is to use your body weight and positioning to make maintaining their grip mechanically exhausting, rather than engaging in a pure strength battle. If the grip proves too strong, consider transitioning to alternative attacks from the same position."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mir Lock from Side Control Attacker",
-  "description": "How to execute Mir Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and lower your weight slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mir Lock from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control/Attacker"
     }
   ]
 }
@@ -298,8 +298,8 @@ The Mir Lock is a powerful shoulder lock submission that targets the glenohumera
 2. **Isolate and capture the near-side arm**: As the opponent frames or attempts to create space with their near arm, swim your hand underneath their tricep and capture their wrist with your opposite hand. Simultaneously drive your weight forward to flatten their arm against the mat at approximately a 90-degree angle from their body. This isolation is critical - without it, the submission will fail. (Timing: 2-3 seconds to secure wrist control)
 3. **Establish figure-four grip structure**: While maintaining wrist control with one hand, reach your other hand under the opponent's arm and grab your own wrist to create a figure-four configuration. Your forearm should be positioned perpendicular to the opponent's arm with your elbow pointing toward their head. This grip structure provides the mechanical advantage necessary for the submission. (Timing: 2-3 seconds to lock grip)
 4. **Adjust body position for optimal leverage**: Walk your hips slightly toward the opponent's head while maintaining chest pressure on their shoulder. Your body should form approximately a 45-degree angle relative to the opponent's torso. This angle is crucial as it allows you to drive your weight through their shoulder while preventing them from rolling toward you to escape. (Timing: 1-2 seconds to position body)
-5. **Elevate the elbow while maintaining wrist control**: Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently. (Timing: 3-4 seconds progressive elevation)
-6. **Apply finishing pressure through body weight**: While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds in training, monitoring for the tap continuously. In training, stop at the first sign of discomfort well before structural damage occurs. (Timing: 5-7 seconds minimum progressive pressure)
+5. **Elevate the elbow while maintaining wrist control**: Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. If the shoulder resists firmly here, stop and hold. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently. (Timing: 3-4 seconds progressive elevation)
+6. **Apply finishing pressure through body weight**: While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds, monitoring for the tap continuously. At the first firm resistance in the shoulder stop, hold there and wait for the tap: from there to damage is a very short way. (Timing: 5-7 seconds minimum, slowly, then hold)
 7. **Release immediately upon tap signal**: The instant you feel or hear a tap, immediately release all rotational pressure by dropping the elbow control and releasing your grip on the wrist. Allow the opponent's arm to return to a neutral position without any manipulation. Do not pull or push the arm - simply let it settle naturally. Verbally check with your partner to ensure they are uninjured before resuming training. (Timing: Immediate release within 1 second of tap)
 
 
@@ -324,11 +324,11 @@ The Mir Lock is a powerful shoulder lock submission that targets the glenohumera
 
 <p class="section-subtitle">How might your opponent defend against Mir Lock from Side Control?</p>
 
-- **Grabbing own gi or belt to create defensive frame** (Effectiveness: High) - Your Response: Break the grip by driving your weight through the elbow while peeling the defensive grip open with your free hand, then immediately re-establish figure-four control before they can re-grip → Leads to [[Positions/Side Control]]
-- **Rolling toward you to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Anticipate the roll by posting your far leg and driving your hips backward while maintaining the figure-four grip, following their momentum to back control or remount rather than losing the submission entirely → Leads to [[Positions/Half Guard]]
-- **Bridging explosively to create space and escape angle** (Effectiveness: Medium) - Your Response: Maintain chest pressure throughout the bridge by keeping your weight forward and hips low, ride the bridge motion while keeping the arm isolated, and reapply pressure as they settle back to the mat → Leads to [[Positions/Side Control]]
-- **Straightening the trapped arm to reduce leverage** (Effectiveness: Low) - Your Response: This defense actually increases the danger of the submission - simply maintain your grip structure and continue applying rotational pressure as the straight arm provides even less joint protection → Leads to [[game-over]]
-- **Turning face-down toward trapped arm** (Effectiveness: Low) - Your Response: Allow the turn while maintaining grip control, transition to modified mount or back control position, and continue applying the Mir Lock from the new angle with potentially even greater effectiveness → Leads to [[game-over]]
+- **Grabbing own gi or belt to create defensive frame** (Effectiveness: High) - Your Response: Keep the arm pinned with your weight and peel the defensive grip open with your free hand, without driving through the elbow, then immediately re-establish figure-four control before they can re-grip → Leads to [[Positions/Side Control]]
+- **Rolling toward you to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Anticipate the roll by posting your far leg and driving your hips backward with the figure-four grip closed but without adding pressure, following their momentum to back control or remount rather than losing the submission entirely → Leads to [[Positions/Half Guard]]
+- **Bridging explosively to create space and escape angle** (Effectiveness: Medium) - Your Response: Maintain chest pressure throughout the bridge by keeping your weight forward and hips low, ride the bridge motion while keeping the arm isolated, and take up the pressure again slowly, once they lie still → Leads to [[Positions/Side Control]]
+- **Straightening the trapped arm to reduce leverage** (Effectiveness: Low) - Your Response: A straight arm makes this lock much more dangerous: stop the pressure at once, keep your grip, and start again slowly from there, only to the first firm resistance. → Leads to [[game-over]]
+- **Turning face-down toward trapped arm** (Effectiveness: Low) - Your Response: Allow the turn with the grip closed but without pressure, because the turn itself loads the shoulder. Move to modified mount or back control, and go on slowly only once they lie still → Leads to [[game-over]]
 
 
 </section>
@@ -347,7 +347,7 @@ The Mir Lock is a powerful shoulder lock submission that targets the glenohumera
 ### 2. Applying rotational pressure too quickly or explosively
 
 - **Consequence**: Catastrophic shoulder injury including rotator cuff tears, labral damage, or complete dislocation
-- **Correction**: ALWAYS apply progressive pressure over minimum 5-7 seconds in training, monitoring constantly for tap signals and stopping at first indication of discomfort
+- **Correction**: ALWAYS apply progressive pressure over minimum 5-7 seconds, monitoring constantly for tap signals and stopping at first indication of discomfort
 
 ### 3. Failing to elevate the elbow sufficiently before applying rotation
 

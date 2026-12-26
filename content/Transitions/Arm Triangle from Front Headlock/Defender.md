@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Triangle from Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Arm Triangle from Front Headlock, reach your near arm to the mat and circle away. You can also shrimp a knee inside or roll through."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Triangle from Front Headlock in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Front Headlock Defender",
-  "description": "How to defend against Arm Triangle from Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Arm Triangle from Front Headlock, reach your near arm to the mat and circle away. You can also shrimp a knee inside or roll through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Arm Triangle from Front Headlock in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -305,7 +305,7 @@ Partner slowly executes the arm triangle setup from front headlock while you pra
 Partner executes the full arm triangle sequence at moderate speed. Practice timing your defensive responses to the grip transition window - both arm extraction before the grip locks and knee insertion after the grip locks but before side control. Partner provides light resistance. Alternate between early defense (arm extraction during transition) and late defense (knee insertion to half guard). Build recognition of which defense is appropriate based on the attacker's progress through the sequence.
 
 **Week 5-6** - Escape from consolidated position
-Partner establishes arm triangle from side control with full grip locked and moderate squeeze. Practice bridging toward the attacker, working to extract the trapped shoulder, and recovering guard from the worst-case scenario. Combine with earlier defenses by having partner vary their speed - sometimes you catch it early, sometimes you must survive the locked choke. Build comfort under the squeeze and develop systematic escape from the consolidated finishing position.
+Partner establishes arm triangle from side control with full grip locked and moderate squeeze. Practice bridging toward the attacker, working to extract the trapped shoulder, and recovering guard from the worst-case scenario. Combine with earlier defenses by having partner vary their speed - sometimes you catch it early, sometimes you catch it late. Develop a systematic escape from the consolidated position, and tap as soon as the choke is sealed.
 
 **Week 7+** - Live defensive integration
 Positional sparring starting from front headlock with partner attacking the full submission chain including guillotine, darce, and arm triangle. Practice transitioning between different defensive postures as the attack changes. Full resistance from partner. Focus on reading the attacker's intentions and selecting the correct defensive response in real time. Include rounds where you must defend multiple attack transitions in sequence before escaping.

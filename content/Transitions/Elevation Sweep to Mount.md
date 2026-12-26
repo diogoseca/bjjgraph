@@ -4,7 +4,7 @@
 
 ---
 title: "Elevation Sweep to Mount | BJJ Technique | BJJ Graph"
-description: "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step execution using hip lift mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right under their weight, pull the upper body forward and lift into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevation Sweep to Mount",
-  "description": "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step execution using hip lift mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right under their weight, pull the upper body forward and lift into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step ex
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elevation Sweep to Mount", "item": "https://bjjgraph.org/Transitions/Elevation-Sweep-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step ex
   "@type": "DefinedTerm",
   "name": "Elevation Sweep to Mount",
   "description": "Elevation Sweep to Mount is a high-amplitude Reverse X-Guard sweep that uses explosive hip extension and stacked hooks to lift a standing opponent vertically and topple them backward, depositing the guard player directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

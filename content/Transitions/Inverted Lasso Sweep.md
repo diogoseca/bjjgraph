@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep mechanics, overhead entries, berimbolo chains, and counter-defense from inverted lasso guard."
+description: "With the Inverted Lasso Sweep you roll onto your shoulders and use the leg threaded through their arm to tip them forward, steering with the free leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Sweep",
-  "description": "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep mechanics, overhead entries, berimbolo chains, and counter-defense from inverted lasso guard.",
+  "description": "With the Inverted Lasso Sweep you roll onto your shoulders and use the leg threaded through their arm to tip them forward, steering with the free leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Lasso Sweep", "item": "https://bjjgraph.org/Transitions/Inverted-Lasso-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep me
   "@type": "DefinedTerm",
   "name": "Inverted Lasso Sweep",
   "description": "The Inverted Lasso Sweep is an advanced overhead sweep from inverted lasso guard that threads a leg through the opponent's arm and uses the lasso hook as a fulcrum to dump them forward into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

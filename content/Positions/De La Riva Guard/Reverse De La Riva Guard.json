@@ -1,7 +1,7 @@
 {
   "name": "Reverse De La Riva Guard",
   "slug": "reverse-de-la-riva-guard",
-  "description": "Master Reverse De La Riva Guard in BJJ. Strategic guide covering inverted hook mechanics, waiter sweeps, berimbolo entries, and kiss of the dragon back takes with complete perspective analysis.",
+  "description": "Reverse De La Riva Guard turns the De La Riva hook around. The foot hooks behind one leg of the top player and tips them with rotation toward back takes.",
   "variant_uniqueness": "Inverted hook creates rotational off-balancing",
   "summary": "Reverse De La Riva Guard is an advanced open guard where the bottom player threads an inverted hook behind the opponent's far leg, generating rotational off-balancing that opens berimbolo back-takes, waiter sweeps, and kiss of the dragon entries.",
   "overview": "Reverse De La Riva Guard (RDLR) is an advanced open guard position that inverts the traditional De La Riva hook orientation, creating unique rotational off-balancing mechanics that specialize in back takes and inversion-based attacks. The position emerged in the early 2000s as competitors developed sophisticated counter-passing systems, demonstrating its offensive potential for creating back exposure opportunities through berimbolo entries and kiss of the dragon techniques.\n\nUnlike traditional De La Riva which focuses on leg entanglements and direct sweeps using a standard hook orientation, Reverse De La Riva threads the near leg through the opponent's far leg from behind, creating an inverted hook structure that generates circular off-balancing patterns. This mechanical difference fundamentally changes the position's strategic purpose—while De La Riva excels at preventing forward pressure and creating direct sweeping opportunities, RDLR specializes in creating angles that expose the opponent's back and facilitate inversion-based attacks.\n\nThe position serves dual purposes in modern BJJ: defensively, it acts as a powerful guard retention tool against knee cut and leg drag passing attempts; offensively, it creates systematic pathways to back control through berimbolo mechanics, waiter sweeps, and crab ride entries. The inverted hook structure naturally pulls the opponent's base in a circular pattern, making it difficult for them to establish stable posture or initiate effective passing sequences. This rotational control creates a dilemma where every defensive choice the opponent makes opens different offensive opportunities—driving forward feeds into waiter sweeps, standing tall exposes them to kiss of the dragon entries, and backstepping creates X-Guard or Single Leg X transitions.\n\nStrategically, RDLR has become increasingly prominent in both gi and no-gi competition due to its effectiveness at creating immediate back-taking opportunities, which are highly valued in modern scoring systems and submission-only formats. The position requires strong hip mobility and core strength to maintain the inverted hook structure under pressure, but rewards practitioners with one of the highest-percentage pathways from guard to back control in contemporary grappling. Understanding RDLR is essential for modern competitors, as it serves as a critical bridge between traditional open guards and modern leg entanglement systems, offering multiple pathways to dominant positions regardless of the opponent's passing style.",
@@ -284,7 +284,7 @@
       "average_time": "45-90 seconds for experienced passers, 2-3 minutes for beginners"
     },
     "name": "Reverse De La Riva Guard Top",
-    "description": "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide covering hook neutralization, backstep defense, and systematic passing strategies against inverted hook systems. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+    "description": "Reverse De La Riva Guard Top faces a hook that wants to tip you over. Set your weight against it, clear it, then go for the Leg Drag Pass.",
     "tags": [
       "bjj",
       "position",
@@ -768,7 +768,7 @@
       "average_time": "30-90 seconds before transition to sweep or back take"
     },
     "name": "Reverse De La Riva Guard Bottom",
-    "description": "Master Reverse De La Riva Guard Bottom in BJJ. Complete guide covering inverted hook mechanics, waiter sweeps, berimbolo entries, and kiss of the dragon back takes. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.",
+    "description": "Reverse De La Riva Guard Bottom threads the near leg from behind and keeps the hips off the mat. It leads to the Waiter Sweep and the berimbolo.",
     "tags": [
       "bjj",
       "position",

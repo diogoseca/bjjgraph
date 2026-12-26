@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Pass to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Overhook Pass to Side Control in BJJ. Recognition cues, frame-based defense, sweep counters, and guard recovery techniques to prevent being passed from whizzer control."
+description: "Under the Overhook Pass to Side Control one arm is trapped, so your free arm must frame on their hip. Stay on your side and slide a knee shield in between."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Overhook Pass to Side Control in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Pass to Side Control Defender",
-  "description": "Defend the Overhook Pass to Side Control in BJJ. Recognition cues, frame-based defense, sweep counters, and guard recovery techniques to prevent being passed from whizzer control.",
+  "description": "Under the Overhook Pass to Side Control one arm is trapped, so your free arm must frame on their hip. Stay on your side and slide a knee shield in between.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Overhook Pass to Side Control in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

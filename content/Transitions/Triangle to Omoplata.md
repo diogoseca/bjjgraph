@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Omoplata | BJJ Technique | BJJ Graph"
-description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent's defensive reactions as entry."
+description: "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Omoplata",
-  "description": "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent\u0027s defensive reactions as entry.",
+  "description": "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle to Omoplata", "item": "https://bjjgraph.org/Transitions/Triangle-to-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@type": "DefinedTerm",
   "name": "Triangle to Omoplata",
   "description": "Triangle to Omoplata is a guard submission chain that converts a defended triangle choke into an omoplata shoulder lock, exploiting the opponent's forward-driving stack defense to swing a leg over their back and isolate the trapped arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -257,7 +257,7 @@ At the highest levels, this transition functions as part of a three-way attackin
 ## Variations
 
 
-**Rolling Omoplata Finish**: When the opponent establishes defensive grips (grabbing their own belt or clasping hands) that prevent the standard omoplata finish, execute a forward roll that breaks their grip through momentum and completes the shoulder lock from the opposite side. The roll generates enough force to strip most defensive grips while the continuous arm control maintains the submission threat throughout the movement. (When to use: When opponent successfully establishes defensive grips against the standard omoplata finish and you cannot strip the grip with hand fighting alone)
+**Rolling Omoplata Finish**: When the opponent establishes defensive grips (grabbing their own belt or clasping hands) that prevent the standard omoplata finish, execute a forward roll to attack from the opposite side. The roll only changes the angle. Do not pull on the arm on the way: a grip that opens during the roll would turn the shoulder at full speed. Finish slowly once you both lie still. (When to use: When opponent successfully establishes defensive grips against the standard omoplata finish and you cannot strip the grip with hand fighting alone)
 
 
 **Triangle to Omoplata Sweep**: When the opponent successfully defends the omoplata submission by maintaining strong base and posture, convert to sweep mechanics by driving forward with your leg across their back while pulling their belt. The opponent's defensive commitment to preventing the shoulder lock compromises their base, making the sweep high-percentage. Typically finishes in mount or side control. (When to use: When opponent is too defensively stable to submit but has committed their weight forward to address the shoulder pressure)

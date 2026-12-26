@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Gift Wrap in BJJ. Complete guide to transitioning the trapped arm into a high-percentage shoulder lock with step-by-step finishing details."
+description: "The Kimura from Gift Wrap uses an arm that is already trapped. Shift your hips to that side, hold the wrist with your free hand and swap to a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Gift Wrap in BJJ. Complete guide to transit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Gift Wrap",
-  "description": "Master the Kimura from Gift Wrap in BJJ. Complete guide to transitioning the trapped arm into a high-percentage shoulder lock with step-by-step finishing details.",
+  "description": "The Kimura from Gift Wrap uses an arm that is already trapped. Shift your hips to that side, hold the wrist with your free hand and swap to a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Gift Wrap in BJJ. Complete guide to transit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Gift Wrap in BJJ. Complete guide to transit
   "@type": "DefinedTerm",
   "name": "Kimura from Gift Wrap",
   "description": "The Kimura from Gift Wrap is a figure-four shoulder lock that converts the already-trapped arm of the Gift Wrap back-control variation into a rotational submission, exploiting the pre-isolated limb to skip the usual grip-fighting phase.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -246,7 +246,7 @@ Strategically, this submission fits within a larger Gift Wrap attack system wher
 
 - Straighten trapped arm during grip transition to prevent figure-four lock, then work standard Gift Wrap arm recovery sequence
 
-- Bridge and hip escape toward Kimura side when attacker commits to the finish, creating space to recover closed guard
+- Bridge and hip escape toward Kimura side when attacker commits to the finish but before the arm turns, creating space to recover closed guard
 
 - Grip anchor with trapped hand while using free arm and hip movement to address back control and remove hooks
 

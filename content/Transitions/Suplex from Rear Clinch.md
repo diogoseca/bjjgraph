@@ -4,7 +4,7 @@
 
 ---
 title: "Suplex from Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown converting standing back control to side control with explosive lifting and arc mechanics."
+description: "The Suplex from Rear Clinch locks your hands around their midsection. Drop your hips, lift them off the mat, turn the arc to the side and land on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Suplex from Rear Clinch",
-  "description": "Master the Suplex from Rear Clinch in BJJ. High-impact takedown converting standing back control to side control with explosive lifting and arc mechanics.",
+  "description": "The Suplex from Rear Clinch locks your hands around their midsection. Drop your hips, lift them off the mat, turn the arc to the side and land on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Suplex from Rear Clinch", "item": "https://bjjgraph.org/Transitions/Suplex-from-Rear-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown co
   "@type": "DefinedTerm",
   "name": "Suplex from Rear Clinch",
   "description": "Suplex from Rear Clinch is a high-amplitude wrestling takedown in which the attacker secures a body lock behind a standing opponent and explosively arcs them overhead or laterally to land in dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

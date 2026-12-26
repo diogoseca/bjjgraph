@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the 3-4 Mount to S Mount transition in BJJ. Complete technical guide covering perpendicular positioning, arm isolation, and armbar setup mechanics."
+description: "The 3-4 Mount to S Mount takes the near arm with both hands and pins the far one. Then you shift your weight, turn across them and swing a leg over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 3-4 Mount to S Mount transition in BJJ. Complete techni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to S Mount",
-  "description": "Master the 3-4 Mount to S Mount transition in BJJ. Complete technical guide covering perpendicular positioning, arm isolation, and armbar setup mechanics.",
+  "description": "The 3-4 Mount to S Mount takes the near arm with both hands and pins the far one. Then you shift your weight, turn across them and swing a leg over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the 3-4 Mount to S Mount transition in BJJ. Complete techni
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "3-4 Mount to S Mount", "item": "https://bjjgraph.org/Transitions/3-4-Mount-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the 3-4 Mount to S Mount transition in BJJ. Complete techni
   "@type": "DefinedTerm",
   "name": "3-4 Mount to S Mount",
   "description": "The 3-4 Mount to S Mount transition is a perpendicular repositioning from asymmetric mount where the top player swings the posted leg over the opponent's head and isolates the near arm, converting positional control into a high-percentage armbar platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

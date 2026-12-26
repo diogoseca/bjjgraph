@@ -1,7 +1,7 @@
 {
   "name": "Switch to Darce Configuration",
   "summary": "From bottom Buggy Choke, when the top player postures or presses up to escape, keep the head and arm, reach the far hand under their stomach, let go of the leg and come out from under to their head: a front headlock, where the D'Arce is attacked next.",
-  "description": "Learn Switch to Darce Configuration from bottom Buggy Choke: as the top player postures up, keep the head and arm, let go of the leg and come out to a front headlock.",
+  "description": "Switch to Darce Configuration answers a top player lifting out of your Buggy Choke. Keep their head and arm, drop the leg link and spin out to their head.",
   "tags": [
     "bjj",
     "transition",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Switch to Darce Configuration Attacker",
-    "description": "How to execute Switch to Darce Configuration in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Switch to Darce Configuration starts under Side Control with a Buggy Choke. When they press up, reach under their stomach first, then let go of your leg.",
     "overview": "You start underneath side control holding the Buggy Choke: your arm around the top player's head and one arm, connected to your raised leg. The switch is for one moment, when they posture up or press up with both hands to escape. Keep the arm around the head and arm, bring your far hand through under their stomach or armpit, then let go of the leg. Now come out from under: run or spin your legs through and walk your feet away until you reach their head, with them bent forward on their knees.\n\nYou finish this move in a front headlock, not in D'Arce control. Holding the head and arm from underneath does not reverse the players; coming out to the head does. The D'Arce is your next attack from the front headlock.\n\nIf they stay low and heavy, keep the Buggy. If they pull the head and arm free as the leg lets go, you are underneath side control: frame and protect your inside space.",
     "key_principles": [
       "The trigger is the top player posturing up or pressing up with both hands to escape the Buggy; do not start the switch against a flat, heavy top player",
@@ -317,7 +317,7 @@
   },
   "defender": {
     "name": "Switch to Darce Configuration Defender",
-    "description": "How to defend against Switch to Darce Configuration in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Switch to Darce Configuration, you are on top in Buggy Choke. Stay low on them, or free your head and arm when the leg connection lets go.",
     "overview": "You start on top in side control with your head and one arm inside the bottom player's Buggy loop. This switch is set off by your own escape attempt: posturing up, or pressing up with both hands, opens space under your stomach. Watch for their far hand coming under your stomach or armpit, the connection to their leg letting go, and their legs running through as they come out from under toward your head.\n\nIf they get there, you are bent forward on your knees in their front headlock with the head and arm still trapped, and the D'Arce is their next attack. Freeing the head and arm as the leg lets go keeps you on top in side control. Staying low gives them no space to switch, but the Buggy itself is still on.",
     "key_principles": [
       "Posturing up or pressing up with both hands is what opens the switch: your escape attempt is its trigger",

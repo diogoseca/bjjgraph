@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook-driven half guard sweep with far leg control, execution steps, and defensive counters."
+description: "The Dogfight Sweep comes from your knees with a deep underhook. Hold their far leg so it cannot post, drive diagonally and land on top in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Sweep",
-  "description": "Master the Dogfight Sweep in BJJ. Complete guide to this underhook-driven half guard sweep with far leg control, execution steps, and defensive counters.",
+  "description": "The Dogfight Sweep comes from your knees with a deep underhook. Hold their far leg so it cannot post, drive diagonally and land on top in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Dogfight Sweep", "item": "https://bjjgraph.org/Transitions/Dogfight-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook
   "@type": "DefinedTerm",
   "name": "Dogfight Sweep",
   "description": "The Dogfight Sweep is an underhook-powered half guard reversal in which the kneeling bottom player traps and controls the opponent's far leg, then drives diagonally through the underhook to topple them and land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

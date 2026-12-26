@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Top | BJJ Position Guide | BJJ Graph"
-description: "Master Crucifix Top in BJJ. Dominant arm-trapping control with systematic submission chains. Complete guide covering entries, control mechanics, and finishing sequences."
+description: "Crucifix Top holds one arm with a leg triangle and controls the other with your hands. Keep them turned away from the escape side and your body perpendicular."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Crucifix Top in BJJ. Dominant arm-trapping control with sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Top",
-  "description": "Master Crucifix Top in BJJ. Dominant arm-trapping control with systematic submission chains. Complete guide covering entries, control mechanics, and finishing sequences.",
+  "description": "Crucifix Top holds one arm with a leg triangle and controls the other with your hands. Keep them turned away from the escape side and your body perpendicular.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Crucifix Top in BJJ. Dominant arm-trapping control with sys
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crucifix Top",
-      "item": "https://bjjgraph.org/Positions/Crucifix-Top"
+      "item": "https://bjjgraph.org/Positions/Crucifix/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Top | BJJ Position Guide | BJJ Graph"
-description: "Master body lock control from top position. Dominant standing control for mat returns, back takes, throws, and positional advancement with 78% advancement rate."
+description: "Body Lock Top closes both arms around the torso and drives the chest into the back. Lock the hands, keep the hips forward and go for a mat return or a throw."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master body lock control from top position. Dominant standing cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Top",
-  "description": "Master body lock control from top position. Dominant standing control for mat returns, back takes, throws, and positional advancement with 78% advancement rate.",
+  "description": "Body Lock Top closes both arms around the torso and drives the chest into the back. Lock the hands, keep the hips forward and go for a mat return or a throw.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master body lock control from top position. Dominant standing cont
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Body Lock Top",
-      "item": "https://bjjgraph.org/Positions/Body-Lock-Top"
+      "item": "https://bjjgraph.org/Positions/Body-Lock/Top"
     }
   ]
 }

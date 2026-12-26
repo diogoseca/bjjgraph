@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Williams Guard | BJJ Technique | BJJ Graph"
-description: "Master the Stack from Williams Guard in BJJ. Learn to neutralize shoulder lock control and advance position using systematic stacking pressure techniques."
+description: "The Stack from Williams Guard guards your trapped shoulder while you walk in and fold their hips over, then circles the arm free into Half Guard Top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack from Williams Guard in BJJ. Learn to neutralize s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Williams Guard",
-  "description": "Master the Stack from Williams Guard in BJJ. Learn to neutralize shoulder lock control and advance position using systematic stacking pressure techniques.",
+  "description": "The Stack from Williams Guard guards your trapped shoulder while you walk in and fold their hips over, then circles the arm free into Half Guard Top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack from Williams Guard in BJJ. Learn to neutralize s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Williams Guard", "item": "https://bjjgraph.org/Transitions/Stack-from-Williams-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Stack from Williams Guard in BJJ. Learn to neutralize s
   "@type": "DefinedTerm",
   "name": "Stack from Williams Guard",
   "description": "The Stack from Williams Guard is a top-side guard pass that drives forward pressure to fold the bottom player's hips over their shoulders, collapsing the guard structure and neutralizing the shoulder lock without grip fighting.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

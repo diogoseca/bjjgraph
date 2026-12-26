@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Guillotine Control | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from guillotine control in BJJ. Step-by-step guide to reestablishing open guard with frames and hip movement after a failed guillotine."
+description: "Guard Recovery from Guillotine Control gives up a failing choke. You set your legs as a barrier first, then let go, frame with your hands and shrimp out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from guillotine control in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Guillotine Control",
-  "description": "Master guard recovery from guillotine control in BJJ. Step-by-step guide to reestablishing open guard with frames and hip movement after a failed guillotine.",
+  "description": "Guard Recovery from Guillotine Control gives up a failing choke. You set your legs as a barrier first, then let go, frame with your hands and shrimp out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from guillotine control in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Guillotine Control", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Guillotine-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master guard recovery from guillotine control in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Guillotine Control",
   "description": "Guard Recovery from Guillotine Control is a defensive transition where the bottom player releases a failing guillotine and converts choking grips into leg frames and guard structure before the opponent can capitalize on the freed head to pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

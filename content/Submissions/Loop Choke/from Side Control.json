@@ -1,7 +1,7 @@
 {
   "name": "Loop Choke from Side Control",
   "summary": "The Loop Choke from Side Control is a gi blood choke that converts the attacker's crossface into a deep far-collar grip, then sprawls the hips back to draw the lapel tight across both carotid arteries for the finish.",
-  "description": "Master the Loop Choke from Side Control in BJJ. Complete guide to gi collar setup, sprawl finishing mechanics, defensive strategies, and training drills.",
+  "description": "The Loop Choke from Side Control turns your crossface into a grip deep in the far collar. Add the near lapel, then move your hips away to draw it tight.",
   "tags": [
     "bjj",
     "submission",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "from Side Control Attacker",
-    "description": "How to execute the Loop Choke from Side Control in BJJ. Attacking perspective with crossface-to-collar setup, sprawl finishing mechanics, and submission chains.",
+    "description": "The Loop Choke from Side Control builds on heavy chest pressure. Feed your crossface hand into the far collar, take the near lapel and sprawl your hips out.",
     "overview": "The Loop Choke from Side Control leverages the perpendicular body alignment to create a devastating collar-based blood choke that capitalizes on the attacker's existing crossface position. From side control, the practitioner transitions their crossface grip into a deep collar penetration on the far side, then establishes a secondary lapel grip to form the loop configuration. The finishing mechanics rely on sprawling the hips back while driving shoulder pressure forward, creating a vice-like compression on the carotid arteries. This technique is uniquely suited to side control because the bottom player's most common escape attempts—turning in, shrimping, and inserting frames—can inadvertently deepen the collar grip and accelerate the choke. The loop choke integrates naturally into the side control submission chain, serving as both a primary attack and a transition threat that opens pathways to arm triangles, Americanas, and kimuras when defended. The subtlety of converting a controlling crossface into a submission grip makes this one of the most deceptive attacks available from side control.",
     "key_principles": [
       "Convert the crossface grip seamlessly into deep collar penetration without telegraphing the submission attempt",
@@ -189,7 +189,7 @@
       {
         "step_number": 4,
         "action": "Thread choking forearm across the neck using collar tension",
-        "description": "With both grips established, begin walking your deep collar grip hand outward while pulling the near lapel across their throat. Your forearm should now lie diagonally across the front of their neck with the collar fabric creating a constricting band on both sides. The collar itself becomes the choking mechanism—your forearm serves as the fulcrum that presses the fabric into both carotid arteries simultaneously. Adjust your elbow angle so the forearm bone sits across the centerline of their neck.",
+        "description": "With both grips established, begin walking your deep collar grip hand outward while pulling the near lapel across their throat. Your forearm lies diagonally in front of their neck without pressing on it, with the collar fabric as a band on both sides. The collar itself becomes the choking mechanism—your forearm serves as the fulcrum that presses the fabric into both carotid arteries simultaneously. Adjust your elbow angle so that the forearm bone never lies on the windpipe.",
         "timing": "2-3 seconds"
       },
       {
@@ -201,13 +201,13 @@
       {
         "step_number": 6,
         "action": "Create diagonal pulling vectors for bilateral compression",
-        "description": "Pull your deep collar grip toward your same-side hip while drawing the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop symmetrically around both sides of the neck. Your forearms form an X-pattern across their throat, with the collar fabric compressing the carotid arteries bilaterally. The combination of diagonal grip tension and horizontal sprawl pressure creates a compound strangling mechanism that is extremely difficult to escape once fully applied.",
+        "description": "Pull your deep collar grip toward your same-side hip while drawing the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop symmetrically around both sides of the neck. Your forearms cross in front of their throat without pressing on it, with the collar fabric compressing the carotid arteries bilaterally. The combination of diagonal grip tension and horizontal sprawl pressure creates a compound strangling mechanism that is extremely difficult to escape once fully applied.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 7,
-        "action": "Apply controlled finishing pressure with shoulder drive",
-        "description": "Gradually increase choking pressure by continuing the hip sprawl while driving your shoulder into their jaw or neck. The choke should tighten progressively over 3-5 seconds. Monitor your partner closely for tap signals—hand taps, foot taps, verbal submission, or any loss of resistance. A properly applied loop choke attacks the carotid arteries bilaterally and produces a rapid tapping response. If no tap occurs within 5-6 seconds of committed pressure, the grip positioning is likely incorrect. Release pressure, reset your grips, and re-attempt rather than forcing an improperly positioned choke.",
+        "action": "Apply controlled finishing pressure",
+        "description": "Gradually increase choking pressure by continuing the hip sprawl with your shoulder low beside their head. The choke should tighten progressively over 3-5 seconds. Once both sides of the neck are closed, hold and add nothing. Watch for hand taps, foot taps, a word or any loss of resistance, and let go at once at any of them. If they still fight after 5-6 seconds, the grip lies wrong. Release pressure, reset your grips, and re-attempt rather than forcing an improperly positioned choke.",
         "timing": "3-5 seconds"
       }
     ],
@@ -227,7 +227,7 @@
       {
         "counter": "Defender shrimps away explosively to create distance and recover guard before choke is locked",
         "effectiveness": "Medium",
-        "your_response": "Follow their hip escape by maintaining collar grip and driving your shoulder forward. Their shrimping motion can actually tighten the collar around their neck if you maintain grip depth. If they create significant distance, use the collar grip as an anchor to pull yourself back into chest-to-chest contact. The collar grip gives you a tether that makes their shrimp less effective than against standard side control.",
+        "your_response": "Follow their hip escape by maintaining collar grip and driving your shoulder forward. Their shrimping motion tightens the collar around their neck by itself, so pull nothing while they move. If they create significant distance, walk back into chest-to-chest contact with your legs; never pull yourself in by the collar. The collar grip stays closed meanwhile, without a pull on it.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -261,7 +261,7 @@
       {
         "error": "Applying sudden jerking pressure to force a quick tap rather than progressive tightening",
         "consequence": "Risk of trachea injury or neck strain to training partner, creating unsafe training conditions",
-        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum in training. The gradual increase gives your partner time to recognize the choke and tap safely. Competition speed is never appropriate for practice."
+        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. The gradual increase gives your partner time to recognize the choke and tap safely."
       },
       {
         "error": "Maintaining the exact same body position throughout the entire sequence without adjusting angle",
@@ -315,7 +315,7 @@
       },
       {
         "question": "Loop choke in training: how many seconds to build to full pressure?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training and significantly increases injury risk, particularly tracheal damage from sudden collar tightening. The choke should tighten gradually through controlled sprawl pressure, allowing your partner to feel the progression and tap at any point during the sequence.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. A faster squeeze is never appropriate, in training or in competition, and significantly increases injury risk, particularly tracheal damage from sudden collar tightening. The choke should tighten gradually through controlled sprawl pressure, allowing your partner to feel the progression and tap at any point during the sequence.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, gradual buildup",
         "distractors": {
@@ -331,7 +331,7 @@
       },
       {
         "question": "Loop choke from side control, they shrimp away: how do you finish?",
-        "answer": "When the opponent shrimps away, follow their hip movement by driving your shoulder forward while maintaining collar grip depth. The shrimping motion can actually tighten the collar around their neck if you keep the grip deep and drive forward with your chest, because their movement creates distance that stretches the collar tight. Use the collar grip as a tether to pull yourself back into chest contact. If they create significant distance, hip-switch to follow them rather than reaching. The key is that your collar grip converts their escape movement into choking pressure when you maintain forward drive.",
+        "answer": "When the opponent shrimps away, follow their hip movement by driving your shoulder forward while maintaining collar grip depth. The shrimping motion tightens the collar around their neck by itself if your grip is deep. Walk back into chest contact with your legs, and never pull yourself in by the collar. If they create significant distance, hip-switch to follow them rather than reaching. Pull nothing while they move, and close the choke slowly once they are still.",
         "safety_critical": false,
         "answer_line": "Follow hips, drive shoulder forward",
         "distractors": {
@@ -472,7 +472,7 @@
   },
   "defender": {
     "name": "from Side Control Defender",
-    "description": "How to defend the Loop Choke from Side Control in BJJ. Recognition cues, collar grip defense, escape timing, and recovery strategies from bottom.",
+    "description": "Defending the Loop Choke from Side Control means watching their crossface hand. Block it with your near hand and chin before it slides into your collar.",
     "overview": "Defending the Loop Choke from Side Control requires constant awareness of collar grip activity from the crossface position, as the transition from standard crossface control to a choking collar grip can be subtle and rapid. The defender faces a compounded challenge: they must manage standard side control escape mechanics while simultaneously preventing the attacker from converting their controlling grips into submission threats. Once the deep collar grip is established and the secondary lapel grip creates the loop configuration, the defensive window narrows dramatically because the attacker can finish with a simple sprawl.\n\nSuccessful defense prioritizes early grip prevention over late-stage escape. The most effective interventions happen during the crossface-to-collar transition, before the attacker achieves deep collar penetration. Defenders must keep their near-side hand actively guarding the collar opening, maintain a strong chin tuck to physically block grip insertion, and time their escape attempts to exploit the moments when the attacker's base is compromised during grip transitions. When prevention fails and the loop begins to tighten, the defender must immediately choose between stripping the lapel grip to break the loop mechanism, or accepting a positional disadvantage by turning into the attacker to collapse the choking angle.",
     "key_principles": [
       "Prevent the deep collar grip from being established—once four fingers pass the trachea from the crossface position, defensive options diminish dramatically",
@@ -580,7 +580,7 @@
       },
       {
         "question": "Loop Choke from Side Control: when should you stop escaping and tap?",
-        "answer": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. In training, always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness.",
+        "answer": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. Always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness.",
         "safety_critical": true,
         "answer_line": "Both carotids sealed, tap at once",
         "distractors": {
@@ -657,7 +657,7 @@
       {
         "phase": "Phase 3: Full Defense Against Controlled Choke Attempts",
         "focus": "Integrating all defensive responses against the complete loop choke sequence",
-        "description": "Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure to create urgency without risk. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence."
+        "description": "Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring Against Side Control Attacks",

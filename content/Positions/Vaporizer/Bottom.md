@@ -4,7 +4,7 @@
 
 ---
 title: "Vaporizer Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Vaporizer bottom position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Beginner 45%, Intermediate 60%, Advanced 75% success."
+description: "Vaporizer Bottom is built on a deep lockdown. Keep stretching the trapped leg with the lock tight, and the Old School Sweep or the back opens up."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Vaporizer bottom position in BJJ. 10th Planet innovation fo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Vaporizer Bottom",
-  "description": "Master Vaporizer bottom position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Beginner 45%, Intermediate 60%, Advanced 75% success.",
+  "description": "Vaporizer Bottom is built on a deep lockdown. Keep stretching the trapped leg with the lock tight, and the Old School Sweep or the back opens up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Vaporizer bottom position in BJJ. 10th Planet innovation fo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Vaporizer Bottom",
-      "item": "https://bjjgraph.org/Positions/Vaporizer-Bottom"
+      "item": "https://bjjgraph.org/Positions/Vaporizer/Bottom"
     }
   ]
 }

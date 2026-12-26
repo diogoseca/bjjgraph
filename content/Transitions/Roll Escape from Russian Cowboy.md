@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Russian Cowboy | BJJ Technique | BJJ Graph"
-description: "Master the Roll Escape from Russian Cowboy position in BJJ. Complete guide to rolling mechanics, escape timing, and turtle recovery with expert analysis."
+description: "The Roll Escape from Russian Cowboy always rolls toward the leg with no hook. Strip the choke grips, hold the hooking ankle, roll and land in a tight Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Escape from Russian Cowboy position in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Russian Cowboy",
-  "description": "Master the Roll Escape from Russian Cowboy position in BJJ. Complete guide to rolling mechanics, escape timing, and turtle recovery with expert analysis.",
+  "description": "The Roll Escape from Russian Cowboy always rolls toward the leg with no hook. Strip the choke grips, hold the hooking ankle, roll and land in a tight Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Roll Escape from Russian Cowboy position in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Escape from Russian Cowboy", "item": "https://bjjgraph.org/Transitions/Roll-Escape-from-Russian-Cowboy" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Roll Escape from Russian Cowboy position in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Roll Escape from Russian Cowboy",
   "description": "The Roll Escape from Russian Cowboy is a bottom-player escape that uses an explosive rotation toward the opponent's hook-free leg to dislodge single-hook back control and recover turtle, while risking a truck transition if rolled the wrong way.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

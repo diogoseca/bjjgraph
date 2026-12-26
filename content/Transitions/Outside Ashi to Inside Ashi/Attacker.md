@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Inside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Outside Ashi to Inside Ashi counter-entanglement. Step-by-step execution for reversing leg lock position from defense to offense."
+description: "Outside Ashi to Inside Ashi turns defense into your own leg control. Check your heel, frame on their hips, rotate and thread your free leg across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for Outside Ashi to Inside Ashi co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Inside Ashi Attacker",
-  "description": "Master the attacker perspective for Outside Ashi to Inside Ashi counter-entanglement. Step-by-step execution for reversing leg lock position from defense to offense.",
+  "description": "Outside Ashi to Inside Ashi turns defense into your own leg control. Check your heel, frame on their hips, rotate and thread your free leg across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for Outside Ashi to Inside Ashi co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

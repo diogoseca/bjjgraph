@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Quarter Guard",
   "summary": "The Sweep from Quarter Guard is an underhook-driven reversal in which the bottom player, with their guard nearly passed, elevates and redirects the forward-committed top player to land in side control top.",
-  "description": "Master the Sweep from Quarter Guard in BJJ. Learn underhook-driven reversals from compromised half guard with step-by-step execution and defensive counters.",
+  "description": "When your guard is nearly passed, the Sweep from Quarter Guard digs an underhook, hip escapes, holds their far hip and lifts them over into Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Sweep from Quarter Guard Attacker",
-    "description": "Learn to execute the Sweep from Quarter Guard as the bottom player. Step-by-step guide covering underhook mechanics, timing windows, hip drive, and transitions to top position.",
+    "description": "In the Sweep from Quarter Guard, your planted free foot gives the drive. Move your hips away before lifting, since flat hips cannot make the sweep.",
     "overview": "As the attacker executing the Sweep from Quarter Guard, you are operating from a compromised defensive position where your guard has been nearly passed. Your success depends on aggressive offensive action using your underhook as the primary mechanical lever. The sweep requires precise timing—you must initiate during the narrow window when the top player's weight shifts forward during pass completion, before they establish settled side control. This technique transforms a defensive emergency into an offensive reversal, but demands full commitment and technical precision since failed attempts typically result in immediate pass completion to side control.",
     "key_principles": [
       "Underhook depth determines sweep power—the deeper your forearm penetrates past the armpit to contact the lat, the greater your mechanical advantage for the elevation",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Sweep from Quarter Guard Defender",
-    "description": "Learn to defend against the Sweep from Quarter Guard as the top player. Recognition cues, base retention, and counter-passing strategies to maintain dominant position.",
+    "description": "Facing the Sweep from Quarter Guard with your pass nearly done, sprawl and crossface, post your far hand wide or overhook their arm to kill the lever.",
     "overview": "As the defender in the Sweep from Quarter Guard, you are the top player who has nearly completed a guard pass and must prevent the bottom player from reversing your positional advantage. Your primary objective is to recognize sweep setup indicators early and neutralize them before the bottom player can generate sufficient momentum for the reversal. Defense requires maintaining proper weight distribution and base while continuing pass progression—purely defensive play allows the bottom player time to recover guard. The most effective defense combines early recognition of the underhook-driven sweep setup with immediate counter-pressure that flattens the bottom player and eliminates their offensive angle.",
     "key_principles": [
       "Maintain wide base and low hips to resist underhook-driven elevation attempts throughout the entire passing sequence",

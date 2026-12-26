@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Inversion Escape from Honey Hole in BJJ. Recognition cues, counter-strategies, and submission opportunities when opponent attempts to invert out of your leg entanglement."
+description: "Against the Inversion Escape, you take the heel hook grip early, drive your hips forward to deny them space and follow the roll or switch to a kneebar."
 ---
 
 
@@ -21,7 +21,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
     {
       "@type": "HowToStep",
       "name": "Immediately secure heel hook grip with four-fingers-over, thumb-under configuration before opponent can initiate inversion",
-      "text": "The moment you feel your inside leg triangle lock into place - do not wait to settle or adjust position before gripping the heel If successful: Opponent cannot safely invert with heel gripped. Apply controlled breaking pressure for submission finish or they tap recognizing the trapped position",
+      "text": "The moment you feel your inside leg triangle lock into place - do not wait to settle or adjust position before gripping the heel If successful: Opponent cannot safely invert with heel gripped. Take up the slack slowly, only until it is gone. If they turn all the same, open the grip",
       "position": 1
     },
     {
@@ -32,8 +32,8 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
     },
     {
       "@type": "HowToStep",
-      "name": "Transition to kneebar attack as opponent's leg extends during the inversion rotation, targeting the hyperextension angle created by their movement",
-      "text": "When opponent commits to inversion and their trapped leg straightens during the rotation - the extension creates kneebar opportunity If successful: The kneebar catches opponent in mid-rotation when they cannot easily curl their leg back, and the momentum of their own inversion drives into the hyperextension",
+      "name": "Transition to kneebar control as opponent's leg extends during the inversion rotation, and extend slowly only once both of you are still",
+      "text": "When opponent commits to inversion and their trapped leg straightens during the rotation - the extension creates kneebar opportunity If successful: You hold the leg above the knee when they cannot easily curl it back. Add no hip pressure while they rotate: their own turn already loads the knee",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
       "name": "They post the free foot and load for an explosive inversion from honey hole: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You have two immediate options depending on whether you have heel grip. If you have heel grip, tighten it and apply controlled breaking pressure - they cannot safely invert. If you do not have heel grip, drive your hips forward aggressively while simultaneously reaching for either their heel (if accessible) or their free leg (to eliminate their drive source). Do not remain static. Every fraction of a second you hesitate allows their posted leg to generate more rotational force."
+        "text": "You have two immediate options depending on whether you have heel grip. If you have heel grip, hold it, add nothing to it and block their free leg - they cannot safely invert. If they start to turn all the same, open the grip: a held heel and a turning body injure the knee. If you do not have heel grip, drive your hips forward aggressively while simultaneously reaching for their free leg, to take away their drive. Leave the heel alone while they turn. Do not remain static. Every fraction of a second you hesitate allows their posted leg to generate more rotational force."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
       "name": "Their trapped leg straightens as they invert out of honey hole: what does that open up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The straightened leg during inversion creates an immediate kneebar opportunity. As they rotate, their knee extends past the normal curled defensive position, and you can secure above-knee control with your legs while applying hyperextension pressure with your hips. Their own rotational momentum drives their leg into the extension. This is a high-percentage counter because the opponent cannot simultaneously complete their inversion and defend the kneebar - they must choose one or the other."
+        "text": "The straightened leg during inversion creates an immediate kneebar opportunity. As they rotate, their knee extends past the normal curled defensive position, and you can secure above-knee control with your legs while they rotate. Add no hip pressure during the turn, because their own movement already loads the knee; extend slowly once both of you are still. This is a high-percentage counter because the opponent cannot simultaneously complete their inversion and defend the kneebar - they must choose one or the other."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape Defender",
-  "description": "How to defend against the Inversion Escape from Honey Hole in BJJ. Recognition cues, counter-strategies, and submission opportunities when opponent attempts to invert out of your leg entanglement.",
+  "description": "Against the Inversion Escape, you take the heel hook grip early, drive your hips forward to deny them space and follow the roll or switch to a kneebar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -156,9 +156,9 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
 
 <section id="overview" class="content-section">
 
-As the defender against the Inversion Escape, you are the Honey Hole top player whose opponent is attempting to invert and extract their trapped leg from your inside leg triangle. Your primary objectives are to recognize the escape attempt early, maintain your entanglement control through the rotation, and either prevent the extraction entirely or capitalize on the movement to secure a submission finish. The inversion creates a brief period of chaotic movement where your opponent's knee is particularly vulnerable - understanding this dynamic allows you to make critical decisions about whether to follow the rotation, secure the heel during movement, or transition to alternative attacks like kneebar.
+As the defender against the Inversion Escape, you are the Honey Hole top player whose opponent is attempting to invert and extract their trapped leg from your inside leg triangle. Your primary objectives are to recognize the escape attempt early, maintain your entanglement control through the rotation, and either prevent the extraction entirely or capitalize on the movement to secure a submission finish. The inversion creates a brief period of chaotic movement where your opponent's knee is particularly vulnerable - so tighten nothing while they turn: follow the rotation with your hips, and go to the heel or to an alternative attack like the kneebar once they are still.
 
-Defense against the Inversion Escape requires reading your opponent's preparatory movements - particularly the free leg posting and grip adjustments that telegraph the explosive rotation. The most effective counter-strategy is preventing the escape entirely by securing your heel hook grip before they can initiate, but if they begin inverting, you must decide instantly whether to follow their rotation with hip pressure or capitalize on the rotational exposure to finish a submission. Hesitation in either direction results in the escape succeeding.
+Defense against the Inversion Escape requires reading your opponent's preparatory movements - particularly the free leg posting and grip adjustments that telegraph the explosive rotation. The most effective counter-strategy is preventing the escape entirely by securing your heel hook grip before they can initiate, but if they begin inverting, you must decide instantly whether to follow their rotation with hip pressure or wait for the end of the turn and take the leg again. Hesitation in either direction results in the escape succeeding.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Bottom)
 
@@ -192,7 +192,7 @@ Defense against the Inversion Escape requires reading your opponent's preparator
 - Read opponent's free leg posting and grip changes as early indicators of imminent inversion attempt
 - Drive hips forward and maintain heavy pressure to deny the space needed for explosive rotation
 - Follow opponent's rotation with your own hip movement rather than remaining static when they begin inverting
-- If opponent initiates inversion before you grip the heel, immediately transition to kneebar or secure the heel during their rotation when it becomes momentarily exposed
+- If opponent initiates inversion before you grip the heel, follow with your hips and take the kneebar or the heel only when the rotation has stopped
 - Control opponent's far knee or pants grip to limit their ability to generate rotational force from their posted leg
 
 
@@ -208,7 +208,7 @@ Defense against the Inversion Escape requires reading your opponent's preparator
 
 - **When to use**: The moment you feel your inside leg triangle lock into place - do not wait to settle or adjust position before gripping the heel
 - **Targets**: [[Positions/Open Guard]]
-- **If successful**: Opponent cannot safely invert with heel gripped. Apply controlled breaking pressure for submission finish or they tap recognizing the trapped position
+- **If successful**: Opponent cannot safely invert with heel gripped. Take up the slack slowly, only until it is gone. If they turn all the same, open the grip
 - **Risk**: If you rush the grip and get only a partial hold, opponent may strip it during their inversion attempt and escape with momentum
 
 ### 2. Drive hips forward aggressively and follow opponent's rotation, maintaining inside triangle pressure throughout their inversion attempt
@@ -218,11 +218,11 @@ Defense against the Inversion Escape requires reading your opponent's preparator
 - **If successful**: Your forward hip pressure and rotation matching keeps the triangle intact through their movement, and they end up back in the same trapped position having wasted energy on a failed escape
 - **Risk**: If you over-commit forward and opponent redirects to 50-50 counter-entanglement, you may end up in symmetrical position losing your inside advantage
 
-### 3. Transition to kneebar attack as opponent's leg extends during the inversion rotation, targeting the hyperextension angle created by their movement
+### 3. Transition to kneebar control as opponent's leg extends during the inversion rotation, and extend slowly only once both of you are still
 
 - **When to use**: When opponent commits to inversion and their trapped leg straightens during the rotation - the extension creates kneebar opportunity
 - **Targets**: [[Positions/Open Guard]]
-- **If successful**: The kneebar catches opponent in mid-rotation when they cannot easily curl their leg back, and the momentum of their own inversion drives into the hyperextension
+- **If successful**: You hold the leg above the knee when they cannot easily curl it back. Add no hip pressure while they rotate: their own turn already loads the knee
 - **Risk**: If opponent completes the inversion faster than you can secure the kneebar, they extract their leg and you lose the entanglement entirely
 
 ### 4. Control opponent's free leg by gripping their pants or hooking their ankle to eliminate the posted leg drive that powers the inversion
@@ -244,7 +244,7 @@ Defense against the Inversion Escape requires reading your opponent's preparator
 
 ### → [[Positions/Ashi Garami/50-50 Guard]]
 
-Secure heel hook grip before opponent initiates inversion, or catch the heel during their rotation when it becomes momentarily exposed due to the angle change. Apply controlled breaking pressure once grip is established. Alternatively, transition to kneebar when their leg extends during the inversion attempt, using their own rotational momentum to drive the hyperextension.
+Secure heel hook grip before opponent initiates inversion, or take it again when their rotation has stopped. Take up the slack slowly once grip is established, only until it is gone. Alternatively, transition to kneebar control when their leg extends during the inversion attempt, and extend slowly once both of you are still.
 
 ### → [[Positions/Ashi Garami/Honey Hole]]
 
@@ -300,7 +300,7 @@ Partner attempts inversion at 40-60% speed while you practice the three primary 
 Partner attempts inversion at 70-80% speed with random timing. Practice choosing the correct counter based on whether you have heel grip, whether their rotation has begun, and whether their leg extends. Develop automatic response selection rather than conscious decision-making. Include 50-50 counter-entanglement scenarios.
 
 **Week 7+** - Full resistance positional sparring
-Start in Honey Hole top with full resistance. Partner uses all available escapes including inversion, hip escape, counter-entanglement, and grip fighting. Practice maintaining position and finishing submissions against realistic escape chains. Track success rate and identify which escape attempts give you the most difficulty for targeted improvement.
+Start in Honey Hole top with full resistance. Partner uses all available escapes including inversion, hip escape, counter-entanglement, and grip fighting. Practice maintaining position and taking the leg against realistic escape chains; a held heel or a straight leg ends the round, nobody turns or presses. Track success rate and identify which escape attempts give you the most difficulty for targeted improvement.
 
 
 

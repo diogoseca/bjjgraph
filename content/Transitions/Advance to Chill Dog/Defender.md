@@ -4,7 +4,7 @@
 
 ---
 title: "Advance to Chill Dog Defender | BJJ Defense Guide | BJJ Graph"
-description: "Advance to Chill Dog (defender): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape."
+description: "When the hand around your head moves, the Advance to Chill Dog has begun. Keep your trapped elbow in, frame with the free hand and keep their free leg low."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Advance to Chill Dog (defender): Keep the free hand available for 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Advance to Chill Dog Defender",
-  "description": "Advance to Chill Dog (defender): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape.",
+  "description": "When the hand around your head moves, the Advance to Chill Dog has begun. Keep your trapped elbow in, frame with the free hand and keep their free leg low.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Advance to Chill Dog (defender): Keep the free hand available for 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

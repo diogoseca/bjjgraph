@@ -1,6 +1,6 @@
 {
   "name": "Boot Scoot Escape from Saddle",
-  "description": "Master the Boot Scoot Escape from Saddle in BJJ. Learn systematic hip retreat, heel protection, and leg extraction to escape dangerous leg locks.",
+  "description": "The Boot Scoot Escape from Saddle makes distance. Protect your heel, put your free foot on their hip and scoot back until the entanglement loosens.",
   "summary": "The Boot Scoot Escape from Saddle is a distance-based leg-lock defense where the trapped player protects the heel, frames the free foot on the opponent's hip, and rhythmically scoots the hips backward to degrade the entanglement and recover open guard.",
   "tags": [
     "bjj",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Boot Scoot Escape from Saddle Attacker",
-    "description": "Complete guide to executing the Boot Scoot Escape from Saddle. Step-by-step heel protection, hip retreat mechanics, and leg extraction for escaping dangerous leg entanglements.",
+    "description": "For the Boot Scoot Escape from Saddle, cup your heel and turn the knee in. Bridge, push off their hip with your free foot and scoot back again and again.",
     "overview": "From the attacker's perspective—you are the trapped player executing the escape—the Boot Scoot Escape from Saddle demands disciplined execution under extreme pressure. Your primary objective is creating enough linear distance to degrade the structural integrity of the saddle entanglement without exposing your heel to finishing mechanics during the process. This requires coordinating heel protection, free leg framing, and rhythmic hip movement while resisting the psychological urge to explosively fight the position. The escape follows a clear mechanical sequence: protect first, frame second, scoot third, extract fourth. Rushing any step or skipping the sequence typically results in either remaining trapped or accelerating the opponent's submission mechanics by creating the rotational force they need to finish.",
     "key_principles": [
       "Protect the heel before all other actions—heel protection is the foundation of every saddle escape",
@@ -373,7 +373,7 @@
   },
   "defender": {
     "name": "Boot Scoot Escape from Saddle Defender",
-    "description": "Complete guide to preventing the Boot Scoot Escape from Saddle. Recognition cues, counter-strategies, and position maintenance for shutting down distance-based saddle escapes.",
+    "description": "From the Saddle, stop the Boot Scoot Escape by following their hips forward. Knock the free foot off your own hip before the leg entanglement loosens.",
     "overview": "From the defender's perspective—you are the saddle top player maintaining control—your objective is recognizing and shutting down the boot scoot escape before it generates sufficient distance to compromise your entanglement. The boot scoot creates a specific tactical problem: each hip retreat incrementally loosens your control structure, and the effect compounds over multiple repetitions. Early intervention is critical, as the escape becomes progressively harder to stop once momentum builds. Your primary tools are following the escapee's hip movement to maintain proximity, consolidating grips and hip pressure before they can establish effective frames, and transitioning to alternative entanglements if the original saddle configuration begins to degrade beyond recovery.",
     "key_principles": [
       "Follow the escapee's hip retreat immediately with forward hip pressure to maintain entanglement integrity",

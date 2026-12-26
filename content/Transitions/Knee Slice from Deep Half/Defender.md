@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Deep Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defender guide for preventing the knee slice pass from deep half guard bottom. Recognition cues, defensive timing, sweep counters, and guard retention."
+description: "From Deep Half Guard, meet the knee slice by holding your underhook and blocking with a hip frame, or sweep as the knee lifts and their base is weak."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defender guide for preventing the knee slice pass from de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Deep Half Defender",
-  "description": "Complete defender guide for preventing the knee slice pass from deep half guard bottom. Recognition cues, defensive timing, sweep counters, and guard retention.",
+  "description": "From Deep Half Guard, meet the knee slice by holding your underhook and blocking with a hip frame, or sweep as the knee lifts and their base is weak.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defender guide for preventing the knee slice pass from de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

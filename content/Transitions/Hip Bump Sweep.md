@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Bump Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step execution, chain attacks to Kimura and Guillotine, and defensive counters for BJJ practitioners."
+description: "In the Hip Bump Sweep you trap one of their arms from Closed Guard, sit up on your hand and drive your hip into their torso to tip them over into mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Bump Sweep",
-  "description": "Master the Hip Bump Sweep from Closed Guard. Step-by-step execution, chain attacks to Kimura and Guillotine, and defensive counters for BJJ practitioners.",
+  "description": "In the Hip Bump Sweep you trap one of their arms from Closed Guard, sit up on your hand and drive your hip into their torso to tip them over into mount.",
   "alternateName": ["Sit-up Sweep", "Sitting Up Sweep"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Bump Sweep", "item": "https://bjjgraph.org/Transitions/Hip-Bump-Sweep" }
   ]
 }
@@ -100,7 +100,7 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
   "@type": "DefinedTerm",
   "name": "Hip Bump Sweep",
   "description": "The Hip Bump Sweep is a fundamental closed-guard reversal in which the bottom player traps one of the opponent's arms, sits up, and drives a hip into the opponent's torso to topple them sideways and land in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

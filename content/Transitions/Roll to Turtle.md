@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Roll to Turtle escape in BJJ. Defensive technique from Side Control Bottom to Turtle position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Roll to Turtle leaves Side Control from the bottom. Tuck the near elbow and turn into the crossface, not away from it, onto your hands and knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll to Turtle escape in BJJ. Defensive technique from Side 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Turtle",
-  "description": "Learn Roll to Turtle escape in BJJ. Defensive technique from Side Control Bottom to Turtle position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Roll to Turtle leaves Side Control from the bottom. Tuck the near elbow and turn into the crossface, not away from it, onto your hands and knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Roll to Turtle escape in BJJ. Defensive technique from Side 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Turtle", "item": "https://bjjgraph.org/Transitions/Roll-to-Turtle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Roll to Turtle escape in BJJ. Defensive technique from Side 
   "@type": "DefinedTerm",
   "name": "Roll to Turtle",
   "description": "Roll to Turtle is a defensive escape from Side Control Bottom in which you turn into the opponent's crossface pressure and rotate onto a four-point base, trading temporary back exposure for a mobile turtle platform to recover guard or stand.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

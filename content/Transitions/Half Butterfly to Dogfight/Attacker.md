@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly to Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Half Butterfly to Dogfight transition. Complete guide to underhook mechanics, butterfly hook elevation, timing windows, and chaining into dogfight offense."
+description: "Half Butterfly to Dogfight pairs a deep underhook with your butterfly hook. Keep squeezing the trapped leg as you rise, then control their far hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly to Dogfight Attacker",
-  "description": "Master executing the Half Butterfly to Dogfight transition. Complete guide to underhook mechanics, butterfly hook elevation, timing windows, and chaining into dogfight offense.",
+  "description": "Half Butterfly to Dogfight pairs a deep underhook with your butterfly hook. Keep squeezing the trapped leg as you rise, then control their far hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the collar drag from worm guard in BJJ. Step-by-step guide to converting lapel guard control into a powerful drag to dominant front headlock position."
+description: "With the Collar Drag from Worm Guard, the wrapped lapel holds their lead leg while your collar grip pulls them forward and down into Front Headlock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the collar drag from worm guard in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Worm Guard",
-  "description": "Master the collar drag from worm guard in BJJ. Step-by-step guide to converting lapel guard control into a powerful drag to dominant front headlock position.",
+  "description": "With the Collar Drag from Worm Guard, the wrapped lapel holds their lead leg while your collar grip pulls them forward and down into Front Headlock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the collar drag from worm guard in BJJ. Step-by-step guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Drag from Worm Guard", "item": "https://bjjgraph.org/Transitions/Collar-Drag-from-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the collar drag from worm guard in BJJ. Step-by-step guide 
   "@type": "DefinedTerm",
   "name": "Collar Drag from Worm Guard",
   "description": "The collar drag from worm guard is a gi-specific transition where a deep collar grip pulls a posturing opponent forward and down while the lapel-trapped lead leg blocks their retreat, converting bottom guard into front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

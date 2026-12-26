@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand-up Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Technical Stand-up in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Technical Stand-up, drive in as their hips rise. Take the posting arm with both hands or control their lead leg and go straight to a pass."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand-up Defender",
-  "description": "How to defend against Technical Stand-up in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Technical Stand-up, drive in as their hips rise. Take the posting arm with both hands or control their lead leg and go straight to a pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

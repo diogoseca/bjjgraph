@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter management."
+description: "For the Inversion Escape, you are caught in the Honey Hole. Go as the inside triangle forms, turning your hips toward your trapped leg without holding back."
 ---
 
 
@@ -21,7 +21,7 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
     {
       "@type": "HowToStep",
       "name": "Assess and prepare",
-      "text": "Immediately upon feeling the inside leg triangle form, assess whether opponent has heel grip. If no heel grip, prepare for explosive inversion by gripping opponent's pants at knee with both hands.",
+      "text": "Immediately upon feeling the inside leg triangle form, assess whether opponent has heel grip. If a hand holds the heel, do not invert: one try to strip it before it turns, otherwise tap. If no heel grip, prepare for explosive inversion by gripping opponent's pants at knee with both hands.",
       "position": 1
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape Attacker",
-  "description": "How to execute Inversion Escape from Honey Hole in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter management.",
+  "description": "For the Inversion Escape, you are caught in the Honey Hole. Go as the inside triangle forms, turning your hips toward your trapped leg without holding back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -283,7 +283,7 @@ The Inversion Escape is executed by the person trapped in Honey Hole bottom posi
 
 <p class="section-subtitle">How do you execute Inversion Escape step by step?</p>
 
-1. **Assess and prepare**: Immediately upon feeling the inside leg triangle form, assess whether opponent has heel grip. If no heel grip, prepare for explosive inversion by gripping opponent's pants at knee with both hands.
+1. **Assess and prepare**: Immediately upon feeling the inside leg triangle form, assess whether opponent has heel grip. If a hand holds the heel, do not invert: one try to strip it before it turns, otherwise tap. If no heel grip, prepare for explosive inversion by gripping opponent's pants at knee with both hands.
 2. **Post free leg**: Plant your free foot firmly on the mat outside your hip, toes pointed outward. This leg provides the primary drive for your inversion. Bend your knee to approximately 90 degrees for maximum explosive potential.
 3. **Initiate rotation**: Explosively drive off your posted foot while simultaneously rotating your hips toward your trapped leg. Your body should begin inverting over your shoulder on the same side as your trapped leg. Maintain pant grips throughout.
 4. **Complete inversion**: Continue the rotational momentum, allowing your body to roll over your shoulder. As you invert, your trapped leg rotates with you, changing the angle relative to opponent's triangle. Keep your knee and foot aligned to protect your knee.
@@ -314,9 +314,9 @@ The Inversion Escape is executed by the person trapped in Honey Hole bottom posi
 <p class="section-subtitle">How might your opponent counter Inversion Escape?</p>
 
 - **Opponent follows rotation and maintains inside position by driving hips forward during your inversion attempt** (Effectiveness: High) - Your Response: If opponent follows aggressively, use their forward momentum to transition directly into 50-50 guard rather than completing to open guard → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Opponent secures heel grip before or during your inversion attempt** (Effectiveness: High) - Your Response: If heel is secured, abort inversion immediately and transition to grip fighting defense while protecting knee alignment - do not invert with heel grip established → Leads to [[Positions/Open Guard]]
+- **Opponent secures heel grip before or during your inversion attempt** (Effectiveness: High) - Your Response: If the heel is held, stop the inversion at once and strip the grip with one try before it turns; if it stays closed, tap - do not invert with heel grip established → Leads to [[Positions/Open Guard]]
 - **Opponent posts hand on mat to prevent your rotation and maintains base** (Effectiveness: Medium) - Your Response: Target their posting arm with your grips to remove base, or change inversion direction to roll away from their post → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Opponent transitions to kneebar as you invert, changing attack angle** (Effectiveness: Medium) - Your Response: Complete inversion faster and pull knee tight to chest; the kneebar requires extension which your curled position denies → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Opponent transitions to kneebar as you invert, changing attack angle** (Effectiveness: Medium) - Your Response: Pull the knee tight to your chest first, then complete the inversion; the kneebar requires extension which your curled position denies. If the leg is already held straight, stop and tap → Leads to [[Positions/Ashi Garami/Honey Hole]]
 
 
 </section>
@@ -330,7 +330,7 @@ The Inversion Escape is executed by the person trapped in Honey Hole bottom posi
 ### 1. Attempting inversion after opponent has secured heel hook grip
 
 - **Consequence**: Inverting with heel grip allows opponent to finish submission during your rotation, causing severe knee injury from rotational force combined with their breaking mechanics
-- **Correction**: Only attempt inversion when heel is not yet captured. If heel is gripped, switch to grip fighting defense and prepare to tap if breaking pressure begins
+- **Correction**: Only attempt inversion when heel is not yet captured. If heel is gripped, switch to grip fighting defense, and tap as soon as the heel begins to turn
 
 ### 2. Half-committed inversion without full explosive rotation
 
@@ -374,7 +374,7 @@ Practice solo inversion drills without partner. Focus on smooth shoulder roll me
 Partner establishes Honey Hole position slowly without attacking. Practice full escape sequence with emphasis on timing the inversion before heel grip. Partner provides minimal resistance. Reset and repeat 20-30 times per session.
 
 **Week 5-6** - Timing against progressive attacks
-Partner actively attempts to secure heel hook grip while you practice recognizing and executing escape within timing window. Increase resistance to 50-70%. Practice transitioning to 50-50 when opponent follows rotation.
+Partner actively attempts to secure the heel grip, and stops once it is closed, while you practice recognizing and executing escape within timing window. Increase resistance to 50-70%. Practice transitioning to 50-50 when opponent follows rotation.
 
 **Week 7+** - Live situational sparring
 Positional sparring starting from Honey Hole position with full resistance. Goal is successful escape or proper tap recognition when escape window closes. Integrate escape into full rolling sessions with leg lock exchanges.

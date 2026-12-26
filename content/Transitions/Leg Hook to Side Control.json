@@ -1,6 +1,6 @@
 {
   "name": "Leg Hook to Side Control",
-  "description": "Master Leg Hook to Side Control pass in BJJ. Complete guide to clearing leg entanglement and establishing dominant side control with systematic pressure mechanics.",
+  "description": "Leg Hook to Side Control turns a leg hook in Half Guard into a finished pass, with upper body pressure growing while the hooked leg sweeps clear.",
   "summary": "Leg Hook to Side Control is a half-guard pass completion where the top player extracts their hooked leg from the bottom player's entanglement and clears into dominant side control through continuous upper-body pressure.",
   "tags": [
     "bjj",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Leg Hook to Side Control Attacker",
-    "description": "Complete attacking guide for the Leg Hook to Side Control pass. Learn systematic leg extraction, pressure maintenance, and pass completion mechanics from the leg hook position.",
+    "description": "Leg Hook to Side Control finishes your pass from Half Guard. Lock the crossface, pin their far hip, flatten them and drive your hip to free the leg.",
     "overview": "As the top player executing this pass completion, your objective is to clear the bottom player's remaining leg entanglement and establish full side control in a single decisive sequence. The leg hook has already given you significant mechanical advantage—you have upper body control, forward pressure, and partial leg dominance. This transition converts that advantage into a completed pass. The critical challenge is extracting the hooked leg without creating space for guard recovery. Your upper body pressure must intensify during extraction to compensate for the momentary reduction in lower body control. Every successful execution follows the same principle: the legs follow the upper body, never the other way around. Establish crushing upper body dominance first, then the leg clearance becomes a mechanical formality rather than a contested battle.",
     "key_principles": [
       "Upper body pressure must intensify before and during leg extraction to compensate for the brief reduction in lower body control",
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "Leg Hook to Side Control Defender",
-    "description": "Learn to defend the Leg Hook to Side Control pass from bottom. Master recognition cues, frame timing, counter-sweeps, and guard recovery to prevent side control establishment.",
+    "description": "When they try Leg Hook to Side Control, clamp the hooked leg and fight for the underhook. A knee shield can slip in just as their leg comes clear.",
     "overview": "As the bottom player, the top player's attempt to complete the pass from Leg Hook to Side Control represents both your greatest threat and a critical defensive opportunity. The extraction phase requires the top player to momentarily reduce lower body control while clearing their leg, creating a brief but exploitable window of vulnerability in their control structure. Your defensive priority is threefold: first, prevent the pass by maintaining leg entanglement and active frames; second, if the pass progresses, establish defensive structures that limit the top player's side control quality; and third, capitalize on the extraction phase instability to sweep or recover guard. Recognizing the pass attempt early through tactile and visual cues allows you to execute your defensive response before the top player can build irrecoverable momentum. Every successful defense exploits the fundamental tension in the passer's mechanics: they cannot simultaneously maintain maximum upper body pressure and freely extract their hooked leg.",
     "key_principles": [
       "Recognize the pass attempt through changes in weight distribution and leg positioning before the extraction gains momentum",

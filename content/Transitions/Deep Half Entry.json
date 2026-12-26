@@ -1,7 +1,7 @@
 {
   "name": "Deep Half Entry",
   "summary": "Deep Half Entry is the half guard bottom transition where you secure a deep underhook on the opponent's near leg and drop your head below their hip line to reach deep half guard, turning their forward pressure into sweep leverage.",
-  "description": "Master the Deep Half Entry from Half Guard in BJJ. Complete guide with execution steps, counters, and defensive strategies for this high-percentage guard transition.",
+  "description": "Deep Half Entry goes under them from Half Guard. Frame for space, underhook the near leg and rotate until your head sits below the line of their hips.",
   "tags": [
     "bjj",
     "transition",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Deep Half Entry Attacker",
-    "description": "How to execute Deep Half Entry in BJJ. Attacking perspective with setup, execution steps, and counters for transitioning from half guard to deep half.",
+    "description": "The Deep Half Entry starts with your frame and a hip escape. You underhook their near leg, spin beneath them and hook the far leg, then threaten to sweep.",
     "overview": "The Deep Half Entry from the attacker's perspective is about converting a defensive half guard bottom position into an offensive deep half guard platform. As the attacker, your objective is to thread your body underneath your opponent's center of gravity, establishing a deep underhook on their near leg and positioning your head below their hip line. This creates a fulcrum-based leverage system where your opponent's own weight becomes the engine for your sweeps. The entry demands precise sequencing: frame to create space, secure the underhook, rotate underneath, establish head position, hook the far leg. Each step builds on the previous one, and skipping steps leads to failed entries or counters. Mastering the timing of when to initiate the entry is equally important as the mechanics themselves, with the ideal window occurring when your opponent commits forward pressure.",
     "key_principles": [
       "Create space and angle with hip escape before initiating entry - never attempt the rotation while pinned flat",
@@ -540,7 +540,7 @@
   },
   "defender": {
     "name": "Deep Half Entry Defender",
-    "description": "How to defend against Deep Half Entry in BJJ. Recognition cues, defensive options, and strategies to prevent opponents from establishing deep half guard.",
+    "description": "Against the Deep Half Entry, you are on top. Keep your hips heavy, control their bottom arm and drive a crossface so their head cannot drop under your hips.",
     "overview": "Defending the Deep Half Entry requires the top player to recognize the attempt early and shut it down before the bottom player completes the rotation underneath. As the defender in half guard top, your primary objective is to prevent the bottom player from securing the deep underhook on your near leg and rotating their head below your hip line. Once both of those controls are established, defending becomes significantly harder and you are fighting from a disadvantaged position. Early recognition through tactile and visual cues is essential because the entry happens in a narrow time window. The defender must maintain forward pressure and crossface control to deny the space needed for the entry, while being prepared to sprawl, limp leg, or apply shoulder pressure to shut down any rotation attempt. Understanding the entry mechanics from the attacker's perspective is critical for effective defense, as each defensive action targets a specific phase of the entry sequence.",
     "key_principles": [
       "Maintain strong crossface and shoulder pressure to deny the space needed for rotation before the entry begins",

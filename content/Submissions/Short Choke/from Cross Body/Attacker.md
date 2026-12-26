@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Short Choke from Cross Body Ride. Step-by-step forearm choke execution, grip fighting strategies, common counters, and progressive training methods for finishing from the cross body position."
+description: "The Short Choke from Cross Body begins from a ride across their back. Cup the head with your near arm and inch the far forearm under, past their grips."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
     {
       "@type": "HowToStep",
       "name": "Thread the Choking Arm Under the Chin",
-      "text": "Slide your far-side forearm under the opponent's chin from the far side, driving the blade of your wrist across the front of their neck. Use small incremental movements rather than one large motion, working the forearm deeper with each adjustment. The forearm blade should contact both carotid arteries when properly positioned across the lateral aspects of the neck.",
+      "text": "Slide your far-side forearm under the opponent's chin from the far side, bringing your wrist past the windpipe to the other side of their neck. Use small incremental movements rather than one large motion, working the forearm deeper with each adjustment. The forearm blade should contact both carotid arteries when properly positioned across the lateral aspects of the neck.",
       "position": 3
     },
     {
@@ -51,13 +51,13 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Choking Pressure",
-      "text": "Drive your body weight downward through the cross body connection while simultaneously squeezing your choking arm toward your own chest. The pressure should build progressively rather than explosively, using your entire body weight through the perpendicular angle to amplify the forearm compression against the neck. Allow gravity and skeletal structure to generate force rather than muscular effort alone.",
+      "text": "Let your weight rest on their back through the cross body connection while you draw your choking arm slowly toward your own chest. The pressure builds progressively, never explosively, and it comes from the closing arms: do not drop your weight into the neck.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor Response and Complete the Finish",
-      "text": "Maintain steady increasing pressure while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage.",
+      "text": "Once both sides of the neck are closed, hold the pressure as it is, adding nothing, while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
       "name": "What indicators confirm that the choke is properly locked and approaching the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's grip fighting becoming weaker and less coordinated, their body beginning to relax involuntarily, and a noticeable change in their breathing pattern becoming more labored or shallow. You should also feel the forearm seated deeply against the neck with no space between your wrist blade and their carotid arteries, and your grip should feel secure without requiring excessive muscular effort to maintain."
+        "text": "The key indicator is the structure. You should feel the forearm seated deeply against the neck with no space between your wrist blade and their carotid arteries, and your grip should feel secure without requiring excessive muscular effort to maintain. Hold there and wait for the tap. If the opponent's grip fighting becomes weak, their body relaxes or their breathing becomes labored or shallow, let go at once: they are passing out."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
       "name": "What is the most common finishing error when applying the Short Choke from Cross Body?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common error is lifting chest pressure off the opponent's back to focus on pulling with the arms alone. When the attacker rises up to pull with their arms, they sacrifice the body weight component that provides most of the choking force and simultaneously create space for the opponent to escape, turn, or recover guard. The choke must be finished with body weight driving through the cross body connection, not with isolated arm strength."
+        "text": "The most common error is lifting chest pressure off the opponent's back to focus on pulling with the arms alone. When the attacker rises up to pull with their arms, they sacrifice the body weight component that provides most of the choking force and simultaneously create space for the opponent to escape, turn, or recover guard. Finish the choke with your chest resting on their back, not by pulling up with the arms."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body Attacker",
-  "description": "Master attacking the Short Choke from Cross Body Ride. Step-by-step forearm choke execution, grip fighting strategies, common counters, and progressive training methods for finishing from the cross body position.",
+  "description": "The Short Choke from Cross Body begins from a ride across their back. Cup the head with your near arm and inch the far forearm under, past their grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Cross Body",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body/Attacker"
     }
   ]
 }
@@ -182,7 +182,7 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
 
 <section id="overview" class="content-section">
 
-Executing the Short Choke from Cross Body requires precise arm threading under the opponent's chin, optimal weight distribution through perpendicular chest-to-back contact, and systematic grip fighting to clear the opponent's defensive hands from the neck. The attacker must maintain heavy cross body pressure throughout the entire submission sequence, using their perpendicular angle to drive the choking forearm into the carotid arteries. Success depends on patience in establishing the choking grip and progressive incremental pressure application rather than relying on explosive force that can be resisted or escaped. The cross body angle provides a unique mechanical advantage where your entire body weight amplifies the forearm compression, making this choke effective even when fatigued or against physically stronger opponents.
+Executing the Short Choke from Cross Body requires precise arm threading under the opponent's chin, optimal weight distribution through perpendicular chest-to-back contact, and systematic grip fighting to clear the opponent's defensive hands from the neck. The attacker must maintain heavy cross body pressure throughout the entire submission sequence, using their perpendicular angle to drive the choking forearm into the carotid arteries. Success depends on patience in establishing the choking grip and progressive incremental pressure application rather than relying on explosive force that can be resisted or escaped. The cross body angle provides a unique mechanical advantage where your chest holds their back and the arms need little force, making this choke effective even when fatigued or against physically stronger opponents.
 
 **From Position**: [[Positions/Cross Body Ride]] (Top)
 
@@ -199,11 +199,11 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 
 <p class="section-subtitle">What are the key principles for executing Short Choke from Cross Body?</p>
 
-- Maintain perpendicular chest-to-back pressure throughout the entire choke sequence to maximize body weight transfer into the forearm
+- Maintain perpendicular chest-to-back pressure throughout the entire choke sequence so that they stay in place while the arms close
 - Establish head control before threading the choking arm to limit the opponent's ability to tuck their chin defensively
 - Use incremental forearm advancement rather than one large motion to bypass the opponent's grip fighting defense
 - Keep near-side hip control active to prevent rolling escapes during the submission attempt
-- Apply progressive pressure using body weight through the cross body angle rather than isolated arm squeeze
+- Apply the pressure progressively, with your weight resting on their back, never dropped into the neck
 - Create submission dilemmas by threatening back takes and crucifix entries to open the neck for the choke
 - Position the forearm blade across both carotid arteries simultaneously for a bilateral blood choke rather than a tracheal compression
 
@@ -235,11 +235,11 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 
 1. **Establish and Consolidate Cross Body Ride**: Secure perpendicular chest-to-back contact with heavy shoulder pressure across the opponent's upper back. Your hips should be positioned to the side with your weight driving through your chest into their spine. Ensure your near-side hook or knee blocks their hip movement to prevent rolling escapes before initiating the choke sequence. (Timing: 5-10 seconds to fully settle weight and establish stable control)
 2. **Control the Opponent's Head**: Use your near-side arm to control the opponent's head by cupping their chin or establishing a crossface from the side position. This head control turns their face away from your choking arm and limits their ability to tuck the chin defensively. The head control also prevents the opponent from anticipating the arm thread by looking toward your far arm. (Timing: 2-4 seconds to establish firm head control)
-3. **Thread the Choking Arm Under the Chin**: Slide your far-side forearm under the opponent's chin from the far side, driving the blade of your wrist across the front of their neck. Use small incremental movements rather than one large motion, working the forearm deeper with each adjustment. The forearm blade should contact both carotid arteries when properly positioned across the lateral aspects of the neck. (Timing: 3-8 seconds depending on opponent's grip fighting resistance)
+3. **Thread the Choking Arm Under the Chin**: Slide your far-side forearm under the opponent's chin from the far side, bringing your wrist past the windpipe to the other side of their neck. Use small incremental movements rather than one large motion, working the forearm deeper with each adjustment. The forearm blade should contact both carotid arteries when properly positioned across the lateral aspects of the neck. (Timing: 3-8 seconds depending on opponent's grip fighting resistance)
 4. **Secure the Grip Configuration**: Lock your hands together using a palm-to-palm grip, gable grip, or grab your own bicep to create a secure connection that prevents the opponent from stripping the choking arm. The grip should be tight against the back of the opponent's neck with zero slack in the choking arm, eliminating any space that would reduce compression effectiveness on the carotid arteries. (Timing: 1-3 seconds to lock grip once arm is threaded)
 5. **Eliminate Remaining Defensive Space**: Tighten your entire body around the opponent by driving your chest deeper into their back and pulling your choking elbow toward your own chest. Remove all remaining space between your forearm and their neck by sinking your hips slightly and adjusting your perpendicular angle to optimize compression on both carotid arteries simultaneously. (Timing: 2-4 seconds of progressive tightening)
-6. **Apply Progressive Choking Pressure**: Drive your body weight downward through the cross body connection while simultaneously squeezing your choking arm toward your own chest. The pressure should build progressively rather than explosively, using your entire body weight through the perpendicular angle to amplify the forearm compression against the neck. Allow gravity and skeletal structure to generate force rather than muscular effort alone. (Timing: 3-8 seconds of steady increasing pressure until tap)
-7. **Monitor Response and Complete the Finish**: Maintain steady increasing pressure while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage. (Timing: Continuous monitoring throughout application until tap or release)
+6. **Apply Progressive Choking Pressure**: Let your weight rest on their back through the cross body connection while you draw your choking arm slowly toward your own chest. The pressure builds progressively, never explosively, and it comes from the closing arms: do not drop your weight into the neck. (Timing: 3-8 seconds of steady pressure until the tap; if limp, let go)
+7. **Monitor Response and Complete the Finish**: Once both sides of the neck are closed, hold the pressure as it is, adding nothing, while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage. (Timing: Continuous monitoring throughout application until tap or release)
 
 
 </section>
@@ -263,10 +263,10 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 
 <p class="section-subtitle">How might your opponent defend against Short Choke from Cross Body?</p>
 
-- **Opponent tucks chin tightly to chest preventing forearm from reaching the neck** (Effectiveness: High) - Your Response: Establish aggressive crossface to forcefully turn their head away, or use near-side arm to physically pry their chin up before rethreading the choking arm → Leads to [[Positions/Cross Body Ride]]
+- **Opponent tucks chin tightly to chest preventing forearm from reaching the neck** (Effectiveness: High) - Your Response: Hold the head with a steady crossface, without twisting the neck, and threaten the back take or the crucifix; rethread the choking arm when their hands move and the chin lifts → Leads to [[Positions/Cross Body Ride]]
 - **Opponent uses two-on-one grip fighting to control and strip the choking arm** (Effectiveness: Medium) - Your Response: Threaten crucifix entry on the near-side arm to force them to release one hand for defense, then immediately advance the choking arm during their grip transition → Leads to [[Positions/Cross Body Ride]]
 - **Opponent frames with arms and hip escapes to create distance and recover guard** (Effectiveness: Medium) - Your Response: Follow their hip movement by adjusting your cross body angle and increase chest pressure to prevent space creation; if guard recovery begins, transition to passing rather than forcing the choke → Leads to [[Positions/Half Guard]]
-- **Opponent executes explosive granby roll during arm threading to escape position entirely** (Effectiveness: Low) - Your Response: Maintain heavy chest pressure and follow their rotation direction, using their rolling momentum to accelerate your transition to back control or re-establish cross body ride → Leads to [[Positions/Half Guard]]
+- **Opponent executes explosive granby roll during arm threading to escape position entirely** (Effectiveness: Low) - Your Response: Take the arm off the neck and follow their rotation direction with your chest on them, using their rolling momentum to accelerate your transition to back control or re-establish cross body ride → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -280,7 +280,7 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 ### 1. Lifting chest off opponent's back to focus on pulling with arms
 
 - **Consequence**: Eliminates the body weight advantage that provides most of the choking force and creates space for the opponent to escape, turn, or recover guard
-- **Correction**: Maintain heavy chest-to-back contact throughout the entire choke, using body weight as the primary force multiplier rather than isolated arm strength
+- **Correction**: Maintain heavy chest-to-back contact throughout the entire choke, with your weight resting on their back while the arms close slowly
 
 ### 2. Attempting to thread choking arm before establishing any head control
 
@@ -321,7 +321,7 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 Practice threading the choking arm under a cooperative partner's chin from cross body ride. Focus on correct forearm blade positioning across the carotid arteries, grip lock mechanics, and maintaining chest-to-back contact throughout. No resistance, pure repetition of the mechanical sequence.
 
 **Phase 2: Pressure Integration** - Combining body weight with choking mechanics
-Add progressive body weight application to the mechanical foundations. Practice driving pressure through the cross body angle into the choking arm while maintaining positional stability. Partner provides feedback on pressure quality and forearm positioning. Build the connection between chest pressure and choke effectiveness.
+Add progressive body weight application to the mechanical foundations. Practice driving pressure through the cross body angle into the choking arm while maintaining positional stability. Partner provides feedback on forearm positioning and taps as soon as both sides of the neck are pressed. Build the connection between chest pressure and choke effectiveness.
 
 **Phase 3: Grips** - Overcoming active grip defense and chin tuck
 Partner actively defends with chin tuck and two-on-one grip fighting at 50-70% resistance. Practice crossface entries, incremental arm advancement, and positional threats to create openings. Develop the patience and technique to systematically bypass defensive grips without forcing.
@@ -330,7 +330,7 @@ Partner actively defends with chin tuck and two-on-one grip fighting at 50-70% r
 Combine choke threats with back take and crucifix entries to create dilemmas. When partner defends the choke, transition to back control; when they defend back take, return to choke. Build the full decision tree from cross body ride with the short choke as the primary finishing threat.
 
 **Phase 5: Competition Application** - Full resistance finishing under pressure
-Apply the Short Choke in positional sparring rounds starting from cross body ride against fully resisting partners. Focus on recognizing real-time openings, managing energy during extended grip battles, and finishing reliably under competition-intensity conditions.
+Apply the Short Choke in positional sparring rounds starting from cross body ride against fully resisting partners. Focus on recognizing real-time openings, managing energy during extended grip battles, and closing the choke slowly, however hard the round is.
 
 
 

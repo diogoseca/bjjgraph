@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Matrix Position | BJJ Technique | BJJ Graph"
-description: "Master escaping the Matrix position in BJJ. Technical guide to recovering from stalled rotations, transitioning safely to turtle, and preventing back takes."
+description: "The Escape Matrix Position is your way out when the back take roll gets blocked: tuck your chin, drop your hips, post your hands and turtle up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master escaping the Matrix position in BJJ. Technical guide to rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Matrix Position",
-  "description": "Master escaping the Matrix position in BJJ. Technical guide to recovering from stalled rotations, transitioning safely to turtle, and preventing back takes.",
+  "description": "The Escape Matrix Position is your way out when the back take roll gets blocked: tuck your chin, drop your hips, post your hands and turtle up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master escaping the Matrix position in BJJ. Technical guide to rec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Matrix Position", "item": "https://bjjgraph.org/Transitions/Escape-Matrix-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master escaping the Matrix position in BJJ. Technical guide to rec
   "@type": "DefinedTerm",
   "name": "Escape Matrix Position",
   "description": "The Escape Matrix Position is the defensive bail-out from a stalled or defended Matrix back-take rotation, redirecting the failed inversion into turtle or guard recovery before the opponent capitalizes on the exposed back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine Top | BJJ Position Guide | BJJ Graph"
-description: "Hindulotine top perspective: An elbow traveling over the opponent's raised foot toward your shoulder signals Hindu Control. Avoid twisting the head against a fixed leg-and-arm enclosure."
+description: "Hindulotine Top begins when an elbow travels over the raised foot toward your shoulder. Get a hand frame inside before their hands connect for the choke."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Hindulotine top perspective: An elbow traveling over the opponent'
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine Top",
-  "description": "Hindulotine top perspective: An elbow traveling over the opponent's raised foot toward your shoulder signals Hindu Control. Avoid twisting the head against a fixed leg-and-arm enclosure.",
+  "description": "Hindulotine Top begins when an elbow travels over the raised foot toward your shoulder. Get a hand frame inside before their hands connect for the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -110,13 +110,13 @@ description: "Hindulotine top perspective: An elbow traveling over the opponent'
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Hindulotine Top",
-      "item": "https://bjjgraph.org/Positions/Hindulotine-Top"
+      "item": "https://bjjgraph.org/Positions/Hindulotine/Top"
     }
   ]
 }

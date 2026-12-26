@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from New York | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from New York in BJJ's Rubber Guard system. Complete guide to hip bump mechanics, overhook leverage, and mount acquisition from 10th Planet control."
+description: "Timing drives the Sweep from New York: hold the overhook and shin grip until they try to posture, then plant your feet and bridge toward the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from New York in BJJ's Rubber Guard system. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from New York",
-  "description": "Master the Sweep from New York in BJJ\u0027s Rubber Guard system. Complete guide to hip bump mechanics, overhook leverage, and mount acquisition from 10th Planet control.",
+  "description": "Timing drives the Sweep from New York: hold the overhook and shin grip until they try to posture, then plant your feet and bridge toward the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from New York in BJJ's Rubber Guard system. Compl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from New York", "item": "https://bjjgraph.org/Transitions/Sweep-from-New-York" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from New York in BJJ's Rubber Guard system. Compl
   "@type": "DefinedTerm",
   "name": "Sweep from New York",
   "description": "The Sweep from New York is a 10th Planet Rubber Guard reversal where the bottom player times an angled hip bump against the overhook-and-shin control to roll a posturing opponent over and claim mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -231,7 +231,7 @@ Strategically, the Sweep from New York creates a critical dilemma within the Rub
 
 ## Position Integration
 
-The Sweep from New York occupies a critical branch point in the Rubber Guard attack tree. From Mission Control, the bottom player advances to New York and faces a strategic choice: progress deeper into the attacking chain toward Invisible Collar, Zombie, or Chill Dog for submissions, or use the sweep to reverse position entirely and claim mount. The sweep threat forces the top player to remain passive and accept the guard position rather than actively fighting to escape, which in turn makes the submission pathways more accessible. This creates a self-reinforcing cycle where each threat amplifies the other, making the complete New York game greater than the sum of its parts. Competition data shows that practitioners who credibly threaten both sweeps and submissions from New York achieve 25-30% higher finishing rates than those who rely on only one avenue of attack.
+The Sweep from New York occupies a critical branch point in the Rubber Guard attack tree. From Mission Control, the bottom player advances to New York and faces a strategic choice: progress deeper into the attacking chain toward Invisible Collar, Zombie, or Chill Dog for submissions, or use the sweep to reverse position entirely and claim mount. The sweep threat forces the top player to remain passive and accept the guard position rather than actively fighting to escape, which in turn makes the submission pathways more accessible. This creates a self-reinforcing cycle where each threat amplifies the other, making the complete New York game greater than the sum of its parts. Practitioners who credibly threaten both sweeps and submissions from New York are harder to defend than those who rely on only one avenue of attack.
 
 </section>
 

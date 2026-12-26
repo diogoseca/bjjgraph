@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack, or roll over that shoulder."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to defend against Kimura from Guard in BJJ. Recognition, escap
     {
       "@type": "HowToStep",
       "name": "Roll through and posture - roll forward over the trapped shoulder in the direction of the submission pressure to relieve rotational stress, then immediately establish top position",
-      "text": "Late-phase emergency defense when figure-four is locked and angle is established but rotation has not yet passed the critical 45-degree threshold If successful: Relieve shoulder pressure through the roll and potentially end up in top position; however, opponent may follow the roll to take the back",
+      "text": "Only while the figure-four is locked but the arm is not turning yet; once it turns and you cannot stop it, tap If successful: Relieve shoulder pressure through the roll and potentially end up in top position; however, opponent may follow the roll to take the back",
       "position": 3
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Guard in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Guard Defender",
-  "description": "How to defend against Kimura from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack, or roll over that shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Guard in BJJ. Recognition, escap
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard/Defender"
     }
   ]
 }
@@ -267,7 +267,7 @@ A critical defensive principle is recognizing that the Kimura grip creates a con
 
 ### 3. Roll through and posture - roll forward over the trapped shoulder in the direction of the submission pressure to relieve rotational stress, then immediately establish top position
 
-- **When to use**: Late-phase emergency defense when figure-four is locked and angle is established but rotation has not yet passed the critical 45-degree threshold
+- **When to use**: Only while the figure-four is locked but the arm is not turning yet; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Relieve shoulder pressure through the roll and potentially end up in top position; however, opponent may follow the roll to take the back
 - **Risk**: High risk; if opponent follows the roll they achieve back control with Kimura grip intact, and the roll itself may accelerate shoulder damage if timed poorly
@@ -291,7 +291,7 @@ A critical defensive principle is recognizing that the Kimura grip creates a con
 
 - Strip the figure-four grip by driving your trapped hand toward the mat while using your free hand to peel opponent's top gripping hand off your wrist, then immediately recover posture with both hands on their hips
 - Grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure
-- Execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
+- Before the arm turns, execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
 - Stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking
 
 
@@ -363,7 +363,7 @@ Partner attempts Kimura setups from closed guard at 30% speed. Focus on recogniz
 Partner establishes the figure-four grip at 50% resistance. Practice two primary escapes: grip stripping by driving the arm to the mat and peeling the top hand, and stacking defense by driving weight forward to compress the hip escape angle. Partner provides moderate resistance during grip breaks. 15 repetitions of each escape method, alternating sides.
 
 **Phase 3: Emergency Escapes Under Pressure** - Late-phase defense including roll escapes and tap recognition
-Partner establishes full Kimura position with angle at 70% resistance. Practice the forward roll escape with immediate scramble to top position. Critically, practice recognizing when the submission is locked beyond the point of safe escape and tapping immediately. Partner applies progressive pressure so you learn to feel the difference between escapable and locked positions. Safety emphasis throughout.
+Partner establishes full Kimura position with angle at 70% resistance and turns nothing while you roll. Practice the forward roll escape with immediate scramble to top position. Critically, practice recognizing when the submission is locked beyond the point of safe escape and tapping immediately. Then the partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn. Safety emphasis throughout.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense against complete Kimura attack system
 Positional sparring from closed guard top against partner hunting Kimura and all its transitions (sweep, back take, triangle). 3-minute rounds at full intensity. Develop the ability to defend the complete Kimura trap system rather than individual techniques. Score for grip breaks and posture recovery. Reset after submission, sweep, or back take.

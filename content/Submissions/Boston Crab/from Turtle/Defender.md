@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Boston Crab in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stopping the Boston Crab is about your legs. Stay compact in Turtle, pull your knees to your chest, roll as they step over or kick one foot free."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
       "name": "When should you tap to a Boston Crab in training, and why is early tapping critical here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because spinal compression submissions have a uniquely narrow margin between discomfort and structural damage compared to joint locks. With an armbar, you feel progressive pain that builds toward a break. With spinal compression, disc herniation can occur without the dramatic pain signal that precedes joint failure. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury."
+        "text": "You should tap as soon as you feel pressure in your lower back. Pulling the knees in and rolling belong before the attacker sits back. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle Defender",
-  "description": "How to defend against Boston Crab in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stopping the Boston Crab is about your legs. Stay compact in Turtle, pull your knees to your chest, roll as they step over or kick one foot free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Boston Crab from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle/Defender"
     }
   ]
 }
@@ -158,7 +158,7 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
 
 Defending the Boston Crab requires early recognition and immediate action, because once the attacker fully establishes the seated sit-back position with both ankles controlled, escape options become extremely limited and the spinal compression pressure escalates rapidly. The defender's primary objective is preventing the attacker from securing simultaneous control of both legs, which is the critical prerequisite for the submission. If both legs are captured and the attacker has stepped over, the defender must urgently work to extract at least one leg before the sit-back begins, since single-leg control dramatically reduces finishing pressure and opens escape windows.
 
-From a tactical standpoint, defense against the Boston Crab operates on a timeline of diminishing returns. The earliest defensive window occurs during the initial leg grab phase, where maintaining a strong turtle base and keeping knees tight prevents leg isolation. The second window exists during the step-over transition, where explosive hip movement or rolling can disrupt the attacker's balance. The third and most dangerous window is during the sit-back itself, where the defender must pull knees to chest, attempt to roll, or create enough rotational force to topple the attacker before full spinal extension locks in. Understanding this timeline and recognizing which phase you are in dictates which defensive tools remain available. Panicking or using the wrong defense for the wrong phase wastes energy and accelerates the submission.
+From a tactical standpoint, defense against the Boston Crab operates on a timeline of diminishing returns. The earliest defensive window occurs during the initial leg grab phase, where maintaining a strong turtle base and keeping knees tight prevents leg isolation. The second window exists during the step-over transition, where explosive hip movement or rolling can disrupt the attacker's balance. The third and most dangerous window is during the sit-back itself: one try, at once, to pull the knees to the chest, and tap if the lower back still bends. Do not roll then, because a turn adds to the bend. Understanding this timeline and recognizing which phase you are in dictates which defensive tools remain available. Panicking or using the wrong defense for the wrong phase wastes energy and accelerates the submission.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
@@ -193,7 +193,7 @@ From a tactical standpoint, defense against the Boston Crab operates on a timeli
 - Maintain strong turtle base with knees underneath hips and elbows tight to deny initial leg access
 - Extract at least one leg immediately if both are captured, since single-leg Boston Crab has minimal finishing power
 - Pull knees toward chest aggressively during the sit-back phase to reduce the lever arm creating spinal extension
-- Use rolling and hip rotation to disrupt the attacker's base before they fully commit to the seated position
+- Use rolling and hip rotation to disrupt the attacker's base during the step-over, before they sit back
 - Tap early when spinal pressure is felt - this submission has a narrow window between discomfort and structural damage
 - Recognize the defensive timeline and match your response to the current phase of the attack
 
@@ -247,7 +247,7 @@ From a tactical standpoint, defense against the Boston Crab operates on a timeli
 <p class="section-subtitle">How do you escape Boston Crab from Turtle?</p>
 
 - Extract one or both legs from attacker's control and immediately recover to strong turtle position with knees underneath hips
-- Roll through the submission attempt to disrupt attacker's base and scramble to guard recovery or neutral standing position
+- Roll during the step-over, before the attacker sits back, to disrupt attacker's base and scramble to guard recovery or neutral standing position
 - Forward crawl explosively before step-over completes to break the entire attack chain and return to standard turtle defense
 
 
@@ -294,8 +294,8 @@ Time a rolling escape during the step-over transition when attacker's balance is
 
 ### 4. Failing to tap early when spinal pressure is felt
 
-- **Consequence**: Unlike joint locks where there is a distinct breaking point, spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.
-- **Correction**: Tap as soon as you feel legitimate lower back pressure that you cannot reduce through defensive movement. There is no ego benefit to absorbing spinal compression. In training, tap early and reset. In competition, tap when defense has failed rather than risking long-term spinal injury.
+- **Consequence**: Spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.
+- **Correction**: Tap as soon as you feel pressure in your lower back. There is no ego benefit to absorbing spinal compression. That holds in competition too: no match is worth a spinal injury.
 
 
 
@@ -308,7 +308,7 @@ Time a rolling escape during the step-over transition when attacker's balance is
 <p class="section-subtitle">How do you train defense against Boston Crab from Turtle?</p>
 
 **Phase 1: Recognition and Tap Awareness** - Learning to identify Boston Crab setup cues and developing appropriate tap timing
-Partner slowly walks through the entire Boston Crab sequence from turtle while you focus on identifying each phase: ankle grab, step-over, turn, sit-back. Practice tapping at appropriate pressure levels to calibrate your safety threshold. Partner applies finishing pressure at 30-40% maximum so you can feel the spinal extension mechanics without risk. Develop verbal communication habits for training safety.
+Partner slowly walks through the entire Boston Crab sequence from turtle while you focus on identifying each phase: ankle grab, step-over, turn, sit-back. Practice tapping as soon as you feel your lower back begin to bend. Partner sits back very slowly and stops at that tap; nobody presses further to show how it feels. Develop verbal communication habits for training safety.
 
 **Phase 2: Leg Extraction and Early Defense** - Developing the ability to prevent leg control and extract legs after capture
 Partner attempts Boston Crab entry with moderate resistance. Practice kicking free from ankle grips, pulling knees to chest, and maintaining strong turtle base during the initial grab phase. Partner gradually increases grip strength and attack speed. Focus on the timing of when to fight grips versus when to use explosive whole-body movement. Drill single-leg extraction repeatedly until the movement becomes reflexive.

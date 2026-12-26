@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Vaporizer Position Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing the Vaporizer position from top. Learn lockdown clearing mechanics, whip-up neutralization, and systematic extraction to establish side control."
+description: "Pass Vaporizer Position takes you out of the Vaporizer from on top. Widen your free leg for base, loosen the lockdown and drive your knee across them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to passing the Vaporizer position from top. Learn l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Vaporizer Position Attacker",
-  "description": "Complete guide to passing the Vaporizer position from top. Learn lockdown clearing mechanics, whip-up neutralization, and systematic extraction to establish side control.",
+  "description": "Pass Vaporizer Position takes you out of the Vaporizer from on top. Widen your free leg for base, loosen the lockdown and drive your knee across them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to passing the Vaporizer position from top. Learn l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -260,7 +260,7 @@ Passing the Vaporizer from top requires a methodical approach that prioritizes b
 <p class="section-subtitle">How might your opponent counter Pass Vaporizer Position?</p>
 
 - **Bottom player re-establishes lockdown by hooking foot behind knee during extraction** (Effectiveness: High) - Your Response: Immediately return to knee-toward-mat orientation and restart the circulation process. Increase shoulder pressure to limit their ability to reposition the lock. Consider switching to the backstep extraction variant if they successfully re-lock multiple times. → Leads to [[Positions/Vaporizer]]
-- **Bottom player executes Old School sweep during weight shift, using posted hand as fulcrum** (Effectiveness: Medium) - Your Response: Widen base in the opposite direction of their sweep and drive crossface pressure harder. If sweep begins completing, post your free hand wide and work to re-establish top position in half guard rather than fighting the full sweep. → Leads to [[Positions/Half Guard]]
+- **Bottom player executes Old School sweep during weight shift, using posted hand as fulcrum** (Effectiveness: Medium) - Your Response: Widen base on the side they sweep you toward and drive crossface pressure harder. If sweep begins completing, post your free hand wide and work to re-establish top position in half guard rather than fighting the full sweep. → Leads to [[Positions/Half Guard]]
 - **Bottom player inserts knee for half guard retention as lockdown clears** (Effectiveness: Medium) - Your Response: Immediately transition to standard half guard passing sequence. Use crossface and underhook to flatten them before attempting knee slice or pressure pass. The critical window is preventing the knee shield from being established. → Leads to [[Positions/Half Guard]]
 - **Bottom player increases whip-up pressure and threatens Electric Chair during extraction attempt** (Effectiveness: High) - Your Response: Abandon extraction temporarily and address the whip-up by driving weight back and widening base. Keep hips heavy to prevent the leg split required for Electric Chair. Once the immediate threat passes, restart extraction from a more stable position. → Leads to [[Positions/Vaporizer]]
 

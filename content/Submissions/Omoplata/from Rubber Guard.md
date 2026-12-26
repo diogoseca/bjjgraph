@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Rubber Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from Rubber Guard with entries from Mission Control and New York. Complete guide covering setup, execution, counters, and defense for no-gi."
+description: "The Omoplata from Rubber Guard goes from Mission Control to New York before your leg passes the shoulder. Turn your hips, sit up and hold their waist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from Rubber Guard with entries from Mission Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Rubber Guard",
-  "description": "Master the omoplata from Rubber Guard with entries from Mission Control and New York. Complete guide covering setup, execution, counters, and defense for no-gi.",
+  "description": "The Omoplata from Rubber Guard goes from Mission Control to New York before your leg passes the shoulder. Turn your hips, sit up and hold their waist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from Rubber Guard with entries from Mission Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Rubber Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Rubber Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the omoplata from Rubber Guard with entries from Mission Co
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Rubber Guard",
-  "description": "The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to rotate the trapped shoulder past its range, threatening either a tap or a follow-to-top sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to turn the trapped shoulder slowly to the end of its range, threatening either a tap or a follow-to-top sweep.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the omoplata from Rubber Guard with entries from Mission Co
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to rotate the trapped shoulder past its range, threatening either a tap or a follow-to-top sweep.**
+**The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to turn the trapped shoulder slowly to the end of its range, threatening either a tap or a follow-to-top sweep.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

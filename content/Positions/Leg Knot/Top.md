@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Knot Top | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Knot Top in BJJ. Advanced leg entanglement control with multiple submission paths and systematic breakdown strategies for advanced practitioners."
+description: "Leg Knot Top crosses and tangles the opponent's legs so their hips cannot turn freely. From there you threaten the Heel Hook, Toe Hold and Kneebar together."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Leg Knot Top in BJJ. Advanced leg entanglement control with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Knot Top",
-  "description": "Master Leg Knot Top in BJJ. Advanced leg entanglement control with multiple submission paths and systematic breakdown strategies for advanced practitioners.",
+  "description": "Leg Knot Top crosses and tangles the opponent's legs so their hips cannot turn freely. From there you threaten the Heel Hook, Toe Hold and Kneebar together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master Leg Knot Top in BJJ. Advanced leg entanglement control with
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Knot Top",
-      "item": "https://bjjgraph.org/Positions/Leg-Knot-Top"
+      "item": "https://bjjgraph.org/Positions/Leg-Knot/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Body Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Reversal from Body Lock to escape standing body lock control and recover half guard. Systematic grip breaking, hip movement, and guard recovery mechanics."
+description: "With the Reversal from Body Lock you go from a standing clinch to Half Guard. Attack the weak point of their grip early, catch the wrist and turn your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Reversal from Body Lock to escape standing body lock c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Body Lock Attacker",
-  "description": "Execute the Reversal from Body Lock to escape standing body lock control and recover half guard. Systematic grip breaking, hip movement, and guard recovery mechanics.",
+  "description": "With the Reversal from Body Lock you go from a standing clinch to Half Guard. Attack the weak point of their grip early, catch the wrist and turn your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Reversal from Body Lock to escape standing body lock c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

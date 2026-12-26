@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Lock | BJJ Technique | BJJ Graph"
-description: "Master passing Z-Lock Half Guard in BJJ. Systematic approach to neutralizing lockdown mechanics, freeing the trapped leg, and advancing to side control."
+description: "Pass Z-Lock sets the crossface and shoulder pressure first. You extend the trapped knee, strip the lockdown, then the butterfly hook, and cut your knee through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Z-Lock Half Guard in BJJ. Systematic approach to ne
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Lock",
-  "description": "Master passing Z-Lock Half Guard in BJJ. Systematic approach to neutralizing lockdown mechanics, freeing the trapped leg, and advancing to side control.",
+  "description": "Pass Z-Lock sets the crossface and shoulder pressure first. You extend the trapped knee, strip the lockdown, then the butterfly hook, and cut your knee through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing Z-Lock Half Guard in BJJ. Systematic approach to ne
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Z-Lock", "item": "https://bjjgraph.org/Transitions/Pass-Z-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master passing Z-Lock Half Guard in BJJ. Systematic approach to ne
   "@type": "DefinedTerm",
   "name": "Pass Z-Lock",
   "description": "Pass Z-Lock is a half guard pass that defeats the Z-Lock by establishing crossface and shoulder pressure, sequentially stripping the lockdown hook then the butterfly element, and cutting the knee through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

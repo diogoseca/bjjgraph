@@ -121,7 +121,7 @@ description: "Defend the Z-Guard Sweep in BJJ. Complete guide to recognizing swe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

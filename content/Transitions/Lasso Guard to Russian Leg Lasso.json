@@ -1,7 +1,7 @@
 {
   "name": "Lasso Guard to Russian Leg Lasso",
   "summary": "Lasso Guard to Russian Leg Lasso is a gi guard transition in which the bottom player threads a second leg behind the opponent's free arm, upgrading single-leg lasso control into a bilateral double-lasso bind that powers rotational sweeps.",
-  "description": "Master the transition to Russian Leg Lasso in BJJ. Learn double-leg threading mechanics, grip reconfiguration, timing cues, and sweep setups from lasso guard.",
+  "description": "Lasso Guard to Russian Leg Lasso adds a second lasso. With the first still tight, you grip their free sleeve and thread your other leg through that arm.",
   "tags": [
     "lasso guard",
     "russian leg lasso",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Lasso Guard to Russian Leg Lasso Attacker",
-    "description": "How to execute the transition to Russian Leg Lasso. Step-by-step threading mechanics, grip sequencing, timing windows, and training methods for double-leg lasso entry.",
+    "description": "Lasso Guard to Russian Leg Lasso is timed for when their free arm is busy. Take that sleeve before your second leg goes through, then stretch both shins out.",
     "overview": "Executing the transition to Russian Leg Lasso requires threading a second leg through the opponent's free arm while maintaining full control of the existing lasso. The attacker (bottom player) must coordinate the release and rethreading of hip angle, grip management, and leg positioning without creating any window where the first lasso loosens. This is fundamentally a grip reconfiguration technique rather than a movement-based transition - the bottom player's body position changes minimally while the control architecture transforms from single-sided to bilateral. The critical skill is learning to identify the exact moment when the opponent's free arm becomes accessible, then executing the threading quickly enough that they cannot retract the arm before the second lasso locks in.",
     "key_principles": [
       "Maintain absolute tension on the first lasso throughout the entire threading sequence - any momentary looseness allows the opponent to free one arm and collapse the transition",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Lasso Guard to Russian Leg Lasso Defender",
-    "description": "How to defend the transition to Russian Leg Lasso. Recognition cues, arm retraction timing, grip defense, and prevention strategies against double-lasso threading.",
+    "description": "Against Lasso Guard to Russian Leg Lasso, watch for them letting go of your collar. Pull your free arm in, strip the first sleeve grip or step over the lasso.",
     "overview": "Defending the transition to Russian Leg Lasso requires recognizing the bottom player's intent to thread a second leg before the sleeve grip on your free arm is established. As the top player already caught in a single lasso, your primary vulnerability is the moment your free arm extends or commits to a task - the bottom player is specifically waiting for this exposure to capture the sleeve and begin threading. Once the second lasso locks in, your defensive options narrow dramatically because both arms become simultaneously restricted, eliminating effective posting, grip fighting, and base recovery. The defensive priority is maintaining awareness of your free arm's position at all times and recognizing the specific cues that indicate the bottom player is preparing to transition from single to double lasso. Early recognition allows simple arm retraction. Late recognition requires more aggressive counters. Once both lassos are established, your focus shifts entirely to extracting one arm before bilateral sweeps begin.",
     "key_principles": [
       "Protect your free arm at all times when caught in single lasso - keep it close to your body and retract it immediately when not actively engaged in passing or grip fighting",

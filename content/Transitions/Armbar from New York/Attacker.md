@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from New York Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the armbar from New York rubber guard position. Master hip pivot mechanics, arm isolation, and leg positioning for high-percentage armbar entries from bottom."
+description: "The Armbar from New York is an attack from Rubber Guard. Break their posture with your shin, release the shin grip, keep the overhook deep and turn your hips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the armbar from New York rubber guard position. M
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from New York Attacker",
-  "description": "Learn to execute the armbar from New York rubber guard position. Master hip pivot mechanics, arm isolation, and leg positioning for high-percentage armbar entries from bottom.",
+  "description": "The Armbar from New York is an attack from Rubber Guard. Break their posture with your shin, release the shin grip, keep the overhook deep and turn your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the armbar from New York rubber guard position. M
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

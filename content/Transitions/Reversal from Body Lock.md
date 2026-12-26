@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Reversal from Body Lock in BJJ. Systematic guide covering grip breaking, hip escapes, and guard recovery from the body lock bottom position."
+description: "The Reversal from Body Lock breaks their hands apart first. Drop your weight, wedge a hand inside, attack with two hands on one, then turn and insert your knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reversal from Body Lock in BJJ. Systematic guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Body Lock",
-  "description": "Master the Reversal from Body Lock in BJJ. Systematic guide covering grip breaking, hip escapes, and guard recovery from the body lock bottom position.",
+  "description": "The Reversal from Body Lock breaks their hands apart first. Drop your weight, wedge a hand inside, attack with two hands on one, then turn and insert your knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reversal from Body Lock in BJJ. Systematic guide coveri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Body Lock", "item": "https://bjjgraph.org/Transitions/Reversal-from-Body-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reversal from Body Lock in BJJ. Systematic guide coveri
   "@type": "DefinedTerm",
   "name": "Reversal from Body Lock",
   "description": "The Reversal from Body Lock is a defensive standing transition where the bottom player breaks the opponent's locked grip, rotates their hips, and inserts a knee to recover half guard, escaping an otherwise dominant clinch control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

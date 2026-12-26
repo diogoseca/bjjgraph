@@ -1,6 +1,6 @@
 {
   "name": "Triangle from Clamp Guard",
-  "description": "Master the Triangle from Clamp Guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into a high-percentage triangle choke setup.",
+  "description": "Triangle from Clamp Guard strikes while they circle the trapped arm free. Shoot a leg over their shoulder, angle your hips and pull the arm across their neck.",
   "summary": "Triangle from Clamp Guard is a high-percentage submission entry that converts the clamp's shin-on-bicep arm isolation into a triangle — as the opponent circles their trapped arm free, the bottom player shoots the choking leg over the shoulder to reach Triangle Control.",
   "tags": [
     "bjj",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Triangle from Clamp Guard Attacker",
-    "description": "Complete attacking guide for the Triangle from Clamp Guard. Step-by-step execution, timing cues, and chain attacks for converting clamp guard arm isolation into a locked triangle.",
+    "description": "The Triangle from Clamp Guard begins with your shin on their bicep. As they circle that arm out, shoot your choking leg over and pull their wrist across.",
     "overview": "The Triangle from Clamp Guard represents one of the highest-percentage triangle entries in BJJ because the clamp position has already accomplished the hardest part of any triangle setup — arm isolation. From the attacker's perspective, the key challenge is not creating the opportunity but rather recognizing the correct moment to commit to the leg shoot and executing it with enough speed and precision to lock the triangle before the opponent can posture. The guard player must maintain patient clamp retention while reading the opponent's extraction attempts, using their defensive movement as the trigger for the triangle entry. The transition demands a single committed motion rather than incremental adjustments — once the choking leg begins its path over the shoulder, the attacker must complete the lock in one fluid sequence. Half-committed attempts give the opponent time to posture and escape. Success depends on the coordination between the shooting leg, the controlling hands, and the hip angle adjustment that follows the initial lock.",
     "key_principles": [
       "The clamp has already done the hardest work — use the existing arm isolation as the foundation rather than trying to re-isolate during the transition",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Triangle from Clamp Guard Defender",
-    "description": "Complete defensive guide against the Triangle from Clamp Guard. Recognition cues, prevention strategies, and escape sequences for when caught in the transition from clamp to triangle.",
+    "description": "Facing the Triangle from Clamp Guard, posture up with your chin tucked before their leg crosses your shoulder. Your free hand can push that leg down.",
     "overview": "Defending the Triangle from Clamp Guard requires understanding that your arm is already isolated in a compromised position, and the triangle entry requires only one leg to shoot over the shoulder rather than the typical two-step isolation and entry from other guard positions. This means the transition is faster than most triangle setups, and early recognition is critical. The primary defensive strategy is prevention — maintaining posture and controlling the space between your neck and shoulder so the leg cannot cross. Every arm extraction attempt from the clamp must account for the triangle threat, meaning you should never circle your arm outward without first establishing posture and closing the neck-shoulder gap. If prevention fails and the leg crosses the shoulder, the defense shifts to preventing the lock, fighting the angle, and executing systematic escape sequences before the triangle tightens to a finishing position. Composure is essential — panic movement in a partially locked triangle typically accelerates the submission rather than enabling escape.",
     "key_principles": [
       "Prevention is exponentially more effective than escape — stop the leg from crossing the shoulder rather than fighting a locked triangle",

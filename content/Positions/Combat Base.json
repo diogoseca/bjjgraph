@@ -1,7 +1,7 @@
 {
   "name": "Combat Base",
   "slug": "combat-base",
-  "description": "Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control.",
+  "description": "In Combat Base the passer kneels inside an open guard, one knee down and the other foot planted. It is steady against sweeps and ready to pass.",
   "variant_uniqueness": "Asymmetric stance balances mobility with base",
   "summary": "Combat Base is a neutral guard-passing position where the top player kneels inside the opponent's open guard with one knee posted and the opposite foot planted, forming a mobile, sweep-resistant platform for initiating passes.",
   "overview": "Used as the default kneeling platform for passing an open guard, Combat Base marks the boundary between merely being inside the guard and actively working to pass it. The position is defined by an asymmetric stance—one knee posted on the mat and the opposite foot planted flat—that trades pure lateral stability for forward mobility, letting the top player circle, step, and apply pressure while staying low and difficult to sweep or elevate.\n\nFrom the top, Combat Base is the launching point for nearly every kneeling and standing pass: the knee slice, Toreando, leg drag, long step, and the transition to headquarters all begin here. The passer's job is to control distance with active grips on the hips and legs, keep the spine upright and head above the hips to resist being broken down, and distribute weight dynamically between the posted knee and planted foot so they can pass in any direction without being off-balanced.\n\nFrom the bottom, Combat Base is a contested, time-sensitive position for the guard player. Their game is the mirror image of the passer's: retain or recover a functional guard, off-balance the passer into a sweep along the diagonal weakness running from the posted knee toward the planted foot, or reset to a preferred open or closed guard when the exchange breaks down. Because the passer must commit weight forward to pass, that commitment is exactly what the bottom player weaponizes for sweeps and back takes.\n\nMastering Combat Base from both sides means understanding this central tension: the same forward weight that powers a pass is the weight a guard player loads to reverse it. Whether maintaining the platform or attacking it, the position rewards dynamic weight management, relentless grip fighting, and the discipline to act during the opponent's transitional moments rather than against a settled, balanced base.",
@@ -66,7 +66,7 @@
   ],
   "top": {
     "name": "Combat Base Top",
-    "description": "Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control.",
+    "description": "Combat Base Top rests on a triangle of knee, foot and hips. Keep the spine upright, control the legs and start the Toreando Pass or the Leg Drag Pass.",
     "tags": [
       "bjj",
       "position",
@@ -692,7 +692,7 @@
   },
   "bottom": {
     "name": "Combat Base Bottom",
-    "description": "Master Combat Base bottom in BJJ. Guard player's guide to retaining guard, sweeping the passer along the diagonal weakness, and recovering position from the bottom.",
+    "description": "Combat Base Bottom faces a passer kneeling inside your legs. Fight their grips early, keep your hips mobile and sweep from their knee toward the planted foot.",
     "tags": [
       "bjj",
       "position",
@@ -1101,7 +1101,7 @@
       "id": "60a6c37f"
     },
     {
-      "question": "Combat Base top: which three points make up the triangle of your base?",
+      "question": "Combat Base: which three points make up the triangle of the base?",
       "answer": "The three points are the posted knee and shin on the mat, the planted foot flat on the mat, and the top player's hips positioned above the bottom player's hip line. Together these form a geometric triangle that resists forces from multiple directions and keeps the center of gravity low. Because the base is a triangle rather than a square, it is strongest against forward and backward loading and comparatively weak along one diagonal axis. This structure is what both players read: the top player to maintain it, the bottom player to attack it.",
       "answer_line": "Knee, foot, hips over hip line",
       "distractors": {

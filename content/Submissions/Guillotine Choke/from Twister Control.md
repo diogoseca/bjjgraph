@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain."
+description: "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Twister Control",
-  "description": "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain.",
+  "description": "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Twister Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Twister Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Twister Control",
   "description": "The Guillotine Choke from Twister Control is a 10th Planet blood choke that catches the opponent's neck as they turn into you to escape the spinal twist, threading a forearm under the chin to compress the carotids while leg entanglement denies their posture defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -94,7 +94,7 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
 
 The guillotine choke from Twister Control exploits one of the most predictable defensive reactions in the 10th Planet rotational control system. When an opponent caught in Twister Control turns their head and upper body toward the top player to relieve spinal rotation pressure, they create a direct pathway for the guillotine. This submission represents a critical branch in the Twister Control attack tree, punishing the most natural escape attempt with an immediate choking threat.
 
-What distinguishes this guillotine variant from standing or guard-based entries is the pre-existing leg control and positional dominance. The top player retains lower body entanglement from the truck position, which severely limits the defender's ability to posture, strip grips, or create the distance needed to survive a standard guillotine defense. The combination of residual rotational control with anterior neck compression creates a compound threat that attacks through two distinct mechanical pathways simultaneously.
+What distinguishes this guillotine variant from standing or guard-based entries is the pre-existing leg control and positional dominance. The top player retains lower body entanglement from the truck position, which severely limits the defender's ability to posture, strip grips, or create the distance needed to survive a standard guillotine defense. The two attacks follow one another and never work together: ease the twist of the spine before you close the choke, or the guillotine becomes a neck crank.
 
 Strategically, this submission functions as a trap within the broader Twister system. The top player pressures the spine through rotation, forcing the opponent to either accept the Twister or turn into the attacker. Turning in exposes the neck, and the attacker transitions from spinal rotation to neck compression. This dilemma-based approach makes the combination significantly more effective than either attack in isolation, as defending one directly opens vulnerability to the other.
 
@@ -174,7 +174,7 @@ Strategically, this submission functions as a trap within the broader Twister sy
 ### Execution Steps
 
 
-- **Maintain Twister Control pressure**: Continue applying rotational pressure through the Twister Control position, keeping your legs locked...
+- **Maintain Twister Control pressure**: Keep the rotation you have in the Twister Control position, without turning them any further, keepin...
 
 - **Recognize the turn-in reaction**: Watch for the opponent turning their head and shoulders toward you to alleviate spinal rotation. Thi...
 
@@ -186,7 +186,7 @@ Strategically, this submission functions as a trap within the broader Twister sy
 
 - **Apply progressive choking pressure**: Curl your torso forward and pull your elbows toward your ribcage, using your entire upper body to co...
 
-- **Complete the finish**: Continue tightening by shrinking the space between your elbows and your body. If the opponent attemp...
+- **Complete the finish**: Tighten by shrinking the space between your elbows and your body until both sides of the neck are cl...
 
 
 ### Common Mistakes
@@ -250,7 +250,7 @@ Strategically, this submission functions as a trap within the broader Twister sy
 
 - Posture aggressively by driving hips forward and extending the spine to create space, then pull your head free from the loosened grip
 
-- Spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
+- Before the choke is sealed, spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
 
 
 </section>
@@ -267,7 +267,7 @@ Strategically, this submission functions as a trap within the broader Twister sy
 **Arm-in Guillotine from Twister Control**: Capture the opponent's near arm inside the guillotine grip as they turn and post. The trapped arm prevents them from framing out and creates additional shoulder pressure that aids the choke. (When to use: When the opponent posts their near arm on the mat during the turn, trapping it inside your grip naturally)
 
 
-**Guard Pull Guillotine Finish**: After securing the guillotine grip, release the leg entanglement and pull the opponent into your closed guard. The guard provides hip control and the ability to angle off, creating a more conventional guillotine finishing position with proven mechanics. (When to use: When leg control is deteriorating and you need a stable platform to finish the choke before the opponent escapes)
+**Guard Pull Guillotine Finish**: After securing the guillotine grip, release the leg entanglement and pull the opponent into your closed guard, with the grip closed but not squeezed. The guard provides hip control and the ability to angle off, creating a more conventional guillotine finishing position with proven mechanics. (When to use: When leg control is deteriorating and you need a stable platform to finish the choke before the opponent escapes)
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to North-South in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As Leg Drag to North-South begins, their hold on your leg loosens. Turn in with frames, slide a knee between you or bridge and push at their hips."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Leg Drag to North-South in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to North-South Defender",
-  "description": "How to defend against Leg Drag to North-South in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As Leg Drag to North-South begins, their hold on your leg loosens. Turn in with frames, slide a knee between you or bridge and push at their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Leg Drag to North-South in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -152,7 +152,7 @@ description: "How to defend against Leg Drag to North-South in BJJ. Recognition 
 
 Defending the leg drag to north-south transition requires early recognition and decisive action during a narrow window of opportunity. When the top player begins circling toward your head from leg drag control, their weight distribution shifts and their leg control loosens—this is the critical moment where your defensive options are most effective. The transition takes only 2-3 seconds, so delayed recognition means you are defending from an established north-south pin rather than disrupting a transition in progress.
 
-Your primary defensive objective is to prevent the top player from completing the arc to perpendicular alignment. Every defensive action should target one of two goals: either turning into the passer to face them and recover some form of guard, or creating enough space through frames and hip movement to insert a knee and recover half guard. The worst outcome is passively allowing the transition to complete, as north-south is one of the most difficult pins to escape once established. Understanding that the passer must release their leg grip to circle gives you a brief moment where your lower body is free—exploit this window immediately.
+Your primary defensive objective is to prevent the top player from completing the arc to in-line alignment. Every defensive action should target one of two goals: either turning into the passer to face them and recover some form of guard, or creating enough space through frames and hip movement to insert a knee and recover half guard. The worst outcome is passively allowing the transition to complete, as north-south is one of the most difficult pins to escape once established. Understanding that the passer must release their leg grip to circle gives you a brief moment where your lower body is free—exploit this window immediately.
 
 From a systematic perspective, your defense against this transition integrates with your broader leg drag escape system. If you have been defending the mount and side control threats, the north-south transition represents the passer exploiting your lateral defensive focus. Recognizing the directional change early allows you to redirect your frames toward their new angle of attack rather than continuing to defend laterally against a threat that no longer exists.
 
@@ -172,7 +172,7 @@ From a systematic perspective, your defense against this transition integrates w
 
 - The passer's feet begin walking in an arc toward your head rather than driving laterally toward mount or side control
 - Their grip on your dragged leg loosens or releases entirely while their chest pressure shifts from your shoulder toward your sternum
-- The angle of their shoulder pressure rotates from parallel to your spine toward perpendicular—you feel their chest sliding across your upper body rather than driving into your side
+- The angle of their shoulder pressure rotates from across your spine toward in line with it—you feel their chest sliding across your upper body rather than driving into your side
 
 
 </section>
@@ -185,7 +185,7 @@ From a systematic perspective, your defense against this transition integrates w
 
 - Recognize the transition early by feeling the passer's weight shift from lateral pressure to circular motion toward your head
 - Exploit the moment when the passer releases leg control—your lower body is briefly free for knee insertion or hip escape
-- Turn into the passer rather than away from them to prevent the perpendicular alignment that defines north-south
+- Turn into the passer rather than away from them to prevent the in-line alignment that defines north-south
 - Maintain active frames against their chest and shoulders throughout the transition to prevent them from settling weight
 - Act within the first 1-2 seconds of recognizing the transition—once they clear your shoulder line, your options diminish dramatically
 

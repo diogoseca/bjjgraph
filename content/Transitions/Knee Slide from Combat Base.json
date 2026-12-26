@@ -1,6 +1,6 @@
 {
   "name": "Knee Slide from Combat Base",
-  "description": "Master the Knee Slide from Combat Base in BJJ. High-percentage guard pass combining crossface pressure with knee cut mechanics to achieve side control.",
+  "description": "Knee Slide from Combat Base angles your lead knee inward and cuts it over their thigh under a tight crossface, then swings the trailing foot free.",
   "tags": [
     "bjj",
     "transition",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "Knee Slide from Combat Base Attacker",
-    "description": "Complete guide to executing the Knee Slide from Combat Base. Step-by-step mechanics for crossface control, diagonal knee cut, and side control consolidation with chain passing options.",
+    "description": "The Knee Slide from Combat Base starts with a crossface, not the knee. Then turn the lead knee inward, cut across the thigh on a diagonal and hold the far hip.",
     "overview": "Executing the Knee Slide from Combat Base requires understanding the biomechanical relationship between crossface pressure, underhook control, and diagonal knee placement. The attacker's primary objective is to drive the lead knee across the opponent's thigh line while maintaining heavy upper body control that prevents the bottom player from creating defensive angles. Success depends on proper timing of the weight transfer from combat base to the cutting position, coordinated upper and lower body movement, and the ability to read and react to defensive responses in real time. The technique rewards patience and methodical pressure over explosive speed, making it accessible to practitioners of all body types while remaining effective at the highest competitive levels. The crossface-knee cut combination creates a mechanical vise that channels the passer's entire body weight through the cutting line, making it one of the most difficult passes to stop once properly initiated.",
     "key_principles": [
       "Drive the knee diagonally across the opponent's thigh at approximately 45 degrees rather than straight down, using hip weight to separate their legs along the cutting path",
@@ -412,7 +412,7 @@
   },
   "defender": {
     "name": "Knee Slide from Combat Base Defender",
-    "description": "Complete guide to defending the Knee Slide from Combat Base. Early recognition cues, preventive frames, knee shield insertion, and half guard retention techniques to stop the pass.",
+    "description": "Stop the Knee Slide from Combat Base before the knee crosses your thigh. Frame on the crossface shoulder, add a shin shield or turn in for an underhook.",
     "overview": "Defending the Knee Slide from Combat Base requires early recognition of the pass initiation and immediate deployment of preventive frames and hip movement. The defender's primary challenge is stopping the knee from crossing the thigh line, as once the cutting knee passes through, recovery becomes exponentially more difficult. Effective defense combines proactive frame placement against the passer's shoulder and hip, timely insertion of knee shield or butterfly hook to block the cutting knee, and continuous hip escape movement that denies the crossface control essential to completing the pass. The defensive hierarchy prioritizes prevention over recovery—stopping the knee slide before it begins is far more energy-efficient than attempting to escape once the knee has already cut across. Defenders who develop sensitivity to the passer's weight shifts and grip changes can shut down the knee slide consistently by deploying the correct counter at the earliest possible moment.",
     "key_principles": [
       "Deny the crossface by framing against the passer's lead shoulder before they can establish head control, as the crossface is the foundation of the entire pass",

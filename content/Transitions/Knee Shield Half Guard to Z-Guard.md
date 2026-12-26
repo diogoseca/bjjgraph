@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard to Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Learn to elevate your knee shield for superior distance control, sweep setups, and back take entries."
+description: "Knee Shield Half Guard to Z-Guard moves your shin up to their shoulder. Lift your hips to make room, keep the underhook deep and attack right away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard to Z-Guard",
-  "description": "Master the Transition to Z-Guard from Knee Shield Half Guard. Learn to elevate your knee shield for superior distance control, sweep setups, and back take entries.",
+  "description": "Knee Shield Half Guard to Z-Guard moves your shin up to their shoulder. Lift your hips to make room, keep the underhook deep and attack right away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Lear
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Shield Half Guard to Z-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Shield-Half-Guard-to-Z-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Lear
   "@type": "DefinedTerm",
   "name": "Knee Shield Half Guard to Z-Guard",
   "description": "Knee Shield Half Guard to Z-Guard is a bottom-player guard upgrade that drives the knee shield from the opponent's hip up to their shoulder, forming a taller Z-shaped frame that denies pressure passing while loading sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

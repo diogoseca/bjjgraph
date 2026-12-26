@@ -1,7 +1,7 @@
 {
   "name": "Choke from Crucifix",
   "summary": "The Choke from Crucifix is a high-percentage blood choke applied from the crucifix position, where both of the opponent's arms are trapped—one by the legs, the other pinned—leaving the neck defenseless for bilateral carotid compression via rear naked choke, short-choke, or arm-in grips.",
-  "description": "Master the Choke from Crucifix in BJJ. Complete guide covering blood choke mechanics, arm-trap finishing, safety protocols, and defensive escapes from crucifix.",
+  "description": "The Choke from Crucifix attacks the neck while both their arms are trapped and unable to help. Flatten them, snake in your choking arm and tighten it.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Choke from Crucifix Attacker",
-    "description": "How to execute Choke from Crucifix in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "Position comes before the Choke from Crucifix: trap both arms, keep your weight on them so they cannot roll, then feed the arm and squeeze gradually.",
     "overview": "The Choke from Crucifix is a devastating finishing technique that capitalizes on one of the most dominant control positions in Brazilian Jiu-Jitsu. The crucifix position provides exceptional arm control, with both of the opponent's arms trapped and neutralized, leaving their neck completely exposed and defenseless. This submission represents the culmination of superior positional control, where the attacker has achieved near-total dominance over their opponent's ability to defend. The choke can be executed with multiple grips including rear naked choke mechanics, short chokes, or even gi-based attacks when wearing the kimono. What makes this submission particularly effective is the opponent's complete inability to defend their neck with their hands, as both arms are controlled by the attacker's legs and body positioning. The psychological pressure of the crucifix position often causes opponents to panic, making the finish easier to secure. This technique is commonly seen in high-level competition and represents excellent understanding of positional hierarchy in grappling.",
     "key_principles": [
       "Secure crucifix control first - submission is secondary to position dominance",
@@ -182,13 +182,13 @@
       {
         "step_number": 3,
         "action": "Insert choking arm carefully",
-        "description": "Snake your choking arm (typically your bottom arm, the one on the same side as your bottom leg) under their chin, approaching from the side rather than straight over their face. Your palm should be facing you, with the blade of your forearm positioning across their throat. The key is to establish the grip before they realize the danger. Keep your elbow tight and aim to get your bicep on one carotid artery and your forearm bone on the other. If executing a rear naked choke variation, reach for your opposite bicep. For a short choke, grip your own gi lapel or their collar.",
+        "description": "Snake your choking arm (typically your bottom arm, the one on the same side as your bottom leg) under their chin, approaching from the side rather than straight over their face. Your palm should be facing you, with the crook of your elbow in front of the windpipe. The key is to establish the grip before they realize the danger. Keep your elbow tight and aim to get your bicep on one carotid artery and your forearm bone on the other. If executing a rear naked choke variation, reach for your opposite bicep. For a short choke, grip your own gi lapel or their collar.",
         "timing": "3-5 seconds - patience is critical here"
       },
       {
         "step_number": 4,
         "action": "Secure grip structure",
-        "description": "Complete your grip configuration based on your chosen variation. For rear naked choke: grip your opposite bicep and place your opposite hand behind their head. For short choke: grip high on your own gi lapel or their opposite collar and pull across. For arm-in variation: trap one of their arms inside the choke and apply pressure across the neck with your forearm. The critical element is that your choking structure must create bilateral pressure on both carotid arteries, not crush the trachea. Your forearm blade should be across the throat, not the flat of your arm.",
+        "description": "Complete your grip configuration based on your chosen variation. For rear naked choke: grip your opposite bicep and place your opposite hand behind their head. For short choke: grip high on your own gi lapel or their opposite collar and pull across. For arm-in variation: trap one of their arms inside the choke and apply pressure across the neck with your forearm. The critical element is that your choking structure must create bilateral pressure on both carotid arteries, not crush the trachea. The crook of your elbow is in front of the windpipe, and nothing presses there.",
         "timing": "2-3 seconds to lock the grip"
       },
       {
@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure progressively",
-        "description": "Slowly squeeze your choking arm while simultaneously expanding your chest and pulling your opponent's head back slightly with your secondary hand. The squeeze should come from your entire body structure, not just your arm muscles. Drive your hips forward slightly to add leverage. The pressure increases gradually over 3-5 seconds in training (faster in competition). Your forearm blade compresses both carotid arteries, cutting blood flow to the brain. Watch for the tap and release immediately. Never jerk or spike the choke - smooth, progressive pressure is both more effective and infinitely safer.",
+        "description": "Slowly squeeze your choking arm while simultaneously expanding your chest and pulling your opponent's head back slightly with your secondary hand. The squeeze should come from your entire body structure, not just your arm muscles. Drive your hips forward slightly to add leverage. The pressure increases gradually over 3-5 seconds, in training and in competition. Your forearm blade compresses both carotid arteries, cutting blood flow to the brain. Once both sides are closed, hold that squeeze and add nothing. Your legs hold their arms, so watch their feet and listen for a word: release at once at any tap, and also if they go limp or quiet. Never jerk or spike the choke - smooth, progressive pressure is both more effective and infinitely safer.",
         "timing": "3-5 seconds progressive squeeze"
       }
     ],
@@ -214,7 +214,7 @@
       {
         "counter": "Attempting to roll forward through the crucifix",
         "effectiveness": "Medium",
-        "your_response": "Widen your base, drop your hips to the mat, and use your legs to prevent the roll. If they commit hard to the roll, you can sometimes follow through and end up in mounted crucifix with even better control. Keep your chest heavy and your legs tight throughout.",
+        "your_response": "Widen your base, drop your hips to the mat, and use your legs to prevent the roll. If they commit hard to the roll, you can sometimes follow through with the choking arm loose and end up in mounted crucifix with even better control. Keep your chest heavy and your legs tight throughout.",
         "targets_outcome": "Back Control/Bottom"
       },
       {
@@ -239,7 +239,7 @@
       {
         "error": "Crushing the trachea instead of targeting carotid arteries",
         "consequence": "Causes unnecessary pain, potential trachea injury, and is less effective for finish",
-        "correction": "The blade of your forearm should be across the throat at an angle, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. If they can breathe but cannot think, your position is correct. Pain means wrong target."
+        "correction": "The crook of your elbow belongs in front of the windpipe, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. They can still breathe, and the throat does not hurt. Pain means wrong target."
       },
       {
         "error": "Using only arm strength to squeeze without body mechanics",
@@ -259,7 +259,7 @@
       {
         "error": "Continuing to apply pressure after tap or unconsciousness",
         "consequence": "Severe injury to partner including brain damage or death",
-        "correction": "Release immediately upon any tap signal. Be hyperaware of your partner going limp or their resistance suddenly stopping. When in doubt, release and check. This is non-negotiable in training. Competition is different, but training partners must be protected absolutely."
+        "correction": "Release immediately upon any tap signal. Be hyperaware of your partner going limp or their resistance suddenly stopping. When in doubt, release and check. This is non-negotiable, in training and in competition."
       }
     ],
     "training_progressions": [
@@ -302,7 +302,7 @@
       },
       {
         "question": "What is the correct target for the choke from crucifix, and the dangerous wrong target?",
-        "answer": "The correct target is bilateral compression of the carotid arteries on both sides of the neck using a V-shaped arm position - bicep on one carotid, forearm blade on the other. The dangerous incorrect target is crushing the trachea (windpipe) with flat forearm pressure. Trachea crushing causes unnecessary pain, potential serious injury to the throat, and is actually less effective for achieving the tap. Proper technique should restrict blood flow to the brain (opponent cannot think clearly) rather than air flow (opponent feels pain and panic).",
+        "answer": "The correct target is bilateral compression of the carotid arteries on both sides of the neck using a V-shaped arm position - bicep on one carotid, forearm blade on the other. The dangerous incorrect target is crushing the trachea (windpipe) with flat forearm pressure. Trachea crushing causes unnecessary pain, potential serious injury to the throat, and is actually less effective for achieving the tap. Proper technique presses on the two sides of the neck and never on the windpipe, where it hurts and makes them panic.",
         "safety_critical": true,
         "answer_line": "Carotids, not the windpipe",
         "distractors": {
@@ -317,7 +317,7 @@
       },
       {
         "question": "What are the tap signals that require immediate release when applying this choke?",
-        "answer": "All of the following require immediate release: verbal tap or any vocalization, physical hand tap on your body or the mat, physical foot tap on the mat, any distress signal or body convulsion, and loss of resistance or the opponent going limp. Additionally, if your training partner stops moving or their resistance suddenly ceases, release immediately and check their consciousness. In training, when in doubt about whether they tapped, release and ask. Partner safety is infinitely more important than finishing the submission.",
+        "answer": "All of the following require immediate release: verbal tap or any vocalization, physical hand tap on your body or the mat, physical foot tap on the mat, any distress signal or body convulsion, and loss of resistance or the opponent going limp. Additionally, if your training partner stops moving or their resistance suddenly ceases, release immediately and check their consciousness. When in doubt about whether they tapped, release and ask. Partner safety is infinitely more important than finishing the submission.",
         "safety_critical": true,
         "answer_line": "Any tap or distress—release now",
         "distractors": {
@@ -362,9 +362,9 @@
       },
       {
         "question": "What is the appropriate application speed for this choke in training versus competition?",
-        "answer": "In training, apply pressure slowly and progressively over 3-5 seconds minimum, giving your partner ample time to recognize the danger and tap. Never use explosive or sudden pressure in training. In competition, you can apply pressure more quickly while still using progressive mechanics, but you must still release immediately upon tap. The critical distinction is that training partners are there to help you improve and must be protected, while competition is a test of skill where both participants accept higher risk. However, even in competition, deliberate technique is more effective than explosive force.",
+        "answer": "The same in both: apply pressure slowly and progressively over 3-5 seconds minimum, which leaves ample time to recognize the danger and tap. Never use explosive or sudden pressure. In competition only the way to the grip may be quicker. Both their arms are trapped in the crucifix, so watch their feet and listen for a word: release immediately at any tap, or if they go limp or quiet. Deliberate technique is also more effective than explosive force.",
         "safety_critical": true,
-        "answer_line": "Slow build in training, 3-5s",
+        "answer_line": "The same in both: slow, 3-5 seconds",
         "distractors": {
           "plausible": [
             "Rely on them to tap in time",
@@ -377,7 +377,7 @@
       },
       {
         "question": "Your opponent rolls forward while you hold the crucifix - how do you adjust to finish the choke?",
-        "answer": "When the opponent attempts to roll forward, immediately widen your base by extending your legs further from your body and dropping your hips to the mat. This creates a heavy anchor that prevents them from completing the roll. Keep your chest pressure heavy on their upper back while maintaining the leg traps. If they commit hard to the roll and begin to turn, you can follow the roll and transition to mounted crucifix, which provides even better choking angles. Throughout this adjustment, never release your choking grip - the choke often finishes precisely as they run out of rolling momentum.",
+        "answer": "When the opponent attempts to roll forward, immediately widen your base by extending your legs further from your body and dropping your hips to the mat. This creates a heavy anchor that prevents them from completing the roll. Keep your chest pressure heavy on their upper back while maintaining the leg traps. If they commit hard to the roll and begin to turn, you can follow the roll and transition to mounted crucifix, which provides even better choking angles. Throughout this adjustment keep the choking grip without squeezing, and go on slowly once you have both settled. If they tap or go quiet in the roll, let go at once.",
         "safety_critical": false,
         "answer_line": "Widen base, drop hips, stay heavy",
         "distractors": {
@@ -392,9 +392,9 @@
       },
       {
         "question": "What tells you the crucifix choke is on the carotids rather than crushing the windpipe?",
-        "answer": "The key indicators are: (1) Your opponent can still breathe but becomes visibly disoriented or their resistance weakens rapidly, (2) Your forearm blade is angled across their neck in a V-shape rather than flat against their throat, (3) Your bicep is pressing against one side of the neck while your forearm presses the other side, (4) Your opponent is not gasping or making choking sounds - blood chokes are silent. If your opponent is coughing, gagging, or their face is turning red rather than pale, you are crushing the trachea and need to adjust your angle immediately.",
+        "answer": "The key indicators are: (1) Your opponent can still breathe and their throat does not hurt, (2) Your forearm blade is angled across their neck in a V-shape rather than flat against their throat, (3) Your bicep is pressing against one side of the neck while your forearm presses the other side, (4) Your opponent is not gasping or making choking sounds - blood chokes are silent. If your opponent is coughing, gagging, or their face is turning red rather than pale, you are crushing the trachea and need to adjust your angle immediately. If they seem disoriented or their resistance fades, let go at once: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Disoriented, quiet, no gagging",
+        "answer_line": "V around the neck, no gagging",
         "distractors": {
           "plausible": [
             "Gasping means choke is working",
@@ -422,7 +422,7 @@
       },
       {
         "question": "How do you recognize when your opponent has reached the point of no escape in this choke?",
-        "answer": "The point of no escape occurs when: (1) Both arms remain fully trapped with no possibility of freeing either hand, (2) Your choking arm is seated deep under the chin with bicep and forearm positioned on both carotids, (3) Your grip structure is locked (bicep grip for RNC, collar grip for short choke), (4) Your body position is consolidated with chest tight to their back and hips driving forward. At this point, even minimal additional squeeze will produce the tap. The opponent's only remaining option is to tap - any attempt to escape requires either arm freedom or the ability to turn, both of which are eliminated by proper crucifix control.",
+        "answer": "The point of no escape occurs when: (1) Both arms remain fully trapped with no possibility of freeing either hand, (2) Your choking arm is seated deep under the chin with bicep and forearm positioned on both carotids, (3) Your grip structure is locked (bicep grip for RNC, collar grip for short choke), (4) Your body position is consolidated with chest tight to their back and hips driving forward. At this point, a small, slow squeeze closes the choke; hold it there and wait for the tap. The opponent's only remaining option is to tap - any attempt to escape requires either arm freedom or the ability to turn, both of which are eliminated by proper crucifix control.",
         "safety_critical": false,
         "answer_line": "Can't free a hand or turn away",
         "distractors": {
@@ -496,14 +496,14 @@
   },
   "defender": {
     "name": "Choke from Crucifix Defender",
-    "description": "How to defend against Choke from Crucifix in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Without your arms, the Choke from Crucifix is fought with chin and shoulders. Tuck hard, then hip out or roll to win one arm back from their legs.",
     "overview": "Defending the Choke from Crucifix is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu because both of your primary defensive tools - your arms - are trapped by the attacker's legs. This means traditional choke defenses that rely on hand fighting and grip stripping are largely unavailable. Survival requires a fundamentally different defensive approach centered on neck positioning, body movement, and systematic arm extraction rather than direct grip combat.\n\nThe critical window for successful defense occurs before the choking arm is fully seated under the chin. Once the attacker establishes a deep grip with proper bilateral carotid compression and both arms remain trapped, escape probability drops dramatically. Therefore, the defender must prioritize early recognition of the choke attempt and immediate preventive action - particularly chin tucking and shoulder elevation - while simultaneously working to extract at least one arm from the leg traps. Understanding that arm freedom is the prerequisite for effective neck defense creates the proper hierarchy of defensive priorities: prevent the choke from being seated, work to free an arm, and only then attempt positional escapes.\n\nEnergy management is paramount because the crucifix is inherently exhausting for the bottom player. Explosive movements that fail to produce escape often tighten the attacker's control and accelerate fatigue. Measured, technical responses that exploit the attacker's weight shifts during choke attempts create the highest probability of survival and escape. Accepting that escape may require multiple sequential efforts rather than a single explosive movement is the mindset that produces consistent defensive success from this position.",
     "key_principles": [
       "Protect the neck immediately through aggressive chin tuck and shoulder elevation before addressing positional escape",
       "Prioritize freeing at least one arm from the leg traps - arm freedom is prerequisite to effective choke defense",
       "Time defensive movements to exploit attacker's weight shifts during choke insertion attempts",
       "Use hip movement and angle changes rather than direct arm pulling to create extraction opportunities",
-      "Maintain controlled breathing and avoid panic - energy conservation determines survival duration",
+      "Stay calm and save your energy for one good escape - once the choke is closed, tap with a foot or say it: your hands are trapped",
       "Accept incremental position improvements rather than gambling on single explosive escape attempts",
       "Recognize that prevention is the best defense - fight the crucifix entry before it consolidates"
     ],
@@ -523,7 +523,7 @@
       },
       {
         "action": "Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity",
-        "when_to_use": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift.",
+        "when_to_use": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms, before the choke is sealed. Once it is sealed, tap. Time the explosive hip movement to the moment of their weight shift.",
         "targets_outcome": "Back Control/Bottom",
         "if_successful": "Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
         "risk": "If poorly timed, can actually help attacker flatten you further and expose your neck more. Requires precise timing with attacker's weight commitment."
@@ -624,7 +624,7 @@
       },
       {
         "question": "You feel the crucifix choke dimming your vision - what should you do?",
-        "answer": "If you feel the choke taking effect - indicated by dimming vision, tunnel vision, warmth spreading through your face, or lightheadedness - you must tap immediately. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. In training, there is zero shame in tapping to a properly applied choke from crucifix.",
+        "answer": "Tap immediately: dimming vision, tunnel vision, warmth spreading through your face or lightheadedness mean that you are already late. The time to tap is earlier, when the choke is closed and you cannot open it. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. There is zero shame in tapping to a properly applied choke from crucifix.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {
@@ -663,7 +663,7 @@
       {
         "phase": "Phase 2: Arm Extraction Under Choke Pressure",
         "focus": "Hip movement mechanics for freeing trapped arms during choke attempts",
-        "description": "Partner applies moderate choke pressure while you work arm extraction through hip rotation, angle changes, and timing to the attacker's weight shifts. Partner provides enough pressure to require proper technique but allows extraction when mechanics are correct. Focus on identifying the window when leg pressure decreases during choke insertion and exploiting that moment for arm freedom."
+        "description": "Partner lays the choking arm in place without squeezing while you work arm extraction through hip rotation, angle changes, and timing to the attacker's weight shifts. Partner holds the legs tight enough to require proper technique but allows extraction when mechanics are correct. Agree on a word or a foot tap before you start. Focus on identifying the window when leg pressure decreases during choke insertion and exploiting that moment for arm freedom."
       },
       {
         "phase": "Phase 3: Complete Defensive Sequences",
@@ -673,7 +673,7 @@
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Realistic defense against full-speed crucifix choke attempts",
-        "description": "Positional sparring starting from crucifix bottom with partner attacking at competition intensity. Defend and escape or survive for timed rounds. Develop the ability to remain calm and execute technical defense under realistic pressure. Track success rates across rounds and identify which defensive responses work best against specific choke variations and attacker body types."
+        "description": "Positional sparring starting from crucifix bottom with partner attacking at full speed but closing the choke slowly. Defend and escape in timed rounds, and tap with a foot or a word as soon as the choke is closed. Develop the ability to remain calm and execute technical defense under realistic pressure. Track success rates across rounds and identify which defensive responses work best against specific choke variations and attacker body types."
       }
     ],
     "clips": [

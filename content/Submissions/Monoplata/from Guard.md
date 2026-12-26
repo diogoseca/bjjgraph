@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Guard | BJJ Submission | BJJ Graph"
-description: "Master the Monoplata from Guard in BJJ. Complete guide with safety protocols, setup, and execution steps. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%."
+description: "The Monoplata from Guard isolates the arm, swings a leg over it and locks a figure-four with the legs. The angle puts pressure on the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Monoplata from Guard in BJJ. Complete guide with safety
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Guard",
-  "description": "Master the Monoplata from Guard in BJJ. Complete guide with safety protocols, setup, and execution steps. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.",
+  "description": "The Monoplata from Guard isolates the arm, swings a leg over it and locks a figure-four with the legs. The angle puts pressure on the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Monoplata from Guard in BJJ. Complete guide with safety
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Monoplata from Guard", "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Monoplata from Guard", "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Monoplata from Guard in BJJ. Complete guide with safety
   "@type": "DefinedTerm",
   "name": "Monoplata from Guard",
   "description": "The Monoplata from Guard is an advanced shoulder lock that isolates the opponent's arm and traps it in a figure-four leg configuration, applying rotational pressure to the shoulder joint without the forward roll of a traditional omoplata.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

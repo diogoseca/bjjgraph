@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step elbow hyperextension mechanics, grip details, and counters. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Armbar from Armbar Control is the finish itself: hips close, knees pinched, thumb the right way up, wrist to your chest, then slow pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Armbar Control",
-  "description": "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step elbow hyperextension mechanics, grip details, and counters. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Armbar from Armbar Control is the finish itself: hips close, knees pinched, thumb the right way up, wrist to your chest, then slow pressure.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control" }
   ]
 }
 </script>
@@ -76,8 +76,8 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Armbar from Armbar Control",
-  "description": "The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest, then holding for the tap once the arm gives no more.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -86,7 +86,7 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest until they tap.**
+**The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest, then holding for the tap once the arm gives no more.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Hyperextension</span>
@@ -103,7 +103,7 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
 
 <section id="overview" class="content-section">
 
-The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to generate breaking pressure that exceeds the structural tolerance of the elbow's collateral ligaments. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.
+The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to straighten the arm slowly to its end, where the elbow's collateral ligaments begin to take the load. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.
 
 Strategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.
 
@@ -201,7 +201,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 
 - **Tighten knee pinch**: Squeeze both knees together with adductor engagement, trapping the opponent's upper arm between your...
 
-- **Initiate hip elevation**: Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward in...
+- **Initiate hip elevation**: Raise your hips slowly, pressing your pubic bone upward into the back of the opponent's elbow joint,...
 
 - **Pull wrist to chest**: Simultaneously pull both hands toward your sternum centerline while maintaining the hip bridge. This...
 
@@ -239,7 +239,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 
 - Bend the trapped arm immediately and maintain flexion at all costs—a straight arm is a finished arm regardless of other defensive actions
 
-- Rotate your forearm so the thumb points toward the ceiling, strengthening the elbow joint's structural resistance to hyperextension
+- Clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow
 
 - Connect your trapped hand to your own body by clasping hands, gripping your lapel, or grabbing your own bicep to create a unified defensive structure
 
@@ -286,7 +286,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 ## Variations
 
 
-**Belly-down armbar finish**: When the opponent rolls to turtle during the finish attempt, follow the roll and end face-down with their arm extended between your legs. The belly-down position often provides stronger finishing mechanics because gravity assists your hip pressure and the opponent cannot stack. (When to use: When the opponent attempts a bridge-and-roll escape or turns to turtle during the standard armbar finish)
+**Belly-down armbar finish**: When the opponent rolls to turtle during the finish attempt, follow the roll and end face-down with their arm extended between your legs. The opponent cannot stack you there. Let the arm bend while you turn, carry your weight on your knees, and lower the hips slowly only once you both lie still. (When to use: When the opponent attempts a bridge-and-roll escape or turns to turtle during the standard armbar finish)
 
 
 **Figure-four grip finish**: Secure a figure-four (kimura-style) grip on the opponent's wrist when standard two-hand wrist control is insufficient. Thread your outside arm under their forearm and grip your own wrist, creating a locked configuration that is significantly harder to break than a standard wrist grip. (When to use: When the opponent has strong grip-fighting defense or sweaty/slippery conditions make standard wrist control unreliable)
@@ -295,7 +295,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 **No-gi wrist-ride finish**: In no-gi, cup the opponent's wrist with both hands using a monkey grip (thumbless) and ride the forearm into your hip crease rather than pulling to the sternum. The friction-free environment requires tighter body mechanics to compensate for the lack of fabric grips. (When to use: No-gi competition or training where gi grips are unavailable and sweat reduces grip reliability)
 
 
-**Slow-cook progressive finish**: Rather than one continuous bridge, apply intermittent hip pulses with 1-second holds at each new extension point. Each pulse takes the arm slightly further past its defensive range. This approach exhausts the opponent's bicep strength progressively and is effective against strong, flexible defenders. (When to use: When facing significantly stronger opponents or those with excellent grip endurance who can resist a single sustained finish attempt)
+**Slow-cook progressive finish**: Rather than one continuous bridge, apply intermittent hip pulses with 1-second holds at each new extension point. Each pulse straightens the arm a little more; once it is straight the pulses stop and you hold. This approach exhausts the opponent's bicep strength progressively and is effective against strong, flexible defenders. (When to use: When facing significantly stronger opponents or those with excellent grip endurance who can resist a single sustained finish attempt)
 
 
 

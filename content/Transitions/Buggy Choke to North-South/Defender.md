@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke to North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "Buggy Choke to North-South (defender): Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg."
+description: "Holding the loop in Buggy Choke to North-South, frame first and turn to your side. Enclose head and arm, then shorten it without a hard pull on the foot."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Buggy Choke to North-South (defender): Use safe shoulder and hip f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke to North-South Defender",
-  "description": "Buggy Choke to North-South (defender): Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg.",
+  "description": "Holding the loop in Buggy Choke to North-South, frame first and turn to your side. Enclose head and arm, then shorten it without a hard pull on the foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Buggy Choke to North-South (defender): Use safe shoulder and hip f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

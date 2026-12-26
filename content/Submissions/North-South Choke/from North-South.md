@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from North-South | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke."
+description: "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from North-South",
-  "description": "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke.",
+  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from North-South", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from North-South", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "North-South Choke from North-South",
-  "description": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while driving the shoulder into the near carotid to compress both arteries and force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while lowering the shoulder onto the near carotid to compress both arteries and force a rapid tap.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while driving the shoulder into the near carotid to compress both arteries and force a rapid tap.**
+**The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while lowering the shoulder onto the near carotid to compress both arteries and force a rapid tap.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -92,7 +92,7 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
 
 <section id="overview" class="content-section">
 
-The North-South Choke executed from standard North-South position is one of Brazilian Jiu-Jitsu's most effective blood chokes, combining the crushing pressure of the pin with precise arm and shoulder placement to compress both carotid arteries simultaneously. This submission capitalizes on the control advantages inherent to North-South, where the opponent is already pinned under heavy chest pressure with limited defensive options. The choking mechanism relies on threading one arm under the opponent's neck while driving the shoulder into the near-side carotid artery, with the bicep and forearm compressing the far-side carotid to create bilateral blood flow restriction.
+The North-South Choke executed from standard North-South position is one of Brazilian Jiu-Jitsu's most effective blood chokes, combining the crushing pressure of the pin with precise arm and shoulder placement to compress both carotid arteries simultaneously. This submission capitalizes on the control advantages inherent to North-South, where the opponent is already pinned under heavy chest pressure with limited defensive options. The choking mechanism relies on threading one arm under the opponent's neck while lowering the shoulder onto the near-side carotid artery, with the bicep and forearm compressing the far-side carotid to create bilateral blood flow restriction.
 
 The finish involves dropping the hips away from the opponent and rotating the body to tighten the squeeze, using the entire torso as a choking mechanism rather than relying solely on arm strength. Once properly locked, this choke can render an opponent unconscious within seconds due to the efficient bilateral carotid compression. The position-specific advantage of executing this choke from standard North-South is that the opponent is already dealing with restricted breathing and limited arm mobility, making early detection and defense significantly harder.
 
@@ -160,7 +160,7 @@ Strategically, the North-South Choke creates a powerful dilemma when combined wi
 
 - Thread the choking arm deep under the opponent's neck with palm facing upward to maximize contact surface on the far-side carotid
 
-- Drive your shoulder into the near-side carotid artery as the primary compression point
+- Lower your shoulder slowly onto the near side of the neck; it closes one side, your arm the other
 
 - Use hip drop and body rotation away from the opponent to tighten the choke rather than squeezing with arm strength
 
@@ -182,11 +182,11 @@ Strategically, the North-South Choke creates a powerful dilemma when combined wi
 
 - **Thread the Choking Arm**: Feed your near arm underneath the opponent's neck with your palm facing upward, reaching across to t...
 
-- **Drive Shoulder Pressure**: Simultaneously drive your shoulder on the choking side directly into the near-side carotid artery, c...
+- **Drive Shoulder Pressure**: At the same time lower your shoulder on the choking side slowly onto the near side of the neck, crea...
 
 - **Secure the Grip**: Lock your choking hand by grabbing your own wrist, clasping a gable grip, or gripping your own bicep...
 
-- **Drop Hips and Rotate**: Drop your hips toward the mat on the side away from the opponent while rotating your upper body to f...
+- **Drop Hips and Rotate**: Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper b...
 
 - **Apply Progressive Squeeze**: Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor y...
 

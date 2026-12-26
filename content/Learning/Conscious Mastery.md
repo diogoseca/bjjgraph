@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "training", "conscious-mastery"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Know what you are looking for", "item": "https://bjjgraph.org/Learning/Conscious-Mastery"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "training", "conscious-mastery"]
   "@type": "DefinedTerm",
   "name": "Know what you are looking for",
   "description": "Understanding a technique means recognizing when to use it, what control it needs, and what to change when the position changes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

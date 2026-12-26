@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Russian Cowboy Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-step execution guide covering setup, grip mechanics, and finishing details for BJJ."
+description: "For the Calf Slicer from Russian Cowboy, your hook leg is already partly placed. Stay chest to back, make the shin a wedge and pull the foot to you."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
     {
       "@type": "HowToStep",
       "name": "Finish with Controlled Hip Extension",
-      "text": "Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. Continue extending until you feel the tap or verbal submission, then release immediately following the protocol.",
+      "text": "Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. When the calf is fully compressed, hold there and wait for the tap or verbal submission, then release immediately following the protocol.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
       "name": "What signs show the calf slicer has reached the breaking point and you must add no more pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's body going rigid with involuntary tension, sudden vocalization or grunting that differs from normal exertion sounds, visible blanching of the skin around the compression point, and the opponent's free limbs flailing rather than making purposeful defensive movements. Any of these signals means you are at or past the threshold for tissue damage. In training, you should never reach this point because the opponent should be tapping well before these signs appear. If you see these signs without a tap, release immediately."
+        "text": "Key indicators include the opponent's body going rigid with involuntary tension, sudden vocalization or grunting that differs from normal exertion sounds, visible blanching of the skin around the compression point, and the opponent's free limbs flailing rather than making purposeful defensive movements. Any of these signals means you are at or past the threshold for tissue damage. You should never reach this point: stop at the first firm resistance, well before these signs appear. If you see these signs without a tap, release immediately."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Russian Cowboy Attacker",
-  "description": "Learn to attack with the calf slicer from Russian Cowboy. Step-by-step execution guide covering setup, grip mechanics, and finishing details for BJJ.",
+  "description": "For the Calf Slicer from Russian Cowboy, your hook leg is already partly placed. Stay chest to back, make the shin a wedge and pull the foot to you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy/Attacker"
     }
   ]
 }
@@ -290,7 +290,7 @@ Attacking with the calf slicer from Russian Cowboy requires precise timing of th
 3. **Establish the Fulcrum**: Position your shin bone directly behind their knee crease, creating a solid wedge between their upper and lower leg. Your ankle should extend past one side of their leg and your knee past the other, forming a cross that prevents their leg from sliding off. This shin placement is the mechanical core of the entire submission and must be precise. (Timing: 1-2 seconds to lock position)
 4. **Capture the Foot**: Release your underhook or transition your grip to capture the opponent's foot or ankle with both hands. Use a gable grip or clasp around their heel and the ball of their foot. Pull their foot toward your chest to begin folding their lower leg over your shin. This is the commitment point where the opponent will recognize the attack, so grip security is critical. (Timing: 1-2 seconds for grip transition)
 5. **Secure the Leg Fold**: Lock the opponent's lower leg tight over your shin by hugging their foot against your chest with both arms. If available, thread your free leg over their shin to create a figure-four lock that prevents leg extension. The opponent's calf should be pressed firmly against your shin bone with their knee fully bent. Eliminate any slack in the position before applying finishing pressure. (Timing: 1-2 seconds to finalize control)
-6. **Finish with Controlled Hip Extension**: Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. Continue extending until you feel the tap or verbal submission, then release immediately following the protocol. (Timing: 3-5 seconds of gradual pressure increase, stop immediately on tap)
+6. **Finish with Controlled Hip Extension**: Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. When the calf is fully compressed, hold there and wait for the tap or verbal submission, then release immediately following the protocol. (Timing: 5-7 seconds of gradual pressure increase, then hold; let go immediately on tap)
 
 
 </section>
@@ -314,8 +314,8 @@ Attacking with the calf slicer from Russian Cowboy requires precise timing of th
 
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Russian Cowboy?</p>
 
-- **Straightening the trapped leg before fulcrum is established** (Effectiveness: High) - Your Response: Anticipate the extension by securing foot control early and using your free leg to block their knee from straightening. If they begin extending, quickly hook their ankle with your arm and pull it back toward the fold before they achieve full extension. → Leads to [[Positions/Russian Cowboy]]
-- **Rolling through toward attacker to relieve compression angle** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining chest contact and adjusting your hip angle to preserve the compression. Use the roll momentum to deepen your shin placement rather than fighting against the rotation. Often the roll actually tightens the slicer if you stay connected. → Leads to [[Positions/Closed Guard]]
+- **Straightening the trapped leg before fulcrum is established** (Effectiveness: High) - Your Response: Anticipate the extension by securing foot control early and using your free leg to block their knee from straightening. If they begin extending, hook their ankle with your arm and hold it there, without folding it further. If the leg comes straight, let it go and keep the back. → Leads to [[Positions/Russian Cowboy]]
+- **Rolling through toward attacker to relieve compression angle** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining chest contact and adjusting your hip angle to preserve the compression. Add no compression while you both roll, because the roll itself tightens the slicer. Go on slowly once you have settled. → Leads to [[Positions/Closed Guard]]
 - **Pushing the hooking knee away to create space before shin threads** (Effectiveness: Low) - Your Response: Use your seatbelt grip to pull their upper body back into you, which limits the range of motion available to push your knee. Angle your hips to make the push direction less effective, and use the moment their hands go to your knee to advance the shin position since they have abandoned neck defense. → Leads to [[Positions/Russian Cowboy]]
 - **Explosive hip escape to create separation and face attacker** (Effectiveness: Medium) - Your Response: Follow their hip escape with your own hip movement, maintaining hook depth. Use your chest weight to limit the distance they can shrimp. If they create significant space, transition back to standard Russian Cowboy control and reset the attack sequence. → Leads to [[Positions/Russian Cowboy]]
 
@@ -341,7 +341,7 @@ Attacking with the calf slicer from Russian Cowboy requires precise timing of th
 ### 3. Jerking or spiking the finish instead of applying gradual pressure
 
 - **Consequence**: Risk of serious injury to training partner including calf tears, Achilles damage, or knee ligament injuries. Also makes the technique less controlled and easier to escape.
-- **Correction**: Always extend hips slowly and steadily over 3-5 seconds. Think of it as a squeeze rather than a pop. In training, apply at no more than 50% speed.
+- **Correction**: Always extend hips slowly and steadily over at least 5-7 seconds, in competition too. Think of it as a squeeze rather than a pop, and stop when the calf is fully compressed: hold there and wait for the tap.
 
 ### 4. Failing to control the opponent's foot, allowing them to straighten the leg
 
@@ -375,7 +375,7 @@ With a cooperative partner in Russian Cowboy, practice transitioning the hook in
 Drill the complete sequence from Russian Cowboy to finish with a cooperative partner who taps at light pressure. Emphasize slow, controlled hip extension and immediate release on tap. Build muscle memory for the gradual finish. 10 reps per side.
 
 **Phase 3: Defensive Resistance** - Overcoming common counters
-Partner provides progressive resistance, attempting the three main defenses: leg straightening, rolling through, and pushing the knee away. Practice maintaining the attack through each defense and recognizing when to abandon and reset versus when to persist.
+Partner provides progressive resistance, attempting the three main defenses: leg straightening, rolling through, and pushing the knee away. Practice keeping the position through each defense, without pressing while your partner moves, and recognizing when to abandon and reset versus when to persist.
 
 **Phase 4: Chain Integration** - Combining with other Russian Cowboy attacks
 Drill the calf slicer as part of the full Russian Cowboy attack sequence: threaten choke, if defended attempt truck entry, if blocked transition to calf slicer. Partner provides realistic resistance and the attacker must read which attack is available in real time.

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Estima Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-step guide to converting defended footlock attempts into kneebar control through hip repositioning, grip changes, and continuous leg isolation."
+description: "The Kneebar from Estima Lock moves your attack from ankle to knee. Pin their free leg first, switch your hips, clamp your legs and squeeze your knees together."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-st
     {
       "@type": "HowToStep",
       "name": "Execute the hip switch",
-      "text": "Swing your hips from their position against the opponent's calf to a perpendicular angle across the front of their knee joint. Your hip bone should land directly on the crease of their knee. Drive your hips forward into the knee while keeping the thigh hugged tightly to your chest. Your body should form a T-shape relative to the opponent's trapped leg.",
+      "text": "Swing your hips from their position against the opponent's calf to a perpendicular angle across the front of their knee joint. Your hip bone should land just above their kneecap. Drive your hips forward into the knee while keeping the thigh hugged tightly to your chest. Your body should form a T-shape relative to the opponent's trapped leg.",
       "position": 4
     },
     {
@@ -51,13 +51,13 @@ description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-st
     {
       "@type": "HowToStep",
       "name": "Consolidate kneebar control position",
-      "text": "Squeeze your knees together tightly, pinching the opponent's leg between your thighs. Ensure the opponent's kneecap faces your hips and their foot points toward your head. Adjust your hip placement so maximum pressure falls directly across the knee joint rather than above or below it. Pull their foot toward your chest to verify the hyperextension angle is correct.",
+      "text": "Squeeze your knees together tightly, pinching the opponent's leg between your thighs. Ensure the opponent's kneecap faces your hips and their foot points toward your head. Adjust your hip placement so it stays just above the kneecap, not up on the thigh or down on the shin. Pull their foot toward your chest to verify the hyperextension angle is correct.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Apply controlled hyperextension pressure",
-      "text": "With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure.",
+      "text": "With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Stop when the leg is straight or gives no more, hold there, wait for the tap and let go at once. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-st
       "name": "Where must your hip land for the kneebar, and why does a few inches too high kill it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your hip bone must land directly on the crease of the opponent's knee joint—the exact point where the femur meets the tibia. If you position even a few inches too high on the thigh, your hip acts as a fulcrum above the joint rather than across it, which means your bridging motion compresses the thigh muscle rather than hyperextending the knee. The opponent can freely bend their knee when the fulcrum is above the joint, completely eliminating any submission threat. Precise hip-to-knee alignment is non-negotiable for a functional kneebar."
+        "text": "Your hip bone must land just above the opponent's kneecap, on the front of the leg. If you position even a few inches too high on the thigh, your hip acts as a fulcrum too far from the joint, which means your bridging motion compresses the thigh muscle rather than hyperextending the knee. The opponent can freely bend their knee when the fulcrum sits up on the thigh, completely eliminating any submission threat. Precise hip-to-knee alignment is non-negotiable for a functional kneebar."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-st
       "name": "They push your hips with their free leg during the hip switch; what adjustment saves it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the free leg push catches you mid-transition, you have two primary options depending on the push direction. If they push your hips directly away, switch to a rolling kneebar entry that uses the momentum of their push to roll through to the far side while maintaining thigh control—their push actually assists the roll. If they push laterally, underhook their free leg with your nearside arm to pin it before re-attempting the hip switch. The fundamental lesson is that the free leg must be addressed before committing to the transition; if you are already mid-switch when the push lands, convert to the rolling variant rather than fighting the push statically."
+        "text": "If the free leg push catches you mid-transition, you have two primary options depending on the push direction. If they push your hips directly away, switch to a rolling kneebar entry that uses the momentum of their push to roll through to the far side while maintaining thigh control and without pressure on the knee—their push actually assists the roll. If they push laterally, underhook their free leg with your nearside arm to pin it before re-attempting the hip switch. The fundamental lesson is that the free leg must be addressed before committing to the transition; if you are already mid-switch when the push lands, convert to the rolling variant rather than fighting the push statically."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Estima Lock Attacker",
-  "description": "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-step guide to converting defended footlock attempts into kneebar control through hip repositioning, grip changes, and continuous leg isolation.",
+  "description": "The Kneebar from Estima Lock moves your attack from ankle to knee. Pin their free leg first, switch your hips, clamp your legs and squeeze your knees together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -233,10 +233,10 @@ As the attacker executing the Kneebar from Estima Lock, your objective is to cap
 1. **Recognize the defensive trigger**: Identify that the opponent is successfully neutralizing your Estima Lock through counter-rotation of their foot, active foot extraction, or strong framing with their free leg. The key signal is diminishing rotational pressure despite maintained grip—this means the lock's effectiveness is fading and transition timing is optimal.
 2. **Neutralize the free leg**: Before committing to the hip switch, use your nearside leg to pin, hook, or push the opponent's free leg away from the transition path. If their free leg is actively pushing your hips, address this first by trapping it between your legs or posting against it. Failing to control the free leg is the most common reason this transition fails.
 3. **Release foot grip and secure thigh control**: In one fluid motion, release the figure-four grip from the opponent's foot and immediately wrap both arms around their thigh just above the knee. Hug the thigh tightly to your chest with a gable grip or clasped hands behind their knee. This grip change must be fast—any pause between releasing the foot and securing the thigh creates an extraction window.
-4. **Execute the hip switch**: Swing your hips from their position against the opponent's calf to a perpendicular angle across the front of their knee joint. Your hip bone should land directly on the crease of their knee. Drive your hips forward into the knee while keeping the thigh hugged tightly to your chest. Your body should form a T-shape relative to the opponent's trapped leg.
+4. **Execute the hip switch**: Swing your hips from their position against the opponent's calf to a perpendicular angle across the front of their knee joint. Your hip bone should land just above their kneecap. Drive your hips forward into the knee while keeping the thigh hugged tightly to your chest. Your body should form a T-shape relative to the opponent's trapped leg.
 5. **Clamp legs around the isolated leg**: Immediately triangle or figure-four your legs around the opponent's trapped leg to prevent them from bending their knee or extracting their limb. Your top leg crosses over the opponent's hip or lower abdomen while your bottom leg hooks behind their thigh. This leg clamp replaces the arm-based control from the Estima Lock with leg-based control for the kneebar.
-6. **Consolidate kneebar control position**: Squeeze your knees together tightly, pinching the opponent's leg between your thighs. Ensure the opponent's kneecap faces your hips and their foot points toward your head. Adjust your hip placement so maximum pressure falls directly across the knee joint rather than above or below it. Pull their foot toward your chest to verify the hyperextension angle is correct.
-7. **Apply controlled hyperextension pressure**: With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure.
+6. **Consolidate kneebar control position**: Squeeze your knees together tightly, pinching the opponent's leg between your thighs. Ensure the opponent's kneecap faces your hips and their foot points toward your head. Adjust your hip placement so it stays just above the kneecap, not up on the thigh or down on the shin. Pull their foot toward your chest to verify the hyperextension angle is correct.
+7. **Apply controlled hyperextension pressure**: With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Stop when the leg is straight or gives no more, hold there, wait for the tap and let go at once. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure.
 
 
 </section>
@@ -263,7 +263,7 @@ As the attacker executing the Kneebar from Estima Lock, your objective is to cap
 - **Opponent bends their knee sharply to prevent hyperextension during the hip switch** (Effectiveness: High) - Your Response: Thread your shin behind their calf to create a calf slicer threat that forces them to straighten, or maintain thigh control and work to pry the knee straight using hip pressure and forearm leverage against their ankle → Leads to [[Positions/Estima Lock Control]]
 - **Opponent uses free leg to push your hips away and create distance before you complete the transition** (Effectiveness: High) - Your Response: Trap their free leg with an underhook or by threading your arm under their knee before committing to the hip switch, or use a rolling entry that bypasses the free leg push entirely → Leads to [[Positions/Open Guard]]
 - **Opponent sits up and establishes grips on your body during the grip change** (Effectiveness: Medium) - Your Response: Accelerate through the transition rather than pausing—the sitting up motion actually brings their knee closer to your hips, making the kneebar easier if you complete the hip switch quickly before they can establish meaningful control → Leads to [[Positions/Estima Lock Control]]
-- **Opponent rolls toward you during the transition to alleviate kneebar angle** (Effectiveness: Medium) - Your Response: Follow their roll and maintain leg control throughout, using their rotational momentum to arrive in a belly-down kneebar position which is actually stronger than the standard position. Keep your grip locked on the thigh regardless of the rolling direction. → Leads to [[Positions/Kneebar Control]]
+- **Opponent rolls toward you during the transition to alleviate kneebar angle** (Effectiveness: Medium) - Your Response: Follow their roll with the thigh hugged and no pressure on the knee, and arrive in a belly-down kneebar position which is actually stronger than the standard position. Extend slowly only once both of you are still; if you cannot turn as fast as they do, let go. → Leads to [[Positions/Kneebar Control]]
 
 
 </section>
@@ -279,10 +279,10 @@ As the attacker executing the Kneebar from Estima Lock, your objective is to cap
 - **Consequence**: Opponent immediately extracts their leg through the momentary loss of control and recovers to open guard, wasting the transition opportunity entirely
 - **Correction**: Execute the grip change as one fluid motion—begin wrapping the thigh before fully releasing the foot, overlapping control points so there is never a moment without leg contact
 
-### 2. Placing hips too high on the thigh instead of directly across the knee joint
+### 2. Placing hips too high on the thigh instead of just above the kneecap
 
 - **Consequence**: No hyperextension leverage on the knee because the fulcrum point is above the joint, allowing the opponent to bend their knee freely and escape or create defensive frames
-- **Correction**: Ensure your hip bone lands directly on the crease of the opponent's knee so that your bridge creates direct hyperextension pressure through the joint itself
+- **Correction**: Ensure your hip bone lands just above the opponent's kneecap so that your bridge creates direct hyperextension pressure through the joint itself
 
 ### 3. Failing to control the opponent's free leg before committing to the hip switch
 
@@ -323,7 +323,7 @@ As the attacker executing the Kneebar from Estima Lock, your objective is to cap
 Partner holds static Estima Lock position while you practice releasing the figure-four foot grip and immediately wrapping their thigh in one fluid motion. Focus on eliminating the gap between grips. No resistance, no hip switch yet—just the hand and arm mechanics of transitioning control points from foot to thigh.
 
 **Phase 2: Hip Switch Drilling** - Body repositioning from ankle-level to knee-level position
-Starting with thigh control already established, drill the hip switch motion repeatedly until the movement becomes automatic. Practice landing your hips precisely on the knee crease, clamping your legs, and arriving in proper kneebar alignment. Partner provides positional reference but no resistance.
+Starting with thigh control already established, drill the hip switch motion repeatedly until the movement becomes automatic. Practice landing your hips just above the kneecap, clamping your legs, and arriving in proper kneebar alignment. Partner provides positional reference but no resistance.
 
 **Phase 3: Combined Flow with Light Defense** - Connecting trigger recognition through complete transition sequence
 Partner actively defends the Estima Lock at 40-50% resistance (counter-rotating foot, creating frames), and you practice recognizing the defensive trigger, executing the grip change, completing the hip switch, and consolidating kneebar control as one continuous sequence. Partner allows the transition to complete when proper technique is applied.

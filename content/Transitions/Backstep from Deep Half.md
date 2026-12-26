@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the backstep from deep half guard in BJJ. Complete guide to setup mechanics, step-by-step execution, defensive counters, and training progressions."
+description: "The Backstep from Deep Half stops trying to pry the leg out forward. With crossface and a hand posted, swing the free leg over them and take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the backstep from deep half guard in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Deep Half",
-  "description": "Master the backstep from deep half guard in BJJ. Complete guide to setup mechanics, step-by-step execution, defensive counters, and training progressions.",
+  "description": "The Backstep from Deep Half stops trying to pry the leg out forward. With crossface and a hand posted, swing the free leg over them and take the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the backstep from deep half guard in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Deep Half", "item": "https://bjjgraph.org/Transitions/Backstep-from-Deep-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the backstep from deep half guard in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Backstep from Deep Half",
   "description": "The backstep from deep half is a passing transition where the top player, trapped in deep half guard, swings their free leg backward over the bottom player's body to circle behind and establish back control instead of extracting forward.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

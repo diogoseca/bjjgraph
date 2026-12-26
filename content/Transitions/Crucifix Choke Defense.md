@@ -27,7 +27,7 @@ description: "Defend chokes from crucifix bottom in BJJ. Complete guide to grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix Choke Defense", "item": "https://bjjgraph.org/Transitions/Crucifix-Choke-Defense" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Defend chokes from crucifix bottom in BJJ. Complete guide to grip 
   "@type": "DefinedTerm",
   "name": "Crucifix Choke Defense",
   "description": "Crucifix Choke Defense is the survival sequence from crucifix bottom—chin tuck and shoulder defense first, then two-on-one grip fighting to strip the choking hand, then incremental hip movement to escape toward turtle or back control before the choke locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
