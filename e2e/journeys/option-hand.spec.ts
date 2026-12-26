@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test"
-import { journey } from "../dsl"
+import { handSettled, journey } from "../dsl"
 
 /**
  * THE HAND — what gets dealt, in what order, printing what (v1.119.0; uncapped v1.123.0).
@@ -256,6 +256,7 @@ test("a mid-decision JIT grade moves every number and no card", async ({ page })
       })),
     )
 
+  await handSettled(page)   // the hand's own one sort is over: a card that moves now moved for the grade
   const before = await dom()
   expect(before.length, "a hand is on the table").toBeGreaterThan(4)
   const order0 = before.map((c: any) => c.t).join("|")

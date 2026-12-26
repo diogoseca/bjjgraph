@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Extraction in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Arm Extraction, keep your chest on theirs and flatten their shoulders with a crossface. Step to Mount or switch to North-South if they make room."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Extraction in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction Defender",
-  "description": "How to defend against Arm Extraction in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Arm Extraction, keep your chest on theirs and flatten their shoulders with a crossface. Step to Mount or switch to North-South if they make room.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Arm Extraction in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

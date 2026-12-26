@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Escape to Standing Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the ankle lock escape to standing. Complete guide covering grip breaking, hip rotation, standing mechanics, and timing for escaping straight ankle lock control."
+description: "The Ankle Lock Escape to Standing takes you out of a leg lock and back to your feet. Frame first, then break the ankle grip with both hands before you rise."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the ankle lock escape to standing. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Escape to Standing Attacker",
-  "description": "Master executing the ankle lock escape to standing. Complete guide covering grip breaking, hip rotation, standing mechanics, and timing for escaping straight ankle lock control.",
+  "description": "The Ankle Lock Escape to Standing takes you out of a leg lock and back to your feet. Frame first, then break the ankle grip with both hands before you rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master executing the ankle lock escape to standing. Complete guide
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

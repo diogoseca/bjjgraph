@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard to Butterfly Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master the Reguard to Butterfly Guard defense from the top perspective. Learn to recognize reguard attempts, maintain passing pressure, and capitalize on failed guard recovery to advance position."
+description: "From the top, meet the Reguard to Butterfly Guard with crossface and pinned hips, a knee split between the hooks, or by standing up out of their reach."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master the Reguard to Butterfly Guard defense from the top perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard to Butterfly Guard Defender",
-  "description": "Master the Reguard to Butterfly Guard defense from the top perspective. Learn to recognize reguard attempts, maintain passing pressure, and capitalize on failed guard recovery to advance position.",
+  "description": "From the top, meet the Reguard to Butterfly Guard with crossface and pinned hips, a knee split between the hooks, or by standing up out of their reach.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master the Reguard to Butterfly Guard defense from the top perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

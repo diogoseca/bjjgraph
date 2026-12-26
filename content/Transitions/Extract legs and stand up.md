@@ -4,7 +4,7 @@
 
 ---
 title: "Extract legs and stand up | BJJ Technique | BJJ Graph"
-description: "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-step leg extraction to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Extract legs and stand up leaves 50-50 Guard on your feet. Keep your heel hidden the whole time, break the grips, make hip space and free the leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract legs and stand up",
-  "description": "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-step leg extraction to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Extract legs and stand up leaves 50-50 Guard on your feet. Keep your heel hidden the whole time, break the grips, make hip space and free the leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Extract legs and stand up", "item": "https://bjjgraph.org/Transitions/Extract-legs-and-stand-up" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-s
   "@type": "DefinedTerm",
   "name": "Extract legs and stand up",
   "description": "Extract Legs and Stand Up is a defensive escape from bottom 50-50 Guard where you break grips, protect your heel, clear your trapped leg from the entanglement, and rise to standing to reset the exchange on neutral terms.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

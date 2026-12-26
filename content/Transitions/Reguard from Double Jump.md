@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Double Jump | BJJ Technique | BJJ Graph"
-description: "Master reguard from Double Jump in BJJ. Complete guide to recovering closed guard from bottom with defensive framing, hip movement, and guard closure techniques."
+description: "Reguard from Double Jump gives up the sweep threats to reset. You frame, hip escape, pull your inside leg out from under them and close both legs on the waist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master reguard from Double Jump in BJJ. Complete guide to recoveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Double Jump",
-  "description": "Master reguard from Double Jump in BJJ. Complete guide to recovering closed guard from bottom with defensive framing, hip movement, and guard closure techniques.",
+  "description": "Reguard from Double Jump gives up the sweep threats to reset. You frame, hip escape, pull your inside leg out from under them and close both legs on the waist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master reguard from Double Jump in BJJ. Complete guide to recoveri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard from Double Jump", "item": "https://bjjgraph.org/Transitions/Reguard-from-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master reguard from Double Jump in BJJ. Complete guide to recoveri
   "@type": "DefinedTerm",
   "name": "Reguard from Double Jump",
   "description": "Reguard from Double Jump is a defensive guard-recovery transition where the bottom player extracts their legs from the Double Jump entanglement and closes full guard around the opponent's waist, trading explosive sweep threats for a stable closed-guard attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -97,7 +97,7 @@ This technique occupies an important but infrequent role in the bottom player's 
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Establish defensive frames before initiating any leg movemen... | Maintain heavy chest-to-back pressure to eliminate the space... |
+| **Key Principles** | Establish defensive frames before initiating any leg movemen... | Maintain heavy chest-to-chest pressure to eliminate the spac... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -169,7 +169,7 @@ This technique occupies an important but infrequent role in the bottom player's 
 ### Key Principles
 
 
-- Maintain heavy chest-to-back pressure to eliminate the space needed for hip escape and guard closure
+- Maintain heavy chest-to-chest pressure to eliminate the space needed for hip escape and guard closure
 
 - Control the opponent's hips with your body positioning to prevent the angular movement required for reguarding
 

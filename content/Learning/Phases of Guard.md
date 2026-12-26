@@ -1,6 +1,6 @@
 ---
 title: "Know what your guard needs | BJJ Learning | BJJ Graph"
-description: "Work out when to build connections, attack, or recover your guard. Use concrete cues and positional rounds to change priorities before a pass settles into a pin."
+description: "The Phases of Guard are making connections, attacking with them and recovering them when a pass threatens. Use them to choose your next job in a round."
 tags: ["bjj", "strategy", "guard", "guard-retention", "guard-maintenance", "engagement", "bottom-game", "defense"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "guard", "guard-retention", "guard-maintenance", "enga
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Know what your guard needs",
-  "description": "Work out when to build connections, attack, or recover your guard. Use concrete cues and positional rounds to change priorities before a pass settles into a pin.",
+  "description": "The Phases of Guard are making connections, attacking with them and recovering them when a pass threatens. Use them to choose your next job in a round.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Phases-of-Guard",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "guard", "guard-retention", "guard-maintenance", "enga
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Know what your guard needs", "item": "https://bjjgraph.org/Learning/Phases-of-Guard"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "guard", "guard-retention", "guard-maintenance", "enga
   "@type": "DefinedTerm",
   "name": "Know what your guard needs",
   "description": "Guard play shifts between making connections, using them to attack, and recovering them when a pass threatens.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

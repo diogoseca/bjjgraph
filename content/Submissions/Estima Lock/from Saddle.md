@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Saddle | BJJ Submission | BJJ Graph"
-description: "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners."
+description: "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Saddle",
-  "description": "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners.",
+  "description": "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Saddle", "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Saddle", "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@type": "DefinedTerm",
   "name": "Estima Lock from Saddle",
   "description": "The Estima Lock from Saddle is a foot lock that seals the opponent's foot in your armpit and forces dorsiflexion through back extension, attacking the Lisfranc joint and ankle ligaments as the highest-percentage counter to heel hook defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -282,7 +282,7 @@ Strategically, the Estima Lock from Saddle occupies a critical role in modern le
 ## Variations
 
 
-**Heel Hook Bait to Estima Lock**: Aggressively attack the inside heel hook to force the opponent to hide their heel by rotating the knee inward. As the dorsal foot surface becomes exposed, release the heel grip and immediately capture the foot in your armpit. The genuine heel hook threat is essential—a token attempt will not generate the defensive commitment needed to expose the foot. (When to use: When the opponent has strong heel-hiding defense and consistently denies heel hook access from Saddle)
+**Heel Hook Bait to Estima Lock**: Take the inside heel hook grip, without turning the heel, to force the opponent to hide their heel by rotating the knee inward. As the dorsal foot surface becomes exposed, release the heel grip and immediately capture the foot in your armpit. The genuine heel hook threat is essential—a token attempt will not generate the defensive commitment needed to expose the foot. (When to use: When the opponent has strong heel-hiding defense and consistently denies heel hook access from Saddle)
 
 
 **Direct Estima Lock Entry**: Bypass the heel hook entirely and attack the Estima Lock as the primary submission when the opponent's foot orientation already presents the dorsal surface. Reach over the top of the foot with your near-side arm, seat the foot in your armpit, and close the elbow before the opponent recognizes the threat. This works best against opponents who preemptively hide the heel upon entering Saddle. (When to use: Against opponents who immediately hide heel upon Saddle entry, presenting the foot before you even threaten heel hook)

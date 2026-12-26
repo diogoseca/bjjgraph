@@ -1,6 +1,6 @@
 {
   "name": "Chair Sit to Back",
-  "description": "Master the Chair Sit to Back Take in BJJ. Control opponent from turtle, establish seatbelt grip, and climb to dominant back control with hooks.",
+  "description": "Chair Sit to Back wedges your shin across their near thigh. Sit beside the turtled player, take a seatbelt grip, then pull them over and add hooks.",
   "summary": "Chair Sit to Back is a turtle-attack transition where you wedge your shin across the opponent's near thigh, sit beside them to block rotation, secure a seatbelt grip, and climb to dominant back control with hooks.",
   "tags": [
     "bjj",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Chair Sit to Back Attacker",
-    "description": "How to execute Chair Sit to Back in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+    "description": "Chair Sit to Back starts on top of Turtle. Take their near hip, sit with your shin as a barrier and break them onto their side before adding hooks.",
     "overview": "The Chair Sit to Back Take is a systematic transition from attacking turtle position to establishing dominant back control. The technique exploits the opponent's defensive turtle posture by controlling their hips and preventing forward movement while you climb onto their back through a controlled intermediate position. The chair sit creates a mechanical barrier with your leg across the opponent's thigh, preventing them from turning into you while you establish the seatbelt grip. This intermediate control station is what separates the chair sit from direct back climbing attempts that often fail against experienced defenders. The technique requires precise hip positioning, weight distribution, and grip sequencing to prevent common defensive reactions such as rolling or sitting through. When executed correctly, the chair sit creates a near-inescapable funnel toward back control or truck position.",
     "key_principles": [
       "Control opponent's near hip to prevent forward escape before establishing leg barrier",
@@ -430,7 +430,7 @@
   },
   "defender": {
     "name": "Chair Sit to Back Defender",
-    "description": "How to defend against Chair Sit to Back in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from turtle.",
+    "description": "To stop Chair Sit to Back from your Turtle, act as their leg threads over your thigh: sit through toward it, drive out or lift their foot off.",
     "overview": "Defending the chair sit to back take requires early recognition and immediate action before the attacker can establish their seatbelt grip. Once the attacker threads their blocking leg across your thigh and sits into the chair position, your defensive options become progressively more limited. The key defensive window exists between the moment you feel the leg threading across your thigh and the moment the seatbelt grip connects. During this window, explosive movement in the correct direction can prevent the back take entirely. Your defensive priorities are preventing the seatbelt grip from being established, disrupting the attacker's base through directional movement, and either returning to a strong turtle or creating a scramble that resets the position. Understanding which defensive reactions lead to favorable outcomes versus which reactions the attacker is prepared to exploit is critical for making effective choices under pressure.",
     "key_principles": [
       "React immediately when you feel the leg threading across your thigh - every second of delay reduces escape probability significantly",

@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook | BJJ Submission Family | BJJ Graph"
-description: "Master the Heel Hook in BJJ. Complete safety-first guide covering inside/outside variations, setup from Ashi Garami positions, anatomical targets, and defensive counters."
+description: "The Heel Hook is a rotational leg lock that loads the knee and ankle at once through the heel. It is attacked from tangles such as Ashi Garami or Saddle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Heel Hook",
-  "description": "Master the Heel Hook in BJJ. Complete safety-first guide covering inside/outside variations, setup from Ashi Garami positions, anatomical targets, and defensive counters.",
+  "description": "The Heel Hook is a rotational leg lock that loads the knee and ankle at once through the heel. It is attacked from tangles such as Ashi Garami or Saddle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Hook", "item": "https://bjjgraph.org/Submissions/Heel-Hook" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
   "@type": "DefinedTerm",
   "name": "Heel Hook",
   "description": "The Heel Hook is a rotational leg-lock submission that twists the heel to torque the knee and ankle ligaments simultaneously, attacked from Ashi Garami entanglements such as the saddle and 50-50, and existing in inside and outside variants.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

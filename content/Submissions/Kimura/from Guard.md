@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies."
+description: "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Guard",
-  "description": "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies.",
+  "description": "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@type": "DefinedTerm",
   "name": "Kimura from Guard",
   "description": "The Kimura from Guard is a figure-four shoulder lock applied from bottom guard positions that isolates and internally rotates the opponent's arm (wrist driven behind their back toward the lower back), threatening submission while doubling as a control hub for sweeps, back takes, and the Kimura trap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -202,7 +202,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 
 - **Jerking or spiking the submission with explosive, sudden force**
   - Consequence: Catastrophic shoulder injury including rotator cuff tears, dislocations, or spiral humerus fractures
-  - Correction: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, especially in training.
+  - Correction: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, in competition either.
 
 
 </section>
@@ -254,7 +254,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 
 - Grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure
 
-- Execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
+- Before the arm turns, execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
 
 - Stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking
 
@@ -273,7 +273,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 **Butterfly Guard Kimura**: From butterfly guard with underhook control, transition to Kimura grip when opponent attempts to defend the underhook. Use butterfly hooks to elevate and off-balance while applying the shoulder lock. This variation maintains more dynamic control than closed guard version. (When to use: In open guard situations where closed guard is not available, or when transitioning from butterfly sweeps that have been defended.)
 
 
-**Kimura Trap to Back Take**: When opponent defends the Kimura finish by rolling forward or turning into it, maintain the figure-four grip and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt. (When to use: Against experienced opponents who know how to defend the basic Kimura by rolling or turning. The trap concept turns their defense into your offense.)
+**Kimura Trap to Back Take**: When opponent defends the Kimura finish by rolling forward or turning into it, keep the figure-four grip closed without turning the arm and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt. (When to use: Against experienced opponents who know how to defend the basic Kimura by rolling or turning. The trap concept turns their defense into your offense.)
 
 
 **Triangle to Kimura Transition**: When opponent defends triangle choke by straightening their trapped arm, release the triangle and immediately transition to Kimura on the extended arm. The extended arm position makes it extremely difficult for them to defend the shoulder lock. (When to use: When triangle choke is defended with arm extension. The transition is seamless and capitalizes on their defensive posture.)

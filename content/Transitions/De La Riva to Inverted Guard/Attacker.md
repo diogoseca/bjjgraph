@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Inverted Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to invert from De La Riva Guard in BJJ. Attacking perspective with grips, inversion mechanics, berimbolo follow-ups, and neck-safety detail."
+description: "De La Riva to Inverted Guard is your route to the hips and back: push their knee with the hook, turn your chin and pull yourself underneath them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to invert from De La Riva Guard in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Inverted Guard Attacker",
-  "description": "How to invert from De La Riva Guard in BJJ. Attacking perspective with grips, inversion mechanics, berimbolo follow-ups, and neck-safety detail.",
+  "description": "De La Riva to Inverted Guard is your route to the hips and back: push their knee with the hook, turn your chin and pull yourself underneath them.",
   "alternateName": ["DLR Inversion", "De La Riva Invert"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "How to invert from De La Riva Guard in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

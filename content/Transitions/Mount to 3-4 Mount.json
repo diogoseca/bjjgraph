@@ -1,7 +1,7 @@
 {
   "name": "Mount to 3-4 Mount",
   "summary": "Mount to 3-4 Mount is a positional adjustment from standard mount where the top player extracts one leg and posts the foot outside the opponent's body, trading symmetric stability for faster entries to S-mount, armbars, and back takes.",
-  "description": "Master the Transition to 3-4 Mount from standard mount. Learn asymmetric leg repositioning, weight shifting mechanics, and setup conditions for this BJJ mount variation.",
+  "description": "Mount to 3-4 Mount loads your weight on one knee, then slides the other leg out and plants that foot outside their body, opening ways to S Mount.",
   "tags": [
     "bjj",
     "mount",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Mount to 3-4 Mount Attacker",
-    "description": "Complete guide to executing the Transition to 3-4 Mount from standard mount. Step-by-step mechanics for leg extraction, weight shifting, and maintaining control during the positional adjustment.",
+    "description": "The Mount to 3-4 Mount shift begins with a grip on the side you keep. Move your weight there, then draw the other knee out in an arc and post that foot.",
     "overview": "Executing the Transition to 3-4 Mount requires coordinating weight transfer, grip establishment, and leg extraction into a seamless movement that maintains constant pressure on the opponent throughout. The fundamental challenge is extracting one leg from inside mount configuration without creating a momentary gap that allows hip escape or knee insertion. Success depends on loading your weight onto the side that remains mounted before the extraction begins, ensuring the opponent bears maximum pressure precisely when your base is most vulnerable. This transition rewards patience and timing over speed—rushing the leg extraction is the most common cause of failure, while methodical weight shifting with grip-supported control produces consistent results at all levels.",
     "key_principles": [
       "Load weight onto the mounted side before extracting the opposite leg—the opponent must feel increased pressure, not decreased, during transition",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Mount to 3-4 Mount Defender",
-    "description": "Complete defensive guide against the Transition to 3-4 Mount. Learn recognition cues, timing windows for counter-movement, and techniques to prevent the positional adjustment or recover guard.",
+    "description": "Stopping Mount to 3-4 Mount starts when you feel their weight load one side. Frame and hip escape toward the leg coming out, before that foot is posted.",
     "overview": "Defending the Transition to 3-4 Mount requires recognizing the setup cues before the leg extraction begins and exploiting the brief window of reduced base stability during the transition. The defender's primary advantage is that any base change from the top player temporarily reduces their contact points and control pressure—this is the moment where defensive action has the highest success rate. The key defensive insight is that prevention is far easier than escape: stopping the transition before it completes requires significantly less energy and technical precision than escaping settled 3-4 Mount after the top player consolidates. Effective defense begins with reading the weight shift that precedes the extraction, then immediately attacking that moment with frames, hip escape, or knee insertion before the asymmetric base is established.",
     "key_principles": [
       "Recognize the pre-transition weight shift—when you feel pressure increase on one side, the opposite leg is about to extract",

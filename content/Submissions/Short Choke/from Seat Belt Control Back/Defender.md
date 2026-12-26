@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Seat Belt Control Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Short Choke from Seat Belt Control Back. Recognition cues, grip breaking protocols, escape sequences, and survival strategies from bottom position."
+description: "A tucked chin alone does not stop the Short Choke from Seat Belt Control Back. Watch their over arm and strip its hand before the lapel crosses your throat."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Short Choke from Seat Belt Control Back. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Seat Belt Control Back Defender",
-  "description": "Defend against the Short Choke from Seat Belt Control Back. Recognition cues, grip breaking protocols, escape sequences, and survival strategies from bottom position.",
+  "description": "A tucked chin alone does not stop the Short Choke from Seat Belt Control Back. Watch their over arm and strip its hand before the lapel crosses your throat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend against the Short Choke from Seat Belt Control Back. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back/Defender"
     }
   ]
 }

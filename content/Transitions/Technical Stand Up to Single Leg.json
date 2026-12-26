@@ -1,6 +1,6 @@
 {
   "name": "Technical Stand Up to Single Leg",
-  "description": "Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into offensive single leg takedown from turtle or seated positions.",
+  "description": "Technical Stand Up to Single Leg takes you from Turtle or seated to your feet. As they reach or step in, change level and wrap both arms round a leg.",
   "tags": [
     "bjj",
     "transition",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Technical Stand Up to Single Leg Attacker",
-    "description": "How to execute Technical Stand Up to Single Leg in BJJ. Attacking perspective with setup, execution steps, and counters for chaining standup into takedown.",
+    "description": "Technical Stand Up to Single Leg turns defence into a takedown. Post a hand, rise, square your hips to them and enter as their weight is adjusting.",
     "overview": "The Technical Stand Up to Single Leg from the attacker's perspective is about converting a disadvantaged turtle or seated position into a high-percentage takedown opportunity. The sequence demands precise base mechanics during the standup phase followed by explosive commitment during the single leg entry. The critical insight is that the standup itself creates the takedown opportunity: as you rise, the top player must transition from grounded control to standing engagement, and this adjustment window is where your penetration step lands. Mastering the timing between phases separates a reliable chain attack from two disconnected techniques. The attacker must read the opponent's weight distribution throughout, choosing between completing the single leg, switching to ankle pick, pulling guard, or entering leg entanglements based on the defensive reaction encountered.",
     "key_principles": [
       "Maintain strong base and posture throughout the standup sequence before committing to the attack",
@@ -430,7 +430,7 @@
   },
   "defender": {
     "name": "Technical Stand Up to Single Leg Defender",
-    "description": "How to defend the Technical Stand Up to Single Leg in BJJ. Recognition cues, counters, and strategies for shutting down standup-to-takedown chains.",
+    "description": "To counter Technical Stand Up to Single Leg, collapse their posting arm as they rise. If they shoot, sprawl onto their shoulders or whizzer and circle.",
     "overview": "Defending the Technical Stand Up to Single Leg requires a two-phase approach that mirrors the attacker's sequence. In the first phase, you must prevent or disrupt the technical standup itself by maintaining heavy top pressure, controlling grips, and collapsing their posting structure before they can rise. If the standup succeeds, the second phase demands rapid recognition of the incoming single leg and deployment of sprawl mechanics, whizzer control, or front headlock entries. The defender who understands both phases can shut down this chain at multiple points, either keeping the bottom player grounded or punishing their takedown attempt with counter-attacks. The most common defensive error is addressing only one phase: players who focus solely on preventing the standup often get caught by the explosive entry, while those who only prepare for the single leg allow easy standup transitions that give the attacker momentum and initiative.",
     "key_principles": [
       "Maintain heavy chest and shoulder pressure on turtle to prevent the initial standup from succeeding",

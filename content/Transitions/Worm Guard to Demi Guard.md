@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard to Demi Guard | BJJ Technique | BJJ Graph"
-description: "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Worm Guard to Demi Guard answers a passer who drives forward. With the collar held, the lapel runs behind their knee and a foot presses on its tail."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard to Demi Guard",
-  "description": "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Worm Guard to Demi Guard answers a passer who drives forward. With the collar held, the lapel runs behind their knee and a foot presses on its tail.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard to Demi Guard", "item": "https://bjjgraph.org/Transitions/Worm-Guard-to-Demi-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@type": "DefinedTerm",
   "name": "Worm Guard to Demi Guard",
   "description": "Worm Guard to Demi Guard establishes a gi lapel guard by arranging collar control, the lapel behind the passer's knee, and a foot on its tail while keeping the legs in front.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

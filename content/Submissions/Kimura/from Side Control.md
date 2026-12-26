@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Side Control in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Kimura from Side Control goes for the near arm under chest pressure. Lock the figure-four, lift the elbow and turn the arm behind the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Side Control in BJJ. Comprehensive guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Side Control",
-  "description": "Master the Kimura from Side Control in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Side Control goes for the near arm under chest pressure. Lock the figure-four, lift the elbow and turn the arm behind the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Side Control in BJJ. Comprehensive guide co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Side Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Side Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura from Side Control in BJJ. Comprehensive guide co
   "@type": "DefinedTerm",
   "name": "Kimura from Side Control",
   "description": "The Kimura from Side Control is a figure-four shoulder lock from the dominant side-control pin, isolating the opponent's near arm and combining elbow elevation with rotation of the forearm behind the back to torque the shoulder and force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -243,7 +243,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 
 - Time your explosive escape attempts during the attacker's transitions between control phases, when their weight distribution shifts
 
-- Never allow both elevation and rotation to be applied simultaneously - block one vector and the submission cannot finish
+- Never allow both elevation and rotation to be applied simultaneously - block one of them early, and tap when the shoulder is loaded and you cannot stop it
 
 - Accept the loss of side control position if necessary to save the arm - guard recovery is always preferable to shoulder injury
 
@@ -267,7 +267,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 
 - Turn into the attacker to reduce shoulder rotation, fight the grip to break the figure-four, and recover to closed guard or half guard as the attacker's base is disrupted
 
-- Bridge explosively toward the Kimura side when the attacker shifts weight to finish, using the reversal momentum to break free and recover guard or achieve top position
+- Before the arm turns, bridge explosively toward the Kimura side when the attacker shifts weight, using the reversal momentum to break free and recover guard or achieve top position
 
 - Straighten the arm to break the figure-four grip structure, immediately reconnect the elbow to the ribs, and use the reset to initiate standard side control escape sequences
 
@@ -283,7 +283,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 **Far-Side Kimura from Side Control**: Attack the opponent's far arm (the arm away from you) by using an underhook or controlling their far wrist, then establishing the figure-four grip across their body. This variation works well when opponent is defending their near arm strongly. (When to use: When opponent is protecting their near arm by keeping elbow tight to body, or when transitioning from north-south position)
 
 
-**Rolling Kimura Finish**: If opponent successfully turns into you to defend, maintain the figure-four grip and perform a forward roll over your shoulder while keeping the grip tight. This transitions to a different angle where you finish the Kimura from top with your body weight driving their arm. (When to use: When opponent commits to turning into you as their primary defense, or when you want to transition to a more secure finishing position)
+**Rolling Kimura Finish**: If opponent successfully turns into you to defend, keep the figure-four grip closed and perform a forward roll over your shoulder without turning their arm: the roll itself loads the shoulder. This brings you to a different angle, where you finish the Kimura slowly from top. (When to use: When opponent commits to turning into you as their primary defense, or when you want to transition to a more secure finishing position)
 
 
 **Kimura to Back Take Transition**: Use the Kimura grip as a handle to control the opponent while they defend. As they turn to defend the shoulder lock, follow their movement and establish hooks for back control, maintaining the Kimura grip as a control position. (When to use: When opponent is effectively defending the submission but creating back exposure, or when pursuing positional dominance over immediate submission)

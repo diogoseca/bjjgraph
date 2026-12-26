@@ -31,6 +31,12 @@ import { journey } from "../dsl"
  * pixel differential (it first SURVIVED a strip that sampled above the row's left side, so the
  * differential now covers the whole row and its margin); the escape base made a constant 0.4 — red on
  * the triangle (40 != 35).
+ *
+ * THE PICTURES ARE OF A HAND AT REST AND IN SIGHT. Since v1.422.0 a first opening keeps its board out of sight until it is whole, and
+ * since v1.425.2 the cards travel for a quarter second when the win chances land. Two pictures of a hidden row are equal whatever it
+ * gives off, and two of a travelling one differ with no light at all. So the board is waited for, then the cards; and the same measure
+ * is asked for the row itself, which must be seen to go when it is taken away. Measured before (20 takes with a glow on the row): the
+ * row stood at opacity 0 in 13 and the glow went unseen; with the board waited for it was seen in 20 of 20 (1.2 against 0).
  */
 
 const URL_SULOEV = "/Submissions/Suloev-Stretch/from-Half-Guard/Attacker"
@@ -46,15 +52,17 @@ async function attack(page: Page, url: string) {
 
 /** Mean |RGB difference| (0-255) over the row and a 30px margin round it, live vs with the beacon
  *  class removed: any light the beacon adds — a box-shadow band outside the row, or a filter round the
- *  cards — shows up here, whatever property draws it. */
-async function regionDelta(page: Page) {
+ *  cards — shows up here, whatever property draws it. `row`: live vs with the whole row out of sight. */
+async function regionDelta(page: Page, what: "beacon" | "row" = "beacon") {
   const box = (await page.locator(".ng-optionrow").boundingBox())!, vw = page.viewportSize()!.width
   const clip = { x: 0, y: Math.max(0, Math.round(box.y - 30)), width: vw, height: Math.round(box.height + 60) }
   const shot = async () => (await page.screenshot({ clip })).toString("base64")
   const live = await shot()
-  await page.evaluate(() => document.querySelector(".ng-optionrow")!.classList.remove("ng-beacon"))
+  const put = (on: boolean) => page.evaluate(([what, on]) => { const row = document.querySelector(".ng-optionrow") as HTMLElement
+    if (what === "row") row.style.visibility = on ? "" : "hidden"; else row.classList.toggle("ng-beacon", on as boolean) }, [what, on] as const)
+  await put(false)
   const control = await shot()
-  await page.evaluate(() => document.querySelector(".ng-optionrow")!.classList.add("ng-beacon"))
+  await put(true)
   return page.evaluate(async ([a, b]) => {
     const px = async (b64: string) => {
       const img = new Image(); img.src = "data:image/png;base64," + b64; await img.decode()
@@ -69,7 +77,7 @@ async function regionDelta(page: Page) {
 
 test("a submission's hand keeps its beacon state but not its light, like every other hand", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
-  await attack(page, URL_SULOEV)
+  const j = await attack(page, URL_SULOEV)
   const row = await page.evaluate(() => {
     const a = (window as any).__neural, el = document.querySelector(".ng-optionrow") as HTMLElement, cs = getComputedStyle(el)
     return { at: a.nodes[a.currentPos].t, beacon: a.beaconState()?.target, attr: el.getAttribute("data-beacon"), cls: el.classList.contains("ng-beacon"),
@@ -84,11 +92,16 @@ test("a submission's hand keeps its beacon state but not its light, like every o
   // ...and gives off no light
   expect(row.anim, "the row does not run the beacon animation").toBe("none")
   expect(row.shadow, "the row casts no shadow").toBe("none")
+  await expect.poll(async () => { await j.advance(250); return page.evaluate(() => (window as any).__neural.wrapRef.current.dataset.ngOpen ?? "in sight") },
+    { message: "premise: the opening has brought its board", timeout: 30_000 }).toBe("in sight")
   // values settled first, so nothing repaints between the two shots but the beacon itself
   await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural, s = a._choiceValues?.snapshot()
     return !!(s && s.handId === a._choiceHandId && ["ready", "bounded"].includes(s.status)) }), { timeout: 120_000 }).toBe(true)
+  // ...and the cards lie still: the hand and the opponent's threats sort in the task that sets that status (`_slideCards`)
+  await page.waitForFunction(() => (window as any).__neural._optionCards.every((c: any) => ["none", "0px"].includes(getComputedStyle(c.card).translate)), null, { timeout: 10_000 })
   const delta = await regionDelta(page)
   expect(delta, "the row and its surroundings look the same with and without the beacon (mean channel delta)").toBeLessThan(0.5)
+  expect(await regionDelta(page, "row"), "premise: the row is in the pictures (without it they differ; 6.4 as measured)").toBeGreaterThan(3)
 })
 
 test("an opponent escape's Odds is its submission's own complement, not a constant", async ({ page }) => {

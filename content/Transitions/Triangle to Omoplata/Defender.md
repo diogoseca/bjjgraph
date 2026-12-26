@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle to Omoplata in BJJ. Recognition cues, defensive options, and escape strategies when opponent converts triangle to omoplata."
+description: "When Triangle to Omoplata starts, their triangle must unlock. Use that window to pull your elbow to your hip, roll forward over the shoulder or drive back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle to Omoplata in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Omoplata Defender",
-  "description": "How to defend against Triangle to Omoplata in BJJ. Recognition cues, defensive options, and escape strategies when opponent converts triangle to omoplata.",
+  "description": "When Triangle to Omoplata starts, their triangle must unlock. Use that window to pull your elbow to your hip, roll forward over the shoulder or drive back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Triangle to Omoplata in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

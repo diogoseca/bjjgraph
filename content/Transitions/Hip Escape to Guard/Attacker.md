@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Hip Escape to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Gift Wrap Bottom."
+description: "In Hip Escape to Guard, you begin with one arm trapped by the Gift Wrap. Your free hand guards your neck while your hips do the work of making space."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Hip Escape to Guard in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Guard Attacker",
-  "description": "How to execute Hip Escape to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Gift Wrap Bottom.",
+  "description": "In Hip Escape to Guard, you begin with one arm trapped by the Gift Wrap. Your free hand guards your neck while your hips do the work of making space.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Hip Escape to Guard in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

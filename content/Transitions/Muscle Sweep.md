@@ -4,7 +4,7 @@
 
 ---
 title: "Muscle Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, grip mechanics, hip angle creation, explosive timing, and defensive counter-strategies."
+description: "The Muscle Sweep from Closed Guard uses collar and sleeve grips. Break their posture, angle your hips, then lift and pull to roll them and land in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Muscle Sweep",
-  "description": "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, grip mechanics, hip angle creation, explosive timing, and defensive counter-strategies.",
+  "description": "The Muscle Sweep from Closed Guard uses collar and sleeve grips. Break their posture, angle your hips, then lift and pull to roll them and land in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Muscle Sweep", "item": "https://bjjgraph.org/Transitions/Muscle-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, g
   "@type": "DefinedTerm",
   "name": "Muscle Sweep",
   "description": "The Muscle Sweep is a fundamental Closed Guard sweep where the bottom player breaks the opponent's posture, controls the collar and sleeve, then drives them over with coordinated hip elevation and an upper-body pull to land in Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

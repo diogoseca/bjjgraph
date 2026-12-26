@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Front Headlock to Anaconda threads your choking arm across their neck with their near arm inside. Lock a figure four, roll to your back and squeeze."
 ---
 
 
@@ -27,7 +27,7 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
     {
       "@type": "HowToStep",
       "name": "Thread choking arm across neck",
-      "text": "Release your headlock grip and immediately thread your choking-side arm (same side as their trapped head) deep across their neck. Your forearm should cross their throat with your elbow traveling past their far shoulder. Drive your shoulder forward to help your arm slide deeper, ensuring maximum depth of penetration. Your bicep should be on one side of their neck and your forearm on the other, creating the choking mechanism.",
+      "text": "Release your headlock grip and immediately thread your choking-side arm (same side as their trapped head) deep across their neck. Your forearm should pass under their chin and past the windpipe, with your elbow traveling past their far shoulder. Drive your shoulder forward to help your arm slide deeper, ensuring maximum depth of penetration. Your bicep should be on one side of their neck and your forearm on the other, creating the choking mechanism.",
       "position": 2
     },
     {
@@ -45,19 +45,19 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
     {
       "@type": "HowToStep",
       "name": "Initiate rolling motion",
-      "text": "Step your leg over opponent's back (the leg on your choking-arm side) and begin rolling toward your choking arm. Drive off your non-choking-side leg to generate explosive rotational momentum. As you roll, pull opponent with you using your locked arms while tucking your chin and looking toward your hip. The roll should be smooth and controlled, bringing opponent's body on top of yours while your arms maintain constant squeezing pressure.",
+      "text": "Step your leg over opponent's back (the leg on your choking-arm side) and begin rolling toward your choking arm. Drive off your non-choking-side leg to start the roll. As you roll, take opponent with you by their trapped arm and shoulder, not by the neck, while tucking your chin and looking toward your hip. The roll should be smooth and controlled, bringing opponent's body on top of yours while your arms hold the loop without squeezing.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Establish bottom position and adjust pressure",
-      "text": "Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enclosed in your figure-four grip. Immediately make micro-adjustments: pull your elbows tighter together, drive your choking-side shoulder toward their opposite hip to create angle, and arch your back slightly to apply maximum pressure. Your legs can grapevine their legs or hook their hips for additional control. Focus on eliminating any space between your arms and their neck.",
+      "text": "Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enclosed in your figure-four grip. Immediately make micro-adjustments: bring your elbows together and your choking-side shoulder toward their opposite hip to create angle. Your legs can grapevine their legs or hook their hips for additional control. Focus on eliminating any space between your arms and their neck.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Finish the choke",
-      "text": "Apply the finish by simultaneously squeezing your elbows together, driving your choking-side shoulder forward and down, and expanding your chest. The pressure should come from your entire upper body, not just your arms. The choke works by compressing both the carotid artery on one side and creating intense shoulder pressure that rotates their head, cutting off blood flow. Maintain control until opponent taps, being prepared to release immediately upon submission signal.",
+      "text": "Apply the finish slowly by bringing your elbows together, your choking-side shoulder forward and down, and expanding your chest. The pressure should come from your entire upper body, not just your arms. The choke works by compressing one side of the neck with your arm and the other with their own trapped shoulder; it does not turn the head. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
       "name": "What makes the anaconda work mechanically, and how does the roll enhance those principles?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The anaconda's effectiveness comes from several biomechanical principles: (1) The figure-four arm configuration creates an enclosed loop around the neck that tightens when elbows are squeezed together, (2) The trapped arm forces the opponent's shoulder into their own neck, adding pressure, (3) The rolling motion uses momentum and body weight to eliminate space and spiral the choke tighter, (4) The bottom position post-roll allows use of back arch and chest expansion to maximize pressure. The roll itself transforms a control position into a submission by dramatically reducing the space within the choke loop while simultaneously using rotational force to overcome defensive resistance. The spiral effect created by rolling makes it nearly impossible to defend once properly executed."
+        "text": "The anaconda's effectiveness comes from several biomechanical principles: (1) The figure-four arm configuration creates an enclosed loop around the neck that tightens when elbows are squeezed together, (2) The trapped arm forces the opponent's shoulder into their own neck, adding pressure, (3) The rolling motion takes the space out of the loop and brings your body to the finishing angle, (4) The bottom position post-roll lets your chest close the choke slowly. The roll itself transforms a control position into a submission by reducing the space within the choke loop. Do not squeeze while both of you turn: their weight is moving on their neck. Close the choke slowly after the roll."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Anaconda Attacker",
-  "description": "How to execute Front Headlock to Anaconda in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Front Headlock to Anaconda threads your choking arm across their neck with their near arm inside. Lock a figure four, roll to your back and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -245,7 +245,7 @@ This transition has become a staple in modern no-gi grappling and MMA, where the
 - Establish deep head control with shoulder driving opponent's head down and to the side
 - Thread choking arm deeply across opponent's neck, ensuring elbow passes beyond far shoulder
 - Secure figure-four grip before initiating roll, with palm-to-palm or Gable grip configuration
-- Roll toward your choking arm side, using hip explosion to generate momentum and tighten choke
+- Roll toward your choking arm side, turning smoothly from the hips, with the loop closed but not squeezed until the roll is over
 - Maintain shoulder pressure throughout transition to prevent opponent from creating defensive space
 - Control opponent's near arm by trapping it with your choking arm or pinning it with your body
 - Adjust body angle post-roll to maximize pressure and cut off escape routes
@@ -276,12 +276,12 @@ This transition has become a staple in modern no-gi grappling and MMA, where the
 <p class="section-subtitle">How do you execute Front Headlock to Anaconda step by step?</p>
 
 1. **Establish front headlock control**: From opponent's turtle or standing bent-over position, secure front headlock by wrapping your arm around their head and neck. Drive your shoulder into the side of their head, forcing it down and to the side. Your chest should be heavy on their upper back and shoulders, preventing upward movement. Control their posture by pulling their head toward your hip while maintaining downward pressure.
-2. **Thread choking arm across neck**: Release your headlock grip and immediately thread your choking-side arm (same side as their trapped head) deep across their neck. Your forearm should cross their throat with your elbow traveling past their far shoulder. Drive your shoulder forward to help your arm slide deeper, ensuring maximum depth of penetration. Your bicep should be on one side of their neck and your forearm on the other, creating the choking mechanism.
+2. **Thread choking arm across neck**: Release your headlock grip and immediately thread your choking-side arm (same side as their trapped head) deep across their neck. Your forearm should pass under their chin and past the windpipe, with your elbow traveling past their far shoulder. Drive your shoulder forward to help your arm slide deeper, ensuring maximum depth of penetration. Your bicep should be on one side of their neck and your forearm on the other, creating the choking mechanism.
 3. **Trap opponent's near arm**: As you thread your choking arm, use your body weight and positioning to trap their near arm (the arm closest to you). Either scoop their arm with your threading motion, capturing it within your choking arm's embrace, or pin it to their body with your chest and shoulder. This trapped arm is critical—it prevents them from posting during the roll and creates the characteristic 'anaconda' position where their own arm contributes to the choke.
 4. **Secure figure-four grip**: Reach your non-choking arm underneath opponent's body and grab your own choking-side wrist, bicep, or hand to complete the figure-four configuration. Common grips include Gable grip (palm-to-palm), wrist-to-wrist, or grabbing your own bicep. Pull your elbows tight together, creating an enclosed loop around their neck and trapped arm. Before rolling, ensure the grip is solid and your choking forearm is positioned correctly across their carotid artery.
-5. **Initiate rolling motion**: Step your leg over opponent's back (the leg on your choking-arm side) and begin rolling toward your choking arm. Drive off your non-choking-side leg to generate explosive rotational momentum. As you roll, pull opponent with you using your locked arms while tucking your chin and looking toward your hip. The roll should be smooth and controlled, bringing opponent's body on top of yours while your arms maintain constant squeezing pressure.
-6. **Establish bottom position and adjust pressure**: Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enclosed in your figure-four grip. Immediately make micro-adjustments: pull your elbows tighter together, drive your choking-side shoulder toward their opposite hip to create angle, and arch your back slightly to apply maximum pressure. Your legs can grapevine their legs or hook their hips for additional control. Focus on eliminating any space between your arms and their neck.
-7. **Finish the choke**: Apply the finish by simultaneously squeezing your elbows together, driving your choking-side shoulder forward and down, and expanding your chest. The pressure should come from your entire upper body, not just your arms. The choke works by compressing both the carotid artery on one side and creating intense shoulder pressure that rotates their head, cutting off blood flow. Maintain control until opponent taps, being prepared to release immediately upon submission signal.
+5. **Initiate rolling motion**: Step your leg over opponent's back (the leg on your choking-arm side) and begin rolling toward your choking arm. Drive off your non-choking-side leg to start the roll. As you roll, take opponent with you by their trapped arm and shoulder, not by the neck, while tucking your chin and looking toward your hip. The roll should be smooth and controlled, bringing opponent's body on top of yours while your arms hold the loop without squeezing.
+6. **Establish bottom position and adjust pressure**: Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enclosed in your figure-four grip. Immediately make micro-adjustments: bring your elbows together and your choking-side shoulder toward their opposite hip to create angle. Your legs can grapevine their legs or hook their hips for additional control. Focus on eliminating any space between your arms and their neck.
+7. **Finish the choke**: Apply the finish slowly by bringing your elbows together, your choking-side shoulder forward and down, and expanding your chest. The pressure should come from your entire upper body, not just your arms. The choke works by compressing one side of the neck with your arm and the other with their own trapped shoulder; it does not turn the head. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.
 
 
 </section>
@@ -308,7 +308,7 @@ This transition has become a staple in modern no-gi grappling and MMA, where the
 - **Opponent turns toward you and steps over your head to escape the roll** (Effectiveness: High) - Your Response: Prevent by keeping chest heavy on their shoulders and controlling their hips during setup phase. If they begin stepping over, quickly transition to Darce choke or abandon the roll and take back control instead. → Leads to [[Positions/Front Headlock]]
 - **Opponent keeps their near arm tight to their body, preventing you from trapping it** (Effectiveness: High) - Your Response: Use your chest pressure to pry their arm away from their body, or switch to alternative attacks like guillotine or Darce choke that don't require the trapped arm. You can also wait for them to post or move, creating opportunity to capture the arm. → Leads to [[Positions/Front Headlock]]
 - **Opponent stands up explosively before you can secure the figure-four grip** (Effectiveness: Medium) - Your Response: Maintain head control and immediately snap them back down, or transition to standing front headlock attacks. If they fully stand, switch to takedown mode or guillotine attack rather than forcing the anaconda. → Leads to [[Positions/Front Headlock]]
-- **Opponent rolls through with you and escapes to top position, reversing the exchange** (Effectiveness: Medium) - Your Response: Prevent by securing figure-four grip completely before rolling. If they begin counter-rolling, tighten your grip and use your legs to control their hips and prevent their rotation. Maintain back arch to keep pressure on the choke. → Leads to [[Positions/Front Headlock]]
+- **Opponent rolls through with you and escapes to top position, reversing the exchange** (Effectiveness: Medium) - Your Response: Prevent by securing figure-four grip completely before rolling. If they begin counter-rolling, keep the grip without squeezing and use your legs to control their hips and prevent their rotation. Close the choke only once both of you are still. → Leads to [[Positions/Front Headlock]]
 - **Opponent creates space by pushing their hips away during the roll** (Effectiveness: Low) - Your Response: Use your legs to hook their hips or grapevine their legs immediately after the roll. Pull them tighter into your chest and adjust your shoulder angle to close any gaps. Space is the enemy—eliminate it immediately. → Leads to [[Positions/Front Headlock]]
 
 
@@ -395,7 +395,7 @@ Practice technique against fresh, fully-resisting opponents in competition-style
 
 <p class="section-subtitle">What are the safety concerns for Front Headlock to Anaconda?</p>
 
-⚠️ CRITICAL SAFETY NOTICE: The anaconda choke is a blood choke that can cause unconsciousness in 3-8 seconds if applied with full force. During training, apply pressure gradually over 3-5 seconds minimum to allow partner adequate time to recognize the submission and tap. Monitor partner continuously throughout application and release IMMEDIATELY upon any tap signal (hand, foot, verbal, or loss of resistance). Before rolling, ensure adequate mat space in all directions to avoid rolling partner into obstacles, walls, or off the mat. The rolling motion can disorient both practitioners—maintain awareness of surroundings throughout execution. When practicing as the person being choked, tap early and clearly at the first sign of pressure or discomfort. Do not attempt to 'tough it out' or test your limits with chokes—this serves no training purpose and risks injury. If applying choke causes partner's face to rapidly change color or they make unusual sounds, release immediately even without a tap. Both partners share responsibility for safe training: the person applying must control pressure and release quickly, while the person receiving must tap appropriately and communicate any concerns. Never hold a choke after resistance stops. In competition, judges and referees monitor choke safety, but in training you are your partner's primary safety monitor.
+⚠️ CRITICAL SAFETY NOTICE: The anaconda choke is a blood choke that can cause unconsciousness in 3-8 seconds if applied with full force. Apply pressure gradually over 3-5 seconds minimum to allow partner adequate time to recognize the submission and tap. Monitor partner continuously throughout application and release IMMEDIATELY upon any tap signal (hand, foot, verbal, or loss of resistance). Before rolling, ensure adequate mat space in all directions to avoid rolling partner into obstacles, walls, or off the mat. The rolling motion can disorient both practitioners—maintain awareness of surroundings throughout execution. When practicing as the person being choked, tap early and clearly at the first sign of pressure or discomfort. Do not attempt to 'tough it out' or test your limits with chokes—this serves no training purpose and risks injury. If applying choke causes partner's face to rapidly change color or they make unusual sounds, release immediately even without a tap. Both partners share responsibility for safe training: the person applying must control pressure and release quickly, while the person receiving must tap appropriately and communicate any concerns. Never hold a choke after resistance stops. In competition, judges and referees monitor choke safety, but in training you are your partner's primary safety monitor.
 
 </section>
 

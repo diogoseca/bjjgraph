@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Deep Half Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Jailbreak to Deep Half Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Jailbreak to Deep Half Entry turns your roll into a dive when their hips go back. Lower your hips, face upward and put your head by their far hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Jailbreak to Deep Half Entry in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Deep Half Entry Attacker",
-  "description": "How to execute Jailbreak to Deep Half Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Jailbreak to Deep Half Entry turns your roll into a dive when their hips go back. Lower your hips, face upward and put your head by their far hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Jailbreak to Deep Half Entry in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

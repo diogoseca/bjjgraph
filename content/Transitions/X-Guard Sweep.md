@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master X-Guard Sweep in BJJ. Complete technical guide with step-by-step execution from X-Guard to Mount or Side Control with leverage-based off-balancing."
+description: "The X-Guard Sweep pulls on their ankle while your hooks lift a standing opponent. Rotate until they fall, then follow them up into a passing stance."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master X-Guard Sweep in BJJ. Complete technical guide with step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Sweep",
-  "description": "Master X-Guard Sweep in BJJ. Complete technical guide with step-by-step execution from X-Guard to Mount or Side Control with leverage-based off-balancing.",
+  "description": "The X-Guard Sweep pulls on their ankle while your hooks lift a standing opponent. Rotate until they fall, then follow them up into a passing stance.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master X-Guard Sweep in BJJ. Complete technical guide with step-by
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard Sweep", "item": "https://bjjgraph.org/Transitions/X-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master X-Guard Sweep in BJJ. Complete technical guide with step-by
   "@type": "DefinedTerm",
   "name": "X-Guard Sweep",
   "description": "The X-Guard Sweep is a high-percentage bottom-position sweep that elevates a standing opponent's trapped leg with the inside hook while controlling their other leg, destroying their base so you come up to a dominant top passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

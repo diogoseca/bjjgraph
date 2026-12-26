@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Pass | BJJ Technique | BJJ Graph"
-description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing from Half Guard Top to Side Control with systematic connection and leg clearing mechanics."
+description: "With the Body Lock Pass you clasp your hands behind their back in Half Guard, flatten them, then free your trapped leg and arrive in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Pass",
-  "description": "Master the Body Lock Pass in BJJ. Step-by-step pressure passing from Half Guard Top to Side Control with systematic connection and leg clearing mechanics.",
+  "description": "With the Body Lock Pass you clasp your hands behind their back in Half Guard, flatten them, then free your trapped leg and arrive in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock Pass", "item": "https://bjjgraph.org/Transitions/Body-Lock-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing fr
   "@type": "DefinedTerm",
   "name": "Body Lock Pass",
   "description": "The Body Lock Pass is a pressure-passing technique from half guard top in which the passer clasps both hands behind the opponent's back to eliminate framing space, flattens them, then clears the trapped leg to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

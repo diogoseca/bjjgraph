@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Ten Finger Guillotine Variation. Step-by-step grip transition, finishing compression, and counters to common defensive responses from top guillotine control."
+description: "The Ten Finger Guillotine Variation means letting go of a grip to lace your fingers. Sprawl harder first, with your hips pressing and their head controlled."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
     {
       "@type": "HowToStep",
       "name": "Position choking arm depth",
-      "text": "Adjust your choking arm so the blade of the wrist or forearm sits directly across the front of the opponent's throat, targeting the trachea. Ensure the arm is threaded deep enough that your bicep contacts the side of their neck, creating the proper channel for the ten finger cage.",
+      "text": "Adjust your choking arm so that the wrist passes the opponent's windpipe and lies under the jaw on the far side of the neck. Ensure the arm is threaded deep enough that your bicep contacts the near side of their neck, creating the proper channel for the ten finger cage.",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
     {
       "@type": "HowToStep",
       "name": "Release and reconfigure grip",
-      "text": "Release your current grip configuration while maintaining forearm pressure against the throat. Bring both hands together on the far side of the opponent's neck, interlacing all ten fingers in a tight ball with fingers meshing past the second knuckle and palms facing each other.",
+      "text": "Release your current grip configuration while the forearm stays in place under the chin. Bring both hands together on the far side of the opponent's neck, interlacing all ten fingers in a tight ball with fingers meshing past the second knuckle and palms facing each other.",
       "position": 4
     },
     {
@@ -51,7 +51,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
     {
       "@type": "HowToStep",
       "name": "Apply finishing compression",
-      "text": "Arch your back while driving your hips forward and pulling the locked grip toward your sternum. The compression comes from the combination of structural grip tightness and full-body mechanical advantage. Walk your feet toward the opponent if needed to tighten the closing angle of the choke.",
+      "text": "Bring your hips forward and your chest up while slowly pulling the locked grip toward your sternum. The compression comes from the combination of structural grip tightness and full-body mechanical advantage. Walk your feet toward the opponent first if you need a better angle. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "name": "What prerequisites must exist before attempting the ten finger grip switch from guillotine control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You need stable top position with hip pressure preventing opponent movement, your choking arm must be deep enough that the forearm blade sits across the throat, the opponent's posture must be fully broken with head below hip level, and you need sufficient positional control that a momentary grip release will not allow them to posture up or extract their head."
+        "text": "You need stable top position with hip pressure preventing opponent movement, your choking arm must be deep enough that the wrist is past the windpipe, the opponent's posture must be fully broken with head below hip level, and you need sufficient positional control that a momentary grip release will not allow them to posture up or extract their head."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "name": "Which mechanical detail of the ten finger interlace most determines whether you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The depth of the finger interlace is paramount. Fingers should mesh together past the second knuckle, creating a solid structural cage rather than a superficial fingertip connection. Shallow interlace allows the grip to slip under pressure, while deep interlace creates a lock that actually strengthens under load. The grip should be compact and tight against the throat before any squeezing begins."
+        "text": "The depth of the finger interlace is paramount. Fingers should mesh together past the second knuckle, creating a solid structural cage rather than a superficial fingertip connection. Shallow interlace allows the grip to slip under pressure, while deep interlace creates a lock that actually strengthens under load. The grip should be compact and close to the neck before any squeezing begins."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "name": "What are the most common failure points when attempting this variation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three primary failure points are releasing the original grip before stabilizing position with hip pressure, allowing the opponent to posture during the grip transition window, and interlacing fingers too shallow so the grip slides apart under resistance. A fourth common failure is neglecting to re-seat the forearm blade against the throat after the grip change, resulting in pressure against the chin or jaw rather than the neck structures."
+        "text": "The three primary failure points are releasing the original grip before stabilizing position with hip pressure, allowing the opponent to posture during the grip transition window, and interlacing fingers too shallow so the grip slides apart under resistance. A fourth common failure is neglecting to re-seat the forearm under the chin after the grip change, resulting in pressure against the chin, the jaw or the windpipe rather than the sides of the neck."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "name": "In which direction should the primary finishing force be applied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary force vector is a backward pull toward your own sternum combined with an upward arch of your back. This creates a closing mechanism where the forearm blade drives into the throat while the interlaced grip acts as the anchor point. Avoid pulling sideways or lifting away from your body, as this reduces the mechanical advantage and allows space for the opponent to breathe or adjust their defensive position."
+        "text": "The primary force vector is a backward pull toward your own sternum combined with your hips forward and your chest tall, slowly. This closes your forearm and upper arm on the two sides of the neck while the interlaced grip acts as the anchor point. Avoid pulling sideways or lifting away from your body, as this brings the forearm onto the windpipe and allows the opponent to adjust their defensive position."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation Attacker",
-  "description": "Master the attacking mechanics of the Ten Finger Guillotine Variation. Step-by-step grip transition, finishing compression, and counters to common defensive responses from top guillotine control.",
+  "description": "The Ten Finger Guillotine Variation means letting go of a grip to lace your fingers. Sprawl harder first, with your hips pressing and their head controlled.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -239,9 +239,9 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 <p class="section-subtitle">What are the key principles for executing Ten Finger Guillotine Variation?</p>
 
 - Maintain constant head control and hip pressure throughout the grip transition to prevent any escape opportunity
-- Interlace fingers deeply past the second knuckle with wrist blade positioned across the trachea before beginning compression
+- Interlace fingers deeply past the second knuckle with the wrist past the windpipe and under the jaw before beginning compression
 - Stabilize base with increased sprawl pressure before committing to the grip change to ensure positional security
-- Apply finishing pressure through back arch and hip drive rather than isolated arm strength for sustainable compression
+- Close the choke slowly with hips forward and chest tall rather than isolated arm strength; once it is closed, hold it and do not add to it
 - Keep elbows tight to your body to eliminate space between the grip cage and the opponent's neck
 - Time the grip switch when opponent's defensive attention is focused on the current choke threat rather than position
 
@@ -255,7 +255,7 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 <p class="section-subtitle">What do you need before attempting Ten Finger Guillotine Variation?</p>
 
 - Established guillotine control from top position with opponent's head securely trapped below hip level
-- Choking arm positioned deep enough that the forearm blade sits directly across the front of the throat
+- Choking arm positioned deep enough that the wrist is past the windpipe on the far side of the neck
 - Stable base with hips driving forward and legs sprawled back to prevent opponent movement during grip change
 - Opponent's posture fully broken with defensive focus on the existing choke rather than positional escape
 
@@ -269,11 +269,11 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 <p class="section-subtitle">How do you execute Ten Finger Guillotine Variation step by step?</p>
 
 1. **Verify control stability**: Confirm your guillotine control is secure with hip pressure driving the opponent's head down. Your weight should be distributed forward through your chest and hips, preventing any opportunity for the opponent to posture or create space during the upcoming grip change.
-2. **Position choking arm depth**: Adjust your choking arm so the blade of the wrist or forearm sits directly across the front of the opponent's throat, targeting the trachea. Ensure the arm is threaded deep enough that your bicep contacts the side of their neck, creating the proper channel for the ten finger cage.
+2. **Position choking arm depth**: Adjust your choking arm so that the wrist passes the opponent's windpipe and lies under the jaw on the far side of the neck. Ensure the arm is threaded deep enough that your bicep contacts the near side of their neck, creating the proper channel for the ten finger cage.
 3. **Increase positional pressure**: Drive your hips forward and sprawl your legs back to maximize downward pressure on the opponent. This temporary increase in positional control compensates for the brief vulnerability created during the grip transition and prevents the opponent from exploiting the switch.
-4. **Release and reconfigure grip**: Release your current grip configuration while maintaining forearm pressure against the throat. Bring both hands together on the far side of the opponent's neck, interlacing all ten fingers in a tight ball with fingers meshing past the second knuckle and palms facing each other.
+4. **Release and reconfigure grip**: Release your current grip configuration while the forearm stays in place under the chin. Bring both hands together on the far side of the opponent's neck, interlacing all ten fingers in a tight ball with fingers meshing past the second knuckle and palms facing each other.
 5. **Lock the ten finger cage**: Once fingers are fully interlaced, squeeze hands together and pull the locked grip tight against your chest. The interlaced fingers create a structural cage around the neck that distributes force across all ten digits, making the grip extremely difficult to break even against vigorous hand fighting.
-6. **Apply finishing compression**: Arch your back while driving your hips forward and pulling the locked grip toward your sternum. The compression comes from the combination of structural grip tightness and full-body mechanical advantage. Walk your feet toward the opponent if needed to tighten the closing angle of the choke.
+6. **Apply finishing compression**: Bring your hips forward and your chest up while slowly pulling the locked grip toward your sternum. The compression comes from the combination of structural grip tightness and full-body mechanical advantage. Walk your feet toward the opponent first if you need a better angle. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.
 7. **Follow through with sustained pressure**: Maintain constant compression while making micro-adjustments to angle and pressure. If the opponent turns their head, follow with your hip angle. If they attempt to create space with their arms, use your sprawled legs to drive more weight forward. Sustained structural pressure is the key to finishing.
 
 
@@ -300,8 +300,8 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 
 - **Opponent postures up explosively during the grip transition window** (Effectiveness: High) - Your Response: Abort the grip change and re-establish your previous grip immediately. If they create significant posture, follow their movement and drive them back down with hip pressure before reattempting. Speed of grip transition is critical to closing this window. → Leads to [[Positions/Closed Guard]]
 - **Opponent hand fights vigorously to prevent finger interlace or separate locked fingers** (Effectiveness: Medium) - Your Response: Complete the interlace as rapidly as possible and tighten against your chest before they can separate your hands. If they successfully prevent the lock, return to your original grip configuration rather than fighting for a compromised interlace. → Leads to [[Positions/Guillotine Control]]
-- **Opponent tucks chin deeply to block trachea access and reduce choking surface area** (Effectiveness: Medium) - Your Response: The ten finger grip can still apply significant compression even against a chin tuck because the cage structure wraps around the entire neck circumference. Drive your forearm blade behind the chin crease and increase back arch to compress the carotid arteries rather than the trachea. → Leads to [[Positions/Guillotine Control]]
-- **Opponent turns shoulder into you and drives forward to relieve angle of choking pressure** (Effectiveness: Low) - Your Response: Follow their rotation with hip adjustment and use their forward drive against them by pulling the ten finger grip tighter as they compress into you. Their turn may also expose them to anaconda or darce transitions if the guillotine grip is compromised. → Leads to [[Positions/Guillotine Control]]
+- **Opponent tucks chin deeply to block trachea access and reduce choking surface area** (Effectiveness: Medium) - Your Response: The ten finger grip can still apply significant compression even against a chin tuck because the cage structure wraps around the entire neck circumference. Bring your forearm behind the chin crease to the side of the neck, so that it compresses the carotid arteries rather than the trachea. If it does not get there, change the grip instead of pulling on the chin. → Leads to [[Positions/Guillotine Control]]
+- **Opponent turns shoulder into you and drives forward to relieve angle of choking pressure** (Effectiveness: Low) - Your Response: Follow their rotation with hip adjustment and keep the ten finger grip in place without adding to it while they drive into you. Their turn may also expose them to anaconda or darce transitions if the guillotine grip is compromised. → Leads to [[Positions/Guillotine Control]]
 
 
 </section>
@@ -322,20 +322,20 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 - **Consequence**: The grip slides apart under resistance as the opponent hand fights, wasting the transition opportunity and leaving you without either grip configuration
 - **Correction**: Mesh fingers deeply past the second knuckle so the grip creates a solid structural lock. Practice the interlace motion repeatedly so it becomes automatic and complete in under one second.
 
-### 3. Pulling upward on the locked grip instead of compressing toward the sternum with back arch
+### 3. Pulling upward on the locked grip instead of bringing it toward the sternum
 
 - **Consequence**: Reduces mechanical advantage and allows the opponent to breathe by creating space beneath the forearm. Upward pull also lifts your own center of gravity, compromising base stability.
-- **Correction**: Direct the pulling force backward toward your own sternum while simultaneously arching your back. Think of closing the gap between the grip and your chest rather than lifting the opponent's head.
+- **Correction**: Direct the pulling force backward toward your own sternum while keeping your chest tall. Think of closing the gap between the grip and your chest rather than lifting the opponent's head.
 
 ### 4. Allowing a gap between the choking arm and torso during grip reconfiguration
 
 - **Consequence**: The opponent slides their chin into the gap, dramatically reducing choking effectiveness and allowing them to breathe while they work positional escapes
-- **Correction**: Maintain forearm contact against the throat throughout the grip change by keeping your elbow pinned to your ribs. The arm should never separate from your body during the transition.
+- **Correction**: Keep the forearm in place under the chin throughout the grip change by keeping your elbow pinned to your ribs. The arm should never separate from your body during the transition.
 
-### 5. Neglecting to verify forearm blade position across the throat after completing the grip change
+### 5. Neglecting to verify where the wrist lies after completing the grip change
 
-- **Consequence**: Pressure applies against the chin or jaw rather than the neck structures, causing discomfort without actual choking effect and allowing the opponent to survive indefinitely
-- **Correction**: After locking the ten finger grip, confirm by feel that the wrist blade sits across the front of the throat. Make small adjustments to seat the forearm properly before committing full compression.
+- **Consequence**: Pressure applies against the chin, the jaw or the windpipe rather than the sides of the neck, causing pain without actual choking effect and allowing the opponent to survive indefinitely
+- **Correction**: After locking the ten finger grip, confirm by feel that the wrist is past the windpipe and that your arm lies against the two sides of the neck. Make small adjustments to seat the forearm properly before committing full compression.
 
 
 
@@ -348,7 +348,7 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 <p class="section-subtitle">How do you train Ten Finger Guillotine Variation (Attacker)?</p>
 
 **Phase 1: Grip Mechanics** - Finger interlace technique and structural compression
-Practice the ten finger interlace in isolation—rapidly interlacing all fingers past the second knuckle from various starting positions. Drill on a heavy bag or grappling dummy to develop the squeezing mechanics and back arch finishing motion without positional concerns.
+Practice the ten finger interlace in isolation—rapidly interlacing all fingers past the second knuckle from various starting positions. Drill on a heavy bag or grappling dummy to develop the squeezing mechanics and the finishing motion, hips forward and chest tall, without positional concerns.
 
 **Phase 2: Positional Stability** - Grip change while maintaining top pressure
 With a compliant partner in guillotine control top, practice releasing your original grip and completing the ten finger interlace while maintaining hip pressure and head control. Partner provides light resistance to test your base during the transition.
@@ -371,7 +371,7 @@ Positional sparring starting from established guillotine control. Integrate the 
 
 <p class="section-subtitle">What are the safety concerns for Ten Finger Guillotine Variation?</p>
 
-The ten finger guillotine applies intense compression to the trachea and carotid arteries. Training partners must tap immediately when choking pressure is felt on the neck. The interlaced grip creates rapid, powerful compression that can escalate quickly, making controlled application and immediate release upon tap essential. Never apply rotational or lateral force to the cervical spine—pressure should follow a straight compression axis along the throat. Allow adequate recovery time between repetitions during drilling to prevent cumulative neck strain.
+The ten finger guillotine applies intense compression to the two sides of the neck. Keep the wrist off the windpipe. Training partners must tap immediately when choking pressure is felt on the neck. The interlaced grip creates rapid, powerful compression that can escalate quickly, making controlled application and immediate release upon tap essential. Never apply rotational or lateral force to the cervical spine—pressure goes to the sides of the neck, without a twist. Allow adequate recovery time between repetitions during drilling to prevent cumulative neck strain.
 
 </section>
 

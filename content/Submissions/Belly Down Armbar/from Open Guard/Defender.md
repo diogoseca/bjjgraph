@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Open Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the belly down armbar finish from open guard. Recognition cues, early grip defense, escape timing, and safe tap protocols for this dangerous arm lock."
+description: "Passing Open Guard with straight arms invites the Belly Down Armbar. Strip the two hand grip early, stack them, or turn with the roll and get to your knees."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Learn to defend and escape the belly down armbar finish from open 
     {
       "@type": "HowToStep",
       "name": "Turn into the armbar rotation direction and come to your knees to relieve elbow pressure while working to pass",
-      "text": "During the belly-down rotation as the attacker turns — you must follow the same rotation direction they are turning If successful: Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position",
+      "text": "During the belly-down rotation as the attacker turns, while your elbow is still bent — you must follow the same rotation direction they are turning If successful: Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position",
       "position": 3
     }
   ],
@@ -69,7 +69,7 @@ description: "Learn to defend and escape the belly down armbar finish from open 
       "name": "What defensive options are available before versus after the belly-down rotation completes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the rotation, you can strip the 2-on-1 grip, stack the guard player forward, posture aggressively to prevent the leg from crossing your head, or retract the arm by bending the elbow toward your chest. After the rotation completes, options narrow dramatically to the hitchhiker escape and following the rotation to relieve pressure. The belly-down rotation is the critical threshold — defense before it is proactive and varied, defense after it is reactive and severely limited."
+        "text": "Before the rotation, you can strip the 2-on-1 grip, stack the guard player forward, posture aggressively to prevent the leg from crossing your head, or retract the arm by bending the elbow toward your chest. After the rotation completes, options narrow dramatically to the hitchhiker escape and following the rotation, both only while the elbow is still bent; once the arm straightens, tap. The belly-down rotation is the critical threshold — defense before it is proactive and varied, defense after it is reactive and severely limited."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "Learn to defend and escape the belly down armbar finish from open 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Open Guard Defender",
-  "description": "Learn to defend and escape the belly down armbar finish from open guard. Recognition cues, early grip defense, escape timing, and safe tap protocols for this dangerous arm lock.",
+  "description": "Passing Open Guard with straight arms invites the Belly Down Armbar. Strip the two hand grip early, stack them, or turn with the roll and get to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Learn to defend and escape the belly down armbar finish from open 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard/Defender"
     }
   ]
 }
@@ -266,7 +266,7 @@ Defending the belly down armbar finish from open guard requires recognizing the 
 
 ### 3. Turn into the armbar rotation direction and come to your knees to relieve elbow pressure while working to pass
 
-- **When to use**: During the belly-down rotation as the attacker turns — you must follow the same rotation direction they are turning
+- **When to use**: During the belly-down rotation as the attacker turns, while your elbow is still bent — you must follow the same rotation direction they are turning
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position
 - **Risk**: If the attacker clamps knees tighter and accelerates the turn, you may be unable to keep pace and get caught in a deeper prone finish
@@ -281,7 +281,7 @@ Defending the belly down armbar finish from open guard requires recognizing the 
 
 <p class="section-subtitle">How do you escape Belly Down Armbar from Open Guard?</p>
 
-- Hitchhiker escape — straighten the trapped arm and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes
+- Hitchhiker escape — keep the elbow bent and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes
 - Stack and retract — drive your weight forward onto the guard player while bending the trapped elbow and pulling it toward your centerline, collapsing the space needed for the leg to clear your head
 - Follow the rotation — turn your body in the same direction as the attacker's belly-down rotation, coming to your knees to relieve elbow pressure and working to extract the arm while establishing a top passing position
 
@@ -323,9 +323,9 @@ Follow the belly-down rotation direction to relieve elbow pressure, extract your
 - **Consequence**: The extreme mechanical advantage of the prone position means elbow damage can occur within seconds — late taps frequently result in ligament injuries requiring months of recovery
 - **Correction**: Tap immediately and decisively when the belly-down rotation completes and you feel extension pressure — this position has a very narrow margin between pressure and structural damage
 
-### 4. Trying to use bicep strength to bend the arm against the attacker's hip bridge from the belly-down position
+### 4. Trying to use bicep strength to bend the arm against the attacker's hip pressure from the belly-down position
 
-- **Consequence**: The hip bridge force vastly exceeds what the bicep can resist, leading to rapid elbow hyperextension or bicep tendon strain under extreme load
+- **Consequence**: The force of the hips vastly exceeds what the bicep can resist, leading to rapid elbow hyperextension or bicep tendon strain under extreme load
 - **Correction**: Focus on positional escapes like the hitchhiker or following the rotation rather than attempting to muscle through the extension pressure with arm strength alone
 
 

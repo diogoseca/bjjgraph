@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry from Standing | BJJ Technique | BJJ Graph"
-description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step execution guide covering leg entanglement mechanics, timing, and grip sequences from standing."
+description: "The 50-50 Entry from Standing takes the opponent's lead leg and sits straight down into 50-50 Guard, leaving both players in a mirrored leg entanglement."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step executio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry from Standing",
-  "description": "Master the 50-50 Entry from Standing in BJJ. Step-by-step execution guide covering leg entanglement mechanics, timing, and grip sequences from standing.",
+  "description": "The 50-50 Entry from Standing takes the opponent\u0027s lead leg and sits straight down into 50-50 Guard, leaving both players in a mirrored leg entanglement.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step executio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Entry from Standing", "item": "https://bjjgraph.org/Transitions/50-50-Entry-from-Standing" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step executio
   "@type": "DefinedTerm",
   "name": "50-50 Entry from Standing",
   "description": "The 50-50 Entry from Standing is a leg-entanglement guard pull in which you trap an opponent's lead leg and sit directly into the symmetrical 50-50 Guard, bypassing conventional guard pulls to open immediate heel hook and leg-lock attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

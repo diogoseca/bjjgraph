@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Defense from Electric Chair | BJJ Technique | BJJ Graph"
-description: "Learn the Straighten Leg Defense from Electric Chair in BJJ. Counter the lockdown split by extending your trapped leg to escape back to half guard top."
+description: "The Straighten Leg Defense answers the Electric Chair. You secure your upper body, extend the trapped leg with your hips and pull it back to half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Straighten Leg Defense from Electric Chair in BJJ. Count
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Defense from Electric Chair",
-  "description": "Learn the Straighten Leg Defense from Electric Chair in BJJ. Counter the lockdown split by extending your trapped leg to escape back to half guard top.",
+  "description": "The Straighten Leg Defense answers the Electric Chair. You secure your upper body, extend the trapped leg with your hips and pull it back to half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Straighten Leg Defense from Electric Chair in BJJ. Count
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Straighten Leg Defense from Electric Chair", "item": "https://bjjgraph.org/Transitions/Straighten-Leg-Defense-from-Electric-Chair" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Straighten Leg Defense from Electric Chair in BJJ. Count
   "@type": "DefinedTerm",
   "name": "Straighten Leg Defense from Electric Chair",
   "description": "The Straighten Leg Defense is the top player's primary escape from the Electric Chair, extending the trapped leg against the lockdown's bending pressure to neutralize the figure-four entanglement and return to half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

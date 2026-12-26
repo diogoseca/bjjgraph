@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X to Estima Lock | BJJ Technique | BJJ Graph"
-description: "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foot, invert your figure-four grip, and isolate the ankle for the inverted footlock with full technical breakdown."
+description: "Single Leg X to Estima Lock enters the inverted footlock. The bottom player grips heel and forefoot in a figure four and turns the heel above the toes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X to Estima Lock",
-  "description": "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foot, invert your figure-four grip, and isolate the ankle for the inverted footlock with full technical breakdown.",
+  "description": "Single Leg X to Estima Lock enters the inverted footlock. The bottom player grips heel and forefoot in a figure four and turns the heel above the toes.",
   "alternateName": ["SLX to Estima Lock", "Single Leg X Estima Entry"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X to Estima Lock", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-to-Estima-Lock" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foo
   "@type": "DefinedTerm",
   "name": "Single Leg X to Estima Lock",
   "description": "The Single Leg X to Estima Lock is a leg-lock entry in which the bottom player in Single Leg X-Guard traps the opponent's near foot, inverts a figure-four grip around the heel and forefoot, and isolates the ankle to establish the Estima Lock footlock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

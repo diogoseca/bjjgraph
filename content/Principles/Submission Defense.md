@@ -79,7 +79,7 @@ description: "Recognize submission setups early, protect the controls they need,
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Submission Defense", "item": "https://bjjgraph.org/Principles/Submission-Defense"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Recognize submission setups early, protect the controls they need,
   "@type": "DefinedTerm",
   "name": "Submission Defense",
   "description": "Submission defense means preventing or recognizing an attack early, removing its required controls when possible, and tapping when you are caught.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 
@@ -259,7 +259,7 @@ Read the grip, angle, and limb isolation before the finish develops. Practice ea
 
 **Escape Sequencing**: Knowledge of established escape progressions for each major submission category—understanding the specific steps, timing, and mechanical requirements for escaping armbars, chokes, leg locks, and shoulder attacks. Proper sequencing ensures defensive movements build upon each other rather than creating contradictory motions that assist the submission.
 
-**Breath Control Under Duress**: The ability to maintain controlled breathing and oxygen management even when submissions threaten or partial pressure applies. Panic breathing accelerates fatigue and clouds decision-making. Trained breath control extends defensive capacity, maintains mental clarity, and prevents the psychological cascade that leads to premature tapping or unconsciousness.
+**Breath Control Under Duress**: The ability to maintain controlled breathing and oxygen management even when submissions threaten or partial pressure applies. Panic breathing accelerates fatigue and clouds decision-making. Trained breath control extends defensive capacity, maintains mental clarity, and prevents the psychological cascade that ends in frantic, wasted movement. It does not hold off a choke that is on: then tap.
 
 **Progressive Resistance Adaptation**: The training methodology of developing submission defense through carefully escalated resistance levels—from static drilling to dynamic response to full resistance scenarios. This progression builds muscle memory, tests defensive techniques under increasing pressure, and develops the confidence necessary to remain technical when caught in legitimate danger during competition or sparring.
 
@@ -339,7 +339,7 @@ Choose a familiar early submission setup with no finishing pressure. The defende
 
 **Intermediate Level**:
 - Recognizes major submission categories during setup phase, can identify attacks before full lock-in occurs
-- Executes technical escape sequences for common submissions with reasonable success rate (40-60%) against similarly skilled opponents
+- Executes technical escape sequences for common submissions against similarly skilled opponents, though not every time
 - Maintains relatively controlled breathing and avoids panic reactions during familiar defensive situations
 - Demonstrates proper grip fighting and frame creation to prevent submission setups from dominant positions
 - Shows ability to create space through hip movements and can chain multiple defensive techniques when initial escapes fail
@@ -347,7 +347,7 @@ Choose a familiar early submission setup with no finishing pressure. The defende
 
 **Advanced Level**:
 - Recognizes submission threats through subtle cues before opponent commits—weight distribution changes, minor grip adjustments, postural shifts
-- Successfully escapes 70-80% of submission attempts from skilled opponents through early intervention and technical precision
+- Escapes most submission attempts from skilled opponents through early intervention and technical precision
 - Remains calm and maintains steady breathing even when caught in tight submissions, executes escapes without apparent panic
 - Demonstrates sophisticated grip fighting and positioning that prevents most submission setups before they materialize
 - Can defend submission chains and combinations, adapting defensive responses as opponents transition between related attacks
@@ -356,7 +356,7 @@ Choose a familiar early submission setup with no finishing pressure. The defende
 
 **Expert Level**:
 - Anticipates submission attempts before opponent fully commits based on previous patterns, positioning context, and minimal physical cues
-- Escapes 85%+ of submission attempts from high-level opponents, rarely caught in same submission repeatedly
+- Rarely submitted by high-level opponents, and rarely caught in the same submission repeatedly
 - Maintains complete composure in all defensive situations, using breath control and mental state management as performance tools
 - Proactively manipulates positioning and connections to make submission attempts mechanically impossible rather than defending after setup begins
 - Integrates counter-attacks seamlessly with defensive movements, transitioning from defense to offense when opponent overcommits to submissions

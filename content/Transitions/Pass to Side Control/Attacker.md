@@ -4,7 +4,7 @@
 
 ---
 title: "Pass to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Pass to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "To Pass to Side Control from 50-50 Guard, you strip their hold on your ankle, pull the inside leg out, plant that knee and then circle the other leg free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass to Side Control Attacker",
-  "description": "How to execute Pass to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "To Pass to Side Control from 50-50 Guard, you strip their hold on your ankle, pull the inside leg out, plant that knee and then circle the other leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

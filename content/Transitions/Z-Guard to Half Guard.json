@@ -1,7 +1,7 @@
 {
   "name": "Z-Guard to Half Guard",
   "summary": "Z-Guard to Half Guard is a bottom-player transition that withdraws the elevated knee shield and re-establishes an underhook-based half guard, trading defensive distance for the close-range offense of old school sweeps, back takes, and deep half entries.",
-  "description": "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step guide to withdrawing your knee shield and establishing dominant underhook half guard.",
+  "description": "Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shield down, closing distance for old school sweeps and back attacks.",
   "tags": [
     "bjj",
     "transition",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Z-Guard to Half Guard Attacker",
-    "description": "Learn to execute the Z-Guard to Half Guard transition as the bottom player. Master knee shield withdrawal timing, underhook establishment, and immediate offensive threats from standard half guard position.",
+    "description": "Z-Guard to Half Guard gives up distance on purpose. Win the underhook, hold the far side, angle your hips and bring the knee down as they press forward.",
     "overview": "As the bottom player executing the Z-Guard to Half Guard transition, your primary objective is to withdraw your knee shield while maintaining positional integrity and immediately establishing an offensive half guard position. This requires coordinating the knee shield retraction with underhook acquisition, hip angle preservation, and immediate sweep threatening to prevent the top player from capitalizing on the momentary vulnerability. The transition transforms your game from distance-management defense into close-range underhook offense, opening access to the full half guard sweeping arsenal including old school sweeps, plan B sweeps, and back takes that are unavailable when the knee shield creates separation.",
     "key_principles": [
       "Secure the underhook before or simultaneously with the knee shield withdrawal to eliminate the vulnerability window that invites crossface pressure",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Z-Guard to Half Guard Defender",
-    "description": "Learn to defend against the Z-Guard to Half Guard transition as the top player. Recognize transition cues, capitalize on knee shield withdrawal, and prevent underhook establishment.",
+    "description": "As the top player, watch for the underhook digging deeper in Z-Guard. When the knee shield drops, drive the crossface and flatten them before they settle.",
     "overview": "As the top player defending against the Z-Guard to Half Guard transition, your primary objective is to either prevent the bottom player from successfully withdrawing their knee shield, or to capitalize on the vulnerability window created during the transition by driving forward with crossface pressure to flatten them. The moment the bottom player begins retracting their knee shield represents your best opportunity to advance position, as the primary defensive barrier is being voluntarily removed. Recognizing the early cues of this transition allows you to time your response perfectly, turning the bottom player's tactical shift into your passing advantage by establishing dominant half guard top or flattening them entirely.",
     "key_principles": [
       "Recognize early transition indicators including underhook deepening, hip angle changes, and far-side grip adjustments before the knee shield moves",

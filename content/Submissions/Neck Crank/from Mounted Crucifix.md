@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps."
+description: "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Mounted Crucifix",
-  "description": "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps.",
+  "description": "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@type": "DefinedTerm",
   "name": "Neck Crank from Mounted Crucifix",
   "description": "The Neck Crank from Mounted Crucifix is a cervical-spine compression finish applied from mount with both of the opponent's arms leg-trapped, freeing the attacker's hands to crank the head against a pinned, frame-less torso.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -203,7 +203,7 @@ Strategically, the neck crank serves dual purpose from this position. As a prima
 
 - **Apply lateral flexion**: Using your locked grip, slowly drive the opponent's head laterally toward one shoulder while your bo...
 
-- **Increase pressure to finish**: Maintain the lateral or forward drive while simultaneously sinking your hips lower to add body weigh...
+- **Stop at the first resistance**: Maintain the lateral or forward drive while slowly sinking your hips lower to keep their chest pinne...
 
 
 ### Common Mistakes
@@ -215,7 +215,7 @@ Strategically, the neck crank serves dual purpose from this position. As a prima
 
 - **Applying explosive jerking force instead of progressive pressure**
   - Consequence: Risk of catastrophic cervical spine injury to training partner, potential career-ending damage with no warning window for the tap
-  - Correction: Apply pressure slowly over 3-5 seconds. The position's mechanical advantage means steady force produces the tap without any need for speed or violence.
+  - Correction: Apply pressure slowly over 3-5 seconds, and stop at the first resistance of the neck. The position's mechanical advantage means steady force produces the tap without any need for speed or violence.
 
 - **Gripping only the chin without controlling behind the skull**
   - Consequence: Grip slips off as opponent rotates their head, and the jaw-only grip lacks the fulcrum necessary to generate effective cervical pressure
@@ -239,9 +239,9 @@ Strategically, the neck crank serves dual purpose from this position. As a prima
 
 - Time explosive hip movements to the attacker's grip transitions when their weight shifts momentarily
 
-- Never stop moving your hips—constant subtle movement prevents the attacker from settling the head grip
+- Never stop moving your hips—constant subtle movement prevents the attacker from settling the head grip; once your head is held, hold still and tap
 
-- Tap early and without hesitation when cervical pressure engages, as the spine gives minimal warning before injury
+- Tap early and without hesitation once your head is held, as the spine gives minimal warning before injury
 
 - Accept transitional positions like half guard or turtle if they result in arm extraction and neck safety
 
@@ -265,7 +265,7 @@ Strategically, the neck crank serves dual purpose from this position. As a prima
 
 - Extract one arm through hip movement, use it to frame against attacker's head grip, then shrimp to recover half guard or closed guard
 
-- Explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle
+- While no grip holds your head: explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle
 
 
 </section>

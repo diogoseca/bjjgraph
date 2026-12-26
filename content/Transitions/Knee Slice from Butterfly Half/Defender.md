@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Butterfly Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the knee slice pass from butterfly half guard bottom. Learn to recognize the attack early, maintain your butterfly hook, and counter with sweeps or guard transitions to deny the pass."
+description: "Stopping the Knee Slice from Butterfly Half means keeping your hook or your leg entanglement alive. Elevate, add a knee shield or come up on the underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the knee slice pass from butterfl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Butterfly Half Defender",
-  "description": "Complete defensive guide against the knee slice pass from butterfly half guard bottom. Learn to recognize the attack early, maintain your butterfly hook, and counter with sweeps or guard transitions to deny the pass.",
+  "description": "Stopping the Knee Slice from Butterfly Half means keeping your hook or your leg entanglement alive. Elevate, add a knee shield or come up on the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against the knee slice pass from butterfl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

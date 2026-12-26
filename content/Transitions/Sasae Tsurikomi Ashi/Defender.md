@@ -4,7 +4,7 @@
 
 ---
 title: "Sasae Tsurikomi Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Sasae Tsurikomi Ashi needs your balance broken forward. As the target, bend your knees, pull your foot back and circle away, or break the collar grip."
 ---
 
 
@@ -83,7 +83,7 @@ description: "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cue
       "name": "When is pulling guard the correct defensive response to Sasae Tsurikomi Ashi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling guard is appropriate when the kuzushi has already caught you partially off-balance and you cannot recover standing base in time. Rather than being thrown flat and conceding a clean takedown with your opponent landing in top position, you control the descent by gripping sleeves, sitting through, and establishing a guard like De La Riva before you hit the mat. This converts a potential three-point score into a contested guard engagement."
+        "text": "Pulling guard is appropriate when the kuzushi has already caught you partially off-balance and you cannot recover standing base in time. Rather than being thrown flat and conceding a clean takedown with your opponent landing in top position, you control the descent by gripping sleeves, sitting through, and establishing a guard like De La Riva before you hit the mat. This converts a potential two-point takedown into a contested guard engagement."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sasae Tsurikomi Ashi Defender",
-  "description": "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Sasae Tsurikomi Ashi needs your balance broken forward. As the target, bend your knees, pull your foot back and circle away, or break the collar grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against SLX to Ashi Garami. Recognition cues, prevention tactics, and escape strategies to avoid leg lock entanglements from Single Leg X-Guard."
+description: "As they go from SLX to Ashi Garami on your leg, strip the heel grip with both hands, drop your hips when the hip hook leaves or step over to pass."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against SLX to Ashi Garami. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to Ashi Garami Defender",
-  "description": "Complete defensive guide against SLX to Ashi Garami. Recognition cues, prevention tactics, and escape strategies to avoid leg lock entanglements from Single Leg X-Guard.",
+  "description": "As they go from SLX to Ashi Garami on your leg, strip the heel grip with both hands, drop your hips when the hip hook leaves or step over to pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against SLX to Ashi Garami. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

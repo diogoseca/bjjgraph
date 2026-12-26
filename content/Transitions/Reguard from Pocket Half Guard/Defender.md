@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Pocket Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Reguard from Pocket Half Guard as the top player. Recognition cues, prevention strategies, and counter-passing techniques to stop standard half guard recovery."
+description: "When the deep underhook lets go in Reguard from Pocket Half Guard, that is your moment. Stay chest to chest so no knee shield fits, and press the crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Reguard from Pocket Half Guard as the top playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Pocket Half Guard Defender",
-  "description": "Defend against the Reguard from Pocket Half Guard as the top player. Recognition cues, prevention strategies, and counter-passing techniques to stop standard half guard recovery.",
+  "description": "When the deep underhook lets go in Reguard from Pocket Half Guard, that is your moment. Stay chest to chest so no knee shield fits, and press the crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Reguard from Pocket Half Guard as the top playe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

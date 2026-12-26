@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning from Single Leg X-Guard to Inside Ashi-Garami for systematic leg lock attack entries."
+description: "SLX to Ashi Garami leaves Single Leg X for a leg lock position. You take their heel, release your hip hook, fall to your side and lay a leg across their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to Ashi Garami",
-  "description": "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning from Single Leg X-Guard to Inside Ashi-Garami for systematic leg lock attack entries.",
+  "description": "SLX to Ashi Garami leaves Single Leg X for a leg lock position. You take their heel, release your hip hook, fall to your side and lay a leg across their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "SLX to Ashi Garami", "item": "https://bjjgraph.org/Transitions/SLX-to-Ashi-Garami" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning 
   "@type": "DefinedTerm",
   "name": "SLX to Ashi Garami",
   "description": "SLX to Ashi Garami is a leg-entanglement transition that converts Single Leg X-Guard control into Inside Ashi-Garami by securing heel control before threading the inside leg across the opponent's hip, opening direct leg-lock attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

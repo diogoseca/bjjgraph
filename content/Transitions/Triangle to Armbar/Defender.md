@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle to Armbar in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle choke to armbar."
+description: "Defending Triangle to Armbar means pulling the trapped arm back before they pivot. Keep that elbow tight, stack them, or turn in and drive your shoulder."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
       "name": "Armbar, their pivot is done, both hands on your wrist: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively, rotating your thumb toward the ceiling, and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction."
+        "text": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction, all while the elbow is bent. If the arm is pulled straight and will not bend again at once, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar Defender",
-  "description": "How to defend against Triangle to Armbar in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle choke to armbar.",
+  "description": "Defending Triangle to Armbar means pulling the trapped arm back before they pivot. Keep that elbow tight, stack them, or turn in and drive your shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -234,7 +234,7 @@ Successful defense depends on recognizing the transition in its earliest stages,
 - Maintain forward posture pressure to prevent the opponent from creating the perpendicular angle needed for the armbar
 - Use your free arm to control the opponent's hip or far leg, disrupting their ability to pivot smoothly
 - Stack your weight forward when the opponent begins pivoting to compress their hips and eliminate finishing space
-- Turn your thumb toward the ceiling if the arm becomes extended, strengthening the elbow joint's resistance to hyperextension
+- If the arm is being straightened, bend it again at once and clasp your hands; if you cannot bend it, tap
 - Stay calm and systematic rather than explosively pulling the arm, which often accelerates the opponent's control
 
 
@@ -272,7 +272,7 @@ Successful defense depends on recognizing the transition in its earliest stages,
 - **When to use**: When the opponent has completed the pivot and is attempting to fall back for the finish, as a last-resort delay tactic
 - **Targets**: [[Positions/Triangle Control]]
 - **If successful**: Buys time to work a systematic escape by preventing immediate hyperextension while you address posture and position
-- **Risk**: This is a temporary defense only; the opponent can break the grip with hip elevation and wrist control, and you remain in danger
+- **Risk**: This is a temporary defense only; the opponent can break the grip with hip elevation and wrist control, and you remain in danger. If the arm is pulled straight and will not bend again at once, tap
 
 
 
@@ -315,7 +315,7 @@ When the opponent loosens their leg configuration during the pivot, explosively 
 ### 3. Panicking and explosively ripping the arm backward to escape
 
 - **Consequence**: The explosive movement often straightens the arm against the opponent's control, creating immediate hyperextension risk and potential elbow injury
-- **Correction**: Stay calm and methodical. Bend the arm, turn the thumb up, stack forward, and work a systematic escape rather than attempting to muscle out of the position.
+- **Correction**: Stay calm and methodical. Bend the arm, stack forward, and work a systematic escape rather than attempting to muscle out of the position.
 
 ### 4. Leaning backward away from the opponent during the transition
 
@@ -344,7 +344,7 @@ Partner establishes triangle and slowly initiates the armbar transition while yo
 Partner attempts the transition at 50% speed while you practice the early defenses: stripping the overhook, retracting the arm, and driving forward to prevent the pivot. Focus on timing your defensive response to the earliest possible recognition cue. Partner gradually increases speed as your recognition improves.
 
 **Phase 3: Late-Stage Defense and Escape** - Defending when the transition is already advanced
-Partner completes the pivot and establishes armbar control at various levels of tightness. Practice the late-stage defenses: hand clasp, thumb rotation, stacking, and hitchhiker escape. Build the ability to remain calm and methodical even when the armbar is partially locked. Partner provides progressive resistance from 50% to 80%.
+Partner completes the pivot and establishes armbar control at various levels of tightness, without straightening your arm. Practice the late-stage defenses: hand clasp, thumb rotation, stacking, and hitchhiker escape. Partner holds more firmly from round to round. Then they pull the arm straight slowly, and you tap as soon as it will not bend again.
 
 **Phase 4: Full Resistance Integration** - Defending the complete triangle-armbar chain in live sparring
 Positional sparring starting in triangle control with full resistance. Partner attacks the triangle and transitions to armbar freely while you defend and escape. Track which defensive responses succeed most often against different body types and skill levels. Integrate lessons into your regular rolling as automatic defensive responses.

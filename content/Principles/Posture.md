@@ -79,7 +79,7 @@ description: "Maintain or recover useful body alignment while using grips, legs,
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Posture", "item": "https://bjjgraph.org/Principles/Posture"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Maintain or recover useful body alignment while using grips, legs,
   "@type": "DefinedTerm",
   "name": "Posture",
   "description": "Posture is the alignment of the head, spine, and pelvis that supports your current movement, balance, and ability to transmit or resist force.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

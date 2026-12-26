@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and prevent the counter sweep from leg entanglement. Recognition cues, base maintenance strategies, and techniques to maintain leg lock control against sweep attempts."
+description: "Attacking the leg, you can be turned by the Counter Sweep from Leg Entanglement. Stay close to their torso, keep your base low and post a hand as they rise."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Defend and prevent the counter sweep from leg entanglement. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep from Leg Entanglement Defender",
-  "description": "Defend and prevent the counter sweep from leg entanglement. Recognition cues, base maintenance strategies, and techniques to maintain leg lock control against sweep attempts.",
+  "description": "Attacking the leg, you can be turned by the Counter Sweep from Leg Entanglement. Stay close to their torso, keep your base low and post a hand as they rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Defend and prevent the counter sweep from leg entanglement. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

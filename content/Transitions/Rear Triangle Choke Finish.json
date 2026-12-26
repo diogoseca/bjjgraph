@@ -1,6 +1,6 @@
 {
   "name": "Rear Triangle Choke Finish",
-  "description": "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechanics, angle optimization, and defensive counters for this high-percentage back submission.",
+  "description": "The Rear Triangle Choke Finish squeezes with the legs, not the hands. Walk your hips toward their trapped arm, break their posture and pinch your knees.",
   "tags": [
     "bjj",
     "submission-finish",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Rear Triangle Choke Finish Attacker",
-    "description": "Master the attacking mechanics of the Rear Triangle Choke Finish. Learn hip angle optimization, bilateral carotid compression, squeeze sequencing, and chain attacks when the choke is defended.",
+    "description": "The Rear Triangle Choke Finish compresses both sides of their neck. Angle your hips to the trapped arm, bend them forward and squeeze your knees.",
     "overview": "The Rear Triangle Choke Finish from the attacker's perspective is a systematic squeeze sequence that converts the positional dominance of the rear triangle into a submission. The attacker must optimize three mechanical elements simultaneously: hip angle toward the trapped arm, knee compression to eliminate space, and posture control to prevent defensive frames. The finish rewards patience and precision over raw strength—the attacker who understands the biomechanics of bilateral carotid compression will achieve taps with minimal energy expenditure while maintaining positional security throughout the attempt. When the choke is defended, the attacker cycles seamlessly to armbar attacks on the trapped arm or releases the triangle for a rear naked choke, creating the multi-threat pressure that overwhelms experienced defenders.",
     "key_principles": [
       "Optimize hip angle toward the trapped arm side before applying squeeze force—angle creates the blood choke, force without angle creates only a compression hold",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Rear Triangle Choke Finish Defender",
-    "description": "Learn to survive and escape the Rear Triangle Choke Finish. Covers recognition cues, carotid protection, arm extraction mechanics, and systematic escape sequences for this dangerous back attack.",
+    "description": "Caught as the Rear Triangle Choke Finish tightens, tuck your chin, grab the choking ankle and drag your trapped elbow along your ribs to free the arm.",
     "overview": "Defending the Rear Triangle Choke Finish requires immediate recognition that the opponent is transitioning from positional control to active finishing. The defender faces a narrowing window of opportunity as the attacker optimizes their angle and begins squeezing. Priority one is protecting the carotid arteries by tucking the chin and creating any available distance between the choking leg and the neck. The defender must address both the triangle structure and the choking pressure simultaneously, understanding that passive defense leads to unconsciousness while aggressive but undisciplined escape attempts can accelerate the finish or expose secondary submission threats like armbars on the trapped arm. Survival depends on calm, methodical execution of defensive sequences rather than explosive panic movements.",
     "key_principles": [
       "Protect carotid arteries immediately by tucking chin to chest and turning face toward the non-choking leg side to reduce compression effectiveness",
@@ -539,7 +539,7 @@
       },
       {
         "question": "How should you manage your breathing when caught in a tightening rear triangle choke?",
-        "answer": "Breathe through your nose using controlled diaphragmatic breathing rather than gasping through your mouth. Panic breathing accelerates oxygen depletion and reduces the mental clarity needed for escape execution. Exhale slowly and fully before inhaling to maximize oxygen exchange with each restricted breath cycle. Mental composure directly determines how long you can maintain consciousness and work your escape sequence effectively.",
+        "answer": "Breathe through your nose using controlled diaphragmatic breathing rather than gasping through your mouth. Panic breathing accelerates oxygen depletion and reduces the mental clarity needed for escape execution. Exhale slowly and fully before inhaling to maximize oxygen exchange with each restricted breath cycle. Calm keeps your escape precise; it does not hold off the choke: once the triangle is locked and you cannot relieve it, tap.",
         "answer_line": "Slow nasal breathing, stay calm",
         "distractors": {
           "plausible": [
@@ -583,8 +583,8 @@
     "training_progressions": [
       {
         "phase": "Phase 1: Recognition and Survival",
-        "focus": "Identifying finishing attempts and maintaining consciousness under pressure",
-        "description": "Partner applies rear triangle at progressive tightness levels while you practice chin tuck, face positioning, and controlled breathing. Focus on recognizing the specific cues that indicate a finishing attempt versus positional maintenance. Build comfort under pressure before adding escape movements."
+        "focus": "Identifying finishing attempts and staying calm under pressure",
+        "description": "Partner applies rear triangle at progressive tightness levels while you practice chin tuck, face positioning, and controlled breathing. Focus on recognizing the specific cues that indicate a finishing attempt versus positional maintenance. Tap as soon as the choke presses on both sides of your neck. Add the escape movements after that."
       },
       {
         "phase": "Phase 2: Arm Extraction Mechanics",

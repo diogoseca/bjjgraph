@@ -33,7 +33,7 @@ description: "Recognize the limb control and joint alignment behind armbars and 
     {
       "@type": "HowToStep",
       "name": "Position your hips as the primary fulcrum against the joint",
-      "text": "Place your hip bone or hip area directly against the back of the targeted joint. For armbars, the hip presses against the posterior elbow. For kneebars, it presses against the posterior knee. The closer and tighter the hip contact, the more effective the hyperextension force.",
+      "text": "Place your hip bone or hip area directly against the joint, on the side away from its bend. For armbars, the hip presses against the posterior elbow. For kneebars, it presses on the front of the leg, just above the kneecap. The closer and tighter the hip contact, the more effective the hyperextension force.",
       "position": 3
     },
     {
@@ -79,7 +79,7 @@ description: "Recognize the limb control and joint alignment behind armbars and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Hyperextension", "item": "https://bjjgraph.org/Principles/Hyperextension"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Recognize the limb control and joint alignment behind armbars and 
   "@type": "DefinedTerm",
   "name": "Hyperextension",
   "description": "Hyperextension is the joint-attack mechanic of extending a controlled elbow or knee beyond its normal range, as in armbars and kneebars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 
@@ -231,7 +231,7 @@ The important setup is control on both sides of the joint. Practice recognizing 
 ## Prerequisites
 **Limb Isolation**: Securing control of the targeted limb by trapping it between your body and your grips, preventing the opponent from pulling free, bending the joint to relieve pressure, or rotating to change the angle of force. For armbars, this means controlling the wrist and pinching the arm between the thighs. For kneebars, it means securing the ankle and pinching the leg. Limb isolation is the prerequisite that makes hyperextension force effective.
 
-**Hip Drive and Pressure**: Using hip extension as the primary force generator for hyperextension submissions. In an armbar, the hips press against the back of the elbow while the hands control the wrist. In a kneebar, the hips press against the back of the knee while the arms control the ankle. Hip drive produces more force with less effort than arm pulling and provides better control over the rate of force application.
+**Hip Drive and Pressure**: Using hip extension as the primary force generator for hyperextension submissions. In an armbar, the hips press against the back of the elbow while the hands control the wrist. In a kneebar, the hips press on the front of the leg, just above the kneecap, while the arms control the ankle. Hip drive produces more force with less effort than arm pulling and provides better control over the rate of force application.
 
 **Knee Pinch Control**: Squeezing the knees or thighs together around the targeted limb to prevent rotation and withdrawal. Without knee pinch, the opponent can spin their arm to relieve elbow pressure in armbars or rotate their leg to change the force angle in kneebars. The pinch keeps the joint aligned with the extension force and is the difference between a finishing armbar and one the opponent escapes.
 
@@ -269,7 +269,7 @@ The important setup is control on both sides of the joint. Practice recognizing 
 ## How to Apply
 1. **Identify an exposed limb with a hinge joint available for hyperextension**: Scan for arms or legs that are extended or can be isolated. Overextended arms during frames, underhook attempts, or grip fighting are common armbar opportunities. Legs exposed during guard passing or scrambles create kneebar and ankle lock opportunities.
 2. **Secure control of the limb on both sides of the target joint**: Grip the wrist or ankle (distal control) and position your body against the joint from the opposite direction (proximal control). Without control on both sides, the opponent can bend the joint or withdraw the limb before hyperextension force is effective.
-3. **Position your hips as the primary fulcrum against the joint**: Place your hip bone or hip area directly against the back of the targeted joint. For armbars, the hip presses against the posterior elbow. For kneebars, it presses against the posterior knee. The closer and tighter the hip contact, the more effective the hyperextension force.
+3. **Position your hips as the primary fulcrum against the joint**: Place your hip bone or hip area directly against the joint, on the side away from its bend. For armbars, the hip presses against the posterior elbow. For kneebars, it presses on the front of the leg, just above the kneecap. The closer and tighter the hip contact, the more effective the hyperextension force.
 4. **Establish knee pinch to prevent limb rotation and withdrawal**: Squeeze your knees or thighs together around the limb to prevent the opponent from turning, spinning, or pulling the limb free. The pinch is as important as the extension force because it keeps the joint aligned with the direction of hyperextension.
 5. **Verify proper joint alignment before applying extension force**: Check that the joint is oriented correctly for hyperextension. The elbow must face your hips with the thumb pointing up. The knee must face your body with the toes pointing away. If alignment is incorrect, the force will not hyperextend the joint and may injure other structures.
 6. **Apply progressive hip extension to hyperextend the joint**: Lift your hips slowly and steadily to drive the joint past its natural range. In training, apply pressure gradually enough for the defender to tap. Feel the resistance increase as the joint approaches its limit. Never jerk or explode through the range of motion.

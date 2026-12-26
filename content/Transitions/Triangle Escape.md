@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master Triangle Escape in BJJ. Defensive strategies to escape triangle chokes with posture, stacking, and circular movement. Beginner 30%, Advanced 70%."
+description: "The Triangle Escape starts with posture. Keep the trapped arm tight to your body so the legs cannot lock, stack the weight and circle to that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Escape in BJJ. Defensive strategies to escape tria
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape",
-  "description": "Master Triangle Escape in BJJ. Defensive strategies to escape triangle chokes with posture, stacking, and circular movement. Beginner 30%, Advanced 70%.",
+  "description": "The Triangle Escape starts with posture. Keep the trapped arm tight to your body so the legs cannot lock, stack the weight and circle to that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Triangle Escape in BJJ. Defensive strategies to escape tria
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Escape", "item": "https://bjjgraph.org/Transitions/Triangle-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Triangle Escape in BJJ. Defensive strategies to escape tria
   "@type": "DefinedTerm",
   "name": "Triangle Escape",
   "description": "The Triangle Escape is the trapped player's defensive sequence for breaking out of a triangle choke by recovering posture, pinning the trapped arm, stacking the opponent's hips, and circling toward the trapped-arm side to free the head.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

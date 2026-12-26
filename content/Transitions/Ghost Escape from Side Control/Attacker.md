@@ -4,7 +4,7 @@
 
 ---
 title: "Ghost Escape from Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Ghost Escape from Side Control to open guard. Step-by-step guide covering frame creation, turning mechanics, knee threading, and direct guard recovery."
+description: "For the Ghost Escape from Side Control, set a hip frame with your near forearm, post the far hand, bridge and turn away. Then square up and take grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ghost Escape from Side Control Attacker",
-  "description": "Execute the Ghost Escape from Side Control to open guard. Step-by-step guide covering frame creation, turning mechanics, knee threading, and direct guard recovery.",
+  "description": "For the Ghost Escape from Side Control, set a hip frame with your near forearm, post the far hand, bridge and turn away. Then square up and take grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Chill Dog Defender | BJJ Defense Guide | BJJ Graph"
-description: "Escape Chill Dog (defender): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape."
+description: "From the top in Escape Chill Dog, keep your isolated elbow near your torso and your free hand ready to frame. Hold a safe base to deny the second high leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Escape Chill Dog (defender): Keep the free hand available for fram
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Chill Dog Defender",
-  "description": "Escape Chill Dog (defender): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape.",
+  "description": "From the top in Escape Chill Dog, keep your isolated elbow near your torso and your free hand ready to frame. Hold a safe base to deny the second high leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Escape Chill Dog (defender): Keep the free hand available for fram
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

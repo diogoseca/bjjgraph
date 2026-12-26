@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Leg Knot Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute Leg Extraction from Leg Knot to escape leg entanglements and reach Half Guard Top. Systematic peel mechanics and pressure strategies for advanced practitioners."
+description: "With Leg Extraction from Leg Knot you do not rip the leg out. Find where you are hooked, flatten their hips and post on your free leg while you work it loose."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute Leg Extraction from Leg Knot to escape leg entanglements a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Leg Knot Attacker",
-  "description": "Execute Leg Extraction from Leg Knot to escape leg entanglements and reach Half Guard Top. Systematic peel mechanics and pressure strategies for advanced practitioners.",
+  "description": "With Leg Extraction from Leg Knot you do not rip the leg out. Find where you are hooked, flatten their hips and post on your free leg while you work it loose.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute Leg Extraction from Leg Knot to escape leg entanglements a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

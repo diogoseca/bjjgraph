@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Jailbreak Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Jailbreak entry from top half guard. Recognize the underhook turn, deny forward weight, and pass to side control before the inversion loads."
+description: "Against Half Guard to Jailbreak, strip the underhook or limp your arm out early. Keep a wide base, and chase their back if they manage to turn."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend against the Jailbreak entry from top half guard. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Jailbreak Defender",
-  "description": "How to defend against the Jailbreak entry from top half guard. Recognize the underhook turn, deny forward weight, and pass to side control before the inversion loads.",
+  "description": "Against Half Guard to Jailbreak, strip the underhook or limp your arm out early. Keep a wide base, and chase their back if they manage to turn.",
   "alternateName": ["Half Guard Jailbreak Entry", "Underhook to Jailbreak"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend against the Jailbreak entry from top half guard. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

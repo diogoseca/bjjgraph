@@ -1,6 +1,6 @@
 {
   "name": "Gift Wrap from Back",
-  "description": "Master the Gift Wrap from Back transition in BJJ. Learn arm threading technique, wrist isolation, and systematic control upgrade from back control position.",
+  "description": "Gift Wrap from Back lets go of the seat belt on one side, threads that arm under their armpit and pulls their captured wrist across their chest.",
   "summary": "Gift Wrap from Back is a back-control transition where the attacker threads one arm under the defender's armpit and pins their captured arm high across the chest, upgrading standard back control into a position with roughly half the defensive resistance.",
   "tags": [
     "bjj",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Gift Wrap from Back Attacker",
-    "description": "Complete attacker guide for the Gift Wrap from Back transition. Learn arm threading mechanics, wrist capture timing, and systematic entry from seatbelt control.",
+    "description": "Gift Wrap from Back picks the easiest arm and takes its wrist. Open your seat belt on one side, thread that arm under their armpit and pull theirs across.",
     "overview": "As the attacker executing the Gift Wrap from Back, your objective is to upgrade standard back control into a superior control position by isolating one of your opponent's arms. The transition begins from established back control with seatbelt grip and hooks or body triangle. You identify which arm is most accessible—typically the arm your opponent is using to defend the choke or the arm that has become momentarily extended during hand fighting—and capture the wrist or forearm. You then thread your controlling arm under their armpit and pull their arm diagonally across their chest to the opposite shoulder, locking in the gift wrap configuration. Throughout this process, you must maintain your fundamental back control structure: hooks stay engaged, chest stays connected to their back, and your hips remain directly behind theirs. The gift wrap is an enhancement to back control, never a replacement for it.",
     "key_principles": [
       "Maintain fundamental back control throughout the entire threading sequence—hooks, chest connection, and hip alignment must never be sacrificed for the arm trap",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "Gift Wrap from Back Defender",
-    "description": "Defensive guide for surviving and escaping the Gift Wrap from Back transition. Learn recognition cues, arm recovery mechanics, and escape timing from this dangerous position.",
+    "description": "The Gift Wrap from Back wants one of your arms. Keep your elbows on your ribs, peel the hand off your forearm, and bridge out as they open the seatbelt.",
     "overview": "As the defender against the Gift Wrap from Back, you face a critical moment where your opponent is attempting to upgrade their back control by isolating one of your arms. If the gift wrap is completed, your defensive capabilities are cut roughly in half—you lose the ability to two-hand defend the choke, create frames with both arms, or execute full grip-fighting sequences. Your primary objective is to prevent the arm isolation from completing, and your secondary objective is to exploit the momentary grip disruption during the threading attempt to execute an escape. The defender must recognize the attack early through tactile and positional cues, as reacting after the gift wrap is fully established makes escape dramatically more difficult. Understanding that the attacker must briefly release their seatbelt grip during the transition provides the key defensive window—this is when their control is weakest and escape opportunities are greatest.",
     "key_principles": [
       "Recognize the gift wrap attempt early through wrist capture and grip changes—early detection is the primary determinant of successful defense",

@@ -4,7 +4,7 @@
 
 ---
 title: "Follow to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Follow to Back Control in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami inversion."
+description: "Turning out of Ushiro Ashi-Garami can feed Follow to Back Control. Finish the spin into a tight turtle, reverse it or frame on their shoulder and shrimp."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Follow to Back Control Defender",
-  "description": "How to defend against Follow to Back Control in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami inversion.",
+  "description": "Turning out of Ushiro Ashi-Garami can feed Follow to Back Control. Finish the spin into a tight turtle, reverse it or frame on their shoulder and shrimp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

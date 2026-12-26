@@ -1,7 +1,7 @@
 {
   "name": "Escape Z-Lock Half Guard",
   "summary": "Escape Z-Lock Half Guard is a controlled bottom-player reset that systematically disengages the Z-Lock's butterfly hook and lockdown to recover standard Half Guard when the specialized position is being neutralized.",
-  "description": "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic methods to disengage the Z-Lock leg configuration and recover standard Half Guard Bottom position.",
+  "description": "Escape Z-Lock Half Guard is a reset for a stalling position: frame, unhook your butterfly leg, shrimp, release the lockdown and chase the underhook.",
   "tags": [
     "bjj",
     "half-guard",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Escape Z-Lock Half Guard Attacker",
-    "description": "Complete guide to executing the Escape Z-Lock Half Guard. Learn when and how to disengage the Z-Lock configuration and recover standard Half Guard with proper sequencing.",
+    "description": "Escape Z-Lock Half Guard is done in order: forearm frames, butterfly hook out, shrimp toward your underhook side, then unhook your ankle from the lockdown.",
     "overview": "As the attacker executing this escape, you are the bottom player recognizing that your Z-Lock Half Guard configuration is failing and making the tactical decision to reset to standard Half Guard. This is not a desperate escape but a calculated positional adjustment—you are choosing to trade a deteriorating specialized position for a more versatile one that offers broader offensive pathways. The key challenge is managing the transition period where your legs are reconfiguring and you are temporarily more vulnerable to passes and pressure. Success requires maintaining strong upper body frames throughout, choosing the correct leg disengagement sequence based on top player pressure, and immediately establishing offensive grips in standard half guard before the top player can capitalize on the positional change.",
     "key_principles": [
       "Maintain defensive frames throughout the entire leg reconfiguration to prevent the top player from capitalizing on the transition",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Escape Z-Lock Half Guard Defender",
-    "description": "Complete guide to defending against the Escape Z-Lock Half Guard. Learn to recognize escape attempts, maintain Z-Lock pressure, and capitalize on transition vulnerabilities as the top player.",
+    "description": "On top against Escape Z-Lock Half Guard, feel for the butterfly hook going slack, then crossface, slice through or block their inside knee from closing.",
     "overview": "As the defender against this escape, you are the top player in Z-Lock Half Guard who has been applying effective pressure and passing strategy. Your goal is to recognize when the bottom player attempts to abandon their Z-Lock configuration and either maintain them in the deteriorating position or capitalize on the transition vulnerability to advance to a superior position like Flattened Half Guard or Side Control. The escape creates a brief window where the bottom player's legs are reconfiguring and their guard structure is weakened—this is your opportunity to advance. However, overcommitting to capitalize can also backfire if the bottom player is using the escape as a feint to set up other attacks.",
     "key_principles": [
       "Maintain constant forward pressure through crossface and shoulder drive to make the escape as difficult as possible and narrow the bottom player's options",

@@ -1,7 +1,7 @@
 {
   "name": "K-Guard Sweep",
   "summary": "K-Guard Sweep is a bottom-position reversal from K-Guard where an inverted inside hook drags the opponent's trapped leg across their centerline while a butterfly hook elevates, toppling them so the bottom player comes up to side control.",
-  "description": "Master the K-Guard Sweep in BJJ. Step-by-step execution guide covering inverted hook mechanics, sweep timing, defensive counters, and training progressions.",
+  "description": "K-Guard Sweep drags their trapped leg across the centerline with the inverted hook while the butterfly hook lifts, so you come up into Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "K-Guard Sweep Attacker",
-    "description": "Master executing the K-Guard Sweep in BJJ. Step-by-step guide covering hook coordination, timing, common counters, and progressive training for the inverted hook sweep.",
+    "description": "For the K-Guard Sweep, you tension both hooks, take an underhook or other upper body grip and wait for them to press forward before you pull and lift.",
     "overview": "The K-Guard Sweep from the attacker's perspective centers on mastering the coordinated action of two distinct hooks to generate overwhelming sweeping force. The inverted inside hook creates lateral displacement by pulling the opponent's trapped leg across their centerline, while the butterfly outside hook generates vertical lift that removes their base. The attacker must develop sensitivity to the opponent's weight distribution and forward pressure, learning to load both hooks during moments of commitment before executing explosively. Timing is paramount - the sweep succeeds when the opponent's weight moves forward onto the hook system, and fails when attempted against a withdrawn or well-based opponent. The technical challenge lies in synchronizing upper body steering with lower body mechanics to produce a compound force vector that bypasses all standard base recovery reactions.",
     "key_principles": [
       "Load both hooks with maximum tension before initiating the sweep to create stored energy for the explosive off-balance phase",
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "K-Guard Sweep Defender",
-    "description": "Master defending the K-Guard Sweep in BJJ. Recognition cues, defensive options, and systematic approaches to neutralizing inverted hook sweeps and advancing position.",
+    "description": "Against the K-Guard Sweep, you keep your hips back and low, backstep the trapped leg out of the hook or crossface them flat before the hooks load.",
     "overview": "Defending the K-Guard Sweep requires understanding the mechanical sequence that powers it - coordinated inverted hook pull and butterfly hook elevation - and disrupting that sequence before the compound off-balance becomes irresistible. The defender must recognize the loading phase when the bottom player tensions both hooks and either deny the forward pressure that feeds the sweep or preemptively neutralize the hook system through grip fighting and positional adjustments. Successful defense creates immediate opportunities to advance position through passing, as the bottom player's sweep attempt necessarily opens gaps in their K-Guard retention structure that the top player can exploit with systematic pressure.",
     "key_principles": [
       "Deny forward weight commitment by keeping hips back and base wide when sensing increased hook tension from the bottom player",

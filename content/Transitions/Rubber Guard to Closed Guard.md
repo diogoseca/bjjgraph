@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques."
+description: "Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard to Closed Guard",
-  "description": "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques.",
+  "description": "Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard to Closed Guard", "item": "https://bjjgraph.org/Transitions/Rubber-Guard-to-Closed-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by
   "@type": "DefinedTerm",
   "name": "Rubber Guard to Closed Guard",
   "description": "Rubber Guard to Closed Guard is a defensive positional reset where the bottom player lowers the high-threaded leg and re-crosses the ankles, trading the 10th Planet system's specialized arm control for closed guard's sustainable, versatile bottom game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from New York Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from New York Control rubber guard. Complete guide covering setup mechanics, grip transitions, finishing details, and defensive strategies."
+description: "The Kimura from New York Control converts your deep overhook into a figure four when the top player posts. Keep your leg on their back and hip out to turn it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from New York Control rubber guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from New York Control",
-  "description": "Master the Kimura shoulder lock from New York Control rubber guard. Complete guide covering setup mechanics, grip transitions, finishing details, and defensive strategies.",
+  "description": "The Kimura from New York Control converts your deep overhook into a figure four when the top player posts. Keep your leg on their back and hip out to turn it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from New York Control rubber guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from New York Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-New-York-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from New York Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-New-York-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Kimura shoulder lock from New York Control rubber guard
   "@type": "DefinedTerm",
   "name": "Kimura from New York Control",
   "description": "The Kimura from New York Control is an opportunistic figure-four shoulder lock from 10th Planet rubber guard, converting the bottom player's deep overhook into the Kimura grip to torque the top opponent's shoulder when they post heavy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -220,11 +220,11 @@ The finishing mechanics require precise hip escape movement to create the rotati
 
 - **Hip escape to create finishing angle**: Perform a sharp hip escape toward the trapped arm side, creating approximately a forty-five degree a...
 
-- **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use combined leg pressure and h...
+- **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use your legs to peel their def...
 
 - **Apply controlled rotational pressure**: With proper angle established and defensive grips broken, rotate the opponent's wrist toward the mat...
 
-- **Complete the finish**: Continue driving the wrist toward the mat while maintaining your hip escape angle and active leg pre...
+- **Complete the finish**: Continue the same turn slowly while maintaining your hip escape angle and active leg pressure across...
 
 
 ### Common Mistakes
@@ -288,7 +288,7 @@ The finishing mechanics require precise hip escape movement to create the rotati
 
 - Stack and circle toward the trapped arm to collapse the finishing angle, then drive forward to pass guard
 
-- Roll toward the Kimura direction to relieve shoulder pressure and scramble to a neutral position
+- Before the arm is being turned, roll toward the Kimura direction and scramble to a neutral position; once it turns, tap
 
 
 </section>

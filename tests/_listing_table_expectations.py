@@ -95,7 +95,7 @@ def expectations(root=ROOT):
         assert key not in current and len(matches) == 1 and matches[0].get("deal_here"), key
         current[key] = table(key, move, listing, matches[0])
     assert len(later["rows"]) == 52 and len(current) == 142, "only batch 2's approved rows"
-    # The corrected sides (v1.429.0): the same tables, with the other seat in the outcome each row names, and nothing else.
+    # The corrected sides (v1.431.0): the same tables, with the other seat in the outcome each row names, and nothing else.
     sides = json.loads((root / "calibration/graph_side_corrections.json").read_text())
     for hand, row in sides["hands"].items():
         assert approval.hand(row["path"], hand.rsplit("/", 1)[1].lower()), f"no approved replacement: {hand}"

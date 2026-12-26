@@ -1,6 +1,6 @@
 {
   "name": "Bull Pass from Collar Sleeve",
-  "description": "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide covering grip breaks, explosive leg redirection, and lateral passing mechanics for all levels.",
+  "description": "The Bull Pass from Collar Sleeve breaks their sleeve grip, takes both pant legs at the knees and throws their legs to one side as you step around them.",
   "summary": "The Bull Pass from Collar Sleeve is a speed-based gi guard pass where the top player breaks the sleeve grip, secures double pant grips, then explosively redirects the opponent's legs laterally to clear the guard into half guard or side control.",
   "tags": [
     "guard passing",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Bull Pass from Collar Sleeve Attacker",
-    "description": "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide covering grip breaks, leg redirection mechanics, and lateral passing technique for BJJ guard passing.",
+    "description": "The Bull Pass from Collar Sleeve is about speed: drive your hips back to break the sleeve grip, grab the pants at once and commit to one side without a pause.",
     "overview": "As the attacker executing the bull pass from collar sleeve guard, your primary objective is to exploit a momentary grip vulnerability to create explosive lateral passing movement that clears the opponent's guard structure. This technique demands precise timing in the grip break to pass transition, decisive commitment to the lateral step, and immediate pressure consolidation once past the leg line. The bull pass succeeds by changing the direction of engagement from the forward-backward battle that characterizes most collar sleeve guard exchanges to a sudden lateral passing angle that the bottom player's grip structure is poorly equipped to defend. Understanding the mechanical relationship between grip control, leg redirection, and lateral movement allows you to execute this pass with minimal energy expenditure while maximizing the element of surprise.",
     "key_principles": [
       "Break the sleeve grip before all else since it controls your posting hand and distance management",
@@ -390,7 +390,7 @@
   },
   "defender": {
     "name": "Bull Pass from Collar Sleeve Defender",
-    "description": "Defend the Bull Pass from Collar Sleeve Guard. Recognition cues, grip retention strategies, hip escape timing, and guard recovery techniques for BJJ practitioners.",
+    "description": "Against the Bull Pass from Collar Sleeve, curl your wrist and pull the elbow to your ribs to save the sleeve grip. Follow their sidestep with a hip escape.",
     "overview": "As the defender facing a bull pass from your collar sleeve guard, your primary objective is to maintain your grip structure and use hip movement to track the passer's lateral movement before they can clear your leg line. The bull pass exploits the moment when your sleeve grip is broken to initiate explosive lateral passing, so your defensive strategy centers on preventing or recovering from that grip break while using your collar grip as an anchor to disrupt the passer's base throughout the sequence. Successful defense requires recognizing the pass attempt early during the two-on-one grip break setup and immediately activating your hip escape and leg framing responses. The defender who waits until their legs are already redirected to one side has significantly fewer recovery options than one who begins defensive hip movement at the first sign of the passing attempt.",
     "key_principles": [
       "Maintain collar grip tension throughout the entire exchange as your primary anchor and posture-breaking tool",

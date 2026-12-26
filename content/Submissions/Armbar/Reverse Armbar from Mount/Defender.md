@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Armbar from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "The Reverse Armbar from Mount changes the direction of the force on your elbow. Keep the arm bent, hold your lapel or biceps and roll the way they rotate."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend against Reverse Armbar in BJJ. Recognition, escape p
       "name": "Reverse armbar: they pinned your arm and began rotating — how long do you have and what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You have approximately 2-3 seconds during the rotation phase before the attacker reestablishes leg control and the escape window closes. Immediately bend your trapped arm and grip your own collar or opposite bicep to prevent extension. Simultaneously, begin rolling your body in the same direction the attacker is rotating to prevent them from establishing the 180-degree angle they need. If rolling is not possible, bridge explosively into the attacker during mid-rotation while their base is compromised. Every fraction of a second matters—hesitation during this window typically results in a locked submission."
+        "text": "You have approximately 2-3 seconds during the rotation phase before the attacker reestablishes leg control and the escape window closes. Immediately bend your trapped arm and grip your own collar or opposite bicep to prevent extension. Simultaneously, begin rolling your body in the same direction the attacker is rotating to prevent them from establishing the 180-degree angle they need. If rolling is not possible, bridge explosively into the attacker during mid-rotation while their base is compromised. Every fraction of a second matters—hesitation during this window typically results in a locked submission. If your arm is already straight, tap."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "How to defend against Reverse Armbar in BJJ. Recognition, escape p
       "name": "When should you tap rather than continue defending the reverse armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if three conditions exist simultaneously: your arm is fully extended with no remaining bend at the elbow, the attacker's hips are elevated and tight against your shoulder creating the fulcrum, and their legs have reestablished control pinning your head and shoulder. At this point, continued resistance will result in elbow ligament damage within seconds. The reverse breaking angle adds rotational stress that standard elbow flexibility cannot accommodate. There is no shame in tapping to a fully locked reverse armbar—the position is mechanically finished and further resistance only risks serious injury."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait until the attacker's hips rise against your shoulder or their legs pin your head again: from there, continued resistance will result in elbow ligament damage within seconds. The reverse breaking angle adds rotational stress that standard elbow flexibility cannot accommodate. There is no shame in tapping to a fully locked reverse armbar—the position is mechanically finished and further resistance only risks serious injury."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "How to defend against Reverse Armbar in BJJ. Recognition, escape p
       "name": "Reverse armbar from mount: how do you execute the rolling defense as they begin rotating?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As soon as you feel the rotational torque on your trapped arm, immediately initiate a roll in the same direction the attacker is rotating. Drive off your far foot and near shoulder to generate rolling momentum that matches their movement. This prevents the creation of the 180-degree angle they need for the reverse mechanics—your body follows theirs, collapsing the space between you and eliminating the leverage angle. As you roll, pull your trapped arm tight to your body and bend the elbow aggressively. The roll often results in a scramble where you can free your arm and recover to mount bottom or guard. The critical timing is initiating the roll as soon as you feel rotation begin, before the attacker builds momentum."
+        "text": "As soon as you feel the rotational torque on your trapped arm, immediately initiate a roll in the same direction the attacker is rotating. Drive off your far foot and near shoulder to generate rolling momentum that matches their movement. This prevents the creation of the 180-degree angle they need for the reverse mechanics—your body follows theirs, collapsing the space between you and eliminating the leverage angle. Do this only while your arm is still bent; if it is already straight, tap. As you roll, pull your trapped arm tight to your body and keep the elbow bent. The roll often results in a scramble where you can free your arm and recover to mount bottom or guard. The critical timing is initiating the roll as soon as you feel rotation begin, before the attacker builds momentum."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against Reverse Armbar in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Armbar from Mount Defender",
-  "description": "How to defend against Reverse Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "The Reverse Armbar from Mount changes the direction of the force on your elbow. Keep the arm bent, hold your lapel or biceps and roll the way they rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against Reverse Armbar in BJJ. Recognition, escape p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount/Defender"
     }
   ]
 }
@@ -181,7 +181,7 @@ Defending the Reverse Armbar requires a fundamentally different approach than de
 
 <p class="section-subtitle">What are the key principles for defending Reverse Armbar from Mount?</p>
 
-- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension at all costs
+- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension while it is still bent; once it is straight, tap
 - Disrupt the rotation early by rolling your body in the same direction as the attacker before they complete the 180-degree turn
 - Never allow your arm to fully straighten once the attacker has established the reversed position
 - Use the attacker's transitional instability during rotation as your primary escape window

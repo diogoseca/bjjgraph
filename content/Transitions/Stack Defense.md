@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense | BJJ Technique | BJJ Graph"
-description: "Learn Stack Defense in BJJ. Counter stack passes with frame management, hip escape mechanics, and angle recovery to maintain guard position effectively."
+description: "Stack Defense frames against their hips as your knees are driven back, angles your hips away and fits a knee shield to get your guard back underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Stack Defense in BJJ. Counter stack passes with frame manage
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense",
-  "description": "Learn Stack Defense in BJJ. Counter stack passes with frame management, hip escape mechanics, and angle recovery to maintain guard position effectively.",
+  "description": "Stack Defense frames against their hips as your knees are driven back, angles your hips away and fits a knee shield to get your guard back underneath.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Stack Defense in BJJ. Counter stack passes with frame manage
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Defense", "item": "https://bjjgraph.org/Transitions/Stack-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Stack Defense in BJJ. Counter stack passes with frame manage
   "@type": "DefinedTerm",
   "name": "Stack Defense",
   "description": "Stack Defense is the guard-bottom counter to stacking passes, using upper-body frames, lateral hip escapes, and a knee shield to break the passer's forward pressure and recover guard before the spine compresses.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step entry from standing to leg entanglement with sweeps and leg lock setups for all skill levels."
+description: "Standing to Single Leg X drops your hips under their lead leg as they step, hooks behind it and puts your other foot on the hip to sweep from below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing to Single Leg X",
-  "description": "Learn Standing to Single Leg X transition in BJJ. Step-by-step entry from standing to leg entanglement with sweeps and leg lock setups for all skill levels.",
+  "description": "Standing to Single Leg X drops your hips under their lead leg as they step, hooks behind it and puts your other foot on the hip to sweep from below.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing to Single Leg X", "item": "https://bjjgraph.org/Transitions/Standing-to-Single-Leg-X" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
   "@type": "DefinedTerm",
   "name": "Standing to Single Leg X",
   "description": "Standing to Single Leg X is a guard-pull entry where the bottom player drops beneath the opponent's lead leg from standing and wraps it in a Single Leg X (Ashi) hook, landing directly in a sweep- and leg-lock-ready entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

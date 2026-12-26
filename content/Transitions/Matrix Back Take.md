@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Matrix Back Take from turtle. Step-by-step execution with control maintenance, weight distribution, and dynamic hip slide mechanics for securing back control."
+description: "The Matrix Back Take threads your arm and leg between their elbow and knee. You slide your hips under them and come out the far side with a hook ready."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix Back Take from turtle. Step-by-step execution wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix Back Take",
-  "description": "Master the Matrix Back Take from turtle. Step-by-step execution with control maintenance, weight distribution, and dynamic hip slide mechanics for securing back control.",
+  "description": "The Matrix Back Take threads your arm and leg between their elbow and knee. You slide your hips under them and come out the far side with a hook ready.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Matrix Back Take from turtle. Step-by-step execution wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Matrix Back Take", "item": "https://bjjgraph.org/Transitions/Matrix-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Matrix Back Take from turtle. Step-by-step execution wi
   "@type": "DefinedTerm",
   "name": "Matrix Back Take",
   "description": "The Matrix Back Take is an advanced no-gi turtle attack where the attacker threads an arm and leg through the opponent's elbow-knee gap and slides the hips underneath to surface on the far side with back-control hooks already set.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

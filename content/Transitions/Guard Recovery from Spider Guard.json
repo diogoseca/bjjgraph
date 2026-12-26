@@ -1,6 +1,6 @@
 {
   "name": "Guard Recovery from Spider Guard",
-  "description": "Master guard recovery from Spider Guard to closed guard in BJJ. Step-by-step guide covering grip transitions, leg retraction timing, and guard closure technique.",
+  "description": "Guard Recovery from Spider Guard grabs a collar or cross grip before your feet leave their biceps, then pulls them in and locks your ankles low.",
   "tags": [
     "bjj",
     "transition",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Spider Guard Attacker",
-    "description": "Learn to recover closed guard from Spider Guard as the bottom player in BJJ. Complete guide covering grip transition, leg retraction timing, and guard closure when spider guard is compromised.",
+    "description": "Guard Recovery from Spider Guard starts when your grips begin to fail. Secure a collar, pull them forward, cross your ankles and break their posture.",
     "overview": "As the bottom player with a compromised spider guard, your primary objective is to close the distance and wrap your legs around the opponent's torso before they can capitalize on the grip break to establish a passing position. Spider guard operates at long range through foot-on-bicep and sleeve grip controls, so when these controls fail, you must rapidly transition from a distance-based guard to the close-range closed guard system. The key challenge is managing the distance collapse—as the opponent breaks your grips, they drive forward into the newly available space, and you must use their forward momentum to pull them into closed guard rather than being overwhelmed by their pressure. This recovery is among the higher-percentage guard recoveries because the transition from spider to closed guard follows a natural distance-closing trajectory rather than requiring a complete positional restructuring.",
     "key_principles": [
       "Use the opponent's forward momentum from breaking spider grips to accelerate the closed guard closure rather than fighting against their direction",
@@ -361,7 +361,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Spider Guard Defender",
-    "description": "Prevent guard recovery from Spider Guard as the top player in BJJ. Guide to maintaining passing momentum through distance creation, grip fighting, and combat base establishment when the bottom player attempts closed guard.",
+    "description": "Guard Recovery from Spider Guard pulls you in by the collar. Strip that grip, stand up for distance, or drive a knee down the middle as their legs draw back.",
     "overview": "As the top player passing spider guard, the bottom player's attempt to close guard represents a strategic pivot from their distance-based game to a tight-range game. Your objective is to prevent this pivot by either maintaining distance that makes guard closure impossible, driving a knee through their centerline to establish combat base, or stripping the collar grip they need to pull you into closure range. Understanding that spider guard recovery relies on using your forward momentum against you allows you to modulate your pressure—sometimes creating distance is better than driving forward, because the bottom player needs you close to close their guard. The critical decision is whether to back away to deny closure range or drive through to establish a passing position.",
     "key_principles": [
       "Modulate your distance based on the bottom player's guard recovery intent—do not drive forward into their pulling grip when they are trying to close guard",

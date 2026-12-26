@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitioning from toe hold control into inside ashi-garami for expanded leg lock attack chains."
+description: "Toe Hold to Ashi Garami lets go of a defended toe hold and moves into Inside Ashi-Garami. Clamp with your legs, hook behind the knee and grip the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Ashi Garami",
-  "description": "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitioning from toe hold control into inside ashi-garami for expanded leg lock attack chains.",
+  "description": "Toe Hold to Ashi Garami lets go of a defended toe hold and moves into Inside Ashi-Garami. Clamp with your legs, hook behind the knee and grip the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold to Ashi Garami", "item": "https://bjjgraph.org/Transitions/Toe-Hold-to-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitio
   "@type": "DefinedTerm",
   "name": "Toe Hold to Ashi Garami",
   "description": "Toe Hold to Ashi Garami is a leg-lock transition where the attacker abandons a defended toe hold figure-four grip and repositions into inside ashi-garami, preserving leg control while opening straight ankle locks, heel hooks, and kneebars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -176,7 +176,7 @@ Success depends on reading defensive reactions, maintaining hip-to-leg connectio
 
 - Fight the inside leg placement across your hip as the highest defensive priority since this leg establishes the primary control of ashi garami
 
-- Maintain internal rotation of your trapped foot throughout to limit heel exposure in the resulting ashi garami configuration
+- Keep your knee turned inward and your heel close to your own hip throughout to limit heel exposure in the resulting ashi garami configuration
 
 - Use your free leg actively to push on the attacker's hips or hook their legs during the transition vulnerability window
 

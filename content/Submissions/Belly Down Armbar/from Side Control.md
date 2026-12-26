@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position."
+description: "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Side Control",
-  "description": "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position.",
+  "description": "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Side Control",
   "description": "The belly down armbar from side control is a prone elbow lock where the attacker isolates an arm, steps over the opponent's head, and rotates face-down to hyperextend the elbow while eliminating the stacking and hitchhiker escapes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -204,7 +204,7 @@ This technique is particularly effective in competition because opponents defend
 
 - Apply extension by arching your hips into the mat and pulling the wrist toward your chest simultaneously, using your entire body as a unified lever
 
-- Keep hips heavy on the opponent's arm throughout the finish, never allowing space between your pelvis and their triceps
+- Keep hips in contact with the opponent's arm throughout the finish, without dropping your weight on it, never allowing space between your pelvis and their triceps
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -222,7 +222,7 @@ This technique is particularly effective in competition because opponents defend
 
 - **Rotate to belly down position**: Pivot on your knees to face the mat, rotating your body so that your chest faces downward with the o...
 
-- **Secure the prone control**: Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The...
+- **Secure the prone control**: Settle with your hips against the trapped arm, your weight on your knees and feet, and your chest lo...
 
 - **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat...
 
@@ -288,7 +288,7 @@ This technique is particularly effective in competition because opponents defend
 
 - Grip fight to break the two-on-one wrist control and retract the isolated arm back to your body before the rotation completes
 
-- If the attacker has achieved belly down but has not yet secured knee squeeze, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally
+- If the attacker has achieved belly down but has not yet secured knee squeeze, and your elbow is still bent, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally
 
 
 </section>

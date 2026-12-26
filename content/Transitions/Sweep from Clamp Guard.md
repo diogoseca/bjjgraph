@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploiting arm isolation for high-percentage sweeps to mount using compromised opponent base."
+description: "With one of their arms clamped between your legs, the Sweep from Clamp Guard drives your hips toward that side, where they cannot post, and ends in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Clamp Guard",
-  "description": "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploiting arm isolation for high-percentage sweeps to mount using compromised opponent base.",
+  "description": "With one of their arms clamped between your legs, the Sweep from Clamp Guard drives your hips toward that side, where they cannot post, and ends in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Clamp-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploi
   "@type": "DefinedTerm",
   "name": "Sweep from Clamp Guard",
   "description": "Sweep from Clamp Guard exploits the opponent's single-arm base — with one arm trapped between your legs, directional hip elevation toward the clamped side topples them undefended, advancing you from bottom clamp guard to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

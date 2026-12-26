@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Vaporizer Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to clearing the lockdown, neutralizing the whip-up, and recovering top position against 10th Planet control."
+description: "Escape from Vaporizer works from on top: widen your base, shoulder into them, whizzer the underhook and work your knee out of the lockdown to crossface."
 ---
 
 
@@ -107,7 +107,7 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
       "name": "Vaporizer top: as you circulate your leg they post for Old School. How do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately pause the lockdown circulation and address the sweep threat. Widen your base in the direction opposite to the intended sweep and increase your crossface pressure to limit their bridging power. The Old School sweep requires them to bridge through the underhook side—heavy crossface prevents this bridge from generating sufficient force. Only resume the lockdown escape once the sweep threat has been neutralized. Accept the delay; maintaining top position takes absolute priority over escape progress."
+        "text": "Immediately pause the lockdown circulation and address the sweep threat. Widen your base on the side they want to sweep you toward and increase your crossface pressure to limit their bridging power. The Old School sweep requires them to bridge through the underhook side—heavy crossface prevents this bridge from generating sufficient force. Only resume the lockdown escape once the sweep threat has been neutralized. Accept the delay; maintaining top position takes absolute priority over escape progress."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Vaporizer Attacker",
-  "description": "Learn to escape the Vaporizer in BJJ. Step-by-step guide to clearing the lockdown, neutralizing the whip-up, and recovering top position against 10th Planet control.",
+  "description": "Escape from Vaporizer works from on top: widen your base, shoulder into them, whizzer the underhook and work your knee out of the lockdown to crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -309,7 +309,7 @@ Executing the Escape from Vaporizer requires the top player to systematically di
 <p class="section-subtitle">How might your opponent counter Escape from Vaporizer?</p>
 
 - **Opponent increases lockdown pressure and drives harder whip-up when sensing you beginning to establish defensive grips** (Effectiveness: High) - Your Response: Pause the escape sequence and focus entirely on widening your base and driving shoulder pressure. Do not fight the whip-up with upper body strength—use structural positioning by sprawling wider and sinking heavier. Resume the escape only after the whip-up attempt subsides. → Leads to [[Positions/Vaporizer]]
-- **Opponent initiates Old School sweep by posting their outside foot and driving through the underhook when you shift weight during lockdown circulation** (Effectiveness: High) - Your Response: Immediately widen your base in the opposite direction of the sweep and drive crossface pressure harder to limit their bridging power. Keep your far hand posted wide for stability rather than committed to the lockdown extraction. Accept the escape delay in exchange for maintaining top position. → Leads to [[Positions/Mount]]
+- **Opponent initiates Old School sweep by posting their outside foot and driving through the underhook when you shift weight during lockdown circulation** (Effectiveness: High) - Your Response: Immediately widen your base on the side you are being swept toward and drive crossface pressure harder to limit their bridging power. Keep your far hand posted wide for stability rather than committed to the lockdown extraction. Accept the escape delay in exchange for maintaining top position. → Leads to [[Positions/Mount]]
 - **Opponent releases lockdown voluntarily during your escape to transition to a back take when you are focused on leg extraction** (Effectiveness: Medium) - Your Response: Turn your hips toward the opponent immediately rather than away. Establish a whizzer on the underhook arm and drive your shoulder pressure into their head. Do not give them the angle needed to secure the second hook—address the back take entry before resuming any passing attempt. → Leads to [[Positions/Back Control]]
 - **Opponent switches from underhook to overhook to maintain upper body control when you establish the whizzer** (Effectiveness: Medium) - Your Response: The overhook is weaker than the underhook for generating whip-up pressure. Swim your trapped arm inside their overhook to re-establish your own underhook, or use the reduced lateral pressure to accelerate your lockdown circulation since their sweep mechanics are now compromised. → Leads to [[Positions/Vaporizer]]
 
@@ -394,7 +394,7 @@ Start in Vaporizer with partner at full competition intensity. Partner attacks w
 
 <p class="section-subtitle">What are the safety concerns for Escape from Vaporizer?</p>
 
-The Vaporizer escape involves significant force on the trapped knee and ankle through the lockdown configuration. Never explosively yank the leg free, as uncontrolled extraction can cause MCL or LCL damage to the trapped knee or the opponent's legs. The lockdown figure-four creates rotational stress on the ankle joint that intensifies with forceful pulling. When drilling, communicate with your partner about lockdown tightness and tap immediately if you feel sharp pain in the knee or ankle. The whip-up motion can also strain the lower back of the top player, so warm up thoroughly before practicing extended escape sequences. Begin all drilling at low resistance and increase gradually.
+The Vaporizer escape involves significant force on the trapped knee and ankle through the lockdown configuration. Never explosively yank the leg free, as uncontrolled extraction can cause MCL or LCL damage to the trapped knee or the opponent's legs. The lockdown figure-four creates rotational stress on the ankle joint that intensifies with forceful pulling. When drilling, communicate with your partner about lockdown tightness and tap as soon as the lockdown twists your knee or ankle and you cannot relieve it; do not wait for sharp pain. The whip-up motion can also strain the lower back of the top player, so warm up thoroughly before practicing extended escape sequences. Begin all drilling at low resistance and increase gradually.
 
 </section>
 

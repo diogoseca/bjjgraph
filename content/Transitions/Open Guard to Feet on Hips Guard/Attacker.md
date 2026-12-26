@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Feet on Hips Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition to feet on hips guard in BJJ. Step-by-step mechanics for establishing distance control frames from open guard bottom."
+description: "Open Guard to Feet on Hips Guard lifts your hips first, then sets both feet on their hip bones. Extend your legs at once and fight for upper body grips."
 ---
 
 
@@ -109,7 +109,7 @@ description: "How to execute the transition to feet on hips guard in BJJ. Step-b
       "name": "Feet on hips, set: which grip pair gives your strongest attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A cross-collar grip (right hand to opponent's left collar or vice versa) combined with a same-side sleeve grip provides the strongest immediate threat. The collar grip threatens chokes and controls posture, while the sleeve grip prevents one hand from grabbing your ankle and creates pulling tension for sweeps. This combination enables immediate scissor sweep and pendulum sweep threats because you can pull the opponent's upper body forward and down while pushing with your feet, creating the rotational off-balancing required for these high-percentage sweeps."
+        "text": "A cross-collar grip (right hand to opponent's right collar or vice versa) combined with a same-side sleeve grip provides the strongest immediate threat. The collar grip threatens chokes and controls posture, while the sleeve grip prevents one hand from grabbing your ankle and creates pulling tension for sweeps. This combination enables immediate scissor sweep and pendulum sweep threats because you can pull the opponent's upper body forward and down while pushing with your feet, creating the rotational off-balancing required for these high-percentage sweeps."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute the transition to feet on hips guard in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Feet on Hips Guard Attacker",
-  "description": "How to execute the transition to feet on hips guard in BJJ. Step-by-step mechanics for establishing distance control frames from open guard bottom.",
+  "description": "Open Guard to Feet on Hips Guard lifts your hips first, then sets both feet on their hip bones. Extend your legs at once and fight for upper body grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the transition to feet on hips guard in BJJ. Step-b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

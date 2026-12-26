@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape | BJJ Technique | BJJ Graph"
-description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics."
+description: "The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape",
-  "description": "Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics.",
+  "description": "The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion Escape", "item": "https://bjjgraph.org/Transitions/Inversion-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@type": "DefinedTerm",
   "name": "Inversion Escape",
   "description": "The Inversion Escape is a defensive technique for escaping the Honey Hole (inside sankaku) in which the trapped player explosively inverts over the shoulder to change their leg's angle and extract it before the opponent secures a heel hook grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -188,7 +188,7 @@ This technique requires significant hip mobility, spatial awareness while invert
 ### Execution Steps
 
 
-- **Assess and prepare**: Immediately upon feeling the inside leg triangle form, assess whether opponent has heel grip. If no ...
+- **Assess and prepare**: Immediately upon feeling the inside leg triangle form, assess whether opponent has heel grip. If a h...
 
 - **Post free leg**: Plant your free foot firmly on the mat outside your hip, toes pointed outward. This leg provides the...
 
@@ -206,7 +206,7 @@ This technique requires significant hip mobility, spatial awareness while invert
 
 - **Attempting inversion after opponent has secured heel hook grip**
   - Consequence: Inverting with heel grip allows opponent to finish submission during your rotation, causing severe knee injury from rotational force combined with their breaking mechanics
-  - Correction: Only attempt inversion when heel is not yet captured. If heel is gripped, switch to grip fighting defense and prepare to tap if breaking pressure begins
+  - Correction: Only attempt inversion when heel is not yet captured. If heel is gripped, switch to grip fighting defense, and tap as soon as the heel begins to turn
 
 - **Half-committed inversion without full explosive rotation**
   - Consequence: Partial rotation wastes energy and gives opponent time to adjust position and secure better control, making subsequent escape attempts less likely to succeed
@@ -236,7 +236,7 @@ This technique requires significant hip mobility, spatial awareness while invert
 
 - Follow opponent's rotation with your own hip movement rather than remaining static when they begin inverting
 
-- If opponent initiates inversion before you grip the heel, immediately transition to kneebar or secure the heel during their rotation when it becomes momentarily exposed
+- If opponent initiates inversion before you grip the heel, follow with your hips and take the kneebar or the heel only when the rotation has stopped
 
 - Control opponent's far knee or pants grip to limit their ability to generate rotational force from their posted leg
 
@@ -260,7 +260,7 @@ This technique requires significant hip mobility, spatial awareness while invert
 
 - **Drive hips forward aggressively and follow opponent's rotation, maintaining inside triangle pressure throughout their inversion attempt** - When: When opponent begins inverting before you can secure the heel - follow their movement rather than trying to hold static position
 
-- **Transition to kneebar attack as opponent's leg extends during the inversion rotation, targeting the hyperextension angle created by their movement** - When: When opponent commits to inversion and their trapped leg straightens during the rotation - the extension creates kneebar opportunity
+- **Transition to kneebar control as opponent's leg extends during the inversion rotation, and extend slowly only once both of you are still** - When: When opponent commits to inversion and their trapped leg straightens during the rotation - the extension creates kneebar opportunity
 
 
 </section>

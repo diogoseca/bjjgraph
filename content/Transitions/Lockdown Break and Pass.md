@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break and Pass | BJJ Technique | BJJ Graph"
-description: "Master Lockdown Break and Pass in BJJ. Systematic leg extraction from Electric Chair to Side Control with limp leg concept and immediate passing."
+description: "The Lockdown Break and Pass gets you out of the Electric Chair. Drive your chest forward, relax the trapped leg, open their foot triangle and pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown Break and Pass in BJJ. Systematic leg extraction f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break and Pass",
-  "description": "Master Lockdown Break and Pass in BJJ. Systematic leg extraction from Electric Chair to Side Control with limp leg concept and immediate passing.",
+  "description": "The Lockdown Break and Pass gets you out of the Electric Chair. Drive your chest forward, relax the trapped leg, open their foot triangle and pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Lockdown Break and Pass in BJJ. Systematic leg extraction f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Break and Pass", "item": "https://bjjgraph.org/Transitions/Lockdown-Break-and-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Lockdown Break and Pass in BJJ. Systematic leg extraction f
   "@type": "DefinedTerm",
   "name": "Lockdown Break and Pass",
   "description": "The Lockdown Break and Pass is a top-player escape-to-pass from the Electric Chair where you limp the trapped leg, break the opponent's foot triangle, and drive straight into a guard pass rather than settling back in half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

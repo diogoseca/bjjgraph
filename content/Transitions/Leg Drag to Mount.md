@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies."
+description: "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount",
-  "description": "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies.",
+  "description": "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Mount", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@type": "DefinedTerm",
   "name": "Leg Drag to Mount",
   "description": "Leg Drag to Mount is a guard-passing transition where the top player, having established leg drag control, releases the trapped leg and steps over a flattened opponent to secure the dominant mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -156,7 +156,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 
 - Step over with your far leg first while maintaining shoulder pressure to prevent opponent from sitting up
 
-- Your near knee slides across the opponent's belly as you complete the transition
+- Your near knee stays tight against their near side as you complete the transition
 
 - Keep your weight forward during the step-over to prevent the opponent from bridging you off
 
@@ -176,7 +176,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 
 - **Step over with far leg**: Swing your far leg in a wide arc over the opponent's torso, placing your knee on the mat on the far ...
 
-- **Slide near knee across belly**: As your far leg establishes position, slide your near knee across the opponent's abdomen to complete...
+- **Close the near knee in tight**: As your far leg establishes position, close your near knee in tight against their near side to compl...
 
 - **Settle mount position**: Once both legs are in position, immediately settle your weight low on the mount with your hips drivi...
 

@@ -1,7 +1,7 @@
 {
   "name": "Posture Defense from Rear Triangle",
   "summary": "Posture Defense from Rear Triangle is the bottom player's foundational escape sequence that recovers spinal posture by stripping the locking ankle and driving the shoulders back, relieving carotid pressure and unlocking arm extraction from this dangerous back-mounted choke.",
-  "description": "Master posture defense from rear triangle in BJJ. Learn systematic posture recovery, frame creation, and escape mechanics from this dangerous choke position.",
+  "description": "Posture Defense from Rear Triangle starts with a tucked chin. Push their locking ankle down, drive your shoulders back and walk your hips away.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Posture Defense from Rear Triangle Attacker",
-    "description": "Master the posture defense escape from rear triangle bottom position. Learn systematic posture recovery, frame creation, and triangle structure disruption techniques.",
+    "description": "Posture Defense from Rear Triangle protects your neck while you work from below. Turn your face, grip the locking ankle and frame once your spine is up.",
     "overview": "As the bottom player caught in a rear triangle, executing posture defense requires immediate action before the choke reaches critical pressure. Your primary weapon is your spine's structural integrity—by fighting to maintain or recover an upright posture, you reduce the triangle's mechanical advantage and create opportunities for arm extraction and escape. Success depends on addressing the choking leg's control point first through grip management on the locking ankle, then systematically rebuilding posture through shoulder pressure and hip positioning rather than explosive strength-based attempts that accelerate energy depletion. The posture defense is not a standalone escape but the essential first phase that unlocks all subsequent escape options from the rear triangle.",
     "key_principles": [
       "Protect the chin immediately by tucking to chest and turning toward the non-choking side before attempting any posture recovery",
@@ -132,7 +132,7 @@
       "Chin tucked to chest with face turned toward the non-choking leg side for initial survival",
       "Free hand positioned to control the choking leg ankle or establish a frame against the shin",
       "Awareness of opponent's hip angle and triangle tightness to assess escape viability",
-      "Sufficient composure and oxygen to execute a deliberate multi-step escape sequence",
+      "Sufficient composure to execute a deliberate multi-step escape sequence while your chin still keeps the choke off",
       "Recognition that posture is broken and that the triangle structure requires disruption before other escapes can work"
     ],
     "execution_steps": [
@@ -363,7 +363,7 @@
       },
       {
         "question": "How do you manage breathing and energy expenditure during posture defense from rear triangle?",
-        "answer": "Breathe through your nose in controlled patterns using diaphragmatic breathing rather than chest breathing, which is restricted by the triangle compression. Apply steady progressive pressure rather than explosive bursts, as the opponent's legs can absorb and counter sudden force more easily than sustained structural pressure. Accept that escape will take 15-30 seconds of methodical work rather than one explosive movement. Conserve muscular energy by letting your skeleton do the structural work wherever possible.",
+        "answer": "Breathe through your nose in controlled patterns using diaphragmatic breathing rather than chest breathing, which is restricted by the triangle compression. Apply steady progressive pressure rather than explosive bursts, as the opponent's legs can absorb and counter sudden force more easily than sustained structural pressure. Work in small steps rather than one explosive movement, and only while your chin keeps the choke off: once it presses on both sides of your neck and you cannot relieve it, tap. Conserve muscular energy by letting your skeleton do the structural work wherever possible.",
         "answer_line": "Nose breathe, steady pressure",
         "distractors": {
           "plausible": [
@@ -376,12 +376,12 @@
         }
       }
     ],
-    "safety_considerations": "Rear triangle training carries inherent choking risks due to direct carotid compression. Always tap immediately when feeling blood flow restriction, lightheadedness, or visual changes during training. Begin posture defense drilling with partners applying minimal triangle pressure and gradually increase intensity across sessions. Never attempt to fight through a fully locked choke to practice the escape, as loss of consciousness can occur within seconds of full carotid occlusion. Establish clear tap signals before drilling and ensure training partners release immediately upon feeling any tap. Monitor training partners for signs of confusion or unresponsiveness that may indicate impaired blood flow even without a verbal or physical tap signal.",
+    "safety_considerations": "Rear triangle training carries inherent choking risks due to direct carotid compression. Tap as soon as the choke presses on both sides of your neck and you cannot relieve it; lightheadedness or visual changes mean you are late. Begin posture defense drilling with partners applying minimal triangle pressure and gradually increase intensity across sessions. Never attempt to fight through a fully locked choke to practice the escape, as loss of consciousness can occur within seconds of full carotid occlusion. Establish clear tap signals before drilling and ensure training partners release immediately upon feeling any tap. Monitor training partners for signs of confusion or unresponsiveness that may indicate impaired blood flow even without a verbal or physical tap signal.",
     "clips": []
   },
   "defender": {
     "name": "Posture Defense from Rear Triangle Defender",
-    "description": "Learn to maintain rear triangle control when opponent attempts posture defense. Counter-techniques, re-tightening methods, and transition options to prevent escape.",
+    "description": "When they use Posture Defense from Rear Triangle, squeeze your knees, pull their head forward and angle toward the trapped arm before they sit up.",
     "overview": "As the rear triangle top player, your opponent's posture defense represents the most dangerous threat to your control and submission finish. When the bottom player begins driving their shoulders back and gripping your locking ankle, you face a critical decision point: tighten the existing triangle to finish the choke before they recover posture, or transition to alternative attacks that capitalize on their escape movements. Maintaining the triangle's structural integrity through active knee compression, hip angling, and head control is essential to prevent the space creation that enables all subsequent escape sequences. Your defensive strategy must address both the immediate lock disruption and the subsequent positional transitions the bottom player will attempt once posture is partially recovered.",
     "key_principles": [
       "Maintain active knee compression throughout opponent's posture attempts to prevent space creation in the triangle",

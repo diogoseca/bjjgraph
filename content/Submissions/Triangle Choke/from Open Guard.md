@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Open Guard | BJJ Submission | BJJ Graph"
-description: "Master the Triangle Choke from Open Guard in BJJ. Expert guide covering setup, angle creation, finishing mechanics, defensive escapes, and safety protocols."
+description: "The Triangle Choke from Open Guard starts with collar and sleeve grips. Pull them down and angle off, draw one arm across and shoot a leg over their shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle Choke from Open Guard in BJJ. Expert guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Open Guard",
-  "description": "Master the Triangle Choke from Open Guard in BJJ. Expert guide covering setup, angle creation, finishing mechanics, defensive escapes, and safety protocols.",
+  "description": "The Triangle Choke from Open Guard starts with collar and sleeve grips. Pull them down and angle off, draw one arm across and shoot a leg over their shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Triangle Choke from Open Guard in BJJ. Expert guide cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Open Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Open Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Triangle Choke from Open Guard in BJJ. Expert guide cov
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Open Guard",
   "description": "The Triangle Choke from Open Guard is a blood choke that traps one of the opponent's arms and their neck inside a figure-four leg configuration, compressing both carotid arteries with the legs and the opponent's own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

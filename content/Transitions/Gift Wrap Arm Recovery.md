@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Arm Recovery | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Arm Recovery in BJJ. Step-by-step escape from trapped arm position with coordinated hip and shoulder mechanics for systematic extraction."
+description: "Gift Wrap Arm Recovery lets your trapped arm go loose, then shrimps and turns that shoulder down so the arm can slide out while you guard your neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Arm Recovery in BJJ. Step-by-step escape from tra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Arm Recovery",
-  "description": "Master Gift Wrap Arm Recovery in BJJ. Step-by-step escape from trapped arm position with coordinated hip and shoulder mechanics for systematic extraction.",
+  "description": "Gift Wrap Arm Recovery lets your trapped arm go loose, then shrimps and turns that shoulder down so the arm can slide out while you guard your neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap Arm Recovery in BJJ. Step-by-step escape from tra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Arm Recovery", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Arm-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Gift Wrap Arm Recovery in BJJ. Step-by-step escape from tra
   "@type": "DefinedTerm",
   "name": "Gift Wrap Arm Recovery",
   "description": "Gift Wrap Arm Recovery is a defensive escape from the Gift Wrap back-control variation in which the bottom player frees the trapped arm using coordinated hip escape and shoulder rotation to restore full defensive capability.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

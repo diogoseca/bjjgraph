@@ -161,7 +161,7 @@ description: "Execute the Takedown from Standing Guard in BJJ. Level changes, pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

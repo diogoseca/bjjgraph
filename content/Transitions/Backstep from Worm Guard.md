@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guide to clearing lapel entanglements and achieving side control with angular passing."
+description: "The Backstep from Worm Guard steps the wrapped leg behind them so the lapel slackens. Anchor their collar and far hip first, then drop into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Worm Guard",
-  "description": "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guide to clearing lapel entanglements and achieving side control with angular passing.",
+  "description": "The Backstep from Worm Guard steps the wrapped leg behind them so the lapel slackens. Anchor their collar and far hip first, then drop into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Worm Guard", "item": "https://bjjgraph.org/Transitions/Backstep-from-Worm-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guid
   "@type": "DefinedTerm",
   "name": "Backstep from Worm Guard",
   "description": "The backstep from worm guard is a gi guard pass that clears the lapel entanglement by stepping the trapped leg backward in a wide arc around the bottom player, exploiting the wrap's one-way tension so it slackens, then settling into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

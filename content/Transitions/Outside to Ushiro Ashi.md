@@ -4,7 +4,7 @@
 
 ---
 title: "Outside to Ushiro Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Outside to Ushiro Ashi-Garami transition. Complete guide covering leg entanglement rotation, grip maintenance, and control through inversion."
+description: "Outside to Ushiro Ashi follows their inversion instead of losing the leg. You tighten the figure-four, turn your hips with theirs and keep your inside hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside to Ushiro Ashi-Garami transition. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside to Ushiro Ashi",
-  "description": "Master the Outside to Ushiro Ashi-Garami transition. Complete guide covering leg entanglement rotation, grip maintenance, and control through inversion.",
+  "description": "Outside to Ushiro Ashi follows their inversion instead of losing the leg. You tighten the figure-four, turn your hips with theirs and keep your inside hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Outside to Ushiro Ashi-Garami transition. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside to Ushiro Ashi", "item": "https://bjjgraph.org/Transitions/Outside-to-Ushiro-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Outside to Ushiro Ashi-Garami transition. Complete guid
   "@type": "DefinedTerm",
   "name": "Outside to Ushiro Ashi",
   "description": "Outside to Ushiro Ashi is a leg-lock transition where the attacker follows an opponent's hip-inversion escape from Outside Ashi-Garami, rotating their own hips to preserve the figure-four and arrive in the reversed Ushiro Ashi-Garami entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

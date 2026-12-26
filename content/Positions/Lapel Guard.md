@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Guard | BJJ Position Guide | BJJ Graph"
-description: "Master lapel guard in BJJ with comprehensive strategies for control, sweeps, and submissions using gi grips. Includes bottom and top perspectives with transition paths."
+description: "Lapel Guard is a gi open guard that feeds the opponent's own lapel around a leg, arm or torso, making lasting grips for sweeps, back takes and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master lapel guard in BJJ with comprehensive strategies for contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Guard",
-  "description": "Master lapel guard in BJJ with comprehensive strategies for control, sweeps, and submissions using gi grips. Includes bottom and top perspectives with transition paths.",
+  "description": "Lapel Guard is a gi open guard that feeds the opponent\u0027s own lapel around a leg, arm or torso, making lasting grips for sweeps, back takes and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master lapel guard in BJJ with comprehensive strategies for contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Guard", "item": "https://bjjgraph.org/Positions/Lapel-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master lapel guard in BJJ with comprehensive strategies for contro
   "@type": "DefinedTerm",
   "name": "Lapel Guard",
   "description": "Lapel guard is a gi-specific open guard where the bottom player feeds the opponent's own lapel around their leg, arm, or torso to build persistent fabric-based control points for sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

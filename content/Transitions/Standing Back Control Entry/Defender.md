@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Back Control Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Standing Back Control Entry in BJJ. Learn to exploit the mid-transition vulnerability window with systematic hook strips, grip breaks, and escape timing."
+description: "Standing Back Control Entry is weakest mid-rise. Straighten your legs to push out their hooks, sit back hard or turn your hips and shoulders to face them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending the Standing Back Control Entry in BJJ. Learn to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Back Control Entry Defender",
-  "description": "Master defending the Standing Back Control Entry in BJJ. Learn to exploit the mid-transition vulnerability window with systematic hook strips, grip breaks, and escape timing.",
+  "description": "Standing Back Control Entry is weakest mid-rise. Straighten your legs to push out their hooks, sit back hard or turn your hips and shoulders to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending the Standing Back Control Entry in BJJ. Learn to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

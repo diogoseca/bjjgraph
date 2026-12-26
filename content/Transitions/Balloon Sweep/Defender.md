@@ -4,7 +4,7 @@
 
 ---
 title: "Balloon Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Balloon Sweep in BJJ. Recognition cues, defensive options, posture recovery, and counter strategies from closed guard top."
+description: "Kill the Balloon Sweep early by keeping your head over your hips. Break their collar grip, post a leg wide and drive your hips back, or stand in base."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Balloon Sweep in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Balloon Sweep Defender",
-  "description": "How to defend against the Balloon Sweep in BJJ. Recognition cues, defensive options, posture recovery, and counter strategies from closed guard top.",
+  "description": "Kill the Balloon Sweep early by keeping your head over your hips. Break their collar grip, post a leg wide and drive your hips back, or stand in base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Balloon Sweep in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

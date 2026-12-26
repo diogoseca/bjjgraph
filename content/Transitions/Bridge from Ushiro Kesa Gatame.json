@@ -1,6 +1,6 @@
 {
   "name": "Bridge from Ushiro Kesa Gatame",
-  "description": "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete guide to bridge timing, hip mechanics, and transitions for escaping reverse scarf hold.",
+  "description": "Bridge from Ushiro Kesa Gatame drives your hips toward your trapped arm side. You turn onto hands and knees or recover Half Guard, and keep moving.",
   "tags": [
     "bjj",
     "transition",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Bridge from Ushiro Kesa Gatame Attacker",
-    "description": "Learn to execute the bridge escape from Ushiro Kesa Gatame. Step-by-step guide covering setup, timing, hip mechanics, and follow-up transitions to turtle or guard recovery.",
+    "description": "With the Bridge from Ushiro Kesa Gatame, check where their weight sits, plant your heels, frame the hip or shoulder and fire your hips up diagonally.",
     "overview": "Executing the bridge escape from Ushiro Kesa Gatame requires precise timing, proper foot placement, and explosive hip extension directed toward the structural weakness of the top player's base. The bottom player must recognize the optimal window—typically when the top player's weight is high or committed forward—and generate enough force to displace their opponent while simultaneously turning to establish a defensible turtle position. Success depends on combining the initial bridge with immediate follow-up action, as the bridge alone rarely creates a complete escape without chaining into guard recovery or technical standup.",
     "key_principles": [
       "Direct the bridge force diagonally toward the trapped arm side, exploiting the top player's weakest base direction where their arms are occupied with control rather than posting",
@@ -376,7 +376,7 @@
   },
   "defender": {
     "name": "Bridge from Ushiro Kesa Gatame Defender",
-    "description": "Defend against the bridge escape from Ushiro Kesa Gatame. Learn to recognize bridge attempts, maintain pin pressure, and capitalize on failed escapes to advance position.",
+    "description": "To stop the Bridge from Ushiro Kesa Gatame, rest your chest on their upper body and stretch the far leg out. Keep the arm, and step over to Mount as they lift.",
     "overview": "Defending against the bridge escape from Ushiro Kesa Gatame requires the top player to recognize early bridge indicators and maintain optimal weight distribution to nullify the bottom player's explosive hip extension. The key defensive principles revolve around keeping hips low and heavy, maintaining structural integrity of the pin, and being prepared to capitalize on failed bridge attempts by advancing to mount or reconsolidating pressure. Understanding the mechanics of the bridge allows the defender to position their base proactively, sprawling legs wide and driving chest weight downward to absorb the bridge force before it can generate meaningful displacement.",
     "key_principles": [
       "Maintain low hip position with hips driven toward the mat to create maximum resistance against upward bridge force",

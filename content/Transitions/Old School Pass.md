@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Pass | BJJ Technique | BJJ Graph"
-description: "Master the Old School Pass in BJJ. Systematic guide to breaking lockdown control and passing half guard to side control with pressure techniques."
+description: "The Old School Pass starts with a deep whizzer and crossface. Flatten them, wear down the Lockdown, pull your leg free and slide through to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School Pass in BJJ. Systematic guide to breaking lo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Pass",
-  "description": "Master the Old School Pass in BJJ. Systematic guide to breaking lockdown control and passing half guard to side control with pressure techniques.",
+  "description": "The Old School Pass starts with a deep whizzer and crossface. Flatten them, wear down the Lockdown, pull your leg free and slide through to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Old School Pass in BJJ. Systematic guide to breaking lo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School Pass", "item": "https://bjjgraph.org/Transitions/Old-School-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Old School Pass in BJJ. Systematic guide to breaking lo
   "@type": "DefinedTerm",
   "name": "Old School Pass",
   "description": "The Old School Pass is the top player's systematic method for passing the 10th Planet Old School half guard, neutralizing the lockdown, underhook, and head control with whizzer and crossface pressure to extract the trapped leg and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

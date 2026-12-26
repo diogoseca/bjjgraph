@@ -4,7 +4,7 @@
 
 ---
 title: "Shin to Shin Pull | BJJ Technique | BJJ Graph"
-description: "Master the Shin to Shin Pull in BJJ. Step-by-step execution from Standing to Shin-to-Shin Guard. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Shin to Shin Pull takes you from standing to Shin-to-Shin Guard. Grip first, sit down and connect the shins before you commit to the pull."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shin to Shin Pull in BJJ. Step-by-step execution from S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin to Shin Pull",
-  "description": "Master the Shin to Shin Pull in BJJ. Step-by-step execution from Standing to Shin-to-Shin Guard. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Shin to Shin Pull takes you from standing to Shin-to-Shin Guard. Grip first, sit down and connect the shins before you commit to the pull.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Shin to Shin Pull in BJJ. Step-by-step execution from S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin to Shin Pull", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-Pull" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Shin to Shin Pull in BJJ. Step-by-step execution from S
   "@type": "DefinedTerm",
   "name": "Shin to Shin Pull",
   "description": "The Shin to Shin Pull is a standing guard-pull entry where you sit to seated guard and press your shin across the opponent's same-side shin, off-balancing their base and establishing Shin-to-Shin Guard with immediate single-leg X and sweep threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

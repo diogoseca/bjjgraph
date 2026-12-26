@@ -4,7 +4,7 @@
 
 ---
 title: "Duck Under from Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Duck Under from Clinch as the attacker. Step-by-step level change mechanics, arm clearance technique, and circling behind to establish Standing Rear Clinch."
+description: "The Duck Under from Clinch follows a quick push or snap. Drop at the knees, shove their elbow up, slip your head under the arm and circle to their back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Duck Under from Clinch Attacker",
-  "description": "Learn to execute the Duck Under from Clinch as the attacker. Step-by-step level change mechanics, arm clearance technique, and circling behind to establish Standing Rear Clinch.",
+  "description": "The Duck Under from Clinch follows a quick push or snap. Drop at the knees, shove their elbow up, slip your head under the arm and circle to their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

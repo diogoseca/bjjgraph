@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Meathook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing Posture Recovery from Meathook as the top player. Complete guide to arm extraction mechanics, base widening, grip stripping, and systematic posture restoration against Rubber Guard control."
+description: "Posture Recovery from Meathook frees your arm from under their shin. Post the other arm wide, strip the head or collar grip and twist out as they adjust."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing Posture Recovery from Meathook as the top player.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Meathook Attacker",
-  "description": "Master executing Posture Recovery from Meathook as the top player. Complete guide to arm extraction mechanics, base widening, grip stripping, and systematic posture restoration against Rubber Guard control.",
+  "description": "Posture Recovery from Meathook frees your arm from under their shin. Post the other arm wide, strip the head or collar grip and twist out as they adjust.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master executing Posture Recovery from Meathook as the top player.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

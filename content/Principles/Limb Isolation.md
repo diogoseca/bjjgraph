@@ -79,7 +79,7 @@ description: "Separate a limb from its supports and block its return to create p
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Limb Isolation", "item": "https://bjjgraph.org/Principles/Limb-Isolation"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Separate a limb from its supports and block its return to create p
   "@type": "DefinedTerm",
   "name": "Limb Isolation",
   "description": "Limb isolation separates an arm or leg from the torso, other limbs, or mat supports that help the opponent move and defend it.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

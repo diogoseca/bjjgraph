@@ -39,7 +39,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
     {
       "@type": "HowToStep",
       "name": "Step over the attacker's head to relieve shoulder rotation",
-      "text": "Late phase — when you are caught in the omoplata but the attacker's finishing pressure is not yet maximal and you have space to step If successful: Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position",
+      "text": "Late phase — when you are caught in the omoplata but no finishing pressure has begun and you have space to step; once your shoulder is loaded, tap If successful: Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "name": "What is the safest way to tap to the omoplata to prevent shoulder injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using verbal and physical signals simultaneously. The moment you feel increasing external rotation pressure on your shoulder that you cannot relieve through escape, tap immediately with your free hand on the opponent's body or the mat while verbally saying 'tap.' Do not wait until pain becomes severe — the shoulder joint transitions from discomfort to structural damage very quickly with rotational force. If your free hand is trapped, tap with your feet or use a loud verbal signal."
+        "text": "Tap early and clearly using verbal and physical signals simultaneously. The moment you feel increasing internal rotation pressure on your shoulder that you cannot relieve through escape, tap immediately with your free hand on the opponent's body or the mat while verbally saying 'tap.' Do not wait until pain becomes severe — the shoulder joint transitions from discomfort to structural damage very quickly with rotational force. If your free hand is trapped, tap with your feet or use a loud verbal signal."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "name": "What defensive options are available when caught in the omoplata from double sleeve guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary options in order of priority are: forward roll escape (most effective but only before waist control is established), arm extraction through elbow rotation toward the attacker's hip (works during the clamping phase), stacking the attacker flat by driving weight forward (effective when attacker stays flat), and stepping over the attacker's head to relieve shoulder rotation (last resort requiring flexibility). The correct choice depends on which phase of the omoplata the attacker has reached."
+        "text": "The primary options in order of priority are: forward roll escape (most effective but only before waist control is established), arm extraction through elbow rotation toward the attacker's hip (works during the clamping phase), stacking the attacker flat by driving weight forward (effective when attacker stays flat), and stepping over the attacker's head to relieve shoulder rotation (last resort requiring flexibility). All of them belong before your shoulder is loaded; then tap. The correct choice depends on which phase of the omoplata the attacker has reached."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "name": "When is the optimal moment to attempt the forward roll escape from the omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal moment is immediately after the attacker's leg clears your shoulder but before they sit up and establish waist control (belt or hip grip). This window typically lasts 1-2 seconds. Roll over your far shoulder (the shoulder away from the attacker) while tucking your chin. If you wait until the attacker has gripped your belt or far hip, the roll will be followed and you will end up in the same position. If the attacker is already upright with waist control, switch to the stack or step-over defense instead."
+        "text": "The optimal moment is immediately after the attacker's leg clears your shoulder but before they sit up and establish waist control (belt or hip grip). This window typically lasts 1-2 seconds. Roll over your far shoulder (the shoulder away from the attacker) while tucking your chin. If you wait until the attacker has gripped your belt or far hip, the roll will be followed and you will end up in the same position. If the attacker is already upright with waist control, switch to the stack or step-over defense instead. If the pressure on your shoulder does not go at once, tap."
       }
     }
   ]
@@ -129,19 +129,19 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Double Sleeve Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard/Defender"
     }
   ]
 }
@@ -307,7 +307,7 @@ Defending the omoplata from double sleeve guard requires recognizing the attack 
 
 ### 4. Step over the attacker's head to relieve shoulder rotation
 
-- **When to use**: Late phase — when you are caught in the omoplata but the attacker's finishing pressure is not yet maximal and you have space to step
+- **When to use**: Late phase — when you are caught in the omoplata but no finishing pressure has begun and you have space to step; once your shoulder is loaded, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position
 - **Risk**: Requires significant flexibility and timing; if the attacker blocks the step with their free hand, it can worsen your position
@@ -361,7 +361,7 @@ Drive forward and stack the attacker during the transition between leg swing and
 ### 2. Attempting the forward roll after the attacker has already secured belt or waist control
 
 - **Consequence**: The attacker follows the roll and re-establishes the identical omoplata on the other side, having wasted your energy and given them a more stable position
-- **Correction**: Evaluate whether waist control exists before committing to the roll. If the belt grip is secured, switch to the stack defense or step-over escape instead.
+- **Correction**: Evaluate whether waist control exists before committing to the roll. If the belt grip is secured, switch to the stack defense or step-over escape instead. If the pressure on your shoulder does not go at once, tap.
 
 ### 3. Keeping wide elbows and extended arms while in double sleeve guard
 
@@ -393,7 +393,7 @@ Partner attempts the omoplata setup at 50% speed. Practice maintaining centered 
 Partner completes the leg swing and begins the sit-up phase. Practice the forward roll escape with proper timing and the stack defense as an alternative. Partner provides progressive resistance. Track success rate for each escape and identify which timing windows you miss most often.
 
 **Phase 4: Live Defensive Sparring** - Full defensive sequence against committed attacks
-Positional sparring starting from double sleeve guard with partner attacking omoplata at 70-80% intensity. Practice the full defensive chain: early prevention, mid-phase escapes, and late-phase survival. Score based on whether you escape without conceding the tap or sweep points.
+Positional sparring starting from double sleeve guard with partner attacking omoplata at 70-80% intensity. Practice the full defensive chain: early prevention, mid-phase escapes, and the early tap once your shoulder is loaded. Score the escapes made before that point, and count an early tap as the right answer.
 
 
 

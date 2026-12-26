@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Matrix | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational sweep mechanics, timing windows, and back take completion from the bottom Matrix position."
+description: "Unlike the rolling back take, the Sweep from Matrix lifts your hips high while you hold their belt or hips, tips them off base and lands you on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Matrix",
-  "description": "Master the Sweep from Matrix in BJJ. Complete guide to rotational sweep mechanics, timing windows, and back take completion from the bottom Matrix position.",
+  "description": "Unlike the rolling back take, the Sweep from Matrix lifts your hips high while you hold their belt or hips, tips them off base and lands you on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Matrix", "item": "https://bjjgraph.org/Transitions/Sweep-from-Matrix" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational 
   "@type": "DefinedTerm",
   "name": "Sweep from Matrix",
   "description": "The Sweep from Matrix is a leverage-based reversal from the bottom Matrix position in which the practitioner elevates their hips and pulls on grips to off-balance the top player and arrive at back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

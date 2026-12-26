@@ -98,9 +98,10 @@ Exact timestamp cardinalities for article:published_time and article:modified_ti
 are retired (D-106), never re-seeded: checkout milliseconds are arbitrary, and many
 distinct values within one day do not prove date provenance. Presence remains in
 meta_keys; emit_diff.py still compares the actual Head fields. This census does NOT
-assert date spread. scripts/check_publication_dates.py owns the per-field spread
-gate, invoked by e2e/journeys/published-time.spec.ts in the curated suite; no spread
-threshold is fitted to this baseline update.
+assert dates. scripts/check_publication_dates.py owns them, invoked by
+e2e/journeys/published-time.spec.ts in the curated suite: the spread of the published
+field, and every modified date against its own source's in Git. No threshold is fitted to
+this baseline update.
 Restoring either retired row inside distinct_values is an INVALID baseline, even
 if a clean git merge produced it. --check-baseline checks this contract and the app
 inventory before any tree walk; it does not claim that a built site matches it.
@@ -736,9 +737,9 @@ def main() -> None:
     print(f"left out of the census: {cur['_excluded']['files']:,} files under {cur['_excluded']['dir']} "
           f"(the owner-only hub; validate:dev-hub and validate:forward gate it; 0 fails while "
           f"forward/ exists)")
-    print("  UNASSERTED BY THIS CENSUS: date spread for article:published_time and "
+    print("  UNASSERTED BY THIS CENSUS: the dates in article:published_time and "
           "article:modified_time; exact timestamp cardinality retired. "
-          "scripts/check_publication_dates.py owns spread; meta presence is still counted here.")
+          "scripts/check_publication_dates.py owns them; meta presence is still counted here.")
 
     expected = None if a.artifact_only else package_version()
     floors = (check_floors(cur) + check_excluded(cur) + check_app_version(cur["_app_baked"], expected)

@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Half Guard in BJJ with comprehensive bottom and top strategies. Learn sweeps, passes, and transitions with expert techniques for all skill levels."
+description: "Half Guard is the position where one player traps a single leg between both of their own. Sweeps, passes, submissions and back takes come from either side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Half Guard in BJJ with comprehensive bottom and top strateg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard",
-  "description": "Master Half Guard in BJJ with comprehensive bottom and top strategies. Learn sweeps, passes, and transitions with expert techniques for all skill levels.",
+  "description": "Half Guard is the position where one player traps a single leg between both of their own. Sweeps, passes, submissions and back takes come from either side.",
   "disambiguatingDescription": "Often confused with Demi Guard \u2014 Half Guard traps one leg between both legs; Demi Guard is a distinct gi lapel configuration with a foot on the lapel tail..",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Half Guard in BJJ with comprehensive bottom and top strateg
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Half Guard in BJJ with comprehensive bottom and top strateg
   "@type": "DefinedTerm",
   "name": "Half Guard",
   "description": "Half Guard is an asymmetric BJJ position where one player traps a single leg of their opponent between both of their own legs, creating a contested platform for sweeps, passes, submissions, and back takes from either top or bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

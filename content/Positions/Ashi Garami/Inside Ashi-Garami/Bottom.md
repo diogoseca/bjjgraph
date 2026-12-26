@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defensive trapped-leg position where the opponent controls your leg in inside ashi-garami. Priorities are hiding the heel, clearing the knee line, and extracting the leg. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%."
+description: "Inside Ashi-Garami Bottom is the side with the trapped leg. Hide the heel first with a bent knee, then clear the knee line and pull the leg out."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Defensive trapped-leg position where the opponent controls your le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami Bottom",
-  "description": "Defensive trapped-leg position where the opponent controls your leg in inside ashi-garami. Priorities are hiding the heel, clearing the knee line, and extracting the leg. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "Inside Ashi-Garami Bottom is the side with the trapped leg. Hide the heel first with a bent knee, then clear the knee line and pull the leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Defensive trapped-leg position where the opponent controls your le
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Ashi-Garami Bottom",
-      "item": "https://bjjgraph.org/Positions/Inside-Ashi-Garami-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Inside-Ashi-Garami/Bottom"
     }
   ]
 }

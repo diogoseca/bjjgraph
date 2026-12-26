@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense from Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the stack defense from omoplata. Recognition cues, timing windows, and tactical options for completing or adapting your stack escape attempt."
+description: "Stack Defense from Omoplata steers your forward drive sideways while your shoulder is caught. Post wide, strip the belt grip or switch to a roll."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to counter the stack defense from omoplata. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense from Omoplata Defender",
-  "description": "Learn to counter the stack defense from omoplata. Recognition cues, timing windows, and tactical options for completing or adapting your stack escape attempt.",
+  "description": "Stack Defense from Omoplata steers your forward drive sideways while your shoulder is caught. Post wide, strip the belt grip or switch to a roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Learn to counter the stack defense from omoplata. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

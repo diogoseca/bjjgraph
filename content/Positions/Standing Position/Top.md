@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Position Top | BJJ Position Guide | BJJ Graph"
-description: "Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies."
+description: "Standing Position Top works from a ready stance with bent knees. Move your feet to make angles, win your grips and push and pull to set up a takedown."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Position Top",
-  "description": "Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies.",
+  "description": "Standing Position Top works from a ready stance with bent knees. Move your feet to make angles, win your grips and push and pull to set up a takedown.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Position Top",
-      "item": "https://bjjgraph.org/Positions/Standing-Position-Top"
+      "item": "https://bjjgraph.org/Positions/Standing-Position/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Seat Belt Control | BJJ Technique | BJJ Graph"
-description: "Learn to escape seat belt back control in BJJ. Systematic grip breaking, hip movement, and turtle recovery techniques for escaping this dominant position."
+description: "The Escape Seat Belt Control grips the arm over your shoulder with both hands, pulls it across you, then shrimps and turns you face down toward Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to escape seat belt back control in BJJ. Systematic grip bre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Seat Belt Control",
-  "description": "Learn to escape seat belt back control in BJJ. Systematic grip breaking, hip movement, and turtle recovery techniques for escaping this dominant position.",
+  "description": "The Escape Seat Belt Control grips the arm over your shoulder with both hands, pulls it across you, then shrimps and turns you face down toward Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn to escape seat belt back control in BJJ. Systematic grip bre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Seat Belt Control", "item": "https://bjjgraph.org/Transitions/Escape-Seat-Belt-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn to escape seat belt back control in BJJ. Systematic grip bre
   "@type": "DefinedTerm",
   "name": "Escape Seat Belt Control",
   "description": "The Escape from Seat Belt Control is a back-defense sequence that breaks the over-under harness by isolating the choking arm in a two-on-one grip, creating hip angle, and turning face-down to recover turtle or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

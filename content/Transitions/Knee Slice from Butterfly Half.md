@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Butterfly Half | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from butterfly half guard in BJJ. Learn to neutralize butterfly hooks, slice through half guard, and advance to side control."
+description: "Knee Slice from Butterfly Half deals with the butterfly hook before anything else. Crossface, kill the hook, then cut your knee over the trapped thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from butterfly half guard in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Butterfly Half",
-  "description": "Master the knee slice pass from butterfly half guard in BJJ. Learn to neutralize butterfly hooks, slice through half guard, and advance to side control.",
+  "description": "Knee Slice from Butterfly Half deals with the butterfly hook before anything else. Crossface, kill the hook, then cut your knee over the trapped thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the knee slice pass from butterfly half guard in BJJ. Learn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Butterfly Half", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Butterfly-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the knee slice pass from butterfly half guard in BJJ. Learn
   "@type": "DefinedTerm",
   "name": "Knee Slice from Butterfly Half",
   "description": "The Knee Slice from Butterfly Half is a top guard pass that first neutralizes the bottom player's butterfly hook, then slices the knee diagonally across the trapped thigh to clear the half guard and advance into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Estima Lock."
+description: "Leg Extraction escapes Estima Lock Control. Frame on their hips with tight elbows, shrimp away from the trapped side, draw the knee in and pull the foot out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Leg Extraction in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Attacker",
-  "description": "How to execute Leg Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Estima Lock.",
+  "description": "Leg Extraction escapes Estima Lock Control. Frame on their hips with tight elbows, shrimp away from the trapped side, draw the knee in and pull the foot out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Leg Extraction in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

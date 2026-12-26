@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Kuzure Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame including collar grip depth, forearm pressure mechanics, and competition finishing sequences."
+description: "Modified scarf hold keeps their arm out of the way for the Breadcutter Choke. Set the far collar four fingers deep and lay the forearm bone on the neck."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
     {
       "@type": "HowToStep",
       "name": "Drive through the neck to complete the choke",
-      "text": "Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade drives through the neck in a diagonal cutting motion. Maintain steady progressive pressure until the opponent taps. Never jerk or spike the finish. If the opponent goes limp, release immediately.",
+      "text": "Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade presses diagonally across the sides of the neck. Build the pressure steadily until both sides of the neck are closed, then hold it, add nothing and wait for the tap. Never jerk or spike the finish. If the opponent goes limp, release immediately.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Manage the finish and release protocol",
-      "text": "Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, maintain control until the referee stops the match.",
+      "text": "Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, keep the position until the referee stops the match, but not the choke.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
       "name": "What does the breadcutter choke compress, and how does forearm position target it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Breadcutter Choke primarily attacks both carotid arteries by positioning the blade (radius bone edge) of the forearm diagonally across the lateral neck. The collar material behind the neck acts as a fulcrum while the forearm drives into the carotid arteries from the front. This bilateral compression restricts blood flow to the brain, producing unconsciousness within seconds when properly applied."
+        "text": "The Breadcutter Choke primarily attacks both carotid arteries by positioning the blade (radius bone edge) of the forearm diagonally across the lateral neck. The collar material behind the neck acts as a fulcrum while the forearm drives into the carotid arteries from the front. This bilateral compression restricts blood flow to the brain, so the opponent has only a few seconds to tap."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
       "name": "What physical indicators tell you the choke is properly set and approaching the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent's face begins to change color, typically reddening from venous congestion. Their defensive movements become less coordinated and more panicked. You feel a distinct decrease in resistance through the collar grip as their neck muscles fatigue. The forearm feels firmly seated against yielding tissue rather than bone, indicating proper carotid targeting rather than tracheal compression. The opponent may begin making involuntary sounds."
+        "text": "The opponent's face begins to change color, typically reddening from venous congestion. Their defensive movements become more panicked. The forearm feels firmly seated against yielding tissue rather than bone, indicating proper carotid targeting rather than tracheal compression. Hold there and wait for the tap. If they make involuntary sounds, their movements lose coordination or their resistance drops, let go at once: they are passing out."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
       "name": "At what point during the setup does the Breadcutter Choke become nearly impossible to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the collar grip is set with four fingers past the neck midline and the forearm blade is rotated into contact with the carotid arteries, the choke is extremely difficult to defend. The opponent cannot strip a deep collar grip with one free hand while their other arm is trapped, and the sprawling finish generates force through body weight that no amount of neck muscular resistance can overcome. The critical defensive window closes when the grip passes the midline."
+        "text": "Once the collar grip is set with four fingers past the neck midline and the forearm blade is rotated into contact with the carotid arteries, the choke is extremely difficult to defend. The opponent cannot strip a deep collar grip with one free hand while their other arm is trapped, and the slow sprawl closes the choke whatever their neck does. The critical defensive window closes when the grip passes the midline."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Kuzure Kesa Gatame Attacker",
-  "description": "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame including collar grip depth, forearm pressure mechanics, and competition finishing sequences.",
+  "description": "Modified scarf hold keeps their arm out of the way for the Breadcutter Choke. Set the far collar four fingers deep and lay the forearm bone on the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Breadcutter Choke from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Kuzure-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Kuzure-Kesa-Gatame/Attacker"
     }
   ]
 }
@@ -296,8 +296,8 @@ Attacking with the Breadcutter Choke from Kuzure Kesa Gatame leverages the exist
 3. **Establish grip depth and forearm alignment**: Once the collar grip is set, rotate your wrist so the blade of your forearm (radius bone side) presses directly against the side of the opponent's neck over the carotid artery. Pull the collar material tight to eliminate slack, which ensures the forearm maintains direct contact with the neck throughout the finish. (Timing: 1-2 seconds)
 4. **Secure the secondary hand position**: Place your free hand on the mat near the opponent's far hip or grip their near-side collar for additional anchor. This hand provides the base and leverage needed for the finishing sprawl. Avoid grabbing your own wrist, which limits your sprawling range and reduces finishing power. (Timing: 1 second)
 5. **Begin the finishing sprawl**: Drive your legs backward into a sprawl while keeping your hips low. This shifts your body weight forward over the choking arm and increases the downward pressure of the forearm across the neck. Your chest should expand as you sprawl, creating a shearing force that compresses both carotid arteries against the collar material. (Timing: 2-3 seconds)
-6. **Drive through the neck to complete the choke**: Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade drives through the neck in a diagonal cutting motion. Maintain steady progressive pressure until the opponent taps. Never jerk or spike the finish. If the opponent goes limp, release immediately. (Timing: 3-5 seconds)
-7. **Manage the finish and release protocol**: Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, maintain control until the referee stops the match. (Timing: Immediate upon tap)
+6. **Drive through the neck to complete the choke**: Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade presses diagonally across the sides of the neck. Build the pressure steadily until both sides of the neck are closed, then hold it, add nothing and wait for the tap. Never jerk or spike the finish. If the opponent goes limp, release immediately. (Timing: 3-5 seconds)
+7. **Manage the finish and release protocol**: Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, keep the position until the referee stops the match, but not the choke. (Timing: Immediate upon tap)
 
 
 </section>
@@ -324,7 +324,7 @@ Attacking with the Breadcutter Choke from Kuzure Kesa Gatame leverages the exist
 - **Opponent uses free hand to strip or block the collar grip before it sets deep** (Effectiveness: High) - Your Response: Feint the americana or kimura on the trapped arm to draw their free hand into arm defense, then immediately redirect to the collar while their hand is occupied → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent turns into you and attempts to recover half guard during the grip transition** (Effectiveness: Medium) - Your Response: Maintain hip pressure and use the collar grip attempt to transition to mount as they turn in, or abandon the choke and consolidate the improved position → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent bridges explosively during the finishing sprawl to create space and escape to guard** (Effectiveness: Medium) - Your Response: Absorb the bridge by widening your base leg and dropping your head past their far shoulder, then re-engage the sprawl once the bridge energy dissipates → Leads to [[Positions/Closed Guard]]
-- **Opponent tucks chin aggressively to block the forearm from reaching the carotid arteries** (Effectiveness: Low) - Your Response: The chin tuck is uncomfortable but does not stop a properly set deep collar grip; increase sprawl pressure and the forearm will work past the chin, or use the free hand to redirect the chin → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
+- **Opponent tucks chin aggressively to block the forearm from reaching the carotid arteries** (Effectiveness: Low) - Your Response: The chin tuck is uncomfortable but does not stop a properly set deep collar grip; set the grip deeper or redirect the chin with the free hand, and never force the forearm past it → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 
 
 </section>
@@ -379,7 +379,7 @@ Attacking with the Breadcutter Choke from Kuzure Kesa Gatame leverages the exist
 Partner lies flat with no resistance. Practice feeding the collar grip to four-finger depth, rotating to blade alignment, and removing collar slack. Repeat 20 times each side until the grip sequence is automatic. Focus on hand path and wrist rotation, not finishing pressure.
 
 **Finishing Mechanics from Static Position** - Sprawl pressure and chest expansion
-With collar grip already set, practice the finishing sprawl against a stationary partner. Focus on driving legs back while expanding the chest, generating choking pressure through body positioning. Partner provides feedback on pressure location and intensity. Build to gradual taps.
+With collar grip already set, practice the finishing sprawl against a stationary partner. Focus on driving legs back while expanding the chest, generating choking pressure through body positioning. Partner provides feedback on pressure location and taps as soon as both sides of the neck are pressed. Build to gradual taps.
 
 **Transition Integration with Arm Attacks** - Chaining from americana and kimura feints to collar entry
 Partner defends arm attacks at 50% resistance from Kuzure Kesa Gatame. Practice the full sequence: threaten americana, redirect to collar when free hand defends arm, set grip, and finish. Increase partner resistance by 10% each round. Focus on smooth transitions that maintain hip pressure.

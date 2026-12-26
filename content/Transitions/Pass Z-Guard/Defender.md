@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Z-Guard pass. Recognition cues, knee shield retention, sweep threats, and transition strategies for BJJ guard players."
+description: "Facing Pass Z-Guard from below, your knee shield presses their shoulder or collarbone. Keep your hips mobile and use the underhook to threaten a sweep."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Z-Guard pass. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Guard Defender",
-  "description": "Complete defensive guide against the Z-Guard pass. Recognition cues, knee shield retention, sweep threats, and transition strategies for BJJ guard players.",
+  "description": "Facing Pass Z-Guard from below, your knee shield presses their shoulder or collarbone. Keep your hips mobile and use the underhook to threaten a sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide against the Z-Guard pass. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

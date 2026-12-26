@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the neck crank from Twister Control in BJJ. Learn cervical spine attack mechanics, safe application protocols, and progressive training methods."
+description: "The Neck Crank from Twister Control attacks a spine already twisted by your leg hold. Stay chest to back, clear their hands, take the head and pull slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Twister Control",
-  "description": "Master the neck crank from Twister Control in BJJ. Learn cervical spine attack mechanics, safe application protocols, and progressive training methods.",
+  "description": "The Neck Crank from Twister Control attacks a spine already twisted by your leg hold. Stay chest to back, clear their hands, take the head and pull slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Twister Control", "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Twister Control", "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Twister-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@type": "DefinedTerm",
   "name": "Neck Crank from Twister Control",
   "description": "Neck Crank from Twister Control is a no-gi cervical spinal lock that exploits the Twister position's trapped leg and pre-rotated spine, using a chin strap, crossface, or behind-the-head grip to crank the neck for a tap or transition.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -222,7 +222,7 @@ From a strategic perspective, the neck crank serves as a high-percentage finishi
 
 - **Begin progressive rotational pressure**: With the grip secured, slowly begin pulling the head in the direction that increases cervical rotati...
 
-- **Complete the finish with controlled force**: Continue increasing pressure while maintaining all control points—leg hook, chest pressure, and head...
+- **Complete the finish with controlled force**: Apply the pressure slowly while maintaining all control points—leg hook, chest pressure, and head gr...
 
 - **Release and check on training partner**: Upon feeling or hearing a tap, immediately release all pressure on the head and neck. Gently allow t...
 
@@ -232,7 +232,7 @@ From a strategic perspective, the neck crank serves as a high-percentage finishi
 
 - **Applying explosive or jerking force to the neck instead of progressive pressure**
   - Consequence: Creates serious cervical spine injury risk for the training partner and may result in a less effective finish as the opponent's defensive panic response actually tightens muscles around the spine
-  - Correction: Always increase pressure gradually over 3-6 seconds, giving the opponent clear opportunity to feel the danger escalating and tap before reaching dangerous force levels
+  - Correction: Always move slowly, over 3-6 seconds, and stop at the first resistance of the neck, so that the opponent can tap long before it is dangerous
 
 - **Releasing leg control while reaching for the head grip**
   - Consequence: The opponent extracts their trapped leg and turns into you, completely escaping the Twister Control position and likely recovering to guard or half guard
@@ -262,9 +262,9 @@ From a strategic perspective, the neck crank serves as a high-percentage finishi
 
 - Hand fight continuously to prevent the attacker from establishing a clean grip path to your head
 
-- Tap early and without hesitation when the grip is locked and pressure is increasing—the cervical spine fails without adequate warning
+- Tap early and without hesitation as soon as the grip is locked; do not wait for the pressure—the cervical spine fails without adequate warning
 
-- Stay composed despite the extreme discomfort of the twisted position; panic breathing accelerates fatigue and worsens your situation
+- Stay composed and keep breathing, but do not sit out discomfort in the spine: tap. Panic breathing only tires you
 
 
 ### Recognition Cues

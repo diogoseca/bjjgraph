@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Inverted Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the De La Riva to Inverted Guard entry in BJJ. Recognition cues, leg-strip and stack counters, and guard-passing follow-ups for the top player."
+description: "Against De La Riva to Inverted Guard, their tucked chin and dropping shoulder are your cue: free your leg and circle away from the spin, or stack them."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the De La Riva to Inverted Guard entry in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Inverted Guard Defender",
-  "description": "How to defend the De La Riva to Inverted Guard entry in BJJ. Recognition cues, leg-strip and stack counters, and guard-passing follow-ups for the top player.",
+  "description": "Against De La Riva to Inverted Guard, their tucked chin and dropping shoulder are your cue: free your leg and circle away from the spin, or stack them.",
   "alternateName": ["DLR Inversion", "De La Riva Invert"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the De La Riva to Inverted Guard entry in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

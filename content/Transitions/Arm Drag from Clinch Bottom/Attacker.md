@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch Bottom Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the arm drag from clinch bottom. Step-by-step mechanics for grip establishment, angular footwork, and back take completion."
+description: "The Arm Drag from Clinch Bottom is a back take for when their grips are better. One hand holds the wrist, the other the tricep, and you pull and step at once."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the arm drag from clinch bottom. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch Bottom Attacker",
-  "description": "Complete guide to executing the arm drag from clinch bottom. Step-by-step mechanics for grip establishment, angular footwork, and back take completion.",
+  "description": "The Arm Drag from Clinch Bottom is a back take for when their grips are better. One hand holds the wrist, the other the tricep, and you pull and step at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the arm drag from clinch bottom. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

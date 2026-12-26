@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Old School Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Overcome Old School Sweep defense in BJJ half guard. Bottom player strategies for completing sweeps and transitioning when the top player counters with whizzer and crossface."
+description: "On the bottom, when they Defend Old School Sweep, do not force it. Keep the lockdown tight and switch to the Electric Chair, deep half guard or the dogfight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Overcome Old School Sweep defense in BJJ half guard. Bottom player
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Old School Sweep Defender",
-  "description": "Overcome Old School Sweep defense in BJJ half guard. Bottom player strategies for completing sweeps and transitioning when the top player counters with whizzer and crossface.",
+  "description": "On the bottom, when they Defend Old School Sweep, do not force it. Keep the lockdown tight and switch to the Electric Chair, deep half guard or the dogfight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Overcome Old School Sweep defense in BJJ half guard. Bottom player
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

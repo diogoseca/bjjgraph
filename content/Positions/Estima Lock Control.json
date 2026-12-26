@@ -1,7 +1,7 @@
 {
   "name": "Estima Lock Control",
   "slug": "estima-lock-control",
-  "description": "Master Estima Lock position in BJJ. Strategic guide covering inverted footlock mechanics, control from top and bottom perspectives, and submission chains with complete technical analysis.",
+  "description": "Estima Lock Control is an inverted footlock hold that twists the foot with the heel high, attacking the ankle and Achilles tendon through rotation.",
   "variant_uniqueness": "Inverted foot grip trades base for ankle torque",
   "summary": "Estima Lock Control is an inverted footlock entanglement in which one grappler traps and twists the opponent's foot heel-high, attacking the ankle joint and Achilles tendon through rotational rather than straight-line pressure.",
   "overview": "The Estima Lock Position represents a sophisticated leg entanglement scenario where one practitioner secures control of their opponent's foot in an inverted orientation, creating a specialized footlock submission threat that attacks the ankle joint and Achilles tendon through rotational mechanics. Named after the Estima brothers (Victor and Braulio) who popularized and refined this technique in high-level competition, this position differs fundamentally from traditional straight ankle locks through its inverted grip configuration and the unique pressure vectors it creates on the targeted structures.\n\nThis position exists as both an offensive control position for the attacker and a defensive crisis position for the defender, making it essential to understand both perspectives. The Estima Lock Position typically emerges from leg entanglement exchanges including transitions from 50-50 Guard, Single Leg X-Guard, outside ashi scenarios, or scrambles where foot control becomes available. The inverted nature of the attack—where the heel is positioned higher than the toes and rotational force is applied—creates defensive challenges distinct from conventional ankle attacks, requiring specialized escape knowledge and submission awareness.\n\nFrom the top attacking perspective, the position offers significant control advantages through proper hip placement against the opponent's lower leg, figure-four grip configuration around the heel and forefoot, and body angle optimization that maximizes torque while preventing counters. From the bottom defensive perspective, the position demands immediate recognition of the submission threat, systematic escape protocols addressing both grip control and positional hierarchy, and calm technical execution under pressure to avoid injury. Modern leg lock systems have integrated the Estima Lock as a valuable tool within comprehensive submission chains, making proficiency in both attacking and defending this position essential for contemporary grapplers at all levels.",
@@ -261,7 +261,7 @@
       "average_time": "30-60 seconds"
     },
     "name": "Estima Lock Control Top",
-    "description": "Master Estima Lock Top Position in BJJ. Control opponent's foot and ankle from top position. Advanced leg lock setup with inverted grip mechanics and chain attack options.",
+    "description": "Estima Lock Control Top twists the opponent's foot with the heel high, loading the ankle and Achilles. Hold the foot with both hands and keep the leg long.",
     "tags": [
       "bjj",
       "position",
@@ -559,7 +559,7 @@
       {
         "error": "Waiting too long to tap when lock is fully secured and deepening",
         "consequence": "Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency",
-        "correction": "Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training"
+        "correction": "Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training"
       },
       {
         "error": "Focusing only on the trapped leg while neglecting upper body positioning",
@@ -642,7 +642,7 @@
       "average_time": "15-45 seconds before tap or escape"
     },
     "name": "Estima Lock Control Bottom",
-    "description": "Master the Estima Lock Bottom Position in BJJ. Defensive leg entanglement requiring counter-rotation, framing, and systematic escape sequences from this dangerous submission threat.",
+    "description": "Estima Lock Control Bottom has your foot turned and caught. Rotate your ankle against the strain, frame on their hips or shoulders and free the leg calmly.",
     "tags": [
       "bjj",
       "position",
@@ -700,12 +700,12 @@
       },
       {
         "question": "Estima Lock, they rotate: what do you feel that means tap?",
-        "answer": "Tap signals include: sharp pain in the ankle joint or Achilles tendon area, sensation of the ankle being twisted beyond normal range, inability to reduce pressure through counter-rotation, loss of hip mobility preventing escape attempts, and recognition that the mechanical completion of the lock has occurred. When any of these signals appear, immediate tap preserves joint health and training longevity.",
-        "answer_line": "Sharp ankle or Achilles pain",
+        "answer": "Tap signals include: pressure you cannot reduce through counter-rotation, the ankle being twisted toward the end of its range, loss of hip mobility preventing escape attempts, and recognition that the lock is fully closed. When any of these signals appear, immediate tap preserves joint health and training longevity. Do not wait for sharp pain: if it already hurts, you are late.",
+        "answer_line": "Pressure that turning won't ease",
         "distractors": {
           "plausible": [
-            "Mild pressure, no real pain",
-            "Slight stretch, stay calm"
+            "Only a sharp pain means tap",
+            "Nothing until the ankle pops"
           ],
           "trap": [
             "Wait to see if it worsens"

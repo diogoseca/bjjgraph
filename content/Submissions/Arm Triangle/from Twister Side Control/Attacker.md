@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Twister Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Twister Side Control. Learn grip transitions, finishing angles, and how to capitalize on defensive reactions."
+description: "In Twister Side Control a near-side frame against your shoulder opens the Arm Triangle. Hold the head as you switch grips, then free your legs and walk around."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
     {
       "@type": "HowToStep",
       "name": "Apply progressive squeeze",
-      "text": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Wait for the tap.",
+      "text": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, add neither squeeze nor twist and wait for the tap. Let go of the arms first and the legs after, at once when they tap, go limp or go quiet.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
       "name": "What tells you the arm triangle is locked and your opponent is past the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand and cannot bridge effectively, they have passed the point of no escape."
+        "text": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand and cannot bridge effectively, they have passed the point of no escape."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Twister Side Control Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Twister Side Control. Learn grip transitions, finishing angles, and how to capitalize on defensive reactions.",
+  "description": "In Twister Side Control a near-side frame against your shoulder opens the Arm Triangle. Hold the head as you switch grips, then free your legs and walk around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Twister-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Twister-Side-Control/Attacker"
     }
   ]
 }
@@ -297,7 +297,7 @@ The Arm Triangle from Twister Side Control attacks the carotid arteries using th
 4. **Lock the figure-four or gable grip**: Connect your hands by gripping your own bicep with the choking hand while your free hand cups behind the opponent's head, or use a tight gable grip. The grip must lock the opponent's head and trapped arm together as a unit with no slack in the configuration. (Timing: 1 second)
 5. **Walk to the finishing angle**: Disengage your legs from the Twister Side Control leg entanglement and walk your hips around toward the opponent's trapped-arm side until you are perpendicular to their body. Your chest should be directly over their face. Each step tightens the choke by removing available space between your bodies. (Timing: 2-4 seconds)
 6. **Drop hip and seal the position**: Drop your hip closest to their trapped arm to the mat, sprawling your weight onto the opponent. Your head drops low to the mat on the far side of their head. This seals the position and removes the space opponents use to breathe or create defensive frames. Your body acts as a wall. (Timing: 1-2 seconds)
-7. **Apply progressive squeeze**: Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Wait for the tap. (Timing: 3-8 seconds to finish)
+7. **Apply progressive squeeze**: Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, add neither squeeze nor twist and wait for the tap. Let go of the arms first and the legs after, at once when they tap, go limp or go quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -322,7 +322,7 @@ The Arm Triangle from Twister Side Control attacks the carotid arteries using th
 <p class="section-subtitle">How might your opponent defend against Arm Triangle from Twister Side Control?</p>
 
 - **Opponent extracts trapped arm before grip is locked** (Effectiveness: High) - Your Response: If the arm clears, immediately return to your controlling position in Twister Side Control since the opponent removed their own defense. Reset and wait for the frame to reappear. → Leads to [[Positions/Twister Control/Twister Side Control]]
-- **Opponent bridges and rolls toward the choking arm side** (Effectiveness: Medium) - Your Response: Post your far-side hand and widen your base on the rolling side. If rolled, maintain the grip and finish from bottom using a guard arm triangle configuration. → Leads to [[Positions/Twister Control/Twister Side Control]]
+- **Opponent bridges and rolls toward the choking arm side** (Effectiveness: Medium) - Your Response: Post your far-side hand and widen your base on the rolling side. If rolled, keep the grip without squeezing and finish slowly from bottom using a guard arm triangle configuration. → Leads to [[Positions/Twister Control/Twister Side Control]]
 - **Opponent frames with far arm to create space and prevent chest-to-chest pressure** (Effectiveness: Medium) - Your Response: Use your free hand to strip their far-side frame by swimming inside their elbow. Walk further toward their head to collapse the space their frame creates. → Leads to [[Positions/Twister Control/Twister Side Control]]
 - **Opponent pulls guard and locks closed guard to prevent hip walk-around** (Effectiveness: Low) - Your Response: Maintain the head-and-arm grip and work to open their guard by posting your knee into their tailbone. Once the guard opens, immediately walk to the finishing angle. → Leads to [[Positions/Closed Guard]]
 

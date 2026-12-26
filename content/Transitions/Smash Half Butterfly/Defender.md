@@ -129,7 +129,7 @@ description: "Defend and counter the Smash Half Butterfly pass in BJJ. Learn rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

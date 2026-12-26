@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pocket Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Smash Pocket Half in BJJ. Recognition cues, escape timing, and defensive strategies to maintain your pocket half guard against pressure passing."
+description: "As Smash Pocket Half starts, guard your hip frame. Pull for the Old School sweep, scoot under into Deep Half Guard or brace the underhook with your head."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the Smash Pocket Half in BJJ. Recognition cues, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pocket Half Defender",
-  "description": "Learn to defend the Smash Pocket Half in BJJ. Recognition cues, escape timing, and defensive strategies to maintain your pocket half guard against pressure passing.",
+  "description": "As Smash Pocket Half starts, guard your hip frame. Pull for the Old School sweep, scoot under into Deep Half Guard or brace the underhook with your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend the Smash Pocket Half in BJJ. Recognition cues, es
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

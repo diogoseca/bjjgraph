@@ -4,7 +4,7 @@
 
 ---
 title: "Back Turn from Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the Back Turn from Technical Mount in BJJ. Learn timing, arm protection, and rotation mechanics for this calculated defensive escape from armbar threat."
+description: "The Back Turn from Technical Mount trades your back for safety when an armbar is coming. Pin your elbow to your ribs, turn to your knees and tuck your chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Turn from Technical Mount in BJJ. Learn timing, ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Turn from Technical Mount",
-  "description": "Master the Back Turn from Technical Mount in BJJ. Learn timing, arm protection, and rotation mechanics for this calculated defensive escape from armbar threat.",
+  "description": "The Back Turn from Technical Mount trades your back for safety when an armbar is coming. Pin your elbow to your ribs, turn to your knees and tuck your chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Turn from Technical Mount in BJJ. Learn timing, ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Turn from Technical Mount", "item": "https://bjjgraph.org/Transitions/Back-Turn-from-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Back Turn from Technical Mount in BJJ. Learn timing, ar
   "@type": "DefinedTerm",
   "name": "Back Turn from Technical Mount",
   "description": "Back Turn from Technical Mount is a deliberate defensive transition where the bottom player, facing an imminent armbar, rotates away to concede back control as a calculated trade rather than be submitted on the spot.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

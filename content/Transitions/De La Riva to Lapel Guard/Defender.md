@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Lapel Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognition cues, lapel-extraction prevention, backstep counters, and passing opportunities."
+description: "Defending De La Riva to Lapel Guard, protect your own lapel. Strip the hand feeding it, or backstep and circle your leg out before the wrap is set."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Lapel Guard Defender",
-  "description": "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognition cues, lapel-extraction prevention, backstep counters, and passing opportunities.",
+  "description": "Defending De La Riva to Lapel Guard, protect your own lapel. Strip the hand feeding it, or backstep and circle your leg out before the wrap is set.",
   "alternateName": ["De La Riva Worm Guard Entry", "DLR Lapel Extraction"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

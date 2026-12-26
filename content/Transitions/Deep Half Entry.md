@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide with execution steps, counters, and defensive strategies for this high-percentage guard transition."
+description: "Deep Half Entry goes under them from Half Guard. Frame for space, underhook the near leg and rotate until your head sits below the line of their hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry",
-  "description": "Master the Deep Half Entry from Half Guard in BJJ. Complete guide with execution steps, counters, and defensive strategies for this high-percentage guard transition.",
+  "description": "Deep Half Entry goes under them from Half Guard. Frame for space, underhook the near leg and rotate until your head sits below the line of their hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half Entry", "item": "https://bjjgraph.org/Transitions/Deep-Half-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Deep Half Entry",
   "description": "Deep Half Entry is the half guard bottom transition where you secure a deep underhook on the opponent's near leg and drop your head below their hip line to reach deep half guard, turning their forward pressure into sweep leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

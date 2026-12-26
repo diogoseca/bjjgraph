@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Short Choke from Cross Body Ride. Recognition cues, grip fighting defense, escape paths, and systematic survival strategies against this high-percentage blood choke."
+description: "Defending the Short Choke from Cross Body, tuck your chin, put both hands on the choking arm and keep your hips moving. Recover half guard or turn into them."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
     {
       "@type": "HowToStep",
       "name": "Explosive granby roll to invert and recover guard",
-      "text": "When attacker commits weight forward during choke attempt and momentarily lightens hip control pressure If successful: Completely escapes the cross body position and recovers open guard or half guard with full positional reset",
+      "text": "Before the hands are locked, when the attacker commits weight forward and momentarily lightens hip control pressure. With the grip locked, never roll: tap If successful: Completely escapes the cross body position and recovers open guard or half guard with full positional reset",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
       "name": "When is the optimal moment to attempt an escape during the Short Choke defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal escape window is during the grip transition when the attacker moves from head control to threading the choking arm. During this transition, they momentarily reduce cross body pressure and shift their weight, creating space for hip escapes or granby rolls. Once the arm is under your chin, focus entirely on grip fighting rather than positional escape. Attempting to escape after the grip locks wastes energy and often worsens your position by creating more space for the attacker to settle their weight."
+        "text": "The optimal escape window is during the grip transition when the attacker moves from head control to threading the choking arm. During this transition, they momentarily reduce cross body pressure and shift their weight, creating space for hip escapes or granby rolls. Once the arm is under your chin, focus entirely on grip fighting rather than positional escape. Once the grip has locked, do not try to escape any more: tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
       "name": "Short Choke on you: when do you stop defending and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the grip lock behind your neck and your chin defense has failed. Do not wait to feel the full compression effect, because blood chokes can cause unconsciousness within seconds of full application. If you feel lightheaded, see spots, or experience tingling, you are already past the safe defense window and must tap immediately. In training, there is never a good reason to risk unconsciousness when you can reset and practice your defense from an earlier stage of the sequence."
+        "text": "Tap immediately when you feel the grip lock behind your neck and your chin defense has failed. Do not wait to feel the full compression effect, because blood chokes can cause unconsciousness within seconds of full application. If you feel lightheaded, see spots, or experience tingling, you are already past the safe defense window and must tap immediately. There is never a good reason to risk unconsciousness when you can reset and practice your defense from an earlier stage of the sequence."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body Defender",
-  "description": "Master defending the Short Choke from Cross Body Ride. Recognition cues, grip fighting defense, escape paths, and systematic survival strategies against this high-percentage blood choke.",
+  "description": "Defending the Short Choke from Cross Body, tuck your chin, put both hands on the choking arm and keep your hips moving. Recover half guard or turn into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Cross Body",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body/Defender"
     }
   ]
 }
@@ -211,14 +211,14 @@ Defending the Short Choke from Cross Body requires immediate recognition of the 
 - **When to use**: As soon as you feel the attacker's arm beginning to thread under your chin or across your neck
 - **Targets**: [[Positions/Cross Body Ride]]
 - **If successful**: Prevents choke from being established and forces attacker to reset or attempt a different attack from the same position
-- **Risk**: If chin tuck fails or grip is stripped, the choke may lock quickly with severely limited further defensive options
+- **Risk**: If chin tuck fails or grip is stripped, the choke may lock quickly; once the grip is locked behind your neck, tap
 
 ### 2. Frame against choking arm and hip escape to recover half guard
 
 - **When to use**: When the attacker is focused on threading the choking arm and momentarily reduces cross body pressure to adjust position
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Escapes cross body ride entirely and recovers to half guard where the choke threat is neutralized and guard retention is possible
-- **Risk**: Failed hip escape may expose neck further if attacker maintains chest pressure and follows the hip movement
+- **Risk**: Failed hip escape may expose neck further if attacker maintains chest pressure and follows the hip movement; if the grip locks, tap
 
 ### 3. Turn into attacker to disrupt perpendicular angle and create scramble
 
@@ -229,7 +229,7 @@ Defending the Short Choke from Cross Body requires immediate recognition of the 
 
 ### 4. Explosive granby roll to invert and recover guard
 
-- **When to use**: When attacker commits weight forward during choke attempt and momentarily lightens hip control pressure
+- **When to use**: Before the hands are locked, when the attacker commits weight forward and momentarily lightens hip control pressure. With the grip locked, never roll: tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Completely escapes the cross body position and recovers open guard or half guard with full positional reset
 - **Risk**: Requires significant energy expenditure and precise timing; failed roll may result in flattened position under even heavier control
@@ -245,7 +245,7 @@ Defending the Short Choke from Cross Body requires immediate recognition of the 
 <p class="section-subtitle">How do you escape Short Choke from Cross Body?</p>
 
 - Hip escape toward the attacker's legs to create distance and insert knee shield for half guard recovery
-- Granby roll to invert when attacker commits weight forward, recovering to open guard facing the opponent
+- Granby roll to invert when attacker commits weight forward, before the grip is locked, recovering to open guard facing the opponent
 - Turn into the attacker while fighting the choking grip to establish half guard or closed guard position
 
 
@@ -311,7 +311,7 @@ Partner threads the choking arm at 40-60% speed while you practice chin tuck and
 Chain grip defense with hip escapes and positional escapes against moderate resistance. When the grip is prevented, immediately transition to hip escape for guard recovery. Build the complete defensive sequence from recognition through grip fighting to positional escape.
 
 **Phase 4: Live Application** - Full resistance defense in positional sparring
-Defend the Short Choke under full competition-intensity resistance starting from cross body ride. Partner attacks with full commitment while you apply all defensive layers. Score escapes and successful defenses, building confidence and timing under realistic pressure conditions.
+Defend the Short Choke under full competition-intensity resistance starting from cross body ride. Partner attacks with full commitment up to the grip and closes the choke slowly, while you apply all defensive layers. Score escapes and successful defenses, building confidence and timing under realistic pressure conditions.
 
 
 

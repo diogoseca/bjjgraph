@@ -1,6 +1,6 @@
 {
   "name": "Bridge from Technical Mount",
-  "description": "Master the bridge escape from technical mount in BJJ. Complete guide to timing, hip mechanics, guard recovery, and countering armbar threats from bottom.",
+  "description": "The Bridge from Technical Mount aims at their inside leg, never the posted side. Keep your elbows tight, bridge, shrimp out and slide a knee between.",
   "summary": "The Bridge from Technical Mount is a bottom-player escape that drives explosive hip extension toward the opponent's weaker inside-leg side—timed to their forward weight shifts during submission attempts—to create space for recovering half guard or closed guard.",
   "tags": [
     "bridge escape",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Bridge from Technical Mount Attacker",
-    "description": "Complete guide to executing the bridge escape from technical mount bottom. Step-by-step mechanics, timing windows, directional bridging, and guard recovery techniques for BJJ practitioners.",
+    "description": "On the Bridge from Technical Mount, hide your arms first and wait for their weight to come forward. Bridge, shrimp and wedge your knee to recover guard.",
     "overview": "The bridge from technical mount is executed by the bottom player as a defensive escape to create space and recover guard position. Unlike standard mount bridges where bridging direction is relatively flexible, technical mount's asymmetric leg configuration demands precise directional awareness—you must bridge toward the opponent's inside leg where their base is weakest, never toward the posted leg which absorbs force like a tripod. Success requires explosive hip extension timed to the top player's weight shifts, particularly when they commit forward for submission attempts. The bridge itself is only the first movement in a multi-step escape chain: the vertical displacement must be immediately followed by hip escape, knee insertion, and guard recovery to complete the positional transition.",
     "key_principles": [
       "Bridge toward the opponent's inside leg where their base is weakest—never toward the posted leg that acts as a stabilizing tripod",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Bridge from Technical Mount Defender",
-    "description": "Guide to maintaining technical mount against bridge escape attempts. Covers weight distribution, base adjustment, back take transitions, and capitalizing on escape attempts in BJJ.",
+    "description": "Against the Bridge from Technical Mount, plant the posted foot wide and keep your hips heavy near their shoulder. Ride it, and take the back if they turn.",
     "overview": "When your opponent bridges from technical mount, your primary objective is maintaining position while capitalizing on the space and movement they create to advance your offense. The bridge represents a predictable defensive response that, when properly anticipated, opens opportunities for back takes and accelerated submission finishes rather than genuinely threatening your control. Understanding the timing and directional patterns of bridge attempts allows you to ride the movement and convert your opponent's defensive energy into offensive transitions. The key defensive principle is flowing with the bridge rather than rigidly fighting it—riding the motion preserves your energy and creates better attacking angles than bracing against explosive force. Your posted leg base and hip pressure are your primary tools for absorbing bridge force, but your real advantage lies in recognizing the bridge early and choosing whether to maintain position or advance to an even more dominant control.",
     "key_principles": [
       "Maintain heavy hip pressure close to the opponent's shoulder to minimize the space available for effective bridging displacement",

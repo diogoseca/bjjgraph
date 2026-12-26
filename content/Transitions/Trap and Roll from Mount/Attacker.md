@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Trap and Roll reversal from bottom mount. Step-by-step bridge mechanics, arm trapping technique, and timing for reliable mount escapes in BJJ."
+description: "The Trap and Roll removes two of their base points before you move. Walk your feet in, bridge at an angle instead of straight up and widen on top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from Mount Attacker",
-  "description": "Learn to execute the Trap and Roll reversal from bottom mount. Step-by-step bridge mechanics, arm trapping technique, and timing for reliable mount escapes in BJJ.",
+  "description": "The Trap and Roll removes two of their base points before you move. Walk your feet in, bridge at an angle instead of straight up and widen on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

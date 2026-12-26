@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Shoulder of Justice | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Shoulder of Justice. Learn how intense jaw pressure forces the defensive reaction that creates this high-percentage blood choke finish."
+description: "The Arm Triangle from Shoulder of Justice waits for their far arm to cross as they fight your shoulder. Trap it on the neck and swim to the head and arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Shoulder of Justice",
-  "description": "Master the Arm Triangle from Shoulder of Justice. Learn how intense jaw pressure forces the defensive reaction that creates this high-percentage blood choke finish.",
+  "description": "The Arm Triangle from Shoulder of Justice waits for their far arm to cross as they fight your shoulder. Trap it on the neck and swim to the head and arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Shoulder of Justice",
   "description": "The Arm Triangle from Shoulder of Justice is a head-and-arm blood choke that weaponizes the position's jaw pressure: the crushing shoulder forces the defender's far arm across their own neck, and you trap it to compress both carotids.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -258,7 +258,7 @@ The finishing sequence involves locking the head-and-arm grip, walking to a perp
   - Correction: Walk to a perpendicular angle and use your dropping hip and expanding chest to generate pressure. Your arms lock the configuration in place while your body creates the compressive force.
 
 - **Leaving space between your chest and the opponent's trapped shoulder**
-  - Consequence: The opponent can breathe through the choke, relieve carotid pressure, and create incremental space to extract their arm or build defensive frames
+  - Consequence: The choke does not close: the opponent can relieve carotid pressure and create incremental space to extract their arm or build defensive frames
   - Correction: Drop your weight directly onto the opponent's face and trapped shoulder. Your chest must be flush against their body with zero gap. Think about melting your weight through them rather than hovering above.
 
 

@@ -1,10 +1,13 @@
 // Deployment gate: execute authored/undated fixtures against the real transformer and
 // Head, then inspect actual served output. No browser navigation or harness stubs.
 // Covers publication provenance and OG/JSON-LD agreement; not first observed CDN deployment.
-// The corpus guard measures UTC days, span and largest day share PER FIELD. It must catch
-// both checkout publication stamps and lastmod's dormant modification build-clock fallback;
-// a "recent" check passes the latter, and millisecond cardinality passes the former.
-// Healthy modification has a measured 37.7% day cluster, so the ceiling is 50%, not 25%.
+// The corpus guard (scripts/check_publication_dates.py, its header has the whole rule) holds the two
+// dates by two rules. Publication: UTC days, span and largest day share, which catch a checkout
+// stamp that millisecond cardinality passes. Modification (v1.425.0): EVERY page prints the date Git
+// gives for its own source at HEAD, which catches lastmod's dormant build-clock fallback on one page
+// as on all, and passes a release that honestly changes every page in one day; a day-share floor
+// cannot do either. It reads the whole history: both deploys, e2e-full's shards and its generated
+// job check out with fetch-depth 0, and a shallow checkout is red by name, never skipped.
 import { test, expect } from "@playwright/test";
 import { execFileSync, spawnSync } from "node:child_process";
 import { createRequire } from "node:module";
@@ -229,6 +232,12 @@ test("@curated publication AND modification dates retain corpus-wide temporal sp
   expect(result.error, result.error?.message).toBeUndefined();
   expect(result.status, result.stdout + result.stderr).toBe(0);
   expect(result.stdout).toContain(
-    "PASS all per-field coverage, spread, and OG/JSON-LD agreement checks",
+    "PASS published coverage and spread, every modified date its source's own, OG/JSON-LD agreement",
   );
+  // "No mismatch" counts only beside how many pages were compared: 6,038 and 6,035 at v1.425.0.
+  for (const field of ["article:modified_time", "dateModified"])
+    expect(
+      Number(result.stdout.match(new RegExp(`${field} (\\d+) pages compared, 0 mismatches`))?.[1]),
+      `${field}: pages compared with Git`,
+    ).toBeGreaterThanOrEqual(6000);
 });

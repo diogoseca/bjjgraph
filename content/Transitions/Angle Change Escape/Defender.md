@@ -4,7 +4,7 @@
 
 ---
 title: "Angle Change Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Angle Change Escape in BJJ. Recognition cues, defensive options, and escape strategies from the gogoplata holder's perspective."
+description: "Defending the Angle Change Escape keeps your gogoplata on. Turn your hips the way they move, pull your foot deeper behind their head or switch to a triangle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Angle Change Escape in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Angle Change Escape Defender",
-  "description": "How to defend against Angle Change Escape in BJJ. Recognition cues, defensive options, and escape strategies from the gogoplata holder's perspective.",
+  "description": "Defending the Angle Change Escape keeps your gogoplata on. Turn your hips the way they move, pull your foot deeper behind their head or switch to a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Angle Change Escape in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

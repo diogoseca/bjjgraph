@@ -4,7 +4,7 @@
 
 ---
 title: "Recovery from Failed Sweep | BJJ Technique | BJJ Graph"
-description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessful sweep attempts into standing position recovery using momentum and timing."
+description: "Recovery from Failed Sweep turns a stuffed attempt into a scramble. Keep one grip, move your hips sideways to the sweep, post a hand and come up to your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recovery from Failed Sweep",
-  "description": "Master the recovery from a failed sweep in BJJ. Convert unsuccessful sweep attempts into standing position recovery using momentum and timing.",
+  "description": "Recovery from Failed Sweep turns a stuffed attempt into a scramble. Keep one grip, move your hips sideways to the sweep, post a hand and come up to your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessf
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Recovery from Failed Sweep", "item": "https://bjjgraph.org/Transitions/Recovery-from-Failed-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessf
   "@type": "DefinedTerm",
   "name": "Recovery from Failed Sweep",
   "description": "Recovery from Failed Sweep is the transitional skill of converting a stuffed open-guard sweep into an immediate scramble, using residual momentum and retained grips to fight back toward a standing or top position instead of resettling into guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

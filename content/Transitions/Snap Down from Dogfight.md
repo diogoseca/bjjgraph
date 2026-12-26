@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the snap down from dogfight position in BJJ. Wrestling-based technique to establish front headlock control with detailed setup and execution guide."
+description: "The Snap Down from Dogfight lets go of the whizzer to grab their head, pulls it down as your hips sprawl back and ends with front headlock control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the snap down from dogfight position in BJJ. Wrestling-base
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Dogfight",
-  "description": "Master the snap down from dogfight position in BJJ. Wrestling-based technique to establish front headlock control with detailed setup and execution guide.",
+  "description": "The Snap Down from Dogfight lets go of the whizzer to grab their head, pulls it down as your hips sprawl back and ends with front headlock control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the snap down from dogfight position in BJJ. Wrestling-base
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Snap Down from Dogfight", "item": "https://bjjgraph.org/Transitions/Snap-Down-from-Dogfight" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the snap down from dogfight position in BJJ. Wrestling-base
   "@type": "DefinedTerm",
   "name": "Snap Down from Dogfight",
   "description": "The Snap Down from Dogfight is a top-player attack that converts the kneeling underhook battle into front headlock control by sharply pulling the opponent's head down while sprawling the hips, weaponizing their own forward drive against them.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

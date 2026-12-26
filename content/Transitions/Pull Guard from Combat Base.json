@@ -1,7 +1,7 @@
 {
   "name": "Pull Guard from Combat Base",
   "summary": "Pull Guard from Combat Base is a bottom-player transition where the guard player breaks the kneeling passer's posture and wraps their legs to establish closed guard, converting a contested open-guard exchange into an offensive guard platform.",
-  "description": "Learn to pull closed guard from combat base bottom in BJJ. Complete guide to breaking posture, closing guard, and establishing bottom control effectively.",
+  "description": "Pull Guard from Combat Base trades the open exchange for Closed Guard. Grip their upper body, break the kneeling posture and walk your feet up to cross them.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Pull Guard from Combat Base Attacker",
-    "description": "Master the guard pull from combat base bottom in BJJ. Step-by-step execution for breaking posture, closing distance, and establishing closed guard control.",
+    "description": "Pulling guard from Combat Base starts with grips on the kneeling passer. Break their posture, hip out at an angle and wrap your legs into Closed Guard.",
     "overview": "As the attacker executing the guard pull from combat base, your objective is to disrupt the top player's passing platform by closing your guard around their waist. This requires breaking their structural base through strategic grips, creating the necessary hip proximity through controlled movement, and timing your guard closure to catch them during transitions or weight shifts. Your success depends on persistent grip fighting, precise hip escaping, and the ability to recognize and exploit momentary openings in the combat base structure. The guard pull is not a single explosive movement but a systematic sequence of posture breaking, distance closing, and leg wrapping that culminates in established closed guard control.",
     "key_principles": [
       "Establish upper body control before attempting guard closure — collar and sleeve grips in gi, head and wrist control in no-gi create the pulling leverage needed to compromise combat base posture",
@@ -411,7 +411,7 @@
   },
   "defender": {
     "name": "Pull Guard from Combat Base Defender",
-    "description": "Defend against guard pull attempts from combat base in BJJ. Posture maintenance, grip fighting, and counter-passing strategies to deny closed guard establishment.",
+    "description": "When they try Pull Guard from Combat Base, stay upright with your hands on their hips. Strip collar and sleeve grips early, and stand up if legs start to wrap.",
     "overview": "As the defender in combat base against a guard pull attempt, your primary objective is maintaining the structural integrity of your combat base while preventing the bottom player from closing their guard. Combat base is designed as a passing platform, and allowing your opponent to establish closed guard negates your positional advantage and forces you into a fundamentally defensive posture. Your defense relies on posture maintenance, proactive grip fighting, proper weight distribution through your triangulated base, and recognizing guard pull attempts early enough to create distance or initiate passing before the guard closes. Understanding the timing and mechanics of the guard pull allows you to deny the closure at each stage and maintain your advantageous passing position.",
     "key_principles": [
       "Maintain upright posture with hands controlling opponent's hips to prevent them from closing distance for guard closure",

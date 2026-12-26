@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Mount to Side Control transition in BJJ. Step-by-step hip rotation, weight transfer, and crossface techniques for dominant side control."
+description: "Reverse Mount to Side Control is a quarter turn of your hips into a chest-on-chest pin. Pick a side from their arm position, block the far hip and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Mount to Side Control transition in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Side Control",
-  "description": "Master the Reverse Mount to Side Control transition in BJJ. Step-by-step hip rotation, weight transfer, and crossface techniques for dominant side control.",
+  "description": "Reverse Mount to Side Control is a quarter turn of your hips into a chest-on-chest pin. Pick a side from their arm position, block the far hip and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse Mount to Side Control transition in BJJ. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Mount to Side Control", "item": "https://bjjgraph.org/Transitions/Reverse-Mount-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reverse Mount to Side Control transition in BJJ. Step-b
   "@type": "DefinedTerm",
   "name": "Reverse Mount to Side Control",
   "description": "Reverse Mount to Side Control is a top-position conversion in which the mounted player drives a controlled 90-degree hip rotation out of the backward-facing reverse mount into perpendicular, chest-to-chest side control for a more stable, submission-rich pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -63,7 +63,7 @@ description: "Master the Reverse Mount to Side Control transition in BJJ. Step-b
 
 **Reverse Mount to Side Control is a top-position conversion in which the mounted player drives a controlled 90-degree hip rotation out of the backward-facing reverse mount into perpendicular, chest-to-chest side control for a more stable, submission-rich pin.**
 
-The Reverse Mount to Side Control transition is a fundamental positional conversion where the top practitioner rotates from the inherently unstable reverse mount into the more sustainable and dominant side control position. While reverse mount scores the same points as standard mount, its backward orientation compromises visual awareness and long-term control. Converting to side control establishes perpendicular chest-to-torso alignment that offers superior submission chains and positional sustainability.
+The Reverse Mount to Side Control transition is a fundamental positional conversion where the top practitioner rotates from the inherently unstable reverse mount into the more sustainable and dominant side control position. Reverse mount scores no points, and its backward orientation compromises visual awareness and long-term control. Converting to side control establishes perpendicular chest-to-torso alignment that offers superior submission chains and positional sustainability.
 
 The core mechanical challenge lies in executing a controlled 90-degree hip rotation while maintaining constant pressure on the opponent's torso. Any gap created during the rotation provides the bottom player with opportunities to insert frames, recover guard, or initiate a bridge reversal. The rotation must be smooth and continuous, with weight transfer managed through the hips rather than posting on hands, which would create exploitable space.
 

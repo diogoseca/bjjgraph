@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recognize the arm repositioning, prevent the head-and-arm lock, and escape to safe positions."
+description: "In Kuzure Kesa Gatame your arm is already isolated, so the Arm Triangle needs only to raise it to your neck. Keep it low, against your body, or turn in."
 ---
 
 
@@ -83,7 +83,7 @@ description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recogniz
       "name": "Head-and-arm locked from Kuzure Kesa Gatame, angle not yet walked — what escapes remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish the choke. Alternatively, bridge powerfully toward the trapped-arm side and pull them into your closed guard to disrupt the angle."
+        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish the choke. Alternatively, bridge powerfully toward the trapped-arm side and pull them into your closed guard to disrupt the angle. If both sides of your neck are already pressed, tap instead."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kuzure Kesa Gatame Defender",
-  "description": "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recognize the arm repositioning, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "In Kuzure Kesa Gatame your arm is already isolated, so the Arm Triangle needs only to raise it to your neck. Keep it low, against your body, or turn in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -352,7 +352,7 @@ Partner performs the Kuzure Kesa Gatame to arm triangle transition at 25% speed.
 Partner attempts the grip switch at 50% speed from established Kuzure Kesa Gatame. Practice retracting your trapped arm the moment you feel the arm control release. Alternate between successful retractions and intentional failures where the partner locks the arm triangle to build recognition of both outcomes. 3-minute rounds.
 
 **Phase 3: Escape from locked position** - Turning into the attacker and disrupting the finishing angle when the arm triangle is already locked
-Start with the arm triangle locked but not finished. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to your knees. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds.
+Start with the arm triangle grip closed but not squeezed. Partner walks to the angle without squeezing the neck, and you tap as soon as both sides are pressed. Practice turning into the attacker, framing against their hips, and working to recover guard or get to your knees. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds.
 
 **Phase 4: Live defensive sparring** - Full-speed defense from Kuzure Kesa Gatame bottom against all attacks including arm triangle
 Partner starts in Kuzure Kesa Gatame top with full offensive options including arm triangle, americana, kimura, and position advances. Defend all attacks while maintaining awareness of arm positioning to prevent the arm triangle setup. 5-minute rounds with reset on escape or submission.

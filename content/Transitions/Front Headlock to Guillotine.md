@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Guillotine | BJJ Technique | BJJ Graph"
-description: "Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics."
+description: "Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Guillotine",
-  "description": "Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics.",
+  "description": "Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Guillotine", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Guillotine" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@type": "DefinedTerm",
   "name": "Front Headlock to Guillotine",
   "description": "Front Headlock to Guillotine is a no-gi submission entry where the attacker, controlling a bent-forward opponent from front headlock, slides the choking arm under the chin and locks a guillotine grip to convert head control into an immediate choke threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -175,7 +175,7 @@ The Front Headlock to Guillotine is a cornerstone technique in no-gi grappling a
 
 - Control the opponent's far shoulder with your non-choking arm to prevent them from turning away or escaping laterally
 
-- Use your hips and body position to create the proper angle for the guillotine, typically by pulling guard or jumping to closed guard
+- Use your hips and body position to create the proper angle for the guillotine, typically by sitting down to closed guard
 
 - Keep your elbows tight to your body during the grip change to maintain control and prevent the opponent from swimming their arms inside
 
@@ -195,7 +195,7 @@ The Front Headlock to Guillotine is a cornerstone technique in no-gi grappling a
 
 - **Establish guillotine grip**: Bring your free hand under the opponent's body and clasp it with your choking hand, either using a p...
 
-- **Adjust body position**: Simultaneously with securing the grip, either pull guard by sitting back and pulling the opponent in...
+- **Adjust body position**: Simultaneously with securing the grip, either pull guard by sitting back slowly and taking the oppon...
 
 - **Apply finishing pressure**: To finish the choke, perform a crunching motion by bringing your elbows together while lifting your ...
 
@@ -213,7 +213,7 @@ The Front Headlock to Guillotine is a cornerstone technique in no-gi grappling a
 
 - **Failing to pull guard or adjust body position, attempting to finish from standing without proper leverage**
   - Consequence: Opponent can easily defend by gripping their own leg, turning away, or simply standing up into your guard with good posture
-  - Correction: As soon as the guillotine grip is secured, make a decisive choice: pull guard immediately, jump to closed guard, or maintain standing position but ensure your hips are forward and under their chest. The worst position is a half-committed stance where you're neither standing nor guarding effectively.
+  - Correction: As soon as the guillotine grip is secured, make a decisive choice: sit down to closed guard, or maintain standing position but ensure your hips are forward and under their chest. The worst position is a half-committed stance where you're neither standing nor guarding effectively.
 
 
 </section>
@@ -283,7 +283,7 @@ The Front Headlock to Guillotine is a cornerstone technique in no-gi grappling a
 **Ten-Finger Guillotine**: Clasp your hands using all ten fingers interlaced rather than traditional grips. This grip provides maximum squeezing power but can be harder to finish if you don't have excellent wrist strength. The interlaced fingers create a very tight vise that is difficult for opponent to create space within. Finish by pulling your wrists apart while bringing elbows together. (When to use: Best used when you have shorter arms relative to opponent's neck size, or when you need maximum squeezing pressure. Particularly effective in MMA where the shorter grip allows you to maintain control even with strikes being thrown. Not recommended if you have wrist flexibility issues.)
 
 
-**Standing Guillotine**: Maintain the front headlock standing position rather than pulling guard. Jump up and wrap legs around opponent's waist while keeping their head controlled, or maintain feet on ground with hips thrust forward under their chest. This variation provides excellent leverage due to your body weight hanging on their neck and creates a very difficult position for opponent to defend. (When to use: Ideal when opponent has very strong base and you suspect they'll defend the closed guard version effectively. Also useful in MMA or self-defense where going to guard may be disadvantageous. Works particularly well against smaller opponents or when you have significant strength advantage.)
+**Standing Guillotine**: Maintain the front headlock standing position rather than pulling guard. Keep your feet on the ground with your hips forward under their chest, or, with a partner who stands firmly and expects it, bring your legs around their waist while the choke is still open. This variation gives strong leverage from your hips. Your legs or your feet carry your weight, never their neck. (When to use: Ideal when opponent has very strong base and you suspect they'll defend the closed guard version effectively. Also useful in MMA or self-defense where going to guard may be disadvantageous. Keep your feet on the ground against anybody smaller or lighter than you.)
 
 
 **Guillotine to Darce Switch**: If opponent defends the guillotine by turning into you, immediately release the guillotine grip and swim your arm through to establish a darce choke instead. This switch is seamless as both submissions start from front headlock control and use similar body positioning. The darce becomes available precisely when guillotine is defended, making this an excellent combination. (When to use: Execute when opponent turns their body toward yours during the guillotine attempt, or when they establish an underhook on your choking side. This counter prevents your opponent from escaping front headlock control even if they successfully defend the initial guillotine attempt.)

@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from K-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg using backstep mechanics to clear the inverted hook system and advance to dominant passing positions."
+description: "When pressing forward keeps failing against K-Guard, the Backstep from K-Guard changes direction. Shift to your free leg and circle the other out backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from K-Guard",
-  "description": "Master the Backstep from K-Guard in BJJ. Extract your trapped leg using backstep mechanics to clear the inverted hook system and advance to dominant passing positions.",
+  "description": "When pressing forward keeps failing against K-Guard, the Backstep from K-Guard changes direction. Shift to your free leg and circle the other out backward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from K-Guard", "item": "https://bjjgraph.org/Transitions/Backstep-from-K-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg 
   "@type": "DefinedTerm",
   "name": "Backstep from K-Guard",
   "description": "Backstep from K-Guard is a guard-passing technique where the top player extracts their trapped leg in a circular backward arc around the bottom player's inverted hook system, clearing K-Guard to advance into half guard or headquarters passing positions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

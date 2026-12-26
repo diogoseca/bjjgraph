@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Grip from Zombie Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Strip Grip from Zombie (attacker): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "Strip Grip from Zombie moves your whole arm, never the wrist alone. Keep a forearm between you and recover the elbow inside before they close the knee hug."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Strip Grip from Zombie (attacker): Keep a useful forearm between t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Grip from Zombie Attacker",
-  "description": "Strip Grip from Zombie (attacker): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "Strip Grip from Zombie moves your whole arm, never the wrist alone. Keep a forearm between you and recover the elbow inside before they close the knee hug.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Strip Grip from Zombie (attacker): Keep a useful forearm between t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

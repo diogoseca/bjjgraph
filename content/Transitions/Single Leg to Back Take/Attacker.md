@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Single Leg to Back Take starts from a secured single leg with your head outside. As they turn away, drop the leg, hook in and climb to the seat belt."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Single Leg to Back Take in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg to Back Take Attacker",
-  "description": "How to execute Single Leg to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Single Leg to Back Take starts from a secured single leg with your head outside. As they turn away, drop the leg, hook in and climb to the seat belt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Single Leg to Back Take in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

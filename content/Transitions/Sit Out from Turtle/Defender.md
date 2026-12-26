@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Out from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the sit out from turtle in BJJ. Recognition cues, defensive responses, weight distribution control, and strategies to maintain turtle top or advance to side control."
+description: "On top against a Sit Out from Turtle, keep your chest on their back and a hand on their hips. Flatten them, circle with them or snap the head down."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend and counter the sit out from turtle in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Out from Turtle Defender",
-  "description": "How to defend and counter the sit out from turtle in BJJ. Recognition cues, defensive responses, weight distribution control, and strategies to maintain turtle top or advance to side control.",
+  "description": "On top against a Sit Out from Turtle, keep your chest on their back and a hand on their hips. Flatten them, circle with them or snap the head down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend and counter the sit out from turtle in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Lumberjack Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step execution with underhook control. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Lumberjack Sweep works from the underhook in half guard. Dig it deep on the far side, angle your hips out, take the base leg and turn them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lumberjack Sweep",
-  "description": "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step execution with underhook control. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Lumberjack Sweep works from the underhook in half guard. Dig it deep on the far side, angle your hips out, take the base leg and turn them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lumberjack Sweep", "item": "https://bjjgraph.org/Transitions/Lumberjack-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step e
   "@type": "DefinedTerm",
   "name": "Lumberjack Sweep",
   "description": "The Lumberjack Sweep is a half guard bottom sweep that uses a deep far-side underhook and an explosive chopping hip elevation to off-balance a forward-pressuring opponent and rotate them over into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

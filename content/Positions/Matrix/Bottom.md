@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix Bottom | BJJ Position Guide | BJJ Graph"
-description: "Execute the Matrix back take from bottom position. Technical guide to rolling mechanics, timing windows, and transitional sequences for dynamic back access from turtle and scrambles."
+description: "From Matrix Bottom you raise the hips and post a shoulder in one motion to roll under or around them. Set the first hook during the turn, not after it."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Execute the Matrix back take from bottom position. Technical guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix Bottom",
-  "description": "Execute the Matrix back take from bottom position. Technical guide to rolling mechanics, timing windows, and transitional sequences for dynamic back access from turtle and scrambles.",
+  "description": "From Matrix Bottom you raise the hips and post a shoulder in one motion to roll under or around them. Set the first hook during the turn, not after it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Execute the Matrix back take from bottom position. Technical guide
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Matrix Bottom",
-      "item": "https://bjjgraph.org/Positions/Matrix-Bottom"
+      "item": "https://bjjgraph.org/Positions/Matrix/Bottom"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Matrix to Side Control pass in BJJ. Learn to convert a defended Matrix back take into dominant side control with pressure, timing, and technique."
+description: "Matrix to Side Control punishes a stopped Matrix roll. You break their grips, set the crossface, flatten them and hold the far hip as you free your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix to Side Control pass in BJJ. Learn to convert a 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Side Control",
-  "description": "Master the Matrix to Side Control pass in BJJ. Learn to convert a defended Matrix back take into dominant side control with pressure, timing, and technique.",
+  "description": "Matrix to Side Control punishes a stopped Matrix roll. You break their grips, set the crossface, flatten them and hold the far hip as you free your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Matrix to Side Control pass in BJJ. Learn to convert a 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Matrix to Side Control", "item": "https://bjjgraph.org/Transitions/Matrix-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Matrix to Side Control pass in BJJ. Learn to convert a 
   "@type": "DefinedTerm",
   "name": "Matrix to Side Control",
   "description": "Matrix to Side Control is a top-player transition that converts a successfully defended Matrix back-take attempt into dominant side control by stripping the opponent's grips, establishing a crossface, and flattening their off-balanced structure before they can reset.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

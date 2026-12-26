@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Guard | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn systematic leg clearing to recover guard position with heel protection principles."
+description: "Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull your toes back to guard the heel, hold their inside knee and push their hips away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Guard",
-  "description": "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn systematic leg clearing to recover guard position with heel protection principles.",
+  "description": "Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull your toes back to guard the heel, hold their inside knee and push their hips away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn syst
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction to Guard", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn syst
   "@type": "DefinedTerm",
   "name": "Leg Extraction to Guard",
   "description": "Leg Extraction to Guard is the leg-lock escape from ushiro ashi-garami bottom that systematically clears the opponent's controlling legs while keeping the heel dorsiflexed, recovering an active guard instead of conceding turtle or top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

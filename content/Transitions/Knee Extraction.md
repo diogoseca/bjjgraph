@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Extraction | BJJ Technique | BJJ Graph"
-description: "Learn Knee Extraction defense from straight ankle lock control. Step-by-step escape to standing or guard recovery with grip breaking details."
+description: "Knee Extraction escapes Straight Ankle Lock Control. Pull your knee to your chest, break the heel grip with both hands and push their leg with your foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Knee Extraction defense from straight ankle lock control. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Extraction",
-  "description": "Learn Knee Extraction defense from straight ankle lock control. Step-by-step escape to standing or guard recovery with grip breaking details.",
+  "description": "Knee Extraction escapes Straight Ankle Lock Control. Pull your knee to your chest, break the heel grip with both hands and push their leg with your foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Knee Extraction defense from straight ankle lock control. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Extraction", "item": "https://bjjgraph.org/Transitions/Knee-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Knee Extraction defense from straight ankle lock control. St
   "@type": "DefinedTerm",
   "name": "Knee Extraction",
   "description": "Knee Extraction is a leg-lock escape from straight ankle lock control where the trapped player bends the knee toward the chest, breaks the heel grip, and clears the leg before the attacker consolidates the entanglement, recovering to standing or open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

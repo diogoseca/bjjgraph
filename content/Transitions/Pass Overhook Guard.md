@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Overhook Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Overhook Guard in BJJ. Complete technical guide covering grip stripping, shoulder pressure mechanics, and systematic passing to side control."
+description: "Passing Overhook Guard means dealing with the overhook first: strip it or drive your shoulder through it, then clear the legs and settle into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Overhook Guard in BJJ. Complete technical guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Overhook Guard",
-  "description": "Master passing Overhook Guard in BJJ. Complete technical guide covering grip stripping, shoulder pressure mechanics, and systematic passing to side control.",
+  "description": "Passing Overhook Guard means dealing with the overhook first: strip it or drive your shoulder through it, then clear the legs and settle into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing Overhook Guard in BJJ. Complete technical guide cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Overhook Guard", "item": "https://bjjgraph.org/Transitions/Pass-Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master passing Overhook Guard in BJJ. Complete technical guide cov
   "@type": "DefinedTerm",
   "name": "Pass Overhook Guard",
   "description": "Pass Overhook Guard is a top-game passing sequence that defeats the bottom player's overhook (whizzer) by stripping the grip or smashing through it with shoulder pressure, then clears the legs to consolidate side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Shin-to-Shin to Single Leg X",
-  "description": "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mechanics, hip threading, hook placement, and pathways to sweeps and leg attacks.",
+  "description": "Shin-to-Shin to Single Leg X loads their weight over the trapped leg, slides your hips under, threads your inside leg and plants a hook on the far hip.",
   "summary": "Shin-to-Shin to Single Leg X is a guard transition where the bottom player threads their inside leg around the opponent's trapped ankle and plants a hip hook, converting shin pressure into the Single Leg X sweeping and leg-lock platform.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Shin-to-Shin to Single Leg X Attacker",
-    "description": "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Step-by-step guide covering shin pressure management, leg threading mechanics, and hook establishment for BJJ.",
+    "description": "Shin-to-Shin to Single Leg X keeps the shin pushing until your inside leg goes around their ankle. With both hooks set, raise your hips to lift them.",
     "overview": "Executing the Shin-to-Shin to Single Leg X-Guard transition requires understanding the precise moment when your shin pressure creates enough weight commitment on the opponent's trapped leg to allow safe threading of your inside leg. The attacker must coordinate upper body grip control with lower body threading mechanics, maintaining constant pressure on the shin connection until the inside leg wrap secures the ankle. The transition is most effective when disguised within the flow of normal shin-to-shin guard activity, making it appear as a natural continuation of guard play rather than a telegraphed entry attempt. Mastering the timing, angle, and grip coordination transforms this from a forced entry into an opportunistic attack that capitalizes on the opponent's weight shifts and clearing reactions.",
     "key_principles": [
       "Maintain active shin pressure until the inside leg begins threading to prevent early disengagement by the opponent",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Shin-to-Shin to Single Leg X Defender",
-    "description": "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard entry. Recognition cues, defensive timing, and counter-passing strategies for BJJ top position.",
+    "description": "Facing Shin-to-Shin to Single Leg X, circle your trapped leg back to clear the shin, flatten them before the leg threads or strip their grips first.",
     "overview": "Defending the Shin-to-Shin to Single Leg X-Guard entry requires recognizing the setup cues early and acting decisively before the bottom player completes their leg thread and establishes hooks. The defender's primary objective is preventing the transition from the manageable shin-to-shin position to the far more dangerous SLX configuration, where sweeps and leg attacks become high-percentage threats. Effective defense combines proactive shin clearing, base management, and upper body grip fighting to remove the conditions necessary for the entry. The defender who waits until the thread is underway faces a significantly harder task than one who disrupts the setup before it develops, making early recognition the most valuable defensive skill in this exchange.",
     "key_principles": [
       "Recognize shin-to-shin entry setups early through increased shin pressure and opponent hip angle changes",

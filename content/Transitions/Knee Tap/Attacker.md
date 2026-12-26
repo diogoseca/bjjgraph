@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Tap Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Knee Tap in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Time the Knee Tap for when their weight sits on the leg you want. Your collar tie holds the upper body while you drop, cup the knee from behind and drive."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Knee Tap in BJJ. Attacking perspective with setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Tap Attacker",
-  "description": "How to execute Knee Tap in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Time the Knee Tap for when their weight sits on the leg you want. Your collar tie holds the upper body while you drop, cup the knee from behind and drive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Knee Tap in BJJ. Attacking perspective with setup, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

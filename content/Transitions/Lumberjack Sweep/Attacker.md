@@ -4,7 +4,7 @@
 
 ---
 title: "Lumberjack Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Lumberjack Sweep uses a chopping hip lift on an opponent who leans too far forward. Turn toward the underhook, block their base and roll them over."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lumberjack Sweep Attacker",
-  "description": "How to execute Lumberjack Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Lumberjack Sweep uses a chopping hip lift on an opponent who leans too far forward. Turn toward the underhook, block their base and roll them over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

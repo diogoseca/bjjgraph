@@ -4,7 +4,7 @@
 
 ---
 title: "Morote Seoi Nage | BJJ Technique | BJJ Graph"
-description: "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw guide with setup, execution steps, counters, and defensive strategies from standing."
+description: "Morote Seoi Nage is a throw from standing with both of their sleeves held. You pull them forward, turn in low under their hips and throw them over your back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Morote Seoi Nage",
-  "description": "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw guide with setup, execution steps, counters, and defensive strategies from standing.",
+  "description": "Morote Seoi Nage is a throw from standing with both of their sleeves held. You pull them forward, turn in low under their hips and throw them over your back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Morote Seoi Nage", "item": "https://bjjgraph.org/Transitions/Morote-Seoi-Nage" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw
   "@type": "DefinedTerm",
   "name": "Morote Seoi Nage",
   "description": "Morote Seoi Nage is a two-handed shoulder throw from standing where the attacker grips both of the opponent's sleeves, drops their hips beneath the opponent's center of gravity, and projects them forward over the back into top side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Complete guide to the North-South Choke from Kesa Gatame in BJJ. Detailed execution steps, defensive counters, safety protocols, and training progressions."
+description: "The North-South Choke from Kesa Gatame walks your headlock arm deep under the neck, pins the near arm and pivots toward their head before you sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Complete guide to the North-South Choke from Kesa Gatame in BJJ. D
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kesa Gatame",
-  "description": "Complete guide to the North-South Choke from Kesa Gatame in BJJ. Detailed execution steps, defensive counters, safety protocols, and training progressions.",
+  "description": "The North-South Choke from Kesa Gatame walks your headlock arm deep under the neck, pins the near arm and pivots toward their head before you sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Complete guide to the North-South Choke from Kesa Gatame in BJJ. D
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Complete guide to the North-South Choke from Kesa Gatame in BJJ. D
   "@type": "DefinedTerm",
   "name": "North-South Choke from Kesa Gatame",
   "description": "The North-South Choke from Kesa Gatame is a blood choke where the top player uses scarf-hold head control to thread the choking arm deep, then rotates toward the opponent's head to compress both carotid arteries with sprawling shoulder pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -205,7 +205,7 @@ Strategically, this technique functions as a high-percentage chain from Kesa Gat
 
 - **Sprawl and Drive Shoulder Pressure to Finish**: Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Y...
 
-- **Fine-Tune Angle if Choke Is Not Finishing**: If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slig...
+- **Fine-Tune Angle if Choke Is Not Finishing**: If they are still fighting, the choke is not closed yet: micro-adjust your angle by walking your hip...
 
 
 ### Common Mistakes
@@ -221,7 +221,7 @@ Strategically, this technique functions as a high-percentage chain from Kesa Gat
 
 - **Squeezing primarily with arm strength rather than using sprawl pressure to finish**
   - Consequence: Arms fatigue rapidly within 10-15 seconds, the choke loosens as you tire, and the opponent survives long enough to mount an escape
-  - Correction: Generate choking force through your hips and shoulders by sprawling hard and walking your hips forward. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This is sustainable for minutes rather than seconds.
+  - Correction: Generate choking force through your hips and shoulders by sprawling and walking your hips forward slowly. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This does not tire your arms.
 
 
 </section>

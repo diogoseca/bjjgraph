@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Pin from X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Knee Pin from X-Guard as the top player. Step-by-step guide to collapsing X-Guard hooks through systematic knee pinning and advancing to Half Guard Top."
+description: "The Knee Pin from X-Guard has you on top. Drive their inside hooking knee to the mat, then pull your trapped leg free and settle into Half Guard Top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Knee Pin from X-Guard as the top player. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Pin from X-Guard Attacker",
-  "description": "Master the Knee Pin from X-Guard as the top player. Step-by-step guide to collapsing X-Guard hooks through systematic knee pinning and advancing to Half Guard Top.",
+  "description": "The Knee Pin from X-Guard has you on top. Drive their inside hooking knee to the mat, then pull your trapped leg free and settle into Half Guard Top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the Knee Pin from X-Guard as the top player. Step-by-step g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

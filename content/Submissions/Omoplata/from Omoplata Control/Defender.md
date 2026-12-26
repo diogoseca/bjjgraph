@@ -61,7 +61,7 @@ description: "Essential defensive guide against the omoplata finish from control
       "name": "Omoplata, defending: what signals tell you to tap before injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when you feel sharp pain in the shoulder joint, when you sense the shoulder reaching the end of its natural range of external rotation, or when the pressure transitions from uncomfortable to painful. Warning signals include a stretching sensation deep in the shoulder capsule, inability to resist the rotation with muscular effort, and the feeling that the shoulder is about to pop or shift. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention."
+        "text": "Tap when you feel pressure on the shoulder joint that you cannot relieve, or when you sense the shoulder nearing the end of its natural range of rotation. Do not wait until the pressure becomes painful. Warning signals include a stretching sensation deep in the shoulder capsule and inability to resist the rotation with muscular effort. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Essential defensive guide against the omoplata finish from control
       "name": "Omoplata Control, roll and posture failed: what options remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the primary escapes have failed, your remaining options are arm extraction through elbow rotation and lateral hip movement to reduce the finishing angle. Focus on turning your elbow inward while pushing against their controlling leg with your free hand. If extraction fails, move your hips laterally away from the attacker to reduce the shoulder rotation angle and buy time. If all escape options are exhausted and you feel increasing shoulder pressure, tap immediately rather than risk injury by attempting to endure the submission."
+        "text": "One try is left, and only while the shoulder is not yet tight: turn your elbow inward, push against their controlling leg with your free hand and move your hips sideways away from them, all at the same time, to reduce the finishing angle. If the pressure on your shoulder does not ease at once, tap. Do not go through one escape after another while it grows."
       }
     }
   ]
@@ -115,19 +115,19 @@ description: "Essential defensive guide against the omoplata finish from control
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Omoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control/Defender"
     }
   ]
 }
@@ -200,7 +200,7 @@ Defending the omoplata from established omoplata control is one of the more urge
 <p class="section-subtitle">How do you know when someone is attempting Omoplata from Omoplata Control?</p>
 
 - Attacker's shin is tight across your upper back with their knee driving downward, creating a bar of pressure across your shoulder blades
-- Your arm is trapped between their legs with limited ability to pull it free, and you feel increasing external rotation pressure on your shoulder
+- Your arm is trapped between their legs with limited ability to pull it free, and you feel increasing internal rotation pressure on your shoulder
 - Attacker is gripping your belt, hip, or waistline with their near hand, which signals they are preparing to apply finishing pressure
 - Attacker begins sitting up tall and leaning away from you, which is the primary finishing mechanic that generates shoulder rotation
 - You feel your face being driven toward the mat as the attacker drives their hips forward in the final phase of the finish
@@ -215,7 +215,7 @@ Defending the omoplata from established omoplata control is one of the more urge
 <p class="section-subtitle">What are the key principles for defending Omoplata from Omoplata Control?</p>
 
 - Posture immediately and continuously to relieve rotational pressure on the shoulder before the attacker can secure finishing angle
-- Protect the trapped arm by turning the elbow inward and keeping it tight to your body to resist external rotation
+- Protect the trapped arm by turning the elbow inward and keeping it tight to your body to resist the rotation
 - Control the attacker's hips with your free hand to prevent them from achieving perpendicular finishing angle
 - Commit fully to one escape path rather than attempting half-measures that waste energy and surrender position
 - Recognize the transition between control phase and finishing phase to time your escape during the gap between the two
@@ -302,7 +302,7 @@ Successfully extract the trapped arm through elbow rotation and pulling while cr
 ### 2. Attempting a half-hearted forward roll without committing fully to the movement
 
 - **Consequence**: You end up flattened on the mat with your shoulder exposed and the attacker still in full control, having wasted energy without improving your position
-- **Correction**: Commit completely to the roll by tucking your chin, loading your weight onto your free posting hand, and driving through the roll with explosive hip extension. A committed roll either works or gives you a scramble.
+- **Correction**: Commit completely to the roll by tucking your chin, loading your weight onto your free posting hand, and driving through the roll in one movement. Only before the shoulder is loaded: once it is tight, tap. A committed roll either works or gives you a scramble.
 
 ### 3. Pulling the trapped arm straight back rather than rotating the elbow inward during extraction attempts
 
@@ -312,7 +312,7 @@ Successfully extract the trapped arm through elbow rotation and pulling while cr
 ### 4. Neglecting to tap when the shoulder reaches maximum rotation, attempting to tough through the submission
 
 - **Consequence**: Serious shoulder injury including rotator cuff tears, labrum damage, or AC joint separation that can require surgery and months of recovery
-- **Correction**: Tap immediately when you feel the shoulder reaching its rotational limit. The omoplata generates enormous mechanical advantage and the difference between a tap and an injury is measured in fractions of a second. No training roll is worth a shoulder reconstruction.
+- **Correction**: Tap immediately when you can no longer resist the rotation, before the shoulder reaches its limit. The omoplata generates enormous mechanical advantage and the difference between a tap and an injury is measured in fractions of a second. No training roll is worth a shoulder reconstruction.
 
 
 
@@ -331,10 +331,10 @@ Practice the forward roll, posture escape, and arm extraction individually with 
 Partner slowly transitions through the finishing sequence while defender practices recognizing which phase they are in and selecting the appropriate escape. 50% speed with verbal cues initially, progressing to reading body position only.
 
 **Phase 3: Progressive Resistance Escapes** - Executing escapes against increasing resistance
-Partner applies the omoplata finish at 50-75% intensity while defender attempts escapes. Track success rate for each escape type. 5-minute rounds with reset after each successful escape or submission. Identify which defensive reactions need the most work.
+Partner closes the omoplata at 50-75% speed and holds still before the shoulder is loaded, while defender attempts escapes. When the partner then leans slowly forward, tap as soon as the shoulder begins to turn. Track success rate for each escape type. 5-minute rounds with reset after each successful escape or submission. Identify which defensive reactions need the most work.
 
 **Phase 4: Full Resistance Positional Sparring** - Defending under competition conditions
-Full-resistance positional sparring starting from omoplata control. Defender must escape or survive for 60 seconds. Track escape rate and common failure points. Debrief after each round to analyze what defensive option was appropriate at each moment.
+Full-resistance positional sparring starting from omoplata control. Defender has 60 seconds to escape and taps as soon as the shoulder is loaded; that tap counts as the right answer. Track escape rate and common failure points. Debrief after each round to analyze what defensive option was appropriate at each moment.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Leg Lasso Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Russian Leg Lasso Bottom guard. Complete technical guide covering grip strategies, sweep mechanics, and submission entries with expert analysis."
+description: "Russian Leg Lasso Bottom sets your leg high with a collar grip to steer their posture. Keep the other leg busy so they cannot circle away from the lasso."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Russian Leg Lasso Bottom guard. Complete technical guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Leg Lasso Bottom",
-  "description": "Master Russian Leg Lasso Bottom guard. Complete technical guide covering grip strategies, sweep mechanics, and submission entries with expert analysis.",
+  "description": "Russian Leg Lasso Bottom sets your leg high with a collar grip to steer their posture. Keep the other leg busy so they cannot circle away from the lasso.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Russian Leg Lasso Bottom guard. Complete technical guide co
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Russian Leg Lasso Bottom",
-      "item": "https://bjjgraph.org/Positions/Russian-Leg-Lasso-Bottom"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso/Bottom"
     }
   ]
 }

@@ -140,13 +140,13 @@ description: "Defend and escape body triangle position in BJJ. Strategic guide c
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Body Triangle Bottom",
-      "item": "https://bjjgraph.org/Positions/Body-Triangle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Body-Triangle/Bottom"
     }
   ]
 }

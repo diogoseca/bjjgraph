@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against Z-Lock Half Guard passing attempts. Recognition cues, retention strategies, counter-sweeps, and guard recovery options to maintain your half guard position."
+description: "When they try to Pass Z-Lock, stay on your side and fight for the underhook. Set the hooks again when stripped, or lift with the butterfly hook to sweep."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending against Z-Lock Half Guard passing atte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Lock Defender",
-  "description": "Complete guide to defending against Z-Lock Half Guard passing attempts. Recognition cues, retention strategies, counter-sweeps, and guard recovery options to maintain your half guard position.",
+  "description": "When they try to Pass Z-Lock, stay on your side and fight for the underhook. Set the hooks again when stripped, or lift with the butterfly hook to sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending against Z-Lock Half Guard passing atte
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

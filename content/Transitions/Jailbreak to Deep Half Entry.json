@@ -1,6 +1,6 @@
 {
   "name": "Jailbreak to Deep Half Entry",
-  "description": "Master the Jailbreak to Deep Half Entry in BJJ. Transition from compromised half guard to powerful sweeping position using underhook redirection.",
+  "description": "Jailbreak to Deep Half Entry reads a wide base that stalls your roll. Keep the underhook, drop your hips, dive beneath them and hug the far leg tight.",
   "tags": [
     "bjj",
     "transition",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Jailbreak to Deep Half Entry Attacker",
-    "description": "How to execute Jailbreak to Deep Half Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Jailbreak to Deep Half Entry turns your roll into a dive when their hips go back. Lower your hips, face upward and put your head by their far hip.",
     "overview": "The Jailbreak to Deep Half Entry represents a critical transition in the half guard game, offering an alternative pathway when the explosive rolling escape is defended or suboptimal. This technique transforms the compromised jailbreak position into deep half guard, one of the most powerful sweeping and back-taking positions in modern grappling. The entry exploits the natural body positioning of the jailbreak configuration, where your underhook and hip angle are already oriented toward diving underneath your opponent.\n\nStrategically, this transition is most valuable when the top player bases wide to prevent the traditional jailbreak roll. Their widened stance creates the space necessary to thread underneath them into deep half. The technique requires redirecting your momentum from the rolling escape trajectory into a diving penetration beneath their center of gravity. This shift catches opponents who have prepared specifically to defend the roll by spreading their base.\n\nThe biomechanical foundation of this entry relies on using your existing underhook as a steering mechanism while your hips drop and rotate to slide beneath the opponent's hips. Your trapped leg becomes an asset rather than a liability, as it provides the initial connection point that you convert into deep half control. Mastery of this transition significantly expands your half guard escape options, making you unpredictable and difficult to pin.",
     "key_principles": [
       "Use the existing underhook as the steering wheel that guides your body beneath the opponent's hips during the dive",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Jailbreak to Deep Half Entry Defender",
-    "description": "How to defend against Jailbreak to Deep Half Entry in BJJ. Recognition cues, defensive options, and escape strategies from top position.",
+    "description": "Stopping Jailbreak to Deep Half Entry from on top: sprawl to shut the space, strip the underhook with a whizzer or crossface their head off your hip.",
     "overview": "Defending the Jailbreak to Deep Half Entry requires the top player to recognize the transition early and shut it down before the bottom player threads underneath your hips. The primary danger is that once your opponent establishes deep half guard, they gain access to powerful sweeps and back takes that are difficult to counter. Your defensive strategy must balance preventing the deep half dive without overcommitting forward pressure that opens the standard jailbreak roll. This creates a tactical puzzle where maintaining a neutral weight distribution while attacking the underhook is your safest approach.\n\nThe most critical defensive window occurs during the bottom player's hip drop and rotation phase. Before they thread underneath, you can use crossface pressure, underhook stripping, and hip positioning to shut down the entry. Once they get their head past your hip line with grips established, you are already in deep half and must shift to deep half top defense instead. Early recognition and immediate response are the keys to preventing this transition from succeeding.",
     "key_principles": [
       "Maintain neutral weight distribution to avoid creating the trigger that invites deep half entry - neither too far forward nor based too wide",

@@ -1,7 +1,7 @@
 {
   "name": "Harness to Body Lock",
   "summary": "Harness to Body Lock is a transition that converts a seated or grounded seat belt (harness) grip into a standing body lock around the opponent's waist, preserving chest-to-back connection as they stand to unlock mat returns, throws, and back takes.",
-  "description": "Master the Harness to Body Lock transition in BJJ. Learn grip switching mechanics, hip positioning, and control transfer for standing back control advancement.",
+  "description": "Harness to Body Lock is for when they stand to shed your hooks. Stay chest to back, rise with them and slide your locked hands down around the waist.",
   "tags": [
     "bjj",
     "transition",
@@ -127,7 +127,7 @@
   ],
   "attacker": {
     "name": "Harness to Body Lock Attacker",
-    "description": "How to execute the Harness to Body Lock transition in BJJ. Grip switching mechanics, timing windows, and chest connection for maintaining back control when opponent stands.",
+    "description": "With Harness to Body Lock, you post your feet as they shift to stand, drive your chest into their back and lock your grip at their waist, hips forward.",
     "overview": "Executing the Transition to Body Lock requires converting your harness grip from a choking-optimized configuration around the upper chest to a takedown-optimized lock around the opponent's waist, all while maintaining the chest-to-back connection that defines your positional advantage. The transition capitalizes on the opponent's decision to stand as an escape from hooks, redirecting their upward movement into a new control position rather than allowing separation. Your primary tools are grip path management, hip pressure, and the ability to match your opponent's elevation changes while keeping your body weight loaded onto their structure. The body lock must be established before the opponent achieves full upright posture with their hands free to frame, making timing the single most important factor in successful execution.",
     "key_principles": [
       "Maintain unbroken chest-to-back connection throughout the entire grip transition, never allowing space to develop between your chest and their back",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Harness to Body Lock Defender",
-    "description": "How to defend the Harness to Body Lock transition in BJJ. Grip fighting, frame creation, and escape timing to prevent your opponent from converting back control into standing body lock.",
+    "description": "Harness to Body Lock is weakest as their locked hands slide down your torso. Grab their wrists then, or hip escape hard to break their chest off your back.",
     "overview": "Defending the Transition to Body Lock requires recognizing the moment your opponent abandons hook fighting in favor of following your standing escape with a grip conversion to the waist. This is a critical defensive window because if you allow the body lock to settle at your waist with full chest connection, you face immediate mat return and throwing threats that are arguably worse than the original back control. Your defensive priority shifts from escaping back control to preventing the grip from reaching your waist, creating separation during the transition, or completing your stand-up before the body lock can be established. The transition phase where your opponent's grip is sliding downward represents their moment of weakest control and your best opportunity to escape.",
     "key_principles": [
       "Recognize the grip slide early by feeling your opponent's forearms moving downward along your torso and their feet posting behind you",

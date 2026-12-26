@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Rodeo Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Rodeo Ride from turtle top in BJJ. Step-by-step entry mechanics, grip sequences, and pressure placement for establishing dynamic asymmetric control over a turtled opponent."
+description: "Turtle to Rodeo Ride starts with control of their near arm. Take a far side grip, step your far leg out wide, walk your hips across and sink your weight."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Rodeo Ride from turtle top in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Rodeo Ride Attacker",
-  "description": "How to execute the Transition to Rodeo Ride from turtle top in BJJ. Step-by-step entry mechanics, grip sequences, and pressure placement for establishing dynamic asymmetric control over a turtled opponent.",
+  "description": "Turtle to Rodeo Ride starts with control of their near arm. Take a far side grip, step your far leg out wide, walk your hips across and sink your weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Transition to Rodeo Ride from turtle top in BJJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

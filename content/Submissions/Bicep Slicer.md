@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer | BJJ Submission Family | BJJ Graph"
-description: "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squeezes the muscle. It often comes when they give up an arm to defend a choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Bicep Slicer",
-  "description": "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squeezes the muscle. It often comes when they give up an arm to defend a choke.",
   "alternateName": ["Biceps Slicer", "Bicep Crusher", "Biceps Crush"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Bicep Slicer", "item": "https://bjjgraph.org/Submissions/Bicep-Slicer" }
   ]
 }
@@ -89,7 +89,7 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@type": "DefinedTerm",
   "name": "Bicep Slicer",
   "description": "The Bicep Slicer is a compression lock that drives your shin or forearm into the crook of the opponent's bent arm, crushing the bicep against the bone while levering the elbow toward hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -186,9 +186,9 @@ Among the most overlooked finishes in grappling, the Bicep Slicer earns its keep
 <summary>Mechanical variations (how the choke is finished)</summary>
 
 - **Bicep Slicer from Crucifix**: The most common and highest percentage application. From the crucifix position, you have both arms controlled, making it easier to isolate one arm for the bicep slicer. Use your leg positioning to trap their arm while your hands control their wrist, creating the perfect angle for compression. (When to use: When you have established crucifix control and the opponent is defending chokes by tucking their chin or protecting their neck. The bicep slicer becomes an excellent alternative finish.)
-- **Bicep Slicer from Truck**: From the truck position (twister control), you can attack the near-side arm with a bicep slicer. This variation often surprises opponents who are focused on defending the twister or back take. The leg configuration in the truck provides natural leverage for the shin placement behind the elbow. (When to use: When attacking from the truck position and the opponent successfully defends the twister by straightening their body. The bicep slicer becomes available on the arm closest to your legs.)
-- **Modified Mount Bicep Slicer**: From a modified or technical mount where you have one arm trapped under your leg, you can transition to a bicep slicer by threading your shin behind their elbow while controlling their wrist. This requires precise positioning and is typically a transition from failed mount attacks. (When to use: When mounted and the opponent is defending by keeping their arms tight to their body. If you can isolate one arm and trap it under your leg, the bicep slicer becomes an effective attacking option.)
-- **North-South Bicep Slicer**: A less common but effective variation from north-south position. Isolate one arm and use your leg to create the fulcrum behind their elbow while controlling the wrist with your hands. This requires significant flexibility and control but can catch opponents off-guard. (When to use: When transitioning through north-south and the opponent extends an arm defensively. The unusual angle can make this variation particularly difficult to defend.)
+- **Bicep Slicer from Truck**: From the truck position (twister control), you can attack the near-side arm with a bicep slicer. This variation often surprises opponents who are focused on defending the twister or back take. The leg configuration in the truck provides natural leverage for the shin placement in the crook of the elbow. (When to use: When attacking from the truck position and the opponent successfully defends the twister by straightening their body. The bicep slicer becomes available on the arm closest to your legs.)
+- **Modified Mount Bicep Slicer**: From a modified or technical mount where you have one arm trapped under your leg, you can transition to a bicep slicer by threading your shin into the crook of their elbow while controlling their wrist. This requires precise positioning and is typically a transition from failed mount attacks. (When to use: When mounted and the opponent is defending by keeping their arms tight to their body. If you can isolate one arm and trap it under your leg, the bicep slicer becomes an effective attacking option.)
+- **North-South Bicep Slicer**: A less common but effective variation from north-south position. Isolate one arm and use your leg to create the wedge in the crook of their elbow while controlling the wrist with your hands. This requires significant flexibility and control but can catch opponents off-guard. (When to use: When transitioning through north-south and the opponent extends an arm defensively. The unusual angle can make this variation particularly difficult to defend.)
 
 
 </details>

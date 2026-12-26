@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-step mechanics for hip elevation sweeps with grip details, timing cues, and chain attack options."
+description: "For the Deep Half Sweep, keep the deep underhook tight from start to end. Block their near leg with your free hand and lift your hips as they come forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Sweep Attacker",
-  "description": "Execute the Deep Half Sweep from deep half guard bottom. Step-by-step mechanics for hip elevation sweeps with grip details, timing cues, and chain attack options.",
+  "description": "For the Deep Half Sweep, keep the deep underhook tight from start to end. Block their near leg with your free hand and lift your hips as they come forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

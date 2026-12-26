@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Shoulder Lock from Williams Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Williams Shoulder Lock from Williams Guard. Step-by-step execution, grip mechanics, common counters, and training drills."
+description: "The Williams Shoulder Lock from Williams Guard rotates the shoulder inward from the bottom. Use your legs to stop them stacking, and release with care."
 ---
 
 
@@ -33,13 +33,13 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
     {
       "@type": "HowToStep",
       "name": "Pin Elbow to Chest",
-      "text": "Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates externally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure.",
+      "text": "Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates internally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Engage Core and Begin Rotation",
-      "text": "Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder externally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone.",
+      "text": "Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder internally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone.",
       "position": 4
     },
     {
@@ -51,7 +51,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
     {
       "@type": "HowToStep",
       "name": "Finish with Progressive Pressure",
-      "text": "Complete the submission by continuing gradual external (posterior) rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap.",
+      "text": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
       "name": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced external (posterior) rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal external rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint."
+        "text": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that take it to the end of its internal rotation, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
       "name": "What indicators signal the shoulder lock has reached the point of no escape for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its external rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately."
+        "text": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its internal rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
       "name": "They drive forward instead of pulling back in Williams guard — how do you convert that to a finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, converting their force into rotational energy that either finishes the original shoulder lock at a sharper angle or transitions directly to omoplata control. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you."
+        "text": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, without turning the trapped arm while they drive, because that loads the shoulder suddenly. Settle in omoplata control, or go back slowly to the original shoulder lock. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Shoulder Lock from Williams Guard Attacker",
-  "description": "Learn to attack with the Williams Shoulder Lock from Williams Guard. Step-by-step execution, grip mechanics, common counters, and training drills.",
+  "description": "The Williams Shoulder Lock from Williams Guard rotates the shoulder inward from the bottom. Use your legs to stop them stacking, and release with care.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Shoulder Lock from Williams Guard",
-      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard"
+      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard/Attacker"
     }
   ]
 }
@@ -204,7 +204,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
 
 <section id="overview" class="content-section">
 
-The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled external (posterior) rotation while maintaining bottom guard position. The figure-four overhook grip isolates the opponent's arm and creates progressive rotational torque, driving the forearm up and the humerus rearward in the kimura/omoplata direction, that compounds as you angle your hips and engage your full body structure. Unlike standing or top shoulder locks, this bottom-position variant uses guard retention mechanics to prevent escape while simultaneously applying submission pressure, creating a scenario where the opponent must choose between defending the lock and maintaining their passing position.
+The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled internal rotation while maintaining bottom guard position. The figure-four overhook grip isolates the opponent's arm and creates progressive rotational torque, driving the forearm up and the humerus rearward in the kimura/omoplata direction, that compounds as you angle your hips and engage your full body structure. Unlike standing or top shoulder locks, this bottom-position variant uses guard retention mechanics to prevent escape while simultaneously applying submission pressure, creating a scenario where the opponent must choose between defending the lock and maintaining their passing position.
 
 **From Position**: [[Positions/Williams Guard]] (Bottom)
 
@@ -275,10 +275,10 @@ The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint th
 
 1. **Confirm Overhook Grip**: From Williams Guard, verify your figure-four overhook is tight with your bottom arm threading behind their tricep and your top hand gripping your own wrist. The grip should feel like a vise around their upper arm with their elbow trapped against your chest. Squeeze elbows together to eliminate slack. (Timing: 0-2 seconds)
 2. **Angle Hips for Maximum Torque**: Turn your hips approximately 30-45 degrees away from the opponent's trapped arm side. This hip angle creates the rotational leverage needed to torque the shoulder joint. Post your outside leg on the mat or their hip to facilitate the angle change while your inside leg frames against their body. (Timing: 2-4 seconds)
-3. **Pin Elbow to Chest**: Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates externally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure. (Timing: 3-5 seconds)
-4. **Engage Core and Begin Rotation**: Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder externally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone. (Timing: 5-8 seconds)
+3. **Pin Elbow to Chest**: Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates internally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure. (Timing: 3-5 seconds)
+4. **Engage Core and Begin Rotation**: Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder internally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone. (Timing: 5-8 seconds)
 5. **Close Escape Angles with Leg Pressure**: As you apply rotational pressure use your legs to prevent the opponent from circling away or driving forward to relieve pressure. Your outside leg controls their hip while your inside leg frames against their shoulder or armpit. These frames ensure the opponent cannot change angle to neutralize the torque. (Timing: 6-10 seconds)
-6. **Finish with Progressive Pressure**: Complete the submission by continuing gradual external (posterior) rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap. (Timing: 8-15 seconds)
+6. **Finish with Progressive Pressure**: Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner. (Timing: 8-15 seconds)
 7. **Monitor and Release Safely**: Throughout the finish maintain verbal awareness and watch for all tap signals including verbal and physical taps. The moment any tap signal occurs immediately stop rotational pressure and guide the arm back to a neutral anatomical position slowly. Never release suddenly as this can injure an already-stressed joint. (Timing: Immediate on tap)
 
 
@@ -303,9 +303,9 @@ The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint th
 
 <p class="section-subtitle">How might your opponent defend against Williams Shoulder Lock from Williams Guard?</p>
 
-- **Posture and stack to compress guard space and relieve shoulder pressure** (Effectiveness: High) - Your Response: Use outside leg to push their hip and restore distance, then re-angle hips further to restore shoulder lock torque before they can settle → Leads to [[Positions/Williams Guard]]
+- **Posture and stack to compress guard space and relieve shoulder pressure** (Effectiveness: High) - Your Response: Use outside leg to push their hip and restore distance, then re-angle your hips and take up the shoulder lock again slowly → Leads to [[Positions/Williams Guard]]
 - **Circle toward controlled arm to reduce the rotation angle** (Effectiveness: Medium) - Your Response: Follow their movement with hip angle adjustment and transition to omoplata if they over-commit to the circle—their rotation feeds the leg-over entry → Leads to [[Positions/Williams Guard]]
-- **Drive forward aggressively to bulldoze through guard structure** (Effectiveness: Medium) - Your Response: Use their forward momentum to accelerate omoplata or triangle transition rather than fighting the pressure directly—forward drive feeds your attack chains → Leads to [[Positions/Closed Guard]]
+- **Drive forward aggressively to bulldoze through guard structure** (Effectiveness: Medium) - Your Response: Use their forward momentum to accelerate omoplata or triangle transition without turning the trapped arm while they drive, rather than fighting the pressure directly—forward drive feeds your attack chains → Leads to [[Positions/Closed Guard]]
 - **Pull trapped arm back forcefully to break figure-four grip** (Effectiveness: Low) - Your Response: Follow their arm pull momentum—if they extend the arm transition to armbar control immediately, if they bend re-tighten figure-four before they can fully extract → Leads to [[Positions/Williams Guard]]
 
 

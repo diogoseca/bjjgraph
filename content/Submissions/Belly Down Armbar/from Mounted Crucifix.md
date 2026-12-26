@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from mounted crucifix. Learn prone armbar mechanics, elbow hyperextension control, and safe finishing techniques from this dominant position."
+description: "From Mounted Crucifix, the Belly Down Armbar picks one of the arms your legs have trapped. Slide your hips past that shoulder and rotate face down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from mounted crucifix. Learn p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Crucifix",
-  "description": "Master the belly down armbar finish from mounted crucifix. Learn prone armbar mechanics, elbow hyperextension control, and safe finishing techniques from this dominant position.",
+  "description": "From Mounted Crucifix, the Belly Down Armbar picks one of the arms your legs have trapped. Slide your hips past that shoulder and rotate face down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from mounted crucifix. Learn p
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from mounted crucifix. Learn p
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Mounted Crucifix",
   "description": "The belly down armbar from mounted crucifix is a prone elbow lock where the attacker, already controlling both arms via leg entanglement, rotates face-down over an isolated arm to hyperextend the elbow against the pelvis.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -183,9 +183,9 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - Keep the wrist secured at your chest with both hands as you rotate to prevent grip breaks
 
-- Apply extension by lifting your hips rather than pulling the arm—hip drive generates far more force with less effort
+- Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort
 
-- Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm
+- Control the opponent's shoulder rotation with your knees closed around the upper arm, not with your weight on the arm
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -203,9 +203,9 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - **Secure the finishing grip**: With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb p...
 
-- **Apply progressive extension**: Lift your hips slowly upward while keeping the wrist pinned to your body. The rising hip motion driv...
+- **Apply progressive extension**: Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. ...
 
-- **Finish or transition**: If the opponent taps, release immediately by lowering your hips and releasing the wrist. If they beg...
+- **Finish or transition**: If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If...
 
 
 ### Common Mistakes
@@ -241,7 +241,7 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - Turn toward the attacker during the rotation to prevent them from completing the prone position
 
-- If caught belly down, address the grip first—clasping hands or gripping your own gi buys time
+- If caught belly down with your elbow still bent, clasp your hands or grip your own gi at once; when the arm is straight, tap
 
 - Never extend your arm to push away from mounted crucifix—extended arms are the primary target
 
@@ -280,7 +280,7 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 ## Variations
 
 
-**Direct Rotation Belly Down**: From mounted crucifix with arm fully isolated, slide hips past the shoulder and rotate directly to prone position over the trapped arm. The legs maintain arm control throughout the rotation, and the finish occurs as soon as the chest faces the mat. (When to use: When the isolated arm is fully extended and the opponent cannot retract it due to leg entanglement)
+**Direct Rotation Belly Down**: From mounted crucifix with arm fully isolated, slide hips past the shoulder and rotate directly to prone position over the trapped arm. The legs maintain arm control throughout the rotation, and the finish begins only once you lie still with your chest to the mat, slowly. (When to use: When the isolated arm is fully extended and the opponent cannot retract it due to leg entanglement)
 
 
 **Step-Over Belly Down Transition**: Rather than a single rotation, step one leg over the opponent's head first to establish the perpendicular angle, then complete the prone rotation. This two-step approach provides more control during the transition and allows grip adjustment mid-rotation. (When to use: When the opponent is actively resisting and you need tighter control during the transition to prevent arm extraction)

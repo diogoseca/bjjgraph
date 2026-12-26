@@ -1,6 +1,6 @@
 {
   "name": "Turtle to Back Take",
-  "description": "Master the Turtle to Back Take in BJJ. Complete guide covering seatbelt control, hook insertion sequence, and securing dominant back mount from turtle.",
+  "description": "In the Turtle to Back Take you hook over their near hip, slide the bottom leg underneath, clear the way with your free leg and bring the top hook in.",
   "tags": [
     "bjj",
     "transition",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Turtle to Back Take Attacker",
-    "description": "How to execute Turtle to Back Take in BJJ. Attacking perspective covering seatbelt control, hook insertion sequence, and counters to common turtle defenses.",
+    "description": "The Turtle to Back Take works in layers: chest on their upper back, then the seatbelt, then a leg over the near hip. The bottom hook comes before the top one.",
     "overview": "The Turtle to Back Take from the attacker's perspective requires a systematic approach to dismantling the opponent's defensive shell. The transition follows a strict hierarchy: establish chest-to-back connection, secure seatbelt grip, control the near hip, insert bottom hook, then complete with the top hook. Each layer of control must be secured before advancing to the next. Rushing the sequence is the most common reason for failure at every level.\n\nThe attacker must read the defender's reactions in real time and adjust between direct hook insertion, chair sit entries, crab ride transitions, and crucifix threats based on what the defender gives. The ability to chain between these options transforms the back take from a single technique into a complete attacking system. Against high-level turtle defense, the attacker who can fluidly transition between these methods will eventually find the opening, while the attacker committed to a single approach will stall against disciplined defenders.",
     "key_principles": [
       "Control the hips first to prevent opponent's escape to guard or standing before working upper body",
@@ -411,7 +411,7 @@
   },
   "defender": {
     "name": "Turtle to Back Take Defender",
-    "description": "How to defend against Turtle to Back Take in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+    "description": "Defend the Turtle to Back Take by guarding against the seatbelt first and fighting the first hook. Sit through, stand up or granby roll before they settle.",
     "overview": "Defending the back take from turtle bottom is one of the most critical defensive skills in Brazilian Jiu-Jitsu. The turtle position is inherently transitional, and remaining static while an opponent attacks your back is a guaranteed path to losing position. Effective defense requires immediate recognition of the attack, disciplined grip fighting to prevent seatbelt establishment, active hip movement to deny hook insertion, and decisive commitment to an escape direction.\n\nThe defender's priority hierarchy is clear: first prevent seatbelt grip establishment, then deny hook insertion through tight elbows and hip positioning, and finally execute an escape to guard recovery or standing position. Every second spent in passive turtle while the opponent builds control layers reduces your escape probability significantly. The most successful turtle defenders treat the position as a momentary transition point, spending minimal time there before exploding into a recovery sequence. Understanding the attacker's progression from chest pressure to seatbelt to hooks allows you to identify the optimal moment to launch each defensive action.",
     "key_principles": [
       "Never remain static in turtle - constant movement disrupts the attacker's control progression and creates escape windows",
@@ -629,5 +629,5 @@
       "when_to_use": "In no-gi grappling where cloth grips are unavailable, or when opponent is very mobile and explosive. The body lock provides more secure control than seatbelt alone during the hook insertion phase."
     }
   ],
-  "position_integration": "The turtle to back take serves as a critical connecting technique within the broader BJJ positional hierarchy. Turtle position frequently appears during guard passing sequences when the bottom player turns away to prevent being passed, after failed takedown attempts where one person ends up in turtle, during scrambles when both grapplers are transitioning between positions, and as an escape position from side control or mount. Mastering this back take dramatically increases your submission rate because back control is statistically the highest finishing position in BJJ, scoring 4 points in competition and offering the best submission percentages. The technique integrates with multiple systems including the crucifix system, crab ride control, truck position entries, and traditional back control attacks. Understanding this transition also improves your turtle defense, as you will recognize the mechanics opponents use against you. The position connects forward to rear naked choke, bow and arrow choke, armbar from back, and numerous other back attack submissions."
+  "position_integration": "The turtle to back take serves as a critical connecting technique within the broader BJJ positional hierarchy. Turtle position frequently appears during guard passing sequences when the bottom player turns away to prevent being passed, after failed takedown attempts where one person ends up in turtle, during scrambles when both grapplers are transitioning between positions, and as an escape position from side control or mount. Mastering this back take matters because back control is one of the strongest finishing positions in BJJ, scoring 4 points in competition. The technique integrates with multiple systems including the crucifix system, crab ride control, truck position entries, and traditional back control attacks. Understanding this transition also improves your turtle defense, as you will recognize the mechanics opponents use against you. The position connects forward to rear naked choke, bow and arrow choke, armbar from back, and numerous other back attack submissions."
 }

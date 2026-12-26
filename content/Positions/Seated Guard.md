@@ -4,7 +4,7 @@
 
 ---
 title: "Seated Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Seated Guard in BJJ. Complete guide covering entries, transitions, and technical standups. Versatile open guard with 50% sweep success at intermediate level."
+description: "In Seated Guard you sit with your hips on the mat and keep moving. It is a guard to pass through, on the way to a sweep or back to your feet."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Seated Guard in BJJ. Complete guide covering entries, trans
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seated Guard",
-  "description": "Master Seated Guard in BJJ. Complete guide covering entries, transitions, and technical standups. Versatile open guard with 50% sweep success at intermediate level.",
+  "description": "In Seated Guard you sit with your hips on the mat and keep moving. It is a guard to pass through, on the way to a sweep or back to your feet.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Seated Guard in BJJ. Complete guide covering entries, trans
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Seated Guard", "item": "https://bjjgraph.org/Positions/Seated-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Seated Guard in BJJ. Complete guide covering entries, trans
   "@type": "DefinedTerm",
   "name": "Seated Guard",
   "description": "Seated Guard is an upright open-guard position where the bottom player sits with hips grounded and hands posted for base, using active legs to manage distance, threaten sweeps, and retain the option to technical stand-up at any moment.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

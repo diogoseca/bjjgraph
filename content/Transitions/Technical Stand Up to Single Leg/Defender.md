@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up to Single Leg Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Technical Stand Up to Single Leg in BJJ. Recognition cues, counters, and strategies for shutting down standup-to-takedown chains."
+description: "To counter Technical Stand Up to Single Leg, collapse their posting arm as they rise. If they shoot, sprawl onto their shoulders or whizzer and circle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Technical Stand Up to Single Leg in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up to Single Leg Defender",
-  "description": "How to defend the Technical Stand Up to Single Leg in BJJ. Recognition cues, counters, and strategies for shutting down standup-to-takedown chains.",
+  "description": "To counter Technical Stand Up to Single Leg, collapse their posting arm as they rise. If they shoot, sprawl onto their shoulders or whizzer and circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend the Technical Stand Up to Single Leg in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

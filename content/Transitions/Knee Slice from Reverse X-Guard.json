@@ -1,6 +1,6 @@
 {
   "name": "Knee Slice from Reverse X-Guard",
-  "description": "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete guide to cutting through inverted hooks with precise technique for passing to side control.",
+  "description": "Knee Slice from Reverse X-Guard weakens the main hook before cutting. Widen your base, strip that hook, crossface and drive your knee over their thigh.",
   "tags": [
     "bjj",
     "guard-pass",
@@ -124,7 +124,7 @@
   ],
   "attacker": {
     "name": "Knee Slice from Reverse X-Guard Attacker",
-    "description": "Complete attacking guide for the Knee Slice from Reverse X-Guard. Step-by-step execution, grip strategy, timing windows, and troubleshooting for passing to side control.",
+    "description": "The Knee Slice from Reverse X-Guard never cuts over a live hook. Grip the collar or sleeve, step your free leg wide, strip the hook and slide the knee through.",
     "overview": "As the attacker executing the Knee Slice from Reverse X-Guard, your objective is to convert a defensive top position against an active inverted guard into a dominant side control. This requires reading hook integrity in real time, establishing upper body control to anchor your passing angle, and committing to a decisive knee cut at the precise moment the bottom player's structure weakens. The pass demands a blend of patience during the setup phase and explosiveness during execution—rushing the slice into intact hooks fails, but waiting too long allows re-establishment. Mastering this technique gives you a reliable passing option against one of the most common modern guard positions, and the mechanics transfer directly to knee slice passes from other entanglement positions.",
     "key_principles": [
       "Address hooks before committing to the slice—never drive the knee into fully intact Reverse X hooks",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Knee Slice from Reverse X-Guard Defender",
-    "description": "Complete defensive guide against the Knee Slice from Reverse X-Guard. Recognition cues, hook retention, guard recovery, and counter-transitions for the bottom player.",
+    "description": "Defending the Knee Slice from Reverse X-Guard, you keep the hooks active. Re-hook behind the knee, frame on their hip or catch Half Guard late.",
     "overview": "As the defender in Reverse X-Guard Bottom facing a knee slice pass attempt, your primary objective is to maintain your hook structure and prevent the top player from cutting their knee across your thigh line. You hold a positionally advantageous guard with strong sweeping mechanics, so your defensive strategy should be proactive rather than reactive—keep the attacker busy defending sweeps and managing hooks so they never reach the setup phase for the knee slice. When the pass attempt does materialize, early recognition and immediate response determine whether you retain your guard, recover to half guard, or counter-transition to an even stronger attacking position like Single Leg X-Guard. Understanding the specific windows where the knee slice becomes dangerous allows you to preemptively shut down the pass before it develops momentum.",
     "key_principles": [
       "Maintain active hook pressure at all times—passive hooks invite the pass by giving the top player space to strip and slice",

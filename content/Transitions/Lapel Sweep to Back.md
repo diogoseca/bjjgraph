@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Sweep to Back | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from Lapel Guard to Back Control with dilemma-based sweep-to-back-take mechanics."
+description: "Lapel Sweep to Back starts as a sweep threat from Lapel Guard. When they turn to defend it, you follow with the lapel grip and put in hooks on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Sweep to Back",
-  "description": "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from Lapel Guard to Back Control with dilemma-based sweep-to-back-take mechanics.",
+  "description": "Lapel Sweep to Back starts as a sweep threat from Lapel Guard. When they turn to defend it, you follow with the lapel grip and put in hooks on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Sweep to Back", "item": "https://bjjgraph.org/Transitions/Lapel-Sweep-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from
   "@type": "DefinedTerm",
   "name": "Lapel Sweep to Back",
   "description": "Lapel Sweep to Back is a gi-specific attack from lapel guard where the bottom player uses a sweep threat to force a defensive rotation, then follows the opponent's turn—anchored by the lapel grip—to take the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

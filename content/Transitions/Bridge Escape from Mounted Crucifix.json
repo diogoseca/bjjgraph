@@ -1,6 +1,6 @@
 {
   "name": "Bridge Escape from Mounted Crucifix",
-  "description": "Master the bridge escape from mounted crucifix in BJJ. Learn explosive bridging mechanics, arm extraction timing, and systematic guard recovery methods.",
+  "description": "In a Bridge Escape from Mounted Crucifix you protect your neck, bridge toward the side of your trapped arm, free it and get a knee in for Half Guard.",
   "summary": "The Bridge Escape from Mounted Crucifix is an emergency bottom escape that uses an explosive directional bridge toward the trapped-arm side to disrupt the opponent's leg-based arm control, free the trapped arm, and recover to half guard.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Bridge Escape from Mounted Crucifix Attacker",
-    "description": "Execute the bridge escape from mounted crucifix in BJJ. Step-by-step guide covering explosive bridging mechanics, arm extraction sequences, and half guard recovery techniques.",
+    "description": "In the Bridge Escape from Mounted Crucifix their legs trap your arms, so your hips do the work. Bridge as they lean in and pull the arm out at the peak.",
     "overview": "Executing the bridge escape from mounted crucifix demands precise coordination between explosive hip movement, directional commitment, and arm extraction timing. As the bottom player, your arms are trapped by the opponent's legs, eliminating standard defensive frames and forcing complete reliance on hip-based mechanics to create escape opportunities. The technique requires loading your bridge by planting both feet flat, then exploding toward the trapped arm side to maximally disrupt the leg-based arm control. The brief moment of disruption must be exploited immediately for arm extraction, as the top player will quickly re-establish tighter control if the window is wasted. Every element of the escape — bridge direction, extraction timing, frame establishment, and guard recovery — must flow as one continuous sequence rather than discrete steps.",
     "key_principles": [
       "Bridge direction determines escape success — always bridge toward the side of the trapped arm to create maximum disruption to the leg entanglement",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Bridge Escape from Mounted Crucifix Defender",
-    "description": "Defend against the bridge escape from mounted crucifix in BJJ. Learn to maintain crucifix control, counter escape attempts, and capitalize on submission opportunities during bridge defense.",
+    "description": "The Bridge Escape from Mounted Crucifix shows early: feet flat, hips tensing, head turning. Widen your base, sink your hips and keep your knees on their arms.",
     "overview": "Defending the bridge escape from mounted crucifix means maintaining one of the most dominant control positions in Brazilian Jiu-Jitsu against your opponent's most desperate escape attempt. As the top player, you must recognize bridge initiation cues — feet planting, hip loading, directional head turn — and respond with base adjustments that neutralize the explosive force before it disrupts your leg-based arm control. Your structural advantages include gravity, superior positioning, and the ability to transition between maintaining control and attacking submissions. The key is riding the bridge by lowering your center of gravity and spreading your base rather than fighting rigidly against the upward force, then using the opponent's failed attempt as an opportunity to deepen control or attack exposed limbs and neck.",
     "key_principles": [
       "Recognize bridge initiation cues early — feet planting flat, hip muscles tensing, head turning to one side — and adjust base proactively before the explosion",

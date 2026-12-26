@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control | BJJ Technique | BJJ Graph"
-description: "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer."
+description: "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control",
-  "description": "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer.",
+  "description": "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Body to Side Control", "item": "https://bjjgraph.org/Transitions/Cross-Body-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@type": "DefinedTerm",
   "name": "Cross Body to Side Control",
   "description": "Cross Body to Side Control is a turtle-attack transition where the top player abandons the back take and instead drives perpendicular shoulder pressure to collapse a turtled opponent's structure, flattening them onto their back into dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -65,7 +65,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
 
 Cross Body to Side Control is a fundamental positional advancement from the cross body ride on turtle. Rather than pursuing a back take, the top player leverages perpendicular shoulder pressure and systematic weight distribution to collapse the opponent's turtle structure, flattening them onto their back and establishing dominant side control. This transition is particularly valuable when the opponent demonstrates strong turtle defense—tight elbows, hidden neck, solid base—that makes direct back exposure difficult to achieve.
 
-The technique's strategic significance lies in providing a reliable alternative advancement pathway from turtle control. While back takes represent the highest-value transition from cross body ride, they require specific conditions including seatbelt completion and hook insertion. When these conditions are unavailable, flattening to side control delivers a dominant top position worth three points in competition with multiple submission and advancement options. This makes Cross Body to Side Control an essential tool in any complete turtle attack system.
+The technique's strategic significance lies in providing a reliable alternative advancement pathway from turtle control. While back takes represent the highest-value transition from cross body ride, they require specific conditions including seatbelt completion and hook insertion. When these conditions are unavailable, flattening to side control delivers a dominant top position with multiple submission and advancement options. This makes Cross Body to Side Control an essential tool in any complete turtle attack system.
 
 Execution demands maintaining continuous chest-to-back connection throughout the transition. The critical mechanical principle is that pressure must precede movement: the top player drives heavy shoulder pressure to break the opponent's posting structure before sliding into the side control configuration. Attempting the positional change without first collapsing the turtle creates space that the opponent exploits for guard recovery, re-turtling, or a reversal that costs dominant position entirely.
 
@@ -114,7 +114,7 @@ Execution demands maintaining continuous chest-to-back connection throughout the
 
 - Drive shoulder pressure downward through opponent's near shoulder to collapse their posting arm
 
-- Control opponent's far hip with your near-side knee or hand to prevent guard recovery during transition
+- Block opponent's near hip with your near-side knee or hold the far hip with your hand to prevent guard recovery during transition
 
 - Progress weight placement from across the back to across the chest as opponent flattens
 
@@ -136,7 +136,7 @@ Execution demands maintaining continuous chest-to-back connection throughout the
 
 - **Slide chest from back contact to chest contact**: As the opponent flattens from turtle to their side or back, transition your chest pressure from acro...
 
-- **Block hip with near-side knee**: Position your near-side knee tight against the opponent's far hip to create a physical barrier preve...
+- **Block hip with near-side knee**: Position your near-side knee tight against the opponent's near hip to create a physical barrier prev...
 
 - **Establish crossface and underhook**: Complete the side control configuration by establishing a strong crossface with your arm under their...
 
@@ -152,7 +152,7 @@ Execution demands maintaining continuous chest-to-back connection throughout the
 
 - **Failing to control opponent's far hip during the flattening phase**
   - Consequence: Opponent rotates away, recovers half guard or full guard, negating the positional advantage of cross body ride
-  - Correction: Establish far hip control with near-side hand or knee before initiating the flattening sequence. This blocks the primary guard recovery pathway.
+  - Correction: Hold the far hip with your hand or block the near hip with your near-side knee before initiating the flattening sequence. This blocks the primary guard recovery pathway.
 
 - **Rushing the transition without first collapsing the turtle structure**
   - Consequence: Opponent maintains strong base and either re-turtles or creates a scramble that results in loss of dominant position
@@ -190,7 +190,7 @@ Execution demands maintaining continuous chest-to-back connection throughout the
 
 - Opponent's hips start walking toward your body rather than staying perpendicular, indicating they are sliding into side control position
 
-- Opponent's near-side hand or knee reaches for your far hip to block guard recovery
+- Opponent's hand reaches for your far hip or their near-side knee closes against your near hip to block guard recovery
 
 - Weight distribution shifts from across your upper back to concentrated on one shoulder, targeting your posting arm
 
@@ -221,7 +221,7 @@ Execution demands maintaining continuous chest-to-back connection throughout the
 **Hip Switch Slide**: The top player switches their hips from perpendicular to parallel alignment while maintaining chest pressure, sliding their hips to the mat beside the opponent as they flatten. This creates a smooth transition directly into standard side control without lifting weight off the opponent at any point. (When to use: When the opponent begins to flatten under pressure and you need to quickly establish side control before they can re-turtle or create frames)
 
 
-**Knee Block Transition**: Inserts the near-side knee against the opponent's far hip to block guard recovery while simultaneously driving shoulder pressure to flatten. The knee creates a physical barrier preventing the opponent from turning into you or inserting a knee shield during the transition to side control. (When to use: Against opponents who have strong hip movement and frequently attempt guard recovery during positional transitions from turtle)
+**Knee Block Transition**: Inserts the near-side knee against the opponent's near hip to block guard recovery while simultaneously driving shoulder pressure to flatten. The knee creates a physical barrier preventing the opponent from turning into you or inserting a knee shield during the transition to side control. (When to use: Against opponents who have strong hip movement and frequently attempt guard recovery during positional transitions from turtle)
 
 
 

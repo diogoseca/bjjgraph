@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Pass from Reverse X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Backstep Pass from Reverse X-Guard. Step-by-step instructions for clearing inverted guard hooks and establishing side control through controlled rotation."
+description: "On the Backstep Pass from Reverse X-Guard, take their collar, sleeve or wrist first. Load your free leg, clear their main hook and pivot to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Backstep Pass from Reverse X-Guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Pass from Reverse X-Guard Attacker",
-  "description": "Complete guide to executing the Backstep Pass from Reverse X-Guard. Step-by-step instructions for clearing inverted guard hooks and establishing side control through controlled rotation.",
+  "description": "On the Backstep Pass from Reverse X-Guard, take their collar, sleeve or wrist first. Load your free leg, clear their main hook and pivot to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Backstep Pass from Reverse X-Guard
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

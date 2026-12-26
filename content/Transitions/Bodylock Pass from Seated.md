@@ -4,7 +4,7 @@
 
 ---
 title: "Bodylock Pass from Seated | BJJ Technique | BJJ Graph"
-description: "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip strategies, level changes, and pressure mechanics to complete this high-percentage pass."
+description: "Bodylock Pass from Seated locks your arms around their lower torso, drives the seated player back and swings your hips past their legs to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip stra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bodylock Pass from Seated",
-  "description": "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip strategies, level changes, and pressure mechanics to complete this high-percentage pass.",
+  "description": "Bodylock Pass from Seated locks your arms around their lower torso, drives the seated player back and swings your hips past their legs to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip stra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bodylock Pass from Seated", "item": "https://bjjgraph.org/Transitions/Bodylock-Pass-from-Seated" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip stra
   "@type": "DefinedTerm",
   "name": "Bodylock Pass from Seated",
   "description": "The Bodylock Pass from Seated is a pressure-passing technique in which the top player clamps a tight body lock around a seated opponent's lower ribs, drives them flat, and clears their legs to reach side control while bypassing leg-based defenses.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

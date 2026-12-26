@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag to Mount steps over a flat opponent. Press your shoulder down as the far leg swings wide, keep your near knee tight to them and sink your weight."
 ---
 
 
@@ -44,8 +44,8 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "HowToStep",
-      "name": "Slide near knee across belly",
-      "text": "As your far leg establishes position, slide your near knee across the opponent's abdomen to complete the mount. Your knee should travel along their belly rather than leaving space that would allow a knee shield insertion. Maintain forward pressure throughout.",
+      "name": "Close the near knee in tight",
+      "text": "As your far leg establishes position, close your near knee in tight against their near side to complete the mount. Your knee should travel along their belly rather than leaving space that would allow a knee shield insertion. Maintain forward pressure throughout.",
       "position": 5
     },
     {
@@ -108,7 +108,7 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent inserts a knee shield as you slide your near knee across—what is the correct response?",
+      "name": "Your opponent inserts a knee shield as you step your far leg across—what is the correct response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not force the mount against an established knee shield. Instead, redirect immediately to knee on belly by posting your knee on their belly while maintaining upper body control, or backstep to re-establish leg drag position. Fighting through a knee shield wastes energy and creates scramble opportunities that favor the bottom player."
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount Attacker",
-  "description": "How to execute Leg Drag to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag to Mount steps over a flat opponent. Press your shoulder down as the far leg swings wide, keep your near knee tight to them and sink your weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -239,7 +239,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 - Maintain constant hip pressure throughout the transition to prevent space creation
 - The leg drag position already controls the hips—use this control as the foundation for mount entry
 - Step over with your far leg first while maintaining shoulder pressure to prevent opponent from sitting up
-- Your near knee slides across the opponent's belly as you complete the transition
+- Your near knee stays tight against their near side as you complete the transition
 - Keep your weight forward during the step-over to prevent the opponent from bridging you off
 - The transition must be continuous—any pause allows the opponent to insert frames or escape
 - Settle your weight low on the mount immediately to prevent elbow-knee escape attempts
@@ -271,7 +271,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 2. **Drive hip pressure forward**: Increase your chest pressure into the opponent's near hip, driving them flat onto their back. Your weight should be forward and diagonal, creating maximum pressure that pins their hips to the mat and eliminates space for any defensive movement.
 3. **Release leg control and backstep**: Release your grip on the opponent's crossed leg and immediately begin stepping your far leg over their body. Your near knee maintains pressure on their hip during this movement. The step must be decisive—hesitation allows frame insertion.
 4. **Step over with far leg**: Swing your far leg in a wide arc over the opponent's torso, placing your knee on the mat on the far side of their body. Keep your hips low throughout this movement to prevent being elevated by a bridge. Your posted foot provides base during the transition.
-5. **Slide near knee across belly**: As your far leg establishes position, slide your near knee across the opponent's abdomen to complete the mount. Your knee should travel along their belly rather than leaving space that would allow a knee shield insertion. Maintain forward pressure throughout.
+5. **Close the near knee in tight**: As your far leg establishes position, close your near knee in tight against their near side to complete the mount. Your knee should travel along their belly rather than leaving space that would allow a knee shield insertion. Maintain forward pressure throughout.
 6. **Settle mount position**: Once both legs are in position, immediately settle your weight low on the mount with your hips driving into their belly. Establish grapevines or keep your feet hooked under their thighs to prevent bridging. Your hands post on the mat or control their head and arm to stabilize the position.
 
 
@@ -297,7 +297,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 <p class="section-subtitle">How might your opponent counter Leg Drag to Mount?</p>
 
 - **Opponent bridges explosively during the step-over phase** (Effectiveness: High) - Your Response: Keep your weight low and forward during transition. If they start to bridge, post your hands wide and ride the bridge rather than fighting it. Once the bridge fails, immediately complete the mount. → Leads to [[Positions/Leg Drag Control]]
-- **Opponent inserts a knee shield as you attempt to slide your near knee across** (Effectiveness: Medium) - Your Response: If you feel a knee entering, immediately redirect to knee on belly or backstep to re-establish leg drag. Do not force the mount against an established knee shield—this wastes energy and creates scramble opportunities. → Leads to [[Positions/Half Guard]]
+- **Opponent inserts a knee shield as you step your far leg across** (Effectiveness: Medium) - Your Response: If you feel a knee entering, immediately redirect to knee on belly or backstep to re-establish leg drag. Do not force the mount against an established knee shield—this wastes energy and creates scramble opportunities. → Leads to [[Positions/Half Guard]]
 - **Opponent hip escapes toward you and attempts to recover half guard** (Effectiveness: Medium) - Your Response: Follow their hip escape by stepping your far leg even wider and driving your near knee into their hip. Use their movement to complete the transition more quickly. The hip escape actually makes mount easier if you follow it properly. → Leads to [[Positions/Half Guard]]
 - **Opponent frames strongly against your shoulder and creates space** (Effectiveness: Low) - Your Response: Swim through their frame with an underhook or push their framing arm across their body. Once the frame is cleared, immediately continue the mount transition before they can re-establish defensive structure. → Leads to [[Positions/Leg Drag Control]]
 
@@ -346,7 +346,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 <p class="section-subtitle">How do you train Leg Drag to Mount (Attacker)?</p>
 
 **Week 1-2** - Basic mechanics
-Practice the step-over movement from static leg drag control with a compliant partner. Focus on the sequence: maintain pressure, far leg steps over, near knee slides across. Repeat until the movement feels natural and continuous.
+Practice the step-over movement from static leg drag control with a compliant partner. Focus on the sequence: maintain pressure, far leg steps over, near knee closes in tight. Repeat until the movement feels natural and continuous.
 
 **Week 3-4** - Timing and pressure maintenance
 Partner provides light defensive movement (frames, small hip escapes). Practice maintaining pressure while executing the transition. Work on recognizing when the opponent is flat enough to attempt the mount versus when to pursue back take.

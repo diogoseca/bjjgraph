@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Closed Guard to Triangle in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Closed Guard to Triangle from on top, keep your spine upright and both elbows in. If an arm is caught across, pull it back and stack them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Closed Guard to Triangle in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Triangle Defender",
-  "description": "How to defend against Closed Guard to Triangle in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Closed Guard to Triangle from on top, keep your spine upright and both elbows in. If an arm is caught across, pull it back and stack them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Closed Guard to Triangle in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

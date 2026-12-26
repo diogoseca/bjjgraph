@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master seat belt control escape strategies from bottom back position. Learn defensive protocols, grip breaking, and systematic recovery with 35% escape success rates."
+description: "Seat Belt Control Bottom starts with the neck: chin down, hands up to defend. Then break the grip over the shoulder first and move your hips away."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master seat belt control escape strategies from bottom back positi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back Bottom",
-  "description": "Master seat belt control escape strategies from bottom back position. Learn defensive protocols, grip breaking, and systematic recovery with 35% escape success rates.",
+  "description": "Seat Belt Control Bottom starts with the neck: chin down, hands up to defend. Then break the grip over the shoulder first and move your hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master seat belt control escape strategies from bottom back positi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Seat Belt Control Back Bottom",
-      "item": "https://bjjgraph.org/Positions/Seat-Belt-Control-Back-Bottom"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Seat-Belt-Control-Back/Bottom"
     }
   ]
 }

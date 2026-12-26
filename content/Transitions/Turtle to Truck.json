@@ -1,7 +1,7 @@
 {
   "name": "Turtle to Truck",
   "summary": "Turtle to Truck is a 10th Planet back-attack entry where the top player, facing a turtled opponent, traps one leg in a figure-four and presses a boot to the hip, opening simultaneous twister, calf slicer, and back-control threats.",
-  "description": "Master the Turtle to Truck transition in BJJ. Step-by-step execution from Turtle to Truck position with complete attacker and defender analysis.",
+  "description": "Turtle to Truck starts at their side. Grip the far knee or shin, thread your near leg, lock it with the other and press your free foot into their hip.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Turtle to Truck Attacker",
-    "description": "How to execute Turtle to Truck in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Turtle to Truck takes you from beside their turtle to the Truck. Lock your legs around their far leg, roll to your side and press your boot into their hip.",
     "overview": "The transition to Truck is a fundamental movement within the 10th Planet Jiu-Jitsu system and modern no-gi grappling. When an opponent assumes the turtle position, the Truck offers a devastating alternative to traditional back takes, providing access to the Twister submission, various calf slicers, and back control options. The Truck position involves controlling the opponent's leg while maintaining a specific body configuration that creates the signature \"truck\" shape - hence the name. This transition is particularly effective because it exploits the turtle position's inherent vulnerability to leg attacks while the opponent focuses on defending their neck and preventing traditional back takes. The Truck serves as a gateway position within the larger Twister system, allowing the attacker to create multiple submission threats simultaneously. What makes this transition especially valuable is its ability to bypass traditional back defense protocols, as most practitioners are conditioned to defend against seat belt control rather than leg-based attacks from turtle. The success of this transition relies on timing, understanding weight distribution, and the ability to coordinate upper and lower body control simultaneously.",
     "key_principles": [
       "Control the far leg while maintaining pressure on the turtle",
@@ -431,7 +431,7 @@
   },
   "defender": {
     "name": "Turtle to Truck Defender",
-    "description": "How to defend against Turtle to Truck in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending Turtle to Truck, squeeze your knees and keep your elbows tight to your thighs. A reach under you for the far leg is the sign to react at once.",
     "overview": "Defending the Turtle to Truck transition requires early recognition and immediate action before the attacker can lock the leg triangle. Once the Truck is fully established, escape becomes exponentially more difficult and you face multiple dangerous submissions including the Twister, calf slicer, and banana split. The defender's primary strategic objective is to deny the initial leg hook insertion by keeping legs tight and hips low, or failing that, to disrupt the triangle lock before boot pressure can be established. Unlike defending traditional back takes where hand fighting and hip movement are primary tools, Truck defense demands awareness of your lower body positioning and the ability to create explosive movement before the entanglement solidifies. The most common defensive error is focusing exclusively on upper body grips while the attacker threads their leg undetected. Successful defense requires monitoring both planes simultaneously and treating any contact with your far leg as an immediate threat requiring instant response. The window for effective defense narrows rapidly once the attacker secures the far leg grip, making early recognition the single most important defensive skill in this exchange.",
     "key_principles": [
       "Deny far leg access by keeping knees together and elbows tight to inner thighs in turtle",
@@ -476,7 +476,7 @@
         "when_to_use": "When you feel the attacker's leg threading behind your thigh but before they bring the second leg over to complete the figure-four",
         "targets_outcome": "Turtle/Top",
         "if_successful": "Extracted leg denies the triangle lock entirely, leaving the attacker in a compromised side position with no leg control",
-        "risk": "The straightening motion can be used against you if the attacker transitions to a calf slicer attempt during your extension"
+        "risk": "The straightening motion can be used against you if the attacker transitions to a banana split attempt during your extension"
       }
     ],
     "favorable_outcomes": [

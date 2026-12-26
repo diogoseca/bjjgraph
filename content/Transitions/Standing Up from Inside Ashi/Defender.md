@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Inside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the standup from Inside Ashi-Garami. Recognition cues, counter techniques, and tactical responses to exploit the transition and escape leg entanglements."
+description: "Standing Up from Inside Ashi passes through shaky moments you can use. Grab or hook the posting arm, scissor with your free leg, or sit up as they rise."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the standup from Inside Ashi-Garami. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Inside Ashi Defender",
-  "description": "Defend against the standup from Inside Ashi-Garami. Recognition cues, counter techniques, and tactical responses to exploit the transition and escape leg entanglements.",
+  "description": "Standing Up from Inside Ashi passes through shaky moments you can use. Grab or hook the posting arm, scissor with your free leg, or sit up as they rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the standup from Inside Ashi-Garami. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

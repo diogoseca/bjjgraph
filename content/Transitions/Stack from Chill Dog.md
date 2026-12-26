@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Chill Dog | BJJ Technique | BJJ Graph"
-description: "Defending Chill Dog opens the high-leg enclosure before advancing through guard. Forward pressure must not fold the partner onto the neck or wrench the shoulder."
+description: "Stack from Chill Dog frees the top player from a high guard. The leg enclosure opens first, then head and arm come out, with no weight folded onto the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Chill Dog",
-  "description": "Defending Chill Dog opens the high-leg enclosure before advancing through guard. Forward pressure must not fold the partner onto the neck or wrench the shoulder.",
+  "description": "Stack from Chill Dog frees the top player from a high guard. The leg enclosure opens first, then head and arm come out, with no weight folded onto the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Chill Dog", "item": "https://bjjgraph.org/Transitions/Stack-from-Chill-Dog" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
   "@type": "DefinedTerm",
   "name": "Stack from Chill Dog",
   "description": "Defending Chill Dog requires a safe base and release of the high-leg enclosure before advancing through the remaining guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Defense from Standing Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape techniques covering grip breaking, hip movement, and reversals from standing back control."
+description: "Defense from Standing Rear Clinch fights their clasped hands first. Drop your hips, break the grip, step to the side and turn to face them for a takedown."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defense from Standing Rear Clinch",
-  "description": "Master Defense from Standing Rear Clinch in BJJ. Essential escape techniques covering grip breaking, hip movement, and reversals from standing back control.",
+  "description": "Defense from Standing Rear Clinch fights their clasped hands first. Drop your hips, break the grip, step to the side and turn to face them for a takedown.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defense from Standing Rear Clinch", "item": "https://bjjgraph.org/Transitions/Defense-from-Standing-Rear-Clinch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape 
   "@type": "DefinedTerm",
   "name": "Defense from Standing Rear Clinch",
   "description": "Defense from Standing Rear Clinch is the escape sequence a grappler uses to break an opponent's standing chest-to-back control by fighting the grip, lowering the base, and creating hip angle to turn, throw, or disengage before a takedown or standing choke lands.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

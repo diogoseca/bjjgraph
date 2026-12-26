@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Complete guide covering framing technique, hip escape mechanics, and half guard recovery."
+description: "Frame and Shrimp from Knee on Belly braces on their knee and hip. You turn toward them, bridge and slide your hips away until your knee gets inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from Knee on Belly",
-  "description": "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Complete guide covering framing technique, hip escape mechanics, and half guard recovery.",
+  "description": "Frame and Shrimp from Knee on Belly braces on their knee and hip. You turn toward them, bridge and slide your hips away until your knee gets inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Comp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Shrimp from Knee on Belly", "item": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-from-Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Comp
   "@type": "DefinedTerm",
   "name": "Frame and Shrimp from Knee on Belly",
   "description": "Frame and Shrimp from Knee on Belly is a fundamental bottom escape where the trapped player frames against the controlling knee and hip, then bridges and shrimps to displace their hips laterally and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -168,7 +168,7 @@ Strategically, this escape represents disciplined, methodical KOB defense. Rathe
 
 - **Establish defensive frames**: Place your near-side forearm against the opponent's knee with your elbow tight to your body. Your fa...
 
-- **Turn to your side**: Rotate your body to face away from the opponent's knee pressure, turning onto your near-side hip. Th...
+- **Turn to your side**: Rotate your body to face the opponent, turning onto your near-side hip. This reduces the surface are...
 
 - **Bridge to create space**: Execute a short, explosive bridge by driving both feet into the mat and lifting your hips. This mome...
 
@@ -190,7 +190,7 @@ Strategically, this escape represents disciplined, methodical KOB defense. Rathe
 
 - **Attempting to hip escape while remaining flat on your back instead of turning to your side first**
   - Consequence: Hip escape mechanics are severely compromised when flat — the hips cannot generate meaningful lateral movement without the rotation that comes from being on your side. The escape stalls and the opponent re-settles weight.
-  - Correction: Always rotate to your side before shrimping. Turn your body to face away from the knee, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement.
+  - Correction: Always rotate to your side before shrimping. Turn your body to face the opponent, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement.
 
 - **Shrimping directly into the opponent's knee instead of away from it**
   - Consequence: Moving toward the knee drives your torso deeper under the opponent's weight, increasing pressure and making the position worse. You end up more pinned than when you started.

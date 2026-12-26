@@ -1,7 +1,7 @@
 {
   "name": "Squid Guard Sweep",
   "summary": "The Squid Guard Sweep is a lapel-based off-balancing technique from bottom Squid Guard that combines lapel tension with a threading-leg hook to collapse the top player's base and sweep them into mount.",
-  "description": "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based sweep mechanics, timing windows, and finishing to mount from this advanced open guard.",
+  "description": "The Squid Guard Sweep joins lapel tension with your threading hook behind their knee. You load them onto that side, turn your hips and follow to Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Squid Guard Sweep Attacker",
-    "description": "Execute the Squid Guard Sweep with precision. Step-by-step guide covering lapel control setup, hook placement, timing windows, and sweep finishing mechanics to reach mount.",
+    "description": "For the Squid Guard Sweep, take the sleeve of their posting arm and hip escape to an angle. Load their weight forward with the lapel, then rotate to Mount.",
     "overview": "The Squid Guard Sweep attacker operates from bottom position with established lapel control and a threading leg hook, using these two primary control points to generate a compound off-balancing force that collapses the top player's base. The attacker's strategy revolves around creating tension between the lapel pull and hook extension to load the opponent's weight into a direction where they cannot post or recover. Success requires reading the opponent's weight distribution, selecting the appropriate sweep timing, and committing fully to the rotation once the window opens. The attacker must also maintain awareness of chain attack options — when the sweep is defended, the same grip configuration opens pathways to back takes, inversions, and alternative sweep angles that keep the opponent constantly defending.",
     "key_principles": [
       "Coordinate lapel tension with hook extension to create compound off-balancing that attacks multiple base points simultaneously",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Squid Guard Sweep Defender",
-    "description": "Defend against the Squid Guard Sweep effectively. Learn recognition cues, counter techniques, and defensive positioning to neutralize lapel-based sweeps and maintain top position.",
+    "description": "The Squid Guard Sweep works through the lapel around your leg. Unwrap it with both hands, stay upright with a hand free to post, or backstep out of the hook.",
     "overview": "Defending the Squid Guard Sweep requires the top player to address the unique combination of lapel restriction and hook-based off-balancing that powers this technique. Unlike defending traditional open guard sweeps where base widening alone often suffices, the Squid Guard Sweep's lapel component restricts lateral movement and makes standard posting reactions insufficient. The defender must recognize the sweep setup early through specific tactile and visual cues, then implement a defensive strategy that addresses both the lapel tension and the hook elevation simultaneously rather than treating them as separate problems.\n\nThe defensive strategy centers on preventing the bottom player from completing the weight-loading phase that precedes the sweep rotation. By maintaining posture, keeping weight centered over the base, and actively working to strip the lapel wrap, the top player can deny the conditions necessary for the sweep to develop. When prevention fails and the sweep begins, the defender must choose between base recovery through posting and backstep, or accepting a controlled positional change to half guard rather than conceding mount. Understanding both prevention and damage control is essential for reliable defense against this technique.",
     "key_principles": [
       "Maintain vertical posture with weight centered over your base to deny the weight-loading that powers the sweep",
@@ -484,7 +484,7 @@
       },
       {
         "question": "They load your weight forward with lapel tension—what base change stops the squid sweep?",
-        "answer": "Shift your hips backward and drop your center of gravity by bending your knees while maintaining upright spinal posture. This counters the forward pull by moving your center of gravity behind your base rather than in front of it. Simultaneously, widen your base laterally on the side opposite the sweep direction to create a broader platform that resists the rotational force. Avoid leaning forward to compensate for the pull, as this accelerates the weight-loading that powers the sweep.",
+        "answer": "Shift your hips backward and drop your center of gravity by bending your knees while maintaining upright spinal posture. This counters the forward pull by moving your center of gravity behind your base rather than in front of it. Simultaneously, widen your base laterally on the side you are being swept toward to create a broader platform that resists the rotational force. Avoid leaning forward to compensate for the pull, as this accelerates the weight-loading that powers the sweep.",
         "answer_line": "Hips back, drop and widen base",
         "distractors": {
           "plausible": [

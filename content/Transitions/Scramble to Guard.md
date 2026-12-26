@@ -4,7 +4,7 @@
 
 ---
 title: "Scramble to Guard | BJJ Technique | BJJ Graph"
-description: "Master Scramble to Guard escape from Twister Control. Step-by-step technique to recover guard position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Scramble to Guard is an early way out of Twister Control. Guard the neck, fight the leg control and turn your hips hard before the twist gets deep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Scramble to Guard escape from Twister Control. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scramble to Guard",
-  "description": "Master Scramble to Guard escape from Twister Control. Step-by-step technique to recover guard position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Scramble to Guard is an early way out of Twister Control. Guard the neck, fight the leg control and turn your hips hard before the twist gets deep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Scramble to Guard escape from Twister Control. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scramble to Guard", "item": "https://bjjgraph.org/Transitions/Scramble-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Scramble to Guard escape from Twister Control. Step-by-step
   "@type": "DefinedTerm",
   "name": "Scramble to Guard",
   "description": "Scramble to Guard is a Twister Control escape in which the bottom player times the top player's transitional adjustments to break leg and upper-body control, reduce spinal rotation, and recover closed or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

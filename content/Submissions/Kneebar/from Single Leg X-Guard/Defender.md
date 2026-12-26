@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. Recognition, hook retraction, escape paths, and defensive strategies for the guard player."
+description: "In Single Leg X-Guard, a Kneebar starts with them grabbing your foot, so pull your hooks back at once. If they step round, sit up and bend that knee deeply."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
       "name": "Why tap as soon as kneebar finishing pressure begins instead of trying a late escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual progression, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
+        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard Defender",
-  "description": "How to defend against the kneebar from Single Leg X-Guard in BJJ. Recognition, hook retraction, escape paths, and defensive strategies for the guard player.",
+  "description": "In Single Leg X-Guard, a Kneebar starts with them grabbing your foot, so pull your hooks back at once. If they step round, sit up and bend that knee deeply.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Single Leg X-Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard/Defender"
     }
   ]
 }
@@ -338,13 +338,13 @@ Step your free leg over the attacker's head to establish a defensive hook, rotat
 Partner initiates slow-motion kneebar entries from SLX Top while you practice recognizing the foot grab cue and responding with immediate hook retraction. No finishing pressure applied. Focus on developing the instinct to abandon SLX and pull your legs to safety the moment the kneebar threat appears. Perform 20-30 repetitions per round until the retraction response becomes automatic.
 
 **Phase 2: Grip Defense and Leg Extraction** - Defensive grip fighting and escaping partial leg isolation after backstep
-Partner completes the backstep at 50% speed and you practice the defensive grip sequence: grabbing your own knee with both hands, maintaining grip integrity against two-on-one breaks, bending the trapped knee deeply, and working to extract your leg while sitting up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions.
+Partner completes the backstep at 50% speed and you practice the defensive grip sequence: grabbing your own knee with both hands, maintaining grip integrity against two-on-one breaks while partner keeps the hips still, bending the trapped knee deeply, and working to extract your leg while sitting up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions.
 
 **Phase 3: Late Defense and Tap Discipline** - Recognizing the point of no return and developing critical tap awareness
-Partner achieves full kneebar control including leg triangle and heel grip, then applies VERY slow progressive finishing pressure. Practice identifying the moment when escape is no longer viable and tapping cleanly and early. Develop the discipline to tap before danger rather than fighting through compromised positions. Discuss safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries.
+Partner achieves full kneebar control including leg triangle and heel grip, with your knee still bent, then straightens the leg VERY slowly. Tap as soon as you cannot bend the knee again at once. Develop the discipline to tap before danger rather than fighting through compromised positions. Discuss safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries.
 
 **Phase 4: Live Defensive Sparring from SLX** - Integrating kneebar defense into live SLX guard exchanges
-Positional sparring rounds where you play SLX Bottom while your partner has the kneebar counter-attack as their primary option alongside guard passing. Integrate recognition, early hook retraction, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage and develop your personal defensive hierarchy based on your timing and flexibility.
+Positional sparring rounds where you play SLX Bottom while your partner has the kneebar counter-attack as their primary option alongside guard passing. Integrate recognition, early hook retraction, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage and develop your personal defensive hierarchy based on your timing and flexibility. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to New York Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Crackhead Control to New York (attacker): Keep the first high leg and hand connected while adjusting the second leg. Open the reinforcing leg as needed without losing all posture control."
+description: "In Crackhead Control to New York, keep the first high leg, loosen the second and work through the gap near their hand. Guide the arm to the mat and cover it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Crackhead Control to New York (attacker): Keep the first high leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to New York Attacker",
-  "description": "Crackhead Control to New York (attacker): Keep the first high leg and hand connected while adjusting the second leg. Open the reinforcing leg as needed without losing all posture control.",
+  "description": "In Crackhead Control to New York, keep the first high leg, loosen the second and work through the gap near their hand. Guide the arm to the mat and cover it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Crackhead Control to New York (attacker): Keep the first high leg 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

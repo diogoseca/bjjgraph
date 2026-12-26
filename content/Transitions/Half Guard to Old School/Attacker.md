@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Old School Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Old School from half guard bottom. Step-by-step lockdown, underhook, and head control establishment for the classic sweep position."
+description: "Half Guard to Old School builds three controls: a lockdown figure four on the trapped leg, a deep underhook and your far arm around their head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Transition to Old School from half guard bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Old School Attacker",
-  "description": "How to execute the Transition to Old School from half guard bottom. Step-by-step lockdown, underhook, and head control establishment for the classic sweep position.",
+  "description": "Half Guard to Old School builds three controls: a lockdown figure four on the trapped leg, a deep underhook and your far arm around their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Transition to Old School from half guard bottom
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -79,7 +79,7 @@ description: "Build leg control through hip alignment and connected legs before 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Leg Entanglement", "item": "https://bjjgraph.org/Principles/Leg-Entanglement"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Build leg control through hip alignment and connected legs before 
   "@type": "DefinedTerm",
   "name": "Leg Entanglement",
   "description": "A leg entanglement uses your legs, hips, and grips to contain an opponent’s leg, limit their movement, and create control for transitions or attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

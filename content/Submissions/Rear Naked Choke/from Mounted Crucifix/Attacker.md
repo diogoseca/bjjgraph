@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Mounted Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for finishing the rear naked choke from mounted crucifix. Master grip threading, choking arm placement, and squeeze mechanics."
+description: "The Rear Naked Choke from Mounted Crucifix meets little hand defense. Stay heavy, turn the face away with one hand and sink the other arm to the elbow crease."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Complete attacking guide for finishing the rear naked choke from m
     {
       "@type": "HowToStep",
       "name": "Apply progressive bilateral squeeze",
-      "text": "Contract both arms inward toward the center while simultaneously pushing the back of the opponent's head forward with your locking hand. The squeeze compresses both carotid arteries, cutting blood flow to the brain. Apply pressure progressively in training, allowing time for the tap. Your mount weight adds chest compression from above.",
+      "text": "Contract both arms inward toward the center while simultaneously pushing the back of the opponent's head forward with your locking hand. The squeeze compresses both carotid arteries, cutting blood flow to the brain. Apply pressure progressively, allowing time for the tap. Both their arms are trapped: the tap can only be a word or a foot, so listen and look for it, and let go at once when it comes. Once your arms are tight on both sides of the neck, push the head no further, hold and add nothing.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Adjust angle if initial squeeze meets resistance",
-      "text": "If the opponent manages any chin defense or the choke feels shallow, micro-adjust by shifting your hips slightly to the choking-arm side and re-angling the forearm deeper across the neck. Maintain the figure-four lock and re-apply. Sometimes a slight head turn using your chest pressure opens the angle needed for the blood choke to complete.",
+      "text": "If the opponent manages any chin defense or the choke feels shallow, micro-adjust by shifting your hips slightly to the choking-arm side and re-angling the forearm deeper across the neck. Maintain the figure-four lock and re-apply slowly. If they go limp or quiet, let go at once. Do not turn their head with your chest once the grip is locked: move your own hips instead.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "Complete attacking guide for finishing the rear naked choke from m
       "name": "How do you tell your choke is a proper blood choke rather than a windpipe choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly locked blood choke produces facial color changes within seconds, the opponent's movements become sluggish or uncoordinated, and they may appear confused before tapping. The feeling for the attacker is a snug, even squeeze around the neck sides with no significant resistance against the forearm bone from the trachea. A windpipe choke feels like the forearm is pressing into hard cartilage, the opponent coughs or makes choking sounds, and the submission is slow and painful rather than swift. If you feel tracheal resistance, reposition the forearm laterally to find the softer carotid target."
+        "text": "A properly locked blood choke produces facial color changes within seconds. If the opponent's movements become sluggish or uncoordinated, or they appear confused, let go at once: they are passing out. The feeling for the attacker is a snug, even squeeze around the neck sides with no significant resistance against the forearm bone from the trachea. A windpipe choke feels like the forearm is pressing into hard cartilage, the opponent coughs or makes choking sounds, and the submission is slow and painful rather than swift. If you feel tracheal resistance, reposition the forearm laterally to find the softer carotid target."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Complete attacking guide for finishing the rear naked choke from m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Mounted Crucifix Attacker",
-  "description": "Complete attacking guide for finishing the rear naked choke from mounted crucifix. Master grip threading, choking arm placement, and squeeze mechanics.",
+  "description": "The Rear Naked Choke from Mounted Crucifix meets little hand defense. Stay heavy, turn the face away with one hand and sink the other arm to the elbow crease.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for finishing the rear naked choke from m
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix/Attacker"
     }
   ]
 }
@@ -237,7 +237,7 @@ description: "Complete attacking guide for finishing the rear naked choke from m
 
 <section id="overview" class="content-section">
 
-Attacking the rear naked choke from mounted crucifix combines the positional dominance of mount with the arm-neutralization of the crucifix to create an almost undefendable choking scenario. With one or both of the opponent's arms trapped by your legs, the usual grip fighting and hand defense that makes the standard RNC difficult to finish is largely eliminated. Your task shifts from fighting for the choke to methodically placing it, threading the choking arm beneath the chin while maintaining mount stability. The finishing squeeze applies bilateral carotid compression using the forearm and bicep, with your chest weight adding compression from above. This is a position where patience and precision yield taps, not explosive force.
+Attacking the rear naked choke from mounted crucifix combines the positional dominance of mount with the arm-neutralization of the crucifix to create an almost undefendable choking scenario. With one or both of the opponent's arms trapped by your legs, the usual grip fighting and hand defense that makes the standard RNC difficult to finish is largely eliminated. Your task shifts from fighting for the choke to methodically placing it, threading the choking arm beneath the chin while maintaining mount stability. The finishing squeeze applies bilateral carotid compression using the forearm and bicep, while your chest only keeps them in place. This is a position where patience and precision yield taps, not explosive force.
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
@@ -335,8 +335,8 @@ Attacking the rear naked choke from mounted crucifix combines the positional dom
 3. **Thread choking arm beneath the chin**: Slide your choking arm under the opponent's chin with your forearm blade targeting the side of the neck. Use small hip adjustments and angle changes to work past any chin defense rather than forcing the arm through. The wrist bone should clear the chin line with the forearm settling across the carotid artery on the near side. (Timing: 3-5 seconds, adjust patiently)
 4. **Deepen the choking arm to elbow crease position**: Walk your choking arm deeper until the opponent's throat sits in the crook of your elbow. The bicep should press against one carotid artery and the forearm against the other. Keep your choking-side shoulder tight against their head to prevent them from turning into the choke and creating space. (Timing: 2-4 seconds)
 5. **Secure the figure-four lock behind the head**: Bring your free hand behind the opponent's head and place it on or near your own bicep of the choking arm. Your choking hand grabs your opposite shoulder or bicep, completing the figure-four configuration. The lock should feel tight before any squeeze begins - a loose grip wastes energy and allows defensive adjustments. (Timing: 1-2 seconds)
-6. **Apply progressive bilateral squeeze**: Contract both arms inward toward the center while simultaneously pushing the back of the opponent's head forward with your locking hand. The squeeze compresses both carotid arteries, cutting blood flow to the brain. Apply pressure progressively in training, allowing time for the tap. Your mount weight adds chest compression from above. (Timing: 2-4 seconds to tap in training)
-7. **Adjust angle if initial squeeze meets resistance**: If the opponent manages any chin defense or the choke feels shallow, micro-adjust by shifting your hips slightly to the choking-arm side and re-angling the forearm deeper across the neck. Maintain the figure-four lock and re-apply. Sometimes a slight head turn using your chest pressure opens the angle needed for the blood choke to complete. (Timing: 2-3 seconds for adjustment)
+6. **Apply progressive bilateral squeeze**: Contract both arms inward toward the center while simultaneously pushing the back of the opponent's head forward with your locking hand. The squeeze compresses both carotid arteries, cutting blood flow to the brain. Apply pressure progressively, allowing time for the tap. Both their arms are trapped: the tap can only be a word or a foot, so listen and look for it, and let go at once when it comes. Once your arms are tight on both sides of the neck, push the head no further, hold and add nothing. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
+7. **Adjust angle if initial squeeze meets resistance**: If the opponent manages any chin defense or the choke feels shallow, micro-adjust by shifting your hips slightly to the choking-arm side and re-angling the forearm deeper across the neck. Maintain the figure-four lock and re-apply slowly. If they go limp or quiet, let go at once. Do not turn their head with your chest once the grip is locked: move your own hips instead. (Timing: 2-3 seconds for adjustment)
 
 
 </section>
@@ -362,8 +362,8 @@ Attacking the rear naked choke from mounted crucifix combines the positional dom
 
 - **Chin tuck defense - opponent buries chin to chest preventing choking arm entry** (Effectiveness: High) - Your Response: Use your free hand to cross-face and turn their head, or work the choking arm over the chin applying jaw pressure until they open. Alternatively, switch to attacking the exposed trapped arm with an armbar. → Leads to [[Positions/Mount/Mounted Crucifix]]
 - **Explosive bridge during choke setup to disrupt grip placement** (Effectiveness: Medium) - Your Response: Drive chest weight forward and ride the bridge rather than fighting it. Time your arm threading to coincide with the moment after the bridge peaks when their energy is spent and they return flat to the mat. → Leads to [[Positions/Mount/Mounted Crucifix]]
-- **Arm extraction attempt during the choking arm transition when leg pressure loosens** (Effectiveness: Medium) - Your Response: Pinch knees tighter to maintain arm trap. If one arm begins escaping, accelerate the choke finish before they restore hand defense. Alternatively, transition to armbar on the escaping arm to punish the extraction. → Leads to [[Positions/Closed Guard]]
-- **Turning into the choke side to reduce forearm leverage on the neck** (Effectiveness: Low) - Your Response: Follow the turn with your chest pressure and use the rotation to deepen the choking arm further. Turning into the choke side actually exposes the back, allowing transition to back control if the choke becomes obstructed. → Leads to [[Positions/Mount/Mounted Crucifix]]
+- **Arm extraction attempt during the choking arm transition when leg pressure loosens** (Effectiveness: Medium) - Your Response: Pinch knees tighter to maintain arm trap. If one arm begins escaping, do not speed up the squeeze: hold what you have and trap the arm again. Alternatively, transition to armbar on the escaping arm to punish the extraction. → Leads to [[Positions/Closed Guard]]
+- **Turning into the choke side to reduce forearm leverage on the neck** (Effectiveness: Low) - Your Response: Follow the turn with your chest pressure and slide the choking arm deeper as they turn, without squeezing. Turning into the choke side actually exposes the back, allowing transition to back control if the choke becomes obstructed. → Leads to [[Positions/Mount/Mounted Crucifix]]
 
 
 </section>

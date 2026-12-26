@@ -79,7 +79,7 @@ description: "Base is the support that keeps you balanced as you resist sweeps, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Base", "item": "https://bjjgraph.org/Principles/Base"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Base is the support that keeps you balanced as you resist sweeps, 
   "@type": "DefinedTerm",
   "name": "Base",
   "description": "Base is the support you create with your contact points and weight distribution to stay balanced while moving or resisting force.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

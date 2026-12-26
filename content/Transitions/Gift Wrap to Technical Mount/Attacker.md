@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Technical Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking perspective with rotation timing, hook management, knee clearance, and mount consolidation."
+description: "Gift Wrap to Technical Mount waits for their hips to turn toward you. Drop the far hook, guide them, bring your knee past their hips and post the far leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Technical Mount Attacker",
-  "description": "How to execute Gift Wrap to Technical Mount in BJJ. Attacking perspective with rotation timing, hook management, knee clearance, and mount consolidation.",
+  "description": "Gift Wrap to Technical Mount waits for their hips to turn toward you. Drop the far hook, guide them, bring your knee past their hips and post the far leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

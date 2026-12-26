@@ -79,7 +79,7 @@ description: "Distance control manages the space between players so you can ente
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Distance Control", "item": "https://bjjgraph.org/Principles/Distance-Control"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Distance control manages the space between players so you can ente
   "@type": "DefinedTerm",
   "name": "Distance Control",
   "description": "Distance control is managing the space between you and an opponent to enter attacks, maintain control, or create an escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 
@@ -382,7 +382,7 @@ From open guard, move slowly between longer frames and closer connections. Name 
 - Creates space even against specialist top players through superior timing and sensitivity
 - Often creates space preemptively before opponent can fully establish compression
 - Uses sophisticated feints and false escape attempts to manipulate opponent weight distribution
-- Space creation success rate exceeds 70% even against high-level resistance
+- Creates space reliably, even against high-level resistance
 - Can verbally explain and demonstrate the specific mechanics of space creation across all positions
 - Teaching others effective space creation techniques with clear technical breakdown
 - Integrates space creation seamlessly into comprehensive defensive system

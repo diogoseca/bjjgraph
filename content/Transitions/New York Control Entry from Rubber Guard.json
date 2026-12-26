@@ -1,6 +1,6 @@
 {
   "name": "New York Control Entry from Rubber Guard",
-  "description": "Master the New York Control entry from Rubber Guard in 10th Planet BJJ. Walk the controlling leg up and lock the deep overhook. Success: Beginner 30%, Advanced 65%.",
+  "description": "The New York Control Entry from Rubber Guard keeps a deep overhook locked as the anchor while you walk the controlling leg up onto the shoulder.",
   "summary": "New York Control Entry from Rubber Guard is a 10th Planet no-gi transition where the bottom player walks the high controlling leg from across the back up onto the opponent's shoulder and locks a deep overhook, establishing the submission-ready New York Control configuration.",
   "tags": [
     "bjj",
@@ -83,7 +83,7 @@
   ],
   "attacker": {
     "name": "New York Control Entry from Rubber Guard Attacker",
-    "description": "How to execute the New York Control entry from Rubber Guard in BJJ. Attacking perspective with setup, leg-walk execution steps, and counters.",
+    "description": "New York Control Entry from Rubber Guard starts with their arm trapped. You thread the overhook, hold your shin with the free hand and walk it upward.",
     "overview": "From the attacker's perspective, the New York Control entry from Rubber Guard is an incremental upgrade rather than a wholesale repositioning. You already own the trapped arm and broken posture from Rubber Guard; your job is to raise the controlling leg from across the back up onto the shoulder line and deepen the overhook until the New York kinetic chain closes. The single most important attacking concept is that the overhook is the anchor and the leg is the variable - the overhook never loosens while the leg walks upward. You use your free hand to assist the leg-walk and your hips to rotate toward the overhook side, creating the characteristic New York angle that makes the shin-over-shoulder position sustainable.\n\nTiming is everything. The cleanest entry happens when the opponent's posture is already broken and their head is below their hip line, because raising your leg in that window meets no posture resistance. If you try to walk the leg up against a posturing opponent you simply feed them the space to extract the trapped arm. Read the posture first, commit the leg-walk second, and lock the overhook deep the instant the shin clears the shoulder. Once locked, you are immediately in finishing range for gogoplata, triangle, and omoplata, so the entry should flow without pause into your first submission threat to deny the opponent any chance to defend the new configuration.",
     "key_principles": [
       "Keep the overhook locked as a constant anchor while the controlling leg walks upward - never trade overhook depth for leg height",
@@ -315,7 +315,7 @@
   },
   "defender": {
     "name": "New York Control Entry from Rubber Guard Defender",
-    "description": "How to defend the New York Control entry from Rubber Guard in BJJ. Recognition cues, posture and arm-extraction defenses, and escape strategies.",
+    "description": "Block the New York Control Entry from Rubber Guard when their leg lightens off your back. Recover posture, or free your arm while their hand is busy.",
     "overview": "Defending the New York Control entry from Rubber Guard means stopping the upgrade before it completes, because once the shin clears your shoulder and the overhook locks you are facing a fully established submission platform threatening gogoplata, triangle, and omoplata. The decisive defensive insight is that this entry is only available when your posture is already broken and your near arm is trapped - so the whole defense reduces to two priorities you should have been working anyway: recover your posture and free the trapped arm. The moment you feel the bottom player's controlling shin begin to climb from your back toward your shoulder, you are in the highest-value defensive window of the entire sequence.\n\nAs the top player, your tactile cues are the leg pressure migrating upward from your mid-back toward your shoulder line and the bottom player freeing a hand to assist that leg-walk. That freed hand is a gift: while it is occupied with the leg, it is not controlling your head or fighting your posture, so an explosive posture recovery in that instant carries a high success rate. If you read the entry late and the shin has already reached your shoulder, shift to extracting the trapped arm and keeping your chin tucked to deny the gogoplata, treating it as a New York Control defense rather than a transition interception. Early recognition turns a dangerous upgrade into a clean escape; late recognition turns it into a grind.",
     "key_principles": [
       "Recover posture the instant you feel the controlling leg begin climbing from your back toward your shoulder",

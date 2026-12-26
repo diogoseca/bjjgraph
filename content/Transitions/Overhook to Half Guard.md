@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Overhook to Half Guard transition in BJJ. Learn to convert bottom whizzer control into half guard for sweeps, back takes, and guard offense."
+description: "Overhook to Half Guard is for an overhook that is losing its hold. Tighten it once more, hip out diagonally and thread your inside leg between their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook to Half Guard transition in BJJ. Learn to conv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Half Guard",
-  "description": "Master the Overhook to Half Guard transition in BJJ. Learn to convert bottom whizzer control into half guard for sweeps, back takes, and guard offense.",
+  "description": "Overhook to Half Guard is for an overhook that is losing its hold. Tighten it once more, hip out diagonally and thread your inside leg between their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Overhook to Half Guard transition in BJJ. Learn to conv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook to Half Guard", "item": "https://bjjgraph.org/Transitions/Overhook-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Overhook to Half Guard transition in BJJ. Learn to conv
   "@type": "DefinedTerm",
   "name": "Overhook to Half Guard",
   "description": "Overhook to Half Guard is a bottom-position guard transition where the practitioner converts a failing or tactically limited overhook (whizzer) control into an established half guard by threading the inside leg between the opponent's legs while the overhook serves as a controlling frame.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

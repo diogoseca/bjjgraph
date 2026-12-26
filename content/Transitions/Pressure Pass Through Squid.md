@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass Through Squid | BJJ Technique | BJJ Graph"
-description: "Master pressure passing through squid guard in BJJ. Defeat arm lapel configurations with heavy chest pressure and systematic angle changes to reach side control."
+description: "The Pressure Pass Through Squid starts with a deep collar grip. Drive your chest in until the hip space is gone, walk your legs around and take the crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master pressure passing through squid guard in BJJ. Defeat arm lap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass Through Squid",
-  "description": "Master pressure passing through squid guard in BJJ. Defeat arm lapel configurations with heavy chest pressure and systematic angle changes to reach side control.",
+  "description": "The Pressure Pass Through Squid starts with a deep collar grip. Drive your chest in until the hip space is gone, walk your legs around and take the crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master pressure passing through squid guard in BJJ. Defeat arm lap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Pass Through Squid", "item": "https://bjjgraph.org/Transitions/Pressure-Pass-Through-Squid" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master pressure passing through squid guard in BJJ. Defeat arm lap
   "@type": "DefinedTerm",
   "name": "Pressure Pass Through Squid",
   "description": "Pressure Pass Through Squid is a gi guard pass that defeats squid guard by accepting the lapel-and-arm entanglement and driving heavy chest-to-chest pressure to collapse the bottom player's frames while walking around to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

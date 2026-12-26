@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Brabo Choke from Front Headlock threads your arm under the near arm and across the neck, locks on your own bicep and closes with shoulder pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Brabo Choke from Front Headlock",
-  "description": "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Brabo Choke from Front Headlock threads your arm under the near arm and across the neck, locks on your own bicep and closes with shoulder pressure.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Brabo Choke from Front Headlock", "item": "https://bjjgraph.org/Submissions/Brabo-Choke-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Brabo Choke from Front Headlock", "item": "https://bjjgraph.org/Submissions/Brabo-Choke/from-Front-Headlock" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@type": "DefinedTerm",
   "name": "Brabo Choke from Front Headlock",
   "description": "The Brabo Choke from Front Headlock is a blood choke where you thread your free arm under the opponent's near arm and across their neck, then grip your own bicep to compress both carotid arteries against their trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -125,7 +125,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
 
 <section id="overview" class="content-section">
 
-The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by using your entire body weight to compress the opponent's neck against their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.
+The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by closing the neck between your arm and their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.
 
 **Starting Position**: [[Positions/Front Headlock]] · **From**: [[Positions/Front Headlock]] (Top)
 
@@ -237,7 +237,7 @@ The Brabo Choke is a powerful blood choke from the front headlock position, clos
 
 - **Adjust body angle for optimal compression**: Rotate your body perpendicular to opponent's spine, positioning your chest across their upper back. ...
 
-- **Drive shoulder pressure while expanding chest**: With proper angle established, drive your shoulder into the side of opponent's neck while simultaneo...
+- **Drive shoulder pressure while expanding chest**: With proper angle established, bring your shoulder slowly against the side of opponent's neck while ...
 
 - **Maintain position and complete submission**: Hold the compressed position while monitoring opponent for tap signals. Keep your hips low and chest...
 
@@ -251,7 +251,7 @@ The Brabo Choke is a powerful blood choke from the front headlock position, clos
 
 - **Applying sudden jerking pressure instead of progressive compression**
   - Consequence: Risk of neck injury, trachea damage, or causing panic in training partner
-  - Correction: Build pressure gradually over 3-5 seconds in training. Smooth, progressive compression is both safer and more effective than explosive pressure.
+  - Correction: Build pressure gradually over 3-5 seconds. Smooth, progressive compression is both safer and more effective than explosive pressure.
 
 - **Poor angle - body positioned parallel to opponent instead of perpendicular**
   - Consequence: Lost mechanical advantage, weak choking pressure, easy escape for opponent
@@ -321,7 +321,7 @@ The Brabo Choke is a powerful blood choke from the front headlock position, clos
 **Brabo Choke from Turtle**: When opponent turtles, establish front headlock control and thread arm under their near arm before they can strengthen defensive posture. The turtle position provides excellent setup opportunity. (When to use: Opponent turtles to defend guard pass or takedown; very common in competition)
 
 
-**Rolling Brabo from Failed Shot**: After failed takedown attempt when you're stuck in front headlock, thread the Brabo and use opponent's forward pressure to roll them over you, landing in top position with choke locked. (When to use: Your takedown is defended and opponent has strong sprawl pressure)
+**Rolling Brabo from Failed Shot**: After failed takedown attempt when you're stuck in front headlock, thread the Brabo and use opponent's forward pressure to roll them over you with the grip closed but not squeezed. Close the choke slowly only when you lie still on top. (When to use: Your takedown is defended and opponent has strong sprawl pressure)
 
 
 **Brabo from Side Control Transition**: From side control, if opponent turns into you to escape, capture front headlock and immediately thread Brabo before they complete the turn. (When to use: Opponent attempts to turn toward you during side control escape)

@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke to Front Headlock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Buggy Choke to Front Headlock (attacker): Watch for an arm reaching past your head and connecting to the same-side leg. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape."
+description: "Buggy Choke to Front Headlock starts on top, with their arm reaching past your head. Frame inside, free your head and arm, and only then settle the headlock."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Buggy Choke to Front Headlock (attacker): Watch for an arm reachin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke to Front Headlock Attacker",
-  "description": "Buggy Choke to Front Headlock (attacker): Watch for an arm reaching past your head and connecting to the same-side leg. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape.",
+  "description": "Buggy Choke to Front Headlock starts on top, with their arm reaching past your head. Frame inside, free your head and arm, and only then settle the headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Buggy Choke to Front Headlock (attacker): Watch for an arm reachin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

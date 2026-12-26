@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Honey Hole in BJJ. Complete finishing guide with grip mechanics, rotational pressure application, defense strategies, and safety."
+description: "When the heel is hidden in Honey Hole, the Toe Hold from Honey Hole takes the forefoot instead. Tighten your leg triangle before you let go of the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Honey Hole",
-  "description": "Master the toe hold from Honey Hole in BJJ. Complete finishing guide with grip mechanics, rotational pressure application, defense strategies, and safety.",
+  "description": "When the heel is hidden in Honey Hole, the Toe Hold from Honey Hole takes the forefoot instead. Tighten your leg triangle before you let go of the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Honey Hole", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Honey Hole", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@type": "DefinedTerm",
   "name": "Toe Hold from Honey Hole",
   "description": "The Toe Hold from Honey Hole is a rotational foot lock applied from the inside leg triangle, twisting the trapped foot medially with a figure-four grip to attack the ankle and midfoot when the opponent hides their heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -186,7 +186,7 @@ In competition, this technique forces opponents to choose between defending the 
 
 - **Apply controlled rotational pressure**: Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting th...
 
-- **Complete the finish**: Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradual...
+- **Complete the finish**: Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ...
 
 
 ### Common Mistakes
@@ -202,7 +202,7 @@ In competition, this technique forces opponents to choose between defending the 
 
 - **Applying rotational pressure too quickly or jerking the foot**
   - Consequence: Sudden force causes immediate ligament tears or fractures before the opponent can tap, potentially causing serious injury to a training partner
-  - Correction: Apply pressure over 5-7 seconds minimum. The toe hold should feel like steadily increasing torque, not a sudden twist. Your training partner needs time to recognize the pressure and tap.
+  - Correction: Apply pressure over 5-7 seconds minimum. The toe hold should feel like one slow turn that ends where the slack is gone, not a sudden twist. Your training partner needs time to recognize the pressure and tap.
 
 
 </section>
@@ -218,7 +218,7 @@ In competition, this technique forces opponents to choose between defending the 
 
 - Recognize the grip transition from heel hook to toe hold as your primary escape window
 
-- React explosively during the transition—half-measures and delayed responses fail from Honey Hole
+- React at once in the transition, while no hand holds your foot—delayed responses fail from Honey Hole
 
 - Prevent figure-four grip establishment because once locked the toe hold is nearly inescapable
 
@@ -252,7 +252,7 @@ In competition, this technique forces opponents to choose between defending the 
 
 - Boot the foot free by straightening the leg and pushing off opponent's hip when triangle loosens
 
-- Inversion escape by rolling toward opponent's legs to clear the entanglement geometry
+- Before a grip is on your foot: inversion escape by rolling toward opponent's legs to clear the entanglement geometry
 
 
 </section>
@@ -269,7 +269,7 @@ In competition, this technique forces opponents to choose between defending the 
 **Toe hold to heel hook re-entry**: Use the toe hold threat to force the opponent to uncurl their foot and re-expose the heel, then quickly release the toe hold and regrip for heel hook. (When to use: Opponent's foot position shifts during toe hold defense, briefly exposing the heel)
 
 
-**Two-on-one toe hold finish**: Instead of figure-four, use both hands gripping the toes directly and twist medially while driving your body weight forward through the entanglement for maximum rotational force. (When to use: When opponent's foot is well-controlled by your leg entanglement and a figure-four is not necessary for sufficient leverage)
+**Two-on-one toe hold finish**: Instead of the figure-four, wrap both hands over the whole forefoot, never over single toes, and turn it slowly inward. Your body weight only keeps the foot in place; stop when the slack is gone. (When to use: When opponent's foot is well-controlled by your leg entanglement and a figure-four is not necessary for sufficient leverage)
 
 
 

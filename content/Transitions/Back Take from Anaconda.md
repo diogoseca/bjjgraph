@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Anaconda | BJJ Technique | BJJ Graph"
-description: "Master the Back Take from Anaconda in BJJ. Learn to convert front headlock choke control into dominant back position with hooks and systematic grip exchange."
+description: "The Back Take from Anaconda gives up the choke when they turn away. Swap to a seat belt grip, walk your hips in behind them and insert both hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Take from Anaconda in BJJ. Learn to convert front 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Anaconda",
-  "description": "Master the Back Take from Anaconda in BJJ. Learn to convert front headlock choke control into dominant back position with hooks and systematic grip exchange.",
+  "description": "The Back Take from Anaconda gives up the choke when they turn away. Swap to a seat belt grip, walk your hips in behind them and insert both hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Take from Anaconda in BJJ. Learn to convert front 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Anaconda", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Anaconda" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Back Take from Anaconda in BJJ. Learn to convert front 
   "@type": "DefinedTerm",
   "name": "Back Take from Anaconda",
   "description": "The Back Take from Anaconda is a positional transition where the top player abandons the anaconda choke and converts the opponent's defensive turning into dominant back control via a rapid anaconda-to-seatbelt grip exchange and hook insertion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

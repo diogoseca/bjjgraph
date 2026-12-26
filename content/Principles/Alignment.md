@@ -79,7 +79,7 @@ description: "Alignment connects your base, posture, and limbs so you can direct
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Alignment", "item": "https://bjjgraph.org/Principles/Alignment"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Alignment connects your base, posture, and limbs so you can direct
   "@type": "DefinedTerm",
   "name": "Alignment",
   "description": "Alignment is the coordination of your base, posture, and limb positions so your body can support and direct force.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

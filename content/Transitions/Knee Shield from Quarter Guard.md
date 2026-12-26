@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield from Quarter Guard | BJJ Technique | BJJ Graph"
-description: "Master Knee Shield recovery from Quarter Guard in BJJ. Complete guide to frame creation, hip escape timing, knee insertion mechanics, and half guard retention."
+description: "Knee Shield from Quarter Guard saves a nearly passed guard. Frame, shrimp away and drive your near knee across their body before the pressure settles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Shield recovery from Quarter Guard in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield from Quarter Guard",
-  "description": "Master Knee Shield recovery from Quarter Guard in BJJ. Complete guide to frame creation, hip escape timing, knee insertion mechanics, and half guard retention.",
+  "description": "Knee Shield from Quarter Guard saves a nearly passed guard. Frame, shrimp away and drive your near knee across their body before the pressure settles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Knee Shield recovery from Quarter Guard in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Shield from Quarter Guard", "item": "https://bjjgraph.org/Transitions/Knee-Shield-from-Quarter-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Knee Shield recovery from Quarter Guard in BJJ. Complete gu
   "@type": "DefinedTerm",
   "name": "Knee Shield from Quarter Guard",
   "description": "Knee Shield from Quarter Guard is a defensive guard-recovery transition where the bottom player frames, hip-escapes, and drives the near-side knee across the opponent's torso to rebuild Knee Shield Half Guard before the pass is completed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

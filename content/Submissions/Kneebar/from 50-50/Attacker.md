@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For a Kneebar from 50-50, trap their foot under your armpit, squeeze your legs on the thigh and grip their belt or far leg before your hips extend."
 ---
 
 
@@ -51,13 +51,13 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
     {
       "@type": "HowToStep",
       "name": "Apply hip extension for finish",
-      "text": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. Watch for tap signals continuously. The knee will bend backward (hyperextend) as you create this lever action.",
+      "text": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap: if you go on, the knee bends backward.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain until tap or adjust",
-      "text": "Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. In training, if 5 seconds of steady pressure produces no tap, consider releasing and resetting rather than forcing through resistance.",
+      "text": "Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. If 5 seconds of steady pressure bring no tap, let go and reset. Never force through the resistance.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "name": "How slowly should you apply finishing pressure on a kneebar in training, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Minimum 5-7 seconds of progressive pressure during training. This slow application allows your training partner ample time to recognize the danger and tap safely. Explosive or fast applications can cause severe knee ligament damage before the person can react, potentially causing ACL/MCL tears that require surgery and 9-12 months recovery. Competition speed and training speed are different—partner safety always takes priority in the training room."
+        "text": "Minimum 5-7 seconds of progressive pressure, in training and in competition. This slow application allows your training partner ample time to recognize the danger and tap safely. Explosive or fast applications can cause severe knee ligament damage before the person can react, potentially causing ACL/MCL tears that require surgery and 9-12 months recovery. Only the entry may be faster in competition; the stretch itself never is."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "name": "What structures does the kneebar target, and what damage occurs when it is completed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The kneebar targets the knee joint through hyperextension, primarily stressing the posterior structures. The ACL (anterior cruciate ligament) and PCL (posterior cruciate ligament) resist this hyperextension and are at greatest risk of rupture. The MCL and LCL (medial and lateral collateral ligaments) provide secondary stability and can tear under rotational stress. The meniscus can also be damaged. When the submission is fully applied, the knee is forced to bend backward beyond its natural range, causing ligament tearing, cartilage damage, or complete joint destruction."
+        "text": "The kneebar targets the knee joint through hyperextension, primarily stressing the posterior structures. The ACL (anterior cruciate ligament) and PCL (posterior cruciate ligament) resist this hyperextension and are at greatest risk of rupture. The MCL and LCL (medial and lateral collateral ligaments) provide secondary stability and can tear under rotational stress. The meniscus can also be damaged. The lock ends when the leg is straight. Pushed on past that, the knee bends backward: ligaments and cartilage tear, and the joint can be destroyed."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "name": "What physical sensation indicates you have reached the point of no escape for your opponent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when you feel your opponent's leg become completely rigid against your hip as your extension begins. At this moment, their thigh is pinned by your leg entanglement, their foot is locked in your armpit preventing rotation, and your hip is positioned across their knee joint. Any additional hip extension will immediately hyperextend the joint. Experienced practitioners recognize this feeling—once you achieve this locked configuration, the opponent must tap or suffer injury. In training, this is when you pause and check for the tap rather than completing the extension."
+        "text": "The point of no escape occurs when you feel your opponent's leg become completely rigid against your hip as your extension begins. At this moment, their thigh is pinned by your leg entanglement, their foot is locked in your armpit preventing rotation, and your hip is positioned across their knee joint. Any additional hip extension will immediately hyperextend the joint. Experienced practitioners recognize this feeling—once you achieve this locked configuration, the opponent must tap or suffer injury. This is where you stop, hold and wait for the tap, in training and in competition."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "name": "During your 50-50 kneebar, they posture up and sit toward you: what adjustment stops this escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately use your grip hand (not controlling the foot) to push down on their hip, belt, or far leg to drive them back flat. If they are already partially upright, you can also drive your top leg (the one over their thigh) downward forcefully while simultaneously pulling their foot deeper into your armpit. This creates a leverage point that forces them back down. If they fully establish seated posture facing you, the kneebar is likely lost—transition immediately to a heel hook (if legal) by rotating their exposed heel toward you, or reset the position entirely."
+        "text": "Immediately use your grip hand (not controlling the foot) to push down on their hip, belt, or far leg to drive them back flat. If they are already partially upright, you can also press your top leg (the one over their thigh) down steadily, with your hips still and without pulling on the foot: thigh down and foot up at once would bend the knee backward. If they fully establish seated posture facing you, the kneebar is likely lost—transition immediately to a heel hook (if legal) by rotating their exposed heel toward you, or reset the position entirely."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from 50-50 Attacker",
-  "description": "How to execute Kneebar from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For a Kneebar from 50-50, trap their foot under your armpit, squeeze your legs on the thigh and grip their belt or far leg before your hips extend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50/Attacker"
     }
   ]
 }
@@ -230,7 +230,7 @@ The Kneebar from 50-50 Guard is a fundamental leg lock submission that targets t
 
 The kneebar works by creating a fulcrum across the opponent's knee joint using your hip as the lever point. By controlling the opponent's leg between your legs and securing their foot in your armpit, you create a system where extending your hips applies tremendous pressure to their knee. The beauty of the 50-50 kneebar lies in its positional control—even if the submission attempt fails, you maintain a strong leg entanglement position with multiple attacking options.
 
-This submission represents a critical component of modern leg lock systems and is particularly effective in no-gi grappling where heel hooks may be restricted. The 50-50 kneebar requires precise technical execution, proper hip alignment, and careful attention to safety protocols to prevent serious knee injuries during training.
+This submission represents a critical component of modern leg lock systems and is particularly effective in no-gi grappling where heel hooks may be restricted. The 50-50 kneebar requires precise technical execution, proper hip alignment, and careful attention to safety protocols to prevent serious knee injuries.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
@@ -322,8 +322,8 @@ This submission represents a critical component of modern leg lock systems and i
 3. **Position hip across knee joint**: Adjust your body angle so your hip bone is positioned directly across opponent's knee joint. Think of your hip as the fulcrum of a lever system. Scoot your hips closer to their knee, eliminating all space. Your body should be roughly perpendicular to opponent's trapped leg. This positioning determines the efficiency of your leverage. (Timing: 2-3 seconds positioning)
 4. **Lock leg entanglement**: Squeeze your legs together tightly, using your top leg (over their thigh) to pin their hip and prevent escape. Your bottom leg (inside leg) should hook deeply behind their far hip. This creates a box-frame that immobilizes their entire lower body. Think of your legs as a vice grip around their thigh. (Timing: 1-2 seconds)
 5. **Secure upper body control**: Establish a grip on opponent's belt, pants at the hip, or their far leg to prevent them from sitting up or creating an angle. This control is essential—if they can sit up and face you, they can escape or counter-attack. Keep your chest low and pressure forward slightly to maintain their compromised posture. (Timing: 1-2 seconds)
-6. **Apply hip extension for finish**: With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. Watch for tap signals continuously. The knee will bend backward (hyperextend) as you create this lever action. (Timing: 5-7 seconds progressive pressure)
-7. **Maintain until tap or adjust**: Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. In training, if 5 seconds of steady pressure produces no tap, consider releasing and resetting rather than forcing through resistance. (Timing: Until tap or reset)
+6. **Apply hip extension for finish**: With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap: if you go on, the knee bends backward. (Timing: 5-7 seconds progressive pressure)
+7. **Maintain until tap or adjust**: Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. If 5 seconds of steady pressure bring no tap, let go and reset. Never force through the resistance. (Timing: Hold without adding pressure until the tap or a reset)
 
 
 </section>
@@ -348,10 +348,10 @@ This submission represents a critical component of modern leg lock systems and i
 <p class="section-subtitle">How might your opponent defend against Kneebar from 50-50?</p>
 
 - **Opponent sits up and faces you, establishing cross-face or grip fighting** (Effectiveness: High) - Your Response: Before they can establish upper body control, use your grip on their belt/pants to pull them back down to the mat. Alternatively, transition to inside heel hook if their rotation creates the angle. Never allow them to square up to you. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Opponent straightens their trapped leg explosively, trying to clear knee line** (Effectiveness: Medium) - Your Response: Immediately pull their foot deeper into your armpit and redirect your hips to stay across the knee joint. If they succeed in straightening completely, transition to outside ashi or straight ankle lock rather than losing position entirely. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Opponent attacks your exposed leg with counter kneebar or heel hook** (Effectiveness: High) - Your Response: This is the primary danger of 50-50. If opponent establishes control on your foot, you must simultaneously finish your attack quickly (competition) or release and defend (training). Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **Opponent bridges and rolls, attempting to invert or stack you** (Effectiveness: Medium) - Your Response: Maintain your leg entanglement and follow their movement. If they invert, you may end up in top position with even better finishing mechanics. Keep your foot control throughout the scramble—this is your anchor point. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Opponent grabs the mat or your gi/body, creating a frame to prevent hip extension** (Effectiveness: Low) - Your Response: Use proper leverage—their grips cannot overcome correct hip extension mechanics. Adjust your angle slightly and continue progressive pressure. Break their grips methodically if necessary by increasing the kneebar pressure slightly (their grips will release to tap). → Leads to [[game-over]]
+- **Opponent straightens their trapped leg explosively, trying to clear knee line** (Effectiveness: Medium) - Your Response: Hold their foot in your armpit and keep your hips where they are, without pushing them forward: a leg that kicks straight against your hips loads its own knee. If they succeed in straightening completely, transition to outside ashi or straight ankle lock rather than losing position entirely. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Opponent attacks your exposed leg with counter kneebar or heel hook** (Effectiveness: High) - Your Response: This is the primary danger of 50-50. If opponent establishes control on your foot, release your attack and defend your own leg first; never press faster to win the race. Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
+- **Opponent bridges and rolls, attempting to invert or stack you** (Effectiveness: Medium) - Your Response: Maintain your leg entanglement and follow their movement. If they invert, you may end up in top position with even better finishing mechanics. Keep your foot control throughout the scramble, and take your hips off the knee while they roll: the roll loads it by itself. Press again, slowly, only when they lie still. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Opponent grabs the mat or your gi/body, creating a frame to prevent hip extension** (Effectiveness: Low) - Your Response: Hold your hips still. Open their grips with your hands if necessary, never by pressing harder on the knee. → Leads to [[game-over]]
 
 
 </section>
@@ -370,17 +370,17 @@ This submission represents a critical component of modern leg lock systems and i
 ### 2. Positioning hip too high (across opponent's thigh) or too low (across their shin)
 
 - **Consequence**: Loss of mechanical advantage results in weak submission that won't finish even with full hip extension
-- **Correction**: Your hip bone must sit directly across the joint line of opponent's knee. Spend time in drilling finding this precise position. It should feel like your hip is nestled into the back of their knee.
+- **Correction**: Your hip bone must sit directly across the joint line of opponent's knee. Spend time in drilling finding this precise position. It should feel like the front of their knee is pinned to your hip.
 
 ### 3. Applying explosive or jerking motion to finish submission quickly
 
 - **Consequence**: SEVERE knee ligament damage, potential career-ending injury to training partner, immediate ejection from most academies
-- **Correction**: ALWAYS apply progressive pressure over minimum 5-7 seconds in training. Think 'slow and steady' not 'explosive and fast'. Competition and training have different safety standards—never compromise partner safety.
+- **Correction**: ALWAYS apply progressive pressure over minimum 5-7 seconds, in training and in competition. Think 'slow and steady' not 'explosive and fast'. When the leg is straight or gives no more, hold there and wait for the tap.
 
 ### 4. Neglecting to defend your own exposed leg in 50-50 while attacking
 
 - **Consequence**: Opponent counter-attacks your knee or heel, potentially injuring you or forcing you to abandon your submission
-- **Correction**: Maintain defensive awareness throughout the attack sequence. Keep your heel hidden (turned away) and monitor opponent's hand position on your foot. If they establish control, immediately assess whether to finish fast or release and defend.
+- **Correction**: Maintain defensive awareness throughout the attack sequence. Keep your heel hidden (turned away) and monitor opponent's hand position on your foot. If they establish control, release your attack at once and defend your own leg.
 
 ### 5. Losing leg entanglement by not squeezing legs together tightly
 
@@ -395,7 +395,7 @@ This submission represents a critical component of modern leg lock systems and i
 ### 7. Continuing to apply pressure after feeling resistance or through opponent's stubbornness not to tap
 
 - **Consequence**: Training partner suffers serious knee injury, destroyed training relationship, potential legal liability
-- **Correction**: In training, if 5 seconds of proper technique produces no tap, release and discuss with partner. Never 'teach them a lesson' by forcing through. Competition and training have different standards. Partner safety is non-negotiable.
+- **Correction**: In training, if 5 seconds of proper technique produces no tap, release and discuss with partner. Never 'teach them a lesson' by forcing through. In competition too you hold and wait for the tap or the referee, and never press through the resistance.
 
 
 
@@ -417,7 +417,7 @@ Partner provides 30-50% resistance to escape while you maintain the kneebar cont
 With compliant partner, practice the hip extension finish at extremely slow speed (10+ seconds). Partner taps at first sign of pressure to establish communication patterns. Gradually reduce finishing time to 5-7 seconds while maintaining safety protocols. Practice recognizing the point of no escape and pausing for tap. Integrate the release protocol after every repetition. Begin chaining to heel hook when partner defends by rotating knee.
 
 **Phase 4: Live Application** - Full sequence in positional sparring
-Positional sparring starting from 50-50 with live resistance. Attacker works entire sequence from entry through finish while defender uses real escapes. Emphasis on recognizing when to commit to finish versus transition to alternative attacks. Practice the kneebar-to-heel-hook chain and the belly-down variation under live conditions. Develop awareness of counter-attacks to your own leg during submission attempts.
+Positional sparring starting from 50-50 with live resistance. Attacker works entire sequence from entry through finish while defender uses real escapes. Emphasis on recognizing when to commit to finish versus transition to alternative attacks. Practice the kneebar-to-heel-hook chain and the belly-down variation under live conditions. Develop awareness of counter-attacks to your own leg during submission attempts. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

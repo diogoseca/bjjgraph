@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Old School Sweep from half guard top. Recognition cues, counter-pressure techniques, and systematic strategies for neutralizing lockdown sweeps and advancing position."
+description: "Against the Old School Sweep you are on top, caught in lockdown. Whizzer deep, drive your crossface to flatten them and post your free leg wide."
 ---
 
 
@@ -118,7 +118,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Sweep Defender",
-  "description": "Complete guide to defending the Old School Sweep from half guard top. Recognition cues, counter-pressure techniques, and systematic strategies for neutralizing lockdown sweeps and advancing position.",
+  "description": "Against the Old School Sweep you are on top, caught in lockdown. Whizzer deep, drive your crossface to flatten them and post your free leg wide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -143,7 +143,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

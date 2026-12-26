@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Guide to reversing leg lock position through leg threading, hip mechanics, and systematic reversal."
+description: "Outside Ashi to Inside Ashi answers being caught in their leg entanglement. Protect your heel, frame on their hips and thread your free leg across their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Inside Ashi",
-  "description": "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Guide to reversing leg lock position through leg threading, hip mechanics, and systematic reversal.",
+  "description": "Outside Ashi to Inside Ashi answers being caught in their leg entanglement. Protect your heel, frame on their hips and thread your free leg across their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Ashi to Inside Ashi", "item": "https://bjjgraph.org/Transitions/Outside-Ashi-to-Inside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Gu
   "@type": "DefinedTerm",
   "name": "Outside Ashi to Inside Ashi",
   "description": "Outside Ashi to Inside Ashi is a counter-entanglement transition where a practitioner trapped in an opponent's outside ashi-garami threads their free leg across the opponent's hip to establish their own dominant inside ashi-garami, reversing defender into attacker.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

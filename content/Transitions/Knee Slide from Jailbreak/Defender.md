@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Jailbreak Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, defensive options, and counter-strategies for preventing this advanced half guard pass from completing."
+description: "Facing the Knee Slide from Jailbreak, pull your extended legs back before the knee crosses your thigh. Rebuild the knee shield or fight for the underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Jailbreak Defender",
-  "description": "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, defensive options, and counter-strategies for preventing this advanced half guard pass from completing.",
+  "description": "Facing the Knee Slide from Jailbreak, pull your extended legs back before the knee crosses your thigh. Rebuild the knee shield or fight for the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

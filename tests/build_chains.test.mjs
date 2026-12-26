@@ -39,7 +39,7 @@ function fixture(fn) {
   // Kept apart from `workflows`, whose loops below expect a deploy job in every entry.
   const pr = { jobs: { build: { steps: [
     { name: 'Build production site', id: 'site-build', run: 'node emit.mjs' },
-    { name: 'Sitemap dates spread over days, none after the built commit (gate)', if: PR_IF, run: 'npm run validate:sitemap-dates' },
+    { name: "Sitemap dates are their sources' own, none after the built commit (gate)", if: PR_IF, run: 'npm run validate:sitemap-dates' },
     { name: 'Every internal link leads to a built page (gate)', if: PR_IF, run: 'npm run validate:internal-links' },
     { name: 'Every video item carries its name, thumbnail and upload date (gate)', if: PR_IF, run: 'npm run validate:video-items:built' },
   ] } } }

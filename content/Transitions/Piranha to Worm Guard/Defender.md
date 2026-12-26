@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha to Worm Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Piranha to Worm Guard transition in BJJ. Learn to recognize the guard evolution attempt, strip lapel grips during the re-routing window, and prevent worm guard establishment."
+description: "Piranha to Worm Guard leaves a gap while they pass the lapel from hand to hand. Strip it then, or step your lead leg back and around so no hook can set."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Piranha to Worm Guard transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha to Worm Guard Defender",
-  "description": "Defend against the Piranha to Worm Guard transition in BJJ. Learn to recognize the guard evolution attempt, strip lapel grips during the re-routing window, and prevent worm guard establishment.",
+  "description": "Piranha to Worm Guard leaves a gap while they pass the lapel from hand to hand. Strip it then, or step your lead leg back and around so no hook can set.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Piranha to Worm Guard transition in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

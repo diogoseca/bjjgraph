@@ -79,7 +79,7 @@ description: "Air chokes put pressure on the front of the neck and restrict airf
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Air Chokes", "item": "https://bjjgraph.org/Principles/Air-Chokes"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Air chokes put pressure on the front of the neck and restrict airf
   "@type": "DefinedTerm",
   "name": "Air Chokes",
   "description": "Air chokes restrict airflow through pressure on the front of the neck, where force can also injure the throat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

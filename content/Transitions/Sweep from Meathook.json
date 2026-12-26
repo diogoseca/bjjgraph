@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Meathook",
   "summary": "The Sweep from Meathook is a 10th Planet Rubber Guard reversal where the bottom player drives the opponent over their shin-hooked, unposting arm to topple them and finish in mount.",
-  "description": "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm isolation into a high-percentage reversal to mount using systematic hip mechanics.",
+  "description": "The Sweep from Meathook drives them over the arm your shin has hooked. Shrimp toward that side, lift your hips, extend your legs and finish in Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Sweep from Meathook Attacker",
-    "description": "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guide covering hip mechanics, timing, directional force, and sweep-to-mount transitions from Rubber Guard.",
+    "description": "Before the Sweep from Meathook, make sure your shin hook is tight and feel where their weight sits. Keep that hook and your collar grip until they are over.",
     "overview": "Executing the Sweep from Meathook requires the bottom player to convert their existing arm isolation and postural control into directional sweeping force. The attacker's advantage lies in the mechanical reality that the opponent's trapped arm cannot post to prevent the sweep, effectively removing half their base. Success depends on precise hip elevation timing, correct force direction toward the trapped arm side, and maintaining Meathook control throughout the entire transition to mount. The sweep is most effective as part of a layered attack system where submission threats force defensive reactions that create the weight distribution patterns optimal for sweeping. Practitioners who treat the sweep as an isolated technique rather than part of the Meathook attack ecosystem significantly reduce their success rate.",
     "key_principles": [
       "Direct all sweeping force toward the trapped arm side where the opponent cannot post for base recovery",
@@ -453,7 +453,7 @@
       {
         "error": "Leaning toward the trapped arm side in response to feeling off-balance, which feeds directly into the sweep direction",
         "consequence": "Accelerates the sweep by adding your own momentum to the directional force the bottom player is applying. Essentially assists the bottom player in sweeping you.",
-        "correction": "Counter-intuitively, shift weight toward the non-trapped arm side when you feel the sweep loading. Your instinct to lean toward the pull must be overridden with trained response to widen base in the opposite direction."
+        "correction": "Counter-intuitively, shift weight toward the non-trapped arm side when you feel the sweep loading. Your instinct to lean toward the pull must be overridden with trained response to sit your weight back, away from the pull, with the free hand posted on the side of the sweep."
       },
       {
         "error": "Driving forward aggressively as a sweep defense without considering the gogoplata threat",

@@ -1,7 +1,7 @@
 {
   "name": "Z-Lock Half Guard",
   "slug": "z-lock-half-guard",
-  "description": "Master Z-Lock Half Guard in BJJ. Advanced lockdown variation with unique leg configuration. Learn sweeps, back takes, and submission paths with 65% retention rate.",
+  "description": "Z-Lock Half Guard bends your legs into a Z around the trapped leg, as a variation of the lockdown. It slows the pass and sets up sweeps from below.",
   "variant_uniqueness": "Z-config adds dual-threat mobility to lockdown",
   "summary": "Z-Lock Half Guard is an advanced 10th Planet lockdown variation where the bottom player forms a 'Z' with their legs - one securing the lockdown, the other a butterfly hook - creating simultaneous sweep, back-take, and Electric Chair threats.",
   "overview": "Z-Lock Half Guard represents an advanced variation of the lockdown system where the practitioner creates a unique leg configuration resembling the letter 'Z' while controlling the opponent's trapped leg. This position combines elements of traditional lockdown mechanics with enhanced mobility and offensive capabilities, creating a versatile attacking platform that can neutralize larger, stronger opponents through superior positioning and leverage.\n\nThe position is particularly effective in no-gi grappling where traditional grip-based controls are unavailable, though it maintains utility in gi competition as well. The Z-Lock configuration provides superior hip mobility compared to the traditional lockdown while maintaining the fundamental principle of leg entanglement. This enhanced mobility allows practitioners to transition between offensive sequences more fluidly while maintaining a strong defensive frame against common half guard passes.\n\nDeveloped primarily within the 10th Planet system and refined by lockdown specialists, the Z-Lock creates genuine dilemmas for top players who cannot simultaneously defend lockdown-based attacks and butterfly-based threats. The position requires significant technical understanding and hip flexibility but rewards practitioners with dynamic sweep opportunities, back take sequences, and submission paths that keep opponents defensive even from bottom position.",
@@ -49,7 +49,7 @@
   ],
   "top": {
     "name": "Z-Lock Half Guard Top",
-    "description": "Master Z-Lock Half Guard Top in BJJ. Complete guide covering control mechanics, passing options, pressure systems. Dominant half guard control with 65% pass rate.",
+    "description": "Z-Lock Half Guard Top presses the shoulder in and blocks the hip with a knee. Control the inside arm so no underhook comes, then use the Smash Pass.",
     "tags": [
       "bjj",
       "position",
@@ -438,7 +438,7 @@
   },
   "bottom": {
     "name": "Z-Lock Half Guard Bottom",
-    "description": "Master Z-Lock Half Guard Bottom in BJJ. Advanced lockdown variation with unique leg configuration creating powerful sweeping mechanics. 45% sweep success for intermediates.",
+    "description": "Z-Lock Half Guard Bottom pulls both ways: the lockdown drags the ankle while the butterfly hook lifts. Together they tip the opponent over.",
     "tags": [
       "bjj",
       "position",

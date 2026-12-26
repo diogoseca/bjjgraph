@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Old School Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to defend the Old School Sweep as the top player in BJJ half guard. Step-by-step whizzer defense, base management, and counter techniques for lockdown situations."
+description: "To Defend Old School Sweep, you thread a deep whizzer, crossface with the other shoulder and post your free leg wide, then sprawl and turn against the roll."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to defend the Old School Sweep as the top player in BJJ half
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Old School Sweep Attacker",
-  "description": "Learn to defend the Old School Sweep as the top player in BJJ half guard. Step-by-step whizzer defense, base management, and counter techniques for lockdown situations.",
+  "description": "To Defend Old School Sweep, you thread a deep whizzer, crossface with the other shoulder and post your free leg wide, then sprawl and turn against the roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to defend the Old School Sweep as the top player in BJJ half
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

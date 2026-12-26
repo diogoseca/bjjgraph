@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Crucifix",
-  "description": "Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Crucifix", "item": "https://bjjgraph.org/Submissions/Armbar-from-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Crucifix", "item": "https://bjjgraph.org/Submissions/Armbar/from-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@type": "DefinedTerm",
   "name": "Armbar from Crucifix",
   "description": "The Armbar from Crucifix is a joint lock finished from the crucifix, where the opponent's near arm is trapped by your legs while you isolate and extend the far arm, then drive your hips up to hyperextend the elbow against almost no defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -267,7 +267,7 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 
 - Extract the trapped arm during the leg repositioning window by hip escaping toward the trapped arm side, then immediately establish defensive hand fighting to prevent the armbar from being re-established, working to turn into your opponent for guard recovery
 
-- Use the hitchhiker escape by rotating the attacked arm's thumb downward and turning your body toward the arm, relieving elbow pressure and creating space to pull the arm free, then immediately turtle and work to re-establish guard position
+- While the elbow is still bent, use the hitchhiker escape by rotating the attacked arm's thumb downward and turning your body toward the arm, relieving elbow pressure and creating space to pull the arm free, then immediately turtle and work to re-establish guard position
 
 - Time an explosive bridge during the transition from crucifix to armbar positioning, disrupting your opponent's hip placement and leg threading, using the momentum to extract one or both arms and revert to back control or scramble to turtle
 
@@ -280,16 +280,16 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 ## Variations
 
 
-**Armbar from Mounted Crucifix**: When you have the crucifix from mount position (sitting on their chest with their arms trapped), the armbar mechanics are similar but your weight distribution is different. You can use your mount position to maintain pressure while isolating the arm, then fall back into the traditional armbar finish. (When to use: When you achieve crucifix control from top mount or when transitioning from mount attacks. This variation provides excellent control and multiple submission options.)
+**Armbar from Mounted Crucifix**: When you have the crucifix from mount position (sitting on their chest with their arms trapped), the armbar mechanics are similar but your weight distribution is different. You can use your mount position to maintain pressure while isolating the arm, then sit back slowly into the traditional armbar finish. (When to use: When you achieve crucifix control from top mount or when transitioning from mount attacks. This variation provides excellent control and multiple submission options.)
 
 
-**Rolling Armbar from Crucifix**: If the opponent attempts to defend by turning away from you or if you need to transition, you can maintain arm control and perform a rolling motion to complete the armbar from a different angle. This uses the momentum of the roll to help extend the arm and finish the submission. (When to use: When the opponent is attempting to escape the crucifix by rolling, or when you want to use momentum to assist with the finish. Particularly effective in no-gi where grip control is more challenging.)
+**Rolling Armbar from Crucifix**: If the opponent attempts to defend by turning away from you or if you need to transition, you can maintain arm control and perform a rolling motion to complete the armbar from a different angle. Hold the arm without extending it while you roll, and finish slowly once you both lie still. (When to use: When the opponent is attempting to escape the crucifix by rolling, or when the first angle does not work. Particularly effective in no-gi where grip control is more challenging.)
 
 
 **Near-Side Armbar from Crucifix**: Instead of attacking the far arm (traditional crucifix armbar), you can release one hand to attack the arm that is trapped between your legs. This involves adjusting your leg position to free the arm slightly while maintaining overall crucifix control, then applying an armbar on this closer arm. (When to use: When the far arm is well defended or when the opponent is defending the traditional armbar by keeping their far arm bent and protected. This variation catches opponents by surprise as they focus on defending the far-side attack.)
 
 
-**Crucifix Armbar from Turtle Attack**: When attacking the turtle position, establish crucifix control by trapping one arm with your legs while pulling the far arm away from their body. From here, you can immediately transition to the armbar without fully establishing back control first, using the momentum of the turtle break to extend the arm. (When to use: When attacking turtle position and the opponent is defending their neck but leaving their arms exposed. This is a fast transition that can catch opponents before they stabilize their defensive posture.)
+**Crucifix Armbar from Turtle Attack**: When attacking the turtle position, establish crucifix control by trapping one arm with your legs while pulling the far arm away from their body. From here, you can immediately transition to the armbar without fully establishing back control first, taking the arm as the turtle opens, and extending it slowly once you both lie still. (When to use: When attacking turtle position and the opponent is defending their neck but leaving their arms exposed. This is a fast transition that can catch opponents before they stabilize their defensive posture.)
 
 
 

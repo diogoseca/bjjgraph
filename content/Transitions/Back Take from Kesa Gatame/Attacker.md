@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bottom players to exploit scarf hold back exposure, including timing, rotation mechanics, and hook insertion."
+description: "Time the Back Take from Kesa Gatame for when the top player sits back or leans. After the turn in, thread behind them, set the bottom hook and take a seatbelt."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Kesa Gatame Attacker",
-  "description": "Execute the Back Take from Kesa Gatame. Step-by-step guide for bottom players to exploit scarf hold back exposure, including timing, rotation mechanics, and hook insertion.",
+  "description": "Time the Back Take from Kesa Gatame for when the top player sits back or leans. After the turn in, thread behind them, set the bottom hook and take a seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

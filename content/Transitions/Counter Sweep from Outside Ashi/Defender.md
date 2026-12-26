@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep from Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and prevent the counter sweep from outside ashi-garami. Recognition cues, base maintenance, and techniques to maintain escape progress against sweep attempts."
+description: "The Counter Sweep from Outside Ashi waits for you to pull your leg out. Keep a wide, low base and a free hand to post, or drive them flat before it builds."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend and prevent the counter sweep from outside ashi-garami. Rec
       "name": "How should you adjust your base when you feel the sweep being initiated from outside ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately widen your base by posting your free hand on the mat on the side opposite to the sweep direction. Simultaneously sprawl your hips backward to lower your center of gravity and increase the distance the opponent must drive to complete the reversal. Keep your weight distributed over a wide base of support rather than stacked vertically. If the sweep direction is ambiguous, default to a wide post on the side away from the opponent's upper body grip, as that is the most likely sweep trajectory."
+        "text": "Immediately widen your base by posting your free hand on the mat on the side you are being swept toward. Simultaneously sprawl your hips backward to lower your center of gravity and increase the distance the opponent must drive to complete the reversal. Keep your weight distributed over a wide base of support rather than stacked vertically. If the sweep direction is ambiguous, default to a wide post on the side away from the opponent's upper body grip, as that is the most likely sweep trajectory."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend and prevent the counter sweep from outside ashi-garami. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep from Outside Ashi Defender",
-  "description": "Defend and prevent the counter sweep from outside ashi-garami. Recognition cues, base maintenance, and techniques to maintain escape progress against sweep attempts.",
+  "description": "The Counter Sweep from Outside Ashi waits for you to pull your leg out. Keep a wide, low base and a free hand to post, or drive them flat before it builds.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend and prevent the counter sweep from outside ashi-garami. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

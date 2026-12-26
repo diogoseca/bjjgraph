@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Escape from Electric Chair | BJJ Technique | BJJ Graph"
-description: "Master the hip rotation escape from Electric Chair in BJJ. Learn this critical bail-out technique for transitioning a stalled lockdown attack into turtle recovery."
+description: "The Hip Rotation Escape from Electric Chair gives up a stalled attack. Post a hand, drop the lockdown and spin your hips on the underhook into turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip rotation escape from Electric Chair in BJJ. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Escape from Electric Chair",
-  "description": "Master the hip rotation escape from Electric Chair in BJJ. Learn this critical bail-out technique for transitioning a stalled lockdown attack into turtle recovery.",
+  "description": "The Hip Rotation Escape from Electric Chair gives up a stalled attack. Post a hand, drop the lockdown and spin your hips on the underhook into turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip rotation escape from Electric Chair in BJJ. Learn t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Rotation Escape from Electric Chair", "item": "https://bjjgraph.org/Transitions/Hip-Rotation-Escape-from-Electric-Chair" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the hip rotation escape from Electric Chair in BJJ. Learn t
   "@type": "DefinedTerm",
   "name": "Hip Rotation Escape from Electric Chair",
   "description": "The hip rotation escape from Electric Chair is a bail-out where the bottom player abandons a failing lockdown attack, pivots on the deep underhook, and spins their hips underneath into turtle to access guard recovery and standups.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

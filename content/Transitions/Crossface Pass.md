@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface Pass | BJJ Technique | BJJ Graph"
-description: "Master the Crossface Pass from half guard top to side control. Step-by-step pressure passing with crossface control, leg extraction, and common counter strategies."
+description: "The Crossface Pass drives your forearm across their jaw in Half Guard, turning their head away while you draw your trapped leg out to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crossface Pass from half guard top to side control. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface Pass",
-  "description": "Master the Crossface Pass from half guard top to side control. Step-by-step pressure passing with crossface control, leg extraction, and common counter strategies.",
+  "description": "The Crossface Pass drives your forearm across their jaw in Half Guard, turning their head away while you draw your trapped leg out to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Crossface Pass from half guard top to side control. Ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crossface Pass", "item": "https://bjjgraph.org/Transitions/Crossface-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Crossface Pass from half guard top to side control. Ste
   "@type": "DefinedTerm",
   "name": "Crossface Pass",
   "description": "The Crossface Pass is a half-guard-top pressure pass that drives a forearm crossface across the opponent's jaw to flatten them and turn their head away, neutralizing frames while the trapped leg is extracted to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

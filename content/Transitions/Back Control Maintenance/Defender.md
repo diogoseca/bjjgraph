@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Control Maintenance in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Back Control Maintenance, guard your neck with two hands first. Then bridge to the underhook side to face them, or slide your hips below the hooks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Maintenance Defender",
-  "description": "How to defend against Back Control Maintenance in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Back Control Maintenance, guard your neck with two hands first. Then bridge to the underhook side to face them, or slide your hips below the hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

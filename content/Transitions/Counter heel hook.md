@@ -4,7 +4,7 @@
 
 ---
 title: "Counter heel hook | BJJ Technique | BJJ Graph"
-description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg attack that exploits opponent's overcommitment to their heel hook, turning defense into offense."
+description: "A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee while you grab theirs, racing to finish as they commit to their attack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg att
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter heel hook",
-  "description": "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg attack that exploits opponent\u0027s overcommitment to their heel hook, turning defense into offense.",
+  "description": "A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee while you grab theirs, racing to finish as they commit to their attack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg att
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter heel hook", "item": "https://bjjgraph.org/Transitions/Counter-heel-hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg att
   "@type": "DefinedTerm",
   "name": "Counter heel hook",
   "description": "The Counter Heel Hook is a defensive leg attack from 50-50 Guard Bottom that turns the tables on an attacking opponent: instead of escaping their heel hook, you attack their exposed heel and race them to the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -177,7 +177,7 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 
 - **Create breaking angle**: Rotate your hips and torso to angle opponent's toes toward the ceiling while their heel points towar...
 
-- **Apply breaking pressure**: Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponen...
+- **Apply slow finishing pressure**: Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponen...
 
 - **Monitor and adjust**: If opponent defends by extracting their heel or rotating their knee, immediately assess whether to p...
 

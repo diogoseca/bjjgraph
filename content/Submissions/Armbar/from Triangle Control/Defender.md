@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Triangle Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the arm attack while addressing the retained triangle entanglement."
+description: "Caught in Triangle Control, treat the Armbar as the first danger and the neck as the next. Clasp your hands, and pull the arm out when their grip loosens."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend the arm attack while addressing the retained triangle entan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Triangle Control Defender",
-  "description": "Defend the arm attack while addressing the retained triangle entanglement.",
+  "description": "Caught in Triangle Control, treat the Armbar as the first danger and the neck as the next. Clasp your hands, and pull the arm out when their grip loosens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,19 +107,19 @@ description: "Defend the arm attack while addressing the retained triangle entan
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control/Defender"
     }
   ]
 }

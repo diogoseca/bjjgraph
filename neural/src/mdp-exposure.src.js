@@ -258,9 +258,13 @@ function ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter,identity
   //     his turn (its defence is your escape). So a study comparison sees the read DEF1 added, and no longer withholds such a
   //     deck as "zero-baseline-exposure". The KNOWLEDGE pin does not move: no knowledge law changed
   //     (tests/expo1_defence_exposure.test.mjs; docs/Changelog-Archive.md, v1.358.0).
+  //   - v1.425.4, the ADAPTER pin (from 129456…): a belt test's pool that leaves the opponent no move gives way to the finishes
+  //     they hold ("no-action-reset" before). Label-neutral: no label is added or changed. The rows that are new are finishes of
+  //     his, which read nothing of yours on his turn (the defence is your escape, labelled on your turn), and a seat where the
+  //     pool leaves a move keeps its rows as they were (tests/mdp_adapter.test.mjs, tests/opp_finish_chance.test.mjs).
   // Evidence: the live-routing corpus replay (mdp_corpus), the metadata differential
   // (mdp_data_corpus), tests/mdp_adapter.test.mjs and tests/mdp_threats.test.mjs.
-  const expected={adapter:'12945637f80ab224e431dcaf780d21c872856a56570f831762246b69a7ae660d',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+  const expected={adapter:'873ca093a40f6ca80643f5665f330e85eed4354bc08e41f2348c8653da80fe0f',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
   if(Object.entries(expected).some(([key,hash])=>lawHashes?.[key]!==hash))ngMdpExposureFail('unsupported-exposure-label-law');
   if(metadata?.coverage?.status!=='COMPLETE'||metadata.ruleset!==request.ruleset||profile?.status!=='ready'||profile.fingerprint!==request.profileHash||typeof knowledge.ngKnowledgeOverride!=='function'||typeof knowledge.ngKnowledgeOpponentDefenseKey!=='function')ngMdpExposureFail('incomplete-exposure-adapter-context');
   const contractHash=M.ngMdpContractHash(request),metadataHash=M.ngMdpDigest(metadata);

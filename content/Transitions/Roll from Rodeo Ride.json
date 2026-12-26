@@ -1,7 +1,7 @@
 {
   "name": "Roll from Rodeo Ride",
   "summary": "Roll from Rodeo Ride is a defensive rolling escape from bottom turtle that uses explosive hip-driven rotation to exploit the rider's forward weight commitment, recovering half or open guard before the opponent can advance to back control.",
-  "description": "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rolling mechanics to recover half guard from turtle against dynamic Rodeo Ride pressure.",
+  "description": "Roll from Rodeo Ride uses the rider's forward weight from Turtle. Free your posting arm, angle your hips away, roll through and thread your legs into guard.",
   "tags": [
     "escape",
     "turtle-defense",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Roll from Rodeo Ride Attacker",
-    "description": "Execute the Roll from Rodeo Ride escape in BJJ. Step-by-step rolling mechanics, timing cues, and guard recovery techniques from bottom turtle under Rodeo Ride pressure.",
+    "description": "Under a heavy rider, Roll from Rodeo Ride turns you out to face them. Post your free arm to steer, keep the chin tucked and take grips as soon as you land.",
     "overview": "From the attacker perspective, executing the Roll from Rodeo Ride requires reading the top player's weight distribution and committing to an explosive rotational escape at the optimal moment. The technique demands coordination between hip rotation, arm posting, and leg threading to convert a vulnerable turtle position into a stable guard recovery. Success hinges on timing the roll to coincide with the opponent's forward pressure commitment, maintaining structural integrity through the rotation, and immediately establishing guard grips upon completion. Unlike the more methodical Escape from Rodeo Ride that targets side control top, this rolling escape prioritizes speed of guard recovery over positional dominance, accepting a bottom guard position in exchange for rapid extraction from the dangerous Rodeo Ride control.",
     "key_principles": [
       "Time the roll to coincide with opponent's weight shift forward or laterally, exploiting the momentum imbalance their movement creates",
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Roll from Rodeo Ride Defender",
-    "description": "Defend against the Roll from Rodeo Ride in BJJ. Learn recognition cues, prevention strategies, and how to capitalize on rolling escape attempts from Rodeo Ride top position.",
+    "description": "Roll from Rodeo Ride needs a posting arm, so control the near one from on top. Keep your hips heavy on their back and post your far leg wide to block the turn.",
     "overview": "Defending against the Roll from Rodeo Ride requires the top player to maintain awareness of the bottom player's hip movement and weight distribution changes that telegraph rolling escape attempts. The primary defensive strategy involves maintaining heavy hip-to-back pressure that denies the rotational space needed to initiate the roll, combined with near-arm control that eliminates the posting capability essential for the technique. When prevention fails and the roll initiates, the defender faces a critical decision: sprawl to stop the rotation and recover Rodeo Ride control, or follow the roll to capitalize on the back exposure and advance to full back control with hooks. Skilled defenders transform the opponent's rolling attempt from a defensive escape into an offensive opportunity for positional advancement.",
     "key_principles": [
       "Maintain constant hip-to-back pressure that eliminates the rotational space the bottom player needs for roll initiation",

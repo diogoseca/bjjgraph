@@ -1,7 +1,7 @@
 {
   "name": "Hindulotine",
   "slug": "hindulotine",
-  "description": "Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent's shoulder to set a leg-in guillotine.",
+  "description": "Hindulotine is a Rubber Guard control that sets up a leg-in guillotine. The bottom player loops an arm over the raised foot and around the opponent's shoulder.",
   "variant_uniqueness": "Hindu control for a leg-in guillotine",
   "summary": "Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent's shoulder to set a leg-in guillotine.",
   "overview": "The bottom player is on the back or hip with the raised rubber-guard knee close to the torso. The controlling arm passes over the foot and around the opponent's shoulder into the head-control space. The leg remains part of the enclosure when the hands connect for the choke. The top player faces the guard player and must address the neck enclosure even if the lower leg is passed.\n\nHindu Control is the holding configuration; Hindulotine names the choke applied from it. The raised leg contributes to head control, so an ordinary front-headlock guillotine does not by itself establish this position. Terminology: Hindu Control.\n\nHug the knee and turn onto the hip to create room for the arm path. Bring the elbow above the raised foot and the hand around the shoulder rather than forcing it straight through a closed gap. Hold the head and leg enclosure without finishing pressure before seeking the second hand.\n\nA choke can impair consciousness quickly. Drill the entry without neck pressure, never add a neck twist, and release both hands and the high leg on any tap or loss of normal responsiveness.\n\nInstructional sources: [Ben Eddy — Hindu Control to Hindulotine](https://www.youtube.com/watch?v=Y5ZQNgG2hNc); [Ben Eddy — later Hindulotine S-grip clarification](https://www.10thplanetjj.com/forum/printthread.php?page=2&pp=10&t=22650).",
@@ -169,7 +169,7 @@
       "average_time": "Variable; reset at the first loss of safe control rather than targeting a fixed hold time"
     },
     "name": "Hindulotine Top",
-    "description": "Hindulotine top perspective: An elbow traveling over the opponent's raised foot toward your shoulder signals Hindu Control. Avoid twisting the head against a fixed leg-and-arm enclosure.",
+    "description": "Hindulotine Top begins when an elbow travels over the raised foot toward your shoulder. Get a hand frame inside before their hands connect for the choke.",
     "tags": [
       "bjj",
       "position",
@@ -446,7 +446,7 @@
       "average_time": "Variable; reset at the first loss of safe control rather than targeting a fixed hold time"
     },
     "name": "Hindulotine Bottom",
-    "description": "Hindulotine bottom perspective: Hug the knee and turn onto the hip to create room for the arm path. Bring the elbow above the raised foot and the hand around the shoulder rather than forcing it straight through a closed gap.",
+    "description": "In Hindulotine Bottom you hug your knee and turn onto the hip to make room. Bring your elbow above the raised foot and your hand around their shoulder.",
     "tags": [
       "bjj",
       "position",

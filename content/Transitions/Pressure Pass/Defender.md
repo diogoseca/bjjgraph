@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Pressure Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stop the Pressure Pass before their chest weight settles. Frame on their shoulders, shrimp so your hips never stay flat and keep your elbows close."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass Defender",
-  "description": "How to defend against Pressure Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stop the Pressure Pass before their chest weight settles. Frame on their shoulders, shrimp so your hips never stay flat and keep your elbows close.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

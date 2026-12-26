@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Inside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Inside Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Leg Drag to Inside Ashi, straighten your trapped leg as soon as they sit back. Turn in to fight the hooks or push their hip and pull out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Inside Ashi in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Inside Ashi Defender",
-  "description": "How to defend against Leg Drag to Inside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Leg Drag to Inside Ashi, straighten your trapped leg as soon as they sit back. Turn in to fight the hooks or push their hip and pull out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Drag to Inside Ashi in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the posture up escape from mounted triangle in BJJ. Learn frame-based defense, triangle lock disruption, and systematic guard recovery."
+description: "Posture Up from Mounted Triangle frames on their hips before lifting. Break the angle of the lock, work your trapped arm out and recover to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the posture up escape from mounted triangle in BJJ. Learn f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Mounted Triangle",
-  "description": "Master the posture up escape from mounted triangle in BJJ. Learn frame-based defense, triangle lock disruption, and systematic guard recovery.",
+  "description": "Posture Up from Mounted Triangle frames on their hips before lifting. Break the angle of the lock, work your trapped arm out and recover to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the posture up escape from mounted triangle in BJJ. Learn f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Up from Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Posture-Up-from-Mounted-Triangle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the posture up escape from mounted triangle in BJJ. Learn f
   "@type": "DefinedTerm",
   "name": "Posture Up from Mounted Triangle",
   "description": "Posture Up from Mounted Triangle is a defensive escape where the bottom player establishes hip frames and creates structural posture to disrupt the triangle lock, extract the trapped arm, and recover to half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

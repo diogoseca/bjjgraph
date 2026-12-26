@@ -308,8 +308,8 @@
     },
     {
       "question": "Why are rotational breaks like heel hooks considered more dangerous than hyperextension attacks?",
-      "answer": "Rotational attacks produce less proprioceptive warning than hyperextension, so ligament damage can occur before the defender registers significant pain and taps, which is why controlled, gradual application is essential.",
-      "answer_line": "Damage lands before you feel it",
+      "answer": "Rotation loads several ligaments of the knee at once, and they can tear before the defender registers significant pain and taps. A hyperextension gives no reliable warning either, so apply both slowly and let go at the tap.",
+      "answer_line": "Several ligaments tear at once",
       "distractors": {
         "plausible": [
           "Rotational grips are stronger",

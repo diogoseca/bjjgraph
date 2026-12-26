@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entries, and guard retention. Powerful off-balancing position with 70% advanced sweep rate."
+description: "X-Guard Bottom puts your legs in an X around one leg, with the inside hook deep behind the knee. The base goes, and a sweep or a leg lock entry follows from it."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Bottom",
-  "description": "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entries, and guard retention. Powerful off-balancing position with 70% advanced sweep rate.",
+  "description": "X-Guard Bottom puts your legs in an X around one leg, with the inside hook deep behind the knee. The base goes, and a sweep or a leg lock entry follows from it.",
   "alternateName": ["X Guard"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entr
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "X-Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/X-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/X-Guard/Bottom"
     }
   ]
 }

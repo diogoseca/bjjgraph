@@ -1,7 +1,7 @@
 {
   "name": "Backstep from Single Leg X",
   "summary": "The Backstep from Single Leg X-Guard is a rotational guard pass where the top player pivots their hips away from the bottom player's sweeping axis, spiraling the trapped leg free of the SLX hooks to land in side control.",
-  "description": "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-step guide covering rotational hip mechanics, timing, and systematic guard clearing techniques.",
+  "description": "The Backstep from Single Leg X strips their grips and hip hook, then turns you away from their sweep. The leg spirals free and you drop into a crossface.",
   "tags": [
     "guard-pass",
     "backstep",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Backstep from Single Leg X Attacker",
-    "description": "Complete guide to executing the Backstep from Single Leg X-Guard. Master rotational passing mechanics, hip rotation timing, hook clearance, and side control consolidation.",
+    "description": "For the Backstep from Single Leg X, step your free leg wide, then drive it behind you. Turn your hips all the way over and grab theirs to stop a reguard.",
     "overview": "The attacker in the Backstep from Single Leg X is the top player trapped in the bottom player's SLX guard who initiates a rotational pass to achieve side control. Success requires understanding the precise sequence of weight transfer, hook management, and hip rotation that allows the trapped leg to clear the bottom player's entanglement. The technique demands full commitment once initiated because half-measures leave the passer vulnerable to sweeps during the rotation. The attacker must combine grip management, rotational mechanics, and immediate consolidation into a single fluid passing sequence that transitions from defensive leg entanglement management to dominant top control.",
     "key_principles": [
       "Commit fully to the rotation once initiated because hesitation mid-backstep exposes you to sweeps and counters from the worst possible angle",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Backstep from Single Leg X Defender",
-    "description": "Complete guide to defending the Backstep from Single Leg X-Guard. Master recognition cues, hook retention, counter-attacks, and guard recovery techniques.",
+    "description": "Facing the Backstep from Single Leg X, keep your foot on their hip as they turn. Rehook the far side, enter ashi garami or frame when they come down.",
     "overview": "The defender in the Backstep from Single Leg X is the bottom player maintaining SLX guard who must recognize and counter the top player's rotational passing attempt. Effective defense requires early recognition of the backstep setup, active hook management that follows the rotation rather than holding static position, and readiness to transition to alternative attacks or guard configurations when hooks are compromised. The defender's greatest advantage is the brief vulnerability window during the top player's mid-rotation where their base is transitioning between legs and their back is partially turned. Capitalizing on this window through well-timed sweeps, leg entries, or hook re-establishment is the key to consistent defense against backstep passing.",
     "key_principles": [
       "Recognize the weight shift to the free leg and grip stripping that precede the backstep initiation so you can respond before the rotation begins",

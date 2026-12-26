@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Guard Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Explosive Bridge to Guard Recovery in BJJ. Maintain North-South control through pressure, base adjustment, and counter-transitions."
+description: "Pinning in North-South, you ride out the Explosive Bridge to Guard Recovery with a wide base and low hips, slide to mount or catch a kimura on the frame."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Explosive Bridge to Guard Recovery in BJJ. M
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Guard Recovery Defender",
-  "description": "How to defend against Explosive Bridge to Guard Recovery in BJJ. Maintain North-South control through pressure, base adjustment, and counter-transitions.",
+  "description": "Pinning in North-South, you ride out the Explosive Bridge to Guard Recovery with a wide base and low hips, slide to mount or catch a kimura on the frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Explosive Bridge to Guard Recovery in BJJ. M
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

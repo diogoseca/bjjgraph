@@ -1,6 +1,6 @@
 {
   "name": "Rubber Guard Clear to Pass",
-  "description": "Master clearing Rubber Guard from top position and passing to Side Control. Step-by-step posture recovery and arm extraction. Success: Beginner 30%, Advanced 65%.",
+  "description": "Rubber Guard Clear to Pass deals with the leg before the arm, so no submission opens. Then posture up, open the guard and pass to Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Rubber Guard Clear to Pass Attacker",
-    "description": "How to execute Rubber Guard Clear to Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Rubber Guard Clear to Pass starts with your free hand on their far hip. Push their controlling leg down, circle your arm out and post on their hips.",
     "overview": "Rubber Guard Clear to Pass is the systematic escape and passing sequence from the top position when trapped in an opponent's Rubber Guard. This technique addresses one of the most challenging defensive scenarios in modern no-gi grappling, where the bottom player has established Mission Control or a similar Rubber Guard configuration with your arm trapped against their chest. The fundamental challenge lies in the dual-threat control system: your posture is severely compromised while one arm is isolated, limiting defensive options. The pass requires methodical progression through posture recovery, arm extraction, and guard opening before completing the pass to Side Control.\n\nSuccess depends on understanding that aggressive pulling of the trapped arm triggers triangle entries, while sitting back creates space for omoplata attacks. Instead, the technique uses frame creation with the free hand, controlled pressure redistribution, and systematic leg clearing to neutralize the position's unique control mechanisms. The pass works by addressing the leg control first rather than fighting the arm trap directly, allowing you to recover posture and break open the guard configuration before completing standard passing mechanics.\n\nThis technique is essential for any practitioner facing opponents with flexible guard systems, particularly in no-gi and MMA contexts where the Rubber Guard system has proven highly effective.",
     "key_principles": [
       "Address leg control before attempting arm extraction to prevent triggering submission entries",
@@ -373,7 +373,7 @@
   },
   "defender": {
     "name": "Rubber Guard Clear to Pass Defender",
-    "description": "How to defend against Rubber Guard Clear to Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Rubber Guard Clear to Pass, hold on to your shin or foot. As their arm circles out, shoot for a triangle or pull back into Mission Control.",
     "overview": "Defending against the Rubber Guard Clear to Pass means you are the bottom player working to maintain your Rubber Guard control while your opponent systematically attempts to extract their arm, recover posture, and pass to Side Control. Your primary objective is to prevent the escape sequence from progressing through its stages by maintaining the structural integrity of your leg configuration and arm isolation. The defender holds significant mechanical advantage in the early stages because the Rubber Guard system is designed to punish the exact movements the top player must make to escape. Every phase of their escape creates a vulnerability you can exploit: arm extraction opens triangle entries, distance creation enables omoplata rotation, and posture recovery attempts expose the arm for deeper control. Your defensive strategy centers on recognizing which phase of the escape the opponent has reached and deploying the appropriate counter before they complete the next step. Timing is critical - the moment the opponent begins addressing your leg control is your highest-percentage window for transitioning to a triangle or advancing through the Rubber Guard positional hierarchy. Maintaining calm grip fighting and controlled hip engagement prevents the escape from gaining momentum, while reactive submission entries capitalize on the openings each escape phase necessarily creates.",
     "key_principles": [
       "Maintain constant downward breaking pressure on opponent's posture through leg engagement and pulling mechanics to prevent the first phase of their escape",

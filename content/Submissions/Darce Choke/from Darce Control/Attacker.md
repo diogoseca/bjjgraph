@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Darce Choke from established Darce Control. Step-by-step finishing mechanics, grip details, hip positioning, and counters to common defensive responses."
+description: "The Darce Choke from Darce Control begins with your arm already threaded. Check the forearm sits across the neck, then drive your shoulder into the head."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
     {
       "@type": "HowToStep",
       "name": "Extend body to finish",
-      "text": "Straighten your body by extending your legs away from opponent while maintaining the grip and shoulder pressure. This extension elongates the choking structure, tightening the loop around the neck without requiring additional arm strength. Apply pressure progressively over 3-5 seconds to allow tap recognition.",
+      "text": "Straighten your body by extending your legs away from opponent while maintaining the grip and shoulder pressure. This extension elongates the choking structure, tightening the loop around the neck without requiring additional arm strength. Apply pressure progressively over 3-5 seconds to allow tap recognition. When the loop is tight on both sides of the neck, leave your legs where they are: extending further only adds force.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor and release",
-      "text": "Watch for tap signals including hand tap, foot tap, verbal tap, or body going limp. Release immediately upon any signal by unclamping hands and removing shoulder pressure first. If opponent does not tap within 8-10 seconds of full extension with correct mechanics, reassess grip depth and angle before re-applying.",
+      "text": "Watch for tap signals including hand tap, foot tap, verbal tap, or the body going limp or quiet. Release immediately upon any signal by unclamping hands and removing shoulder pressure first. If the opponent does not tap but is still fighting, the choke is not closed: let go and reassess grip depth and angle before re-applying. If they have stopped fighting, let go and check that they respond.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control Attacker",
-  "description": "Learn to finish the Darce Choke from established Darce Control. Step-by-step finishing mechanics, grip details, hip positioning, and counters to common defensive responses.",
+  "description": "The Darce Choke from Darce Control begins with your arm already threaded. Check the forearm sits across the neck, then drive your shoulder into the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Darce Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control/Attacker"
     }
   ]
 }
@@ -244,7 +244,7 @@ Attacking with the Darce Choke from Darce Control means you have already won the
 - Shoulder drives perpendicular to spine: pressure vector should push opponent's head toward the mat, not along their spine
 - Elbows stay pinched: any gap between your elbows allows the opponent to create space for arm extraction or head escape
 - Extension finishes the choke: after the hip drop, straighten your body to elongate the choking structure and maximize carotid compression
-- Continuous micro-adjustments: small positional changes in response to defensive movement keep tightening the choke rather than maintaining static pressure
+- Micro-adjustments only while there is still space: small positional changes answer their defensive movement, and once both sides of the neck are closed you hold still
 
 
 </section>
@@ -277,8 +277,8 @@ Attacking with the Darce Choke from Darce Control means you have already won the
 3. **Walk hips to choking side**: Step your hips toward the side of your choking arm so your body is perpendicular to opponent's spine. Each step incrementally changes the compression angle and tightens the choke. Maintain chest contact throughout the hip walk to prevent opponent from creating escape space. (Timing: 3-5 seconds)
 4. **Drop hip to the mat**: Lower your hip on the choking side to the mat beside opponent's body. This hip drop is the critical mechanical action that converts arm pressure into full-body structural compression. Your body weight now drives the choke rather than muscular effort from your arms alone. (Timing: 1-2 seconds)
 5. **Drive shoulder pressure forward**: Push your shoulder into the side of opponent's head with the pressure vector aimed perpendicular to their spine and toward the mat. Keep your head low next to theirs. This shoulder wedge closes the final gap on the far-side carotid artery, completing the bilateral compression needed for the blood choke. (Timing: 2-3 seconds)
-6. **Extend body to finish**: Straighten your body by extending your legs away from opponent while maintaining the grip and shoulder pressure. This extension elongates the choking structure, tightening the loop around the neck without requiring additional arm strength. Apply pressure progressively over 3-5 seconds to allow tap recognition. (Timing: 3-5 seconds)
-7. **Monitor and release**: Watch for tap signals including hand tap, foot tap, verbal tap, or body going limp. Release immediately upon any signal by unclamping hands and removing shoulder pressure first. If opponent does not tap within 8-10 seconds of full extension with correct mechanics, reassess grip depth and angle before re-applying. (Timing: Ongoing until tap or reassessment)
+6. **Extend body to finish**: Straighten your body by extending your legs away from opponent while maintaining the grip and shoulder pressure. This extension elongates the choking structure, tightening the loop around the neck without requiring additional arm strength. Apply pressure progressively over 3-5 seconds to allow tap recognition. When the loop is tight on both sides of the neck, leave your legs where they are: extending further only adds force. (Timing: 3-5 seconds)
+7. **Monitor and release**: Watch for tap signals including hand tap, foot tap, verbal tap, or the body going limp or quiet. Release immediately upon any signal by unclamping hands and removing shoulder pressure first. If the opponent does not tap but is still fighting, the choke is not closed: let go and reassess grip depth and angle before re-applying. If they have stopped fighting, let go and check that they respond. (Timing: Ongoing until tap or reassessment)
 
 
 </section>
@@ -303,7 +303,7 @@ Attacking with the Darce Choke from Darce Control means you have already won the
 <p class="section-subtitle">How might your opponent defend against Darce Choke from Darce Control?</p>
 
 - **Arm extraction—opponent uses free hand to pull trapped arm out of the choke structure** (Effectiveness: High) - Your Response: Pinch elbows tighter and drive shoulder pressure deeper the moment you feel the trapped arm moving. If extraction begins, immediately increase chest-to-back connection and consider transitioning to anaconda grip or standard arm triangle before the arm fully clears. → Leads to [[Positions/Darce Control]]
-- **Rolling through—opponent barrel rolls toward the choking arm side to relieve pressure and scramble** (Effectiveness: Medium) - Your Response: Follow the roll and maintain the grip. A roll toward the choking side often tightens the choke if you stay connected. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over. → Leads to [[Positions/Closed Guard]]
+- **Rolling through—opponent barrel rolls toward the choking arm side to relieve pressure and scramble** (Effectiveness: Medium) - Your Response: Follow the roll and keep the grip without squeezing: a roll toward the choking side tightens the choke by itself. Go on slowly only when both of you are still. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over. → Leads to [[Positions/Closed Guard]]
 - **Turning into the choke—opponent rotates to face you, attempting to square up and establish inside position** (Effectiveness: Medium) - Your Response: Sprawl your hips back and drive shoulder pressure down to prevent the turn from completing. If they get partially turned, transition to mount or back control rather than fighting to maintain the darce angle. The turn itself often exposes the back. → Leads to [[Positions/Darce Control]]
 - **Posturing up—opponent drives upward to create space and reduce compression** (Effectiveness: Low) - Your Response: Use their upward movement to deepen your grip by pulling your choking arm further through. Their posture attempt opens space for your arm to travel deeper. As they rise, snap them back down with the grip and immediately commit to the hip drop finish while they are momentarily off-balance. → Leads to [[Positions/Darce Control]]
 
@@ -363,10 +363,10 @@ Partner holds turtle or side position with no resistance. Practice threading the
 From locked Darce Control, practice the complete finishing sequence at 30% pressure. Focus on the hip walk angle, the timing of the hip drop, and extending the body to close the choke. Partner taps early to reinforce correct mechanics without risk.
 
 **Phase 3: Defensive Reactions** - Maintaining the finish against progressive resistance and common escapes
-Partner offers 50-75% resistance using the primary counters: arm extraction, rolling through, and turning in. Attacker adjusts in real time—deepening grip, following rolls, or transitioning to alternatives. 3-minute rounds, reset after each finish or escape.
+Partner offers 50-75% resistance using the primary counters: arm extraction, rolling through, and turning in. Attacker adjusts in real time—deepening grip, following rolls without squeezing, or transitioning to alternatives. 3-minute rounds, reset after each finish or escape.
 
 **Phase 4: Live Application** - Finishing under competition conditions from various entry points
-Positional sparring starting from front headlock or turtle. Attacker must establish Darce Control and finish within 60 seconds against full resistance. Track completion rate and identify which defensive reactions cause the most difficulty. Increase to open rolling once completion rate exceeds 40%.
+Positional sparring starting from front headlock or turtle. Attacker has 60 seconds to establish Darce Control against full resistance, and then closes the choke slowly. Track completion rate and identify which defensive reactions cause the most difficulty. Increase to open rolling once completion rate exceeds 40%.
 
 
 

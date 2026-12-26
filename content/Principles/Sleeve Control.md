@@ -79,7 +79,7 @@ description: "Connect sleeve grips to hip movement and other controls to manage 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Sleeve Control", "item": "https://bjjgraph.org/Principles/Sleeve-Control"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Connect sleeve grips to hip movement and other controls to manage 
   "@type": "DefinedTerm",
   "name": "Sleeve Control",
   "description": "Sleeve control uses a grip on the gi sleeve to guide an opponent’s arm, limit posting or framing, and support posture breaks or attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

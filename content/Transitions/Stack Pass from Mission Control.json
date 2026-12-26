@@ -1,7 +1,7 @@
 {
   "name": "Stack Pass from Mission Control",
   "summary": "The Stack Pass from Mission Control is a top-player escape that drives forward stacking pressure to fold the bottom player's hips over their shoulders, collapsing the rubber guard's high-guard structure and advancing into half guard top.",
-  "description": "Master the Stack Pass from Mission Control in BJJ. Learn stacking pressure mechanics to collapse rubber guard and advance to half guard top position.",
+  "description": "The Stack Pass from Mission Control drives your hips forward with elbows tight until the high guard collapses, then frees your arm and clears to Half Guard.",
   "tags": [
     "guard passing",
     "rubber guard defense",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Stack Pass from Mission Control Attacker",
-    "description": "Complete guide to executing the Stack Pass from Mission Control. Learn stacking mechanics, hip control, and pressure distribution to collapse rubber guard and advance position.",
+    "description": "Stack Pass from Mission Control has you grip their hips, tuck your chin and drive. As the high guard gives way, pull your arm out and clear the legs.",
     "overview": "As the attacker executing the Stack Pass from Mission Control, your primary objective is to convert a defensive predicament into an offensive passing opportunity through controlled forward pressure. You are the top player trapped in Mission Control with your posture broken, shoulder isolated, and submission threats mounting. The stack pass offers a direct path out of this increasingly dangerous position by attacking the fundamental structure of the rubber guard—the bottom player's hip elevation and high guard configuration. By driving your weight forward and folding the bottom player's hips over their shoulders, you systematically dismantle the control framework that enables Mission Control's submission threats while simultaneously advancing toward a passing position.",
     "key_principles": [
       "Drive with your hips, not your arms—stacking power comes from hip drive and bodyweight distribution, not upper body pushing",
@@ -355,7 +355,7 @@
   },
   "defender": {
     "name": "Stack Pass from Mission Control Defender",
-    "description": "Complete guide to defending the Stack Pass while maintaining Mission Control. Learn recognition cues, defensive transitions, and how to convert stacking attempts into submission opportunities.",
+    "description": "From Mission Control, a Stack Pass brings their weight onto you. Turn that drive into an omoplata or triangle, or shrimp out and take your grips again.",
     "overview": "As the defender against the Stack Pass from Mission Control, you are the bottom player maintaining rubber guard control when your opponent commits to forward stacking pressure rather than posture recovery or arm extraction. Your role shifts from maintaining static control to dynamically redirecting the opponent's forward momentum into submission entries or sweep opportunities. The stack pass directly threatens your primary control mechanism—hip elevation—so successful defense requires recognizing the stack early and transitioning to positions that capitalize on the opponent's committed forward weight distribution rather than fighting the stacking pressure head-on.",
     "key_principles": [
       "Recognize the stack early through tactile cues before the forward pressure builds critical momentum",

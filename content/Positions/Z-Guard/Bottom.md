@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Z-Guard Bottom position in BJJ. Complete guide covering knee shield retention, sweeps, and back takes. Defensive half guard variation with exceptional retention capabilities."
+description: "Z-Guard Bottom keeps your shoulders off the mat at an angle and the knee shield loaded. Take the underhook on the trapped leg side when you can."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Z-Guard Bottom position in BJJ. Complete guide covering kne
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard Bottom",
-  "description": "Master Z-Guard Bottom position in BJJ. Complete guide covering knee shield retention, sweeps, and back takes. Defensive half guard variation with exceptional retention capabilities.",
+  "description": "Z-Guard Bottom keeps your shoulders off the mat at an angle and the knee shield loaded. Take the underhook on the trapped leg side when you can.",
   "alternateName": ["Z Guard"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master Z-Guard Bottom position in BJJ. Complete guide covering kne
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Z-Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Z-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Z-Guard/Bottom"
     }
   ]
 }

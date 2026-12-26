@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the Frame from Shoulder of Justice by maintaining pressure angle, collapsing frame attempts, and capitalizing on frame exposure for kimura attacks or mount advancement."
+description: "To beat the Frame from Shoulder of Justice, feel for their forearm and crush it with your shoulder before it sets. An elbow off the ribs opens the kimura."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Shoulder of Justice Defender",
-  "description": "Prevent the Frame from Shoulder of Justice by maintaining pressure angle, collapsing frame attempts, and capitalizing on frame exposure for kimura attacks or mount advancement.",
+  "description": "To beat the Frame from Shoulder of Justice, feel for their forearm and crush it with your shoulder before it sets. An elbow off the ribs opens the kimura.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

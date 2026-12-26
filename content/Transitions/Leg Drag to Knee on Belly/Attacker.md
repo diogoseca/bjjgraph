@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Leg Drag to Knee on Belly trades the pin on their leg for a knee on their middle. Lean your weight forward first, then plant your far foot wide for base."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Knee on Belly Attacker",
-  "description": "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Leg Drag to Knee on Belly trades the pin on their leg for a knee on their middle. Lean your weight forward first, then plant your far foot wide for base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

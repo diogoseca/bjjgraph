@@ -121,7 +121,7 @@ description: "Defend against the Old School to Half Guard recovery in BJJ. Capit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

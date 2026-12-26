@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie | BJJ Submission Family | BJJ Graph"
-description: "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Japanese Necktie",
-  "description": "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Japanese Necktie", "item": "https://bjjgraph.org/Submissions/Japanese-Necktie" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@type": "DefinedTerm",
   "name": "Japanese Necktie",
   "description": "The Japanese Necktie is a front-headlock blood choke that traps the opponent's near arm and drives your choking forearm across both carotid arteries, tightening as you rotate and drop your weight to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -162,7 +162,7 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 <details class="mechanical-variations">
 <summary>Mechanical variations (how the choke is finished)</summary>
 
-- **Rolling Japanese Necktie**: After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. This rolling motion often dramatically tightens the choke by changing the pressure angle on the carotid arteries. The inversion also uses gravity to load opponent's bodyweight into the choke, making it extremely effective against larger opponents with good base. (When to use: When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position.)
+- **Rolling Japanese Necktie**: After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. Loosen the squeeze before you roll: the roll puts their weight on their own neck. Close the choke slowly only when you both lie still. It helps against larger opponents with a good base. (When to use: When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position.)
 - **Standing Japanese Necktie**: Applied from a standing front headlock position rather than with opponent in turtle. After securing the arm trap and choking grip while both competitors are standing, you can finish by sitting to your hip or dropping to your knees while maintaining the perpendicular angle. This variation is excellent for catching opponents during scrambles or failed shot attempts. (When to use: During scrambles when opponent is bent over but not in turtle position, after defending a takedown attempt, or when transitioning from standing clinch work. Particularly effective in no-gi where front headlock opportunities are abundant.)
 - **Reverse Japanese Necktie from Bottom Half Guard**: A creative variation where you secure the Japanese Necktie mechanics from bottom half guard when opponent drives their head to the mat. You trap their near arm, secure the front headlock grip, and finish by bridging your hips upward rather than extending them forward. This requires exceptional shoulder flexibility but can catch experienced opponents by surprise. (When to use: When opponent is flattening you in half guard and drives their head down next to yours. Requires opponent to have poor head position and allows you to access their near arm for the trap. More suitable for advanced practitioners with good shoulder mobility.)
 - **Gi Variation with Lapel Grip**: In the gi, instead of grabbing your own leg or shin, you can grab your own lapel or opponent's lapel to lock the choke. This provides a stronger, more stable grip that's harder for opponents to break. Some competitors feed their own lapel around opponent's neck first, then grab it with the choking arm for an extremely tight finish. (When to use: In gi competition when you want maximum grip security. The lapel provides a rigid anchor point that won't slip. Particularly effective when your flexibility limits your ability to grab your own leg in the no-gi variation.)

@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tarikoplata in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Tarikoplata from Closed Guard means keeping your wrist from them. Clasp your hands, tuck it to your chest and do not roll forward once it is held."
 ---
 
 
@@ -69,7 +69,7 @@ description: "How to defend against Tarikoplata in BJJ. Recognition, escape path
       "name": "When should you stop escaping and tap in a tarikoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately once both pressure vectors are coordinated - meaning you feel simultaneous hip extension driving into your shoulder and wrist rotation turning your palm toward your head. Once the attacker achieves perpendicular hip angle with synchronized wrist torque, the compound lock can damage the rotator cuff and labrum faster than your nervous system can process pain signals. No late-stage defensive technique offers sufficient probability of escape to justify the catastrophic injury risk. Tapping early is not a sign of weakness but a recognition that the submission has been achieved and continued resistance risks permanent damage."
+        "text": "You should tap immediately once their leg pins your shoulder, your wrist is controlled and you cannot free the arm. Do not wait until the hip drive and the wrist rotation work together. Once the attacker achieves perpendicular hip angle with synchronized wrist torque, the compound lock can damage the rotator cuff and labrum faster than your nervous system can process pain signals. No late-stage defensive technique offers sufficient probability of escape to justify the catastrophic injury risk. Tapping early is not a sign of weakness but a recognition that the submission has been achieved and continued resistance risks permanent damage."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "How to defend against Tarikoplata in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata from Closed Guard Defender",
-  "description": "How to defend against Tarikoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Tarikoplata from Closed Guard means keeping your wrist from them. Clasp your hands, tuck it to your chest and do not roll forward once it is held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "How to defend against Tarikoplata in BJJ. Recognition, escape path
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Tarikoplata from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard/Defender"
     }
   ]
 }
@@ -331,10 +331,10 @@ Partner establishes omoplata position and slowly reaches for wrist control. Defe
 Partner establishes omoplata and reaches for wrist while defender times posture recovery during the transition window. Practice explosive posture up combined with hand clasping defense. Partner increases resistance to 50% over multiple sessions. Emphasis on recognizing the brief moment when hip control weakens during the attacker's grip transition.
 
 **Phase 3: Late-Stage Defense and Safe Tapping** - Arm extraction mechanics and knowing when to tap
-Partner establishes full tarikoplata with wrist control at slow speed. Defender practices circling arm inward for extraction while maintaining base with free hand. Critically, practice recognizing the point of no return where both vectors are coordinated and drilling immediate tap response. Partner applies pressure very slowly to allow defender to feel the threshold between escapable and locked positions.
+Partner establishes full tarikoplata with wrist control at slow speed. Partner turns nothing yet; defender practices circling arm inward for extraction while maintaining base with free hand. Critically, practice recognizing the point of no return where both vectors are coordinated and drilling immediate tap response. Then the partner turns the wrist very slowly and stops at the first firm resistance; tap as soon as hips and wrist press together.
 
 **Phase 4: Live Defense Integration** - Applying defensive protocols against live tarikoplata attempts
-Specific sparring rounds starting from closed guard or rubber guard where attacker pursues tarikoplata. Defender applies full defensive protocol: early recognition, wrist denial, posture recovery, and timely tapping when caught. Progressive resistance from 60% to full competition speed. Debrief after each round identifying which defensive window was available and whether the defender acted within it.
+Specific sparring rounds starting from closed guard or rubber guard where attacker pursues tarikoplata. Defender applies full defensive protocol: early recognition, wrist denial, posture recovery, and timely tapping when caught. Progressive resistance from 60% to full competition speed. Debrief after each round identifying which defensive window was available and whether the defender acted within it. The attacker closes and turns slowly in every round, at any level of resistance.
 
 
 

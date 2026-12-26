@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke from Twister Side Control with detailed finishing mechanics, defensive counters, and safety protocols for serious BJJ practitioners."
+description: "The Darce Choke from Twister Side Control threads an arm through the far armpit and across the neck, then locks a figure-four. Your legs hold their hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke from Twister Side Control with detailed fin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Twister Side Control",
-  "description": "Master the Darce Choke from Twister Side Control with detailed finishing mechanics, defensive counters, and safety protocols for serious BJJ practitioners.",
+  "description": "The Darce Choke from Twister Side Control threads an arm through the far armpit and across the neck, then locks a figure-four. Your legs hold their hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Darce Choke from Twister Side Control with detailed fin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Twister-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Twister-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Darce Choke from Twister Side Control with detailed fin
   "@type": "DefinedTerm",
   "name": "Darce Choke from Twister Side Control",
   "description": "The Darce Choke from Twister Side Control is a no-gi blood choke where the top player threads an arm under the chin and through the far armpit, using the position's leg entanglement and shoulder pressure to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -83,7 +83,7 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
       "name": "Rear Naked Choke, arm under your chin: what do you do to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately grab the choking wrist with both hands and pull it below your chin while simultaneously tucking your chin hard to trap the forearm against your jawline. Turn your chin toward the inside of the choking elbow to create space and reduce compression. If the arm continues advancing, fight the lock hand by preventing it from connecting to the bicep. As a last resort, attempt an explosive turn toward the underhook side to create enough rotational force to dislodge the choking arm before the figure-four locks."
+        "text": "Immediately grab the choking wrist with both hands and pull it below your chin while simultaneously tucking your chin hard to trap the forearm against your jawline. Turn your chin toward the inside of the choking elbow to create space and reduce compression. If the arm continues advancing, fight the lock hand by preventing it from connecting to the bicep. As a last resort, attempt an explosive turn toward the underhook side to create enough rotational force to dislodge the choking arm before the figure-four locks. Once it is locked, tap."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Harness",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Harness"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Harness"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Harness/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Harness/Defender"
     }
   ]
 }
@@ -284,7 +284,7 @@ Defending the Rear Naked Choke from Harness demands constant vigilance and disci
 - **When to use**: When you have successfully controlled the choking arm and created space from hooks, or when the position has become untenable and you need a dramatic positional change
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escape to closed guard eliminates the back exposure and resets to a neutral guard position where the choke threat is removed
-- **Risk**: If the turn is attempted without first neutralizing the choking arm, the rotation can accelerate the arm's path under the chin and result in an immediate choke
+- **Risk**: If the turn is attempted without first neutralizing the choking arm, the rotation can accelerate the arm's path under the chin and result in an immediate choke; if it locks, tap
 
 ### 4. Strip one hook and hip escape to create angle before turning to face the opponent
 
@@ -371,10 +371,10 @@ Partner establishes harness grip and slowly begins advancing the choking arm. De
 Partner has harness and actively works to advance the choking arm at moderate resistance. Defender uses two-on-one grip plus chin tuck and shoulder elevation as combined defense. Partner varies attack angles to test the chin defense from different entry points. Defender practices maintaining both grip defense and chin protection simultaneously.
 
 **Phase 3: Escape Sequencing Under Resistance** - Executing the full escape from harness defense through guard recovery
-Partner has harness with at least one hook and attacks with the choke at 70% resistance. Defender works the complete sequence: control choking arm, protect neck, strip one hook, hip escape, turn toward underhook, and recover to guard. Reset if choke is locked. Focus on smooth transitions between defensive stages rather than explosive movements.
+Partner has harness with at least one hook and attacks with the choke at 70% speed, closing it slowly. Defender works the complete sequence: control choking arm, protect neck, strip one hook, hip escape, turn toward underhook, and recover to guard. Reset if choke is locked. Focus on smooth transitions between defensive stages rather than explosive movements.
 
 **Phase 4: Live Defensive Sparring** - Applying all defensive skills under full resistance with competition-level intensity
-Positional sparring starting from full harness with both hooks. Attacker works submissions at full intensity while defender applies all defensive tools. Rounds last until escape or submission. Track escape success rate and identify which stage of defense breaks down most frequently for targeted drilling.
+Positional sparring starting from full harness with both hooks. Attacker works at full speed up to the grip and closes submissions slowly, while defender applies all defensive tools. Rounds last until escape or submission. Track escape success rate and identify which stage of defense breaks down most frequently for targeted drilling.
 
 
 

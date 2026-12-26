@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted Lasso | BJJ Technique | BJJ Graph"
-description: "Master the stack pass from inverted lasso guard in BJJ. Complete guide to pressure mechanics, arm extraction, and passing technique for all levels."
+description: "Stack from Inverted Lasso folds them on their own spine to slacken the lasso hook, so you can pull your arm out and pass to half or side control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stack pass from inverted lasso guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted Lasso",
-  "description": "Master the stack pass from inverted lasso guard in BJJ. Complete guide to pressure mechanics, arm extraction, and passing technique for all levels.",
+  "description": "Stack from Inverted Lasso folds them on their own spine to slacken the lasso hook, so you can pull your arm out and pass to half or side control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the stack pass from inverted lasso guard in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Inverted Lasso", "item": "https://bjjgraph.org/Transitions/Stack-from-Inverted-Lasso" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the stack pass from inverted lasso guard in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Stack from Inverted Lasso",
   "description": "Stack from Inverted Lasso is a pressure-based top guard pass that folds the inverted bottom player over their own spine, collapsing their hip elevation and lasso hook to clear the legs into half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

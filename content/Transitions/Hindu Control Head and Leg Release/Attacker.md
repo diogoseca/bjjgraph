@@ -4,7 +4,7 @@
 
 ---
 title: "Hindu Control Head and Leg Release Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass."
+description: "For the Hindu Control Head and Leg Release, keep your head and neck in line and loosen the hold while you can still move. Free the head, then posture up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindu Control Head and Leg Release Attacker",
-  "description": "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass.",
+  "description": "For the Hindu Control Head and Leg Release, keep your head and neck in line and loosen the hold while you can still move. Free the head, then posture up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

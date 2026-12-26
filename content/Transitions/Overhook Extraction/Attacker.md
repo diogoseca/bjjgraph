@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Extraction Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Overhook Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping New York rubber guard control."
+description: "Overhook Extraction first sets a wide base and starts your posture. Attack their shin grip, turn your elbow down and spiral the arm out toward your hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Overhook Extraction in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Extraction Attacker",
-  "description": "How to execute Overhook Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping New York rubber guard control.",
+  "description": "Overhook Extraction first sets a wide base and starts your posture. Attack their shin grip, turn your elbow down and spiral the arm out toward your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Overhook Extraction in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

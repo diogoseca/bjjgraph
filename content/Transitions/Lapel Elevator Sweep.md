@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Elevator Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn setup, execution, and chain attacks using gi lapel mechanics for high-percentage reversals."
+description: "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and your butterfly hook. You pull their posture forward, lift, turn and follow them to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Elevator Sweep",
-  "description": "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn setup, execution, and chain attacks using gi lapel mechanics for high-percentage reversals.",
+  "description": "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and your butterfly hook. You pull their posture forward, lift, turn and follow them to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Elevator Sweep", "item": "https://bjjgraph.org/Transitions/Lapel-Elevator-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn s
   "@type": "DefinedTerm",
   "name": "Lapel Elevator Sweep",
   "description": "The Lapel Elevator Sweep is a gi-specific reversal from lapel guard bottom that uses the opponent's own trapped lapel as a lever combined with a butterfly hook to off-balance them directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

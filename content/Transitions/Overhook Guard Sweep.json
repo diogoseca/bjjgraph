@@ -1,6 +1,6 @@
 {
   "name": "Overhook Guard Sweep",
-  "description": "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to executing this high-percentage closed guard sweep to mount using deep overhook arm control.",
+  "description": "The Overhook Guard Sweep takes away one of their posts with a deep overhook. You control the free wrist, escape your hips to that side and roll them to Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Overhook Guard Sweep Attacker",
-    "description": "Master the attacking mechanics of the Overhook Guard Sweep. Learn setup sequencing, hip angle creation, and sweep execution to reliably achieve mount from closed guard overhook control.",
+    "description": "The Overhook Guard Sweep begins in Closed Guard. You pull their posture down, hold the free wrist, turn to the overhook side and drive off a planted foot.",
     "overview": "The Overhook Guard Sweep is executed from closed guard bottom by leveraging a deep overhook to eliminate the opponent's ability to post on one side while simultaneously controlling their opposite arm. The attacker creates an angle with their hips toward the overhook side, then uses coordinated leg drive and pulling mechanics to roll the opponent over the trapped arm, following through directly to mount. The sweep's effectiveness comes from systematic removal of all posting options before initiating the sweep motion, making it reliable against larger and stronger opponents when properly set up. The technique rewards patience and methodical execution over explosive force, with each preparatory step dramatically increasing the probability of a clean sweep to mount.",
     "key_principles": [
       "Establish the overhook deep on the lat or shoulder blade before initiating any sweep mechanics, as a shallow grip on the tricep will be stripped under pressure",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Overhook Guard Sweep Defender",
-    "description": "Learn to defend and counter the Overhook Guard Sweep in BJJ. Recognition cues, base maintenance, and counter-strategies for the top player against overhook sweeps.",
+    "description": "Defend the Overhook Guard Sweep by posting your free hand wide when their hips angle out, or circle the trapped arm free and recover your posture.",
     "overview": "Defending the Overhook Guard Sweep requires immediate recognition of the setup sequence and proactive disruption before the sweep reaches its execution phase. The top player must prevent the bottom player from establishing the combination of deep overhook, opposite arm control, and hip angle that makes this sweep mechanically unstoppable. Early intervention through posture recovery, grip stripping, and base maintenance is essential because once all three elements are in place, the sweep becomes extremely difficult to stop through reactive defense alone. Understanding which element of the setup is most vulnerable to disruption at each stage allows the defender to make efficient defensive choices rather than wasting energy on panic-driven reactions.",
     "key_principles": [
       "Address the overhook immediately upon establishment rather than allowing the bottom player time to consolidate grips and create angle",

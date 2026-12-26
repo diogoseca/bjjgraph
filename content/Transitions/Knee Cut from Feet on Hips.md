@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Feet on Hips | BJJ Technique | BJJ Graph"
-description: "Master the knee cut pass from feet on hips guard in BJJ. Setup, execution steps, defensive counters, and training progressions for intermediate to advanced."
+description: "Knee Cut from Feet on Hips controls both knees, pushes the near foot off your hip, pins that leg and slides your knee across to Half Guard or Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee cut pass from feet on hips guard in BJJ. Setup, ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Feet on Hips",
-  "description": "Master the knee cut pass from feet on hips guard in BJJ. Setup, execution steps, defensive counters, and training progressions for intermediate to advanced.",
+  "description": "Knee Cut from Feet on Hips controls both knees, pushes the near foot off your hip, pins that leg and slides your knee across to Half Guard or Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the knee cut pass from feet on hips guard in BJJ. Setup, ex
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Cut from Feet on Hips", "item": "https://bjjgraph.org/Transitions/Knee-Cut-from-Feet-on-Hips" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the knee cut pass from feet on hips guard in BJJ. Setup, ex
   "@type": "DefinedTerm",
   "name": "Knee Cut from Feet on Hips",
   "description": "Knee Cut from Feet on Hips is an open-guard pass where the top player clears one foot off the hip, pins that leg, and slices the knee diagonally across the thigh to advance into half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

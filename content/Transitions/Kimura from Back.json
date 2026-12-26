@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Back",
   "summary": "Kimura from Back is a figure-four shoulder lock attacked from the rear triangle, isolating the opponent's already-trapped arm and rotating it toward their spine while the triangle structure denies the torso rotation and self-grips that normally defend a kimura.",
-  "description": "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rear triangle position with systematic grip sequences, finishing mechanics, and defensive strategies.",
+  "description": "From Rear Triangle, the Kimura from Back takes the trapped wrist, threads your top arm for a figure four and turns their hand toward the spine.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Kimura from Back Attacker",
-    "description": "How to execute Kimura from Back in BJJ. Attacking perspective with setup, execution steps, and counters from rear triangle.",
+    "description": "The Kimura from Back attacks the arm your Rear Triangle already traps. Keep the legs engaged, pin their elbow to their ribs and turn the wrist slowly.",
     "overview": "The Kimura from Back is a sophisticated shoulder attack initiated from the rear triangle position that exploits the trapped arm configuration to establish devastating rotational control over the opponent's shoulder joint. Unlike the standard kimura grip applied from guard or side control, this variation leverages the superior back control to isolate the arm while the triangle structure prevents defensive rotation and posture recovery. The technique creates a submission dilemma where the opponent must choose between defending the shoulder lock, which opens the choke, or protecting the neck, which exposes the arm to finishing pressure.\n\nFrom a strategic perspective, the Kimura from Back serves dual purposes as both a submission threat and a control tool. When the opponent successfully defends the initial triangle choke by protecting their neck, their defensive positioning often leaves the trapped arm vulnerable to kimura grip capture. The back control eliminates the standard kimura defense of grabbing one's own thigh or belt, as the opponent lacks the necessary mobility to establish these anchors. This makes the submission percentage significantly higher than kimura attempts from other positions.\n\nThe technique exemplifies the principle of systematic attack chains from back control. Rather than abandoning position when the choke is defended, the practitioner transitions smoothly to the kimura while maintaining all back control elements. This cycling between attacks—triangle choke to kimura to armbar—overwhelms the opponent's defensive capacity and eventually creates finishing opportunities through accumulated defensive fatigue.",
     "key_principles": [
       "Maintain chest-to-back connection throughout the kimura attack to prevent opponent rotation and escape",
@@ -141,7 +141,7 @@
       {
         "step_number": 7,
         "action": "Complete submission or transition",
-        "description": "Continue rotating until opponent taps, or if they defend by creating space, immediately transition back to triangle choke or armbar. The grip position allows seamless transitions between these three attacks."
+        "description": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If they defend by creating space, immediately transition back to triangle choke or armbar. The grip position allows seamless transitions between these three attacks."
       }
     ],
     "common_counters": [
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Kimura from Back Defender",
-    "description": "How to defend against Kimura from Back in BJJ. Recognition cues, defensive options, and escape strategies from rear triangle.",
+    "description": "Caught in a Rear Triangle, defending the Kimura from Back starts at your wrist. Peel their grip, anchor your elbow to your ribs and turn toward them.",
     "overview": "Defending the Kimura from Back requires immediate recognition and decisive action because the rear triangle position severely limits your mobility and standard kimura defenses. Unlike defending a kimura from guard or side control where you can grab your own leg or belt, the triangle structure pins your torso and restricts your trapped arm's range of motion. The defender must address both the shoulder lock threat and the underlying positional disadvantage of being in the rear triangle simultaneously. Panicking or focusing exclusively on the kimura grip while ignoring the triangle often accelerates submission rather than creating escape opportunities.\n\nThe defensive strategy centers on preventing the attacker from establishing the full figure-four grip, and if that fails, preventing them from pinning your elbow to your ribs. Your free arm is your primary defensive tool—use it to strip grips, create frames, and assist your trapped arm. Every defensive action must account for the triangle choke threat, meaning you cannot simply straighten your arm to escape the kimura without exposing yourself to the armbar, and you cannot tuck defensively without tightening the choke. Successful defense requires threading between these threats while working to extract your trapped arm from the triangle structure entirely, which resolves both the kimura and the positional disadvantage.\n\nAdvanced defenders recognize that the best defense begins before the kimura is fully established. Identifying the grip attempt early and fighting the wrist control prevents the attacker from ever reaching the figure-four. If caught deeper, the defender must combine grip fighting with rotational escapes that exploit moments when the attacker's hands are occupied with the kimura rather than maintaining the triangle. The goal is to either strip the kimura grip and return to standard rear triangle defense, or use the attacker's submission focus to create enough space to escape the triangle entirely.",
     "key_principles": [
       "Protect your wrist immediately when you feel the attacker's hand reaching for your trapped arm to prevent C-grip establishment",

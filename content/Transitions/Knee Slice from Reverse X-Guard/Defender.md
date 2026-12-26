@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Reverse X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Knee Slice from Reverse X-Guard. Recognition cues, hook retention, guard recovery, and counter-transitions for the bottom player."
+description: "Defending the Knee Slice from Reverse X-Guard, you keep the hooks active. Re-hook behind the knee, frame on their hip or catch Half Guard late."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Knee Slice from Reverse X-Gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Reverse X-Guard Defender",
-  "description": "Complete defensive guide against the Knee Slice from Reverse X-Guard. Recognition cues, hook retention, guard recovery, and counter-transitions for the bottom player.",
+  "description": "Defending the Knee Slice from Reverse X-Guard, you keep the hooks active. Re-hook behind the knee, frame on their hip or catch Half Guard late.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide against the Knee Slice from Reverse X-Gua
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

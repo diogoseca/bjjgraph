@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Unders Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Sweep from Double Unders as the bottom player. Step-by-step mechanics for overhead, lateral bridge, and leg hook sweep variants against pressure passers."
+description: "The Sweep from Double Unders can go overhead, by a side bridge or with a leg hook. Frame on them first, read their weight and commit to one direction."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Sweep from Double Unders as the bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Unders Attacker",
-  "description": "Complete guide to executing the Sweep from Double Unders as the bottom player. Step-by-step mechanics for overhead, lateral bridge, and leg hook sweep variants against pressure passers.",
+  "description": "The Sweep from Double Unders can go overhead, by a side bridge or with a leg hook. Frame on them first, read their weight and commit to one direction.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the Sweep from Double Unders as the bo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "KOB to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Knee on Belly to Mount transition. Step-by-step weight transfer mechanics, grip control, and timing to secure full mount position."
+description: "With KOB to Mount, you drive more weight into the knee and watch their reaction, then swing your base leg over while your grips stay on collar and hip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "KOB to Mount Attacker",
-  "description": "Learn to execute the Knee on Belly to Mount transition. Step-by-step weight transfer mechanics, grip control, and timing to secure full mount position.",
+  "description": "With KOB to Mount, you drive more weight into the knee and watch their reaction, then swing your base leg over while your grips stay on collar and hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

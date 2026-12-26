@@ -4,7 +4,7 @@
 
 ---
 title: "Peterson Roll | BJJ Technique | BJJ Graph"
-description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step execution for reversing position and achieving top control with expert technique."
+description: "The Peterson Roll answers a reach from behind when you are in Turtle. Catch their wrist, post your far arm and shoot your near hip through to roll on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peterson Roll",
-  "description": "Master the Peterson Roll escape from turtle in BJJ. Step-by-step execution for reversing position and achieving top control with expert technique.",
+  "description": "The Peterson Roll answers a reach from behind when you are in Turtle. Catch their wrist, post your far arm and shoot your near hip through to roll on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Peterson Roll", "item": "https://bjjgraph.org/Transitions/Peterson-Roll" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step e
   "@type": "DefinedTerm",
   "name": "Peterson Roll",
   "description": "The Peterson Roll is a wrestling-derived reversal from turtle bottom that traps the opponent's attacking arm and channels their forward pressure into a roll, landing you on top in side control or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

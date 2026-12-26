@@ -1,5 +1,5 @@
 import { test, expect, Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /**
  * THE BOARD WAITS FOR ITS ROWS (v1.422.0; it was "the landing waits for its rows", OPEN2, v1.306.2).
@@ -69,6 +69,7 @@ async function firstMove(page: Page) {
     const m = getComputedStyle(c).transform
     return m === "none" || m === "matrix(1, 0, 0, 1, 0, 0)" ? "still" : "easing"
   }), { message: "premise: a dealt move stands still in the Moves row" }).toBe("still")
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   return page.evaluate(() => {
     const c = document.querySelector(".ng-optionrow [data-tech] [data-choice-execute]")!.closest("[data-tech]") as HTMLElement
     const btn = c.querySelector("[data-choice-execute]")!, b = btn.getBoundingClientRect()

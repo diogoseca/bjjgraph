@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Escape | BJJ Technique | BJJ Graph"
-description: "Learn North-South Escape in BJJ. Step-by-step execution from North-South Bottom to Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The North-South Escape starts with frames, before the chest settles on you. Guard the neck, bridge to your side, put a knee shield in and hip away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn North-South Escape in BJJ. Step-by-step execution from North
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Escape",
-  "description": "Learn North-South Escape in BJJ. Step-by-step execution from North-South Bottom to Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The North-South Escape starts with frames, before the chest settles on you. Guard the neck, bridge to your side, put a knee shield in and hip away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn North-South Escape in BJJ. Step-by-step execution from North
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Escape", "item": "https://bjjgraph.org/Transitions/North-South-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn North-South Escape in BJJ. Step-by-step execution from North
   "@type": "DefinedTerm",
   "name": "North-South Escape",
   "description": "The North-South Escape is a bottom-player guard-recovery sequence that uses forearm frames, an explosive bridge, and a knee-shield insertion to create space beneath a north-south pin and reclaim half or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

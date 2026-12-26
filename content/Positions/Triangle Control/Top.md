@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Triangle Control defense from top in BJJ. Learn escape techniques, posture recovery, and submission defense when caught in opponent's triangle choke."
+description: "Triangle Control Top means you are caught. Keep calm, tuck your chin, hold the trapped elbow tight, work your posture upright and steer their hips."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Master Triangle Control defense from top in BJJ. Learn escape tech
       "name": "What happens if you holding breath or creating tension in neck and shoulders due to panic response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping The correct approach is: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions"
+        "text": "Accelerates fatigue, and reduces problem-solving ability The correct approach is: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions"
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Master Triangle Control defense from top in BJJ. Learn escape tech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control Top",
-  "description": "Master Triangle Control defense from top in BJJ. Learn escape techniques, posture recovery, and submission defense when caught in opponent's triangle choke.",
+  "description": "Triangle Control Top means you are caught. Keep calm, tuck your chin, hold the trapped elbow tight, work your posture upright and steer their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master Triangle Control defense from top in BJJ. Learn escape tech
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Control Top",
-      "item": "https://bjjgraph.org/Positions/Triangle-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Triangle-Control/Top"
     }
   ]
 }
@@ -331,7 +331,7 @@ The defensive hierarchy from Triangle Control Top follows a clear priority seque
 
 ### 4. Holding breath or creating tension in neck and shoulders due to panic response
 
-- ❌ **Consequence**: Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping
+- ❌ **Consequence**: Accelerates fatigue, and reduces problem-solving ability
 - ✅ **Correction**: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions
 
 ### 5. Allowing opponent to control the trapped arm and isolate it across their body

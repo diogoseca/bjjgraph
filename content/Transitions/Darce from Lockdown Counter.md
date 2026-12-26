@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Lockdown Counter | BJJ Technique | BJJ Graph"
-description: "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair with Darce choke setup. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Darce from Lockdown Counter answers the Electric Chair. When the opponent commits to a deep underhook, thread the choking arm and sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Lockdown Counter",
-  "description": "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair with Darce choke setup. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Darce from Lockdown Counter answers the Electric Chair. When the opponent commits to a deep underhook, thread the choking arm and sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce from Lockdown Counter", "item": "https://bjjgraph.org/Transitions/Darce-from-Lockdown-Counter" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair w
   "@type": "DefinedTerm",
   "name": "Darce from Lockdown Counter",
   "description": "Darce from Lockdown Counter is a no-gi front-headlock attack where the top player, trapped in the Electric Chair, threads a Darce choke across the bottom player's exposed neck and over-extended underhook, turning a defensive lockdown bind into a head-and-arm strangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

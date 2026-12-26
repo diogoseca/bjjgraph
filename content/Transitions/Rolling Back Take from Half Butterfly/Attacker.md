@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take from Half Butterfly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Rolling Back Take from Half Butterfly. Master underhook setup, rolling mechanics, hook insertion timing, and back control consolidation from this dynamic guard."
+description: "The Rolling Back Take from Half Butterfly needs an underhook reaching their far hip. Roll as their weight shifts, then lock a seatbelt and both hooks."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Rolling Back Take from Half Butte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take from Half Butterfly Attacker",
-  "description": "Complete attacking guide for the Rolling Back Take from Half Butterfly. Master underhook setup, rolling mechanics, hook insertion timing, and back control consolidation from this dynamic guard.",
+  "description": "The Rolling Back Take from Half Butterfly needs an underhook reaching their far hip. Roll as their weight shifts, then lock a seatbelt and both hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the Rolling Back Take from Half Butte
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

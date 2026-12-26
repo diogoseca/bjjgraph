@@ -1,6 +1,6 @@
 ---
 title: "Narrow their options | BJJ Learning | BJJ Graph"
-description: "Use grips and position to limit a partner’s useful choices without assuming a forced reaction. Practice one clear route and keep control when a different answer appears."
+description: "Funneling uses grips, angle and body position to make some of an opponent's choices difficult. Keep a useful response ready for the choices that remain."
 tags: ["bjj", "strategy", "funneling", "control", "game-planning", "option-reduction"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "funneling", "control", "game-planning", "option-reduc
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Narrow their options",
-  "description": "Use grips and position to limit a partner’s useful choices without assuming a forced reaction. Practice one clear route and keep control when a different answer appears.",
+  "description": "Funneling uses grips, angle and body position to make some of an opponent's choices difficult. Keep a useful response ready for the choices that remain.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Funneling",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "funneling", "control", "game-planning", "option-reduc
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Narrow their options", "item": "https://bjjgraph.org/Learning/Funneling"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "funneling", "control", "game-planning", "option-reduc
   "@type": "DefinedTerm",
   "name": "Narrow their options",
   "description": "Funneling means using control to make some opponent choices difficult while keeping a useful response to the choices that remain.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

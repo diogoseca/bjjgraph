@@ -1,6 +1,6 @@
 {
   "name": "Forward Roll",
-  "description": "Master the Forward Roll escape from Turtle in BJJ. Complete guide to rolling mechanics, guard recovery, and defensive repositioning with attacker and defender perspectives.",
+  "description": "The Forward Roll gets you out of Turtle: tuck your chin, push off both feet and roll diagonally over one shoulder to come up sitting in guard.",
   "tags": [
     "bjj",
     "transition",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Forward Roll Attacker",
-    "description": "How to execute the Forward Roll escape from turtle in BJJ. Step-by-step execution, setup requirements, counters, and training progressions for guard recovery.",
+    "description": "A Forward Roll gets you up from Turtle before back control settles. With chin tucked and hands ahead, push off, roll shoulder to far hip and sit up.",
     "overview": "The Forward Roll from the attacker (executor) perspective is a dynamic escape technique initiated from turtle bottom position. Your goal is to use rolling momentum to transition past your opponent's control and recover to seated guard. The technique exploits windows where the opponent has not fully consolidated back control, using the diagonal rolling path across your shoulder and back to move through their control zone faster than they can follow. Timing is critical: the roll must be initiated when opponent's weight is committed forward or during a grip transition, as rolling against a fully settled opponent with hooks and harness will fail. The forward roll demands precise body mechanics including chin tuck, tight ball position, and explosive leg drive to generate sufficient momentum for a complete rotation. Upon completion, immediate guard establishment with active feet and defensive frames determines whether the escape succeeds or the opponent simply follows through to re-establish control.",
     "key_principles": [
       "Tuck chin to chest to protect the neck and create a smooth rolling surface along the diagonal shoulder-to-hip path",
@@ -423,7 +423,7 @@
   },
   "defender": {
     "name": "Forward Roll Defender",
-    "description": "How to counter the Forward Roll escape from turtle in BJJ. Recognition cues, pursuit techniques, and strategies for maintaining back control or advancing to side control.",
+    "description": "On top of Turtle, you meet the Forward Roll by sprawling on their lower back, riding it with a seat belt or letting go and circling into Side Control.",
     "overview": "As the defender (turtle top player), your goal when the bottom player attempts a forward roll is to either prevent the roll from initiating, follow through the roll to maintain back control, or capitalize on the rolling motion to advance to side control. The forward roll creates a brief window of vulnerability as the bottom player commits their weight forward and temporarily loses their defensive shell. Recognizing the setup cues early gives you the ability to either shut down the attempt before it begins or position yourself to follow the motion and maintain dominant control. The key defensive principle is maintaining chest-to-back connection throughout the opponent's rolling motion rather than letting them roll away from you. If you cannot prevent the roll, your secondary objective is to follow their hips and arrive in a controlling position as they complete the rotation, denying them the seated guard recovery they are seeking.",
     "key_principles": [
       "Maintain constant chest-to-back pressure to feel and respond to any forward weight shift indicating a roll attempt",

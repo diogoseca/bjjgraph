@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Old School | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Old School from half guard bottom. Learn lockdown setup, underhook establishment, and head control for this essential 10th Planet sweep position."
+description: "Half Guard to Old School starts from the bottom with the lockdown. Pump it to disrupt their base, turn to your side, dig a deep underhook and control the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Old School from half guard bottom. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Old School",
-  "description": "Master the Transition to Old School from half guard bottom. Learn lockdown setup, underhook establishment, and head control for this essential 10th Planet sweep position.",
+  "description": "Half Guard to Old School starts from the bottom with the lockdown. Pump it to disrupt their base, turn to your side, dig a deep underhook and control the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Old School from half guard bottom. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Old School", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Old-School" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Transition to Old School from half guard bottom. Learn 
   "@type": "DefinedTerm",
   "name": "Half Guard to Old School",
   "description": "Half Guard to Old School is a lockdown half guard bottom entry where the bottom player chains the lockdown figure-four, a deep underhook, and head control to establish the Old School position and threaten its signature sweep to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

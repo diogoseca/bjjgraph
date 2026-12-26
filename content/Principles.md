@@ -1,6 +1,6 @@
 ---
 title: "Principles | BJJ Concept Guide | BJJ Graph"
-description: "Master fundamental BJJ principles and concepts. Complete guide to leverage, positioning, control, and strategic thinking. Build a deep understanding of the art."
+description: "BJJ principles explain why moves work: base, frames, grips, levers, posture and timing. Each page takes one idea, says where it applies and what goes wrong."
 ---
 
 <!-- Schema Markup for SEO -->
@@ -9,8 +9,8 @@ description: "Master fundamental BJJ principles and concepts. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Principles | BJJ Concept Guide",
-  "description": "Master fundamental BJJ principles and concepts. Complete guide to leverage, positioning, control, and strategic thinking. Build a deep understanding of the art.",
-  "url": "https://bjjgraph.org/principles",
+  "description": "BJJ principles explain why moves work: base, frames, grips, levers, posture and timing. Each page takes one idea, says where it applies and what goes wrong.",
+  "url": "https://bjjgraph.org/Principles",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -30,379 +30,379 @@ description: "Master fundamental BJJ principles and concepts. Complete guide to 
       "@type": "ListItem",
       "position": 1,
       "name": "Action and Reaction",
-      "url": "https://bjjgraph.org/Principles/action-and-reaction"
+      "url": "https://bjjgraph.org/Principles/Action-and-Reaction"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Air Chokes",
-      "url": "https://bjjgraph.org/Principles/air-chokes"
+      "url": "https://bjjgraph.org/Principles/Air-Chokes"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Alignment",
-      "url": "https://bjjgraph.org/Principles/alignment"
+      "url": "https://bjjgraph.org/Principles/Alignment"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Base",
-      "url": "https://bjjgraph.org/Principles/base"
+      "url": "https://bjjgraph.org/Principles/Base"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Blood Chokes",
-      "url": "https://bjjgraph.org/Principles/blood-chokes"
+      "url": "https://bjjgraph.org/Principles/Blood-Chokes"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "Bridge and Shrimp",
-      "url": "https://bjjgraph.org/Principles/bridge-and-shrimp"
+      "url": "https://bjjgraph.org/Principles/Bridge-and-Shrimp"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "Center of Gravity",
-      "url": "https://bjjgraph.org/Principles/center-of-gravity"
+      "url": "https://bjjgraph.org/Principles/Center-of-Gravity"
     },
     {
       "@type": "ListItem",
       "position": 8,
       "name": "Chest Compression",
-      "url": "https://bjjgraph.org/Principles/chest-compression"
+      "url": "https://bjjgraph.org/Principles/Chest-Compression"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "Chin Protection",
-      "url": "https://bjjgraph.org/Principles/chin-protection"
+      "url": "https://bjjgraph.org/Principles/Chin-Protection"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "Clamps",
-      "url": "https://bjjgraph.org/Principles/clamps"
+      "url": "https://bjjgraph.org/Principles/Clamps"
     },
     {
       "@type": "ListItem",
       "position": 11,
       "name": "Collar Control",
-      "url": "https://bjjgraph.org/Principles/collar-control"
+      "url": "https://bjjgraph.org/Principles/Collar-Control"
     },
     {
       "@type": "ListItem",
       "position": 12,
       "name": "Competition Mindset",
-      "url": "https://bjjgraph.org/Principles/competition-mindset"
+      "url": "https://bjjgraph.org/Principles/Competition-Mindset"
     },
     {
       "@type": "ListItem",
       "position": 13,
       "name": "Compression Locks",
-      "url": "https://bjjgraph.org/Principles/compression-locks"
+      "url": "https://bjjgraph.org/Principles/Compression-Locks"
     },
     {
       "@type": "ListItem",
       "position": 14,
       "name": "Connection Principles",
-      "url": "https://bjjgraph.org/Principles/connection-principles"
+      "url": "https://bjjgraph.org/Principles/Connection-Principles"
     },
     {
       "@type": "ListItem",
       "position": 15,
       "name": "Control Maintenance",
-      "url": "https://bjjgraph.org/Principles/control-maintenance"
+      "url": "https://bjjgraph.org/Principles/Control-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 16,
       "name": "Control Point Hierarchy",
-      "url": "https://bjjgraph.org/Principles/control-point-hierarchy"
+      "url": "https://bjjgraph.org/Principles/Control-Point-Hierarchy"
     },
     {
       "@type": "ListItem",
       "position": 17,
       "name": "Cranks",
-      "url": "https://bjjgraph.org/Principles/cranks"
+      "url": "https://bjjgraph.org/Principles/Cranks"
     },
     {
       "@type": "ListItem",
       "position": 18,
       "name": "Cross Face Control",
-      "url": "https://bjjgraph.org/Principles/cross-face-control"
+      "url": "https://bjjgraph.org/Principles/Cross-Face-Control"
     },
     {
       "@type": "ListItem",
       "position": 19,
       "name": "Dealing with Pressure",
-      "url": "https://bjjgraph.org/Principles/dealing-with-pressure"
+      "url": "https://bjjgraph.org/Principles/Dealing-with-Pressure"
     },
     {
       "@type": "ListItem",
       "position": 20,
       "name": "Defensive Concepts",
-      "url": "https://bjjgraph.org/Principles/defensive-concepts"
+      "url": "https://bjjgraph.org/Principles/Defensive-Concepts"
     },
     {
       "@type": "ListItem",
       "position": 21,
       "name": "Distance Control",
-      "url": "https://bjjgraph.org/Principles/distance-control"
+      "url": "https://bjjgraph.org/Principles/Distance-Control"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Dominant Angles",
-      "url": "https://bjjgraph.org/Principles/dominant-angles"
+      "url": "https://bjjgraph.org/Principles/Dominant-Angles"
     },
     {
       "@type": "ListItem",
       "position": 23,
       "name": "Elbow-Knee Connection",
-      "url": "https://bjjgraph.org/Principles/elbow-knee-connection"
+      "url": "https://bjjgraph.org/Principles/Elbow-Knee-Connection"
     },
     {
       "@type": "ListItem",
       "position": 24,
       "name": "Energy Conservation",
-      "url": "https://bjjgraph.org/Principles/energy-conservation"
+      "url": "https://bjjgraph.org/Principles/Energy-Conservation"
     },
     {
       "@type": "ListItem",
       "position": 25,
       "name": "Escape Fundamentals",
-      "url": "https://bjjgraph.org/Principles/escape-fundamentals"
+      "url": "https://bjjgraph.org/Principles/Escape-Fundamentals"
     },
     {
       "@type": "ListItem",
       "position": 26,
       "name": "Flow Rolling",
-      "url": "https://bjjgraph.org/Principles/flow-rolling"
+      "url": "https://bjjgraph.org/Principles/Flow-Rolling"
     },
     {
       "@type": "ListItem",
       "position": 27,
       "name": "Fork Attacks",
-      "url": "https://bjjgraph.org/Principles/fork-attacks"
+      "url": "https://bjjgraph.org/Principles/Fork-Attacks"
     },
     {
       "@type": "ListItem",
       "position": 28,
       "name": "Forward Pressure",
-      "url": "https://bjjgraph.org/Principles/forward-pressure"
+      "url": "https://bjjgraph.org/Principles/Forward-Pressure"
     },
     {
       "@type": "ListItem",
       "position": 29,
       "name": "Frames",
-      "url": "https://bjjgraph.org/Principles/frames"
+      "url": "https://bjjgraph.org/Principles/Frames"
     },
     {
       "@type": "ListItem",
       "position": 30,
       "name": "Grips",
-      "url": "https://bjjgraph.org/Principles/grips"
+      "url": "https://bjjgraph.org/Principles/Grips"
     },
     {
       "@type": "ListItem",
       "position": 31,
       "name": "Guard Passing",
-      "url": "https://bjjgraph.org/Principles/guard-passing"
+      "url": "https://bjjgraph.org/Principles/Guard-Passing"
     },
     {
       "@type": "ListItem",
       "position": 32,
       "name": "Hand Fighting",
-      "url": "https://bjjgraph.org/Principles/hand-fighting"
+      "url": "https://bjjgraph.org/Principles/Hand-Fighting"
     },
     {
       "@type": "ListItem",
       "position": 33,
       "name": "Head Position",
-      "url": "https://bjjgraph.org/Principles/head-position"
+      "url": "https://bjjgraph.org/Principles/Head-Position"
     },
     {
       "@type": "ListItem",
       "position": 34,
       "name": "Hip Escape Mechanics",
-      "url": "https://bjjgraph.org/Principles/hip-escape-mechanics"
+      "url": "https://bjjgraph.org/Principles/Hip-Escape-Mechanics"
     },
     {
       "@type": "ListItem",
       "position": 35,
       "name": "Hip Pressure",
-      "url": "https://bjjgraph.org/Principles/hip-pressure"
+      "url": "https://bjjgraph.org/Principles/Hip-Pressure"
     },
     {
       "@type": "ListItem",
       "position": 36,
       "name": "Hooks",
-      "url": "https://bjjgraph.org/Principles/hooks"
+      "url": "https://bjjgraph.org/Principles/Hooks"
     },
     {
       "@type": "ListItem",
       "position": 37,
       "name": "Hyperextension",
-      "url": "https://bjjgraph.org/Principles/hyperextension"
+      "url": "https://bjjgraph.org/Principles/Hyperextension"
     },
     {
       "@type": "ListItem",
       "position": 38,
       "name": "Inside Position",
-      "url": "https://bjjgraph.org/Principles/inside-position"
+      "url": "https://bjjgraph.org/Principles/Inside-Position"
     },
     {
       "@type": "ListItem",
       "position": 39,
       "name": "Kuzushi",
-      "url": "https://bjjgraph.org/Principles/kuzushi"
+      "url": "https://bjjgraph.org/Principles/Kuzushi"
     },
     {
       "@type": "ListItem",
       "position": 40,
       "name": "Leg Entanglement",
-      "url": "https://bjjgraph.org/Principles/leg-entanglement"
+      "url": "https://bjjgraph.org/Principles/Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 41,
       "name": "Levers",
-      "url": "https://bjjgraph.org/Principles/levers"
+      "url": "https://bjjgraph.org/Principles/Levers"
     },
     {
       "@type": "ListItem",
       "position": 42,
       "name": "Limb Isolation",
-      "url": "https://bjjgraph.org/Principles/limb-isolation"
+      "url": "https://bjjgraph.org/Principles/Limb-Isolation"
     },
     {
       "@type": "ListItem",
       "position": 43,
       "name": "Making Smaller Circles",
-      "url": "https://bjjgraph.org/Principles/making-smaller-circles"
+      "url": "https://bjjgraph.org/Principles/Making-Smaller-Circles"
     },
     {
       "@type": "ListItem",
       "position": 44,
       "name": "Maximum Efficiency Principle",
-      "url": "https://bjjgraph.org/Principles/maximum-efficiency-principle"
+      "url": "https://bjjgraph.org/Principles/Maximum-Efficiency-Principle"
     },
     {
       "@type": "ListItem",
       "position": 45,
       "name": "Microing",
-      "url": "https://bjjgraph.org/Principles/microing"
+      "url": "https://bjjgraph.org/Principles/Microing"
     },
     {
       "@type": "ListItem",
       "position": 46,
       "name": "Position Chains",
-      "url": "https://bjjgraph.org/Principles/position-chains"
+      "url": "https://bjjgraph.org/Principles/Position-Chains"
     },
     {
       "@type": "ListItem",
       "position": 47,
       "name": "Position-Over-Submission Approach",
-      "url": "https://bjjgraph.org/Principles/position-over-submission-approach"
+      "url": "https://bjjgraph.org/Principles/Position-Over-Submission-Approach"
     },
     {
       "@type": "ListItem",
       "position": 48,
       "name": "Positional Hierarchy",
-      "url": "https://bjjgraph.org/Principles/positional-hierarchy"
+      "url": "https://bjjgraph.org/Principles/Positional-Hierarchy"
     },
     {
       "@type": "ListItem",
       "position": 49,
       "name": "Positional Sparring",
-      "url": "https://bjjgraph.org/Principles/positional-sparring"
+      "url": "https://bjjgraph.org/Principles/Positional-Sparring"
     },
     {
       "@type": "ListItem",
       "position": 50,
       "name": "Posts",
-      "url": "https://bjjgraph.org/Principles/posts"
+      "url": "https://bjjgraph.org/Principles/Posts"
     },
     {
       "@type": "ListItem",
       "position": 51,
       "name": "Posture",
-      "url": "https://bjjgraph.org/Principles/posture"
+      "url": "https://bjjgraph.org/Principles/Posture"
     },
     {
       "@type": "ListItem",
       "position": 52,
       "name": "Pressure",
-      "url": "https://bjjgraph.org/Principles/pressure"
+      "url": "https://bjjgraph.org/Principles/Pressure"
     },
     {
       "@type": "ListItem",
       "position": 53,
       "name": "Rotational Breaks",
-      "url": "https://bjjgraph.org/Principles/rotational-breaks"
+      "url": "https://bjjgraph.org/Principles/Rotational-Breaks"
     },
     {
       "@type": "ListItem",
       "position": 54,
       "name": "Shoulder Pressure",
-      "url": "https://bjjgraph.org/Principles/shoulder-pressure"
+      "url": "https://bjjgraph.org/Principles/Shoulder-Pressure"
     },
     {
       "@type": "ListItem",
       "position": 55,
       "name": "Sleeve Control",
-      "url": "https://bjjgraph.org/Principles/sleeve-control"
+      "url": "https://bjjgraph.org/Principles/Sleeve-Control"
     },
     {
       "@type": "ListItem",
       "position": 56,
       "name": "Structure",
-      "url": "https://bjjgraph.org/Principles/structure"
+      "url": "https://bjjgraph.org/Principles/Structure"
     },
     {
       "@type": "ListItem",
       "position": 57,
       "name": "Submission Chains",
-      "url": "https://bjjgraph.org/Principles/submission-chains"
+      "url": "https://bjjgraph.org/Principles/Submission-Chains"
     },
     {
       "@type": "ListItem",
       "position": 58,
       "name": "Submission Defense",
-      "url": "https://bjjgraph.org/Principles/submission-defense"
+      "url": "https://bjjgraph.org/Principles/Submission-Defense"
     },
     {
       "@type": "ListItem",
       "position": 59,
       "name": "Timing and Rhythm",
-      "url": "https://bjjgraph.org/Principles/timing-and-rhythm"
+      "url": "https://bjjgraph.org/Principles/Timing-and-Rhythm"
     },
     {
       "@type": "ListItem",
       "position": 60,
       "name": "Torque",
-      "url": "https://bjjgraph.org/Principles/torque"
+      "url": "https://bjjgraph.org/Principles/Torque"
     },
     {
       "@type": "ListItem",
       "position": 61,
       "name": "Transition Management",
-      "url": "https://bjjgraph.org/Principles/transition-management"
+      "url": "https://bjjgraph.org/Principles/Transition-Management"
     },
     {
       "@type": "ListItem",
       "position": 62,
       "name": "Wedges",
-      "url": "https://bjjgraph.org/Principles/wedges"
+      "url": "https://bjjgraph.org/Principles/Wedges"
     },
     {
       "@type": "ListItem",
       "position": 63,
       "name": "Whizzer Control",
-      "url": "https://bjjgraph.org/Principles/whizzer-control"
+      "url": "https://bjjgraph.org/Principles/Whizzer-Control"
     }
   ]
 }
@@ -423,13 +423,13 @@ description: "Master fundamental BJJ principles and concepts. Complete guide to 
       "@type": "ListItem",
       "position": 2,
       "name": "Principles",
-      "item": "https://bjjgraph.org/principles"
+      "item": "https://bjjgraph.org/Principles"
     }
   ]
 }
 </script>
 
-Master fundamental BJJ principles and concepts. Complete guide to leverage, positioning, control, and strategic thinking. Build a deep understanding of the art.
+BJJ principles explain why moves work: base, frames, grips, levers, posture and timing. Each page takes one idea, says where it applies and what goes wrong.
 
 
 

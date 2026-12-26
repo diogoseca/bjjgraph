@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Monoplata from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Monoplata from Mount centers on the leg swinging over your head. Grab it with your free hand, or bridge toward the trapped arm as it threads."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to defend against Monoplata from Mount in BJJ. Recognition, es
     {
       "@type": "HowToStep",
       "name": "Turn toward the trapped arm and clasp both hands together to prevent arm extension",
-      "text": "When the figure-four is partially or fully closed and you cannot prevent the lock from forming—this is your last-resort defense If successful: Prevents the attacker from extending your arm and applying full rotational pressure. Creates a stalemate where attacker must break your grip before finishing, buying time for further escape attempts",
+      "text": "When the figure-four is closing and no pressure has begun—this is your last-resort defense; once their hips push, tap If successful: Prevents the attacker from extending your arm and applying full rotational pressure. Creates a stalemate where attacker must break your grip before finishing, buying time for further escape attempts",
       "position": 3
     }
   ],
@@ -77,7 +77,7 @@ description: "How to defend against Monoplata from Mount in BJJ. Recognition, es
       "name": "How does early monoplata defense differ from late, and why does timing decide which you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early-stage defense (before the figure-four closes) focuses on prevention: grabbing the threading leg, bridging to disrupt the transition, and keeping your arm from being isolated. These defenses have high success rates because they attack the technique before it reaches completion. Late-stage defense (figure-four locked) shifts to damage mitigation: clasping hands to prevent arm extension, turning toward the trapped arm to reduce leverage, and preparing to tap. Late-stage escapes are low-percentage because the mechanical advantage strongly favors the attacker once the lock is complete."
+        "text": "Early-stage defense (before the figure-four closes) focuses on prevention: grabbing the threading leg, bridging to disrupt the transition, and keeping your arm from being isolated. These defenses have high success rates because they attack the technique before it reaches completion. Late-stage defense (figure-four locked) leaves one thing while no pressure has begun: clasp your hands and turn toward the trapped arm. As soon as their hips push, tap. Late-stage escapes are low-percentage because the mechanical advantage strongly favors the attacker once the lock is complete."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against Monoplata from Mount in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Mount Defender",
-  "description": "How to defend against Monoplata from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Monoplata from Mount centers on the leg swinging over your head. Grab it with your free hand, or bridge toward the trapped arm as it threads.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against Monoplata from Mount in BJJ. Recognition, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Mount",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount/Defender"
     }
   ]
 }
@@ -257,7 +257,7 @@ Successful defense requires understanding that the monoplata becomes exponential
 
 ### 3. Turn toward the trapped arm and clasp both hands together to prevent arm extension
 
-- **When to use**: When the figure-four is partially or fully closed and you cannot prevent the lock from forming—this is your last-resort defense
+- **When to use**: When the figure-four is closing and no pressure has begun—this is your last-resort defense; once their hips push, tap
 - **Targets**: [[Positions/Mount]]
 - **If successful**: Prevents the attacker from extending your arm and applying full rotational pressure. Creates a stalemate where attacker must break your grip before finishing, buying time for further escape attempts
 - **Risk**: The attacker can use hip pressure and leg squeeze to gradually break the grip. This defense only delays the submission rather than escaping it. You must transition to a positional escape while maintaining the grip
@@ -273,8 +273,8 @@ Successful defense requires understanding that the monoplata becomes exponential
 <p class="section-subtitle">How do you escape Monoplata from Mount?</p>
 
 - Bridge and roll toward the trapped arm side when the attacker is mid-transition with their leg over your head, using their compromised base to reverse position and recover to closed guard
-- Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard
-- If the attacker commits fully to the monoplata and rolls to their side for finishing pressure, follow the roll and scramble to turtle position, then work to recover guard from turtle
+- Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard; once their hips push, tap
+- If the attacker rolls to their side while the lock is still open, follow the roll and scramble to turtle position, then work to recover guard from turtle
 
 
 </section>
@@ -335,7 +335,7 @@ Partner walks through the monoplata setup at slow speed from mount while you pra
 Partner performs the monoplata setup at moderate speed while you practice specific defensive responses: grabbing the threading leg before the figure-four closes, timing bridges during the leg swing transition, and recovering your isolated arm before the thread begins. Partner provides 30-50% resistance and resets after each defensive attempt. Build automatic responses to each stage of the setup.
 
 **Phase 3: Late-Stage Survival and Tap Recognition** - Defending when the figure-four is partially or fully closed
-Start with the figure-four partially established and practice late-stage defenses: hand clasping to prevent extension, turning toward the trapped arm, and hip escaping to create space. Partner applies gradual pressure so you learn to recognize when defense is still viable versus when tapping is the correct decision. Develop the judgment to distinguish between defensible and indefensible positions. Emphasize that tapping to a locked monoplata is always the correct choice.
+Start with the figure-four partially established and practice late-stage defenses: hand clasping to prevent extension, turning toward the trapped arm, and hip escaping to create space. Then the partner closes the lock and pushes slowly with the hips; tap as soon as you feel the push. Emphasize that tapping to a locked monoplata is always the correct choice.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar defense reactions to secure a high-percentage triangle choke from armbar control."
+description: "Triangle from Armbar answers clasped hands, a bent arm or stacking. Keep the arm, uncross your legs, swing one behind their neck and lock the triangle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Armbar",
-  "description": "Master the Triangle from Armbar transition in BJJ. Exploit armbar defense reactions to secure a high-percentage triangle choke from armbar control.",
+  "description": "Triangle from Armbar answers clasped hands, a bent arm or stacking. Keep the arm, uncross your legs, swing one behind their neck and lock the triangle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Armbar", "item": "https://bjjgraph.org/Transitions/Triangle-from-Armbar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar 
   "@type": "DefinedTerm",
   "name": "Triangle from Armbar",
   "description": "Triangle from Armbar is a submission-chain transition that weaponizes the opponent's armbar defense—clasped hands, bent arm, or forward stacking—by swinging a leg behind their neck to convert a stalled armbar into a locked triangle choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Through Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master pressure passing through Squid Guard in BJJ. Systematic approach to neutralizing lapel control and advancing to half guard using weight and posture."
+description: "Pressure Through Squid Guard loosens the lapel wrap gradually. Base wide, hold their free hand, drive your shoulder in and collapse the guard into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master pressure passing through Squid Guard in BJJ. Systematic app
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Through Squid Guard",
-  "description": "Master pressure passing through Squid Guard in BJJ. Systematic approach to neutralizing lapel control and advancing to half guard using weight and posture.",
+  "description": "Pressure Through Squid Guard loosens the lapel wrap gradually. Base wide, hold their free hand, drive your shoulder in and collapse the guard into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master pressure passing through Squid Guard in BJJ. Systematic app
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Through Squid Guard", "item": "https://bjjgraph.org/Transitions/Pressure-Through-Squid-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master pressure passing through Squid Guard in BJJ. Systematic app
   "@type": "DefinedTerm",
   "name": "Pressure Through Squid Guard",
   "description": "Pressure Through Squid Guard is a top-player guard pass that aligns weight behind the bottom player's lapel tension and drives sustained shoulder compression to collapse the Squid Guard's hook-and-lapel structure into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

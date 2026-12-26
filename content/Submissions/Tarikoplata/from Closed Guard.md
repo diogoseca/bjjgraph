@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks."
+description: "With the Tarikoplata from Closed Guard, you first set an Omoplata. Then take the wrist, angle your hips, turn the wrist and slowly extend into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata from Closed Guard",
-  "description": "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks.",
+  "description": "With the Tarikoplata from Closed Guard, you first set an Omoplata. Then take the wrist, angle your hips, turn the wrist and slowly extend into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Tarikoplata from Closed Guard", "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Tarikoplata from Closed Guard", "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@type": "DefinedTerm",
   "name": "Tarikoplata from Closed Guard",
   "description": "The Tarikoplata from Closed Guard is a compound shoulder lock that augments an omoplata with wrist control and rotation, trapping the opponent's arm while torquing the wrist to attack the shoulder joint and rotator cuff from the bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -220,7 +220,7 @@ The Tarikoplata is an advanced shoulder lock submission that combines the mechan
 
 - **Drive Hips Forward**: Slowly extend your hips forward and upward, driving into the opponent's shoulder while maintaining w...
 
-- **Final Pressure**: Continue hip extension while maintaining wrist rotation until opponent taps. The finish requires coo...
+- **Final Pressure**: Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there...
 
 - **Immediate Release Protocol**: Upon tap signal, immediately release wrist grip first, then gradually remove leg from shoulder. Allo...
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Leg Extraction Pass. Learn to retain leg entanglements, re-pummel hooks, and prevent the top player from advancing position."
+description: "Stopping the Leg Extraction Pass, you hold the heel and put each cleared hook back. Threaten a sweep, a heel hook or ankle lock, or move to the saddle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Leg Extraction Pass. Learn to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Pass Defender",
-  "description": "Complete defensive guide against the Leg Extraction Pass. Learn to retain leg entanglements, re-pummel hooks, and prevent the top player from advancing position.",
+  "description": "Stopping the Leg Extraction Pass, you hold the heel and put each cleared hook back. Threaten a sweep, a heel hook or ankle lock, or move to the saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide against the Leg Extraction Pass. Learn to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

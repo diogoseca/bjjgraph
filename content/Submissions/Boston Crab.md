@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab | BJJ Submission Family | BJJ Graph"
-description: "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%."
+description: "The Boston Crab comes from catch wrestling. Both legs are trapped from behind and the lower back is bent, and many competitions restrict it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Boston Crab",
-  "description": "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+  "description": "The Boston Crab comes from catch wrestling. Both legs are trapped from behind and the lower back is bent, and many competitions restrict it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Boston Crab", "item": "https://bjjgraph.org/Submissions/Boston-Crab" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@type": "DefinedTerm",
   "name": "Boston Crab",
   "description": "The Boston Crab is a catch-wrestling spinal compression submission in which the attacker traps both of an opponent's legs from behind and sits back, bowing their lumbar spine and hip flexors into a forced, painful arch until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -183,7 +183,7 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 
 - **Single Leg Boston Crab**: Control only one leg while applying similar sitting-back pressure. Less effective as submission but useful for control and transitions. Opponent has one leg free to defend but the spinal pressure is still present. Often used as transitional control in catch wrestling. (When to use: When opponent defends one leg successfully or when you want control position rather than immediate submission. Allows for easier transitions to other leg attacks.)
 - **Boston Crab from Back Mount**: From full back control with hooks, transition to leg control by removing hooks and capturing ankles while opponent is flattened. Step over their body while maintaining some back control elements. More seamless entry but requires giving up back control position. (When to use: When opponent defends rear naked choke attempts effectively and keeps chin protected. Transition to Boston Crab as alternative finishing option when back control is secure but traditional chokes unavailable.)
-- **Elevated Boston Crab (Walls of Jericho)**: From standard Boston Crab position, instead of sitting back, stand up while maintaining leg control and create extreme spinal arch. Opponent's entire weight creates the pressure. Significantly more dangerous and requires extreme control and communication. Rarely used in BJJ due to injury risk. (When to use: Only in professional wrestling contexts or advanced catch wrestling with highly experienced training partners who understand the risks. Not recommended for standard BJJ training.)
+- **Elevated Boston Crab (Walls of Jericho)**: From standard Boston Crab position, instead of sitting back, the attacker stands up with both legs, and the opponent's entire weight bends the lower back at once. There is no slow way to do it and no point where you can stop. It is described here so that you recognize it: do not do it, and tap as soon as somebody starts to stand up with your legs. (When to use: Never, neither in training nor in competition. It belongs to professional wrestling shows, where both people work together.)
 - **Boston Crab from Turtle Spin**: As opponent spins out of turtle to re-guard, capture their legs during the spinning motion before they complete the guard recovery. Use their momentum to facilitate stepping over their body. Timing-based entry that capitalizes on opponent's movement. (When to use: When opponent uses rolling or spinning turtle escapes. Anticipate the leg exposure during their escape attempt and intercept with leg grips.)
 
 

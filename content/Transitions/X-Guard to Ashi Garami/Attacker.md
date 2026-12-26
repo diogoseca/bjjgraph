@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute X-Guard to Ashi Transition in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "X-Guard to Ashi Garami is timed to them pulling their trapped leg back. Shrimp away from the free leg, cup the heel and close in toward ankle lock attacks."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute X-Guard to Ashi Transition in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Ashi Garami Attacker",
-  "description": "How to execute X-Guard to Ashi Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "X-Guard to Ashi Garami is timed to them pulling their trapped leg back. Shrimp away from the free leg, cup the heel and close in toward ankle lock attacks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute X-Guard to Ashi Transition in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

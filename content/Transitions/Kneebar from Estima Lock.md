@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Estima Lock | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts into devastating kneebar attacks through hip repositioning and chain attacks."
+description: "Kneebar from Estima Lock starts when they defend the footlock. You let go of the foot, hold the thigh and swing your hips across their knee for the kneebar."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Estima Lock",
-  "description": "Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts into devastating kneebar attacks through hip repositioning and chain attacks.",
+  "description": "Kneebar from Estima Lock starts when they defend the footlock. You let go of the foot, hold the thigh and swing your hips across their knee for the kneebar.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar from Estima Lock", "item": "https://bjjgraph.org/Transitions/Kneebar-from-Estima-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footl
   "@type": "DefinedTerm",
   "name": "Kneebar from Estima Lock",
   "description": "Kneebar from Estima Lock is a leg-lock chain attack that converts a defended inverted footlock into a knee hyperextension by switching the hips from the ankle to across the opponent's knee while maintaining continuous leg isolation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -190,9 +190,9 @@ The technical execution requires precise hip placement perpendicular to the oppo
   - Consequence: Opponent immediately extracts their leg through the momentary loss of control and recovers to open guard, wasting the transition opportunity entirely
   - Correction: Execute the grip change as one fluid motion—begin wrapping the thigh before fully releasing the foot, overlapping control points so there is never a moment without leg contact
 
-- **Placing hips too high on the thigh instead of directly across the knee joint**
+- **Placing hips too high on the thigh instead of just above the kneecap**
   - Consequence: No hyperextension leverage on the knee because the fulcrum point is above the joint, allowing the opponent to bend their knee freely and escape or create defensive frames
-  - Correction: Ensure your hip bone lands directly on the crease of the opponent's knee so that your bridge creates direct hyperextension pressure through the joint itself
+  - Correction: Ensure your hip bone lands just above the opponent's kneecap so that your bridge creates direct hyperextension pressure through the joint itself
 
 - **Failing to control the opponent's free leg before committing to the hip switch**
   - Consequence: Opponent's free leg pushes your hips away during the transition, preventing you from completing the repositioning and often resulting in full guard recovery
@@ -257,13 +257,13 @@ The technical execution requires precise hip placement perpendicular to the oppo
 ## Variations
 
 
-**Rolling Kneebar Entry**: When the opponent creates significant distance during their Estima Lock defense, the attacker rolls through while maintaining leg control, using momentum to clear the opponent's defensive frames and land in kneebar position on the far side. The roll maintains continuous leg contact and arrives at a belly-down kneebar finish position. (When to use: When the opponent pushes hard with their free leg creating space that makes a static hip switch difficult, or when the opponent begins sitting up aggressively and the attacker needs to use momentum to overcome their defensive frames.)
+**Rolling Kneebar Entry**: When the opponent creates significant distance during their Estima Lock defense, the attacker rolls through while maintaining leg control, using momentum to clear the opponent's defensive frames and land in kneebar position on the far side. The roll maintains continuous leg contact and arrives at a belly-down kneebar position. Keep your hips off the knee during the roll; extend slowly only after you have arrived. (When to use: When the opponent pushes hard with their free leg creating space that makes a static hip switch difficult, or when the opponent begins sitting up aggressively and the attacker needs to use momentum to overcome their defensive frames.)
 
 
 **Backstep Kneebar Entry**: Instead of a direct hip switch, the attacker uses a backstep motion to clear the trapped leg, stepping their far leg over the opponent's body while maintaining knee-level control. This creates an angle change that bypasses the opponent's free leg defense and arrives at kneebar control from a standing or kneeling position perpendicular to the opponent's body. (When to use: When the opponent's free leg is actively blocking the direct hip repositioning path, or when the attacker has good base and can use a standing transition rather than a ground-level hip switch to reach kneebar position.)
 
 
-**Calf Slicer Combination**: During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression. (When to use: When the opponent successfully defends the kneebar by bending their knee deeply, creating a secondary submission threat that forces them back into kneebar vulnerability.)
+**Calf Slicer Combination**: During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression. Press slowly, only until the slack is gone, and hold there for the tap. (When to use: When the opponent successfully defends the kneebar by bending their knee deeply, creating a secondary submission threat that forces them back into kneebar vulnerability.)
 
 
 

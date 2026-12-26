@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Learn the D'Arce head-and-arm choke from Side Control, including the rolling Marce finish, early defenses, and progressive partner practice."
+description: "The Darce Choke from Side Control passes your arm under an armpit and round the neck as they turn or frame. The Marce version rolls onto your shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the D'Arce head-and-arm choke from Side Control, including t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Side Control",
-  "description": "Learn the D\u0027Arce head-and-arm choke from Side Control, including the rolling Marce finish, early defenses, and progressive partner practice.",
+  "description": "The Darce Choke from Side Control passes your arm under an armpit and round the neck as they turn or frame. The Marce version rolls onto your shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the D'Arce head-and-arm choke from Side Control, including t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Learn the D'Arce head-and-arm choke from Side Control, including t
   "@type": "DefinedTerm",
   "name": "Darce Choke from Side Control",
   "description": "The D'Arce Choke from Side Control traps the opponent's arm beside their neck with an under-armpit thread and figure-four grip; the named Marce variation finishes by rolling onto the shoulder while retaining that connection.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -241,7 +241,7 @@ The same family is taught from front headlock and half-guard exchanges. This ent
 
 - **Choose the finishing angle**: Maintain the connection as you adjust your body angle. For Marce, move hip to hip and roll onto the ...
 
-- **Apply and release progressively**: Close the elbows and add gradual pressure through the connected head-and-arm structure. Open the gri...
+- **Apply and release progressively**: Close the elbows and add gradual pressure through the connected head-and-arm structure. Once the loo...
 
 
 ### Common Mistakes

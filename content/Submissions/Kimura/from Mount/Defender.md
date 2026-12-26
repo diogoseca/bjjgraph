@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Under a Mount Kimura, hold your belt, pants or other wrist so the arm cannot turn. Bridge toward the trapped side or hip away to get half guard."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
     {
       "@type": "HowToStep",
       "name": "Roll toward the trapped arm to relieve rotational pressure and force a scramble",
-      "text": "As a last resort when the submission is deep and grip defense has failed - the roll relieves shoulder pressure If successful: Relieves immediate submission danger, though attacker may follow to back control or maintain Kimura grip from top",
+      "text": "As a last resort when grip defense has failed but the rotation has not begun; once it turns and you cannot stop it, tap If successful: Relieves immediate submission danger, though attacker may follow to back control or maintain Kimura grip from top",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
       "name": "Kimura from mount, defending: at what point do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap when the attacker has established proper perpendicular angle, your grip defense has been broken, your elbow has been elevated to ribcage height, and the circular rotation driving your hand down toward your hip and lower back has begun with your hand past the midpoint of the arc. At this stage, the mechanical advantage is overwhelmingly in the attacker's favor and continued resistance risks rotator cuff tears, shoulder dislocation, or labrum damage. Tapping early preserves your training longevity. There is no shame in tapping to a properly executed Kimura - the mistake was allowing the position to reach this stage, not the decision to tap."
+        "text": "You should tap when your grip defense has been broken, your elbow is lifted and you cannot stop the rotation. Do not wait until your hand is past the midpoint of the arc: from there, the mechanical advantage is overwhelmingly in the attacker's favor and continued resistance risks rotator cuff tears, shoulder dislocation, or labrum damage. Tapping early preserves your training longevity. There is no shame in tapping to a properly executed Kimura - the mistake was allowing the position to reach this stage, not the decision to tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Mount Defender",
-  "description": "How to defend against Kimura from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Under a Mount Kimura, hold your belt, pants or other wrist so the arm cannot turn. Bridge toward the trapped side or hip away to get half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount/Defender"
     }
   ]
 }
@@ -257,7 +257,7 @@ From a positional standpoint, the defender must balance the urgency of Kimura de
 - Time defensive movements to coincide with the attacker's weight shifts during submission setup
 - Never straighten the trapped arm to escape - this creates an immediate armbar opportunity
 - Integrate Kimura defense with mount escape mechanics to address both threats simultaneously
-- Recognize the point of no return - if the arm is fully rotated with proper angle, tap immediately to prevent injury
+- Recognize the point of no return - once you cannot stop the rotation, tap immediately to prevent injury
 
 
 </section>
@@ -293,7 +293,7 @@ From a positional standpoint, the defender must balance the urgency of Kimura de
 
 ### 4. Roll toward the trapped arm to relieve rotational pressure and force a scramble
 
-- **When to use**: As a last resort when the submission is deep and grip defense has failed - the roll relieves shoulder pressure
+- **When to use**: As a last resort when grip defense has failed but the rotation has not begun; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves immediate submission danger, though attacker may follow to back control or maintain Kimura grip from top
 - **Risk**: Attacker follows the roll and takes back control with hooks, maintaining the Kimura grip for continued attack
@@ -381,7 +381,7 @@ Partner establishes mount and slowly works through the Kimura setup sequence at 
 Partner establishes the figure-four grip from mount at 50% resistance. Practice gripping belt, pants, clasping hands, and gripping opposite shoulder to prevent rotation. Partner works to break grips while you maintain defensive connection. Develop awareness of which grip options are available based on gi versus no-gi and hand positioning. 3-minute rounds alternating roles.
 
 **Phase 3: Integrated Escape and Defense** - Combining Kimura grip defense with mount escape mechanics under progressive resistance
-Partner attacks Kimura from mount at 50-75% resistance. Practice the combined defense: grip defense with one hand while hip escaping with the other, timing bridges during the attacker's angle shifts, and rolling toward the trapped arm as a last resort. Focus on reading the attacker's weight distribution to identify escape windows. 3-minute rounds with increasing resistance.
+Partner attacks Kimura from mount at 50-75% resistance. Practice the combined defense: grip defense with one hand while hip escaping with the other, timing bridges during the attacker's angle shifts, and rolling toward the trapped arm as a last resort. Focus on reading the attacker's weight distribution to identify escape windows. 3-minute rounds with increasing resistance. Roll only before the arm turns; once it turns and you cannot stop it, tap.
 
 **Phase 4: Live Positional Sparring** - Full-resistance defense and escape against committed Kimura attacks from mount
 Full-resistance positional sparring starting from mount with the top player specifically hunting the Kimura. Bottom player works all defensive options including prevention, grip defense, bridge-and-roll, hip escape, and rolling defense. Track escape rate and identify which defensive stage fails most frequently. 3-minute rounds with role switching. Debrief after each round to analyze defensive decision-making.

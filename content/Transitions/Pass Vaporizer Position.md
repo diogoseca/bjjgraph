@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Vaporizer Position | BJJ Technique | BJJ Graph"
-description: "Master passing the Vaporizer position in BJJ. Step-by-step guide to clearing the lockdown, countering whip-up pressure, and establishing side control top."
+description: "Pass Vaporizer Position fights the underhook and the lockdown together. Set a deep whizzer, point your trapped knee to the mat and work your heel free to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the Vaporizer position in BJJ. Step-by-step guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Vaporizer Position",
-  "description": "Master passing the Vaporizer position in BJJ. Step-by-step guide to clearing the lockdown, countering whip-up pressure, and establishing side control top.",
+  "description": "Pass Vaporizer Position fights the underhook and the lockdown together. Set a deep whizzer, point your trapped knee to the mat and work your heel free to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing the Vaporizer position in BJJ. Step-by-step guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Vaporizer Position", "item": "https://bjjgraph.org/Transitions/Pass-Vaporizer-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master passing the Vaporizer position in BJJ. Step-by-step guide t
   "@type": "DefinedTerm",
   "name": "Pass Vaporizer Position",
   "description": "Pass Vaporizer Position is the top player's escape from the 10th Planet Vaporizer, neutralizing the underhook and degrading the lockdown through controlled leg circulation to extract the trapped leg and establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

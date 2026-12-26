@@ -1,6 +1,6 @@
 {
   "name": "Angle Change Escape",
-  "description": "Angle Change Escape from Gogoplata Control. Lateral movement defense to relieve throat pressure. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns the shin off your throat, so the head comes free into Half Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -83,7 +83,7 @@
   ],
   "attacker": {
     "name": "Angle Change Escape Attacker",
-    "description": "How to execute Angle Change Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Angle Change Escape frees you from a gogoplata. Turn your chin to breathe, hold their hip, drive sideways toward the attacking leg and pull your head out.",
     "overview": "The Angle Change Escape represents a systematic defensive response to Gogoplata Control that exploits the positional vulnerability created by the bottom player's shin-across-throat configuration. Rather than attempting to pull straight back against the closed-loop system of the gogoplata, this technique utilizes lateral movement to change the angle of the shin relative to the trachea, reducing compression and creating space for extraction.\n\nThis escape capitalizes on the geometric reality that the gogoplata's effectiveness depends on perpendicular shin alignment against the throat. By changing angles laterally while maintaining base, the defender converts the perpendicular pressure into tangential contact that allows breathing and systematic head extraction. The technique requires calm execution under pressure and understanding that explosive movements typically worsen the position.\n\nStrategically, the Angle Change Escape serves as a medium-resistance pathway between emergency explosive escapes and systematic technical extraction. It provides a reliable option when the defender has time to work methodically but faces a competent bottom player who maintains hip elevation and foot-behind-head control. The escape naturally transitions to half guard when successful, providing the defender an opportunity to recover and reset rather than remaining in immediate submission danger.",
     "key_principles": [
       "Lateral movement changes shin angle from perpendicular to tangential, reducing throat compression immediately",
@@ -290,7 +290,7 @@
       },
       {
         "question": "What determines whether angle change escape or emergency tuck-and-roll is appropriate?",
-        "answer": "Assess breathing restriction, opponent's hip elevation, and foot depth behind your head. If you can breathe and opponent's control is inconsistent, angle change is viable. If breathing is severely restricted or position is fully locked, emergency explosive escape may be necessary despite its risks.",
+        "answer": "Assess breathing restriction, opponent's hip elevation, and foot depth behind your head. If you can breathe and opponent's control is inconsistent, angle change is viable. If breathing is severely restricted or the position is fully locked, the emergency roll is the only escape left, and it gets one try: if it does not relieve the pressure at once, tap.",
         "answer_line": "Breathing and control severity",
         "distractors": {
           "plausible": [
@@ -359,12 +359,12 @@
         }
       }
     ],
-    "safety_considerations": "The Angle Change Escape occurs under active submission threat, requiring careful attention to safety protocols. Never train this technique at full resistance without establishing clear tap signals with your partner. The gogoplata attacks both airway and blood flow simultaneously, so recognize that your assessment time may be shorter than with pure blood chokes. If breathing becomes severely restricted during training, tap immediately rather than attempting to complete the escape - safety takes priority over technique development. Partners establishing the gogoplata should apply gradual progressive pressure, never explosive cranking that prevents safe tap response. During live drilling, establish verbal check-ins where the bottom player asks 'okay?' periodically. Avoid training this escape when fatigued, as compromised judgment under choking pressure increases injury risk. If you experience throat soreness, voice changes, or difficulty swallowing after training, seek medical evaluation before continuing.",
+    "safety_considerations": "The Angle Change Escape occurs under active submission threat, requiring careful attention to safety protocols. Never train this technique at full resistance without establishing clear tap signals with your partner. The gogoplata attacks both airway and blood flow simultaneously, so you have less time than with pure blood chokes. If the pressure on your throat or neck grows and you cannot relieve it, tap immediately rather than attempting to complete the escape - safety takes priority over technique development. Partners establishing the gogoplata should apply gradual progressive pressure, never explosive cranking that prevents safe tap response. During live drilling, establish verbal check-ins where the bottom player asks 'okay?' periodically. Avoid training this escape when fatigued, as compromised judgment under choking pressure increases injury risk. If you experience throat soreness, voice changes, or difficulty swallowing after training, seek medical evaluation before continuing.",
     "clips": []
   },
   "defender": {
     "name": "Angle Change Escape Defender",
-    "description": "How to defend against Angle Change Escape in BJJ. Recognition cues, defensive options, and escape strategies from the gogoplata holder's perspective.",
+    "description": "Defending the Angle Change Escape keeps your gogoplata on. Turn your hips the way they move, pull your foot deeper behind their head or switch to a triangle.",
     "overview": "As the gogoplata holder (bottom player), defending against the Angle Change Escape requires understanding the mechanical principles your opponent exploits and preemptively shutting down their lateral movement before it compromises your shin alignment. Your primary advantage is that you control the closed-loop system of foot-behind-head and shin-across-throat, but this system depends on maintaining perpendicular geometry. The moment your opponent begins shifting laterally, the choking pressure degrades from compression to tangential sliding contact that allows them to breathe and extract.\n\nSuccessful defense demands constant monitoring of your opponent's hip and shoulder alignment relative to your shin. Any lateral drift signals the beginning of an angle change attempt. Your responses center on three strategies: following their angle change with hip rotation to maintain perpendicular alignment, transitioning to alternative submissions that capitalize on the space their movement creates, or tightening the closed-loop system by pulling your foot deeper behind their head before they can generate meaningful lateral displacement. The defender who reads the angle change early and responds within the first two seconds of movement will maintain submission pressure in most cases.",
     "key_principles": [
       "Maintain perpendicular shin alignment to the trachea by following opponent's lateral movement with corresponding hip rotation and elevation adjustment",

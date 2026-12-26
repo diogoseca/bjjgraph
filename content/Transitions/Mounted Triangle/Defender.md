@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mounted Triangle in BJJ. Recognition cues, defensive options, and escape strategies from bottom position."
+description: "Defending the Mounted Triangle starts before your arm is isolated: elbows tight and hands close. If the leg lifts, bridge toward the side it comes from."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Defender",
-  "description": "How to defend against Mounted Triangle in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+  "description": "Defending the Mounted Triangle starts before your arm is isolated: elbows tight and hands close. If the leg lifts, bridge toward the side it comes from.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -325,7 +325,7 @@ Time an explosive bridge during the attacker's leg swing when their base is comp
 
 ### 4. Failing to tuck chin immediately when recognizing the triangle setup
 
-- **Consequence**: Allows the attacker's calf to slide directly across both carotid arteries with optimal angle, dramatically accelerating the choke and reducing your available defense time
+- **Consequence**: Allows the attacker's leg to settle deep behind your neck with optimal angle, dramatically accelerating the choke and reducing your available defense time
 - **Correction**: The instant you feel a leg crossing your neck, drive your chin down aggressively toward your chest and turn your head toward the trapped arm side. This reduces the choking angle and buys critical seconds.
 
 ### 5. Bridging straight up rather than angling the bridge toward the attacker's weakened base side

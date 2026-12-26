@@ -1,7 +1,7 @@
 {
   "name": "Posture from Williams Guard",
   "summary": "Posture from Williams Guard is a defensive transition where the trapped top player extracts their controlled arm through circular elbow movement and redistributes weight to degrade the shoulder-lock grip, recovering upright posture into closed guard top.",
-  "description": "Master posture recovery from Williams Guard in BJJ. Complete guide to neutralizing shoulder lock control, extracting your arm, and returning to closed guard.",
+  "description": "Posture from Williams Guard protects your shoulder first. Base on your free hand, circle the trapped elbow out in small movements and shift your weight back.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Posture from Williams Guard Attacker",
-    "description": "Complete guide to executing posture recovery from Williams Guard. Learn systematic arm extraction, weight redistribution, and posture mechanics to escape shoulder lock control and reach closed guard.",
+    "description": "Posture from Williams Guard deals with the shoulder lock before you sit up. Guard the joint, loosen the grip with your elbow, then raise your chest.",
     "overview": "Executing posture recovery from Williams Guard requires addressing the shoulder lock mechanism before attempting any postural advancement. As the top player, you face a multi-layered control system where your opponent's figure-four grip on your arm creates constant submission danger while their legs maintain guard structure that prevents standard escape methods. The key insight is that shoulder lock pressure and guard retention are mechanically interdependent—by systematically weakening the shoulder lock through circular arm extraction, you simultaneously degrade the guard structure, creating openings for posture recovery. This transition demands patience, precise mechanics, and the recognition that rushing the escape dramatically increases both injury risk and sweep vulnerability. Your approach must balance shoulder joint protection with systematic weight redistribution, treating the arm extraction as the gateway to postural recovery rather than a separate objective.",
     "key_principles": [
       "Protect your shoulder joint above all else—submission defense takes absolute precedence over positional advancement",
@@ -287,7 +287,7 @@
       },
       {
         "question": "What are the most common failure points during posture recovery and how do you recognize them?",
-        "answer": "The three primary failure points are: rushing extraction and triggering increased shoulder lock pressure, which you recognize by sharp joint discomfort; making explosive weight shifts that create sweep-exploitable instability, recognized by feeling your base narrow or tilt; and pausing after achieving posture without transitioning to passing, recognized when you feel the opponent beginning to re-isolate your arm. Each failure point has a specific physical sensation that serves as an early warning signal—developing sensitivity to these signals through drilling is essential for reliable execution.",
+        "answer": "The three primary failure points are: rushing extraction and triggering increased shoulder lock pressure, which you recognize by the lock tightening on your shoulder; making explosive weight shifts that create sweep-exploitable instability, recognized by feeling your base narrow or tilt; and pausing after achieving posture without transitioning to passing, recognized when you feel the opponent beginning to re-isolate your arm. Each failure point has a specific physical sensation that serves as an early warning signal—developing sensitivity to these signals through drilling is essential for reliable execution.",
         "answer_line": "Rushing, bad shifts, pausing after",
         "distractors": {
           "plausible": [
@@ -356,12 +356,12 @@
         }
       }
     ],
-    "safety_considerations": "Shoulder joint protection is paramount during posture recovery from Williams Guard. The figure-four shoulder lock creates genuine submission danger that can cause rotator cuff tears, labrum injuries, or shoulder dislocations if handled carelessly. Never yank your trapped arm aggressively—sudden jerking movements dramatically increase injury risk. If you feel sharp or escalating pain in your shoulder during extraction, immediately tap and reset rather than fighting through the lock. During training, communicate with your partner about pressure levels and establish clear tap protocols before beginning positional work. Avoid explosive movements that could compromise either practitioner's joint integrity. The shoulder lock in Williams Guard should be treated with the same respect as any other joint lock—controlled, patient escape is always safer than desperate resistance.",
+    "safety_considerations": "Shoulder joint protection is paramount during posture recovery from Williams Guard. The figure-four shoulder lock creates genuine submission danger that can cause rotator cuff tears, labrum injuries, or shoulder dislocations if handled carelessly. Never yank your trapped arm aggressively—sudden jerking movements dramatically increase injury risk. If the lock tightens during extraction and you cannot stop the rotation at once, immediately tap and reset rather than fighting through it; do not wait for pain. During training, communicate with your partner about pressure levels and establish clear tap protocols before beginning positional work. Avoid explosive movements that could compromise either practitioner's joint integrity. The shoulder lock in Williams Guard should be treated with the same respect as any other joint lock—controlled, patient escape is always safer than desperate resistance.",
     "clips": []
   },
   "defender": {
     "name": "Posture from Williams Guard Defender",
-    "description": "Complete guide to preventing posture recovery from Williams Guard. Learn to maintain shoulder lock control, exploit escape attempts with sweeps, and transition to dominant attacking positions.",
+    "description": "Below in Williams Guard, meet Posture from Williams Guard by tightening the shoulder lock. Their weight going back can open a hip bump sweep or omoplata.",
     "overview": "Defending against posture recovery from Williams Guard means maintaining the integrated control system where shoulder lock pressure and guard structure reinforce each other. As the Williams Guard bottom player, your opponent's posture attempt represents a critical moment where their defensive movement can be converted into offensive opportunity. Every weight shift they make to escape creates temporary base instability exploitable for sweeps, while their arm extraction attempts open transition pathways to omoplata, triangle, and back take positions. Your primary defensive objective is maintaining the shoulder lock connection that prevents postural advancement, but your secondary objective—equally important—is recognizing and capitalizing on the offensive windows that escape attempts create. The most skilled Williams Guard players welcome posture attempts because each one provides a predictable set of reactions that feed directly into their attacking chains.",
     "key_principles": [
       "Maintain constant shoulder lock tension throughout all defensive adjustments—any momentary grip relaxation gives the opponent an extraction window",

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** A MOVE YOU KNOW STAYS FACE UP (v1.266.0, the owner, 13 Nov 2026, "a must implement").
  *
@@ -177,6 +177,7 @@ const named = (page: Page, k: string) => page.evaluate((k) => {
 
 /** A point on the card's title row that a real pointer reaches: the card owns it (§6.1) */
 async function pointOn(page: Page, k: string) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate((k) => {
     const c = document.querySelector(`[data-ks="${k}"]`) as HTMLElement
     ;(window as W).__neural._handTouched = true   // the hand keeps its order from here (a peek touches it anyway)

@@ -1,6 +1,6 @@
 {
   "name": "Toreando from Headquarters",
-  "description": "Master the Toreando from Headquarters in BJJ. Systematic bullfighter pass using leg redirection, grip control, and explosive lateral movement to secure side control.",
+  "description": "Toreando from Headquarters answers a bottom player who makes distance with the free leg. Grip both legs at or below the knee, push them aside and step past.",
   "summary": "Toreando from Headquarters is a speed-based bullfighter pass where the passer, already controlling one leg from Headquarters, grips both of the opponent's legs and redirects them laterally while stepping around to the opposite side into Side Control.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Toreando from Headquarters Attacker",
-    "description": "Complete guide to executing the Toreando pass from Headquarters Position. Step-by-step bullfighter pass technique with grip setups, lateral movement mechanics, and side control consolidation.",
+    "description": "Toreando from Headquarters adds a grip on their other leg to the one you control. Push both aside, step the opposite way and drop into Side Control.",
     "overview": "The Toreando from Headquarters rewards the passer who can read distance-creation reactions and convert them into explosive lateral passing. From the established headquarters position with one leg already controlled, the passer transitions to bilateral leg grips and redirects the opponent's legs laterally while stepping around them to achieve side control. The technique demands coordinated timing between the leg push and the lateral hip movement, precise grip placement at the knee line, and immediate upper body consolidation upon clearing the legs. Unlike pressure passes that grind through defensive structures, the Toreando exploits the space the bottom player creates, making it the essential speed-pass complement in any systematic headquarters-based passing system.",
     "key_principles": [
       "Coordinate the leg push and lateral step as a single unified movement rather than sequential actions, eliminating the timing gap that allows guard recovery",
@@ -377,7 +377,7 @@
   },
   "defender": {
     "name": "Toreando from Headquarters Defender",
-    "description": "Complete defensive guide against the Toreando pass from Headquarters. Recognition cues, timing-based defenses, guard recovery techniques, and counter-sweep strategies.",
+    "description": "Facing a Toreando from Headquarters, pull your knees to your chest, hold the passer by the collar or hip escape and slip your near knee between you.",
     "overview": "Defending the Toreando from Headquarters requires recognizing the transition from headquarters leg control to bilateral leg grips and responding before the passer initiates the explosive lateral step. The toreando is a speed-based pass that succeeds when the defender's legs are redirected laterally while the passer circles in the opposite direction. Effective defense centers on preventing bilateral grip acquisition, retracting legs before the lateral push begins, and maintaining hip mobility to follow the passer's lateral movement. The defender must understand that the toreando exploits distance creation, meaning the defensive strategies that work against pressure passes can actually create the very conditions the toreando requires. This defensive paradox makes reading the passer's grip transitions and weight shifts essential for selecting the appropriate defensive response.",
     "key_principles": [
       "Maintain active grip fighting on the passer's wrists and sleeves to prevent bilateral leg grip acquisition, breaking grips immediately when they establish contact at the knee line",

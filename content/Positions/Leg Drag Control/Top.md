@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master leg drag control from top position. Complete strategic guide to maintaining control, advancing to dominant positions, and finishing with submissions from this powerful passing position."
+description: "You hold Leg Drag Control by pulling one of their legs across their body and driving your chest into the hip. Side Control, Mount and the back open from there."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master leg drag control from top position. Complete strategic guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Control Top",
-  "description": "Master leg drag control from top position. Complete strategic guide to maintaining control, advancing to dominant positions, and finishing with submissions from this powerful passing position.",
+  "description": "You hold Leg Drag Control by pulling one of their legs across their body and driving your chest into the hip. Side Control, Mount and the back open from there.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master leg drag control from top position. Complete strategic guid
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Drag Control Top",
-      "item": "https://bjjgraph.org/Positions/Leg-Drag-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Leg-Drag-Control/Top"
     }
   ]
 }

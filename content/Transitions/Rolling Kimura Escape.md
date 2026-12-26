@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura Escape | BJJ Technique | BJJ Graph"
-description: "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from Kimura Trap to guard recovery with systematic execution and timing principles."
+description: "The Rolling Kimura Escape is for when grip fighting and hip escapes have failed. You roll forward over your trapped shoulder and recover Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura Escape",
-  "description": "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from Kimura Trap to guard recovery with systematic execution and timing principles.",
+  "description": "The Rolling Kimura Escape is for when grip fighting and hip escapes have failed. You roll forward over your trapped shoulder and recover Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Kimura Escape", "item": "https://bjjgraph.org/Transitions/Rolling-Kimura-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from
   "@type": "DefinedTerm",
   "name": "Rolling Kimura Escape",
   "description": "The Rolling Kimura Escape is an advanced, last-resort defensive technique that uses a committed forward roll over the trapped shoulder to neutralize a tight Kimura grip's leverage and recover open guard before the shoulder lock finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

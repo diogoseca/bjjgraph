@@ -129,7 +129,7 @@ description: "Defend against the Pocket Half Guard pass in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Standing Up from Inside Ashi",
   "summary": "Standing Up from Inside Ashi is a positional reset where the bottom leg-entanglement player posts a hand, rebuilds base, and rises to their feet to escape a stalled ashi garami or convert into a standing ankle lock.",
-  "description": "Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements.",
+  "description": "Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing.",
   "tags": [
     "bjj",
     "transition",
@@ -53,7 +53,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Standing Ankle Lock Transition",
-      "description": "Stand up while maintaining C-grip heel control throughout the entire transition, converting directly into a standing straight ankle lock with gravity-assisted downward leverage. Requires strong single-hand posting ability and precise grip retention during the base change.",
+      "description": "Stand up while maintaining C-grip heel control throughout the entire transition, converting directly into a standing straight ankle lock. Do not let your weight fall on the foot: extend your hips slowly to the first firm resistance, hold there, wait for the tap and let go at once. Requires strong single-hand posting ability and precise grip retention during the base change.",
       "when_to_use": "When the opponent's heel is exposed and their ankle lock defense is weakening but you cannot finish from the ground due to insufficient hip extension angle"
     },
     {
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Standing Up from Inside Ashi Attacker",
-    "description": "Master executing the standup from Inside Ashi-Garami bottom. Detailed mechanics for base recovery, balance management, and strategic transitions to standing position from leg entanglements.",
+    "description": "Standing Up from Inside Ashi is a reset from the bottom. Time it while they are busy defending submissions, and keep your hips connected to their leg.",
     "overview": "Executing the standup from Inside Ashi-Garami requires methodical base recovery while managing the transition from a supine attacking position to standing. The key challenge is maintaining balance during the intermediate phase where you are neither fully grounded nor fully standing. Success depends on proper hand posting, hip positioning, and timing the standup when your opponent is preoccupied with defending submissions rather than attacking your base. This transition works best when combined with submission threats that force the opponent to focus on their trapped leg rather than preventing your rise. The standup connects seamlessly with standing ankle lock finishes or full positional resets depending on your strategic objective.",
     "key_principles": [
       "Post with the free hand on the mat before initiating any upward movement to establish a stable structural base",
@@ -347,7 +347,7 @@
   },
   "defender": {
     "name": "Standing Up from Inside Ashi Defender",
-    "description": "Defend against the standup from Inside Ashi-Garami. Recognition cues, counter techniques, and tactical responses to exploit the transition and escape leg entanglements.",
+    "description": "Standing Up from Inside Ashi passes through shaky moments you can use. Grab or hook the posting arm, scissor with your free leg, or sit up as they rise.",
     "overview": "When the bottom Inside Ashi-Garami player attempts to stand up, the defender has several opportunities to exploit the transition. The standup requires the attacker to release grips, shift weight, and pass through unstable intermediate positions—each phase creating windows for the defender to sweep, re-establish guard, or extract their trapped leg. The defender's primary advantage during this transition is the attacker's compromised balance and divided attention between standing and maintaining leg control. Rather than passively allowing the standup, the defender should actively choose between preventing the rise, exploiting the transition to escape the leg entanglement, or following the movement to establish a favorable guard position.",
     "key_principles": [
       "Recognize the standup attempt early through tactile cues before the attacker establishes a posting base",

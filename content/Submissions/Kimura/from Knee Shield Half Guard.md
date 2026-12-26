@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Knee Shield Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Knee Shield Half Guard. Complete guide to setup, grip mechanics, finishing sequence, and defensive counters for this bottom half guard shoulder lock."
+description: "The Kimura from Knee Shield Half Guard uses the shield to hold space while you take a wrist. Hip away, pin the elbow to your body and turn the arm behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Knee Shield Half Guard",
-  "description": "Master the Kimura from Knee Shield Half Guard. Complete guide to setup, grip mechanics, finishing sequence, and defensive counters for this bottom half guard shoulder lock.",
+  "description": "The Kimura from Knee Shield Half Guard uses the shield to hold space while you take a wrist. Hip away, pin the elbow to your body and turn the arm behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Knee Shield Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Knee-Shield-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Knee Shield Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Knee-Shield-Half-Guard" }
   ]
 }
 </script>
@@ -98,8 +98,8 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Knee Shield Half Guard",
-  "description": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back to force a tap or open sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back for a tap, or opens the way to sweeps and back takes.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -108,7 +108,7 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back to force a tap or open sweeps and back takes.**
+**The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back for a tap, or opens the way to sweeps and back takes.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -305,7 +305,7 @@ This submission integrates naturally into the Kimura Trap system used extensivel
 
 - Clasp hands in gable grip and drive forward with heavy pressure while walking toward the opponent's head to relieve rotation angle
 
-- Roll toward the kimura direction to relieve rotational shoulder pressure while working to separate the attacker's figure-four connection
+- Before the arm is being turned, roll toward the kimura direction while working to separate the attacker's figure-four connection; once it turns, tap
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape Position | BJJ Position Guide | BJJ Graph"
-description: "Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender's posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels."
+description: "The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master both sides of the triangle in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape Position",
-  "description": "Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender\u0027s posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels.",
+  "description": "The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master both sides of the triangle in BJJ. Complete guide covering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Escape Position", "item": "https://bjjgraph.org/Positions/Triangle-Escape-Position" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master both sides of the triangle in BJJ. Complete guide covering 
   "@type": "DefinedTerm",
   "name": "Triangle Escape Position",
   "description": "Triangle Escape Position is the live triangle exchange where the bottom-role guard player finishes the choke or chains to armbar, omoplata, and back control, while the top-role caught player postures, stacks, and works arm extraction to survive and pass the guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

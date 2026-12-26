@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Darce Control Top in BJJ. Dominant front headlock variation with high submission rate. Learn control mechanics, finishing sequences, and competition-proven strategies."
+description: "Darce Control Top needs the arm deep, elbow past their spine. Drive your shoulder into the side of the head, keep your hips mobile and stop them rolling."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Darce Control Top in BJJ. Dominant front headlock variation
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control Top",
-  "description": "Master Darce Control Top in BJJ. Dominant front headlock variation with high submission rate. Learn control mechanics, finishing sequences, and competition-proven strategies.",
+  "description": "Darce Control Top needs the arm deep, elbow past their spine. Drive your shoulder into the side of the head, keep your hips mobile and stop them rolling.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Darce Control Top in BJJ. Dominant front headlock variation
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Control Top",
-      "item": "https://bjjgraph.org/Positions/Darce-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Darce-Control/Top"
     }
   ]
 }

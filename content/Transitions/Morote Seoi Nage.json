@@ -1,6 +1,6 @@
 {
   "name": "Morote Seoi Nage",
-  "description": "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw guide with setup, execution steps, counters, and defensive strategies from standing.",
+  "description": "Morote Seoi Nage is a throw from standing with both of their sleeves held. You pull them forward, turn in low under their hips and throw them over your back.",
   "tags": [
     "bjj",
     "transition",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Morote Seoi Nage Attacker",
-    "description": "How to execute Morote Seoi Nage in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Morote Seoi Nage is a shoulder throw that keeps both sleeves all the way through. Pivot on your lead foot deep under them, then straighten your legs to throw.",
     "overview": "Morote Seoi Nage, or the two-handed shoulder throw, is a fundamental judo technique that has proven highly effective in Brazilian Jiu-Jitsu competition and self-defense scenarios. Unlike the single-handed Ippon Seoi Nage, this variation maintains grips on both sleeves or wrists throughout the throw, providing superior control and reducing the opponent's ability to counter. The technique exploits forward momentum or pressure, using a rotating entry to load the opponent onto your back before executing an explosive forward projection. This throw is particularly effective in gi competition where sleeve control is paramount, and it transitions seamlessly into dominant top positions like side control or mount. The Morote Seoi Nage requires precise timing, strong hip positioning, and excellent kuzushi (off-balancing) to execute successfully against resisting opponents. When mastered, it becomes a high-percentage technique that can score immediate points in competition while establishing superior position for submission attacks or control.",
     "key_principles": [
       "Maintain bilateral sleeve or wrist control throughout the entire throwing motion",
@@ -430,7 +430,7 @@
   },
   "defender": {
     "name": "Morote Seoi Nage Defender",
-    "description": "How to defend against Morote Seoi Nage in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against Morote Seoi Nage, stand tall with hips back and refuse the double sleeve grip. Sprawl with a whizzer, circle away as you strip grips or step behind.",
     "overview": "Defending Morote Seoi Nage requires early recognition, strong posture management, and decisive counter-action during the narrow window before the thrower completes their rotation. Because this throw relies on bilateral sleeve control and deep hip entry, the defender's primary objective is to deny the kuzushi phase by maintaining upright posture and resisting the forward pull. If the entry begins, the defender must immediately address the hip loading by sprawling, circling away from the rotation, or blocking the thrower's hip turn with their own hip pressure. The defensive hierarchy prioritizes preventing the throw completion first, recovering neutral standing position second, and capitalizing on the thrower's compromised posture for counter-attacks third. Understanding the mechanical sequence of Morote Seoi Nage allows you to identify which phase the attacker is in and apply the highest-percentage defensive response for that specific moment.",
     "key_principles": [
       "Maintain upright posture with hips back to resist the forward pulling action that initiates the throw sequence",

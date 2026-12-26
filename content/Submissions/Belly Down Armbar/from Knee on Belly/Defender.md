@@ -61,7 +61,7 @@ description: "Defend the belly down armbar finish from knee on belly with proven
       "name": "Why is it critical to tap early when caught in a fully secured belly down armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly-down position creates significantly more mechanical advantage than a standard supine armbar because gravity, hip drive, and bilateral knee compression all work together. The elbow reaches its breaking point much faster than in a standard armbar, and the extreme leverage means that even a brief delay between recognizing the submission and tapping can result in ligament damage or fracture. Tap as soon as you feel full extension beginning and cannot free your arm."
+        "text": "The belly-down position creates significantly more mechanical advantage than a standard supine armbar because gravity, hip drive, and bilateral knee compression all work together. The elbow reaches its breaking point much faster than in a standard armbar, and the extreme leverage means that even a brief delay between recognizing the submission and tapping can result in ligament damage or fracture. Tap as soon as the belly-down position is secured on your arm, before the arm is straight."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Defend the belly down armbar finish from knee on belly with proven
       "name": "What is the hitchhiker escape and when can it be applied against the belly down armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hitchhiker escape involves rotating your trapped arm so your thumb points toward the ceiling while walking your body in the direction your fingers point. This rotational movement misaligns your elbow from the hyperextension plane and can create enough space to extract the arm. However, against a properly executed belly-down armbar, this escape has very low success because the prone position and bilateral knee squeeze prevent the rotational movement needed. It is most effective before the belly-down rotation completes."
+        "text": "The hitchhiker escape involves rotating your trapped arm so your thumb points toward your own head while turning your body in the direction your thumb points. This rotational movement misaligns your elbow from the hyperextension plane and can create enough space to extract the arm. However, against a properly executed belly-down armbar, this escape has very low success because the prone position and bilateral knee squeeze prevent the rotational movement needed. It is most effective before the belly-down rotation completes."
       }
     }
   ]
@@ -123,19 +123,19 @@ description: "Defend the belly down armbar finish from knee on belly with proven
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly/Defender"
     }
   ]
 }
@@ -289,7 +289,7 @@ Defending the belly down armbar finish from knee on belly requires early recogni
 
 <p class="section-subtitle">How do you escape Belly Down Armbar from Knee on Belly?</p>
 
-- Hitchhiker escape — rotate your trapped arm by turning your thumb toward the ceiling and walking your body in the direction your fingers point, creating rotational force that misaligns the elbow from the hyperextension plane
+- Hitchhiker escape, before the belly-down turn is finished and while the elbow is still bent — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane
 - Bridge and roll during transition — time a strong bridge toward the attacker as they lower their hips for the armbar position, using the momentum to roll them over your body and extract your arm before the belly-down rotation begins
 
 

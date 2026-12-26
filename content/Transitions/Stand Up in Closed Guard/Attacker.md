@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up in Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the standing guard break from closed guard top. Step-by-step mechanics for standing in base, breaking ankle lock, and transitioning to high-percentage passing positions."
+description: "A Stand Up in Closed Guard begins with posture and hands on their hips. Plant a foot, rise, stagger your stance and push your hips in until their ankles part."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up in Closed Guard Attacker",
-  "description": "Master the standing guard break from closed guard top. Step-by-step mechanics for standing in base, breaking ankle lock, and transitioning to high-percentage passing positions.",
+  "description": "A Stand Up in Closed Guard begins with posture and hands on their hips. Plant a foot, rise, stagger your stance and push your hips in until their ankles part.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

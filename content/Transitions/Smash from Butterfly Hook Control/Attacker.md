@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Hook Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Butterfly Smash attack in BJJ. Step-by-step guide to collapsing butterfly hooks through pressure, weight distribution, and systematic hook neutralization for guard passing."
+description: "Smash from Butterfly Hook Control secures the head or collar, picks one hook and loads it, then drives your knee through to settle into Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Butterfly Smash attack in BJJ. Step-by-step guide to co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Hook Control Attacker",
-  "description": "Master the Butterfly Smash attack in BJJ. Step-by-step guide to collapsing butterfly hooks through pressure, weight distribution, and systematic hook neutralization for guard passing.",
+  "description": "Smash from Butterfly Hook Control secures the head or collar, picks one hook and loads it, then drives your knee through to settle into Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Butterfly Smash attack in BJJ. Step-by-step guide to co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

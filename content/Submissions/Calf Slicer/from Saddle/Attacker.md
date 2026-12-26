@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the calf slicer from saddle position including setup, grip mechanics, common counters, and training progressions for advanced grapplers."
+description: "For the Calf Slicer from Saddle, check your shin behind their knee and move both hands from heel to foot. Fold the leg, then lock a figure four on the foot."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Step-by-step guide to finishing the calf slicer from saddle positi
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing compression",
-      "text": "With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly in training and listen for the tap signal. Release immediately upon any tap.",
+      "text": "With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly, and at firm resistance hold there and wait for the tap. Release immediately upon any tap.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "Step-by-step guide to finishing the calf slicer from saddle positi
       "name": "Saddle calf slicer: they start straightening the trapped leg—what adjustment stops the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive your hips forward aggressively into their thigh to counter their extension force. Simultaneously pull their foot harder toward your chest. If they achieve partial extension, you have two options: increase hip drive to re-bend the leg, or abandon the calf slicer and immediately transition to a heel hook attack since their straightening motion re-exposes the heel. Never fight a losing battle against leg extension when the heel hook is available."
+        "text": "Drive your hips forward steadily into their thigh to counter their extension force. Simultaneously pull their foot harder toward your chest. If they achieve partial extension, you have two options: increase hip drive to re-bend the leg, or abandon the calf slicer and immediately transition to a heel hook attack since their straightening motion re-exposes the heel. Never fight a losing battle against leg extension when the heel hook is available."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Step-by-step guide to finishing the calf slicer from saddle positi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Saddle Attacker",
-  "description": "Step-by-step guide to finishing the calf slicer from saddle position including setup, grip mechanics, common counters, and training progressions for advanced grapplers.",
+  "description": "For the Calf Slicer from Saddle, check your shin behind their knee and move both hands from heel to foot. Fold the leg, then lock a figure four on the foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Step-by-step guide to finishing the calf slicer from saddle positi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle/Attacker"
     }
   ]
 }
@@ -309,7 +309,7 @@ Attacking with the calf slicer from saddle requires understanding how the saddle
 3. **Begin folding the lower leg over your shin**: Pull the opponent's foot toward your chest in a curling motion, folding their lower leg over your shin bone. The fold should feel like you are closing a book with your shin as the spine. Keep your elbows tight to your body to maintain mechanical advantage during the pull. (Timing: 2-3 seconds)
 4. **Drive hips forward to increase compression angle**: As you fold the leg, simultaneously drive your hips forward into the opponent's thigh. This prevents them from scooting away to create space and increases the compression angle on the calf. Your hip drive and hand pull should work in opposition to maximize the crushing force on the muscle. (Timing: 1-2 seconds)
 5. **Secure the figure-four lock on the foot**: Once the leg is folded past the tipping point, transition to a figure-four grip on their foot by threading your near arm under their ankle and clasping your hands together. This locks the fold in place and frees you to apply finishing pressure without relying solely on grip strength. (Timing: 1-2 seconds)
-6. **Apply progressive finishing compression**: With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly in training and listen for the tap signal. Release immediately upon any tap. (Timing: 3-5 seconds minimum, apply slowly)
+6. **Apply progressive finishing compression**: With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly, and at firm resistance hold there and wait for the tap. Release immediately upon any tap. (Timing: 3-5 seconds minimum, apply slowly)
 
 
 </section>
@@ -333,7 +333,7 @@ Attacking with the calf slicer from saddle requires understanding how the saddle
 
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Saddle?</p>
 
-- **Straightening the trapped leg to remove compression angle** (Effectiveness: High) - Your Response: Increase hip pressure forward and pull the foot more aggressively toward your chest before they achieve full extension. If they create partial extension, transition back to heel hook attack on the now-exposed heel. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Straightening the trapped leg to remove compression angle** (Effectiveness: High) - Your Response: Increase hip pressure forward and pull the foot more firmly toward your chest before they achieve full extension. If they create partial extension, transition back to heel hook attack on the now-exposed heel. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Framing on your hips with the free leg to create space and escape the entanglement** (Effectiveness: Medium) - Your Response: Use your top leg to hook or pin their free leg against your body. If they create significant space, maintain foot control and re-drive hips forward. The frame addresses saddle control rather than the calf slicer specifically, so you may need to re-establish position first. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Rolling toward you to relieve compression and attempt guard recovery** (Effectiveness: Medium) - Your Response: Ride the roll while maintaining foot control and hip pressure. Their rotation often tightens the calf slicer rather than relieving it. If they fully roll through, you may lose saddle but can transition to a top position while maintaining the compression lock. → Leads to [[Positions/Closed Guard]]
 - **Gripping their own foot to prevent the fold and buying time** (Effectiveness: Low) - Your Response: Use two-on-one grip fighting to peel their hands off their foot one at a time. Your two hands controlling one of their hands creates a significant mechanical advantage. Once you break one grip, immediately fold the leg before they can re-grip. → Leads to [[Positions/Ashi Garami/Saddle]]

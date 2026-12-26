@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master standing up from combat base in BJJ. Learn grip retention, posture mechanics, and balance control for transitioning to effective standing guard passes."
+description: "Standing Up from Combat Base takes you from a knee to your feet for standing passes. Grip their legs, strip any collar grip and drive up, back straight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master standing up from combat base in BJJ. Learn grip retention, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Combat Base",
-  "description": "Master standing up from combat base in BJJ. Learn grip retention, posture mechanics, and balance control for transitioning to effective standing guard passes.",
+  "description": "Standing Up from Combat Base takes you from a knee to your feet for standing passes. Grip their legs, strip any collar grip and drive up, back straight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master standing up from combat base in BJJ. Learn grip retention, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Up from Combat Base", "item": "https://bjjgraph.org/Transitions/Standing-Up-from-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master standing up from combat base in BJJ. Learn grip retention, 
   "@type": "DefinedTerm",
   "name": "Standing Up from Combat Base",
   "description": "Standing Up from Combat Base is a guard-passing transition where the top player rises from a kneeling combat base to a fully standing stance while controlling the opponent's legs, unlocking high-leverage standing passes like the toreando and leg drag.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

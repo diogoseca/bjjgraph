@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Guillotine Control Bottom in BJJ. Complete guide covering setup, finishing mechanics, and counters with 45-70% finish rate across skill levels."
+description: "Guillotine Control Bottom holds the neck from the guard. Lift with the choking arm, pull the head to your chest and use the legs so they cannot back out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Guillotine Control Bottom in BJJ. Complete guide covering s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Control Bottom",
-  "description": "Master Guillotine Control Bottom in BJJ. Complete guide covering setup, finishing mechanics, and counters with 45-70% finish rate across skill levels.",
+  "description": "Guillotine Control Bottom holds the neck from the guard. Lift with the choking arm, pull the head to your chest and use the legs so they cannot back out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Guillotine Control Bottom in BJJ. Complete guide covering s
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Guillotine-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Guillotine-Control/Bottom"
     }
   ]
 }

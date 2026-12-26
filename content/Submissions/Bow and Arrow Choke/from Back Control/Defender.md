@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Bow and Arrow Choke from back control. Recognition cues, grip fighting, escape sequences, and survival tactics against this powerful gi choke."
+description: "With someone on your back, strip the collar grip of the Bow and Arrow Choke before it goes deep, or turn into them as they drop a hook to reach your leg."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
       "name": "Bow and Arrow Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel effective blood restriction to the brain, indicated by dimming vision, lightheadedness, or a tightening sensation in your head. Do not wait to see if you can escape once the choke is fully locked and applied from the perpendicular position. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness."
+        "text": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. Err on the side of tapping early to prevent loss of consciousness."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Back Control Defender",
-  "description": "Learn to defend and escape the Bow and Arrow Choke from back control. Recognition cues, grip fighting, escape sequences, and survival tactics against this powerful gi choke.",
+  "description": "With someone on your back, strip the collar grip of the Bow and Arrow Choke before it goes deep, or turn into them as they drop a hook to reach your leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Back-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Back-Control/Defender"
     }
   ]
 }
@@ -366,7 +366,7 @@ Partner establishes back control and attempts collar grip repeatedly. Defender p
 Partner goes through the full bow and arrow sequence at moderate speed. Defender specifically practices timing the turn-in escape during the hook release phase. Focus on recognizing the exact moment lower body control decreases and committing to the rotation immediately.
 
 **Phase 4: Full Defense Sparring** - Live defense against committed bow and arrow attempts
-Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and survival if caught deep. Track successful escapes over 10 rounds.
+Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and the tap if caught deep. Track successful escapes over 10 rounds.
 
 
 

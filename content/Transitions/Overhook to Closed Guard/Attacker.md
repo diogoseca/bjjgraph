@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Overhook to Closed Guard transition from bottom position. Step-by-step guard consolidation using overhook control to secure closed guard."
+description: "Overhook to Closed Guard keeps the whizzer while you hold their free arm. Break posture, walk your shoulders to bring your hips in and lock your ankles."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Overhook to Closed Guard transitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Closed Guard Attacker",
-  "description": "Complete guide to executing the Overhook to Closed Guard transition from bottom position. Step-by-step guard consolidation using overhook control to secure closed guard.",
+  "description": "Overhook to Closed Guard keeps the whizzer while you hold their free arm. Break posture, walk your shoulders to bring your hips in and lock your ankles.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Overhook to Closed Guard transitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

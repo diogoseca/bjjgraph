@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Escape Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the frame and escape technique from mounted triangle bottom. Step-by-step defensive methodology for creating space through structural framing and recovering guard position."
+description: "Frame and Escape Mounted Triangle starts with your chin tucked and a forearm on their hip. Shrimp again and again, add a knee shield and draw your arm out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the frame and escape technique from mounted triangle bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Escape Mounted Triangle Attacker",
-  "description": "Master the frame and escape technique from mounted triangle bottom. Step-by-step defensive methodology for creating space through structural framing and recovering guard position.",
+  "description": "Frame and Escape Mounted Triangle starts with your chin tucked and a forearm on their hip. Shrimp again and again, add a knee shield and draw your arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the frame and escape technique from mounted triangle bottom
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -353,7 +353,7 @@ Positional sparring from mounted triangle with full resistance. Bottom player wo
 
 <p class="section-subtitle">What are the safety concerns for Frame and Escape Mounted Triangle?</p>
 
-When drilling this escape, communicate clearly with your training partner about triangle pressure levels. Begin with light pressure and gradually increase intensity as the technique improves. If you feel lightheaded, experience tingling, or see visual changes from the triangle choke during drilling, tap immediately—never attempt to tough out a locked triangle to practice the escape. Partners applying the mounted triangle should release pressure immediately upon tap and should avoid cranking neck-torquing angles during training. The escape should be drilled with enough realism to develop timing but never at the risk of consciousness loss during the learning process.
+When drilling this escape, communicate clearly with your training partner about triangle pressure levels. Begin with light pressure and gradually increase intensity as the technique improves. Tap as soon as the choke tightens and you cannot relieve it; if you feel lightheaded, experience tingling, or see visual changes, you are already late—never attempt to tough out a locked triangle to practice the escape. Partners applying the mounted triangle should release pressure immediately upon tap and should avoid cranking neck-torquing angles during training. The escape should be drilled with enough realism to develop timing but never at the risk of consciousness loss during the learning process.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Carni Defender | BJJ Defense Guide | BJJ Graph"
-description: "Posture Recovery from Carni (defender): Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head."
+description: "In Posture Recovery from Carni they try to raise their chest out of your hold. Keep them close, frame at the shoulder and turn partly belly down."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Carni Defender",
-  "description": "Posture Recovery from Carni (defender): Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head.",
+  "description": "In Posture Recovery from Carni they try to raise their chest out of your hold. Keep them close, frame at the shoulder and turn partly belly down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

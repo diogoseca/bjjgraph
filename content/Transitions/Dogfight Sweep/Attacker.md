@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Dogfight Sweep. Step-by-step execution of underhook drive and far leg control to achieve side control from the Dogfight Position."
+description: "The Dogfight Sweep asks you to check your underhook, load forward, reach for their far leg and drive sideways. Once they fall, free your own caught leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Sweep Attacker",
-  "description": "Complete attacking guide for the Dogfight Sweep. Step-by-step execution of underhook drive and far leg control to achieve side control from the Dogfight Position.",
+  "description": "The Dogfight Sweep asks you to check your underhook, load forward, reach for their far leg and drive sideways. Once they fall, free your own caught leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

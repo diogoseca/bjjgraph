@@ -39,7 +39,7 @@ description: "Defend against the Estima Lock from Honey Hole. Recognition cues, 
     {
       "@type": "HowToStep",
       "name": "Plantar flexion resistance — actively push foot away from shin",
-      "text": "When forearm is positioned but full pressure has not been applied yet — buys time for grip fighting If successful: Delays the finish long enough to strip grips or create an escape window",
+      "text": "Before the forearm sits across the ankle — buys time for grip fighting. Once pressure begins, tap If successful: Delays the finish long enough to strip grips or create an escape window",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend against the Estima Lock from Honey Hole. Recognition cues, 
       "name": "The Estima Lock is locked and dorsiflexion is building — what is the safest response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using any available signal — verbal, hand tap, or foot tap. The Estima Lock attacks small foot and ankle structures that have minimal pain buffer before structural failure. Unlike shoulder locks where progressive discomfort provides warning, foot locks can cause torn ligaments or fractures with very little advance pain. Once the forearm is locked across the ankle and pressure is building, escape probability is near zero and injury risk escalates rapidly with each second of delay."
+        "text": "Tap immediately using any available signal — verbal, hand tap, or foot tap. The Estima Lock attacks small foot and ankle structures that have minimal pain buffer before structural failure. Foot locks can cause torn ligaments or fractures with very little advance pain. Once the forearm is locked across the ankle and pressure is building, escape probability is near zero and injury risk escalates rapidly with each second of delay."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the Estima Lock from Honey Hole. Recognition cues, 
       "name": "Why is delaying the tap to an Estima Lock more dangerous than to other leg locks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Estima Lock targets the foot and ankle through dorsiflexion, attacking small ligaments and bones that have significantly less pain tolerance before structural failure compared to larger joints. Heel hooks attack the knee with some progressive discomfort, and armbars create clear escalating pain in the elbow. Foot locks can cause torn tarsometatarsal ligaments or metatarsal fractures with minimal warning pain. Additionally, the compact lever system means pressure increases rapidly with small attacker adjustments, leaving almost no reaction time once breaking force is reached."
+        "text": "The Estima Lock targets the foot and ankle through dorsiflexion, attacking small ligaments and bones that can fail before they really hurt. Foot locks can cause torn tarsometatarsal ligaments or metatarsal fractures with minimal warning pain. Additionally, the compact lever system means pressure increases rapidly with small attacker adjustments, leaving almost no reaction time once breaking force is reached."
       }
     }
   ]
@@ -129,19 +129,19 @@ description: "Defend against the Estima Lock from Honey Hole. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Honey-Hole/Defender"
     }
   ]
 }
@@ -228,7 +228,7 @@ Defending the Estima Lock from Honey Hole demands awareness of an attack vector 
 
 ### 4. Plantar flexion resistance — actively push foot away from shin
 
-- **When to use**: When forearm is positioned but full pressure has not been applied yet — buys time for grip fighting
+- **When to use**: Before the forearm sits across the ankle — buys time for grip fighting. Once pressure begins, tap
 - **Targets**: [[Positions/Ashi Garami/Honey Hole]]
 - **If successful**: Delays the finish long enough to strip grips or create an escape window
 - **Risk**: Only delays the submission temporarily — attacker can overcome plantar flexion with hip extension and body weight
@@ -282,12 +282,12 @@ Exploit the grip transition window to execute explosive hip rotation and extract
 ### 2. Attempting to pull foot straight back against the inside leg triangle after the lock is secured
 
 - **Consequence**: Linear pulling against the triangle is mechanically impossible and wastes critical energy while the attacker settles the lock deeper and begins applying pressure
-- **Correction**: Use rotational movement rather than linear extraction. Rotate your hips to change the angle of your trapped leg relative to the triangle, creating slack for extraction
+- **Correction**: Once the lock is secured, do not pull and do not turn: tap. Before that, use rotational movement rather than linear extraction: rotate your hips to change the angle of your trapped leg relative to the triangle, creating slack for extraction
 
 ### 3. Delaying the tap when dorsiflexion pressure is applied hoping to escape
 
 - **Consequence**: Catastrophic foot and ankle injury including torn ligaments, Lisfranc joint damage, or metatarsal fracture. Foot structures fail with minimal pain warning before structural damage
-- **Correction**: Tap immediately when you feel dorsiflexion pressure with the forearm locked in position. The foot has far less pain tolerance buffer than the knee or shoulder — structural failure occurs before significant pain in many cases
+- **Correction**: Tap immediately when you feel dorsiflexion pressure with the forearm locked in position. In the foot, structural failure often comes before significant pain
 
 ### 4. Using only one hand to fight the grip while keeping the other hand on heel defense
 
@@ -314,7 +314,7 @@ Partner attempts slow Estima Lock grip transitions while defender practices imme
 Partner randomly attacks heel hook or Estima Lock from Honey Hole at 50-60% resistance. Defender must recognize the attack, choose the appropriate defense, and execute within the transition window. 3-minute rounds with reset on successful defense or tap. Build decision-making speed under realistic conditions.
 
 **Phase 4: Live Defense Sparring** - Full resistance positional sparring from Honey Hole bottom
-Start in Honey Hole bottom with partner at 80% resistance using full submission chain including heel hooks, kneebars, and Estima Lock. Defender must survive 30 seconds or escape. Focus on maintaining defensive awareness across multiple threats simultaneously and tapping appropriately when caught. 5-minute rounds.
+Start in Honey Hole bottom with partner at 80% resistance using full submission chain including heel hooks, kneebars, and Estima Lock. The attacker turns no heel and presses no lock further than the first resistance. Defender works to escape and taps as soon as a lock is closed: a tap in time counts as a good round, not as a loss. 5-minute rounds.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Navigate and pass lapel guard configurations with technical precision. Strategic guide to clearing lapel barriers, establishing dominant grips, and completing passes."
+description: "Lapel Guard Top has a lapel fed around your body, legs or arms as a barrier. Clear one layer at a time, or use a backstep or circling pass to go around it."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Navigate and pass lapel guard configurations with technical precis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Guard Top",
-  "description": "Navigate and pass lapel guard configurations with technical precision. Strategic guide to clearing lapel barriers, establishing dominant grips, and completing passes.",
+  "description": "Lapel Guard Top has a lapel fed around your body, legs or arms as a barrier. Clear one layer at a time, or use a backstep or circling pass to go around it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Navigate and pass lapel guard configurations with technical precis
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Lapel Guard Top",
-      "item": "https://bjjgraph.org/Positions/Lapel-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Lapel-Guard/Top"
     }
   ]
 }

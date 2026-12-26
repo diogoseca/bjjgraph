@@ -1,7 +1,7 @@
 {
   "name": "50-50 Guard to Outside Ashi",
   "summary": "The 50-50 Guard to Outside Ashi is a leg-entanglement transition that breaks the symmetrical 50-50 stalemate by extracting your trapped leg and repositioning into an asymmetrical outside ashi-garami, exposing the opponent's heel for outside heel hook attacks.",
-  "description": "Master the 50-50 Guard to Outside Ashi transition. Clear opponent's legs to establish outside heel hook angle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From 50-50 Guard to Outside Ashi-Garami: let go of the inside control first, then turn your hip in, thread the leg through and set the outside hook.",
   "tags": [
     "bjj",
     "transition",
@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "50-50 Guard to Outside Ashi Attacker",
-    "description": "How to execute 50-50 Guard to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The 50-50 Guard to Outside Ashi takes you to the bottom of an uneven tangle. Keep your heel grip, set the outside hook and turn to an angle on their leg.",
     "overview": "The 50-50 Guard to Outside Ashi transition is a fundamental leg entanglement exchange that breaks the symmetrical stalemate inherent in 50-50 by extracting your trapped leg and repositioning to an asymmetrical outside ashi-garami configuration. This transition is essential for practitioners who find themselves stuck in the mutual leg entanglement of 50-50, where neither competitor has a clear advantage for heel hook or other leg lock finishes.\n\nFrom 50-50 top position, you release your inside control and use hip movement combined with leg threading to clear your leg from the entanglement while simultaneously establishing outside ashi control on your opponent's leg. The transition creates an attacking angle that did not exist in the 50-50 configuration, exposing your opponent's heel for outside heel hook attacks while removing your own leg from danger.\n\nThis technique is strategically critical in modern leg lock systems because 50-50 often becomes a positional stalemate where both practitioners defend each other's heels. The outside ashi transition breaks this symmetry, forcing your opponent into a defensive position while you gain offensive control. The transition also opens pathways to more dominant positions like saddle and inside ashi-garami, making it a gateway technique in the leg entanglement hierarchy.",
     "key_principles": [
       "Release your inside leg control before attempting extraction - fighting against the 50-50 structure wastes energy and strengthens opponent's grip",
@@ -373,7 +373,7 @@
   },
   "defender": {
     "name": "50-50 Guard to Outside Ashi Defender",
-    "description": "How to defend against 50-50 Guard to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the 50-50 Guard to Outside Ashi, keep your triangle tight so their leg stays in, strip their heel grip, or race them to Outside Ashi-Garami.",
     "overview": "Defending the 50-50 Guard to Outside Ashi transition requires recognizing the earliest indicators that your opponent is initiating leg extraction, then choosing the correct defensive response before they complete the asymmetrical entanglement. As the defender in 50-50 bottom, your opponent's transition to outside ashi represents a significant threat escalation because it removes the mutual-threat symmetry that protects you in 50-50 and places you in a purely defensive position with your heel immediately exposed.\n\nYour defensive strategy depends entirely on timing. Early recognition allows you to prevent the extraction altogether by tightening your inside control, stripping their heel grip, or racing to your own outside ashi. Late recognition after their leg has cleared forces you into damage control, where you must prevent the figure-4 from locking and work to re-entangle or escape to standing. The worst outcome is allowing the full transition to complete unopposed, which leaves you in outside ashi-garami top with an immediate heel hook threat.\n\nThe key defensive principle is that 50-50 is a position of mutual threat, and your opponent's attempt to transition breaks that mutual threat. Your job is to either maintain the mutual threat by preventing their extraction, or to create your own asymmetrical advantage by counter-transitioning before they complete their movement. Passive defense from 50-50 bottom against a transitioning opponent almost always results in positional loss.",
     "key_principles": [
       "Maintain tight inside leg control to prevent opponent's leg extraction - your triangle configuration is your primary defensive tool",

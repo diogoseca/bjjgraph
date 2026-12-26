@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke."
+description: "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Guillotine Control",
-  "description": "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke.",
+  "description": "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine from Guillotine Control",
   "description": "The Ten Finger Guillotine from Guillotine Control is a blood choke finished by interlacing all ten fingers around an opponent's already-controlled neck, exploiting the pre-established head control to set choking depth before locking the strongest possible grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -175,7 +175,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 ### Key Principles
 
 
-- Establish maximum choking arm depth before transitioning to ten finger grip—the forearm blade must cross the centerline of the throat
+- Establish maximum choking arm depth before transitioning to ten finger grip—the wrist must come past the windpipe to the far side of the neck
 
 - Keep elbows pinned to your ribcage throughout the finish to eliminate any gap between your arm and the opponent's neck
 
@@ -213,7 +213,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 
 - **Transitioning to ten finger grip before establishing sufficient choking arm depth**
   - Consequence: The interlocked fingers lock in a shallow position across the chin or face rather than the throat, producing discomfort but no actual choke, and the rigid grip makes readjustment difficult
-  - Correction: Always verify forearm blade position across the centerline of the throat before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
+  - Correction: Always check that the wrist is past the windpipe before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
 
 - **Releasing hip pressure or guard control during the grip transition phase**
   - Consequence: Opponent uses the momentary lapse to posture up, extract their head, or advance position to side control while the attacker is focused on hand configuration
@@ -237,7 +237,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 
 - Defend the grip transition before the fingers interlace—this is the highest-percentage window for escape
 
-- Maintain posture at all costs by driving the chin up and creating upward shoulder pressure through the attacker's grip
+- Maintain posture at all costs by lifting the head with the chin tucked and creating upward shoulder pressure through the attacker's grip
 
 - Use two-handed grip fighting to prevent the non-choking hand from reaching the choking hand during transition
 
@@ -282,7 +282,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 ## Variations
 
 
-**Standing Ten Finger from Guillotine Control**: Applied while both practitioners are standing with the attacker having already secured guillotine control. The standing variation uses gravity and hip positioning to amplify choking pressure, with the attacker stepping back and dropping their weight to increase compression on the neck. (When to use: When you have guillotine control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
+**Standing Ten Finger from Guillotine Control**: Applied while both practitioners are standing with the attacker having already secured guillotine control. The standing variation is closed slowly with the arms while the attacker stands on a steady base. Do not drop your weight or let theirs hang from the neck. (When to use: When you have guillotine control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
 
 
 **Closed Guard Ten Finger Finish**: Executed after pulling guard from guillotine control or when the opponent drives into closed guard. The legs create a fulcrum on the opponent's back, amplifying the squeezing pressure of the interlocked fingers. Hip elevation and back arch generate additional compression without requiring raw grip strength. (When to use: When opponent drives you to your back from guillotine control or you pull guard to maximize finishing leverage)

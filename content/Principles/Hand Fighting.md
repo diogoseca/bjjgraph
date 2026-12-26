@@ -79,7 +79,7 @@ description: "Use hand placement, grip breaks, and footwork to gain upper-body c
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Hand Fighting", "item": "https://bjjgraph.org/Principles/Hand-Fighting"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use hand placement, grip breaks, and footwork to gain upper-body c
   "@type": "DefinedTerm",
   "name": "Hand Fighting",
   "description": "Hand fighting is the contest for hand and arm position that lets you establish useful grips while denying your opponent theirs.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

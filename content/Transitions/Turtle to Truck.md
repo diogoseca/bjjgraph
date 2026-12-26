@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Truck transition in BJJ. Step-by-step execution from Turtle to Truck position with complete attacker and defender analysis."
+description: "Turtle to Truck starts at their side. Grip the far knee or shin, thread your near leg, lock it with the other and press your free foot into their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Truck transition in BJJ. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck",
-  "description": "Master the Turtle to Truck transition in BJJ. Step-by-step execution from Turtle to Truck position with complete attacker and defender analysis.",
+  "description": "Turtle to Truck starts at their side. Grip the far knee or shin, thread your near leg, lock it with the other and press your free foot into their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turtle to Truck transition in BJJ. Step-by-step executi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Truck", "item": "https://bjjgraph.org/Transitions/Turtle-to-Truck" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Turtle to Truck transition in BJJ. Step-by-step executi
   "@type": "DefinedTerm",
   "name": "Turtle to Truck",
   "description": "Turtle to Truck is a 10th Planet back-attack entry where the top player, facing a turtled opponent, traps one leg in a figure-four and presses a boot to the hip, opening simultaneous twister, calf slicer, and back-control threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

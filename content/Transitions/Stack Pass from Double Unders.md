@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack opponents onto their shoulders and drive through to side control using pressure mechanics."
+description: "A Stack Pass from Double Unders keeps both underhooks locked and walks your knees forward until the opponent folds onto their shoulders, then clears the legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack op
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Double Unders",
-  "description": "Master the Stack Pass from Double Unders in BJJ. Learn to stack opponents onto their shoulders and drive through to side control using pressure mechanics.",
+  "description": "A Stack Pass from Double Unders keeps both underhooks locked and walks your knees forward until the opponent folds onto their shoulders, then clears the legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack op
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Double Unders", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Double-Unders" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack op
   "@type": "DefinedTerm",
   "name": "Stack Pass from Double Unders",
   "description": "The Stack Pass from Double Unders is a pressure-passing finish where the top player, having secured both underhooks, walks their knees forward to fold the opponent onto their shoulders and clears the legs into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

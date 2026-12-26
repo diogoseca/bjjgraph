@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn asymmetric control entry, dynamic pressure mechanics, and systematic attack sequencing."
+description: "Turtle to Rodeo Ride trades level chest pressure for your hip across their torso. Hold the near arm, anchor the far side and walk around your posted leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Rodeo Ride",
-  "description": "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn asymmetric control entry, dynamic pressure mechanics, and systematic attack sequencing.",
+  "description": "Turtle to Rodeo Ride trades level chest pressure for your hip across their torso. Hold the near arm, anchor the far side and walk around your posted leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Turtle-to-Rodeo-Ride" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Turtle to Rodeo Ride",
   "description": "Turtle to Rodeo Ride is an advanced turtle-top transition where the attacker abandons symmetric chest-to-back pressure to load their hips perpendicular across a turtled opponent's torso, unlocking back takes, clock chokes, and crucifix entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Leg Drag Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master the Darce choke attack from leg drag control. Step-by-step guide to threading, locking, and finishing this high-percentage arm-triangle choke during guard passing sequences."
+description: "For the Darce Choke from Leg Drag, your crossface makes them turn in. Thread under their neck, trap the near arm and drop the leg control to angle off."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Master the Darce choke attack from leg drag control. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. The choke should produce bilateral carotid compression within seconds.",
+      "text": "With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. Once both sides of the neck are closed, hold there and add nothing.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor opponent response and adjust angle",
-      "text": "Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If the choke is not producing effect after 8-10 seconds of sustained pressure, consider repositioning rather than forcing an ineffective angle.",
+      "text": "Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If no tap comes within a few seconds and they still fight, reposition rather than forcing an ineffective angle. If they go limp or quiet, let go at once.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Master the Darce choke attack from leg drag control. Step-by-step 
       "name": "What signs show your Darce has reached the point where they must tap or go out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's defensive movements becoming weaker or more frantic, their face changing color, their grip strength on your arms weakening noticeably, and any gurgling or unusual breathing sounds. The opponent may also stop actively defending and become still. At this point, maintain awareness for a tap signal but also be prepared for unconsciousness without a tap. The transition from active defense to passive acceptance happens rapidly with blood chokes, so constant vigilance is essential."
+        "text": "Key indicators: no space is left on either side of the neck, their trapped arm cannot be pulled out, and their face changes color. Hold there, add nothing and wait for the tap. If their movements or their grip on your arms weaken, they gurgle or breathe strangely, or they become still, let go at once, without waiting for a tap: they are passing out. With blood chokes this happens rapidly, so constant vigilance is essential."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Master the Darce choke attack from leg drag control. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Leg Drag Attacker",
-  "description": "Master the Darce choke attack from leg drag control. Step-by-step guide to threading, locking, and finishing this high-percentage arm-triangle choke during guard passing sequences.",
+  "description": "For the Darce Choke from Leg Drag, your crossface makes them turn in. Thread under their neck, trap the near arm and drop the leg control to angle off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master the Darce choke attack from leg drag control. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Leg Drag",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag/Attacker"
     }
   ]
 }
@@ -334,8 +334,8 @@ Attacking the Darce choke from leg drag control requires precise timing and unde
 3. **Thread the choking arm under the neck**: As the opponent turns in, immediately release the crossface and shoot your near arm deep under their neck, threading past the chin and through the far-side armpit. Your hand should emerge completely on the far side. The depth of this thread determines whether the choke will be effective—shallow threading allows defensive chin tucks that block the carotid compression. (Timing: Must be immediate—0.5-1 second window as opponent turns)
 4. **Secure the figure-four grip**: With your threading arm through the neck-armpit channel, clasp the palm of your free hand against the bicep of the threading arm. Then place the threading hand behind the opponent's head or on their far shoulder. This creates the figure-four lock that distributes choking pressure across both carotid arteries. Ensure the opponent's near arm remains trapped inside the triangle formed by your arms and their neck. (Timing: 1-2 seconds to establish secure grip)
 5. **Transition body position for finishing angle**: Release your leg drag control on the lower body and begin walking your hips toward the opponent's head while sprawling your legs back. Your chest should drive into the opponent's upper back or shoulder area. The goal is to create a perpendicular angle to their spine where your choking arm can compress both carotid arteries simultaneously. Keep your elbows tight to your body throughout. (Timing: 2-3 seconds of controlled repositioning)
-6. **Apply finishing pressure**: With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. The choke should produce bilateral carotid compression within seconds. (Timing: 3-6 seconds to produce tap)
-7. **Monitor opponent response and adjust angle**: Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If the choke is not producing effect after 8-10 seconds of sustained pressure, consider repositioning rather than forcing an ineffective angle. (Timing: Ongoing until submission or decision to reposition)
+6. **Apply finishing pressure**: With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. Once both sides of the neck are closed, hold there and add nothing. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
+7. **Monitor opponent response and adjust angle**: Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If no tap comes within a few seconds and they still fight, reposition rather than forcing an ineffective angle. If they go limp or quiet, let go at once. (Timing: Ongoing until submission or decision to reposition)
 
 
 </section>
@@ -363,7 +363,7 @@ Attacking the Darce choke from leg drag control requires precise timing and unde
 - **Opponent tucks chin and blocks arm threading with jaw and shoulder shrug** (Effectiveness: High) - Your Response: Use your free hand to clear their chin by pushing their forehead or jaw up while simultaneously driving your threading arm deeper. If chin tuck is too strong, switch to crossface and re-establish pressure to force them to open up again. → Leads to [[Positions/Leg Drag Control]]
 - **Opponent postures up and creates distance before the figure-four grip is secured** (Effectiveness: High) - Your Response: Follow their posture by driving forward with your hips and maintaining chest connection. If they create significant space, abandon the Darce and transition to side control consolidation or re-establish leg drag control with crossface pressure. → Leads to [[Positions/Side Control]]
 - **Opponent grabs the threading arm with both hands and fights the grip before lock is completed** (Effectiveness: Medium) - Your Response: Use your body weight to drive through their grip resistance while maintaining the threading depth. Pull your elbow tight to your body and use hip pressure to break their grip. If they commit both hands to grip fighting, their position becomes vulnerable to back take. → Leads to [[Positions/Leg Drag Control]]
-- **Opponent rolls through the choke attempt using momentum to create scramble** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining the grip and adjusting your hip position to the new angle. Often the roll actually tightens the choke if you maintain the figure-four. Stay heavy on top and do not let them complete the roll to a position where they can face you. → Leads to [[Positions/Half Guard]]
+- **Opponent rolls through the choke attempt using momentum to create scramble** (Effectiveness: Medium) - Your Response: Follow the roll with the grip closed but without squeezing, and adjust your hip position to the new angle: the roll tightens the choke by itself. Go on slowly once you both lie still. Stay heavy on top and do not let them complete the roll to a position where they can face you. → Leads to [[Positions/Half Guard]]
 - **Opponent extracts the trapped arm from inside the choke, converting it to a loose headlock** (Effectiveness: High) - Your Response: If the arm escapes, the Darce loses most of its effectiveness. Immediately reassess—you may be able to convert to an anaconda choke by switching the grip direction, or release and transition to side control to maintain positional dominance. → Leads to [[Positions/Side Control]]
 
 
@@ -427,7 +427,7 @@ Practice the threading motion from a static position with a compliant partner. F
 With a partner who provides the defensive turn at random intervals during leg drag control, practice recognizing the moment to abandon the crossface and initiate the thread. Develop sensitivity to the opponent's rotation and the timing window for entry. Light resistance only.
 
 **Phase 3: Finishing Mechanics** - Body positioning and hip pressure for submission completion
-From a locked Darce grip, practice the transition from leg drag base to sprawl finishing position. Focus on walking hips toward the head, maintaining chest connection, and generating pressure through body structure rather than arm strength. Partner provides moderate resistance.
+From a locked Darce grip, practice the transition from leg drag base to sprawl finishing position. Focus on walking hips toward the head, maintaining chest connection, and generating pressure through body structure rather than arm strength. Close slowly; partner gives moderate resistance and taps as soon as both sides of the neck are pressed.
 
 **Phase 4: Counter Integration** - Overcoming common defenses and adjusting mid-sequence
 Partner applies specific counters (chin tuck, grip fight, posture up, roll through) at random during Darce attempts. Practice recognizing which counter is being applied and executing the appropriate response. Builds problem-solving under pressure.

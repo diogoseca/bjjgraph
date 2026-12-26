@@ -4,6 +4,8 @@
 // with NO STAMP (0, null or missing: some browsers and some accessibility tools send one). Two of them stood 0 ms apart for good, so a
 // list or a bar drawn by one took no further press of that kind, however long the player waited (v1.424.5).
 // MUTANT: the stamps compared without asking that both are there → "a press with no stamp is held by the clock alone…"
+// The hand's hold after it sorted itself is the same rule, half a second long (`_handTakes`, v1.424.8); what a player sees of it is
+// e2e/journeys/press-after-sort.spec.ts. MUTANT: 500 → 0, or left out (400) → "the hand takes no press for half a second…"
 // Run: node --test tests/press_hold.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -41,4 +43,23 @@ test("a press with no stamp is held by the clock alone, whatever drew what it pr
     for (const later of [401, 5_000, 600_000]) assert.equal(held(by, none, later), false, `drawn by ${by}, pressed with ${none}, ${later} ms on: taken`);
   }
   for (const by of [0, null, undefined]) assert.equal(held(by, 120, 5_000), false, `drawn by ${by}: a real press's small stamp is not compared with it`);
+});
+
+test("the hand takes no press for half a second after it sorted itself, by the clock and by the press's own stamp", () => {
+  const old = ["performance", "window"].map((k) => [k, Object.getOwnPropertyDescriptor(globalThis, k)]);
+  let now = 60_000;
+  Object.defineProperty(globalThis, "performance", { configurable: true, writable: true, value: { now: () => now } });
+  Object.defineProperty(globalThis, "window", { configurable: true, writable: true, value: { event: { timeStamp: 60_000 } } });
+  try {
+    const a = Object.create(Component.prototype), row = { addEventListener() {} };
+    assert.equal(a._handTakes({ timeStamp: 60_001 }), true, "no hand: nothing is held");
+    a._optionCards = [{ card: { parentElement: row } }];
+    assert.equal(a._handTakes({ timeStamp: 60_001 }), true, "a hand that has not sorted itself holds nothing");
+    a._handSorted(row);
+    for (const [later, stamp, takes, say] of [
+      [0, 60_000, false, "at the sort"], [450, 60_450, false, "450 ms on"], [550, 60_550, true, "550 ms on"],
+      [900, 60_450, false, "made 450 ms on, handled 900 ms on: its stamp holds it"], [900, 59_700, false, "made before the sort, handled after it"],
+      [550, undefined, true, "no stamp: the clock alone"],
+    ]) { now = 60_000 + later; assert.equal(a._handTakes({ timeStamp: stamp }), takes, say); }
+  } finally { for (const [k, d] of old) if (d) Object.defineProperty(globalThis, k, d); else delete globalThis[k]; }
 });

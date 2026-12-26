@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Inside Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Inside Ashi-Garami. Complete guide covering leg disengagement timing, hip rotation mechanics, and guard recomposition."
+description: "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: you unhook one leg at a time, face their torso and put your legs back in the way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Inside Ashi-Garami. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Inside Ashi-Garami",
-  "description": "Master guard recovery from Inside Ashi-Garami. Complete guide covering leg disengagement timing, hip rotation mechanics, and guard recomposition.",
+  "description": "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: you unhook one leg at a time, face their torso and put your legs back in the way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from Inside Ashi-Garami. Complete guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Inside Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Inside-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master guard recovery from Inside Ashi-Garami. Complete guide cove
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Inside Ashi-Garami",
   "description": "Guard Recovery from Inside Ashi-Garami is the bottom player's escape from a failed leg entanglement—sequentially releasing the leg controls, framing on the opponent's hips, and rotating to recompose an active open guard before the opponent can pass or counter-entangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "New York | BJJ Position Guide | BJJ Graph"
-description: "Master New York position control in 10th Planet's Rubber Guard system. Complete guide covering rubber guard fundamentals, flexible control mechanics, and offensive attacks."
+description: "New York is a Rubber Guard step past Mission Control, pairing an overhook with a shin across the back. It leads on to Invisible Collar and Zombie."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master New York position control in 10th Planet's Rubber Guard sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York",
-  "description": "Master New York position control in 10th Planet\u0027s Rubber Guard system. Complete guide covering rubber guard fundamentals, flexible control mechanics, and offensive attacks.",
+  "description": "New York is a Rubber Guard step past Mission Control, pairing an overhook with a shin across the back. It leads on to Invisible Collar and Zombie.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master New York position control in 10th Planet's Rubber Guard sys
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "New York", "item": "https://bjjgraph.org/Positions/New-York" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "New York", "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master New York position control in 10th Planet's Rubber Guard sys
   "@type": "DefinedTerm",
   "name": "New York",
   "description": "New York is a deep Rubber Guard control in the 10th Planet system where the bottom player pairs an overhook with a shin across the opponent's back to break posture and chain into chokes, gogoplata, and omoplata attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -75,7 +75,7 @@ Offensively, New York serves as a launching point for multiple high-percentage a
 
 Defensively, New York provides excellent protection against strikes in MMA contexts while simultaneously preventing the opponent from establishing dominant positions. The overhook neutralizes one arm completely, the shin control prevents posture, and the flexible nature of the position allows for quick adjustments as the opponent attempts to escape.
 
-Competition data from IBJJF and submission-only events shows that practitioners who master New York and its related Rubber Guard positions achieve submission rates 15-20% higher than those relying solely on traditional closed guard, particularly in no-gi formats. However, the position's effectiveness decreases significantly against opponents with strong pressure passing skills who can flatten the bottom player before the rubber guard can be established.
+The position's effectiveness decreases significantly against opponents with strong pressure passing skills who can flatten the bottom player before the rubber guard can be established.
 
 The learning curve for New York is steep, typically requiring 6-12 months of dedicated practice to achieve functional proficiency. White and blue belts often struggle with the hip flexibility requirements, while purple and brown belts who commit to the system can develop world-class proficiency. The position is particularly effective for lighter practitioners who possess natural flexibility but may struggle with strength-based guards against larger opponents.
 

@@ -1,6 +1,6 @@
 // v1.230.0 feedback_owner_rules_reverse_shipped_contracts: v1.218.1 Inspect and v1.220.0 sheet entry retired; execution checks retained.
 import { expect, test, type Page } from "@playwright/test"
-import { heldReward, journey } from "../dsl"
+import { handTakes, heldReward, journey } from "../dsl"
 
 // D-331 B1 diagnostics: a failing journey here keeps its trace for the CI artifact.
 test.use({ trace: "retain-on-failure" })
@@ -161,6 +161,7 @@ test("shifted digits are inert, plain digits commit, and hidden hands ignore bot
   expect(await page.evaluate(() => !!(window as any).__neural._detailCtx)).toBe(false)
   await page.evaluate(() => (window as any).__neural.setLayer("hand", true, "test"))
   await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0))
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press("1")
   expect(await commits(page)).toBe(before + 1)
   await expect(page.locator("[data-executing-tech]")).toHaveCount(1)
@@ -426,6 +427,7 @@ for (const height of [844, 631]) {
       const opt = await transition(page)
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
       await j.readerLayoutSettled()
+      await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
       await page.evaluate(name => (window as any).__neural._optionCards.find((c: any) => c.opt.node.t === name)
         .card.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" }), opt.name)
       await page.evaluate(y => { (window as any).__neural._reader.root.scrollTop = y }, y)

@@ -1,7 +1,7 @@
 {
   "name": "Inverted Triangle from Triangle Control",
   "summary": "The inverted triangle from triangle control is a blood-choke variation reached by swinging the hips to the opposite side and switching the choking leg, attacking the carotids from the reverse angle to punish a defended standard triangle.",
-  "description": "Master the Inverted Triangle from Triangle Control. Learn setup mechanics, finishing details, and defensive counters for this advanced blood choke variation.",
+  "description": "The Inverted Triangle from Triangle Control answers a defended triangle. Swing your hips to the opposite side, switch the choking leg and lock it again.",
   "tags": [
     "bjj",
     "submission",
@@ -153,7 +153,7 @@
   ],
   "attacker": {
     "name": "Inverted Triangle from Triangle Control Attacker",
-    "description": "Learn to execute the Inverted Triangle from Triangle Control. Step-by-step finishing guide with hip rotation mechanics, timing, and counters to common defenses.",
+    "description": "An Inverted Triangle from Triangle Control starts by reading their defense. Keep a hand behind their head, lock the new figure four and pull the arm across.",
     "overview": "Executing the inverted triangle from triangle control requires precise hip rotation and leg reconfiguration while maintaining control over the opponent's posture. The transition from standard to inverted triangle is most effective when the opponent has committed to defending the standard choking angle, creating predictable defensive positioning that the attacker exploits by switching the direction of attack. Success depends on timing the rotation to coincide with the opponent's defensive commitment and maintaining sufficient leg pressure throughout the transition to prevent escape. The attacker must treat this as a deliberate positional adjustment rather than a scramble, maintaining head control and leg contact at every phase of the reconfiguration.",
     "key_principles": [
       "Time the rotation when the opponent commits to defending the standard triangle angle, exploiting their static defensive positioning",
@@ -180,7 +180,7 @@
       {
         "step_number": 2,
         "action": "Secure head control and release ankle lock",
-        "description": "Reinforce your grip pulling the opponent's head down firmly, then uncross your ankles from the standard triangle configuration while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely.",
+        "description": "Reinforce your grip pulling the opponent's head down firmly, then open the figure-four of the standard triangle while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely.",
         "timing": "0.5-1 second"
       },
       {
@@ -198,7 +198,7 @@
       {
         "step_number": 5,
         "action": "Secure the inverted figure-four lock",
-        "description": "Cross your ankles behind the opponent's neck in the new inverted configuration, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
+        "description": "Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
         "timing": "1-2 seconds"
       },
       {
@@ -210,7 +210,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure with controlled hip extension",
-        "description": "Extend your hips away from the opponent while pulling their head toward your hips with your grips, creating the compression vector that closes the carotid arteries bilaterally. Apply steady, sustained pressure rather than explosive squeezing, which fatigues your legs without improving compression quality. The inverted angle often catches the opponent off-guard since their defensive structure was built for the standard direction, and the finish frequently comes within seconds once proper geometry is established.",
+        "description": "Extend your hips away from the opponent while pulling their head toward your hips with your grips, creating the compression vector that closes the carotid arteries bilaterally. Apply steady, sustained pressure rather than explosive squeezing, which fatigues your legs without improving compression quality. The inverted angle often catches the opponent off-guard, since their defense was built for the standard direction. Once both sides of the neck are closed, stop extending, hold and wait for the tap. Open your legs at once when it comes, or if they go limp or quiet.",
         "timing": "3-5 seconds sustained pressure"
       }
     ],
@@ -387,9 +387,9 @@
       },
       {
         "question": "How should you release the inverted triangle immediately after your training partner taps?",
-        "answer": "First, uncross your ankles to open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
+        "answer": "First, open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
         "safety_critical": true,
-        "answer_line": "Uncross ankles first, then check",
+        "answer_line": "Open the figure-four, then check",
         "distractors": {
           "plausible": [
             "Pull the trapped arm out first",
@@ -478,7 +478,7 @@
   },
   "defender": {
     "name": "Inverted Triangle from Triangle Control Defender",
-    "description": "Learn to defend and escape the Inverted Triangle from Triangle Control. Recognition cues, escape timing, and defensive techniques for this advanced choke.",
+    "description": "Stopping the Inverted Triangle from Triangle Control hinges on their hip swing. Posture up, pull your arm out or stack forward before the new lock closes.",
     "overview": "Defending the inverted triangle from triangle control requires recognizing the transition early and responding before the new leg configuration is locked. The most dangerous moment occurs during the attacker's hip rotation, when the standard defensive positioning is no longer effective and the new choking angle has not yet been fully established. Successful defense depends on exploiting the brief instability during the transition rather than waiting for the inverted triangle to be locked, at which point escape becomes extremely difficult due to bilateral carotid compression from an unexpected angle. The defender must understand that the window for effective defense is narrow and exists primarily during the reconfiguration phase, making early recognition the single most important defensive skill.",
     "key_principles": [
       "Recognize the attacker's hip rotation early before the inverted lock is established, as the transition window is the primary escape opportunity",
@@ -488,7 +488,7 @@
       "Drive forward during the rotation to disrupt the attacker's hip swing and prevent them from completing the angle change"
     ],
     "recognition_cues": [
-      "Attacker begins uncrossing their ankles from the standard triangle configuration while maintaining head control grip",
+      "Attacker begins opening the figure-four of the standard triangle while maintaining head control grip",
       "Hip movement initiating toward the opposite side from the current standard triangle angle, visible as a lateral shift in the attacker's lower body",
       "Shift in leg pressure direction as the attacker swings the choking leg to the other side of your neck during reconfiguration",
       "Attacker's grip adjustments on your trapped arm or head, often tightening head control just before initiating the hip rotation"
@@ -559,9 +559,9 @@
     "flashcards": [
       {
         "question": "Triangle Control: how do you recognize they are going inverted?",
-        "answer": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window.",
+        "answer": "The primary recognition cues are the attacker opening the figure-four of the standard triangle while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition while the figure-four opens provides the maximum defensive window.",
         "safety_critical": false,
-        "answer_line": "Ankles uncross, hips shift",
+        "answer_line": "Figure-four opens, hips shift",
         "distractors": {
           "plausible": [
             "Attacker squares hips to you",
@@ -575,7 +575,7 @@
       },
       {
         "question": "Inverted Triangle, caught: what is the safest way to tap?",
-        "answer": "Tap immediately and clearly using any available method—physical hand tap on the opponent's body or the mat, verbal tap by saying 'tap' loudly, or foot tap on the mat. The inverted triangle is a blood choke that can produce unconsciousness within 8-12 seconds of full bilateral compression, and the inverted angle may catch you by surprise, meaning you have less time to recognize the danger than with a standard triangle. Do not wait to see if you can escape once full compression is established. Tap early and tap clearly—there is no benefit to risking consciousness loss in training.",
+        "answer": "Tap immediately and clearly using any available method—physical hand tap on the opponent's body or the mat, verbal tap by saying 'tap' loudly, or foot tap on the mat. The inverted triangle is a blood choke that can produce unconsciousness within 8-12 seconds of full bilateral compression, and the inverted angle may catch you by surprise, meaning you have less time to recognize the danger than with a standard triangle. Do not wait to see if you can escape once full compression is established. Tap early and tap clearly—there is no benefit to risking consciousness loss.",
         "safety_critical": true,
         "answer_line": "Tap at once - hand, foot or voice",
         "distractors": {
@@ -623,7 +623,7 @@
       },
       {
         "question": "Inverted Triangle, fully locked and no escape: what do you do?",
-        "answer": "If the inverted figure-four is fully locked with the arm secured across your throat and the attacker has proper angle, you should tap immediately. Attempting to fight through a fully locked inverted triangle risks unconsciousness, which occurs within 8-12 seconds of bilateral carotid compression. In training, there is never a valid reason to risk consciousness loss. In competition, the same applies unless you are executing a specific, pre-drilled escape technique with immediate results—but even then, the margin for error is extremely small with blood chokes.",
+        "answer": "If the inverted figure-four is fully locked with the arm secured across your throat and the attacker has proper angle, you should tap immediately. Attempting to fight through a fully locked inverted triangle risks unconsciousness, which occurs within 8-12 seconds of bilateral carotid compression. There is never a valid reason to risk consciousness loss, and in competition the same applies.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {
@@ -642,7 +642,7 @@
       {
         "phase": "Phase 1: Recognition Training",
         "focus": "Identifying the inverted triangle transition cues early",
-        "description": "Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the ankle uncrossing, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo."
+        "description": "Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the opening figure-four, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo."
       },
       {
         "phase": "Phase 2: Escape Timing Drills",

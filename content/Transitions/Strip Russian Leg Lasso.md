@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Russian Leg Lasso | BJJ Technique | BJJ Graph"
-description: "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide to dismantling this advanced guard and restoring your open guard passing position."
+description: "Strip Russian Leg Lasso breaks their collar and sleeve grips first. Then you step your hips back, rotate the trapped arm out and take control of their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Russian Leg Lasso",
-  "description": "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide to dismantling this advanced guard and restoring your open guard passing position.",
+  "description": "Strip Russian Leg Lasso breaks their collar and sleeve grips first. Then you step your hips back, rotate the trapped arm out and take control of their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Strip Russian Leg Lasso", "item": "https://bjjgraph.org/Transitions/Strip-Russian-Leg-Lasso" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide
   "@type": "DefinedTerm",
   "name": "Strip Russian Leg Lasso",
   "description": "Strip Russian Leg Lasso is a top-player grip-fighting sequence that breaks the collar and sleeve grips, creates slack with hip distance, then rotationally extracts the trapped arm to dismantle the lasso and return to a neutral Open Guard passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

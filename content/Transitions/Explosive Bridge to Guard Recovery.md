@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Guard Recovery | BJJ Technique | BJJ Graph"
-description: "Master the Explosive Bridge to Guard Recovery from North-South bottom. Learn the bridging mechanics, timing windows, and frames to recompose closed or half guard."
+description: "The Explosive Bridge to Guard Recovery waits for their weight to shift in North-South, then drives your hips up at an angle and brings your legs in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Explosive Bridge to Guard Recovery from North-South bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Guard Recovery",
-  "description": "Master the Explosive Bridge to Guard Recovery from North-South bottom. Learn the bridging mechanics, timing windows, and frames to recompose closed or half guard.",
+  "description": "The Explosive Bridge to Guard Recovery waits for their weight to shift in North-South, then drives your hips up at an angle and brings your legs in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Explosive Bridge to Guard Recovery from North-South bot
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Explosive Bridge to Guard Recovery", "item": "https://bjjgraph.org/Transitions/Explosive-Bridge-to-Guard-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Explosive Bridge to Guard Recovery from North-South bot
   "@type": "DefinedTerm",
   "name": "Explosive Bridge to Guard Recovery",
   "description": "The Explosive Bridge to Guard Recovery is a North-South bottom escape that times an explosive 45-degree hip bridge to a weight shift, off-balancing the top player just enough to insert the legs and recompose closed or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

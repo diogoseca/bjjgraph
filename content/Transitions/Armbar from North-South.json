@@ -1,7 +1,7 @@
 {
   "name": "Armbar from North-South",
   "summary": "The Armbar from North-South is a top-position submission setup that isolates the opponent's near-side arm under perpendicular chest pressure, then rotates the hips to trap the extended elbow and transition into armbar control for the finish.",
-  "description": "Master the Armbar from North-South in BJJ. Complete guide covering setup from North-South position, execution steps, counters, and defensive strategies.",
+  "description": "The Armbar from North-South takes the near wrist and underhooks the elbow. You spin your hips toward that arm and land with a leg across their chest.",
   "tags": [
     "bjj",
     "transition",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Armbar from North-South Attacker",
-    "description": "How to execute Armbar from North-South in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Armbar from North-South punishes an arm that leaves their body. Pinch the elbow in, pull the wrist to your chest with thumb up and raise your hips.",
     "overview": "From North-South top, the armbar is your highest-leverage way to punish an arm that drifts off the floor: you convert the crushing perpendicular pin into a finishing position by isolating one arm and rotating perpendicular to it. The window opens whenever the bottom player extends or separates their near-side arm from their torso, which they are forced to do to frame, breathe, or defend the kimura. Your job is to recognize that window and lock two-on-one control before they retract.\n\nMechanically, you anchor the wrist with a pistol grip, underhook the elbow to your ribs, then explode your hips toward the arm while swinging your far leg across the face. The legs become the fulcrum—near leg across the chest below the armpit, far leg over the face, knees pinched—while the wrist is pulled to your chest with the thumb up. Because North-South sits inside the kimura/armbar/choke triangle of threats, a defended armbar feeds directly into back takes, triangles, and the belly-down finish, so committing to the rotation rarely leaves you empty-handed.",
     "key_principles": [
       "Isolate the near-side arm before initiating any rotational movement toward the armbar",
@@ -140,8 +140,8 @@
       },
       {
         "step_number": 6,
-        "action": "Apply breaking pressure",
-        "description": "Elevate your hips while pulling their wrist toward your chest and driving heels downward. The extension should be controlled and progressive, allowing time for the tap."
+        "action": "Straighten the arm slowly",
+        "description": "Elevate your hips while pulling their wrist toward your chest and driving heels downward. Extend slowly, and stop when the arm is straight or gives no more before that: hold, wait for the tap, and let go at once."
       }
     ],
     "common_counters": [
@@ -377,7 +377,7 @@
   },
   "defender": {
     "name": "Armbar from North-South Defender",
-    "description": "How to defend against Armbar from North-South in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Armbar from North-South, clasp your hands before they spin. If caught, bend the arm, or bridge into them and slip your near knee between.",
     "overview": "Defending the Armbar from North-South requires early recognition and immediate preventive action, because the transition from stable North-South control to a locked armbar position happens in one explosive movement. The defender's primary challenge is that they are already in a compromised pin where breathing is restricted and arm mobility is limited. Once the attacker secures wrist and elbow control and begins their hip rotation, the window for effective defense narrows dramatically. The bottom player must therefore prioritize keeping their elbows tight to their body and fighting for inside wrist control before the isolation occurs.\n\nThe defensive strategy operates on two timelines: prevention and escape. Prevention focuses on denying the attacker the arm isolation they need by keeping elbows pinned to the ribs, clasping hands together, and using hip movement to disrupt the attacker's base before they can initiate rotation. If prevention fails and the attacker begins rotating, the defender shifts to escape mode—bending the attacked arm, controlling the attacker's leg across the face, and using bridge-and-turn mechanics to either recover North-South bottom (where they are no worse off) or insert a knee for half guard recovery.\n\nThe most dangerous moment for the defender is during the attacker's hip rotation, when the position transitions from a pin to a submission threat. Recognizing the grip changes and weight shifts that precede this rotation is essential. A defender who reacts at the first sign of arm isolation—before the rotation begins—has significantly higher escape rates than one who waits until the armbar is fully locked in.",
     "key_principles": [
       "Keep elbows tight to your ribs at all times during North-South bottom to deny the arm isolation needed for the armbar setup",
@@ -389,7 +389,7 @@
     ],
     "recognition_cues": [
       "Attacker shifts from maintaining equal chest pressure to focusing control on one of your arms with a distinct wrist grip and elbow underhook—this two-on-one grip change is the primary indicator",
-      "Attacker's hips begin rotating toward one side rather than maintaining the standard perpendicular North-South alignment, often accompanied by their far leg swinging upward",
+      "Attacker's hips begin rotating toward one side rather than maintaining the standard in-line North-South alignment, often accompanied by their far leg swinging upward",
       "Attacker's weight shifts from distributed chest pressure across your torso to concentrated pressure along your shoulder line on the attacked arm side",
       "You feel your near-side elbow being pulled away from your ribs and your wrist being controlled with a firm pistol grip while the attacker's opposite arm threads under your elbow"
     ],
@@ -409,7 +409,7 @@
         "risk": "Mistiming the bridge allows the attacker to complete the rotation with your knee trapped awkwardly, potentially worsening your position"
       },
       {
-        "action": "Bend the attacked arm forcefully, rotate thumb toward the ceiling, and use your free hand to grip the attacker's leg across your face and push it away",
+        "action": "Bend the attacked arm forcefully and use your free hand to grip the attacker's leg across your face and push it away",
         "when_to_use": "When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense",
         "targets_outcome": "North-South/Top",
         "if_successful": "Creating space between the attacker's legs and controlling their leg allows you to turn into the attacker and recover to a scramble or return to North-South bottom",
@@ -452,7 +452,7 @@
       {
         "error": "Panicking and using explosive muscular effort to rip the arm free without technical setup",
         "consequence": "Rapid energy depletion without meaningful progress, and the explosive pull often straightens the arm into the exact finishing angle the attacker wants",
-        "correction": "Stay calm, bend the arm first, establish thumb-up position, control the leg, then execute a technical escape sequence rather than raw power extraction"
+        "correction": "Stay calm, bend the arm first, control the leg, then execute a technical escape sequence rather than raw power extraction"
       },
       {
         "error": "Waiting too long to react to the initial arm isolation before the rotation begins",
@@ -491,8 +491,8 @@
       },
       {
         "question": "Your arm is isolated from north-south and they are mid-rotation — immediate defensive priority?",
-        "answer": "Immediately bend the attacked arm as hard as possible and rotate your thumb toward the ceiling to strengthen the elbow joint structure. Simultaneously bridge your hips toward the attacker to disrupt their rotation and try to insert your near-side knee between your bodies. The bent arm buys time and the knee insertion can convert the situation to half guard.",
-        "answer_line": "Bend arm, thumb up, bridge hips",
+        "answer": "Immediately bend the attacked arm as hard as possible. Simultaneously bridge your hips toward the attacker to disrupt their rotation and try to insert your near-side knee between your bodies. The bent arm buys time and the knee insertion can convert the situation to half guard.",
+        "answer_line": "Bend the arm, bridge toward them",
         "distractors": {
           "plausible": [
             "Pull arm straight to resist",
@@ -555,7 +555,7 @@
       {
         "phase": "Week 3-4",
         "focus": "Escape mechanics",
-        "description": "Partner establishes the armbar position at varying depths of control. Practice each escape individually: arm bending with thumb-up rotation, leg control and push-off, hitchhiker escape, and bridge-to-knee-insertion. Partner provides 50% resistance and resets when escape succeeds."
+        "description": "Partner establishes the armbar position at varying depths of control. Practice each escape individually: arm bending, leg control and push-off, hitchhiker escape, and bridge-to-knee-insertion. Partner provides 50% resistance and resets when escape succeeds."
       },
       {
         "phase": "Week 5-6",

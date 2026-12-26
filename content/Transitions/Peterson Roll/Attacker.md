@@ -4,7 +4,7 @@
 
 ---
 title: "Peterson Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Peterson Roll in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Peterson Roll turns their forward drive against them. From Turtle, you trap the reaching wrist and roll through, ending on top in Side Control or Half Guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peterson Roll Attacker",
-  "description": "How to execute Peterson Roll in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Peterson Roll turns their forward drive against them. From Turtle, you trap the reaching wrist and roll through, ending on top in Side Control or Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

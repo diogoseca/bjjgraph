@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjustments to retain arm-trapping dominance and prevent escapes for submission setups."
+description: "Crucifix Maintenance keeps both arms trapped: re-squeeze the leg triangle, hold the far arm, stay heavy on their back and tighten before they move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjus
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Maintenance",
-  "description": "Master Crucifix Maintenance in BJJ. Learn systematic control adjustments to retain arm-trapping dominance and prevent escapes for submission setups.",
+  "description": "Crucifix Maintenance keeps both arms trapped: re-squeeze the leg triangle, hold the far arm, stay heavy on their back and tighten before they move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjus
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix Maintenance", "item": "https://bjjgraph.org/Transitions/Crucifix-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjus
   "@type": "DefinedTerm",
   "name": "Crucifix Maintenance",
   "description": "Crucifix Maintenance is the set of active control adjustments — re-squeezing the leg triangle, securing the far arm, and pinning the upper back — used to retain the crucifix's bilateral arm trap against escapes while setting up chokes and arm attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

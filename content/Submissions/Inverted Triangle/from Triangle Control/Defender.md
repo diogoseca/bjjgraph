@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle from Triangle Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Inverted Triangle from Triangle Control. Recognition cues, escape timing, and defensive techniques for this advanced choke."
+description: "Stopping the Inverted Triangle from Triangle Control hinges on their hip swing. Posture up, pull your arm out or stack forward before the new lock closes."
 ---
 
 
@@ -59,7 +59,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "name": "Triangle Control: how do you recognize they are going inverted?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window."
+        "text": "The primary recognition cues are the attacker opening the figure-four of the standard triangle while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition while the figure-four opens provides the maximum defensive window."
       }
     },
     {
@@ -67,7 +67,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "name": "Inverted Triangle, caught: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately and clearly using any available method—physical hand tap on the opponent's body or the mat, verbal tap by saying 'tap' loudly, or foot tap on the mat. The inverted triangle is a blood choke that can produce unconsciousness within 8-12 seconds of full bilateral compression, and the inverted angle may catch you by surprise, meaning you have less time to recognize the danger than with a standard triangle. Do not wait to see if you can escape once full compression is established. Tap early and tap clearly—there is no benefit to risking consciousness loss in training."
+        "text": "Tap immediately and clearly using any available method—physical hand tap on the opponent's body or the mat, verbal tap by saying 'tap' loudly, or foot tap on the mat. The inverted triangle is a blood choke that can produce unconsciousness within 8-12 seconds of full bilateral compression, and the inverted angle may catch you by surprise, meaning you have less time to recognize the danger than with a standard triangle. Do not wait to see if you can escape once full compression is established. Tap early and tap clearly—there is no benefit to risking consciousness loss."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "name": "Inverted Triangle, fully locked and no escape: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the inverted figure-four is fully locked with the arm secured across your throat and the attacker has proper angle, you should tap immediately. Attempting to fight through a fully locked inverted triangle risks unconsciousness, which occurs within 8-12 seconds of bilateral carotid compression. In training, there is never a valid reason to risk consciousness loss. In competition, the same applies unless you are executing a specific, pre-drilled escape technique with immediate results—but even then, the margin for error is extremely small with blood chokes."
+        "text": "If the inverted figure-four is fully locked with the arm secured across your throat and the attacker has proper angle, you should tap immediately. Attempting to fight through a fully locked inverted triangle risks unconsciousness, which occurs within 8-12 seconds of bilateral carotid compression. There is never a valid reason to risk consciousness loss, and in competition the same applies."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle from Triangle Control Defender",
-  "description": "Learn to defend and escape the Inverted Triangle from Triangle Control. Recognition cues, escape timing, and defensive techniques for this advanced choke.",
+  "description": "Stopping the Inverted Triangle from Triangle Control hinges on their hip swing. Posture up, pull your arm out or stack forward before the new lock closes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inverted Triangle from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control/Defender"
     }
   ]
 }
@@ -251,7 +251,7 @@ Defending the inverted triangle from triangle control requires recognizing the t
 
 <p class="section-subtitle">How do you know when someone is attempting Inverted Triangle from Triangle Control?</p>
 
-- Attacker begins uncrossing their ankles from the standard triangle configuration while maintaining head control grip
+- Attacker begins opening the figure-four of the standard triangle while maintaining head control grip
 - Hip movement initiating toward the opposite side from the current standard triangle angle, visible as a lateral shift in the attacker's lower body
 - Shift in leg pressure direction as the attacker swings the choking leg to the other side of your neck during reconfiguration
 - Attacker's grip adjustments on your trapped arm or head, often tightening head control just before initiating the hip rotation
@@ -378,7 +378,7 @@ Exploit the transition window during the attacker's hip rotation by either extra
 <p class="section-subtitle">How do you train defense against Inverted Triangle from Triangle Control?</p>
 
 **Phase 1: Recognition Training** - Identifying the inverted triangle transition cues early
-Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the ankle uncrossing, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo.
+Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the opening figure-four, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo.
 
 **Phase 2: Escape Timing Drills** - Executing defensive techniques during the transition window
 Partner performs the inverted transition at moderate speed. Practice each defensive option—posture explosion, arm extraction, and forward drive—individually during the transition window. Focus on timing the defense to the exact moment the legs are loosest. Gradually increase the partner's transition speed as your timing improves.

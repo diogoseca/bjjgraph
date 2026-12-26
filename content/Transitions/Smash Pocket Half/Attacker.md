@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pocket Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Smash Pocket Half. Step-by-step guide to collapsing the pocket half guard through systematic pressure application and underhook neutralization."
+description: "Smash Pocket Half begins with your chest heavy on them. Add the crossface, drive your hip into their frame, deal with the underhook and pin a shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Smash Pocket Half. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pocket Half Attacker",
-  "description": "Master the attacking mechanics of the Smash Pocket Half. Step-by-step guide to collapsing the pocket half guard through systematic pressure application and underhook neutralization.",
+  "description": "Smash Pocket Half begins with your chest heavy on them. Add the crossface, drive your hip into their frame, deal with the underhook and pin a shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the Smash Pocket Half. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

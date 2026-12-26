@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Strip from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for stripping the overhook from diamond guard in BJJ. Learn wrist control, circular extraction mechanics, and triangle defense during the grip-stripping sequence."
+description: "Overhook Strip from Diamond Guard starts with a wide base and hips forward. Grip the wrist of the arm hooking yours and circle your elbow out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide for stripping the overhook from diamond gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Strip from Diamond Guard Attacker",
-  "description": "Complete attacker guide for stripping the overhook from diamond guard in BJJ. Learn wrist control, circular extraction mechanics, and triangle defense during the grip-stripping sequence.",
+  "description": "Overhook Strip from Diamond Guard starts with a wide base and hips forward. Grip the wrist of the arm hooking yours and circle your elbow out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacker guide for stripping the overhook from diamond gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

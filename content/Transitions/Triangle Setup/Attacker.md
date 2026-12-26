@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "A Triangle Setup needs their posture broken before you move any arm. Make the hip angle before the first leg goes up, then close over the trapped arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup Attacker",
-  "description": "How to execute Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "A Triangle Setup needs their posture broken before you move any arm. Make the hip angle before the first leg goes up, then close over the trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

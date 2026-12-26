@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Toe Hold Control Top position in BJJ. Complete guide covering ankle isolation, figure-four grip mechanics, and leg lock chain attacks from dominant top entanglement."
+description: "Toe Hold Control Top locks a tight grip on the ankle with your elbows close. Your hips control their knee line, and your weight stops them from sitting up."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Toe Hold Control Top position in BJJ. Complete guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold Control Top",
-  "description": "Master Toe Hold Control Top position in BJJ. Complete guide covering ankle isolation, figure-four grip mechanics, and leg lock chain attacks from dominant top entanglement.",
+  "description": "Toe Hold Control Top locks a tight grip on the ankle with your elbows close. Your hips control their knee line, and your weight stops them from sitting up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Toe Hold Control Top position in BJJ. Complete guide coveri
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold Control Top",
-      "item": "https://bjjgraph.org/Positions/Toe-Hold-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Toe-Hold-Control/Top"
     }
   ]
 }

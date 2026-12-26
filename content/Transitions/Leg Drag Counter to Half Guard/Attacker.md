@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Counter to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag Counter to Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag Counter to Half Guard protects your back first. Time the hip escape to their shifting weight, then lock your legs and fight for an underhook."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag Counter to Half Guard in BJJ. Attacking pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Counter to Half Guard Attacker",
-  "description": "How to execute Leg Drag Counter to Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag Counter to Half Guard protects your back first. Time the hip escape to their shifting weight, then lock your legs and fight for an underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag Counter to Half Guard in BJJ. Attacking pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

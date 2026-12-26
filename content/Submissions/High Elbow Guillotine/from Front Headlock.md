@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the High Elbow Guillotine from Front Headlock with elevated elbow mechanics, hip rotation finishing pressure, and comprehensive defensive strategies."
+description: "The High Elbow Guillotine from Front Headlock raises your choking elbow above their shoulder as your hips turn, so a tucked chin does not stop the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Elbow Guillotine from Front Headlock with elevated
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Front Headlock",
-  "description": "Master the High Elbow Guillotine from Front Headlock with elevated elbow mechanics, hip rotation finishing pressure, and comprehensive defensive strategies.",
+  "description": "The High Elbow Guillotine from Front Headlock raises your choking elbow above their shoulder as your hips turn, so a tucked chin does not stop the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the High Elbow Guillotine from Front Headlock with elevated
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the High Elbow Guillotine from Front Headlock with elevated
   "@type": "DefinedTerm",
   "name": "High Elbow Guillotine from Front Headlock",
   "description": "The High Elbow Guillotine from Front Headlock is a blood choke that elevates the choking elbow above the opponent's shoulder line and adds Hindulotine hip rotation, bypassing chin-tuck defenses to compress both carotid arteries from a steep downward angle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -185,7 +185,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 
 - Control opponent's near-side arm to prevent defensive framing that would open space under the choke
 
-- Time the elbow elevation with the squeeze—raise the elbow and tighten simultaneously for maximum effect
+- Raise the elbow first, then tighten slowly
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -205,7 +205,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 
 - **Apply progressive finishing squeeze**: Begin the finishing squeeze by pulling your choking elbow toward your opposite hip while simultaneou...
 
-- **Complete finish with full extension**: Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. ...
+- **Complete the finish slowly and hold**: Bring your hips forward slowly while maintaining the elevated elbow angle, without turning your trun...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 ### Escape Paths
 
 
-- Posture up forcefully and extract your head while opponent's grip fatigues from holding the elevated position
+- Posture up forcefully and extract your head before the elbow is fully raised and the grip is set
 
 - Drive Von Flue shoulder pressure to force the grip release and achieve top position
 

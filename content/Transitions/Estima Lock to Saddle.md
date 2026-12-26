@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Saddle | BJJ Technique | BJJ Graph"
-description: "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control to Inside Sankaku leg entanglement for heel hooks, kneebars, and calf slicers."
+description: "Estima Lock to Saddle backsteps around their trapped leg. Your inside leg slips between theirs, your outside leg locks over it and you take the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Saddle",
-  "description": "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control to Inside Sankaku leg entanglement for heel hooks, kneebars, and calf slicers.",
+  "description": "Estima Lock to Saddle backsteps around their trapped leg. Your inside leg slips between theirs, your outside leg locks over it and you take the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock to Saddle", "item": "https://bjjgraph.org/Transitions/Estima-Lock-to-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control
   "@type": "DefinedTerm",
   "name": "Estima Lock to Saddle",
   "description": "Estima Lock to Saddle is a leg-lock transition where the top attacker backsteps from an inverted footlock into the Saddle (Inside Sankaku), trading a single ankle attack for a multi-submission entanglement threatening heel hooks, kneebars, and calf slicers.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

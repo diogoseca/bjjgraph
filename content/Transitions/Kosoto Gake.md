@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gake | BJJ Technique | BJJ Graph"
-description: "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw from standing to dominant top position. Complete guide with setup, execution, and defense."
+description: "Kosoto Gake is a standing throw. You pull their upper body back to load the rear leg, hook and reap that leg from outside and land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gake",
-  "description": "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw from standing to dominant top position. Complete guide with setup, execution, and defense.",
+  "description": "Kosoto Gake is a standing throw. You pull their upper body back to load the rear leg, hook and reap that leg from outside and land in Side Control.",
   "alternateName": ["Minor Outer Hook", "Ko Soto Gake"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kosoto Gake", "item": "https://bjjgraph.org/Transitions/Kosoto-Gake" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw fr
   "@type": "DefinedTerm",
   "name": "Kosoto Gake",
   "description": "Kosoto Gake (minor outer hook) is a judo throw from standing where you hook and reap your opponent's weighted rear leg from the outside while pulling their upper body backward, dropping them straight into your side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

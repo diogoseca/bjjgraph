@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape from Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the Leg Extraction Escape from leg entanglements in BJJ. Step-by-step guide to freeing your trapped leg, protecting the heel, and recovering guard."
+description: "Leg Extraction Escape from Entanglement clears their hold one point at a time: guard your heel, strip the grip, clear the inside hook and pull the leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Extraction Escape from leg entanglements in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape from Entanglement",
-  "description": "Master the Leg Extraction Escape from leg entanglements in BJJ. Step-by-step guide to freeing your trapped leg, protecting the heel, and recovering guard.",
+  "description": "Leg Extraction Escape from Entanglement clears their hold one point at a time: guard your heel, strip the grip, clear the inside hook and pull the leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Extraction Escape from leg entanglements in BJJ. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction Escape from Entanglement", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-Escape-from-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Leg Extraction Escape from leg entanglements in BJJ. St
   "@type": "DefinedTerm",
   "name": "Leg Extraction Escape from Entanglement",
   "description": "Leg Extraction Escape from Entanglement is a defensive BJJ technique for freeing a trapped leg by sequentially clearing each connection point of an opponent's leg entanglement, then withdrawing the leg to recover open guard while keeping the heel protected.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

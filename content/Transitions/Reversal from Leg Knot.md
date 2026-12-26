@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Reversal from Leg Knot in BJJ. Learn this systematic sweep from bottom leg entanglement to mount with detailed execution and defense strategies."
+description: "The Reversal from Leg Knot sweeps into Mount without pulling your leg out first. Guard your heel, plant your free foot on their hip and turn your hips hard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reversal from Leg Knot in BJJ. Learn this systematic sw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Leg Knot",
-  "description": "Master the Reversal from Leg Knot in BJJ. Learn this systematic sweep from bottom leg entanglement to mount with detailed execution and defense strategies.",
+  "description": "The Reversal from Leg Knot sweeps into Mount without pulling your leg out first. Guard your heel, plant your free foot on their hip and turn your hips hard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reversal from Leg Knot in BJJ. Learn this systematic sw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Leg Knot", "item": "https://bjjgraph.org/Transitions/Reversal-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reversal from Leg Knot in BJJ. Learn this systematic sw
   "@type": "DefinedTerm",
   "name": "Reversal from Leg Knot",
   "description": "The Reversal from Leg Knot is a bottom-player counter-sweep that converts a compromised leg entanglement into mount, using coordinated hip rotation and free-leg drive to off-balance the top player while their hands are committed to leg control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

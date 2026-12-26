@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Breadcutter Choke from Side Control. Learn gi collar grip mechanics, finishing details, and defensive counters for this high-percentage blood choke."
+description: "The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm goes under the chin as the hips sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Side Control",
-  "description": "Master the Breadcutter Choke from Side Control. Learn gi collar grip mechanics, finishing details, and defensive counters for this high-percentage blood choke.",
+  "description": "The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm goes under the chin as the hips sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -98,8 +98,8 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Breadcutter Choke from Side Control",
-  "description": "The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and drives the forearm across the throat, scissoring both carotid arteries to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and brings the forearm under the chin, closing slowly on both carotid arteries.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -108,7 +108,7 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and drives the forearm across the throat, scissoring both carotid arteries to force a rapid tap.**
+**The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and brings the forearm under the chin, closing slowly on both carotid arteries.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -125,9 +125,9 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
 
 <section id="overview" class="content-section">
 
-The Breadcutter Choke from Side Control is a devastating gi-based blood choke that leverages the perpendicular alignment of standard side control to establish deep collar grips behind the opponent's neck. This submission exploits a mechanical advantage unique to side control: the attacker's body weight can be driven directly through the choking forearm while the collar grip creates a fixed fulcrum against the far-side carotid artery. The result is a scissors-like compression of both carotid arteries that produces rapid unconsciousness if not defended.
+The Breadcutter Choke from Side Control is a devastating gi-based blood choke that leverages the perpendicular alignment of standard side control to establish deep collar grips behind the opponent's neck. This submission exploits a mechanical advantage unique to side control: the attacker's chest weight can settle slowly behind the choking forearm while the collar grip creates a fixed fulcrum against the far-side carotid artery. The result is a scissors-like compression of both carotid arteries that produces rapid unconsciousness if not defended.
 
-The setup rewards patience and positional dominance. From established side control, the attacker feeds the near-side lapel deep behind the opponent's neck with the cross-side hand, threading the fabric under the neck and securing a four-finger grip on the far collar as deep as possible. The finishing hand then reaches across the opponent's throat to grip the near-side lapel, creating the characteristic cross-collar configuration. The choke is completed by sprawling the hips away while driving the forearm across the neck and pulling the behind-the-neck grip upward.
+The setup rewards patience and positional dominance. From established side control, the attacker feeds the far-side lapel deep behind the opponent's neck with the cross-side hand, threading the fabric under the neck and securing a four-finger grip on the far collar as deep as possible. The finishing hand then reaches under the opponent's chin to grip the near-side lapel, creating the characteristic cross-collar configuration. The choke is completed by sprawling the hips away while bringing the forearm slowly against the side of the neck and pulling the behind-the-neck grip upward.
 
 This choke is particularly effective because opponents under side control typically prioritize defending arm attacks and preventing mount transitions, leaving the collar relatively accessible. The breadcutter can be set up incrementally during normal pressure maintenance, with the critical behind-the-neck grip established over several seconds before the opponent recognizes the threat. When combined with strong crossface pressure and hip control, the choke becomes extremely difficult to defend once both grips are secured.
 
@@ -219,7 +219,7 @@ This choke is particularly effective because opponents under side control typica
 
 - Establish the behind-the-neck grip as deep as possible before attempting the cross grip, as depth determines finishing power
 
-- Use body weight through the forearm rather than arm strength alone to generate choking pressure during the finish
+- Let your chest weight settle slowly behind the forearm rather than squeezing with arm strength alone during the finish
 
 - Keep hips sprawled and heavy during the finishing sequence to prevent the opponent from bridging or creating space
 
@@ -237,13 +237,13 @@ This choke is particularly effective because opponents under side control typica
 
 - **Secure the Behind-the-Neck Grip**: Your bottom hand (closest to opponent's hips) reaches under to receive the threaded lapel. Secure a ...
 
-- **Establish the Cross Grip**: With the behind-the-neck grip locked, your top hand now reaches across the opponent's throat to grip...
+- **Establish the Cross Grip**: With the behind-the-neck grip locked, your top hand now reaches under the opponent's chin to grip th...
 
 - **Position for the Finish**: Shift your weight slightly toward the opponent's head and begin sprawling your hips back and away. Y...
 
 - **Execute the Choke**: Sprawl your hips fully away from the opponent while simultaneously pulling upward with the behind-th...
 
-- **Maintain Pressure and Monitor**: Hold the finishing position with steady increasing pressure, keeping your hips sprawled and weight c...
+- **Maintain Pressure and Monitor**: Hold the finishing position with your hips sprawled. Once the choke is closed, hold it and do not ad...
 
 
 ### Common Mistakes
@@ -323,7 +323,7 @@ This choke is particularly effective because opponents under side control typica
 **Standard Lapel Feed Setup**: From side control with crossface, the top hand feeds the opponent's far lapel behind their neck while maintaining chest pressure. The bottom hand receives the lapel for a deep four-finger grip before the cross-collar finishing grip is established. (When to use: Default entry when you have stable side control with crossface and the opponent is relatively flat on their back)
 
 
-**Paper Cutter Variation with Near Lapel**: Instead of feeding the far lapel, grip the near-side lapel first and thread it across the opponent's throat before establishing the behind-the-neck grip. This variation disguises the choke setup as normal collar control. (When to use: When the opponent is protecting their far collar or when you want to disguise the choke within normal grip fighting)
+**Paper Cutter Variation with Near Lapel**: Instead of feeding the far lapel, grip the near-side lapel first and thread it under the opponent's chin before establishing the behind-the-neck grip. This variation disguises the choke setup as normal collar control. (When to use: When the opponent is protecting their far collar or when you want to disguise the choke within normal grip fighting)
 
 
 **Transition from Crossface to Collar**: Begin with a standard crossface underhook and incrementally walk your hand from the underhook position up to the collar behind the neck. This gradual transition makes the choke setup less detectable. (When to use: Against experienced opponents who recognize and defend direct collar grabs immediately)

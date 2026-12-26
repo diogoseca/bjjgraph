@@ -1,7 +1,7 @@
 {
   "name": "Knee Shield to Closed Guard",
   "summary": "Knee Shield to Closed Guard is a bottom-player half guard recovery in which the knee shield frame creates the distance to thread the trapped leg free and lock full closed guard, upgrading from a defensive frame to an offensive sweep-and-submission platform.",
-  "description": "Master the Knee Shield to Closed Guard recovery in BJJ. Complete guide covering leg extraction, hip mechanics, and guard closure from half guard bottom.",
+  "description": "Knee Shield to Closed Guard uses the frame to make room. Hip escape, draw your bottom leg out, bring it around their back and lock your ankles.",
   "tags": [
     "bjj",
     "transition",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Knee Shield to Closed Guard Attacker",
-    "description": "Learn how to execute the Knee Shield to Closed Guard recovery as the bottom player. Step-by-step leg extraction technique with hip escape mechanics and grip strategies for closing guard from half guard.",
+    "description": "Knee Shield to Closed Guard keeps one upper body grip throughout. Hold their near arm, shrimp on a diagonal and only then pull your trapped leg free.",
     "overview": "As the attacker executing this guard recovery, your objective is to leverage the distance created by your knee shield frame to extract your trapped bottom leg and establish full closed guard around your opponent's waist. This is fundamentally a position upgrade technique—you are trading the limited offensive options of knee shield half guard for the comprehensive sweep and submission platform of closed guard. Success depends on coordinating your hip escape timing with grip control and knee shield management, executing the extraction during a window where your opponent cannot drive forward to flatten you. The key insight is that your knee shield must remain active as a barrier until the exact moment your leg clears the entanglement, creating a seamless transition from half guard frame to closed guard lock.",
     "key_principles": [
       "Maintain knee shield frame as an active barrier until the moment of leg extraction—premature retraction invites flattening pressure",
@@ -364,7 +364,7 @@
   },
   "defender": {
     "name": "Knee Shield to Closed Guard Defender",
-    "description": "Learn to prevent the Knee Shield to Closed Guard recovery as the top player. Recognition cues, pressure strategies, and counter-techniques to maintain half guard top and prevent guard closure.",
+    "description": "Passing against Knee Shield to Closed Guard, keep shoulder pressure on and collapse or redirect the shield. A hand on their near hip stops the shrimp.",
     "overview": "As the defender in this scenario, you are the top player in knee shield half guard and your opponent is attempting to extract their trapped leg to close full guard around your waist. Your objective is to prevent this guard recovery, which would move you from an offensive passing position into the defensively disadvantaged closed guard top. Prevention requires maintaining forward pressure that eliminates the space your opponent needs for the hip escape and leg extraction, while monitoring their grip changes and hip movements for early signs of the recovery attempt. The most effective defense is proactive—collapsing the knee shield and establishing dominant passing grips before the recovery is ever initiated, rather than reacting to an attempt already in progress.",
     "key_principles": [
       "Maintain constant forward pressure through your shoulder and chest to prevent the space creation needed for hip escape and leg extraction",

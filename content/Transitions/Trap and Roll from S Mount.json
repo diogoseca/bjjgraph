@@ -1,7 +1,7 @@
 {
   "name": "Trap and Roll from S Mount",
   "summary": "The Trap and Roll from S Mount is an explosive bottom escape that traps the opponent's controlling arm and bridges diagonally toward their posted foot to off-balance the perpendicular S Mount and recover half guard.",
-  "description": "Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechanics, arm trapping, and escape timing from this dominant submission position.",
+  "description": "Escaping S Mount with the Trap and Roll means guarding your near arm, controlling their wrist, hooking their far leg and bridging toward the posted foot.",
   "tags": [
     "bjj",
     "transition",
@@ -143,7 +143,7 @@
       },
       {
         "step_number": 3,
-        "action": "Hook the near leg",
+        "action": "Hook the far leg",
         "description": "Thread your near-side foot behind the opponent's far leg — the one crossing your torso — hooking at the knee or calf. This leg trap eliminates their primary posting option and creates the structural weakness your bridge will exploit. Without this hook, the opponent simply steps wide and absorbs the bridge with no displacement."
       },
       {
@@ -404,7 +404,7 @@
   },
   "defender": {
     "name": "Trap and Roll from S Mount Defender",
-    "description": "Defend against the Trap and Roll escape from S Mount. Recognize bridging attempts, maintain base control, and capitalize on escape failures to advance your submission attacks.",
+    "description": "Keep your hips heavy on their shoulder and the Trap and Roll from S Mount has no room. Post your free hand if they bridge, or extend the arm toward an armbar.",
     "overview": "Defending against the Trap and Roll from S Mount requires the top player to maintain positional control while recognizing and neutralizing the bottom player's escape mechanics before they can generate displacement. The primary defense relies on maintaining heavy hip-to-shoulder pressure, controlling the isolated arm continuously, and keeping a wide enough base to absorb bridging attempts without being toppled. When the bottom player initiates a bridge, the top player must immediately post the free hand, drive hips forward, and either ride the bridge to maintain S Mount or capitalize on the failed escape by advancing to armbar finish if the bottom player's arm extends during the attempt. Understanding the escape mechanics allows the defender to anticipate and preempt rather than merely react.",
     "key_principles": [
       "Maintain heavy hip-to-shoulder connection to eliminate the space needed for effective bridging displacement",

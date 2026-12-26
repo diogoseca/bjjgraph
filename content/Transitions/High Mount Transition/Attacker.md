@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the High Mount Transition from Gogoplata Control in BJJ. Attacking perspective with setup requirements, step-by-step execution, timing cues, and counter management."
+description: "The High Mount Transition gives up your gogoplata when they drive in, tuck or posture. Control their head, hip escape and swing the choking leg across."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the High Mount Transition from Gogoplata Control in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount Transition Attacker",
-  "description": "How to execute the High Mount Transition from Gogoplata Control in BJJ. Attacking perspective with setup requirements, step-by-step execution, timing cues, and counter management.",
+  "description": "The High Mount Transition gives up your gogoplata when they drive in, tuck or posture. Control their head, hip escape and swing the choking leg across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the High Mount Transition from Gogoplata Control in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

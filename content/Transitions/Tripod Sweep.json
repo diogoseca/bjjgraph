@@ -1,7 +1,7 @@
 {
   "name": "Tripod Sweep",
   "summary": "The Tripod Sweep is a Spider Guard sweep where the bottom player uses sleeve and bicep control plus a far-ankle grip to off-balance a standing opponent backward, removing their base and coming up on top as they fall.",
-  "description": "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakdown of setup, execution, and follow-ups. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the base, the collar pulls them off balance and you take the ankle.",
   "tags": [
     "bjj",
     "sweep",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Tripod Sweep Attacker",
-    "description": "How to execute Tripod Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For the Tripod Sweep, grip the collar and a sleeve, take one foot off the bicep and attack the leg they post. Pull that ankle and come up as they fall.",
     "overview": "The Tripod Sweep is a fundamental open guard technique that creates a mechanical advantage through angles and off-balancing. From Spider Guard, the practitioner establishes a three-point base (two feet and one hand on the opponent) to create an unstable platform, forcing the opponent to react and creating sweep opportunities. This technique is particularly effective against opponents attempting to maintain distance and posture in the guard, as it exploits their upright stance and converts their weight distribution into a sweeping motion. The name 'tripod' refers to the three points of contact that control the opponent's base while simultaneously removing one of their legs from the equation. This sweep is a cornerstone of modern Spider Guard systems and provides entry points into multiple dominant positions including mount, knee on belly, or standing control. The tripod structure allows for dynamic transitions and combinations, making it an essential technique for competitors at all levels who wish to develop an active, attacking guard game.",
     "key_principles": [
       "Create three-point control structure (two feet, one hand) to destabilize opponent's base",
@@ -428,7 +428,7 @@
   },
   "defender": {
     "name": "Tripod Sweep Defender",
-    "description": "How to defend against Tripod Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Standing against the Tripod Sweep, break the sleeve grip first and step back. Sit your weight onto your heels and move the targeted leg back and to the side.",
     "overview": "Defending the Tripod Sweep requires the standing player to maintain constant awareness of the Spider Guard player's transition from double-hook control to the asymmetric tripod structure. The critical defensive window occurs during the setup phase, before the sweeper completes the three-point control configuration and secures the ankle grip. Once all three contact points are established and the off-balancing forces are coordinated, defensive options narrow dramatically. Successful defense centers on three pillars: denying the ankle grip by maintaining wide base and low center of gravity, breaking the sleeve grip to restore posting ability, and managing weight distribution to prevent the forward commitment that makes the sweep mechanically viable. Advanced defenders learn to convert failed Tripod Sweep attempts into immediate passing opportunities by capitalizing on the guard player's exposed hip and compromised guard structure after they abandon the tripod base.",
     "key_principles": [
       "Maintain low center of gravity with wide base to resist the off-balancing pull from collar and spider hook pressure",

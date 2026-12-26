@@ -240,7 +240,7 @@ test("on the real wire every new thing is priced, and a deck the game does not h
     assert.equal(order.value.status, "ok", frame);
     const c = order.value.counts;
     assert.ok(c.valued > 1000, `${frame}: ${c.valued} new things priced above 0`);
-    // Every new card's deck is in FLOW's game. Until v1.429.0 five defending decks were not (20 cards: two escapes from the body
+    // Every new card's deck is in FLOW's game. Until v1.431.0 five defending decks were not (20 cards: two escapes from the body
     // triangle, Hip Escape to Turtle, Rolling Back Take Reversal, Triangle Clear to Side): the opponent never had the turn there,
     // because a miss of yours stood you on the wrong side of the place. A card in no deck of the game is still counted, never a 0
     assert.deepEqual([c.unmatched, c.zero], [0, 0], frame);

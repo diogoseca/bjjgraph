@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Cross Body Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Roll Escape from Cross Body Ride in BJJ. Step-by-step guide covering timing, rolling mechanics, and immediate half guard recovery from turtle bottom."
+description: "Feel where the rider's chest leans before the Roll Escape from Cross Body Ride. Roll all the way, thread your inside leg through and frame from your side."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Roll Escape from Cross Body Ride in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Cross Body Ride Attacker",
-  "description": "Execute the Roll Escape from Cross Body Ride in BJJ. Step-by-step guide covering timing, rolling mechanics, and immediate half guard recovery from turtle bottom.",
+  "description": "Feel where the rider's chest leans before the Roll Escape from Cross Body Ride. Roll all the way, thread your inside leg through and frame from your side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Roll Escape from Cross Body Ride in BJJ. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

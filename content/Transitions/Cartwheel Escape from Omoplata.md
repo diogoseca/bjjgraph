@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Escape from Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll mechanics, timing windows, and counter strategies for shoulder lock escape."
+description: "The Cartwheel Escape from Omoplata follows your shoulder's rotation. Post your free hand, roll over it past their legs, pull the arm out and land on your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Escape from Omoplata",
-  "description": "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll mechanics, timing windows, and counter strategies for shoulder lock escape.",
+  "description": "The Cartwheel Escape from Omoplata follows your shoulder\u0027s rotation. Post your free hand, roll over it past their legs, pull the arm out and land on your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cartwheel Escape from Omoplata", "item": "https://bjjgraph.org/Transitions/Cartwheel-Escape-from-Omoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide t
   "@type": "DefinedTerm",
   "name": "Cartwheel Escape from Omoplata",
   "description": "The Cartwheel Escape from Omoplata is a defensive forward-roll escape where the trapped player follows the direction of shoulder rotation, somersaulting over their posting hand to clear the opponent's controlling legs and land in open guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Triangle Setup from De La Riva",
-  "description": "Master the Triangle Setup from De La Riva Guard in BJJ. Complete guide to arm isolation, posture breaking, and triangle lock mechanics using DLR hooks.",
+  "description": "The Triangle Setup from De La Riva pulls their far arm across with a cross sleeve grip, then your free foot leaves their hip and swings behind the neck.",
   "summary": "The Triangle Setup from De La Riva is a bottom-guard submission entry that uses the DLR hook and a cross-sleeve grip to isolate the opponent's far arm and break their posture, then shoots a leg across the neck into a triangle lock.",
   "tags": [
     "triangle",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Triangle Setup from De La Riva Attacker",
-    "description": "Learn to execute the Triangle Setup from De La Riva Guard. Step-by-step guide covering arm isolation, posture breaking, and triangle lock mechanics from DLR bottom position.",
+    "description": "Triangle Setup from De La Riva keeps the hook holding them in range while you isolate an arm. Once your legs lock, angle out and pull the head down.",
     "overview": "The Triangle Setup from De La Riva requires precise coordination between your DLR hook, sleeve grip, and hip movement to transition from guard control into a locked triangle. As the attacker, you must create the conditions for arm isolation by manipulating the opponent's posture through your DLR framework, then execute a rapid leg transition to close the triangle before they can withdraw. The key challenge is managing the moment when you release the DLR hook to shoot your legs, as this brief vulnerability window must be minimized through proper timing and grip retention on the trapped arm. Success depends on recognizing the correct trigger moment when the opponent's posture breaks forward and committing fully to the leg transition without hesitation.",
     "key_principles": [
       "Use the DLR hook to anchor the opponent in range while you create the arm isolation and posture break needed for triangle entry",
@@ -434,7 +434,7 @@
   },
   "defender": {
     "name": "Triangle Setup from De La Riva Defender",
-    "description": "Learn to defend the Triangle Setup from De La Riva Guard. Recognition cues, defensive timing, and escape strategies when opponent threatens triangle entry from DLR bottom.",
+    "description": "Defending the Triangle Setup from De La Riva, keep your elbows inside their legs. Strip the sleeve grip, posture up or pass as they release the hook.",
     "overview": "Defending the Triangle Setup from De La Riva requires recognizing the setup early and addressing the threat before the triangle locks. As the defender occupying the top position in DLR, you must manage your arm position, maintain posture, and prevent the guard player from achieving the posture break and arm isolation that precede the triangle entry. The most critical defensive window is before the triangle locks, because once locked you are in Triangle Control defending a fully established submission threat with significantly reduced escape options. Your defensive priorities follow a clear hierarchy: keep both elbows inside the guard player's leg frames, maintain upright posture with your head above your hips, and actively neutralize the DLR framework through passing pressure rather than remaining static in the guard.",
     "key_principles": [
       "Keep both elbows pinched tight to your ribcage and inside the guard player's leg frames to prevent the arm isolation that enables triangle entry",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Maintain S Mount control against bridge escapes in BJJ. Counter-techniques, weight distribution adjustment, and armbar transitions when opponent bridges explosively."
+description: "On top against the Bridge Escape from S Mount, keep your hip tight to their shoulder and drop your weight. Use the bridge itself to extend the trapped arm."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Maintain S Mount control against bridge escapes in BJJ. Counter-te
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from S Mount Defender",
-  "description": "Maintain S Mount control against bridge escapes in BJJ. Counter-techniques, weight distribution adjustment, and armbar transitions when opponent bridges explosively.",
+  "description": "On top against the Bridge Escape from S Mount, keep your hip tight to their shoulder and drop your weight. Use the bridge itself to extend the trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Maintain S Mount control against bridge escapes in BJJ. Counter-te
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

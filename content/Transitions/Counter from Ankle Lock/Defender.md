@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Ankle Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against ankle lock counter attempts. Recognition cues, grip retention strategies, and transition options to maintain offensive pressure when your opponent counters the straight ankle lock."
+description: "Holding the ankle, expect the Counter from Ankle Lock. Keep your legs active, and thread your inside leg behind their knee as they drive forward to stack you."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Defend against ankle lock counter attempts. Recognition cues, grip
     {
       "@type": "HowToStep",
       "name": "Deepen grip and commit to immediate finish before boot defense completes",
-      "text": "In the first 2-3 seconds of recognizing counter initiation, before boot defense is fully established and toes are securely tucked If successful: The ankle lock finishes before the counter can develop, ending the exchange immediately",
+      "text": "In the first 2-3 seconds of recognizing counter initiation, before boot defense is fully established and their toes are pulled up If successful: The ankle lock finishes before the counter can develop, ending the exchange immediately",
       "position": 1
     },
     {
@@ -59,7 +59,7 @@ description: "Defend against ankle lock counter attempts. Recognition cues, grip
       "name": "What is the most reliable early sign your opponent is starting a counter to your ankle lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most reliable early indicator is plantarflexion of the trapped foot with toes tucking behind your armpit, establishing boot defense. This is typically the first defensive action and signals that a structured counter sequence is beginning rather than passive endurance. Secondary indicators include hands moving to two-on-one configuration and the free leg posting for forward base, but boot defense is the earliest reliable cue."
+        "text": "The most reliable early indicator is the trapped foot flexing, with the toes pulled up toward the shin, establishing boot defense. This is typically the first defensive action and signals that a structured counter sequence is beginning rather than passive endurance. Secondary indicators include hands moving to two-on-one configuration and the free leg posting for forward base, but boot defense is the earliest reliable cue."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against ankle lock counter attempts. Recognition cues, grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Ankle Lock Defender",
-  "description": "Defend against ankle lock counter attempts. Recognition cues, grip retention strategies, and transition options to maintain offensive pressure when your opponent counters the straight ankle lock.",
+  "description": "Holding the ankle, expect the Counter from Ankle Lock. Keep your legs active, and thread your inside leg behind their knee as they drive forward to stack you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against ankle lock counter attempts. Recognition cues, grip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,7 @@ As the person applying the straight ankle lock, defending against your opponent'
 
 <p class="section-subtitle">How do you know when someone is attempting Counter from Ankle Lock?</p>
 
-- Opponent plantarflexes their foot and tucks toes behind your armpit or under your forearm, establishing boot defense that removes the dorsiflexion finishing angle
+- Opponent flexes their foot and pulls their toes up toward their shin, establishing boot defense that keeps you from stretching the foot straight
 - Opponent's hands move to your wrist or forearm in a two-on-one configuration targeting your heel grip for systematic stripping
 - Opponent posts their free leg firmly on the mat and begins squaring their posture in preparation for forward driving pressure
 - Opponent's hip angle begins changing from defensive retreat to forward engagement, signaling the transition from passive defense to active counter
@@ -245,7 +245,7 @@ As the person applying the straight ankle lock, defending against your opponent'
 
 ### 1. Deepen grip and commit to immediate finish before boot defense completes
 
-- **When to use**: In the first 2-3 seconds of recognizing counter initiation, before boot defense is fully established and toes are securely tucked
+- **When to use**: In the first 2-3 seconds of recognizing counter initiation, before boot defense is fully established and their toes are pulled up
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: The ankle lock finishes before the counter can develop, ending the exchange immediately
 - **Risk**: If boot defense completes during your commitment, you have spent energy and time on a failed finish with no transition
@@ -310,8 +310,8 @@ Re-guard with active leg hooks before the opponent completes the pass, re-establ
 
 ### 2. Continuing to arch for the finish after the opponent has established secure boot defense
 
-- **Consequence**: Boot defense eliminates the dorsiflexion angle needed to finish. Continued arching expends energy without submission progress while the opponent's counter develops unimpeded.
-- **Correction**: Recognize when boot defense is fully established, which means toes are tucked and plantarflexion is maintained. Immediately shift focus from finishing to transitioning, using the opponent's defensive posture to enter more dominant leg entanglements.
+- **Consequence**: Boot defense keeps the foot from being stretched straight, which is what the finish needs. Continued arching expends energy without submission progress while the opponent's counter develops unimpeded.
+- **Correction**: Recognize when boot defense is fully established, which means the foot is flexed and the toes stay pulled up toward the shin. Immediately shift focus from finishing to transitioning, using the opponent's defensive posture to enter more dominant leg entanglements.
 
 ### 3. Neglecting leg positioning while focusing on maintaining hand grips against the counter
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Knee Shield Half Guard Bottom in BJJ. Essential defensive half guard with knee shield barrier. Learn frames, sweeps, and retention with 80% defensive success rate for advanced practitioners."
+description: "Knee Shield Half Guard Bottom puts your top shin between you and the passer. Keep pushing it out, and you have time for sweeps and the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Knee Shield Half Guard Bottom in BJJ. Essential defensive h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard Bottom",
-  "description": "Master Knee Shield Half Guard Bottom in BJJ. Essential defensive half guard with knee shield barrier. Learn frames, sweeps, and retention with 80% defensive success rate for advanced practitioners.",
+  "description": "Knee Shield Half Guard Bottom puts your top shin between you and the passer. Keep pushing it out, and you have time for sweeps and the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Knee Shield Half Guard Bottom in BJJ. Essential defensive h
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Knee Shield Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Knee-Shield-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Knee-Shield-Half-Guard/Bottom"
     }
   ]
 }

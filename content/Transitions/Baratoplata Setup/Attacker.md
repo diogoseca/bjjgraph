@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Baratoplata Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "From the Meathook, the Baratoplata Setup builds a figure four around their trapped arm, then turns your hips and pulls to rotate the shoulder inward."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Baratoplata Setup in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baratoplata Setup Attacker",
-  "description": "How to execute Baratoplata Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "From the Meathook, the Baratoplata Setup builds a figure four around their trapped arm, then turns your hips and pulls to rotate the shoulder inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Baratoplata Setup in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -371,7 +371,7 @@ Apply Baratoplata Setup in positional sparring starting from Meathook. Track suc
 
 <p class="section-subtitle">What are the safety concerns for Baratoplata Setup?</p>
 
-The Baratoplata attacks the shoulder joint through internal rotation, which can cause serious injury if applied too quickly or without control. Shoulder injuries from rotational attacks often require surgical repair and extended rehabilitation. When drilling, apply pressure progressively and give your partner time to tap. The submission can come on suddenly as the angle locks in, so maintain constant communication. Never crank the figure-four grip explosively. If your partner's shoulder makes popping sounds, release immediately—this indicates potential labrum damage. Avoid this technique if you or your partner have existing shoulder injuries. In competition, maintain control after the tap to prevent falling into the submission with full weight.
+The Baratoplata attacks the shoulder joint through internal rotation, which can cause serious injury if applied too quickly or without control. Shoulder injuries from rotational attacks often require surgical repair and extended rehabilitation. When drilling, apply pressure progressively and give your partner time to tap. The submission can come on suddenly as the angle locks in, so maintain constant communication. Never crank the figure-four grip explosively. If your partner's shoulder makes popping sounds, release immediately—this indicates potential labrum damage. Avoid this technique if you or your partner have existing shoulder injuries. At the tap take the rotation off at once, in competition too, and keep your balance so that you do not fall onto the arm with your full weight.
 
 </section>
 

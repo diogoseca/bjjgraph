@@ -1,7 +1,7 @@
 {
   "name": "Overhook Strip from Diamond Guard",
   "summary": "The Overhook Strip from Diamond Guard is a top-player grip-stripping transition that uses wrist control and circular elbow extraction to peel the overhook off one arm, degrading the diamond frame back to a passable closed guard.",
-  "description": "Master the Overhook Strip from Diamond Guard in BJJ. Learn systematic grip-stripping mechanics to neutralize the overhook and escape diamond guard to closed guard top.",
+  "description": "Overhook Strip from Diamond Guard takes away the arm trap. Hold the wrist of the overhooking arm, keep your hips forward and circle your elbow free.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Overhook Strip from Diamond Guard Attacker",
-    "description": "Complete attacker guide for stripping the overhook from diamond guard in BJJ. Learn wrist control, circular extraction mechanics, and triangle defense during the grip-stripping sequence.",
+    "description": "Overhook Strip from Diamond Guard starts with a wide base and hips forward. Grip the wrist of the arm hooking yours and circle your elbow out.",
     "overview": "As the top player executing the Overhook Strip from Diamond Guard, your objective is to isolate and remove the overhook component of the diamond frame while managing the triangle threat that arises during arm extraction. The diamond guard's dual-control structure — overhook plus head control — creates a mutually reinforcing frame where each grip makes the other harder to strip. The overhook strip targets the arm control specifically because it is the more submission-dangerous of the two controls, providing the bottom player direct pathways to triangles and omoplatas. Successful execution requires a methodical approach combining wrist control, hip drive, and circular arm mechanics rather than strength-based pulling. The critical challenge is that the extraction phase creates a window where your arm is partially free but exposed, making triangle defense an integral part of the stripping technique rather than an afterthought.",
     "key_principles": [
       "Control the overhooking arm's wrist with your free hand before initiating any extraction — uncontrolled stripping allows the guard player to adjust grip depth and convert to submissions",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Overhook Strip from Diamond Guard Defender",
-    "description": "Defend your diamond guard overhook against stripping attempts in BJJ. Learn recognition cues, active grip retention, and counter-attacks to maintain offensive control.",
+    "description": "In the Overhook Strip from Diamond Guard they try to circle an elbow out of your hold. Sink it deeper, pull the head in or shoot a leg over for the triangle.",
     "overview": "As the bottom player defending against the Overhook Strip from Diamond Guard, your overhook represents the offensive foundation of the diamond position. Losing it reduces your guard from a specialized submission-hunting platform to a standard closed guard with significantly diminished attacking options. Your defensive strategy combines active grip maintenance with opportunistic counter-attacks that punish the top player's stripping attempts. The overhook strip creates specific vulnerability windows — particularly during the circular arm extraction phase — where you can exploit the top player's divided attention with triangle entries, kimura conversions, and sweep attempts. Recognition of the stripping sequence's phases allows you to preemptively tighten controls before the extraction reaches its most dangerous point, and to launch counter-attacks at moments when the top player's base is most compromised by the grip fight.",
     "key_principles": [
       "Maintain deep overhook with hand gripping the lat or shoulder blade, actively re-sinking whenever you feel slack developing from the top player's positional adjustments",

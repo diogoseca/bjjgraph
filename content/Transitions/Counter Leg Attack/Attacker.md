@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Attack Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter Leg Attack in BJJ. Attacking perspective with setup, execution steps, and counters from Inside Sankaku Bottom."
+description: "The Counter Leg Attack starts at the bottom of Inside Sankaku: press your heel to your own hip, shift toward their free leg and thread yours around it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Attack Attacker",
-  "description": "How to execute Counter Leg Attack in BJJ. Attacking perspective with setup, execution steps, and counters from Inside Sankaku Bottom.",
+  "description": "The Counter Leg Attack starts at the bottom of Inside Sankaku: press your heel to your own hip, shift toward their free leg and thread yours around it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,7 +121,7 @@ description: "Defend against Escape from Kesa Gatame in BJJ. Learn to maintain k
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

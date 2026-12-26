@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Double Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Double Sleeve Guard in BJJ. Complete guide to breaking bilateral sleeve grips, creating angles, and completing the pass to side control."
+description: "Pass Double Sleeve Guard breaks the shallower sleeve grip first. Grab a leg at once, step to that side, deal with the second grip and drive your hips past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Double Sleeve Guard in BJJ. Complete guide to break
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Double Sleeve Guard",
-  "description": "Master passing Double Sleeve Guard in BJJ. Complete guide to breaking bilateral sleeve grips, creating angles, and completing the pass to side control.",
+  "description": "Pass Double Sleeve Guard breaks the shallower sleeve grip first. Grab a leg at once, step to that side, deal with the second grip and drive your hips past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing Double Sleeve Guard in BJJ. Complete guide to break
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Double Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Pass-Double-Sleeve-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master passing Double Sleeve Guard in BJJ. Complete guide to break
   "@type": "DefinedTerm",
   "name": "Pass Double Sleeve Guard",
   "description": "Passing Double Sleeve Guard is the top player's systematic dismantling of an opponent's bilateral sleeve grips and foot frames — breaking grips, securing leg control, creating a lateral angle, and clearing the legs to complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

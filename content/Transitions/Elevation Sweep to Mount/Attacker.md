@@ -4,7 +4,7 @@
 
 ---
 title: "Elevation Sweep to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Elevation Sweep to Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Elevation Sweep to Mount loads your hips under a standing opponent. Pull their upper body to you, extend both hooks and follow them over to land on top."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Elevation Sweep to Mount in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevation Sweep to Mount Attacker",
-  "description": "How to execute Elevation Sweep to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Elevation Sweep to Mount loads your hips under a standing opponent. Pull their upper body to you, extend both hooks and follow them over to land on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Elevation Sweep to Mount in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

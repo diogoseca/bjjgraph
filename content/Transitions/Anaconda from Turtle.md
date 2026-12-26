@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies."
+description: "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda from Turtle",
-  "description": "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies.",
+  "description": "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda from Turtle", "item": "https://bjjgraph.org/Transitions/Anaconda-from-Turtle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@type": "DefinedTerm",
   "name": "Anaconda from Turtle",
   "description": "Anaconda from Turtle is a front-headlock attack from turtle top where you thread an arm under the opponent's neck, trap their near arm, lock a figure-four grip, and roll to secure anaconda control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -87,7 +87,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
 
 The Anaconda from Turtle is a dynamic submission setup that transitions from turtle top position to anaconda control through a committed rolling motion. This technique is mechanically related to the Darce choke but distinguished by trapping the near arm instead of the far arm, and it requires rolling to your side or back rather than finishing from top position. The anaconda exploits the opponent's defensive turtle posture by threading your arm under their neck while trapping their near arm, then using a figure-four grip and rolling motion to secure the optimal choking angle.
 
-The execution demands precise sequencing: thread the choking arm deep with palm-down orientation, verify the near arm is trapped between your choking arm and their neck, lock the figure-four grip with maximum tightness, and commit to the roll before the opponent can establish a defensive base. Your bicep compresses one carotid artery while their own trapped arm and shoulder compress the other, creating bilateral vascular pressure. The rolling momentum is not merely a finishing detail but the essential mechanism for creating the proper choking angle.
+The execution demands precise sequencing: thread the choking arm deep with palm-down orientation, verify the near arm is trapped between your choking arm and their neck, close the figure-four grip without squeezing the neck, and commit to the roll before the opponent can establish a defensive base. Your bicep compresses one carotid artery while their own trapped arm and shoulder compress the other, creating bilateral vascular pressure. The roll is not merely a finishing detail: it brings both of you to the proper choking angle, and the squeeze comes after it.
 
 This technique has become a staple of modern no-gi grappling, particularly effective because the dynamic roll is unexpected and frequently secures the finish before opponents can mount a proper defense. It represents sophisticated understanding of front headlock mechanics combined with dynamic movement principles. The anaconda integrates naturally with other turtle top attacks, creating a branching decision tree where defending one threat exposes another.
 
@@ -162,7 +162,7 @@ This technique has become a staple of modern no-gi grappling, particularly effec
 
 - Squeeze with bicep while engaging lat muscles and expanding chest for maximum bilateral compression
 
-- Rolling momentum creates the choking angle itself - the technique cannot finish without proper roll execution
+- The roll brings both of you to the choking angle and does not tighten the choke - the technique cannot finish without proper roll execution
 
 
 ### Execution Steps
@@ -176,11 +176,11 @@ This technique has become a staple of modern no-gi grappling, particularly effec
 
 - **Lock Figure-Four Grip**: Secure figure-four grip by grabbing your own bicep with your opposite hand while your choking hand g...
 
-- **Initiate Decisive Roll**: Roll decisively to your side or onto your back, bringing the opponent with you using explosive momen...
+- **Initiate Decisive Roll**: Roll decisively to your side or onto your back, bringing the opponent with you through your legs and...
 
-- **Apply Bilateral Compression**: After completing the roll, squeeze with your bicep while engaging lat muscles and expanding your che...
+- **Apply Bilateral Compression**: After completing the roll, squeeze slowly with your bicep while engaging lat muscles and expanding y...
 
-- **Adjust Finishing Angle**: If initial pressure is insufficient after the roll, adjust your body angle by walking your hips away...
+- **Adjust Finishing Angle**: If initial pressure is insufficient after the roll, ease the squeeze and adjust your body angle by w...
 
 
 ### Common Mistakes
@@ -196,7 +196,7 @@ This technique has become a staple of modern no-gi grappling, particularly effec
 
 - **Rolling in wrong direction or with insufficient momentum**
   - Consequence: Incorrect angle prevents proper bilateral carotid compression, technique feels weak despite having proper arm trap and grip, and opponent may escape during the botched transition
-  - Correction: Roll decisively to the side that brings opponent over their trapped arm. Step your far leg over their back to generate torque. Commit fully to the rolling motion using your legs for explosive rotation power.
+  - Correction: Roll decisively to the side that brings opponent over their trapped arm. Step your far leg over their back to start the turn. Commit fully to the rolling motion with your legs, smoothly and without squeezing the neck.
 
 
 </section>
@@ -266,7 +266,7 @@ This technique has become a staple of modern no-gi grappling, particularly effec
 **Standing Anaconda**: If opponent stands up during setup, follow them up and finish anaconda from standing front headlock position. Requires maintaining tight grip and adjusting angle as they rise. (When to use: When opponent attempts to escape by standing before roll is initiated, maintaining submission threat through position change)
 
 
-**Gator Roll Variation**: More aggressive rolling motion with multiple continuous rotations to disorient opponent and secure finish. Continuous rolling prevents defensive adjustments between rotations and increases submission rate. (When to use: Against extremely defensive opponents who survive the initial roll, or to increase finishing momentum when single roll is insufficient)
+**Gator Roll Variation**: Several smooth rolls in a row to reach the finishing angle. Keep the grip closed without squeezing while both of you turn, and close the choke slowly only when you lie still. (When to use: Against extremely defensive opponents who survive the initial roll, or when a single roll does not reach the finishing angle)
 
 
 **High Elbow Anaconda**: Variation where choking elbow is kept high near opponent's ear rather than threaded deep under the neck. Creates a different pressure angle targeting the jaw and carotid simultaneously. (When to use: When deep threading is prevented by opponent's chin tuck defense or when body structure limitations prevent standard depth)

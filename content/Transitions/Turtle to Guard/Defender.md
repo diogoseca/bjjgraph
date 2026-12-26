@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, counter-strategies, and maintaining top control from turtle."
+description: "Stopping Turtle to Guard means flattening them with your chest or following the turn with a near hook. You can also walk around to a front headlock."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Guard Defender",
-  "description": "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, counter-strategies, and maintaining top control from turtle.",
+  "description": "Stopping Turtle to Guard means flattening them with your chest or following the turn with a near hook. You can also walk around to a front headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

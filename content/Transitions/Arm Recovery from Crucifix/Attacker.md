@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery from Crucifix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute arm recovery from crucifix in BJJ. Step-by-step guide covering hip escape mechanics, arm extraction angles, neck defense priorities, and guard recovery sequences from crucifix bottom."
+description: "In the Arm Recovery from Crucifix, check which arm their legs hold and tuck your chin. Frame on the leg, hip escape, slip the arm out and close your guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute arm recovery from crucifix in BJJ. Step-by-step guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery from Crucifix Attacker",
-  "description": "Execute arm recovery from crucifix in BJJ. Step-by-step guide covering hip escape mechanics, arm extraction angles, neck defense priorities, and guard recovery sequences from crucifix bottom.",
+  "description": "In the Arm Recovery from Crucifix, check which arm their legs hold and tuck your chin. Frame on the leg, hip escape, slip the arm out and close your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute arm recovery from crucifix in BJJ. Step-by-step guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

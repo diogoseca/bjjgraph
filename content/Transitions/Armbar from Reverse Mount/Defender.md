@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Reverse Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive strategies against the armbar from reverse mount. Learn recognition cues, grip defense, escape mechanics, and reguarding techniques to survive and counter this submission setup."
+description: "Defending the Armbar from Reverse Mount, you cannot see them, so react to any wrist grip. Clasp your hands, pull the arm in, or bridge toward the pivot."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defensive strategies against the armbar from reverse mount.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Reverse Mount Defender",
-  "description": "Master defensive strategies against the armbar from reverse mount. Learn recognition cues, grip defense, escape mechanics, and reguarding techniques to survive and counter this submission setup.",
+  "description": "Defending the Armbar from Reverse Mount, you cannot see them, so react to any wrist grip. Clasp your hands, pull the arm in, or bridge toward the pivot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defensive strategies against the armbar from reverse mount.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -216,7 +216,7 @@ Defending the armbar from reverse mount demands rapid recognition and immediate 
 - Attacker's weight shifts dramatically to one side, with noticeably more pressure on one side of your chest than the other
 - You feel the attacker's leg begin to lift off the mat on one side, reducing the knee pressure against your ribs on that side
 - Attacker's hips begin to rotate or pivot on your chest, creating a grinding or sliding sensation as they change orientation
-- Sudden pulling force on your arm away from your body combined with the attacker leaning backward toward your head
+- Sudden pulling force on your arm away from your body combined with the attacker leaning backward away from your torso
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the frame escape from Kuzure Kesa Gatame. Master pressure maintenance, frame neutralization, and transition timing to maintain dominant control."
+description: "Holding Kuzure Kesa Gatame against the Frame Escape, you stay low and keep your hips heavy. Drive through their frame or slide your knee across to Mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent and counter the frame escape from Kuzure Kesa Gat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Kuzure Kesa Gatame Defender",
-  "description": "Learn to prevent and counter the frame escape from Kuzure Kesa Gatame. Master pressure maintenance, frame neutralization, and transition timing to maintain dominant control.",
+  "description": "Holding Kuzure Kesa Gatame against the Frame Escape, you stay low and keep your hips heavy. Drive through their frame or slide your knee across to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to prevent and counter the frame escape from Kuzure Kesa Gat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

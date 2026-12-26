@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Jailbreak to Back Take in BJJ. Convert defensive half guard escape into dominant back control using rolling momentum and underhook mechanics."
+description: "Jailbreak to Back Take punishes a top player who chases your roll. Hold the underhook, speed up the rotation, come out behind them and put both hooks in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak to Back Take in BJJ. Convert defensive half g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Back Take",
-  "description": "Master the Jailbreak to Back Take in BJJ. Convert defensive half guard escape into dominant back control using rolling momentum and underhook mechanics.",
+  "description": "Jailbreak to Back Take punishes a top player who chases your roll. Hold the underhook, speed up the rotation, come out behind them and put both hooks in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Jailbreak to Back Take in BJJ. Convert defensive half g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak to Back Take", "item": "https://bjjgraph.org/Transitions/Jailbreak-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Jailbreak to Back Take in BJJ. Convert defensive half g
   "@type": "DefinedTerm",
   "name": "Jailbreak to Back Take",
   "description": "The Jailbreak to Back Take is an advanced 10th Planet half guard escape that converts a defensive jailbreak roll into back control by riding the chasing top player's momentum with a maintained underhook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

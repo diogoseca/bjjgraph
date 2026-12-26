@@ -1,7 +1,7 @@
 {
   "name": "Single Leg X Recovery",
   "summary": "Single Leg X Recovery is a defensive-to-offensive transition from Ushiro Ashi-Garami in which the bottom player threads their trapped leg free and establishes Single Leg X-Guard, converting a compromised leg entanglement into an attacking platform.",
-  "description": "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete guide to leg extraction, Single Leg X-Guard establishment, and offensive transitions.",
+  "description": "The Single Leg X Recovery turns a bad entanglement into an attacking base: your hips open an angle, the caught leg threads out and your hooks go back in.",
   "tags": [
     "bjj",
     "transition",
@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "Single Leg X Recovery Attacker",
-    "description": "How to execute Single Leg X Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for extracting from Ushiro Ashi-Garami.",
+    "description": "Single Leg X Recovery frees your trapped leg in Ushiro Ashi-Garami. Guard the heel, push their inside knee away, turn your hips and set up Single Leg X-Guard.",
     "overview": "As the person executing Single Leg X Recovery, you are the practitioner trapped in Ushiro Ashi-Garami who is working to extract your entangled leg and establish Single Leg X-Guard. This is a defensive-to-offensive transition where your primary challenge is threading your trapped leg through the opponent's entanglement while protecting your heel from submission. The technique requires precise coordination between hip rotation, knee control, and foot placement to navigate the extraction without exposing vulnerable joints.\n\nThe recovery hinges on controlling the opponent's inside knee to prevent them from deepening the entanglement into saddle while you create a threading angle with hip rotation. Success depends on recognizing the correct windows for extraction—typically when the opponent adjusts grips or shifts weight to set up their heel hook. The entire sequence must be executed with constant dorsiflexion to deny finishing grips on your heel, making foot awareness the non-negotiable foundation of the technique.\n\nOnce the threading is complete, establishing Single Leg X structure immediately—foot on hip, inside leg hooked behind their knee, hands on ankle, hips elevated—transforms you from defender to attacker. The speed of this positional reversal is what makes this recovery superior to simply escaping to neutral, as you gain immediate sweep and submission threats before the opponent can adjust their defensive posture.",
     "key_principles": [
       "Maintain dorsiflexion throughout extraction to protect heel from finishing grips",
@@ -360,7 +360,7 @@
   },
   "defender": {
     "name": "Single Leg X Recovery Defender",
-    "description": "How to defend against Single Leg X Recovery in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control.",
+    "description": "Single Leg X Recovery is their try to free a leg from your Ushiro Ashi-Garami. Watch their hips, then drive your inside leg deep, take the heel or sprawl.",
     "overview": "As the defender against Single Leg X Recovery, you are the top player in Ushiro Ashi-Garami working to maintain your leg entanglement and prevent the bottom player from extracting their trapped leg to establish Single Leg X-Guard. Your primary challenge is recognizing the recovery attempt early and shutting it down before the threading motion gains momentum. This requires maintaining deep inside leg control, preventing the opponent from pushing your knee away, and capitalizing on any heel exposure during their extraction attempt.\n\nThe critical defensive window occurs during the opponent's hip rotation and leg threading phases, when their attention is split between extraction mechanics and heel protection. Your most effective responses target this split focus—either deepening your entanglement toward saddle when they create space, or attacking the heel when dorsiflexion lapses during the threading motion. Understanding which counter to apply depends on reading their body positioning and the depth of your remaining control.\n\nSuccessful defense requires proactive control maintenance rather than reactive scrambling. By keeping your inside leg deep on their thigh and maintaining constant heel-side grip pressure, you deny the conditions necessary for recovery. When recovery attempts begin despite your control, transitioning to saddle or re-engaging heel attacks converts their escape effort into a worse positional outcome for them.",
     "key_principles": [
       "Maintain deep inside leg control on opponent's thigh to deny the space needed for leg threading",

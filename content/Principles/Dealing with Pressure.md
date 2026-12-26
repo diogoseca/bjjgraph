@@ -79,7 +79,7 @@ description: "Dealing with pressure means protecting your neck and arms, buildin
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Dealing with Pressure", "item": "https://bjjgraph.org/Principles/Dealing-with-Pressure"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Dealing with pressure means protecting your neck and arms, buildin
   "@type": "DefinedTerm",
   "name": "Dealing with Pressure",
   "description": "Dealing with pressure means preserving frames, breathing space, and escape options while an opponent controls you from above.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from Knee Shield Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide to the Smash Pass from Knee Shield. Learn pressure mechanics, grip strategy, hip switching, and how to systematically collapse the knee shield to advance to side control."
+description: "With the Smash Pass from Knee Shield you set a crossface, angle your torso, collapse the shield across their body, switch hips and walk past the legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide to the Smash Pass from Knee Shield. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from Knee Shield Attacker",
-  "description": "Complete attacker guide to the Smash Pass from Knee Shield. Learn pressure mechanics, grip strategy, hip switching, and how to systematically collapse the knee shield to advance to side control.",
+  "description": "With the Smash Pass from Knee Shield you set a crossface, angle your torso, collapse the shield across their body, switch hips and walk past the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacker guide to the Smash Pass from Knee Shield. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

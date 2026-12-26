@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Aoki Lock (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm."
+description: "Your Aoki Lock takes a foot that already points outward, never a forced one. Put the instep under your upper arm, forearm at the heel, then join hands."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Aoki Lock (attacker): Identify the turned-out foot without forcing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock Attacker",
-  "description": "Aoki Lock (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm.",
+  "description": "Your Aoki Lock takes a foot that already points outward, never a forced one. Put the instep under your upper arm, forearm at the heel, then join hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Aoki Lock (attacker): Identify the turned-out foot without forcing
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

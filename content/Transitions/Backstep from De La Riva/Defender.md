@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the backstep from your De La Riva Guard. Learn to recognize backstep timing, maintain hook control, transition to RDLR, and capitalize on rotational exposure for back takes."
+description: "As the Backstep from De La Riva pulls at your hook, chase it with your hips, switch to Reverse De La Riva or invert underneath and climb to their back."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from De La Riva Defender",
-  "description": "Complete guide to defending the backstep from your De La Riva Guard. Learn to recognize backstep timing, maintain hook control, transition to RDLR, and capitalize on rotational exposure for back takes.",
+  "description": "As the Backstep from De La Riva pulls at your hook, chase it with your hips, switch to Reverse De La Riva or invert underneath and climb to their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

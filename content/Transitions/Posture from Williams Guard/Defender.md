@@ -4,7 +4,7 @@
 
 ---
 title: "Posture from Williams Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing posture recovery from Williams Guard. Learn to maintain shoulder lock control, exploit escape attempts with sweeps, and transition to dominant attacking positions."
+description: "Below in Williams Guard, meet Posture from Williams Guard by tightening the shoulder lock. Their weight going back can open a hip bump sweep or omoplata."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture from Williams Guard Defender",
-  "description": "Complete guide to preventing posture recovery from Williams Guard. Learn to maintain shoulder lock control, exploit escape attempts with sweeps, and transition to dominant attacking positions.",
+  "description": "Below in Williams Guard, meet Posture from Williams Guard by tightening the shoulder lock. Their weight going back can open a hip bump sweep or omoplata.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

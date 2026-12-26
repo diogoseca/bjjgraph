@@ -4,7 +4,7 @@
 
 ---
 title: "Restore Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Restore Back Control in BJJ. Attacking perspective with hook re-insertion, grip recovery, and hip adjustment techniques."
+description: "Restore Back Control starts by reading which way they are escaping. Stick your chest to them, mirror their hips and renew the grip if the seatbelt fails."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Restore Back Control Attacker",
-  "description": "How to execute Restore Back Control in BJJ. Attacking perspective with hook re-insertion, grip recovery, and hip adjustment techniques.",
+  "description": "Restore Back Control starts by reading which way they are escaping. Stick your chest to them, mirror their hips and renew the grip if the seatbelt fails.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

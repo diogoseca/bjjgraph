@@ -1,7 +1,7 @@
 {
   "name": "Z-Guard",
   "slug": "z-guard",
-  "description": "Master Z-Guard in BJJ. Advanced knee shield variation with high shoulder framing. Complete guide covering setup, control, sweeps, and transitions.",
+  "description": "Z-Guard is a half guard with a high knee shield on the opponent's shoulder or upper chest. The Z shape stops pressure and sets up sweeps and back takes.",
   "aliases": [
     "Z Guard"
   ],
@@ -57,7 +57,7 @@
   ],
   "top": {
     "name": "Z-Guard Top",
-    "description": "Master Z-Guard Top in BJJ. Complete guide covering passing strategies, pressure tactics, and transitions. Offensive passing position with systematic breakdown techniques.",
+    "description": "Z-Guard Top presses into the knee shield with low hips and a wide base. Deny the deep underhook and collapse the frame by working the angle of the shin.",
     "tags": [
       "bjj",
       "position",
@@ -485,7 +485,7 @@
   },
   "bottom": {
     "name": "Z-Guard Bottom",
-    "description": "Master Z-Guard Bottom position in BJJ. Complete guide covering knee shield retention, sweeps, and back takes. Defensive half guard variation with exceptional retention capabilities.",
+    "description": "Z-Guard Bottom keeps your shoulders off the mat at an angle and the knee shield loaded. Take the underhook on the trapped leg side when you can.",
     "tags": [
       "bjj",
       "position",

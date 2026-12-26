@@ -1,6 +1,6 @@
 {
   "name": "Hook Sweep",
-  "description": "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide covering angle creation, hook placement, and sweep execution to Side Control.",
+  "description": "For the Hook Sweep, angle your hips in Butterfly Guard, load one hook deep under their thigh, then lift with that leg as your grips pull them over.",
   "tags": [
     "bjj",
     "transition",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Hook Sweep Attacker",
-    "description": "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking perspective with setup, angle creation, execution steps, and counter responses.",
+    "description": "The Hook Sweep from Butterfly Guard uses your grips to break their base forward. Shift your hips to the side, lift their thigh with your hook and land on top.",
     "overview": "The Hook Sweep is a fundamental butterfly guard technique that leverages proper hook placement, angle creation, and weight manipulation to off-balance and sweep an opponent. This sweep is particularly effective when the opponent's weight is distributed forward or when they are attempting to pass your guard. The technique relies on elevating the opponent using a single butterfly hook while simultaneously pulling them off-balance with upper body grips, creating a sweeping motion that results in a dominant top position. The Hook Sweep is one of the most high-percentage sweeps from butterfly guard due to its mechanical efficiency and the difficulty opponents face in defending once proper grips and hooks are established. This technique forms the foundation of the butterfly guard system and connects seamlessly with other butterfly guard attacks, making it essential for any practitioner looking to develop a comprehensive guard game. The sweep can be executed from both seated and combat base butterfly positions, and its success depends on timing, proper hook placement, and the ability to create and exploit angles.",
     "key_principles": [
       "Establish strong butterfly hooks with feet positioned deep under opponent's thighs near the hip crease",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Hook Sweep Defender",
-    "description": "How to defend against the Hook Sweep from Butterfly Guard in BJJ. Recognition cues, base defense, posting, and counter-passing strategies.",
+    "description": "Stopping the Hook Sweep means keeping your hips back and posture up. Post a hand on the side you are being tipped to, or sprawl away from their hooks.",
     "overview": "Defending the Hook Sweep requires understanding the biomechanics that make it effective and disrupting those mechanics before the sweep reaches its point of no return. The hook sweep relies on three elements working in concert: the 45-degree angle that removes your base on one side, the deep hook that provides upward lifting force, and the upper body grips that pull you forward and off-balance. As the defender, your objective is to neutralize at least one of these three elements before the attacker can coordinate all three simultaneously.\n\nSuccessful defense begins with recognizing the sweep setup early through tactile and visual cues. The moment you feel your opponent shifting their hips to create an angle, or feel a hook deepening under your thigh, your defensive response must be immediate. The window for effective defense narrows rapidly once the attacker achieves proper angle, deep hooks, and strong grips together. Early intervention through posture maintenance, grip fighting, and base management is far more energy-efficient than attempting to resist a fully loaded sweep.\n\nAt the highest level, hook sweep defense transitions from pure survival into offensive opportunity. When the attacker commits to the sweep setup, they create brief windows of vulnerability in their guard structure. Recognizing and capitalizing on these windows through guard passes, submission entries, or positional advancement is what separates defensive competence from defensive mastery.",
     "key_principles": [
       "Maintain upright posture with hips back to prevent being pulled forward into optimal sweeping range",

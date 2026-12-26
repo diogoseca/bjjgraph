@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock to Standing Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Body Lock to Standing transition. Tactical guide for disengaging body lock control and resetting to neutral standing position safely and effectively."
+description: "Body Lock to Standing gives up control on purpose. Move your palms to their hips, sink your stance and shove away with locked elbows, hands up after."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Body Lock to Standing transition. Tactical gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock to Standing Attacker",
-  "description": "Learn to execute the Body Lock to Standing transition. Tactical guide for disengaging body lock control and resetting to neutral standing position safely and effectively.",
+  "description": "Body Lock to Standing gives up control on purpose. Move your palms to their hips, sink your stance and shove away with locked elbows, hands up after.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Body Lock to Standing transition. Tactical gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

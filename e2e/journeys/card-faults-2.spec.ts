@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-geometry"
 
 /**
@@ -16,6 +16,7 @@ import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-ge
  * G2. A second click on "Answer for Points" never loses the question. The button stands right of the open card at a computer's
  *     size, so the second click of a double click met the bare map, which closes the page. For as long as the answers are guarded
  *     after the take-up (`_landTapGuard`, 500 ms) a press on the map or on a place does nothing: the same `_mapWaits`.
+ *     v1.427.0: nor does one on the card's own X, which stands under the link's left end where the article is late.
  * G3 is in card-faults.spec.ts, beside the players it needs.
  * G4. The change that pops off a card's number is drawn over its own card. It hung left of the number, and the number stands at the
  *     card's left edge, so it lay over the card before, or was cut by the screen's edge. It rises from just above the number now.
@@ -32,6 +33,7 @@ import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-ge
  *      high-card-from-its-end · tall-phone-scrolls, computer-scrolls              → "the card's top is at the pane's top" · "nothing writes a scroll"
  *      scrolls-with-all-in-view                                                   → covered-card.spec.ts, D-433 at 390x631
  *   G2 take-up-not-asked · hand-waits-too                                         → "the question is still open, …" · "the move is played"
+ *      close-not-guarded                                                          → "the question is still open, …", the X
  *   G4 pop-left-of-its-number · pop-over-its-number                               → "stays inside its own card" · "does not cover the number"
  * NOT PINNED: a take-up at 641 to 1023 px wide, or on a phone on its side: nothing changed there, and nothing here says so.
  */
@@ -149,7 +151,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     expect(at.map, "premise: the press reaches the map behind the hidden card").toBe(true)
     await h.down(at); await h.up()
     await goesOn(page, j, s, letGo, "a press while held")
-    await j.readerLayoutSettled()
+    await j.readerLayoutSettled(); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const card = await firstCard(page)
     expect(card.card, "premise: the card is under the press now").toBe(true)
     const beats = await page.evaluate(() => (window as W).__neural.beats.length)
@@ -196,6 +198,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     }
     await goesOn(page, j, s, letGo, "a drag while held")
     // the click refused after a held press is a pointer's: a key's plays the card
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const beats = await page.evaluate(() => { const a = (window as W).__neural; a.optionsRef.current.querySelector("button.ng-choice-execute").focus({ preventScroll: true }); return document.activeElement?.matches("button.ng-choice-execute") ? a.beats.length as number : -1 })
     expect(beats, "premise: a card has the keyboard").toBeGreaterThan(-1)
     await page.keyboard.press("Enter"); await j.advance(300)
@@ -261,6 +264,7 @@ test.describe("G2, 1440x900, mouse", () => {
   async function asking(page: Page) {
     const j = journey(page)
     await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the hand is shown"); await j.readerLayoutSettled()
+    await handTakes(page)   // here, while the clock runs: the half second after a sort would never end on one that stands
     const go = await page.evaluate(() => { const b = document.querySelector("[data-land-ask-go]") as HTMLElement, r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return { x, y, hit: b.contains(document.elementFromPoint(x, y)) } })
     expect(go.hit, "premise: Answer for Points is under the press").toBe(true)
     await page.evaluate(() => { const t = performance.now(); let d = 0; performance.now = () => t + d; (window as W).__to = (ms: number) => { d = ms } })
@@ -279,6 +283,19 @@ test.describe("G2, 1440x900, mouse", () => {
     await to(501); const b = await bare(page); expect(b, "premise: a bare point of the map").not.toBeNull()
     await page.mouse.click(b!.x, b!.y); await j.advance(300)
     expect(await question(page), "control: a click on the bare map after the guard closes the page, as today").toMatchObject({ open: false, roam: true, address: "/" })
+  })
+
+  test("the card's own X waits as the map does: the second click of a double click on it leaves the question open, a click after the guard folds it", async ({ page }) => {
+    const { j, go, to } = await asking(page), was = await question(page)
+    await page.mouse.click(go.x, go.y)
+    expect(await question(page), "premise: the first click opened the question").toMatchObject({ open: true })
+    // where the card stands in the page's own column (a late article) its X is under the link's left end: the second click is put on the X
+    const x = await page.evaluate(() => { const b = document.querySelector("[data-land-close]")!, r = b.getBoundingClientRect(), at = { x: r.left + r.width / 2, y: r.top + r.height / 2 }; return { ...at, hit: b.contains(document.elementFromPoint(at.x, at.y)) } })
+    expect(x.hit, "premise: the card's X is under the second click").toBe(true)
+    await to(120); await page.mouse.click(x.x, x.y); await j.advance(300)
+    expect(await question(page), "the question is still open, the page and the address as they were").toEqual({ open: true, hidden: false, roam: false, address: was.address, stands: was.stands })
+    await to(501); await page.mouse.click(x.x, x.y); await j.advance(300)
+    expect(await question(page), "control: after the guard the X folds the question, as ever").toMatchObject({ open: false, roam: false })
   })
 
   test("only the map waits: a move pressed in the hand 120 ms after the take-up plays, as ever", async ({ page }) => {

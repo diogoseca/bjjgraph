@@ -113,7 +113,7 @@ description: "Recognize Chill Dog to Invisible Collar and interrupt its required
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

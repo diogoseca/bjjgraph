@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Counter Leg Hook in BJJ. Defensive counter from leg hook bottom using explosive hip movement and frames to escape to turtle or recover guard."
+description: "The Counter Leg Hook strips their hook before the pass is complete. Keep a frame on their upper body, hip escape and go to Turtle or recover Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Leg Hook in BJJ. Defensive counter from leg hoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Hook",
-  "description": "Master the Counter Leg Hook in BJJ. Defensive counter from leg hook bottom using explosive hip movement and frames to escape to turtle or recover guard.",
+  "description": "The Counter Leg Hook strips their hook before the pass is complete. Keep a frame on their upper body, hip escape and go to Turtle or recover Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Counter Leg Hook in BJJ. Defensive counter from leg hoo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Leg Hook", "item": "https://bjjgraph.org/Transitions/Counter-Leg-Hook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Counter Leg Hook in BJJ. Defensive counter from leg hoo
   "@type": "DefinedTerm",
   "name": "Counter Leg Hook",
   "description": "The Counter Leg Hook is a defensive transition from leg hook bottom where the bottom player strips the top player's controlling hook using hip movement and frames to escape to turtle or recover half guard before the pass completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

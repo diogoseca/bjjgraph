@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over from X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering execution mechanics, timing windows, and defensive counters to side control."
+description: "The Step Over from X-Guard breaks their grip on your ankle, drives that knee down and swings your free leg over them in one arc to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Step Over pass from X-Guard in BJJ. Complete technical 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over from X-Guard",
-  "description": "Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering execution mechanics, timing windows, and defensive counters to side control.",
+  "description": "The Step Over from X-Guard breaks their grip on your ankle, drives that knee down and swings your free leg over them in one arc to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Step Over pass from X-Guard in BJJ. Complete technical 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Step Over from X-Guard", "item": "https://bjjgraph.org/Transitions/Step-Over-from-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Step Over pass from X-Guard in BJJ. Complete technical 
   "@type": "DefinedTerm",
   "name": "Step Over from X-Guard",
   "description": "Step Over from X-Guard is a timing-based guard pass in which the top player lifts their free leg over the bottom player's X-Guard structure in one committed arc, clearing the legs to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

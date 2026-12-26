@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi-Garami Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive Cross Ashi-Garami from bottom position. Learn heel hook defense, systematic escapes, and counter-attack entries with 45% retention rates."
+description: "Cross Ashi-Garami Bottom has a leg caught between crossed legs, with the heel hook close. Bend the knee, pull the heel to your hip and fight the hands."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive Cross Ashi-Garami from bottom position. Learn hee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi-Garami Bottom",
-  "description": "Master defensive Cross Ashi-Garami from bottom position. Learn heel hook defense, systematic escapes, and counter-attack entries with 45% retention rates.",
+  "description": "Cross Ashi-Garami Bottom has a leg caught between crossed legs, with the heel hook close. Bend the knee, pull the heel to your hip and fight the hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive Cross Ashi-Garami from bottom position. Learn hee
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Ashi-Garami Bottom",
-      "item": "https://bjjgraph.org/Positions/Cross-Ashi-Garami-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami/Bottom"
     }
   ]
 }

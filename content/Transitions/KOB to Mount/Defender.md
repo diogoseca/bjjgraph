@@ -129,7 +129,7 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

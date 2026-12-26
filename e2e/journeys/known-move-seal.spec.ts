@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** A MOVE YOU KNOW WEARS A GOLD SEAL, NOT A GOLD OUTLINE (v1.272.0, the owner, 13 Nov 2026).
  *
@@ -259,6 +259,7 @@ async function into(page: Page, sel: string) {
 }
 
 async function pointOn(page: Page, sel: string, y = 22) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate(([sel, y]) => {
     const c = document.querySelector(sel as string) as HTMLElement
     c.scrollIntoView({ inline: "nearest", block: "nearest" })
@@ -605,7 +606,9 @@ const hiddenFrame = (page: Page, only?: string) => page.evaluate(([ids, only]) =
   if (only) {
     const n = a.nodes[a._optionCards.find((c: W) => c.card.getAttribute("data-ks") === only).opt.idx]
     for (let vw = a.cam.vw, k = 0; k < 40 && a._nodeHalfW(n, a.W / vw, a._nodeK, a._lodK, true) < 8; k++) vw *= 0.8, a.cam = { ...a.cam, cx: n.x, cy: a._LY(n), vw, lvw: Math.log(vw) }, a.draw()
-    a.cam = { ...a.cam, cx: n.x, cy: a._LY(n) }
+    // in the middle of the map that shows, not of the canvas, which lies behind the cards (v1.427.0: a dealt orb there is held on the map's edge)
+    const R = a._viewRect(), px = a.cam.vw / a.W
+    a.cam = { ...a.cam, cx: n.x + (a.W - R.left - R.right) / 2 * px, cy: a._LY(n) + (a.H - R.top - R.bottom) / 2 * px }
   }
   a.draw()
   const marks = (a._lastMapMarks || []).map((m: W) => ({ ...m }))

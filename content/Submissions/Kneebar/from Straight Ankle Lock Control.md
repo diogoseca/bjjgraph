@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Straight Ankle Lock Control | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from straight ankle lock control in BJJ. Complete guide covering setup mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Kneebar from Straight Ankle Lock Control catches a leg that straightens against the ankle lock. Take the thigh, set your hips under the knee and bridge."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Straight Ankle Lock Control",
-  "description": "Master the kneebar from straight ankle lock control in BJJ. Complete guide covering setup mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Straight Ankle Lock Control catches a leg that straightens against the ankle lock. Take the thigh, set your hips under the knee and bridge.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Kneebar from Straight Ankle Lock Control",
   "description": "The kneebar from straight ankle lock control is a chain leg-lock submission that hyperextends the opponent's knee when their defense against the ankle lock—straightening the leg, standing, or rotating in—exposes the joint over the attacker's hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -183,7 +183,7 @@ From a strategic perspective, the kneebar from straight ankle lock control trans
 
 - Triangle your legs tightly around the opponent's thigh to prevent them from pulling free or rotating out
 
-- Finish with hip extension and back arch, not arm pulling - your hips generate the breaking force
+- Finish with hip extension and back arch, not arm pulling - your hips generate the force
 
 - Control the foot to prevent the opponent from rotating their knee out of the hyperextension line
 
@@ -239,7 +239,7 @@ From a strategic perspective, the kneebar from straight ankle lock control trans
 
 - Maintain knee flexion as the primary structural defense - a bent knee cannot be hyperextended regardless of the attacker's hip position
 
-- Rotate your hip in the direction that takes your knee off the attacker's hip line, not the direction they want you to go
+- While the knee is still bent, rotate your hip in the direction that takes your knee off the attacker's hip line, not the direction they want you to go
 
 - Address the leg triangle around your thigh before it locks - once both legs cross over your thigh, extraction becomes exponentially harder
 
@@ -280,13 +280,13 @@ From a strategic perspective, the kneebar from straight ankle lock control trans
 ## Variations
 
 
-**Leg Straightening Counter Kneebar**: The highest-percentage entry occurs when the defender straightens their leg to defend the ankle lock. As the leg extends, release the ankle grip and immediately hug the thigh, sliding your hips underneath the knee joint. The defender's own defensive movement provides the mechanical setup. (When to use: When opponent extends their leg forcefully to strip your ankle grip or relieve Achilles pressure)
+**Leg Straightening Counter Kneebar**: The highest-percentage entry occurs when the defender straightens their leg to defend the ankle lock. As the leg extends, release the ankle grip and immediately hug the thigh, sliding your hips underneath the knee joint. The defender's own movement straightens the leg, so do not push at all: hold there and wait for the tap. (When to use: When opponent extends their leg forcefully to strip your ankle grip or relieve Achilles pressure)
 
 
 **Stand-Up Counter Kneebar**: When the defender attempts to stand and create vertical pressure to escape ankle lock control, use their upward momentum against them. As they post their free foot and drive upward, redirect their trapped leg across your hip by pulling the knee toward your centerline while scooting your hips underneath. (When to use: When opponent tries to stand up or posture out of the ankle lock position)
 
 
-**Hip Rotation Entry**: When the defender rotates their hip toward you attempting to come on top and pass, use the rotation to swing their leg across your body. Thread your outside leg over their thigh as they rotate, catching the kneebar position as their own momentum carries their knee past your hip line. (When to use: When opponent rotates toward you to stack or pass rather than pulling away)
+**Hip Rotation Entry**: When the defender rotates their hip toward you attempting to come on top and pass, use the rotation to swing their leg across your body. Thread your outside leg over their thigh as they rotate, catching the kneebar position as their own momentum carries their knee past your hip line. Keep your hips still until they stop turning: their momentum can straighten the leg over your hip by itself. (When to use: When opponent rotates toward you to stack or pass rather than pulling away)
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Armbar from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%."
+description: "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Armbar from Closed Guard",
-  "description": "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rolling Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rolling Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Rolling Armbar from Closed Guard",
-  "description": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, somersaults backward over a shoulder and finishes the armbar slowly once the roll is over.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.**
+**The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, somersaults backward over a shoulder and finishes the armbar slowly once the roll is over.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>
@@ -154,7 +154,7 @@ The Rolling Armbar represents one of the most dynamic and technically sophistica
 
 - Maintain unbreakable arm control throughout the entire rolling sequence
 
-- Use rotational momentum to create submission leverage rather than forcing the position
+- Use rotational momentum to reach the position, never to load the elbow: the lift comes after the roll
 
 - Keep hips connected to the controlled arm to prevent escape during the roll
 
@@ -240,7 +240,7 @@ The Rolling Armbar represents one of the most dynamic and technically sophistica
 ### Escape Paths
 
 
-- Hitchhiker escape: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm
+- Hitchhiker escape, while the elbow is still bent: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm
 
 - Stack and drive: pin the attacker's shoulders to the mat with heavy forward pressure to kill rotational momentum, then work to free your arm while maintaining top pressure
 

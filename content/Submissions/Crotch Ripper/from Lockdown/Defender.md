@@ -4,7 +4,7 @@
 
 ---
 title: "Crotch Ripper from Lockdown Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Crotch Ripper in BJJ. Recognition, escape paths, and defensive strategies against lockdown groin compression."
+description: "Caught in the Crotch Ripper from Lockdown, drive your weight forward with a crossface and strip the underhook first, then push their knee off your groin."
 ---
 
 
@@ -33,13 +33,13 @@ description: "How to defend against Crotch Ripper in BJJ. Recognition, escape pa
     {
       "@type": "HowToStep",
       "name": "Control the attacking knee by grabbing it with your free hand and pushing it away from your groin",
-      "text": "When the attacker's knee is already approaching or on your groin but hip extension has not fully engaged - this buys time but does not solve the underlying angle problem If successful: Removes the direct compression point and forces attacker to fight for knee repositioning, creating a window to flatten them or work underhook strip.",
+      "text": "When the attacker's knee is already approaching or on your groin but they have not extended their hips yet - it does not solve the underlying angle problem, so go on at once; if the knee presses and stays, tap If successful: Removes the direct compression point and forces attacker to fight for knee repositioning, creating a window to flatten them or work underhook strip.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Break the lockdown through systematic leg extraction using circular knee motion and hip pressure",
-      "text": "When you cannot prevent the angle and the submission is being established - breaking the lockdown removes the foundation of the entire attack system If successful: Complete escape from the lockdown system, returning to standard half guard top where you can begin passing without lockdown-specific threats.",
+      "text": "When you cannot prevent the angle, before the knee presses - breaking the lockdown removes the foundation of the entire attack system. Once the knee presses and one push does not take it off, tap If successful: Complete escape from the lockdown system, returning to standard half guard top where you can begin passing without lockdown-specific threats.",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "How to defend against Crotch Ripper in BJJ. Recognition, escape pa
       "name": "Why should you tap early to a Crotch Ripper rather than fighting through the pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compression submissions lack the clear mechanical stopping point that joint locks provide. With an armbar, you feel progressive resistance as the elbow approaches maximum extension, giving clear warning before catastrophic failure. With the Crotch Ripper, muscle tissue can sustain damage at any point along the pressure spectrum without a distinct warning sensation. The groin and adductor muscles are particularly vulnerable to strains and tears that require 2-6 weeks of recovery. Tapping early and re-drilling the defense is always preferable to risking an injury that sidelines your training."
+        "text": "Compression submissions lack the clear mechanical stopping point that joint locks provide. With an armbar you can at least feel the arm come straight, though that leaves no safe margin either. With the Crotch Ripper, muscle tissue can sustain damage at any point along the pressure spectrum without a distinct warning sensation. The groin and adductor muscles are particularly vulnerable to strains and tears that require 2-6 weeks of recovery. Tapping early and re-drilling the defense is always preferable to risking an injury that sidelines your training."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Crotch Ripper in BJJ. Recognition, escape pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crotch Ripper from Lockdown Defender",
-  "description": "How to defend against Crotch Ripper in BJJ. Recognition, escape paths, and defensive strategies against lockdown groin compression.",
+  "description": "Caught in the Crotch Ripper from Lockdown, drive your weight forward with a crossface and strip the underhook first, then push their knee off your groin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Crotch Ripper in BJJ. Recognition, escape pa
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crotch Ripper from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown/Defender"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown/Defender"
     }
   ]
 }
@@ -220,14 +220,14 @@ Defending the Crotch Ripper requires understanding that this compression submiss
 
 ### 3. Control the attacking knee by grabbing it with your free hand and pushing it away from your groin
 
-- **When to use**: When the attacker's knee is already approaching or on your groin but hip extension has not fully engaged - this buys time but does not solve the underlying angle problem
+- **When to use**: When the attacker's knee is already approaching or on your groin but they have not extended their hips yet - it does not solve the underlying angle problem, so go on at once; if the knee presses and stays, tap
 - **Targets**: [[Positions/Half Guard/Lockdown]]
 - **If successful**: Removes the direct compression point and forces attacker to fight for knee repositioning, creating a window to flatten them or work underhook strip.
 - **Risk**: Gripping the attacking leg gives the attacker a handle for Electric Chair transition - they may use your grip to load your weight for the sweep
 
 ### 4. Break the lockdown through systematic leg extraction using circular knee motion and hip pressure
 
-- **When to use**: When you cannot prevent the angle and the submission is being established - breaking the lockdown removes the foundation of the entire attack system
+- **When to use**: When you cannot prevent the angle, before the knee presses - breaking the lockdown removes the foundation of the entire attack system. Once the knee presses and one push does not take it off, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Complete escape from the lockdown system, returning to standard half guard top where you can begin passing without lockdown-specific threats.
 - **Risk**: Lockdown extraction requires significant energy and focus, potentially leaving you vulnerable to other attacks if extraction fails midway
@@ -244,7 +244,7 @@ Defending the Crotch Ripper requires understanding that this compression submiss
 
 - Strip the underhook and drive forward with crossface to flatten attacker, then work systematic lockdown extraction using circular knee motion combined with hip pressure to free trapped leg
 - Push attacking knee away while simultaneously sprawling hips back to create distance from the compression point, then transition to lockdown top defense and methodical leg extraction
-- If attacker commits deeply to the side angle, use their commitment against them by stepping over with your free leg to begin a backstep pass, though this requires releasing lockdown pressure simultaneously
+- Before the knee presses, if attacker commits deeply to the side angle, use their commitment against them by stepping over with your free leg to begin a backstep pass, though this requires releasing lockdown pressure simultaneously
 
 
 </section>
@@ -286,7 +286,7 @@ Successfully break the lockdown figure-four through circular knee extraction or 
 ### 3. Waiting too long to tap when caught in the compression
 
 - **Consequence**: Unlike joint locks where you feel increasing mechanical tension before failure, compression submissions can damage muscle tissue at any point on the pressure spectrum. Waiting creates risk of groin strain or adductor tear requiring weeks of recovery.
-- **Correction**: Tap early when you feel significant groin compression and your escape attempts are not progressing. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now.
+- **Correction**: Tap early: as soon as you feel the groin compression and cannot take it off at once. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now.
 
 ### 4. Grabbing the attacking leg with both hands to push it away
 

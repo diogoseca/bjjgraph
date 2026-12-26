@@ -27,7 +27,7 @@ description: "Defend the outside heel hook from ushiro ashi-garami. Recognition 
     {
       "@type": "HowToStep",
       "name": "Complete inversion rotation to turtle while maintaining heel protection",
-      "text": "When the attacker's grip fighting is progressing toward heel access and static boot defense alone is insufficient If successful: Rotation clears the entangled leg and transitions to turtle where the heel hook threat is eliminated",
+      "text": "When the attacker's grip fighting is progressing toward heel access and static boot defense alone is insufficient, but nobody holds your heel yet; once the heel is held, do not roll on If successful: Rotation clears the entangled leg and transitions to turtle where the heel hook threat is eliminated",
       "position": 2
     },
     {
@@ -123,19 +123,19 @@ description: "Defend the outside heel hook from ushiro ashi-garami. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Ushiro-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Ushiro-Ashi-Garami/Defender"
     }
   ]
 }
@@ -226,7 +226,7 @@ Defending the outside heel hook from ushiro ashi-garami requires early recogniti
 - Fight grips early before the attacker consolidates the figure-four or heel cup configuration
 - Use the free leg actively to push the attacker's hips away and create separation for leg extraction
 - Recognize the point of no return and tap immediately when rotational pressure establishes on the knee
-- Prioritize completing escape rotation to turtle over fighting the grip from a static inverted position
+- While nobody holds your heel, prioritize completing escape rotation to turtle over fighting the grip from a static inverted position
 - Control the attacker's inside wrist with both hands to prevent them from threading under the heel
 
 
@@ -249,7 +249,7 @@ Defending the outside heel hook from ushiro ashi-garami requires early recogniti
 
 ### 2. Complete inversion rotation to turtle while maintaining heel protection
 
-- **When to use**: When the attacker's grip fighting is progressing toward heel access and static boot defense alone is insufficient
+- **When to use**: When the attacker's grip fighting is progressing toward heel access and static boot defense alone is insufficient, but nobody holds your heel yet; once the heel is held, do not roll on
 - **Targets**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **If successful**: Rotation clears the entangled leg and transitions to turtle where the heel hook threat is eliminated
 - **Risk**: Rotation can momentarily expose the heel during the transition if dorsiflexion is not maintained through the entire movement
@@ -286,7 +286,7 @@ Defending the outside heel hook from ushiro ashi-garami requires early recogniti
 
 ### → [[Positions/Closed Guard]]
 
-Successfully counter the heel hook attempt by clearing legs through counter-rotation and pulling the opponent into your closed guard, converting the leg lock exchange into a guard position
+Successfully counter the heel hook attempt by clearing your legs before the heel is held and pulling the opponent into your closed guard, converting the leg lock exchange into a guard position
 
 ### → [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 

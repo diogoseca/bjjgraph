@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete guide to bridge timing, hip mechanics, and transitions for escaping reverse scarf hold."
+description: "Bridge from Ushiro Kesa Gatame drives your hips toward your trapped arm side. You turn onto hands and knees or recover Half Guard, and keep moving."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Ushiro Kesa Gatame",
-  "description": "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete guide to bridge timing, hip mechanics, and transitions for escaping reverse scarf hold.",
+  "description": "Bridge from Ushiro Kesa Gatame drives your hips toward your trapped arm side. You turn onto hands and knees or recover Half Guard, and keep moving.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete 
   "@type": "DefinedTerm",
   "name": "Bridge from Ushiro Kesa Gatame",
   "description": "The bridge from Ushiro Kesa Gatame is an explosive bottom escape that plants both feet and drives the hips upward toward the trapped-arm side, displacing the top player's weight to turn to turtle or recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

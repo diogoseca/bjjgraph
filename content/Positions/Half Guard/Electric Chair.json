@@ -1,7 +1,7 @@
 {
   "name": "Electric Chair",
   "slug": "electric-chair",
-  "description": "Master Electric Chair position in BJJ. 10th Planet's lockdown sweep combining submission threat with positional control. Complete top and bottom guide with decision trees.",
+  "description": "Electric Chair is a lockdown attack from half guard that threatens a splitting submission and a sweep together, so the top player has to pick a defense.",
   "variant_uniqueness": "Lockdown leverages sweep and submission threat",
   "summary": "Electric Chair is a lockdown half-guard attack from 10th Planet Jiu-Jitsu that simultaneously threatens a crotch-splitting submission and a high-percentage sweep, forcing the top player into a no-win dilemma between defending the finish and conceding position.",
   "overview": "Electric Chair is a devastating attacking position from the lockdown half guard system, popularized by 10th Planet Jiu-Jitsu. This position combines elements of a sweep, submission threat, and positional control, creating a powerful offensive weapon from bottom half guard. The practitioner uses the lockdown to control the opponent's leg while simultaneously elevating their hips and creating a crotch-splitting pressure that forces the opponent into increasingly compromised positions.\n\nThe Electric Chair represents a fundamental departure from traditional half guard sweeps by utilizing the lockdown's control to create a unique mechanical advantage. Rather than simply sweeping the opponent, the bottom player generates intense pressure on the hip joint and groin area, creating both a submission threat and a powerful sweeping mechanism. This dual-threat nature makes the position exceptionally difficult to defend, as opponents must simultaneously address the submission danger while preventing the sweep.\n\nFrom the top player's perspective, being caught in the Electric Chair demands immediate defensive awareness. The top player must recognize the submission threat early, maintain forward pressure to prevent optimal splitting angles, and work systematically to break the lockdown configuration. Success from top requires patience, proper weight distribution, and understanding of the limp leg concept to neutralize the bottom player's leverage.\n\nFrom a tactical perspective, Electric Chair serves as a cornerstone of the lockdown system, providing a high-percentage pathway to dominant positions or submissions. The position's effectiveness stems from its ability to break down the opponent's base while maintaining tight control throughout the transition. Advanced practitioners can chain the Electric Chair with other lockdown attacks such as the Old School sweep, Truck transitions, and Deep Half entries, creating a comprehensive offensive system that keeps opponents constantly defending. The asymmetry between the bottom player's attacking options and the top player's defensive obligations makes this one of the most strategically rich positions in the lockdown half guard hierarchy.",
@@ -50,7 +50,7 @@
   ],
   "top": {
     "name": "Electric Chair Top",
-    "description": "Master Electric Chair Top defense in BJJ. Escape the lockdown, counter sweeps, and advance position. Systematic lockdown breaking with 52% advancement probability.",
+    "description": "Electric Chair Top has a leg caught in the lockdown while the opponent stretches it. Keep the chest heavy, break the foot triangle and pull the leg out.",
     "tags": [
       "bjj",
       "position",
@@ -427,7 +427,7 @@
   },
   "bottom": {
     "name": "Electric Chair Bottom",
-    "description": "Master Electric Chair Bottom in BJJ. Complete lockdown attack guide with sweeps, submissions, and transitions. High-percentage sweep system with 62% advancement rate.",
+    "description": "Electric Chair Bottom keeps the lockdown tight, reaches a deep underhook across the back and pulls the near ankle in. It threatens a sweep and a finish.",
     "tags": [
       "bjj",
       "position",

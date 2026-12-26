@@ -4,7 +4,7 @@
 
 ---
 title: "Fireman's Carry | BJJ Technique | BJJ Graph"
-description: "Master the Fireman's Carry takedown in BJJ. Complete guide covering setup from clinch, explosive lifting mechanics, and landing in side control."
+description: "The Fireman's Carry traps one of their arms, drops you under their hips and loads them across your shoulders before you roll them down to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Fireman's Carry takedown in BJJ. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fireman\u0027s Carry",
-  "description": "Master the Fireman\u0027s Carry takedown in BJJ. Complete guide covering setup from clinch, explosive lifting mechanics, and landing in side control.",
+  "description": "The Fireman\u0027s Carry traps one of their arms, drops you under their hips and loads them across your shoulders before you roll them down to the mat.",
   "alternateName": ["Kata Guruma", "Shoulder Wheel"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Fireman's Carry takedown in BJJ. Complete guide coverin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Fireman\u0027s Carry", "item": "https://bjjgraph.org/Transitions/Fireman\u0027s-Carry" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master the Fireman's Carry takedown in BJJ. Complete guide coverin
   "@type": "DefinedTerm",
   "name": "Fireman's Carry",
   "description": "The Fireman's Carry (Kata Guruma) is a standing wrestling takedown where you trap an opponent's arm, change levels to drop beneath their hips, load them across your shoulders, then rotate them to the mat and follow into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

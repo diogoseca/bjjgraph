@@ -1,6 +1,6 @@
 {
   "name": "Rubber Guard to Closed Guard",
-  "description": "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques.",
+  "description": "Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them.",
   "summary": "Rubber Guard to Closed Guard is a defensive positional reset where the bottom player lowers the high-threaded leg and re-crosses the ankles, trading the 10th Planet system's specialized arm control for closed guard's sustainable, versatile bottom game.",
   "tags": [
     "bjj",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Rubber Guard to Closed Guard Attacker",
-    "description": "Master the Rubber Guard to Closed Guard transition from the bottom player's perspective. Learn grip replacement sequences, leg repositioning mechanics, and timing for safe positional resets within the 10th Planet system.",
+    "description": "Rubber Guard to Closed Guard trades specialized arm control for a steadier position. Take new grips, let go of your foot and lock your ankles at the waist.",
     "overview": "As the bottom player executing the Rubber Guard to Closed Guard transition, your objective is to smoothly reset from the specialized rubber guard position to the foundational closed guard while maintaining continuous posture control over your opponent. This transition requires precise coordination between grip replacement and leg repositioning—the two actions must overlap so there is never a moment where the opponent has freedom to recover posture or open the guard. The attacker must think of this as a positional withdrawal that preserves offensive capability rather than a retreat, immediately establishing closed guard attack sequences upon completion. Success depends on timing the transition during moments of relative stability, establishing strong replacement grips before releasing rubber guard control, and executing the leg slide with deliberate smoothness rather than rushed urgency.",
     "key_principles": [
       "Establish replacement grips before releasing rubber guard leg control to ensure continuous posture disruption throughout the transition",
@@ -397,7 +397,7 @@
   },
   "defender": {
     "name": "Rubber Guard to Closed Guard Defender",
-    "description": "Defend against the Rubber Guard to Closed Guard transition from the top position. Learn to recognize transition cues, exploit the control gap, and prevent closed guard establishment.",
+    "description": "Rubber Guard to Closed Guard loosens their control for a moment. Lift your head and chest as the high leg slides, and strip the new collar and head grips.",
     "overview": "As the top player defending against the Rubber Guard to Closed Guard transition, you face a brief but critical window of opportunity when your opponent begins repositioning their elevated leg. During this transition, the bottom player's control temporarily weakens as they shift from the specialized rubber guard configuration to the more fundamental closed guard lock. Your objective is to recognize this transition as it begins and capitalize on the reduced control to either recover full posture, strip the replacement grips, or prevent the ankle crossing that establishes closed guard. The transition window is narrow—typically lasting only two to three seconds—but it represents the best escape opportunity you may get while trapped in the bottom player's guard system. Failing to exploit this window means you face a fresh closed guard with a well-prepared opponent who has already planned their next attack sequence.",
     "key_principles": [
       "Recognize the transition cues instantly and react within the first second of the leg beginning to move from its elevated position",

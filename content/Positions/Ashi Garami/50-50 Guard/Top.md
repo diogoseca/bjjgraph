@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master 50-50 Guard Top position in BJJ. Complete guide covering leg entanglements, heel hooks, and transitions. Advanced position with 50% submission rate."
+description: "50-50 Guard Top is the upper half of a mirrored leg entanglement. Keep the inside position, and heel hooks, the kneebar and back takes open up."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master 50-50 Guard Top position in BJJ. Complete guide covering le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard Top",
-  "description": "Master 50-50 Guard Top position in BJJ. Complete guide covering leg entanglements, heel hooks, and transitions. Advanced position with 50% submission rate.",
+  "description": "50-50 Guard Top is the upper half of a mirrored leg entanglement. Keep the inside position, and heel hooks, the kneebar and back takes open up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master 50-50 Guard Top position in BJJ. Complete guide covering le
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "50-50 Guard Top",
-      "item": "https://bjjgraph.org/Positions/50-50-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/50-50-Guard/Top"
     }
   ]
 }

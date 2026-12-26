@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master the High Mount Transition from Gogoplata Control. Learn to convert gogoplata defense into dominant high mount with systematic execution and timing."
+description: "The High Mount Transition leaves Gogoplata Control when they drive forward. Free your foot from behind their head and swing that leg over into mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Mount Transition from Gogoplata Control. Learn to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount Transition",
-  "description": "Master the High Mount Transition from Gogoplata Control. Learn to convert gogoplata defense into dominant high mount with systematic execution and timing.",
+  "description": "The High Mount Transition leaves Gogoplata Control when they drive forward. Free your foot from behind their head and swing that leg over into mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the High Mount Transition from Gogoplata Control. Learn to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Mount Transition", "item": "https://bjjgraph.org/Transitions/High-Mount-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the High Mount Transition from Gogoplata Control. Learn to 
   "@type": "DefinedTerm",
   "name": "High Mount Transition",
   "description": "The High Mount Transition is a positional advance from bottom Gogoplata Control in which, as the opponent defends the choke by driving forward, the attacker releases the foot-behind-head lock and swings a leg over to establish knees-in-armpits high mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

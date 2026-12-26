@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn the Crucifix from Turtle transition in BJJ. Step-by-step guide to trapping both arms from turtle top for dominant crucifix control and submissions."
+description: "Crucifix from Turtle traps their near arm first and adds a hook, then swims for the far arm and brings a leg over that shoulder to lock them up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Crucifix from Turtle transition in BJJ. Step-by-step gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix from Turtle",
-  "description": "Learn the Crucifix from Turtle transition in BJJ. Step-by-step guide to trapping both arms from turtle top for dominant crucifix control and submissions.",
+  "description": "Crucifix from Turtle traps their near arm first and adds a hook, then swims for the far arm and brings a leg over that shoulder to lock them up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Crucifix from Turtle transition in BJJ. Step-by-step gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix from Turtle", "item": "https://bjjgraph.org/Transitions/Crucifix-from-Turtle" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Learn the Crucifix from Turtle transition in BJJ. Step-by-step gui
   "@type": "DefinedTerm",
   "name": "Crucifix from Turtle",
   "description": "The Crucifix from Turtle is a turtle-top back-attack transition that isolates both of the opponent's arms—threading one over the shoulder with the leg while the hands pin the other—to advance into the dominant crucifix control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

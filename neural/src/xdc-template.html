@@ -18,7 +18,6 @@
   .ng-logo:hover .ng-kbd{opacity:1;color:#9fb0d8;}
   .ng-logo .ng-kbd span{color:inherit;}
   .ng-logo[aria-busy="true"],.ng-search[aria-busy="true"]{color:#fff!important;background:rgba(120,160,255,.16)!important;}
-  @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCount{from{transform:scaleX(1);}to{transform:scaleX(0);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   @keyframes ngPulseChip{0%,100%{box-shadow:0 0 0 0 rgba(120,170,255,.5);}50%{box-shadow:0 0 0 6px rgba(120,170,255,0);}}
@@ -48,13 +47,13 @@
 </style>
 <script src="technique-content.js"></script>
 </helmet>
-<div ref="{{ wrapRef }}" style="position:fixed;inset:0;background:#1a1a2e;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif;cursor:grab;touch-action:none;">
+<div ref="{{ wrapRef }}" style="position:fixed;inset:0;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif;cursor:grab;touch-action:none;">
   <canvas ref="{{ canvasRef }}" style="position:absolute;inset:0;display:block;width:100%;height:100%;"></canvas>
 
-  <div ref="{{ loaderRef }}" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;pointer-events:none;">
-    <div style="width:26px;height:26px;border:2px solid rgba(255,255,255,.15);border-top-color:rgba(120,160,255,.9);border-radius:50%;animation:ngSpin .9s linear infinite;"></div>
-    <div style="font-size:11px;font-weight:600;letter-spacing:.06em;color:#8b97b0;">Loading the graph&#8230;</div>
-  </div>
+  <!-- Said to a screen reader; on the screen the page's own outline of the map stands here, seen through this box until the app
+       takes the loader away (boot; source/quartz/opening.inline.ts). No words and no spinner, which would show and go again (v1.425.0);
+       under reduced motion, where no outline stands, and in high contrast the words come after a second (helmet.html). -->
+  <div ref="{{ loaderRef }}" class="ng-loading" role="status" aria-live="polite" style="position:absolute;inset:0;display:grid;place-items:center;font-size:13px;color:#8b97b0;opacity:0;pointer-events:none;">Loading the graph&#8230;</div>
 
   <!-- dominance flash overlay -->
   <div ref="{{ fxRef }}" style="position:absolute;inset:0;pointer-events:none;opacity:0;"></div>

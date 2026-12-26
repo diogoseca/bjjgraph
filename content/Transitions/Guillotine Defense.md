@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Defense | BJJ Technique | BJJ Graph"
-description: "Master Guillotine Defense in BJJ. Systematic escape from guillotine choke covering fulcrum control, hip distance, and head extraction to side control."
+description: "Guillotine Defense tucks your chin, hooks a hand on the choking wrist and steps your legs back from their hips, then circles until your head comes free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Guillotine Defense in BJJ. Systematic escape from guillotin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Defense",
-  "description": "Master Guillotine Defense in BJJ. Systematic escape from guillotine choke covering fulcrum control, hip distance, and head extraction to side control.",
+  "description": "Guillotine Defense tucks your chin, hooks a hand on the choking wrist and steps your legs back from their hips, then circles until your head comes free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Guillotine Defense in BJJ. Systematic escape from guillotin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Defense", "item": "https://bjjgraph.org/Transitions/Guillotine-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Guillotine Defense in BJJ. Systematic escape from guillotin
   "@type": "DefinedTerm",
   "name": "Guillotine Defense",
   "description": "Guillotine Defense is the systematic escape from a guillotine choke in which the trapped player frames against the choking wrist, creates hip distance, and circles into the choking arm to extract the head and reach side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -100,7 +100,7 @@ The Guillotine Defense represents a critical survival skill in Brazilian Jiu-Jit
 
 The defense must be executed with precise timing and technical understanding, as improper attempts can actually tighten the choke and accelerate the need to tap. Modern guillotine defense emphasizes posture management, hand fighting, and strategic movement patterns that exploit the mechanical weaknesses inherent in the attacking position. The core principle is addressing the fulcrum point where opponent's wrist contacts your neck, then creating hip distance to remove their body leverage, and finally circling toward the choking arm side to break the structural integrity of the submission.
 
-Success requires both preventative awareness to avoid deep guillotine positions and reactive technical skills to escape when caught. The technique serves as a fundamental component of any complete defensive system, particularly relevant in no-gi grappling where guillotine attacks are statistically among the most successful submissions. A properly executed guillotine defense does not merely survive the attack but transitions directly into dominant top position, converting a defensive crisis into an offensive opportunity.
+Success requires both preventative awareness to avoid deep guillotine positions and reactive technical skills to escape when caught. The technique serves as a fundamental component of any complete defensive system, particularly relevant in no-gi grappling where guillotine attacks are a constant threat. A properly executed guillotine defense does not merely survive the attack but transitions directly into dominant top position, converting a defensive crisis into an offensive opportunity.
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
 **Success Rate**: 55%
@@ -300,7 +300,7 @@ Success requires both preventative awareness to avoid deep guillotine positions 
 
 ## Position Integration
 
-Guillotine defense serves as a critical bridge technique connecting multiple positional scenarios throughout a match. The defensive sequence often begins from scrambles, failed takedown attempts, or transitions where opponent opportunistically secures front headlock control. Successful defense typically transitions to dominant top positions (side control, mount, or back control), making it both a defensive survival technique and an offensive position-gaining opportunity. Within the broader BJJ system, guillotine defense represents essential knowledge for anyone playing aggressive passing games, as passers frequently expose their necks when driving forward through guards. The technique integrates closely with front headlock escape systems, as guillotines are the primary submission threat from front headlock positions. Understanding guillotine defense also informs your offensive guillotine game - knowing common defensive reactions allows you to counter them and improve finishing rates. In competition strategy, reliable guillotine defense enables more aggressive takedown attempts and guard passing without fear of the counter-attack. The position connects to wrestling-based systems where scrambles and front headlock situations occur frequently. For comprehensive defensive systems, guillotine defense pairs with triangle defense, armbar defense, and rear naked choke defense as the four most essential submission defenses to master early in training. Modern no-gi competition makes guillotine defense particularly critical, as statistical analysis shows guillotines among the top three most successful submissions at all belt levels in no-gi formats.
+Guillotine defense serves as a critical bridge technique connecting multiple positional scenarios throughout a match. The defensive sequence often begins from scrambles, failed takedown attempts, or transitions where opponent opportunistically secures front headlock control. Successful defense typically transitions to dominant top positions (side control, mount, or back control), making it both a defensive survival technique and an offensive position-gaining opportunity. Within the broader BJJ system, guillotine defense represents essential knowledge for anyone playing aggressive passing games, as passers frequently expose their necks when driving forward through guards. The technique integrates closely with front headlock escape systems, as guillotines are the primary submission threat from front headlock positions. Understanding guillotine defense also informs your offensive guillotine game - knowing common defensive reactions allows you to counter them and improve finishing rates. In competition strategy, reliable guillotine defense enables more aggressive takedown attempts and guard passing without fear of the counter-attack. The position connects to wrestling-based systems where scrambles and front headlock situations occur frequently. For comprehensive defensive systems, guillotine defense pairs with triangle defense, armbar defense, and rear naked choke defense as the four most essential submission defenses to master early in training. Modern no-gi competition makes guillotine defense particularly critical.
 
 </section>
 

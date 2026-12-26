@@ -129,19 +129,19 @@ description: "Defend against the Americana from Shoulder of Justice. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Shoulder-of-Justice/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Shoulder-of-Justice/Defender"
     }
   ]
 }
@@ -324,7 +324,7 @@ Defending the Americana from Shoulder of Justice requires discipline under extre
 
 - Bridge toward the trapped arm side during grip transition to create space for half guard recovery before the figure-four is fully secured
 - Shrimp away from opponent when their hips lighten during the grip transition phase to recover half guard or full guard
-- Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition
+- Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition; if your grip opens and the hand moves on, tap
 
 
 </section>

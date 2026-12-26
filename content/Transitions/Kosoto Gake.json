@@ -1,6 +1,6 @@
 {
   "name": "Kosoto Gake",
-  "description": "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw from standing to dominant top position. Complete guide with setup, execution, and defense.",
+  "description": "Kosoto Gake is a standing throw. You pull their upper body back to load the rear leg, hook and reap that leg from outside and land in Side Control.",
   "summary": "Kosoto Gake (minor outer hook) is a judo throw from standing where you hook and reap your opponent's weighted rear leg from the outside while pulling their upper body backward, dropping them straight into your side control.",
   "tags": [
     "bjj",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Kosoto Gake Attacker",
-    "description": "How to execute Kosoto Gake in BJJ. Attacking perspective with setup, execution steps, and counters for this minor outer reaping throw.",
+    "description": "Kosoto Gake starts with a collar grip and closing the distance. Step your leg behind their loaded back leg, reap it forward and follow them down.",
     "overview": "Kosoto Gake is a fundamental standing technique where you reap your opponent's weighted rear leg from the outside while pulling their upper body backward, driving them directly to the mat and into your side control. The technique excels as a low-risk, high-reward entry to groundwork because it requires minimal explosive athleticism compared to hip throws or sacrifice throws. The key mechanical insight is that Kosoto Gake functions as a force couple: your upper body grips generate backward rotational momentum while your reaping leg eliminates the structural support beneath their center of gravity. When these two forces coordinate properly, even a physically weaker practitioner can complete the throw against a larger opponent. The technique is particularly effective against opponents who adopt defensive stances with rearward weight distribution, making it an excellent counter to backward movement and a reliable chain option when other takedown attempts are defended.",
     "key_principles": [
       "Break opponent's base by attacking their weighted rear leg where structural support is concentrated",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Kosoto Gake Defender",
-    "description": "How to defend against Kosoto Gake in BJJ. Recognition cues, defensive options, and escape strategies for the minor outer reaping throw.",
+    "description": "To stop Kosoto Gake, keep your weight off the rear leg. Step it back, drive your hips into them or strip the collar grip before your chests meet.",
     "overview": "Defending Kosoto Gake requires early recognition and immediate action because the throw's simplicity means it executes quickly once committed. The defender's primary objective is to deny the two essential conditions for the throw: rearward weight loading on the target leg and close upper body control by the attacker. Because Kosoto Gake relies on a force couple between the upper body pull and leg reap, disrupting either component neutralizes the entire technique. The most effective defensive window is during the setup phase before the attacker positions their reaping leg. Once the reap begins, defensive options narrow significantly but recovery is still possible through proper base adjustment and counter-pressure. Understanding Kosoto Gake defense is essential for any practitioner who engages in standup exchanges, as it is one of the most commonly attempted throws in BJJ competition due to its accessibility and reliability.",
     "key_principles": [
       "Maintain dynamic weight distribution across both legs to deny the attacker a heavily loaded target leg",

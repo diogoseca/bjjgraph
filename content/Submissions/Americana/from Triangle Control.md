@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Learn Americana from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks."
+description: "From Triangle Control, the Americana keeps your triangle locked while you attack their bent arm from below. Secure wrist and elbow, then rotate outward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Americana from Triangle Control: retain the triangle entangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Triangle Control",
-  "description": "Learn Americana from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks.",
+  "description": "From Triangle Control, the Americana keeps your triangle locked while you attack their bent arm from below. Secure wrist and elbow, then rotate outward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn Americana from Triangle Control: retain the triangle entangl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Triangle Control", "item": "https://bjjgraph.org/Submissions/Americana-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Triangle Control", "item": "https://bjjgraph.org/Submissions/Americana/from-Triangle-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Learn Americana from Triangle Control: retain the triangle entangl
   "@type": "DefinedTerm",
   "name": "Americana from Triangle Control",
   "description": "A bent arm with external shoulder rotation attack from the bottom player’s established triangle entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -195,7 +195,7 @@ Americana from Triangle Control is a distinct submission state: the bottom playe
 
 - **Address the defensive grip**: If the opponent connects their hands, preserve control and address the connection before adding pres...
 
-- **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established....
+- **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established. At fi...
 
 - **Release or follow the defense**: Release immediately on a tap. If the opponent successfully protects the arm, reassess the triangle c...
 

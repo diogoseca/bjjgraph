@@ -4,7 +4,7 @@
 
 ---
 title: "Flower Sweep | BJJ Technique | BJJ Graph"
-description: "Learn the Flower Sweep in BJJ. Master this fundamental closed guard sweep with step-by-step execution from guard to mount. Complete attacker and defender guide."
+description: "The Flower Sweep grips a sleeve in Closed Guard, angles your hips and lifts with a hooking leg, swinging them over diagonally as you roll up into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Flower Sweep in BJJ. Master this fundamental closed guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flower Sweep",
-  "description": "Learn the Flower Sweep in BJJ. Master this fundamental closed guard sweep with step-by-step execution from guard to mount. Complete attacker and defender guide.",
+  "description": "The Flower Sweep grips a sleeve in Closed Guard, angles your hips and lifts with a hooking leg, swinging them over diagonally as you roll up into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Flower Sweep in BJJ. Master this fundamental closed guar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Flower Sweep", "item": "https://bjjgraph.org/Transitions/Flower-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Learn the Flower Sweep in BJJ. Master this fundamental closed guar
   "@type": "DefinedTerm",
   "name": "Flower Sweep",
   "description": "The Flower Sweep is a high-percentage closed guard sweep where the bottom player uses a same-side sleeve grip, hip angle, and a lifting hook to off-balance the opponent diagonally and reverse them straight into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Bridge to Mount from High Mount",
-  "description": "Master the Bridge to Mount escape from High Mount in BJJ. Explosive hip mechanics, timing windows, and bridging technique to regress opponent's position.",
+  "description": "Bridge to Mount from High Mount drives their high knees back with your hips. You are still mounted afterwards, but in standard Mount, where escapes open up.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Bridge to Mount from High Mount Attacker",
-    "description": "Learn to execute the explosive Bridge to Mount from High Mount bottom. Complete guide covering hip mechanics, timing windows, and escape sequencing for positional regression.",
+    "description": "Bridge to Mount from High Mount calls for feet close and elbows in. When their weight shifts, drive up slightly sideways and hold it until the knees slip.",
     "overview": "As the attacker executing the Bridge to Mount from High Mount, your goal is to generate enough upward and directional force through explosive hip extension to destabilize the top player's elevated position, forcing their knees to slide back from your armpits to your hips. This is a positional regression technique rather than a full escape—you are moving from the most dangerous mount variation to standard mount where traditional escape mechanics become viable.\n\nThe technique demands precise timing above all else. Bridging against a settled, well-based opponent in high mount is mechanically inefficient and wastes critical energy. The optimal window opens during the top player's weight shifts—when they reach for grips, begin a submission setup, or adjust position. These transitional moments elevate their center of gravity and narrow their support base, creating vulnerability to explosive upward displacement. Mastering this timing transforms the bridge from a desperate gamble into a reliable defensive tool.",
     "key_principles": [
       "Time bridges exclusively during opponent's weight shifts rather than against settled position to maximize displacement",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Bridge to Mount from High Mount Defender",
-    "description": "Learn to maintain High Mount against bridge attempts. Base adjustment, pressure control, and counter-transitions to defend against explosive bridging escapes from bottom.",
+    "description": "Against Bridge to Mount from High Mount, keep your knees at their armpits and post your hands wide. Hook their legs or slide a knee across into S Mount.",
     "overview": "As the defender in high mount, your goal is to maintain the elevated knee position against the bottom player's bridge attempts while capitalizing on their movement to advance position or attack submissions. The bridge from high mount is the bottom player's primary tool for regressing your position, and defending it requires understanding weight distribution, base mechanics, and transitional awareness that converts defensive reactions into offensive opportunities.\n\nEffective bridge defense combines proactive pressure maintenance with reactive base adjustments. Rather than rigidly fighting every bridge, the skilled top player learns to absorb bridge force through structural positioning and flow with displacement into even more dominant variations like S Mount or Technical Mount. This converts the bottom player's escape attempt into a positional advancement, creating a psychological deterrent against future bridge attempts.",
     "key_principles": [
       "Maintain forward weight distribution with chest positioned over opponent's chest to maximize bridge absorption capacity",

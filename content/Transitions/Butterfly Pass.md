@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Pass | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing butterfly guard with pressure, base control, and systematic hook removal for side control."
+description: "The Butterfly Pass keeps a wide base and presses your chest forward. You remove one butterfly hook, then the other, and finish across in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Pass",
-  "description": "Master the Butterfly Pass in BJJ. Complete guide to neutralizing butterfly guard with pressure, base control, and systematic hook removal for side control.",
+  "description": "The Butterfly Pass keeps a wide base and presses your chest forward. You remove one butterfly hook, then the other, and finish across in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Pass", "item": "https://bjjgraph.org/Transitions/Butterfly-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing b
   "@type": "DefinedTerm",
   "name": "Butterfly Pass",
   "description": "The Butterfly Pass is a top guard-passing technique that defeats butterfly guard by combining a wide, sweep-resistant base with forward chest pressure to systematically flatten the opponent's elevation hooks before advancing to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

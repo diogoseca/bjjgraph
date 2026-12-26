@@ -4,7 +4,7 @@
 
 ---
 title: "Carni to Gogoplata Setup | BJJ Technique | BJJ Graph"
-description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-under-chin choke setup, requiring a new leg angle and safe release of the captured arm."
+description: "Carni to Gogoplata Setup turns a shoulder lock into a choke position. The captured arm is let go, the leg finds a new angle and the shin goes under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni to Gogoplata Setup",
-  "description": "A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-under-chin choke setup, requiring a new leg angle and safe release of the captured arm.",
+  "description": "Carni to Gogoplata Setup turns a shoulder lock into a choke position. The captured arm is let go, the leg finds a new angle and the shin goes under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Carni to Gogoplata Setup", "item": "https://bjjgraph.org/Transitions/Carni-to-Gogoplata-Setup" }
   ]
 }
@@ -88,7 +88,7 @@ description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration i
   "@type": "DefinedTerm",
   "name": "Carni to Gogoplata Setup",
   "description": "A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-under-chin choke setup, requiring a new leg angle and safe release of the captured arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

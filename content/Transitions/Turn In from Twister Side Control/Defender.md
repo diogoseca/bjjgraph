@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the turn-in escape from twister side control. Learn to maintain control, recognize rotation attempts, and counter with mount advancement or deeper control."
+description: "A frame going up is the first sign of the Turn In from Twister Side Control. Drop your chest on the near shoulder, hook the leg deeper, or step over to Mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Prevent the turn-in escape from twister side control. Learn to mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Twister Side Control Defender",
-  "description": "Prevent the turn-in escape from twister side control. Learn to maintain control, recognize rotation attempts, and counter with mount advancement or deeper control.",
+  "description": "A frame going up is the first sign of the Turn In from Twister Side Control. Drop your chest on the near shoulder, hook the leg deeper, or step over to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Prevent the turn-in escape from twister side control. Learn to mai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

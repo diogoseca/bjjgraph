@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering shield collapse, passing mechanics, and defense for this essential half guard pass."
+description: "For the Knee Slice from Z-Guard, the high shield must fold first. Press it down with hips and chest, pin that leg, then slide your knee across the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Z-Guard",
-  "description": "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering shield collapse, passing mechanics, and defense for this essential half guard pass.",
+  "description": "For the Knee Slice from Z-Guard, the high shield must fold first. Press it down with hips and chest, pin that leg, then slide your knee across the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Z-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Z-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering
   "@type": "DefinedTerm",
   "name": "Knee Slice from Z-Guard",
   "description": "The Knee Slice from Z-Guard is a guard pass where the top player collapses the elevated knee shield, then drives a knee diagonally across the trapped thigh to clear the legs and settle into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

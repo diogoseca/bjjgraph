@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break and Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lockdown Break and Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Lockdown Break and Pass goes straight past the guard instead of settling in Half Guard. Split their feet by hand or knee, then cut your knee across."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lockdown Break and Pass in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break and Pass Attacker",
-  "description": "How to execute Lockdown Break and Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Lockdown Break and Pass goes straight past the guard instead of settling in Half Guard. Split their feet by hand or knee, then cut your knee across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Lockdown Break and Pass in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

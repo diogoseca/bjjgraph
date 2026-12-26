@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Posture Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The top player opens the high Invisible Collar enclosure before recovering posture, then identifies closed or open guard with the head and shoulders safely released."
+description: "In Invisible Collar Posture Recovery, do not force your posture against closed legs. Keep head and shoulders in line, open the hold, then rise in their guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Posture Recovery Attacker",
-  "description": "The top player opens the high Invisible Collar enclosure before recovering posture, then identifies closed or open guard with the head and shoulders safely released.",
+  "description": "In Invisible Collar Posture Recovery, do not force your posture against closed legs. Keep head and shoulders in line, open the hold, then rise in their guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

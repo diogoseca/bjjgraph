@@ -4,7 +4,7 @@
 
 ---
 title: "Ippon Seoi Nage | BJJ Technique | BJJ Graph"
-description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation covering grip fighting, entry mechanics, throwing execution, and ground transitions."
+description: "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their balance forward, turn in with low hips, load them on your back and land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ippon Seoi Nage",
-  "description": "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation covering grip fighting, entry mechanics, throwing execution, and ground transitions.",
+  "description": "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their balance forward, turn in with low hips, load them on your back and land in Side Control.",
   "alternateName": ["One-Arm Shoulder Throw"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ippon Seoi Nage", "item": "https://bjjgraph.org/Transitions/Ippon-Seoi-Nage" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation cov
   "@type": "DefinedTerm",
   "name": "Ippon Seoi Nage",
   "description": "Ippon Seoi Nage is a classical judo one-arm shoulder throw adapted for BJJ, where you load a grip-controlled opponent across your back and rotate them forward to the mat, landing directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

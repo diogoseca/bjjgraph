@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount to Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn leg threading mechanics, triangle lock timing, submission chains, and how to counter defensive reactions."
+description: "S Mount to Mounted Triangle answers an armbar defense. You keep both hands on their arm, turn your hips and thread your head-side leg to lock the triangle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount to Mounted Triangle",
-  "description": "Master the S Mount to Mounted Triangle transition in BJJ. Learn leg threading mechanics, triangle lock timing, submission chains, and how to counter defensive reactions.",
+  "description": "S Mount to Mounted Triangle answers an armbar defense. You keep both hands on their arm, turn your hips and thread your head-side leg to lock the triangle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "S Mount to Mounted Triangle", "item": "https://bjjgraph.org/Transitions/S-Mount-to-Mounted-Triangle" }
   ]
 }
@@ -65,8 +65,8 @@ description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn le
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "S Mount to Mounted Triangle",
-  "description": "S Mount to Mounted Triangle is a submission-chain transition where the top player, meeting armbar defense, threads the head-side leg under the opponent's chin to convert arm isolation into a mounted triangle that threatens both choke and armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "S Mount to Mounted Triangle is a submission-chain transition where the top player, meeting armbar defense, threads the head-side leg under the opponent's neck to convert arm isolation into a mounted triangle that threatens both choke and armbar.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -83,9 +83,9 @@ description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn le
 
 <section id="overview" class="content-section">
 
-**S Mount to Mounted Triangle is a submission-chain transition where the top player, meeting armbar defense, threads the head-side leg under the opponent's chin to convert arm isolation into a mounted triangle that threatens both choke and armbar.**
+**S Mount to Mounted Triangle is a submission-chain transition where the top player, meeting armbar defense, threads the head-side leg under the opponent's neck to convert arm isolation into a mounted triangle that threatens both choke and armbar.**
 
-The S Mount to Mounted Triangle transition represents one of the most natural submission chains in Brazilian Jiu-Jitsu, capitalizing on a common defensive reaction to armbar threats from S Mount. When the bottom player successfully defends the armbar by bending their arm, clasping their hands, or tucking their elbow tight, the top practitioner can redirect the attack by threading their leg under the opponent's chin to establish a mounted triangle configuration. The leg already positioned over the opponent's head in S Mount provides the structural foundation, making this thread mechanically efficient when executed with proper timing.
+The S Mount to Mounted Triangle transition represents one of the most natural submission chains in Brazilian Jiu-Jitsu, capitalizing on a common defensive reaction to armbar threats from S Mount. When the bottom player successfully defends the armbar by bending their arm, clasping their hands, or tucking their elbow tight, the top practitioner can redirect the attack by threading their leg under the opponent's neck to establish a mounted triangle configuration. The leg already positioned over the opponent's head in S Mount provides the structural foundation, making this thread mechanically efficient when executed with proper timing.
 
 This transition exploits the fundamental defensive dilemma created by S Mount: the opponent must choose between defending arm extension, which invites the triangle, or keeping their arm extended, which invites the armbar. Recognizing this defensive reaction early and committing to the triangle entry before the opponent can retract their arm and re-establish posture is the critical timing element. The hip angle adjustment that precedes the leg thread determines whether the triangle locks cleanly or leaves gaps the defender can exploit.
 
@@ -154,9 +154,9 @@ The mounted triangle position offers distinct advantages over forcing a conteste
 
 - Maintain continuous two-on-one arm control throughout the transition to prevent the opponent from extracting their arm during the threading motion
 
-- Adjust hip angle before threading the leg to create the path under the chin without lifting your weight off the opponent's torso
+- Adjust hip angle before threading the leg to create the path under the neck without lifting your weight off the opponent's torso
 
-- Thread the leg smoothly and deliberately under the chin rather than kicking or forcing it, which creates space for escape
+- Thread the leg smoothly and deliberately under the neck rather than kicking or forcing it, which creates space for escape
 
 - Lock the triangle figure-four configuration immediately after threading before adjusting angle or pursuing the finish
 
@@ -172,9 +172,9 @@ The mounted triangle position offers distinct advantages over forcing a conteste
 
 - **Adjust hip angle toward opponent's head**: Shift your hips slightly toward the opponent's head by scooting forward, creating the angle needed t...
 
-- **Thread leg under opponent's chin**: Slide your head-side leg (the one already over their head) down and under the opponent's chin, curli...
+- **Thread leg under opponent's neck**: Slide your head-side leg (the one already over their head) down and under the opponent's neck, curli...
 
-- **Lock the triangle figure-four**: Once your leg is threaded under the chin, hook your ankle behind your opposite knee to create the fi...
+- **Lock the triangle figure-four**: Once your leg is threaded under the neck, hook your ankle behind your opposite knee to create the fi...
 
 - **Adjust angle for maximum pressure**: With the triangle locked, angle your body perpendicular to the opponent so that your legs create dia...
 
@@ -208,7 +208,7 @@ The mounted triangle position offers distinct advantages over forcing a conteste
 ### Key Principles
 
 
-- Recognize the triangle setup before the leg threads under your chin by reading the attacker's hip adjustment and leg movement
+- Recognize the triangle setup before the leg threads under your neck by reading the attacker's hip adjustment and leg movement
 
 - Keep your chin tucked aggressively toward your chest to deny the space needed for the leg to slide under your neck
 
@@ -226,7 +226,7 @@ The mounted triangle position offers distinct advantages over forcing a conteste
 
 - The attacker stops actively trying to extend your arm for the armbar and begins adjusting their hip angle forward toward your head
 
-- The attacker's head-side leg begins sliding downward from its posted position over your head toward your neck and chin
+- The attacker's head-side leg begins sliding downward from its posted position over your head toward your neck
 
 - The attacker shifts from two-handed wrist pulling to one-handed arm control, freeing a hand to assist the leg threading or control your head
 
@@ -238,7 +238,7 @@ The mounted triangle position offers distinct advantages over forcing a conteste
 ### Defensive Options
 
 
-- **Frame against attacker's hip with free arm to block leg threading path** - When: As soon as you recognize the hip adjustment that precedes the leg thread. Your forearm against their near hip creates a structural barrier that prevents the leg from sliding under your chin.
+- **Frame against attacker's hip with free arm to block leg threading path** - When: As soon as you recognize the hip adjustment that precedes the leg thread. Your forearm against their near hip creates a structural barrier that prevents the leg from sliding under your neck.
 
 - **Explosive bridge during the attacker's hip adjustment phase** - When: The moment you feel the attacker's weight shift forward as they begin the hip adjustment. Their leg transition creates a window where their base is compromised between S Mount and triangle configurations.
 
@@ -253,13 +253,13 @@ The mounted triangle position offers distinct advantages over forcing a conteste
 ## Variations
 
 
-**Direct Thread from Armbar Defense**: When the opponent clasps their hands together to defend the armbar, thread your head-side leg directly under their chin while maintaining wrist control on the trapped arm. The clasped hands create a fixed arm position that makes the triangle entry predictable and clean. (When to use: Use when opponent commits both hands to armbar defense by clasping or gripping, leaving their neck exposed and their arms in a fixed configuration that facilitates the triangle lock.)
+**Direct Thread from Armbar Defense**: When the opponent clasps their hands together to defend the armbar, thread your head-side leg directly under their neck while maintaining wrist control on the trapped arm. The clasped hands create a fixed arm position that makes the triangle entry predictable and clean. (When to use: Use when opponent commits both hands to armbar defense by clasping or gripping, leaving their neck exposed and their arms in a fixed configuration that facilitates the triangle lock.)
 
 
-**Arm Push Assisted Entry**: Push the opponent's defending arm across their centerline toward the far side of their body using your near hand, then thread your leg under the chin as the arm crosses the midline. This forces the arm into the triangle space and creates the angle needed for the lock. (When to use: Use when the opponent keeps their arm bent but refuses to clasp hands, making the direct thread difficult. The arm push creates the necessary angle and positioning for the triangle configuration.)
+**Arm Push Assisted Entry**: Push the opponent's defending arm across their centerline toward the far side of their body using your near hand, then thread your leg under the neck as the arm crosses the midline. This forces the arm into the triangle space and creates the angle needed for the lock. (When to use: Use when the opponent keeps their arm bent but refuses to clasp hands, making the direct thread difficult. The arm push creates the necessary angle and positioning for the triangle configuration.)
 
 
-**Gift Wrap to Triangle Entry**: Secure a gift wrap by controlling the opponent's far wrist and feeding it under their head to your opposite hand. With the arm trapped across their face, thread your leg under their chin for the mounted triangle. The gift wrap eliminates the free arm as a defensive tool. (When to use: Use when the opponent's free arm is causing problems by framing against your hip or blocking leg movement. The gift wrap neutralizes both arms simultaneously and creates a clean path for the triangle thread.)
+**Gift Wrap to Triangle Entry**: Secure a gift wrap by controlling the opponent's far wrist and feeding it under their head to your opposite hand. With the arm trapped across their face, thread your leg under their neck for the mounted triangle. The gift wrap eliminates the free arm as a defensive tool. (When to use: Use when the opponent's free arm is causing problems by framing against your hip or blocking leg movement. The gift wrap neutralizes both arms simultaneously and creates a clean path for the triangle thread.)
 
 
 

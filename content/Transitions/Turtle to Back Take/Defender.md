@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turtle to Back Take in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom."
+description: "Defend the Turtle to Back Take by guarding against the seatbelt first and fighting the first hook. Sit through, stand up or granby roll before they settle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Take Defender",
-  "description": "How to defend against Turtle to Back Take in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+  "description": "Defend the Turtle to Back Take by guarding against the seatbelt first and fighting the first hook. Sit through, stand up or granby roll before they settle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

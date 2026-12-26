@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master K-Guard position in BJJ. Dynamic half guard variation with inverted hook mechanics, sweep chains, and back-take opportunities. Complete perspective analysis."
+description: "K-Guard is a half guard form with an inverted hook across the trapped leg and a butterfly hook lifting, a K shape that powers sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master K-Guard position in BJJ. Dynamic half guard variation with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard",
-  "description": "Master K-Guard position in BJJ. Dynamic half guard variation with inverted hook mechanics, sweep chains, and back-take opportunities. Complete perspective analysis.",
+  "description": "K-Guard is a half guard form with an inverted hook across the trapped leg and a butterfly hook lifting, a K shape that powers sweeps and back takes.",
   "alternateName": ["K Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master K-Guard position in BJJ. Dynamic half guard variation with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "K-Guard", "item": "https://bjjgraph.org/Positions/K-Guard" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Master K-Guard position in BJJ. Dynamic half guard variation with 
   "@type": "DefinedTerm",
   "name": "K-Guard",
   "description": "K-Guard is a dynamic half-guard variation where the bottom player threads an inverted inside hook across the opponent's trapped leg while a butterfly hook elevates, forming a 'K' shape that powers sweeps and back-takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

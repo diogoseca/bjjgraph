@@ -1,7 +1,7 @@
 {
   "name": "Smash Pocket Half",
   "summary": "The Smash Pocket Half is a pressure-passing technique from Pocket Half Guard Top that progressively collapses the bottom player's deep underhook and hip-frame pocket, flattening them into Flattened Half Guard where conventional passes open up.",
-  "description": "Master the Smash Pocket Half pass in BJJ. Pressure-based technique to neutralize the deep underhook pocket half guard and flatten the opponent for passing.",
+  "description": "The Smash Pocket Half collapses their hip frame before removing the underhook, then pins the near shoulder to leave them in Flattened Half Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Smash Pocket Half Attacker",
-    "description": "Master the attacking mechanics of the Smash Pocket Half. Step-by-step guide to collapsing the pocket half guard through systematic pressure application and underhook neutralization.",
+    "description": "Smash Pocket Half begins with your chest heavy on them. Add the crossface, drive your hip into their frame, deal with the underhook and pin a shoulder.",
     "overview": "As the attacker executing the Smash Pocket Half, your objective is to systematically dismantle the bottom player's pocket half guard structure through progressive pressure application. The pocket half guard is defined by the bottom player's deep underhook and active hip frame, and your goal is to eliminate both control points by driving heavy chest pressure while stripping or compromising the underhook. Success requires patience and methodical execution rather than explosive force - each component of the pocket must be addressed in sequence to prevent the bottom player from recovering or countering with sweeps.",
     "key_principles": [
       "Prioritize collapsing the pocket space before attempting to strip the underhook - removing the hip frame first weakens underhook effectiveness",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Smash Pocket Half Defender",
-    "description": "Learn to defend the Smash Pocket Half in BJJ. Recognition cues, escape timing, and defensive strategies to maintain your pocket half guard against pressure passing.",
+    "description": "As Smash Pocket Half starts, guard your hip frame. Pull for the Old School sweep, scoot under into Deep Half Guard or brace the underhook with your head.",
     "overview": "Defending the Smash Pocket Half requires understanding the sequential nature of the attack and intervening at the earliest possible stage. As the bottom player in Pocket Half Guard, your pocket structure is your primary offensive weapon - the deep underhook and hip frame create sweeping leverage and prevent the top player from advancing. When the top player initiates the smash, your defensive priority is maintaining the integrity of the pocket structure by preserving your hip frame and underhook depth. Early recognition of the smash attempt allows you to counter before the progressive compression takes effect, either by threatening sweeps to force the top player to abandon pressure or by transitioning to alternative guard positions that nullify the smash approach.",
     "key_principles": [
       "Recognize the smash initiation early through pressure changes and head positioning before the compression becomes overwhelming",

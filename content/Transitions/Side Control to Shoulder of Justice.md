@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master the transition from Side Control to Shoulder of Justice in BJJ. Step-by-step guide to establishing devastating jaw pressure for submissions and control."
+description: "Side Control to Shoulder of Justice walks your chest forward and angles your shoulder blade into their jaw, while your hips stay tight to block shrimps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from Side Control to Shoulder of Justice in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Shoulder of Justice",
-  "description": "Master the transition from Side Control to Shoulder of Justice in BJJ. Step-by-step guide to establishing devastating jaw pressure for submissions and control.",
+  "description": "Side Control to Shoulder of Justice walks your chest forward and angles your shoulder blade into their jaw, while your hips stay tight to block shrimps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition from Side Control to Shoulder of Justice in 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Shoulder-of-Justice" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition from Side Control to Shoulder of Justice in 
   "@type": "DefinedTerm",
   "name": "Side Control to Shoulder of Justice",
   "description": "Side Control to Shoulder of Justice is a top-side transition that redirects flat crossface pressure into a concentrated, angled shoulder-blade drive into the opponent's jaw, escalating standard side control into a high-pressure submission-and-advancement platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

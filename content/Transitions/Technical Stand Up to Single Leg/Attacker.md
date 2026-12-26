@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up to Single Leg Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking perspective with setup, execution steps, and counters for chaining standup into takedown."
+description: "Technical Stand Up to Single Leg turns defence into a takedown. Post a hand, rise, square your hips to them and enter as their weight is adjusting."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up to Single Leg Attacker",
-  "description": "How to execute Technical Stand Up to Single Leg in BJJ. Attacking perspective with setup, execution steps, and counters for chaining standup into takedown.",
+  "description": "Technical Stand Up to Single Leg turns defence into a takedown. Post a hand, rise, square your hips to them and enter as their weight is adjusting.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

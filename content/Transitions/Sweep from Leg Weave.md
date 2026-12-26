@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Leg Weave | BJJ Technique | BJJ Graph"
-description: "This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the passer, then settles top half guard instead of assuming an additional guard pass."
+description: "The Sweep from Leg Weave is a gi counter from the bottom. Grips on a sleeve and the far trouser leg turn the passer over, and it settles in top Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Leg Weave",
-  "description": "This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the passer, then settles top half guard instead of assuming an additional guard pass.",
+  "description": "The Sweep from Leg Weave is a gi counter from the bottom. Grips on a sleeve and the far trouser leg turn the passer over, and it settles in top Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Leg Weave", "item": "https://bjjgraph.org/Transitions/Sweep-from-Leg-Weave" }
   ]
 }
@@ -66,7 +66,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
   "@type": "DefinedTerm",
   "name": "Sweep from Leg Weave",
   "description": "This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the passer, then settles top half guard instead of assuming an additional guard pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

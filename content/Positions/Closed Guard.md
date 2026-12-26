@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard | BJJ Position Guide | BJJ Graph"
-description: "Master the closed guard in BJJ. Complete strategic guide to bottom player offensive control and top player defensive posture, guard opening, and passing."
+description: "Closed Guard wraps the bottom player's legs around the torso with ankles crossed behind the back. It gives sweeps and submissions from underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the closed guard in BJJ. Complete strategic guide to bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard",
-  "description": "Master the closed guard in BJJ. Complete strategic guide to bottom player offensive control and top player defensive posture, guard opening, and passing.",
+  "description": "Closed Guard wraps the bottom player\u0027s legs around the torso with ankles crossed behind the back. It gives sweeps and submissions from underneath.",
   "alternateName": ["Full Guard", "Guarda Fechada"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the closed guard in BJJ. Complete strategic guide to bottom
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard", "item": "https://bjjgraph.org/Positions/Closed-Guard" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Master the closed guard in BJJ. Complete strategic guide to bottom
   "@type": "DefinedTerm",
   "name": "Closed Guard",
   "description": "Closed Guard is the bottom-player guard where the legs encircle the opponent's torso with ankles crossed behind their back, granting sweeps, submissions, and posture control from underneath while denying the top player any path to pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

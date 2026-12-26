@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Grip Break to Front Headlock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the anaconda grip break from bottom position. Systematic approach to dismantling anaconda control and transitioning to front headlock defense."
+description: "The Anaconda Grip Break to Front Headlock starts with your free hand where their hands clasp. You escape the choke but stay underneath in the headlock."
 ---
 
 
@@ -117,7 +117,7 @@ description: "Learn to execute the anaconda grip break from bottom position. Sys
       "name": "What is the correct breathing strategy during the anaconda grip break?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep breaths expand your chest and can paradoxically tighten the choking loop against you. Stay calm and breathe shallowly while working the escape systematically. Exhale slightly during the explosive phase of the grip break to reduce your cross-section at the moment of extraction. If you feel tunnel vision or dizziness beginning, you must tap immediately—the grip break window has passed and continuing risks unconsciousness."
+        "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep breaths expand your chest and can paradoxically tighten the choking loop against you. Stay calm and breathe shallowly while working the escape systematically. Exhale slightly during the explosive phase of the grip break to reduce your cross-section at the moment of extraction. Once the choke is sealed and the grip break does not open it, tap immediately; tunnel vision or dizziness mean you are late."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to execute the anaconda grip break from bottom position. Sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Grip Break to Front Headlock Attacker",
-  "description": "Learn to execute the anaconda grip break from bottom position. Systematic approach to dismantling anaconda control and transitioning to front headlock defense.",
+  "description": "The Anaconda Grip Break to Front Headlock starts with your free hand where their hands clasp. You escape the choke but stay underneath in the headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the anaconda grip break from bottom position. Sys
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

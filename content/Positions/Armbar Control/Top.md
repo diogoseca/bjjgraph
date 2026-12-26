@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master armbar control from top position in BJJ. Learn arm isolation, finishing mechanics, and defensive counters for high-percentage submission setups."
+description: "Armbar Control Top means you hold their arm isolated with your legs, hips and grips. Stay close to the shoulder with your knees pinched and finish the arm."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Control Top",
-  "description": "Master armbar control from top position in BJJ. Learn arm isolation, finishing mechanics, and defensive counters for high-percentage submission setups.",
+  "description": "Armbar Control Top means you hold their arm isolated with your legs, hips and grips. Stay close to the shoulder with your knees pinched and finish the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar Control Top",
-      "item": "https://bjjgraph.org/Positions/Armbar-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Armbar-Control/Top"
     }
   ]
 }
@@ -275,7 +275,7 @@ Jiu-Jitsu Breakdowns describes an armbar grip-break phase in which the attacker'
 - Control opponent's head and upper body with legs, using one leg across the chest/throat area and managing the other leg position to prevent sitting up or turning into the submission
 - Keep knees pinched together when finishing, creating a unified leg structure that applies downward pressure on opponent's face while supporting hip elevation for maximum extension force
 - Maintain proper arm orientation with opponent's thumb pointing upward (when possible), creating the most vulnerable position for the elbow joint and reducing defensive gripping options
-- Elevate hips explosively during the finish while simultaneously pulling hands toward your chest, combining these vectors to generate the hyperextension force across the elbow joint
+- Elevate hips slowly during the finish while pulling hands toward your chest, combining these vectors to generate the hyperextension force across the elbow joint
 - Stay perpendicular to the opponent's body throughout the sequence, avoiding the common error of turning parallel which reduces leverage and opens escape opportunities
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Knee on Belly transition in BJJ. Learn proper knee placement, grips, and balance from Side Control to create pressure and submissions."
+description: "Knee on Belly is reached from Side Control by driving your near knee across their torso and planting your far foot wide, your weight going through the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee on Belly transition in BJJ. Learn proper knee plac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly",
-  "description": "Master the Knee on Belly transition in BJJ. Learn proper knee placement, grips, and balance from Side Control to create pressure and submissions.",
+  "description": "Knee on Belly is reached from Side Control by driving your near knee across their torso and planting your far foot wide, your weight going through the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee on Belly transition in BJJ. Learn proper knee plac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee on Belly", "item": "https://bjjgraph.org/Transitions/Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Knee on Belly transition in BJJ. Learn proper knee plac
   "@type": "DefinedTerm",
   "name": "Knee on Belly",
   "description": "The Knee on Belly transition advances from Side Control by driving one knee across the opponent's torso into the solar plexus while posting the other leg wide, scoring points and creating concentrated pressure that opens submissions and positional advances.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -208,7 +208,7 @@ From a strategic perspective, Knee on Belly functions as a pressure multiplier t
 
 - Create immediate frames on the opponent's knee and hip rather than pushing with extended arms that expose submission entries
 
-- Turn to the side facing away from the knee to reduce pressure surface area and enable hip escape mechanics
+- Turn to your side, facing the opponent, to reduce pressure surface area and enable hip escape mechanics
 
 - Maintain tight elbows throughout all defensive actions to prevent armbar and Kimura attacks on extended limbs
 

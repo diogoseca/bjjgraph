@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Cross Ashi Transition in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Cross Ashi Transition is used from Ushiro Ashi-Garami: with two hands on the heel, you draw your outside leg back and cross it while the inside hook stays."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Cross Ashi Transition in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi Transition Attacker",
-  "description": "How to execute Cross Ashi Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Cross Ashi Transition is used from Ushiro Ashi-Garami: with two hands on the heel, you draw your outside leg back and cross it while the inside hook stays.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Cross Ashi Transition in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

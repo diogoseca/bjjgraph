@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Open Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the collar drag from open guard to achieve front headlock control. Step-by-step mechanics, grip details, timing windows, and chain attack sequences for the attacking guard player."
+description: "For the Collar Drag from Open Guard, set your fingers deep inside the collar at the nape. Sit up as they lean in, and pull with your hips, not your arms."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Open Guard Attacker",
-  "description": "Execute the collar drag from open guard to achieve front headlock control. Step-by-step mechanics, grip details, timing windows, and chain attack sequences for the attacking guard player.",
+  "description": "For the Collar Drag from Open Guard, set your fingers deep inside the collar at the nape. Sit up as they lean in, and pull with your hips, not your arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

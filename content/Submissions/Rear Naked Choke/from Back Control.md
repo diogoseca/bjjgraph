@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master the rear naked choke from back control. Complete guide to hand fighting, grip mechanics, choking sequences, and defensive strategies in BJJ."
+description: "The Rear Naked Choke from Back Control wins the hand fight, slides an arm across the neck, grips the other bicep and squeezes as your chest expands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the rear naked choke from back control. Complete guide to h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Back Control",
-  "description": "Master the rear naked choke from back control. Complete guide to hand fighting, grip mechanics, choking sequences, and defensive strategies in BJJ.",
+  "description": "The Rear Naked Choke from Back Control wins the hand fight, slides an arm across the neck, grips the other bicep and squeezes as your chest expands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the rear naked choke from back control. Complete guide to h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the rear naked choke from back control. Complete guide to h
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Back Control",
   "description": "The rear naked choke from back control is a bilateral carotid blood choke applied from behind the opponent, threading the choking forearm across the throat into a figure-four lock to restrict blood flow to the brain and force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

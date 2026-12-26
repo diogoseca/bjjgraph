@@ -27,7 +27,7 @@ description: "Escape back control to turtle position in BJJ. Step-by-step guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle from Back Control", "item": "https://bjjgraph.org/Transitions/Turtle-from-Back-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Escape back control to turtle position in BJJ. Step-by-step guide 
   "@type": "DefinedTerm",
   "name": "Turtle from Back Control",
   "description": "Turtle from Back Control is a defensive escape where the bottom player neutralizes the choke, strips the back controller's hooks through hip movement, and turns to a four-point turtle base to remove immediate submission danger.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the K-Guard Sweep in BJJ. Step-by-step execution guide covering inverted hook mechanics, sweep timing, defensive counters, and training progressions."
+description: "K-Guard Sweep drags their trapped leg across the centerline with the inverted hook while the butterfly hook lifts, so you come up into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the K-Guard Sweep in BJJ. Step-by-step execution guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard Sweep",
-  "description": "Master the K-Guard Sweep in BJJ. Step-by-step execution guide covering inverted hook mechanics, sweep timing, defensive counters, and training progressions.",
+  "description": "K-Guard Sweep drags their trapped leg across the centerline with the inverted hook while the butterfly hook lifts, so you come up into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the K-Guard Sweep in BJJ. Step-by-step execution guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "K-Guard Sweep", "item": "https://bjjgraph.org/Transitions/K-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the K-Guard Sweep in BJJ. Step-by-step execution guide cove
   "@type": "DefinedTerm",
   "name": "K-Guard Sweep",
   "description": "K-Guard Sweep is a bottom-position reversal from K-Guard where an inverted inside hook drags the opponent's trapped leg across their centerline while a butterfly hook elevates, toppling them so the bottom player comes up to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

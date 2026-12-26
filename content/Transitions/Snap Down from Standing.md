@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Standing | BJJ Technique | BJJ Graph"
-description: "Master the snap down from standing in BJJ. Complete guide to breaking posture, establishing head control, and transitioning to front headlock submissions."
+description: "The Snap Down from Standing cups the back of their head, waits for weight to come forward and pulls it down as you step back to take a front headlock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the snap down from standing in BJJ. Complete guide to break
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Standing",
-  "description": "Master the snap down from standing in BJJ. Complete guide to breaking posture, establishing head control, and transitioning to front headlock submissions.",
+  "description": "The Snap Down from Standing cups the back of their head, waits for weight to come forward and pulls it down as you step back to take a front headlock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the snap down from standing in BJJ. Complete guide to break
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Snap Down from Standing", "item": "https://bjjgraph.org/Transitions/Snap-Down-from-Standing" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the snap down from standing in BJJ. Complete guide to break
   "@type": "DefinedTerm",
   "name": "Snap Down from Standing",
   "description": "The Snap Down from Standing is a standing technique that converts an opponent's forward weight into a sharp downward pull on their head and neck, collapsing their posture to secure front headlock control and its submission chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

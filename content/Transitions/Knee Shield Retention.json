@@ -1,6 +1,6 @@
 {
   "name": "Knee Shield Retention",
-  "description": "Master Knee Shield Retention in BJJ. Essential half guard defensive framework for maintaining structure against passing pressure with dynamic frames.",
+  "description": "Knee Shield Retention keeps you on your side with a shin across them, a hand on their sleeve or wrist and your lower leg locked round the trapped one.",
   "tags": [
     "bjj",
     "half-guard",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Knee Shield Retention Attacker",
-    "description": "How to execute Knee Shield Retention in BJJ. Attacking perspective with setup, execution steps, and counters for maintaining half guard structure.",
+    "description": "Knee Shield Retention puts your top shin across their torso. Change its angle as they drive, push them away and attack once the first pass stalls.",
     "overview": "Knee Shield Retention from the attacker (bottom player) perspective is an active management system for maintaining half guard structure against passing attempts. The bottom player uses their top leg as a dynamic barrier to create distance, manage angles, and prevent the opponent from consolidating chest-to-chest pressure. The knee shield creates a structural frame that allows distance control while maintaining offensive and defensive options. This is not a passive hold but a constant process of reading the passer's movements, adjusting shield angles, fighting for grips, and transitioning to offense when the passer commits their weight in predictable patterns.",
     "key_principles": [
       "Maintain active knee shield frame with top leg creating distance between hips",
@@ -429,7 +429,7 @@
   },
   "defender": {
     "name": "Knee Shield Retention Defender",
-    "description": "How to defeat Knee Shield Retention in BJJ. Recognition cues, passing strategies, and methods to collapse or bypass the knee shield frame from top half guard.",
+    "description": "To beat Knee Shield Retention, angle in at the shield instead of driving straight. Crossface, then collapse it, cut over it or backstep around it.",
     "overview": "As the top player facing Knee Shield Retention, your goal is to systematically dismantle the bottom player's defensive framework by collapsing the shield, establishing dominant grips, and advancing past their guard structure. The knee shield creates a structural barrier that prevents you from consolidating chest-to-chest pressure, so your strategy must address both the physical shield and the accompanying grip fighting that supports it. Success requires patience, methodical pressure application, and the ability to switch between multiple passing strategies based on how the bottom player adjusts their retention. Rushing directly into the shield wastes energy and creates sweep opportunities for the bottom player.",
     "key_principles": [
       "Never drive straight into the knee shield - angle your body at 45 degrees to redirect the frame's force away from your centerline",

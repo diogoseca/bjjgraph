@@ -4,7 +4,7 @@
 
 ---
 title: "Tomahawk Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tomahawk Sweep in BJJ. Recognition cues, defensive options, and escape strategies from X-Guard top."
+description: "Against the Tomahawk Sweep, a wide base alone may not hold. Strip the top hook first, flatten their hips with yours or post toward the sweep side."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Tomahawk Sweep in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomahawk Sweep Defender",
-  "description": "How to defend against Tomahawk Sweep in BJJ. Recognition cues, defensive options, and escape strategies from X-Guard top.",
+  "description": "Against the Tomahawk Sweep, a wide base alone may not hold. Strip the top hook first, flatten their hips with yours or post toward the sweep side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Tomahawk Sweep in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

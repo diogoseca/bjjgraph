@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount | BJJ Position Guide | BJJ Graph"
-description: "Master High Mount in BJJ. Strategic guide covering advanced mount control, submission chains, and escape strategies from both top and bottom perspectives."
+description: "High Mount brings both of your knees up by the opponent's armpits. With the upper chest pinned, their bridge loses its power and submissions come close."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master High Mount in BJJ. Strategic guide covering advanced mount 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount",
-  "description": "Master High Mount in BJJ. Strategic guide covering advanced mount control, submission chains, and escape strategies from both top and bottom perspectives.",
+  "description": "High Mount brings both of your knees up by the opponent\u0027s armpits. With the upper chest pinned, their bridge loses its power and submissions come close.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master High Mount in BJJ. Strategic guide covering advanced mount 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Mount", "item": "https://bjjgraph.org/Positions/High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "High Mount", "item": "https://bjjgraph.org/Positions/Mount/High-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master High Mount in BJJ. Strategic guide covering advanced mount 
   "@type": "DefinedTerm",
   "name": "High Mount",
   "description": "High Mount is an advanced mount variation where the top player climbs both knees up to the opponent's armpits, pinning the upper chest to eliminate bridging power and unlock the highest-percentage submission finishes in grappling.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

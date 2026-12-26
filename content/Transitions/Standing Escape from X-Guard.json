@@ -1,6 +1,6 @@
 {
   "name": "Standing Escape from X-Guard",
-  "description": "Master the Standing Escape from X-Guard in BJJ. Systematic techniques for breaking hooks, recovering base, and returning to neutral standing safely.",
+  "description": "The Standing Escape from X-Guard peels the grip off your ankle, pushes away the outside leg and then turns your knee out to release the inside hook.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Standing Escape from X-Guard Attacker",
-    "description": "Complete guide to executing the Standing Escape from X-Guard as the top player. Step-by-step hook removal, base recovery, and systematic extraction techniques.",
+    "description": "Standing Escape from X-Guard strips the ankle grip first, then the leg across your hip. Drive down, turn your knee out, step free and regain posture.",
     "overview": "As the top player caught in X-Guard, your objective is to systematically dismantle the three-point control system — inside hook, outside frame, and ankle grip — and return to neutral standing. The escape requires patience and methodical progression rather than explosive movement. Rushing the extraction exposes you to the powerful elevation sweeps that X-Guard generates. Your mechanical advantage lies in gravity and the ability to generate downward pressure that counteracts the bottom player's upward elevation. By lowering your center of gravity, stripping hand grips, and addressing the outside leg frame before the deep inside hook, you collapse the guard structure in the correct sequence. The key principle is that you must remove the distance-maintaining outside leg first, then close the gap to smother the elevation power of the inside hook before extracting your trapped leg.",
     "key_principles": [
       "Lower your center of gravity immediately to deny the bottom player elevation — the higher you stand, the more sweep leverage they generate",
@@ -409,7 +409,7 @@
   },
   "defender": {
     "name": "Standing Escape from X-Guard Defender",
-    "description": "Complete guide to defending against the Standing Escape from X-Guard as the bottom player. Maintain hooks, counter extraction, and convert escape attempts into sweeps.",
+    "description": "From the bottom, a Standing Escape from X-Guard can be swept. Lift before they free anything, shift to Single Leg X or re-hook what they strip.",
     "overview": "As the bottom player in X-Guard, your objective when the top player attempts the Standing Escape is to maintain your guard structure, prevent systematic extraction of your hooks, and convert their escape attempts into sweeping opportunities. The escape attempt creates specific windows of vulnerability for the top player that you can exploit — each time they commit a hand to stripping a grip or removing a hook, their base and balance are temporarily compromised. Your defensive strategy centers on maintaining the integrity of your three-point control system while actively threatening sweeps that punish the top player's extraction attempts. The most effective defense is not passive resistance but proactive re-engagement: when one hook is stripped, immediately re-hook or transition to an alternative guard position that preserves your offensive capabilities. Understanding the top player's likely escape sequence allows you to anticipate and counter each phase before it succeeds.",
     "key_principles": [
       "Maintain constant tension through the X-Guard configuration — active hip elevation and leg pressure prevent the top player from collapsing your structure passively",

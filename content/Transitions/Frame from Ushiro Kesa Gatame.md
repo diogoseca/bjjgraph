@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete guide to defensive framing mechanics, hip escape timing, and guard recovery from reverse pin."
+description: "Frame from Ushiro Kesa Gatame sets your far forearm on their near hip. A controlled bridge and repeated hip escapes add up until a knee fits between you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Ushiro Kesa Gatame",
-  "description": "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete guide to defensive framing mechanics, hip escape timing, and guard recovery from reverse pin.",
+  "description": "Frame from Ushiro Kesa Gatame sets your far forearm on their near hip. A controlled bridge and repeated hip escapes add up until a knee fits between you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Frame-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Frame from Ushiro Kesa Gatame",
   "description": "Frame from Ushiro Kesa Gatame is an energy-efficient escape where the bottom player wedges forearm frames against the top player's hip and shoulder, then chains incremental hip escapes to accumulate space and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

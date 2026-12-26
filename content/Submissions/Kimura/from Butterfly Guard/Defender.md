@@ -39,7 +39,7 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
     {
       "@type": "HowToStep",
       "name": "Circle away from the Kimura side while maintaining base to reduce rotational pressure",
-      "text": "When caught in the figure-four but still have base and the ability to move laterally away from the rotation direction If successful: Relieves rotational pressure on the shoulder and may create enough angle change to extract the arm",
+      "text": "As soon as the figure-four closes, while your arm does not turn yet and you still have base: one try. Once it turns, tap If successful: Relieves rotational pressure on the shoulder and may create enough angle change to extract the arm",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
       "name": "What defensive options are available at different stages of the Kimura from Butterfly Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At the wrist grab stage, immediately retract the arm before the figure-four is established. Once the figure-four is locked, grab your own shorts, belt, or opposite hand to block rotation and buy time for grip breaks. If fully caught with rotation beginning, circle away from the Kimura side to reduce pressure while working the grip. Driving forward to pass is only viable when the attacker has lost their upright posture and hook engagement."
+        "text": "At the wrist grab stage, immediately retract the arm before the figure-four is established. Once the figure-four is locked, grab your own shorts, belt, or opposite hand to block rotation and buy time for grip breaks. Before your arm turns, circle away from the Kimura side once. If it turns already, tap. Driving forward to pass is only viable when the attacker has lost their upright posture and hook engagement."
       }
     },
     {
@@ -105,7 +105,7 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Kimura",
-    "url": "https://bjjgraph.org/Families/kimura"
+    "url": "https://bjjgraph.org/Submissions/Kimura"
   }
 }
 </script>
@@ -126,19 +126,19 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard/Defender"
     }
   ]
 }
@@ -268,7 +268,7 @@ Defending the Kimura from Butterfly Guard requires early recognition of the grip
 
 ### 4. Circle away from the Kimura side while maintaining base to reduce rotational pressure
 
-- **When to use**: When caught in the figure-four but still have base and the ability to move laterally away from the rotation direction
+- **When to use**: As soon as the figure-four closes, while your arm does not turn yet and you still have base: one try. Once it turns, tap
 - **Targets**: [[Positions/Butterfly Guard]]
 - **If successful**: Relieves rotational pressure on the shoulder and may create enough angle change to extract the arm
 - **Risk**: Circling too far can expose your back if the attacker follows with hook adjustments
@@ -285,8 +285,8 @@ Defending the Kimura from Butterfly Guard requires early recognition of the grip
 
 - Retract the targeted arm before the figure-four is completed by pulling the elbow tight to your hip and straightening the arm
 - Drive forward to stack and pass while the attacker is committed to the grip, transitioning to top position
-- Circle away from the Kimura side to reduce rotation while peeling the figure-four grip with your free hand
-- Posture up explosively while keeping the trapped arm close to your body to create distance and break the grip
+- Before your arm turns, circle away from the Kimura side to reduce rotation while peeling the figure-four grip with your free hand
+- Before the figure-four is closed, posture up while keeping the trapped arm close to your body to create distance and break the grip
 
 
 </section>
@@ -349,7 +349,7 @@ Drive forward to stack and pass the butterfly hooks while the attacker is commit
 Partner attempts Kimura entries from butterfly guard at 50% speed. Focus exclusively on recognizing the wrist grab and practicing immediate arm retraction. No finishing allowed. Build the reflex to treat any wrist grab as a trigger for immediate arm retraction.
 
 **Phase 2: Grip Defense** - Stalling and breaking the figure-four grip
-Start with the attacker already holding the figure-four grip. Practice connecting your hands to block rotation, then systematically work grip breaks. Partner provides moderate resistance on the grip. Develop the habit of stopping rotation first, then working the escape.
+Start with the attacker already holding the figure-four grip. Practice connecting your hands to block rotation, then systematically work grip breaks. Partner provides moderate resistance on the grip. Develop the habit of stopping rotation first, then working the escape. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Escape Integration** - Complete defensive sequences under resistance
 Positional sparring where the attacker works Kimura attacks from butterfly guard and the defender practices the full defensive sequence: recognition, prevention, grip defense, and escape. Full resistance with emphasis on safe tapping when caught and controlled release protocol.

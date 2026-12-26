@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Position Entry | BJJ Technique | BJJ Graph"
-description: "Master Truck Position Entry from standing back control in BJJ. Step-by-step guide to dragging opponent down into Truck. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Truck Position Entry starts in Standing Back Control. When the opponent drops to turtle, follow with chest pressure, hook the near leg and roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Position Entry from standing back control in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Position Entry",
-  "description": "Master Truck Position Entry from standing back control in BJJ. Step-by-step guide to dragging opponent down into Truck. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Truck Position Entry starts in Standing Back Control. When the opponent drops to turtle, follow with chest pressure, hook the near leg and roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Truck Position Entry from standing back control in BJJ. Ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck Position Entry", "item": "https://bjjgraph.org/Transitions/Truck-Position-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Truck Position Entry from standing back control in BJJ. Ste
   "@type": "DefinedTerm",
   "name": "Truck Position Entry",
   "description": "Truck Position Entry from standing back control is a no-gi transition where the top player threads a leg hook during the opponent's defensive descent to enter the Truck, bypassing turtle and opening the Twister system of spine and leg attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

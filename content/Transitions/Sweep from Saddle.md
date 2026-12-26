@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Saddle | BJJ Technique | BJJ Graph"
-description: "Master the sweep from saddle bottom in BJJ. Use leg entanglement leverage, precise timing, and explosive bridges to reverse position into side control."
+description: "The Sweep from Saddle uses the tangled legs as a lever. Hide your heel, frame on their hip and shoulder, then bridge off your free foot and roll them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sweep from saddle bottom in BJJ. Use leg entanglement l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Saddle",
-  "description": "Master the sweep from saddle bottom in BJJ. Use leg entanglement leverage, precise timing, and explosive bridges to reverse position into side control.",
+  "description": "The Sweep from Saddle uses the tangled legs as a lever. Hide your heel, frame on their hip and shoulder, then bridge off your free foot and roll them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the sweep from saddle bottom in BJJ. Use leg entanglement l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Saddle", "item": "https://bjjgraph.org/Transitions/Sweep-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the sweep from saddle bottom in BJJ. Use leg entanglement l
   "@type": "DefinedTerm",
   "name": "Sweep from Saddle",
   "description": "The Sweep from Saddle is a high-risk reversal from the bottom of the saddle leg entanglement, using a coordinated bridge and rotation against the top player's compromised base to roll them over and emerge in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

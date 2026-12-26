@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar entry | BJJ Technique | BJJ Graph"
-description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar entry",
-  "description": "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar entry", "item": "https://bjjgraph.org/Transitions/Kneebar-entry" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@type": "DefinedTerm",
   "name": "Kneebar entry",
   "description": "Kneebar entry from 50-50 Guard is a leg-attack transition in which the top player isolates and hyperextends the opponent's knee joint, redirecting offense to Kneebar Control when heel hooks are defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -98,7 +98,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
 
 The Kneebar entry from 50-50 Guard is a strategic offensive option for the top player when heel hook attacks are defended or unavailable. This transition exploits the inherent vulnerability of your opponent's knee joint when their leg is already entangled in the 50-50 configuration. Rather than fighting for heel exposure against a savvy defender, the kneebar entry redirects your attack to target hyperextension of the knee joint.
 
-From the top 50-50 position, you use hip movement and leg control to isolate the opponent's leg above the knee while rotating your body perpendicular to their leg line. The key mechanical principle involves trapping their foot against your shoulder or deep in your armpit while creating hip pressure against the back of their knee. This forces the knee into hyperextension when you bridge your hips upward and arch, landing you in Kneebar Control to hunt the finish.
+From the top 50-50 position, you use hip movement and leg control to isolate the opponent's leg above the knee while rotating your body perpendicular to their leg line. The key mechanical principle involves trapping their foot against your shoulder or deep in your armpit while creating hip pressure just above their kneecap. This forces the knee into hyperextension when you bridge your hips upward and arch, landing you in Kneebar Control to hunt the finish.
 
 This entry is particularly effective against opponents who focus entirely on heel defense by hiding their heel or rotating their knee inward. Their defensive posture actually facilitates the kneebar entry by presenting their leg in an extended position. The transition also serves as an excellent chain attack when heel hooks are stalled, creating offensive pressure that prevents opponents from establishing comfortable defensive positions.
 
@@ -171,13 +171,13 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - Control above the knee before attempting to finish - secure the thigh with your legs to prevent opponent from simply pulling their leg free during the transition
 
-- Hip positioning perpendicular to opponent's leg creates optimal breaking angle - your hips drive against the back of their knee while their foot is trapped
+- Hip positioning perpendicular to opponent's leg creates optimal breaking angle - your hips drive in just above their kneecap while their foot is trapped
 
 - Trap the foot securely in your armpit or against your shoulder before bridging - loose foot control allows escape and removes finishing pressure
 
 - Use your inside leg as a hook behind their hip or across their body to prevent them from following your movement and countering
 
-- Bridge through your hips, not your lower back - the power comes from hip extension driving into the back of their knee joint
+- Bridge through your hips, not your lower back - the power comes from hip extension driving in just above their kneecap
 
 - Maintain constant connection throughout the transition - any space allows opponent to retract their leg or turn into you
 
@@ -195,7 +195,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - **Position legs above knee**: Triangle your legs around opponent's thigh just above the knee joint, with your top leg hooking over...
 
-- **Bridge for finish**: Drive your hips upward and forward into the back of opponent's knee while pulling their foot toward ...
+- **Bridge for finish**: Drive your hips upward and forward into the front of opponent's leg, just above the kneecap, while p...
 
 
 ### Common Mistakes
@@ -233,7 +233,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - Prevent the leg triangle above your knee by keeping your thigh pressed tight against the attacker's body, denying them space to close their legs
 
-- If caught in the late stage, straighten your entire body and drive your hips forward to reduce the hyperextension angle rather than pulling backward
+- If caught in the late stage, clasp both hands around your own knee and keep it bent rather than pulling backward; if they pull the leg straight and you cannot bend it again at once, tap
 
 
 ### Recognition Cues
@@ -255,7 +255,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - **Turn your hips aggressively toward the attacker while driving your weight forward to collapse their perpendicular angle** - When: Mid stage - when attacker has secured ankle control but has not yet triangled their legs above your knee
 
-- **Strip the foot from attacker's armpit by posting your free hand on their hip and extending your leg forcefully while rotating knee outward** - When: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
+- **Free the foot from the attacker's armpit: fight their arm with your free hand and keep the knee bent while you do it** - When: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
 
 
 </section>

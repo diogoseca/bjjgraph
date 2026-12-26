@@ -1,6 +1,6 @@
 {
   "name": "Frame and Escape Mounted Triangle",
-  "description": "Master the frame and escape from mounted triangle in BJJ. Essential defensive technique combining framing, bridging, and hip movement to recover half guard.",
+  "description": "You escape a Mounted Triangle by framing on their hip and thigh and shrimping toward your trapped arm, which opens the triangle so you can recover a guard.",
   "summary": "Frame and Escape Mounted Triangle is a bottom-position defense that uses structural forearm frames against the opponent's hip and thigh combined with directional hip escapes toward the trapped arm to open the triangle angle and recover half or closed guard.",
   "tags": [
     "escape",
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Frame and Escape Mounted Triangle Attacker",
-    "description": "Master the frame and escape technique from mounted triangle bottom. Step-by-step defensive methodology for creating space through structural framing and recovering guard position.",
+    "description": "Frame and Escape Mounted Triangle starts with your chin tucked and a forearm on their hip. Shrimp again and again, add a knee shield and draw your arm out.",
     "overview": "Executing the frame and escape from mounted triangle requires the bottom player to systematically dismantle the opponent's triangle configuration using structural frames rather than explosive muscular effort. The technique prioritizes bone-on-bone contact against the opponent's hip to create incremental space, combined with directional hip escape toward the trapped arm side to open the triangle angle. This approach conserves energy while methodically creating the space needed to insert a knee shield and recover half guard, converting a critical submission defense into a stable guard position from which offensive options become available.",
     "key_principles": [
       "Use skeletal frames against bony structures rather than muscular pushing to create space efficiently and sustainably",
@@ -381,12 +381,12 @@
         }
       }
     ],
-    "safety_considerations": "When drilling this escape, communicate clearly with your training partner about triangle pressure levels. Begin with light pressure and gradually increase intensity as the technique improves. If you feel lightheaded, experience tingling, or see visual changes from the triangle choke during drilling, tap immediately—never attempt to tough out a locked triangle to practice the escape. Partners applying the mounted triangle should release pressure immediately upon tap and should avoid cranking neck-torquing angles during training. The escape should be drilled with enough realism to develop timing but never at the risk of consciousness loss during the learning process.",
+    "safety_considerations": "When drilling this escape, communicate clearly with your training partner about triangle pressure levels. Begin with light pressure and gradually increase intensity as the technique improves. Tap as soon as the choke tightens and you cannot relieve it; if you feel lightheaded, experience tingling, or see visual changes, you are already late—never attempt to tough out a locked triangle to practice the escape. Partners applying the mounted triangle should release pressure immediately upon tap and should avoid cranking neck-torquing angles during training. The escape should be drilled with enough realism to develop timing but never at the risk of consciousness loss during the learning process.",
     "clips": []
   },
   "defender": {
     "name": "Frame and Escape Mounted Triangle Defender",
-    "description": "Counter the frame and escape from mounted triangle. Techniques for maintaining triangle control, recognizing escape patterns, and transitioning to armbar or remount when escape is attempted.",
+    "description": "Against Frame and Escape Mounted Triangle, squeeze your legs and pull their head with your free hand. If the framing arm stretches out, turn it into an armbar.",
     "overview": "Defending against the frame and escape from mounted triangle requires the top player to recognize framing patterns early and respond with pressure adjustments, angle changes, and submission transitions before the escape sequence completes. The mounted triangle position offers tremendous submission potential, but its stability depends on preventing the bottom player from establishing the structural frames that create incremental space. Understanding common escape mechanics allows the top player to preemptively shut down escape pathways while maintaining offensive pressure through triangle tightening, armbar transitions on exposed arms, and mount re-establishment when the triangle structure becomes compromised beyond recovery.",
     "key_principles": [
       "Recognize framing attempts immediately by feel and counter before structural frames solidify against your hip",

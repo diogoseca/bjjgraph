@@ -4,7 +4,7 @@
 
 ---
 title: "Osoto Gari Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defend Osoto Gari by fighting the collar grip and keeping weight on both feet. When they step in, move the targeted leg back before the reap arrives."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Osoto Gari Defender",
-  "description": "How to defend against Osoto Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defend Osoto Gari by fighting the collar grip and keeping weight on both feet. When they step in, move the targeted leg back before the reap arrives.",
   "alternateName": ["Major Outer Reap", "O Soto Gari"],
   "isPartOf": {
     "@type": "WebSite",
@@ -130,7 +130,7 @@ description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

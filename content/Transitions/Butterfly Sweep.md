@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Sweep in BJJ. Complete guide covering setup, execution from Butterfly Guard to Mount, defensive strategies, and counters."
+description: "The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a hand and lifts with a hook on their thigh, rolling them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Sweep in BJJ. Complete guide covering setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Sweep",
-  "description": "Master the Butterfly Sweep in BJJ. Complete guide covering setup, execution from Butterfly Guard to Mount, defensive strategies, and counters.",
+  "description": "The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a hand and lifts with a hook on their thigh, rolling them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Butterfly Sweep in BJJ. Complete guide covering setup, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Sweep", "item": "https://bjjgraph.org/Transitions/Butterfly-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Butterfly Sweep in BJJ. Complete guide covering setup, 
   "@type": "DefinedTerm",
   "name": "Butterfly Sweep",
   "description": "The Butterfly Sweep is a foundational reversal from Butterfly Guard bottom where active hooks under the opponent's thighs combine with an upper-body grip and a base-hand post to elevate and roll a forward-weighted opponent over into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

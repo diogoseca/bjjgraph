@@ -1,7 +1,7 @@
 {
   "name": "Elbow Escape from 3-4 Mount",
   "summary": "The Elbow Escape from 3-4 Mount is a bottom-player hip escape that frames against the mounted knee, bridges to disrupt base, then shrimps toward the lighter posted-leg side to insert a knee and recover half guard.",
-  "description": "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to hip escape mechanics, frame creation, and half guard recovery from asymmetric mount.",
+  "description": "The Elbow Escape from 3-4 Mount bridges toward the mounted knee, then shrimps to the lighter posted leg side so your knee slips in for Half Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Elbow Escape from 3-4 Mount Attacker",
-    "description": "Execute the Elbow Escape from 3-4 Mount with proper hip mechanics, frame creation, and timing. Step-by-step guide for bottom players to recover half guard from asymmetric mount.",
+    "description": "For the Elbow Escape from 3-4 Mount, frame with bent elbows and hold the near wrist so they cannot post. Bridge at the heavy side, then shrimp to the light one.",
     "overview": "As the bottom player executing the Elbow Escape from 3-4 Mount, your objective is to exploit the inherent instability of the asymmetric mount configuration to create sufficient space for knee insertion and half guard recovery. The escape relies on precise frame placement against the mounted knee, a directional bridge to disrupt base, and a committed hip escape toward the posted leg side where the top player has compromised stability. Success depends on reading weight distribution accurately, timing the shrimp to coincide with momentary base disruption, and maintaining frame integrity throughout the sequence to prevent the top player from re-settling. The technique rewards methodical execution over explosive force, as chained small movements accumulate space more reliably than single large bursts that alert the top player and invite counters.",
     "key_principles": [
       "Identify the posted leg side immediately upon recognizing the 3-4 mount configuration, as this determines the primary escape direction",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Elbow Escape from 3-4 Mount Defender",
-    "description": "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn to recognize escape attempts, maintain mount pressure, and counter with positional advancement or submission threats.",
+    "description": "On top against the Elbow Escape from 3-4 Mount, wedge your mounted knee tight to their ribs. As they bridge, switch that knee over or settle into full mount.",
     "overview": "As the top player defending against the Elbow Escape from 3-4 Mount, your objective is to recognize the escape attempt early, shut down the hip escape mechanics through pressure and positioning, and ideally use the bottom player's movement to advance your position to full mount or initiate submission attacks. The 3-4 mount configuration is inherently less stable than full mount due to its asymmetric weight distribution, so you must actively manage the vulnerability on the posted leg side while maintaining offensive pressure through the mounted knee. Recognizing the bottom player's bridge timing and frame placement provides the earliest warning of an impending escape attempt, giving you the initiative to preemptively counter before the hip escape gains momentum. Successful defense combines weight distribution adjustments, knee pressure maintenance, and the ability to punish escape attempts with positional advancement or submission entries.",
     "key_principles": [
       "Maintain constant forward pressure through hips and chest, keeping weight heavy on the bottom player's diaphragm to limit their breathing and hip mobility",

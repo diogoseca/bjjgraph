@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Ground | BJJ Technique | BJJ Graph"
-description: "Master pulling guard from ground position in BJJ. Complete guide covering grip strategy, hip mechanics, and timing for seated and grounded guard pull entries."
+description: "Pull Guard from Ground is for when you are already sitting or kneeling. Take collar and sleeve, pull them forward, bridge and lock your legs behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master pulling guard from ground position in BJJ. Complete guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Ground",
-  "description": "Master pulling guard from ground position in BJJ. Complete guide covering grip strategy, hip mechanics, and timing for seated and grounded guard pull entries.",
+  "description": "Pull Guard from Ground is for when you are already sitting or kneeling. Take collar and sleeve, pull them forward, bridge and lock your legs behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master pulling guard from ground position in BJJ. Complete guide c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pull Guard from Ground", "item": "https://bjjgraph.org/Transitions/Pull-Guard-from-Ground" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master pulling guard from ground position in BJJ. Complete guide c
   "@type": "DefinedTerm",
   "name": "Pull Guard from Ground",
   "description": "Pull Guard from Ground is a guard pull initiated from a seated, kneeling, or partially grounded base, where the bottom player uses established grips and an explosive hip bridge to wrap and lock closed guard around an advancing opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

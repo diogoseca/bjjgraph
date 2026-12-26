@@ -140,13 +140,13 @@ description: "Defend Modified Mount position effectively. Learn escape sequences
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Modified Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/Modified-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/Modified-Mount/Bottom"
     }
   ]
 }

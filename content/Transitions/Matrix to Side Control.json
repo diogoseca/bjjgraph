@@ -1,7 +1,7 @@
 {
   "name": "Matrix to Side Control",
   "summary": "Matrix to Side Control is a top-player transition that converts a successfully defended Matrix back-take attempt into dominant side control by stripping the opponent's grips, establishing a crossface, and flattening their off-balanced structure before they can reset.",
-  "description": "Master the Matrix to Side Control pass in BJJ. Learn to convert a defended Matrix back take into dominant side control with pressure, timing, and technique.",
+  "description": "Matrix to Side Control punishes a stopped Matrix roll. You break their grips, set the crossface, flatten them and hold the far hip as you free your legs.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Matrix to Side Control Attacker",
-    "description": "Execute the Matrix to Side Control transition as the top player. Technical guide to converting a defended Matrix back take into dominant side control through crossface pressure, hip control, and systematic consolidation.",
+    "description": "When their Matrix roll has stalled, Matrix to Side Control takes you forward. Strip every grip first, then use the crossface and your chest to flatten them.",
     "overview": "The Matrix to Side Control transition from the attacker's perspective involves capitalizing on a successfully defended Matrix back take attempt to advance from a neutral top position to dominant side control. The attacker has already accomplished the defensive task of blocking the bottom player's rotation—now the challenge shifts to converting that defensive success into offensive positional advancement before the opponent can reset. This requires a systematic approach: first neutralize remaining grips, then drive the opponent flat using crossface and chest pressure, control the hips to prevent guard recovery, and finally settle into stable side control. The transition demands the ability to shift seamlessly from the wide, reactive base used in Matrix defense to the tight, pressure-focused positioning required for side control establishment.",
     "key_principles": [
       "Recognize the exact moment when the Matrix rotation is fully neutralized before committing to the consolidation—premature advancement risks secondary rotation attempts",
@@ -351,7 +351,7 @@
   },
   "defender": {
     "name": "Matrix to Side Control Defender",
-    "description": "Defend against the Matrix to Side Control transition in BJJ. Recognition cues, defensive frames, guard recovery tactics, and counter-strategies for preventing side control consolidation after a failed Matrix back take.",
+    "description": "After a blocked Matrix roll, Matrix to Side Control is what they try next. Keep at least one grip, frame on their shoulders or hips and get a knee shield in.",
     "overview": "From the defender's perspective, the Matrix to Side Control transition represents the critical window after a failed back take attempt where the opponent seeks to punish the unsuccessful rotation by consolidating to side control. The defender's primary challenge is recovering from the compromised structure left by the blocked Matrix rotation—disrupted base, weakened grips, and suboptimal body alignment—before the top player can flatten them and establish crossface control. Defensive priorities include re-establishing connection through grips or hooks, creating frames to prevent flattening, and either re-entering the Matrix rotation or recovering a guard position that prevents the complete pass to side control. Speed of recognition is paramount, as the window between a blocked rotation and full side control consolidation is narrow and shrinks rapidly as the top player advances through each consolidation phase.",
     "key_principles": [
       "Recognize the transition from Matrix defense to active passing immediately—the moment the top player shifts from blocking your rotation to advancing their position marks the start of your defensive window",

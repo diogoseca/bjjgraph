@@ -1,7 +1,7 @@
 {
   "name": "Leg Drag from Headquarters",
   "summary": "The leg drag from headquarters is a guard pass where the top player drags the opponent's controlled leg across their centerline and pins it, killing guard recovery and opening direct paths to side control and the back.",
-  "description": "Master the leg drag pass from headquarters in BJJ. Step-by-step guide covering execution mechanics, defensive counters, and training drills for guard passing.",
+  "description": "Leg Drag from Headquarters starts with their leg held between yours. You grip the ankle or heel, pull that leg across their body and pin it with your hips.",
   "tags": [
     "guard-passing",
     "leg-drag",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Leg Drag from Headquarters Attacker",
-    "description": "Complete attacking guide for the leg drag pass from headquarters. Learn grip sequences, hip mechanics, timing windows, and systematic execution for high-percentage guard passing in BJJ.",
+    "description": "The Leg Drag from Headquarters is driven by your hips, not your arms. Turn your posting foot out, drag as their leg stretches, then close in with your chest.",
     "overview": "Executing the leg drag from headquarters requires converting your existing knee-line control into a lateral dragging motion that pins the opponent's leg across their centerline. The key mechanical insight is that you are not simply pulling the leg sideways, but rather redirecting the opponent's entire hip structure by using their leg as a lever. Your grip transitions from controlling the knee to securing the ankle or heel, and your hips drive laterally to create the angular displacement that defines the leg drag position. The technique demands coordinated timing between grip transition, hip movement, and upper body control establishment, as any gap between these elements allows the opponent to recover their defensive structure.\n\nFrom the attacker's perspective, the leg drag from headquarters is most effective when used as a reaction-based technique rather than a forced entry. Reading the opponent's defensive patterns from headquarters, specifically when they straighten their controlled leg, push with foot-on-hip frames, or create distance with arm frames, provides the optimal timing window. The extended leg is significantly easier to drag than a bent leg because the straight limb provides a longer lever arm and the opponent cannot generate the hip rotation needed to resist the lateral pull. Patience in headquarters to provoke these reactions, followed by explosive execution of the drag, produces the highest success rates.",
     "key_principles": [
       "Convert existing headquarters knee-line control into ankle or heel grip before initiating the drag motion, maintaining constant leg connection throughout the transition",
@@ -379,7 +379,7 @@
   },
   "defender": {
     "name": "Leg Drag from Headquarters Defender",
-    "description": "Complete defensive guide for surviving the leg drag pass from headquarters. Learn recognition cues, escape timing, guard recovery techniques, and counter strategies to prevent being passed.",
+    "description": "Against the Leg Drag from Headquarters, bend your knee and pull the heel back before the leg is pinned, or frame on their shoulder and hip away.",
     "overview": "Defending the leg drag from headquarters requires early recognition and immediate action before the passer can pin your leg and establish upper body control. Once the leg drag is fully consolidated, escape options diminish rapidly. The defender's primary objective is to prevent the leg from being dragged across the centerline, and if that fails, to immediately address the back exposure threat before attempting guard recovery. Understanding that the leg drag is one component of a three-pass system from headquarters means the defender must avoid defensive reactions that simply open a different pass.\n\nThe biomechanics of defense center on maintaining knee retraction strength, hip mobility, and frame integrity at the shoulder line. When you feel the passer transitioning their grip from your knee to your ankle, this is the critical recognition window. Early defensive action during the grip transition is exponentially more effective than attempting to recover after the drag has landed. Your defensive responses must address both the leg control and the inevitable upper body control that follows, as defeating only one element still allows the passer to complete the technique.",
     "key_principles": [
       "Recognize the grip transition from knee control to ankle grip as the earliest warning sign and begin defensive action immediately during this window",

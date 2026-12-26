@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Shoulder of Justice in BJJ. Complete guide to relieving jaw pressure, creating frames, and recovering half guard position."
+description: "The Escape Shoulder of Justice keeps a small forearm frame near your chest and waits for their weight to shift before shrimping out to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Shoulder of Justice in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Shoulder of Justice",
-  "description": "Master the Escape from Shoulder of Justice in BJJ. Complete guide to relieving jaw pressure, creating frames, and recovering half guard position.",
+  "description": "The Escape Shoulder of Justice keeps a small forearm frame near your chest and waits for their weight to shift before shrimping out to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape from Shoulder of Justice in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Escape-Shoulder-of-Justice" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Escape from Shoulder of Justice in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Escape Shoulder of Justice",
   "description": "The Escape from Shoulder of Justice is a defensive sequence from under this high-pressure side control pin, using forearm micro-frames and timed hip escapes to relieve jaw pressure and recover half guard while shielding the near arm from kimura attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

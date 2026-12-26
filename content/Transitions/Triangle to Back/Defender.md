@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle to Back in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle to back take."
+description: "Against Triangle to Back, you are in their triangle as they start circling behind. Turn back to face them, post your free hand or stand and stack them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Back Defender",
-  "description": "How to defend against Triangle to Back in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle to back take.",
+  "description": "Against Triangle to Back, you are in their triangle as they start circling behind. Turn back to face them, post your free hand or stand and stack them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "High Guard to Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master the High Guard to Rubber Guard transition in BJJ. Complete guide to entering Mission Control from closed guard with execution steps and defense."
+description: "High Guard to Rubber Guard breaks their posture, walks your closed guard up their back and, with an overhook set, threads your leg to reach Mission Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Guard to Rubber Guard transition in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Guard to Rubber Guard",
-  "description": "Master the High Guard to Rubber Guard transition in BJJ. Complete guide to entering Mission Control from closed guard with execution steps and defense.",
+  "description": "High Guard to Rubber Guard breaks their posture, walks your closed guard up their back and, with an overhook set, threads your leg to reach Mission Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the High Guard to Rubber Guard transition in BJJ. Complete 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Guard to Rubber Guard", "item": "https://bjjgraph.org/Transitions/High-Guard-to-Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the High Guard to Rubber Guard transition in BJJ. Complete 
   "@type": "DefinedTerm",
   "name": "High Guard to Rubber Guard",
   "description": "High Guard to Rubber Guard is a closed-guard-bottom transition where the bottom player climbs the guard high, threads a leg across the opponent's back, and secures the foot to establish Mission Control, the foundational Rubber Guard position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

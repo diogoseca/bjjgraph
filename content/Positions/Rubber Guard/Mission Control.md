@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control | BJJ Position Guide | BJJ Graph"
-description: "Master Mission Control in BJJ: the dominant rubber guard control position. Learn high guard mechanics, shoulder isolation, setup requirements, and direct paths to triangle chokes and omoplatas with expert analysis."
+description: "Mission Control traps the head and one shoulder under a high guard leg from the bottom. The broken posture opens the triangle, the omoplata and more."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mission Control in BJJ: the dominant rubber guard control p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control",
-  "description": "Master Mission Control in BJJ: the dominant rubber guard control position. Learn high guard mechanics, shoulder isolation, setup requirements, and direct paths to triangle chokes and omoplatas with expert analysis.",
+  "description": "Mission Control traps the head and one shoulder under a high guard leg from the bottom. The broken posture opens the triangle, the omoplata and more.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Mission Control in BJJ: the dominant rubber guard control p
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mission Control", "item": "https://bjjgraph.org/Positions/Mission-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Mission Control", "item": "https://bjjgraph.org/Positions/Rubber-Guard/Mission-Control" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Mission Control in BJJ: the dominant rubber guard control p
   "@type": "DefinedTerm",
   "name": "Mission Control",
   "description": "Mission Control is the cornerstone control of the 10th Planet rubber guard, established from the bottom by trapping the opponent's head and one shoulder beneath a high-guard leg to break their posture and open triangle, omoplata, and gogoplata attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

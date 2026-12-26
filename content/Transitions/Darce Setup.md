@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Setup | BJJ Technique | BJJ Graph"
-description: "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Control with arm threading, grip mechanics, and defensive counters."
+description: "The Darce Setup starts in Front Headlock. Pin their far arm in, thread your choking arm under the near armpit and across the neck, then grab your bicep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Setup",
-  "description": "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Control with arm threading, grip mechanics, and defensive counters.",
+  "description": "The Darce Setup starts in Front Headlock. Pin their far arm in, thread your choking arm under the near armpit and across the neck, then grab your bicep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Setup", "item": "https://bjjgraph.org/Transitions/Darce-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlo
   "@type": "DefinedTerm",
   "name": "Darce Setup",
   "description": "The Darce Setup is the transition from front headlock to Darce Control, threading the choking arm deep under the opponent's near armpit and across their neck while trapping the far arm to build the figure-four choke configuration.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

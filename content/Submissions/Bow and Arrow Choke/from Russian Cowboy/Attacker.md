@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Russian Cowboy Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the Bow and Arrow Choke from Russian Cowboy. Learn collar grip setups, leg extension mechanics, and finishing details from single-hook back control."
+description: "With one hook already in from Russian Cowboy, the Bow and Arrow Choke mostly needs the collar. Go to your back, extend that leg and arch away."
 ---
 
 
@@ -45,13 +45,13 @@ description: "Complete attacking guide for the Bow and Arrow Choke from Russian 
     {
       "@type": "HowToStep",
       "name": "Begin the extension and angle change",
-      "text": "Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries.",
+      "text": "Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the bow-and-arrow stretch",
-      "text": "Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication.",
+      "text": "Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication, or if they go limp. Once both sides of the neck are closed, hold and add nothing.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "Complete attacking guide for the Bow and Arrow Choke from Russian 
       "name": "From Russian Cowboy, what shows this is a blood choke, not a windpipe crush or jaw crank?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly set blood choke shows these indicators: the collar grip sits behind the neck at the seam rather than on the front lapel, the forearm crosses diagonally across both sides of the neck without pressing directly on the Adam's apple, and the opponent's face reddens noticeably within seconds. If the opponent is coughing or their jaw is being forced sideways, the grip is too shallow or misaligned. The stretch should feel smooth and progressive, with the opponent's resistance fading steadily rather than them fighting through pain."
+        "text": "A properly set blood choke shows these indicators: the collar grip sits behind the neck at the seam rather than on the front lapel, the forearm crosses diagonally across both sides of the neck without pressing directly on the Adam's apple, and the opponent's face reddens noticeably within seconds. If the opponent is coughing or their jaw is being forced sideways, the grip is too shallow or misaligned. The stretch should feel smooth and progressive, without pain in the jaw or throat. If the opponent's resistance fades, let go at once: they are passing out."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the Bow and Arrow Choke from Russian 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Russian Cowboy Attacker",
-  "description": "Complete attacking guide for the Bow and Arrow Choke from Russian Cowboy. Learn collar grip setups, leg extension mechanics, and finishing details from single-hook back control.",
+  "description": "With one hook already in from Russian Cowboy, the Bow and Arrow Choke mostly needs the collar. Go to your back, extend that leg and arch away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Complete attacking guide for the Bow and Arrow Choke from Russian 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy/Attacker"
     }
   ]
 }
@@ -270,8 +270,8 @@ Attacking with the Bow and Arrow Choke from Russian Cowboy leverages the pre-exi
 2. **Secure the cross-collar grip**: With your top arm (over the shoulder), reach across the opponent's neck and feed your hand four fingers deep into the far-side collar, palm facing up. The grip should sit behind the neck at the collar seam, not on the lapel near the chest. Pull the collar material tight to eliminate slack before proceeding to the next phase. (Timing: 3-5 seconds)
 3. **Transition choking elbow across the neck**: Draw your gripping elbow across the front of the opponent's throat, pulling the collar tight against both sides of their neck. Your forearm should create a diagonal line from the far collar to your own chest. Simultaneously tighten your seatbelt connection with the underhook arm to prevent the opponent from turning into you during the grip adjustment. (Timing: 1-2 seconds)
 4. **Secure pant or hip control**: Release your underhook and grip the opponent's far-side pant leg near the knee, or hook their hip with your free hand. This grip creates the second anchor point needed for the bow-and-arrow stretch. Without this control, the opponent can rotate their hips toward you and collapse the choking angle. Grip firmly at the knee crease for maximum leverage. (Timing: 1-2 seconds)
-5. **Begin the extension and angle change**: Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries. (Timing: 2-3 seconds)
-6. **Complete the bow-and-arrow stretch**: Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication. (Timing: 3-5 seconds to finish)
+5. **Begin the extension and angle change**: Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries. (Timing: 2-3 seconds)
+6. **Complete the bow-and-arrow stretch**: Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication, or if they go limp. Once both sides of the neck are closed, hold and add nothing. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -296,9 +296,9 @@ Attacking with the Bow and Arrow Choke from Russian Cowboy leverages the pre-exi
 <p class="section-subtitle">How might your opponent defend against Bow and Arrow Choke from Russian Cowboy?</p>
 
 - **Two-on-one grip fighting on the collar hand before grip is secured** (Effectiveness: High) - Your Response: If they strip the collar grip early, abandon the choke attempt and return to seatbelt control. Use the opening created by their hand fighting to advance to truck position or reattempt the grip when they address a different threat. → Leads to [[Positions/Russian Cowboy]]
-- **Turning into the attacker and pulling guard before the extension** (Effectiveness: Medium) - Your Response: Maintain the collar grip and follow the rotation. If they turn fully, transition to a cross-collar choke from inside their guard. If they only partially turn, use the collar grip to pull them back to the side and re-establish the Russian Cowboy angle. → Leads to [[Positions/Closed Guard]]
-- **Tucking chin and grabbing the collar material to create slack** (Effectiveness: Medium) - Your Response: Increase the stretch by extending the hooking leg further while pulling the pant grip tighter. The additional body extension forces them to choose between protecting the collar and protecting against the leg stretch. If chin tuck persists, angle your forearm higher behind the ear to bypass the jaw entirely. → Leads to [[Positions/Russian Cowboy]]
-- **Shrimping hips away to relieve hook pressure and create escape angle** (Effectiveness: Low) - Your Response: Follow their hip movement with your hook while maintaining collar tension. Their shrimp actually assists the bow-and-arrow stretch if you maintain the collar grip. Extend your leg in the direction of their shrimp to capitalize on the added distance. → Leads to [[Positions/Russian Cowboy]]
+- **Turning into the attacker and pulling guard before the extension** (Effectiveness: Medium) - Your Response: Maintain the collar grip and follow the rotation. If they turn fully, transition to a cross-collar choke from inside their guard. If they only partially turn, use the hook and the pants grip, not the collar, to bring them back to the side and re-establish the Russian Cowboy angle. → Leads to [[Positions/Closed Guard]]
+- **Tucking chin and grabbing the collar material to create slack** (Effectiveness: Medium) - Your Response: Do not stretch harder against a tucked chin: that pulls on the jaw and the neck. Keep the hooking leg as it is, take the slack out of the collar and angle your forearm higher behind the ear to bypass the jaw entirely. → Leads to [[Positions/Russian Cowboy]]
+- **Shrimping hips away to relieve hook pressure and create escape angle** (Effectiveness: Low) - Your Response: Follow their hip movement with your hook while maintaining collar tension. Their shrimp actually assists the bow-and-arrow stretch if you maintain the collar grip. Extend your leg slowly in the direction of their shrimp, and add nothing while they still move. → Leads to [[Positions/Russian Cowboy]]
 
 
 </section>
@@ -353,7 +353,7 @@ Attacking with the Bow and Arrow Choke from Russian Cowboy leverages the pre-exi
 Partner in turtle, establish Russian Cowboy and practice feeding the cross-collar grip to proper depth behind the neck. No finishing—purely grip entry repetitions with partner providing passive resistance. Focus on four-finger depth and eliminating collar slack.
 
 **Phase 2: Position-to-Finish Sequence** - Complete choke mechanics from established position
-From established Russian Cowboy with collar grip already secured, practice the pant grip acquisition, angle change, and extension finish. Partner allows the sequence but does not tap until proper pressure is confirmed. Focus on smooth transitions between each phase.
+From established Russian Cowboy with collar grip already secured, practice the pant grip acquisition, angle change, and extension finish. Partner allows the sequence and taps as soon as both sides of the neck are pressed. Focus on smooth transitions between each phase.
 
 **Phase 3: Chaining with Russian Cowboy Attacks** - Attack combinations and threat sequencing
 Practice flowing between truck entries, RNC threats, and the Bow and Arrow Choke from Russian Cowboy. Partner provides moderate resistance and defends specific attacks, forcing you to read their defense and transition to the appropriate follow-up. Develop the ability to recognize collar openings.

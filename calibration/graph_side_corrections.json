@@ -1,5 +1,5 @@
 {
- "version": "1.429.0",
+ "version": "1.431.0",
  "status": "The corrected sides: ships only with the owner's approval of them.",
  "reason": "An outcome's own sentence says who holds the position afterwards, and 17 outcomes of listings dealt with their own table named the other seat; 5 moves start from the other seat of their position, so the hands of both seats change. No probability of an outcome moves. This file is a LATER APPROVAL over the older ones: scripts/_restructure_supersession.py reads it last, so that a historical apply path skips these hands and moves instead of restoring the wrong seat, and refuses any drift from `after`.",
  "listings": [

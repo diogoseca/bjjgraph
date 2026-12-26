@@ -78,7 +78,7 @@ description: "{{ data.description }}"
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": {{ data.family | jsonstr }},
-    "url": {{ ("https://bjjgraph.org/Families/" ~ (data.family | slugify)) | jsonstr }}
+    "url": {{ ("Positions/" ~ data.family) | page_url | jsonstr }}
   }
   {%- endif %}
 }
@@ -100,13 +100,13 @@ description: "{{ data.description }}"
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": {{ data.name.split('|')[0].strip() | jsonstr }},
-      "item": {{ ("https://bjjgraph.org/Positions/" ~ (data.name.split('|')[0].strip().replace(' ', '-'))) | jsonstr }}
+      "item": {{ content_path | page_url | jsonstr }}
     }
   ]
 }
@@ -154,7 +154,7 @@ description: "{{ data.description }}"
   "@type": "DefinedTerm",
   "name": {{ data.name | jsonstr }},
   "description": {{ data.summary | jsonstr }},
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 {% endif %}

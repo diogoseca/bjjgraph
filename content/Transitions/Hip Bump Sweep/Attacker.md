@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Bump Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective with setup, execution steps, chain attacks, and counters from closed guard."
+description: "For the Hip Bump Sweep, you pull their posture forward, open your legs, post a hand behind you and bump at an angle toward the arm that you control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Bump Sweep Attacker",
-  "description": "How to execute the Hip Bump Sweep in BJJ. Attacking perspective with setup, execution steps, chain attacks, and counters from closed guard.",
+  "description": "For the Hip Bump Sweep, you pull their posture forward, open your legs, post a hand behind you and bump at an angle toward the arm that you control.",
   "alternateName": ["Sit-up Sweep", "Sitting Up Sweep"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -123,7 +123,7 @@ description: "Defend against counter-entangle from Cross Ashi-Garami top. Mainta
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

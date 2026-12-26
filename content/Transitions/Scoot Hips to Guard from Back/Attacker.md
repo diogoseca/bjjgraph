@@ -4,7 +4,7 @@
 
 ---
 title: "Scoot Hips to Guard from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the hip scoot escape from back control. Learn hand fighting, hip movement mechanics, hook clearing, and guard recovery sequences."
+description: "Scoot Hips to Guard from Back: protect your neck, strip the seat belt, walk your shoulders down until your hips are under the hooks, then turn into Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the hip scoot escape from back control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scoot Hips to Guard from Back Attacker",
-  "description": "Complete guide to executing the hip scoot escape from back control. Learn hand fighting, hip movement mechanics, hook clearing, and guard recovery sequences.",
+  "description": "Scoot Hips to Guard from Back: protect your neck, strip the seat belt, walk your shoulders down until your hips are under the hooks, then turn into Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the hip scoot escape from back control
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

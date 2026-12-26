@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Entry | BJJ Technique | BJJ Graph"
-description: "Master Truck Entry in BJJ. Step-by-step guide to transitioning from Turtle to Truck position with leg hook control, upper body connection, and roll mechanics."
+description: "The Truck Entry works from the side of a Turtle. Lift their far hip, thread your inside leg under it, secure the upper body and roll them into the Truck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Entry in BJJ. Step-by-step guide to transitioning fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Entry",
-  "description": "Master Truck Entry in BJJ. Step-by-step guide to transitioning from Turtle to Truck position with leg hook control, upper body connection, and roll mechanics.",
+  "description": "The Truck Entry works from the side of a Turtle. Lift their far hip, thread your inside leg under it, secure the upper body and roll them into the Truck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Truck Entry in BJJ. Step-by-step guide to transitioning fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck Entry", "item": "https://bjjgraph.org/Transitions/Truck-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Truck Entry in BJJ. Step-by-step guide to transitioning fro
   "@type": "DefinedTerm",
   "name": "Truck Entry",
   "description": "The Truck Entry is a no-gi transition from Turtle Top that threads a leg hook under the opponent's hips and secures upper-body control, then rolls them into the Truck to open Twister, calf slicer, and back-attack threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

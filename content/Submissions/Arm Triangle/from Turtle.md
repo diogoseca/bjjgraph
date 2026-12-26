@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Turtle | BJJ Submission | BJJ Graph"
-description: "Master the arm triangle choke from turtle position in BJJ. Learn setup mechanics, grip transitions, and finishing details for this blood choke attack."
+description: "The Arm Triangle from Turtle reaches under their chin and drives the near arm into the neck. Lock the figure four, then take them off their turtle base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm triangle choke from turtle position in BJJ. Learn s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Turtle",
-  "description": "Master the arm triangle choke from turtle position in BJJ. Learn setup mechanics, grip transitions, and finishing details for this blood choke attack.",
+  "description": "The Arm Triangle from Turtle reaches under their chin and drives the near arm into the neck. Lock the figure four, then take them off their turtle base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the arm triangle choke from turtle position in BJJ. Learn s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Turtle", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Turtle", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the arm triangle choke from turtle position in BJJ. Learn s
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Turtle",
   "description": "The arm triangle from turtle is a head-and-arm blood choke that exploits a turtled opponent's tucked-in arm, trapping their own shoulder against one carotid while your forearm compresses the other, finished after collapsing their four-point base.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

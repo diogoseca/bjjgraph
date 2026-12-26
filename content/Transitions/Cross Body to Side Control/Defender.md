@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the Cross Body to Side Control transition. Learn to recognize the flatten attempt, maintain turtle structure, and recover guard before side control is established."
+description: "Defending Cross Body to Side Control from Turtle means keeping your elbows tight and hips mobile. Drive away from the pressure before they flatten you."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Master defending against the Cross Body to Side Control transition
       "name": "What is the optimal timing window for a granby roll defense against the flatten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal window is during the initial flattening phase before the attacker has established far hip control. Once they block your far hip with their knee or hand, the granby roll's hip rotation is severely restricted. The moment you feel concentrated downward pressure on your near shoulder but your far hip is still free is the ideal trigger for the granby roll escape."
+        "text": "The optimal window is during the initial flattening phase before the attacker has established far hip control. Once they block your hips with their knee or hand, the granby roll's hip rotation is severely restricted. The moment you feel concentrated downward pressure on your near shoulder but your far hip is still free is the ideal trigger for the granby roll escape."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Master defending against the Cross Body to Side Control transition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control Defender",
-  "description": "Master defending against the Cross Body to Side Control transition. Learn to recognize the flatten attempt, maintain turtle structure, and recover guard before side control is established.",
+  "description": "Defending Cross Body to Side Control from Turtle means keeping your elbows tight and hips mobile. Drive away from the pressure before they flatten you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending against the Cross Body to Side Control transition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -166,7 +166,7 @@ As the defender against Cross Body to Side Control, your primary objective is to
 
 - Opponent begins driving shoulder pressure downward through your near-side shoulder rather than across your back toward hooks
 - Opponent's hips start walking toward your body rather than staying perpendicular, indicating they are sliding into side control position
-- Opponent's near-side hand or knee reaches for your far hip to block guard recovery
+- Opponent's hand reaches for your far hip or their near-side knee closes against your near hip to block guard recovery
 - Weight distribution shifts from across your upper back to concentrated on one shoulder, targeting your posting arm
 - Opponent releases back-take oriented grips like seatbelt or collar tie in favor of hip and shoulder control
 

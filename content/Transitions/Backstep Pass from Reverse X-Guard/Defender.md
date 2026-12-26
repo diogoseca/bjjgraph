@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Pass from Reverse X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for the Backstep Pass from Reverse X-Guard. Learn recognition cues, defensive reactions, and how to retain guard or take the back when opponent backsteps."
+description: "Answer the Backstep Pass from Reverse X-Guard while their back is turning to you. Invert to take it, pull your hooks tight or switch to Single Leg X-Guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide for the Backstep Pass from Reverse X-Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Pass from Reverse X-Guard Defender",
-  "description": "Complete defensive guide for the Backstep Pass from Reverse X-Guard. Learn recognition cues, defensive reactions, and how to retain guard or take the back when opponent backsteps.",
+  "description": "Answer the Backstep Pass from Reverse X-Guard while their back is turning to you. Invert to take it, pull your hooks tight or switch to Single Leg X-Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide for the Backstep Pass from Reverse X-Guar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

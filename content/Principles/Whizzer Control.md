@@ -79,7 +79,7 @@ description: "Coordinate an overhook, hip angle, and stance to counter an underh
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Whizzer Control", "item": "https://bjjgraph.org/Principles/Whizzer-Control"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Coordinate an overhook, hip angle, and stance to counter an underh
   "@type": "DefinedTerm",
   "name": "Whizzer Control",
   "description": "A whizzer is an overhook used against an opponent’s underhook, combining arm pressure with hip position and base to limit their control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

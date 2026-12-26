@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { verifySharedCoreArtifact, isSharedCoreRequest, type SharedCoreArtifact } from '../fixtures/game-worker-core'
-import { journey } from '../dsl'
+import { handTakes, journey } from '../dsl'
 
 let sharedCore: SharedCoreArtifact
 
@@ -231,6 +231,7 @@ test('failed shared-core startup retires its worker; explicit retry restores rea
   await expect(retry).toBeHidden()
 
   // A real commit remains possible and retires this hand's value publication.
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press('1')
   await expect(page.locator('[data-executing-tech]')).toHaveCount(1)
   expect(await page.evaluate(() => (window as any).__neural._choiceValues.snapshot())).toBeNull()

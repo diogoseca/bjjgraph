@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Omoplata Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel Omoplata Entry in BJJ. Attacking perspective with setup, execution steps, and counters from lapel guard."
+description: "The Lapel Omoplata Entry punishes a posted hand. Threaten a sweep, grab their wrist or tricep, angle out and put your outside leg over the shoulder."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lapel Omoplata Entry in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Omoplata Entry Attacker",
-  "description": "How to execute Lapel Omoplata Entry in BJJ. Attacking perspective with setup, execution steps, and counters from lapel guard.",
+  "description": "The Lapel Omoplata Entry punishes a posted hand. Threaten a sweep, grab their wrist or tricep, angle out and put your outside leg over the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Lapel Omoplata Entry in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Ringworm to Spider Guard",
   "summary": "Ringworm to Spider Guard is a gi guard transition in which the bottom player abandons the lapel wrap to secure both sleeve grips and plant the feet on the opponent's biceps, converting specialized lapel control into Spider Guard's distance-managing offense.",
-  "description": "Master the Ringworm to Spider Guard transition in BJJ. Convert lapel wrap control into sleeve grips and bicep hooks for versatile open guard sweeps and attacks.",
+  "description": "Ringworm to Spider Guard trades the lapel wrap for both sleeves and feet on their biceps. Take one sleeve before letting go of the lapel, then get the other.",
   "tags": [
     "bjj",
     "transition",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Ringworm to Spider Guard Attacker",
-    "description": "Execute the Ringworm to Spider Guard transition. Step-by-step guide for converting lapel control to sleeve grips and establishing Spider Guard bicep hooks from bottom.",
+    "description": "For Ringworm to Spider Guard, keep the lapel tight while your free hand takes a sleeve. Put one foot on the bicep, then swap the lapel for the other sleeve.",
     "overview": "Executing the Ringworm to Spider Guard transition requires precise timing and grip sequencing to convert lapel control into sleeve control without creating a gap in your guard structure. The attacker must recognize when the Ringworm Guard is being compromised or when Spider Guard offers superior attacking options, then proactively initiate the transition rather than waiting until lapel control is fully lost. Success depends on securing at least one sleeve grip before releasing the lapel, then immediately establishing feet on biceps to create the characteristic Spider Guard pushing pressure that prevents the opponent from advancing. The grip exchange window is narrow, typically lasting one to two seconds, making fluid hand coordination and practiced timing essential for reliable execution.",
     "key_principles": [
       "Never release the lapel grip until at least one sleeve grip is secured, maintaining continuous control throughout the transition",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Ringworm to Spider Guard Defender",
-    "description": "Defend against the Ringworm to Spider Guard transition. Learn to recognize the grip exchange, exploit the transition gap, and prevent Spider Guard establishment from top.",
+    "description": "Ringworm to Spider Guard has a weak moment when the lapel is let go. Pull your arms back from the sleeve grips, control the reaching hand and drive forward.",
     "overview": "Defending against the Ringworm to Spider Guard transition requires the top player to recognize the grip conversion attempt and exploit the brief window of vulnerability when the bottom player releases lapel control to establish sleeve grips. The defender must prevent sleeve acquisition while capitalizing on the reduced control during the transition phase. Quick hands and awareness of the bottom player's grip sequence are essential for shutting down this transition before Spider Guard is fully established. The most effective defensive strategy combines immediate grip prevention with forward pressure during the control gap, turning the bottom player's transition attempt into a passing opportunity rather than allowing them to upgrade their guard system.",
     "key_principles": [
       "Recognize the transition initiation cues early and react before the grip exchange is complete",

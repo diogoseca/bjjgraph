@@ -1,6 +1,6 @@
 {
   "name": "Elbow Escape from Mount",
-  "description": "Master the Elbow Escape from Mount in BJJ. Systematic hip escape technique to recover half guard from bottom mount using frames and incremental movement.",
+  "description": "The Elbow Escape from Mount frames on their hip and shrimps away in small steps until your knee wedges between you and them and you catch Half Guard.",
   "summary": "The Elbow Escape from Mount is the highest-percentage fundamental mount escape, where the bottom player uses forearm frames and chained hip escapes (shrimps) to create space, insert a knee, and recover half guard.",
   "tags": [
     "mount escape",
@@ -404,7 +404,7 @@
   },
   "defender": {
     "name": "Elbow Escape from Mount Defender",
-    "description": "Defend against the Elbow Escape from Mount by maintaining pressure, following hip movement, and converting escape attempts into submissions and positional advances.",
+    "description": "Against the Elbow Escape from Mount, slide your knees along when their hips shift and keep your weight centered. Climb to high mount or attack the framing arm.",
     "overview": "Defending against the Elbow Escape from Mount means maintaining your dominant mount position while your opponent attempts to create space through hip escapes and frame creation. As the top player, your goal is to follow the bottom player's hip movement, prevent effective frame establishment, and convert their escape attempts into submission or positional advancement opportunities. Effective defense requires reading the bottom player's escape direction early through tactile sensitivity, maintaining heavy hip pressure that limits their shrimping range, and having immediate technical responses prepared for each phase of the escape sequence. The defender must balance keeping weight heavy enough to prevent escape while retaining enough mobility to follow the bottom player's movement and capitalize on the openings their escape attempts create.",
     "key_principles": [
       "Maintain heavy hip pressure centered on opponent's torso to limit their ability to generate effective lateral hip movement",

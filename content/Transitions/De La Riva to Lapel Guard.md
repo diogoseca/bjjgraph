@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Lapel Guard | BJJ Technique | BJJ Graph"
-description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the opponent's lapel from De La Riva and feed it around their leg to establish worm-style lapel control."
+description: "The De La Riva to Lapel Guard change pulls their lapel out of the belt, passes it under your hooking leg and wraps it behind their knee to hold them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Lapel Guard",
-  "description": "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the opponent\u0027s lapel from De La Riva and feed it around their leg to establish worm-style lapel control.",
+  "description": "The De La Riva to Lapel Guard change pulls their lapel out of the belt, passes it under your hooking leg and wraps it behind their knee to hold them.",
   "alternateName": ["De La Riva Worm Guard Entry", "DLR Lapel Extraction"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the oppo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva to Lapel Guard", "item": "https://bjjgraph.org/Transitions/De-La-Riva-to-Lapel-Guard" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the oppo
   "@type": "DefinedTerm",
   "name": "De La Riva to Lapel Guard",
   "description": "The De La Riva to Lapel Guard entry is a gi-specific guard transition where the bottom player, controlling a De La Riva hook, extracts the opponent's same-side lapel and feeds it behind their hooked knee to establish worm-style lapel control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

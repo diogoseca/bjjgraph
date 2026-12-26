@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Cross Body Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Roll Escape from Cross Body Ride in BJJ. Learn recognition cues, weight adjustments, and strategies to maintain cross body control or capitalize for back control."
+description: "The Roll Escape from Cross Body Ride feeds on weight that leans to one side. Stay centered, pin the near hip with your knee, or follow the roll to the back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Roll Escape from Cross Body Ride in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Cross Body Ride Defender",
-  "description": "Defend against the Roll Escape from Cross Body Ride in BJJ. Learn recognition cues, weight adjustments, and strategies to maintain cross body control or capitalize for back control.",
+  "description": "The Roll Escape from Cross Body Ride feeds on weight that leans to one side. Stay centered, pin the near hip with your knee, or follow the roll to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Roll Escape from Cross Body Ride in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

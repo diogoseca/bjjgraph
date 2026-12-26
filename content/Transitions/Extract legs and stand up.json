@@ -1,7 +1,7 @@
 {
   "name": "Extract legs and stand up",
   "summary": "Extract Legs and Stand Up is a defensive escape from bottom 50-50 Guard where you break grips, protect your heel, clear your trapped leg from the entanglement, and rise to standing to reset the exchange on neutral terms.",
-  "description": "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-step leg extraction to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Extract legs and stand up leaves 50-50 Guard on your feet. Keep your heel hidden the whole time, break the grips, make hip space and free the leg.",
   "tags": [
     "bjj",
     "transition",
@@ -78,7 +78,7 @@
   ],
   "attacker": {
     "name": "Extract legs and stand up Attacker",
-    "description": "How to execute Extract legs and stand up in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Extract legs and stand up starts by turning your knee in to hide the heel. Strip their hands, shrimp away, post behind you and rise with the leg free.",
     "overview": "Extract Legs and Stand Up is the fundamental escape pathway from bottom 50-50 Guard when submission threats exceed your ability to reverse or counter-attack. This technique prioritizes positional safety over positional advancement, recognizing that escaping a dangerous leg entanglement to reset standing creates better opportunities than remaining in a compromised bottom position against a skilled leg locker.\n\nThe extraction sequence requires precise timing, explosive hip movement, and coordinated grip breaks to clear your leg from the entanglement while preventing opponent from immediately re-establishing control or finishing a submission. Unlike reversal attempts that require inside position parity, the standing escape can be executed regardless of inside control hierarchy, making it the highest-percentage defensive option when outmatched in the leg lock game.\n\nStrategically, this escape reflects modern competitive reality: when facing a superior leg lock practitioner, the intelligent choice is often disengagement rather than engagement. Standing up resets the exchange on neutral terms where takedown wrestling and guard passing become the primary battlegrounds instead of leg lock exchanges that favor your opponent.",
     "key_principles": [
       "Heel protection must be maintained throughout the entire extraction sequence - never expose your heel to finish the escape",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Extract legs and stand up Defender",
-    "description": "How to defend against Extract legs and stand up in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "On top in 50-50 Guard, you meet Extract legs and stand up by attacking the heel while they fight grips, chasing their hips or changing entanglements.",
     "overview": "As the top player in 50-50 Guard, your opponent's extraction attempt represents a critical moment where you must balance between maintaining leg entanglement control and capitalizing on offensive opportunities created by their movement. The defender's role here is actually the offensive position holder - you are the top 50-50 player who benefits from keeping the entanglement intact because you have superior inside control, heel access, or submission setups that favor extended engagement.\n\nWhen your opponent initiates extraction, they create predictable movement patterns and temporary vulnerabilities. Their grip fighting telegraphs intent, their hip escape creates momentary heel exposure during transition, and their standing sequence divides their attention between extraction mechanics and defensive awareness. Each phase of their escape offers distinct windows for counter-offense. The grip fighting phase is your best opportunity to secure deeper heel control while their hands are occupied. The hip escape phase momentarily extends their leg, creating submission finishing opportunities. The standing phase leaves them vulnerable to re-engagement through guard pulls, single leg attacks, or immediate transitions to alternative leg entanglements.\n\nThe strategic calculus is straightforward: if you can prevent the extraction, you maintain a position where your leg lock offense operates with full capability. Every second your opponent spends in bottom 50-50 against your superior position drains their defensive energy and increases your submission probability. Your primary objective is maintaining the entanglement, with offensive finishing as the secondary reward when their escape attempts create openings.",
     "key_principles": [
       "Grip maintenance on the heel and ankle is your single most important retention tool - without grips, you cannot prevent extraction regardless of leg positioning",

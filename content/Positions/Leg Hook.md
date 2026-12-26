@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Hook position in BJJ. Transitional half guard control using leg entanglement for sweeps, guard recovery, and leg attacks. Complete guide covering both bottom and top perspectives."
+description: "The Leg Hook is a half guard control with an active hook on one leg. The bottom player looks for sweeps or leg attacks while the top player works to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Hook position in BJJ. Transitional half guard control u
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook",
-  "description": "Master Leg Hook position in BJJ. Transitional half guard control using leg entanglement for sweeps, guard recovery, and leg attacks. Complete guide covering both bottom and top perspectives.",
+  "description": "The Leg Hook is a half guard control with an active hook on one leg. The bottom player looks for sweeps or leg attacks while the top player works to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Hook position in BJJ. Transitional half guard control u
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Hook", "item": "https://bjjgraph.org/Positions/Leg-Hook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Leg Hook position in BJJ. Transitional half guard control u
   "@type": "DefinedTerm",
   "name": "Leg Hook",
   "description": "Leg Hook is a dynamic half guard control where one player entangles an opponent's leg with an active hook, creating a transitional decision point for sweeps, guard recovery, and leg attacks from bottom or pass completion from top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

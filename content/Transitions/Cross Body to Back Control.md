@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Back Control | BJJ Technique | BJJ Graph"
-description: "Master Cross Body to Back Control in BJJ. Step-by-step guide to taking the back from perpendicular turtle ride with proven techniques and counter strategies."
+description: "Cross Body to Back Control takes the seatbelt from a side-on ride on their turtle, walks your hips behind them and inserts one hook, then the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Cross Body to Back Control in BJJ. Step-by-step guide to ta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Back Control",
-  "description": "Master Cross Body to Back Control in BJJ. Step-by-step guide to taking the back from perpendicular turtle ride with proven techniques and counter strategies.",
+  "description": "Cross Body to Back Control takes the seatbelt from a side-on ride on their turtle, walks your hips behind them and inserts one hook, then the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Cross Body to Back Control in BJJ. Step-by-step guide to ta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Body to Back Control", "item": "https://bjjgraph.org/Transitions/Cross-Body-to-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Cross Body to Back Control in BJJ. Step-by-step guide to ta
   "@type": "DefinedTerm",
   "name": "Cross Body to Back Control",
   "description": "Cross Body to Back Control is the turtle-attack transition where the top player rotates from the perpendicular cross body ride into parallel back control, threading hooks and locking the seatbelt while preserving unbroken chest-to-back pressure throughout.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

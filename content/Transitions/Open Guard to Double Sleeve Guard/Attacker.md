@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Double Sleeve Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-by-step grip sequencing, foot placement, and distance control for establishing bilateral sleeve dominance."
+description: "Open Guard to Double Sleeve Guard frames your feet on their hips. You catch a cuff, use it to move their posture and take the other as that arm comes in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Double Sleeve Guard Attacker",
-  "description": "How to execute the Transition to Double Sleeve Guard in BJJ. Step-by-step grip sequencing, foot placement, and distance control for establishing bilateral sleeve dominance.",
+  "description": "Open Guard to Double Sleeve Guard frames your feet on their hips. You catch a cuff, use it to move their posture and take the other as that arm comes in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

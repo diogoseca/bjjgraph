@@ -39,7 +39,7 @@ description: "Defend against the Kimura from Crucifix in BJJ. Recognition cues, 
     {
       "@type": "HowToStep",
       "name": "Grip own clothing or shorts to anchor the arm against rotation",
-      "text": "As a last resort when the figure-four is fully secured and rotation is beginning If successful: Temporarily stalls the rotation, buying time for positional escape attempts or for the attacker to fatigue",
+      "text": "As a last resort when the figure-four is secured but the rotation has not begun; once it turns and you cannot stop it, tap If successful: Temporarily stalls the rotation, buying time for positional escape attempts",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Defend against the Kimura from Crucifix in BJJ. Recognition cues, 
       "name": "When should you prioritize tapping over continued escape attempts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when: the figure-four grip is fully secured with your elbow pinned against the attacker's body and rotation has passed 45 degrees behind your back, you feel sharp or structural pain in the shoulder indicating you are at the anatomical limit, you cannot generate any meaningful defensive movement or positional change, or your energy is depleted and continued resistance only delays the inevitable while increasing injury risk. In training, always err on the side of early tapping—the crucifix Kimura has one of the highest injury rates when defended past the point of no return."
+        "text": "Tap immediately when the figure-four grip is secured with your elbow pinned against the attacker's body and you cannot stop the rotation, or when you cannot make any defensive movement that changes the position. Do not wait for sharp pain, and do not wait until your energy is gone. In training, always err on the side of early tapping—the crucifix Kimura has one of the highest injury rates when defended past the point of no return."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Crucifix in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix/Defender"
     }
   ]
 }
@@ -228,9 +228,9 @@ Defending the Kimura from Crucifix presents a uniquely difficult challenge becau
 
 ### 4. Grip own clothing or shorts to anchor the arm against rotation
 
-- **When to use**: As a last resort when the figure-four is fully secured and rotation is beginning
+- **When to use**: As a last resort when the figure-four is secured but the rotation has not begun; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Crucifix]]
-- **If successful**: Temporarily stalls the rotation, buying time for positional escape attempts or for the attacker to fatigue
+- **If successful**: Temporarily stalls the rotation, buying time for positional escape attempts
 - **Risk**: The grip will eventually break under sustained mechanical pressure—this only delays the finish unless combined with escape movement
 
 
@@ -289,10 +289,10 @@ Deny the figure-four grip through arm straightening or body positioning, forcing
 - **Consequence**: Rapid energy depletion that leaves you unable to execute technical escapes, while explosive unfocused movements often tighten the attacker's leg triangle control
 - **Correction**: Channel energy into specific technical actions—directed hip escapes, controlled arm straightening, or purposeful bridging rather than unfocused thrashing
 
-### 4. Neglecting to tap when the rotation reaches the breaking point of the shoulder
+### 4. Neglecting to tap when you cannot stop the rotation
 
 - **Consequence**: Rotator cuff tears, labral damage, or shoulder dislocation requiring months of recovery and potentially surgical intervention
-- **Correction**: Recognize the point of no return when the arm reaches behind your back with the elbow pinned. Tap early rather than risk a training injury—the crucifix Kimura has a very high finishing rate once rotation begins
+- **Correction**: Tap as soon as your elbow is pinned and you cannot stop the rotation; an arm already behind your back is late. Tap early rather than risk a training injury—the crucifix Kimura has a very high finishing rate once rotation begins
 
 
 
@@ -314,7 +314,7 @@ From crucifix with partner actively attempting to secure Kimura grip, practice s
 Full defensive scenario starting from crucifix. Partner attacks with chokes and transitions to Kimura. Practice combining grip defense with hip escape and bridge movements to simultaneously defend the submission and escape the crucifix position under full resistance with safety awareness.
 
 **Phase 4: Tap Recognition and Safety** - Safe training habits and injury prevention
-Partner applies controlled Kimura from crucifix at various depths. Practice recognizing the point of no return and tapping appropriately. Develop body awareness for when the shoulder reaches its rotational limit. Emphasize early tapping habits and clear verbal communication with training partners.
+Partner applies controlled Kimura from crucifix at various depths. Practice recognizing the point of no return and tapping appropriately. Partner turns slowly and stops at the first firm resistance; tap before that, as soon as you cannot stop the turn. Emphasize early tapping habits and clear verbal communication with training partners.
 
 
 

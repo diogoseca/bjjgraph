@@ -35,9 +35,9 @@
     },
     "description": {
       "type": "string",
-      "description": "SEO meta description 140-180 characters",
+      "description": "SEO meta description 140-160 characters",
       "minLength": 140,
-      "maxLength": 180,
+      "maxLength": 160,
       "examples": [
         "Connect BJJ attacks by noticing the response to the first technique. Practice useful follow-ups, recognize when to reset, and avoid forcing a preset sequence."
       ]

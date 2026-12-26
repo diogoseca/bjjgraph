@@ -1,7 +1,7 @@
 {
   "name": "Outside to Ushiro Ashi",
   "summary": "Outside to Ushiro Ashi is a leg-lock transition where the attacker follows an opponent's hip-inversion escape from Outside Ashi-Garami, rotating their own hips to preserve the figure-four and arrive in the reversed Ushiro Ashi-Garami entanglement.",
-  "description": "Master the Outside to Ushiro Ashi-Garami transition. Complete guide covering leg entanglement rotation, grip maintenance, and control through inversion.",
+  "description": "Outside to Ushiro Ashi follows their inversion instead of losing the leg. You tighten the figure-four, turn your hips with theirs and keep your inside hook.",
   "tags": [
     "bjj",
     "transition",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Outside to Ushiro Ashi Attacker",
-    "description": "Learn to execute the Outside to Ushiro Ashi-Garami transition. Master following opponent inversion, maintaining leg control, and establishing reversed entanglement.",
+    "description": "Outside to Ushiro Ashi follows their hips as they invert. Squeeze the figure four, turn with them and move your outside leg across their knee line.",
     "overview": "The Outside to Ushiro Ashi transition from the attacker's perspective centers on maintaining continuous leg entanglement as the opponent inverts to escape. Rather than fighting the rotation and risking complete loss of control, the attacker follows the movement while preserving the figure-four leg configuration. This requires precise hip coordination, grip management, and an understanding of how the reversed angle creates new submission opportunities. Success depends on recognizing the moment the opponent commits to inversion and immediately initiating the follow sequence rather than waiting until they have built significant rotational momentum that becomes difficult to match.",
     "key_principles": [
       "Follow rotation rather than fighting it - use opponent's escape energy to fuel your transition into Ushiro while conserving your own energy reserves",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Outside to Ushiro Ashi Defender",
-    "description": "Defend the Outside to Ushiro Ashi-Garami transition. Learn to recognize inversion follows, prevent Ushiro establishment, and escape leg entanglement effectively.",
+    "description": "Outside to Ushiro Ashi follows you as you invert to escape. Finish your turn all the way to turtle, push on their hips with both hands and guard your heel.",
     "overview": "Defending against the Outside to Ushiro Ashi transition requires understanding that your inversion escape from Outside Ashi-Garami is being followed by an attacker maintaining leg entanglement. The primary defensive challenge is preventing the attacker from consolidating the reversed Ushiro configuration while completing your escape sequence. Success depends on creating sufficient separation during the rotation to extract your trapped leg, or committing fully to continued rotation into turtle position before the attacker can establish stable Ushiro control. Recognizing whether the attacker is following your movement early enough determines your available defensive options and the urgency of your response.",
     "key_principles": [
       "Complete your rotation fully to turtle rather than stopping halfway in a compromised reversed entanglement where defensive options are minimal",

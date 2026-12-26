@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from K-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Backstep from K-Guard as the bottom player. Recognition cues, re-hooking mechanics, and transitions to Single Leg X-Guard when retention fails."
+description: "Stop a Backstep from K-Guard by pulling their leg across with your inverted hook, catching the stepping leg for Single Leg X-Guard or following their hips."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the Backstep from K-Guard as the bottom player. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from K-Guard Defender",
-  "description": "Learn to defend the Backstep from K-Guard as the bottom player. Recognition cues, re-hooking mechanics, and transitions to Single Leg X-Guard when retention fails.",
+  "description": "Stop a Backstep from K-Guard by pulling their leg across with your inverted hook, catching the stepping leg for Single Leg X-Guard or following their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend the Backstep from K-Guard as the bottom player. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

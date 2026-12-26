@@ -27,7 +27,7 @@ description: "Against Carni, release the shoulder clamp, triceps control and hea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Carni", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Carni" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Against Carni, release the shoulder clamp, triceps control and hea
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Carni",
   "description": "Posture recovery against Carni must free the shoulder clamp, triceps control and head-side leg before the top player raises the chest.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

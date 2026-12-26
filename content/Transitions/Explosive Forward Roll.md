@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Forward Roll | BJJ Technique | BJJ Graph"
-description: "Master the Explosive Forward Roll escape from standing back control. Learn step-by-step execution to recover guard. Success rates: Beginner 30%, Advanced 65%."
+description: "The Explosive Forward Roll escapes Standing Back Control. Hold the wrist, bend their posture forward, drop and roll, and commit fully once you go."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Explosive Forward Roll escape from standing back contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Forward Roll",
-  "description": "Master the Explosive Forward Roll escape from standing back control. Learn step-by-step execution to recover guard. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Explosive Forward Roll escapes Standing Back Control. Hold the wrist, bend their posture forward, drop and roll, and commit fully once you go.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Explosive Forward Roll escape from standing back contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Explosive Forward Roll", "item": "https://bjjgraph.org/Transitions/Explosive-Forward-Roll" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Explosive Forward Roll escape from standing back contro
   "@type": "DefinedTerm",
   "name": "Explosive Forward Roll",
   "description": "The Explosive Forward Roll is a high-commitment escape from standing back control where the bottom player tucks the chin, controls a wrist, and rolls diagonally forward to carry the opponent over and recover a top guard position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

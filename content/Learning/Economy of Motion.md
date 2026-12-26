@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "strategy", "economy-of-motion"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Make each movement count", "item": "https://bjjgraph.org/Learning/Economy-of-Motion"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "strategy", "economy-of-motion"]
   "@type": "DefinedTerm",
   "name": "Make each movement count",
   "description": "Economy of motion means using movement to change the position, rather than repeatedly spending effort on an obstacle you have not removed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

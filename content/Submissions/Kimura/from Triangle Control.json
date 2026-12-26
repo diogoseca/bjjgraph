@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Triangle Control",
-  "description": "Learn Kimura from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks.",
+  "description": "The Kimura from Triangle Control switches the threat to a bent arm while your legs still hold the triangle. If the arm escapes, the choke may remain.",
   "summary": "A bent arm with internal shoulder rotation attack from the bottom player’s established triangle entanglement.",
   "tags": [
     "bjj",
@@ -155,7 +155,7 @@
       {
         "step_number": 5,
         "action": "Apply controlled finishing pressure",
-        "description": "Increase pressure progressively only while the joint alignment and control remain established."
+        "description": "Increase pressure progressively only while the joint alignment and control remain established. At firm resistance, hold there and wait for the tap."
       },
       {
         "step_number": 6,
@@ -266,7 +266,7 @@
   },
   "defender": {
     "name": "Kimura from Triangle Control Defender",
-    "description": "Defend the arm attack while addressing the retained triangle entanglement.",
+    "description": "In the Kimura from Triangle Control, your neck and arm are both at risk. Join your hands to save the arm first, then recover posture out of the triangle.",
     "overview": "The triangle entanglement remains in place while the attacker changes the active threat to the arm. Protect the joint first, keep the neck defended, and recover posture only after the immediate arm threat is addressed.",
     "key_principles": [
       "Recognize the change from neck attack to arm attack.",

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Twister Side Control to Back Take. Recognize early cues, apply defensive frames, and execute counter-movements to prevent back exposure and improve your position."
+description: "Twister SC to Back Take waits for you to turn away from the pressure. Face their hips instead, frame on the shoulder and peel the seatbelt arm with both hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and counter the Twister Side Control to Back Take. Recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Back Take Defender",
-  "description": "Defend and counter the Twister Side Control to Back Take. Recognize early cues, apply defensive frames, and execute counter-movements to prevent back exposure and improve your position.",
+  "description": "Twister SC to Back Take waits for you to turn away from the pressure. Face their hips instead, frame on the shoulder and peel the seatbelt arm with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend and counter the Twister Side Control to Back Take. Recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

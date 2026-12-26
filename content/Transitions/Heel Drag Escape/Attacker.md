@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Drag Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Heel Drag Escape from mount with precise heel hooking mechanics, optimal bridge timing, and systematic half guard recovery sequences for BJJ practitioners."
+description: "For the Heel Drag Escape, you frame on their hips under Mount, bump just enough to free their foot and pull it across your centerline with your heel."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Drag Escape Attacker",
-  "description": "Learn to execute the Heel Drag Escape from mount with precise heel hooking mechanics, optimal bridge timing, and systematic half guard recovery sequences for BJJ practitioners.",
+  "description": "For the Heel Drag Escape, you frame on their hips under Mount, bump just enough to free their foot and pull it across your centerline with your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

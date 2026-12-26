@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Estima Lock to Ashi Garami in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Estima Lock to Ashi Garami changes attacks while you still grip: shift your hips, thread your inside leg behind, lay the outside one over, then regrip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Estima Lock to Ashi Garami in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Ashi Garami Attacker",
-  "description": "How to execute Estima Lock to Ashi Garami in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Estima Lock to Ashi Garami changes attacks while you still grip: shift your hips, thread your inside leg behind, lay the outside one over, then regrip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Estima Lock to Ashi Garami in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

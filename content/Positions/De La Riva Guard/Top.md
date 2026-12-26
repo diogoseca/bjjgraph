@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master De La Riva Guard Top passing in BJJ. Complete guide covering DLR hook removal, pressure strategies, mobile passing, and modern guard passing systems."
+description: "De La Riva Guard Top faces a foot hooked behind your near leg. Stay upright with hips back, strip the ankle or pants grip and pass once the hook is gone."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master De La Riva Guard Top passing in BJJ. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Guard Top",
-  "description": "Master De La Riva Guard Top passing in BJJ. Complete guide covering DLR hook removal, pressure strategies, mobile passing, and modern guard passing systems.",
+  "description": "De La Riva Guard Top faces a foot hooked behind your near leg. Stay upright with hips back, strip the ankle or pants grip and pass once the hook is gone.",
   "alternateName": ["De La Riva", "DLR Guard", "DLR"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master De La Riva Guard Top passing in BJJ. Complete guide coverin
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "De La Riva Guard Top",
-      "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard/Top"
     }
   ]
 }

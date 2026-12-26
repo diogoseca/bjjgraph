@@ -113,7 +113,7 @@ description: "Recognize Invisible Collar Choke and interrupt its required connec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

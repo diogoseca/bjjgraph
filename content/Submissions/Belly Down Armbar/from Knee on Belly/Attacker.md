@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Knee on Belly Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from knee on belly. Step-by-step attacking guide with arm isolation, rotation mechanics, and finishing details."
+description: "Knee on Belly makes them push to breathe, and that arm starts your Belly Down Armbar. Two hands on the wrist, then keep pulling through every step."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to execute the belly down armbar finish from knee on belly. 
     {
       "@type": "HowToStep",
       "name": "Establish finishing position and align the fulcrum",
-      "text": "Complete the belly-down position with your chest facing the mat, the opponent's arm trapped between your thighs, and their wrist controlled with both hands. Walk your hips slightly toward their shoulder to position the fulcrum point directly on the back of their elbow joint. Your body weight should be centered over the arm with legs extended behind for stability.",
+      "text": "Complete the belly-down position with your chest facing the mat, the opponent's arm trapped between your thighs, and their wrist controlled with both hands. Walk your hips slightly toward their shoulder to position the fulcrum point directly on the back of their elbow joint. Carry your weight on your legs, stretched out behind you for balance, and not on the arm.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Apply controlled extension for the finish",
-      "text": "Press your hips forward into the back of the opponent's elbow while lifting their wrist toward the ceiling with both hands. Apply extension slowly and progressively, giving your opponent adequate time to recognize the submission and tap. Maintain bilateral knee squeeze throughout the finish. Monitor for all tap signals including verbal, hand tap, or foot tap, and release immediately upon any indication.",
+      "text": "Press your hips forward into the back of the opponent's elbow while lifting their wrist toward the ceiling with both hands. Apply extension slowly; when the arm is straight (if it already is, do not press at all) or gives no more before that, hold there and wait for the tap. Maintain bilateral knee squeeze throughout the finish. Monitor for all tap signals including verbal, hand tap, or foot tap, and release immediately upon any indication.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to execute the belly down armbar finish from knee on belly. 
       "name": "Belly Down Armbar: what does the finish mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary target is the elbow joint, specifically attacking hyperextension of the ulnar collateral ligament and the joint capsule. The belly-down position creates a lever system where the hip serves as the fulcrum against the back of the elbow while the wrist is lifted, forcing the joint beyond its natural range of extension. Secondary structures at risk include the biceps tendon and the anterior joint capsule."
+        "text": "The primary target is the elbow joint, specifically attacking hyperextension of the ulnar collateral ligament and the joint capsule. The belly-down position creates a lever system where the hip serves as the fulcrum against the back of the elbow while the wrist is lifted, which straightens the arm; past straight the elbow is hyperextended. Secondary structures at risk include the biceps tendon and the anterior joint capsule."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to execute the belly down armbar finish from knee on belly. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Knee on Belly Attacker",
-  "description": "Learn to execute the belly down armbar finish from knee on belly. Step-by-step attacking guide with arm isolation, rotation mechanics, and finishing details.",
+  "description": "Knee on Belly makes them push to breathe, and that arm starts your Belly Down Armbar. Two hands on the wrist, then keep pulling through every step.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the belly down armbar finish from knee on belly. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly/Attacker"
     }
   ]
 }
@@ -295,8 +295,8 @@ Attacking with the belly down armbar finish from knee on belly leverages the imm
 3. **Step over opponent's head**: Lift your posting foot and step it over the opponent's head, placing it firmly on the far side of their face with toes pointed outward. Maintain constant downward pull on the captured wrist throughout this transition to prevent arm retraction. Your knee slides from their belly toward their near hip to maintain partial base control during the step-over. (Timing: 1-2 seconds, fluid motion)
 4. **Sit to hip and establish armbar position**: Lower your hips to the mat beside the opponent's shoulder while keeping their arm trapped between your thighs. Squeeze your knees together around their upper arm near the triceps. Ensure their elbow crease is aligned directly against your hip line for maximum leverage. Both legs should control their shoulder and head to prevent sitting up or rolling. (Timing: 1-2 seconds)
 5. **Rotate to belly-down position**: Initiate the belly-down rotation by turning face-down toward the mat while maintaining continuous knee squeeze on the trapped arm. Drive the rotation with your core and hips rather than releasing grip pressure. Keep your knees pinched throughout the entire rotation to prevent the opponent from extracting their arm. The rotation should be smooth and deliberate. (Timing: 2-3 seconds, controlled rotation)
-6. **Establish finishing position and align the fulcrum**: Complete the belly-down position with your chest facing the mat, the opponent's arm trapped between your thighs, and their wrist controlled with both hands. Walk your hips slightly toward their shoulder to position the fulcrum point directly on the back of their elbow joint. Your body weight should be centered over the arm with legs extended behind for stability. (Timing: 1-2 seconds for final adjustment)
-7. **Apply controlled extension for the finish**: Press your hips forward into the back of the opponent's elbow while lifting their wrist toward the ceiling with both hands. Apply extension slowly and progressively, giving your opponent adequate time to recognize the submission and tap. Maintain bilateral knee squeeze throughout the finish. Monitor for all tap signals including verbal, hand tap, or foot tap, and release immediately upon any indication. (Timing: 3-5 seconds of progressive pressure)
+6. **Establish finishing position and align the fulcrum**: Complete the belly-down position with your chest facing the mat, the opponent's arm trapped between your thighs, and their wrist controlled with both hands. Walk your hips slightly toward their shoulder to position the fulcrum point directly on the back of their elbow joint. Carry your weight on your legs, stretched out behind you for balance, and not on the arm. (Timing: 1-2 seconds for final adjustment)
+7. **Apply controlled extension for the finish**: Press your hips forward into the back of the opponent's elbow while lifting their wrist toward the ceiling with both hands. Apply extension slowly; when the arm is straight (if it already is, do not press at all) or gives no more before that, hold there and wait for the tap. Maintain bilateral knee squeeze throughout the finish. Monitor for all tap signals including verbal, hand tap, or foot tap, and release immediately upon any indication. (Timing: 3-5 seconds of progressive pressure)
 
 
 </section>
@@ -321,9 +321,9 @@ Attacking with the belly down armbar finish from knee on belly leverages the imm
 <p class="section-subtitle">How might your opponent defend against Belly Down Armbar from Knee on Belly?</p>
 
 - **Arm retraction before wrist control is secured — opponent pulls elbow tight to body immediately when they feel the grip change from control to attack** (Effectiveness: High) - Your Response: Maintain forward knee pressure to keep forcing the arm extension. If they retract, reset the pressure cycle and threaten collar chokes to create a dilemma that forces the arm back out. Do not chase a fully retracted arm. → Leads to [[Positions/Knee on Belly]]
-- **Bridge and hip escape during step-over transition — opponent times a bridge as you lift your posting foot, disrupting your base and creating space to escape the pin** (Effectiveness: Medium) - Your Response: Accelerate the step-over and drop your weight immediately after clearing the head. If the bridge is strong enough to displace you, abandon the armbar attempt and re-establish knee on belly or settle to side control before reattacking. → Leads to [[Positions/Knee on Belly]]
-- **Turning into attacker and closing guard during rotation — opponent follows your belly-down rotation by turning toward you and threading legs to recover closed guard** (Effectiveness: Medium) - Your Response: Complete the rotation quickly and maintain strong knee squeeze to prevent them from pulling the arm free. If they recover guard before the rotation completes, maintain wrist control and work the armbar from inside their guard or transition to a different arm attack. → Leads to [[Positions/Closed Guard]]
-- **Grip fighting and wrist rotation to break two-on-one control — opponent actively strips grips by spinning their wrist or grabbing their own lapel** (Effectiveness: Low) - Your Response: Use your two-on-one mechanical advantage to maintain control. Cup the wrist deeply and reinforce by squeezing your elbows together. If they grab their own lapel for defense, continue the step-over as the grip will break under the rotational pressure of the belly-down transition. → Leads to [[Positions/Knee on Belly]]
+- **Bridge and hip escape during step-over transition — opponent times a bridge as you lift your posting foot, disrupting your base and creating space to escape the pin** (Effectiveness: Medium) - Your Response: Finish the step-over and lower your weight as soon as you have cleared the head, without dropping it on the arm. If the bridge is strong enough to displace you, abandon the armbar attempt and re-establish knee on belly or settle to side control before reattacking. → Leads to [[Positions/Knee on Belly]]
+- **Turning into attacker and closing guard during rotation — opponent follows your belly-down rotation by turning toward you and threading legs to recover closed guard** (Effectiveness: Medium) - Your Response: Keep the rotation smooth and maintain a firm knee squeeze to prevent them from pulling the arm free. If they recover guard before the rotation completes, maintain wrist control and work the armbar from inside their guard or transition to a different arm attack. → Leads to [[Positions/Closed Guard]]
+- **Grip fighting and wrist rotation to break two-on-one control — opponent actively strips grips by spinning their wrist or grabbing their own lapel** (Effectiveness: Low) - Your Response: Use your two-on-one mechanical advantage to maintain control. Cup the wrist deeply and reinforce by squeezing your elbows together. If they grab their own lapel for defense, peel the grip before you turn: if it breaks during the turn, the arm shoots straight. → Leads to [[Positions/Knee on Belly]]
 
 
 </section>

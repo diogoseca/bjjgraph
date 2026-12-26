@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Control | BJJ Position Guide | BJJ Graph"
-description: "Master leg drag control in BJJ. Complete analysis of this dominant passing position covering control mechanics, submission attacks, and strategic transitions from both perspectives."
+description: "Leg Drag Control sits between passing and a finished pin: the guard is cleared and one leg is dragged across the body. Keep moving and threaten the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master leg drag control in BJJ. Complete analysis of this dominant
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Control",
-  "description": "Master leg drag control in BJJ. Complete analysis of this dominant passing position covering control mechanics, submission attacks, and strategic transitions from both perspectives.",
+  "description": "Leg Drag Control sits between passing and a finished pin: the guard is cleared and one leg is dragged across the body. Keep moving and threaten the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master leg drag control in BJJ. Complete analysis of this dominant
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Control", "item": "https://bjjgraph.org/Positions/Leg-Drag-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master leg drag control in BJJ. Complete analysis of this dominant
   "@type": "DefinedTerm",
   "name": "Leg Drag Control",
   "description": "Leg Drag Control is a dominant guard-passing position where the top player drags an opponent's leg across their body, using it as a barrier to pin the hips, block guard recovery, and open paths to the back, mount, and side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

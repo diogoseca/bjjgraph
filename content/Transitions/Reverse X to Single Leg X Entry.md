@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Single Leg X Entry | BJJ Technique | BJJ Graph"
-description: "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted guard hooks into linear leg control for sweeps and leg attacks with expert execution details."
+description: "Reverse X to Single Leg X Entry is for when they step back or go after your hooks. Hold the ankle, move your far leg to their hip and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Single Leg X Entry",
-  "description": "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted guard hooks into linear leg control for sweeps and leg attacks with expert execution details.",
+  "description": "Reverse X to Single Leg X Entry is for when they step back or go after your hooks. Hold the ankle, move your far leg to their hip and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X to Single Leg X Entry", "item": "https://bjjgraph.org/Transitions/Reverse-X-to-Single-Leg-X-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted gu
   "@type": "DefinedTerm",
   "name": "Reverse X to Single Leg X Entry",
   "description": "Reverse X to Single Leg X Entry reconfigures the bottom player's stacked inverted hooks from Reverse X-Guard into a Single Leg X-Guard, trading explosive lifting control for the linear leg isolation that powers sweeps and modern leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Cross Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Cross Ashi-Garami with expert finishing mechanics, safety protocols, and defensive strategies for this high-percentage leg lock."
+description: "The Heel Hook from Cross Ashi-Garami uses crossed legs as a wedge on their hip. Strip the hands guarding the heel, cup it and turn your body to twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Cross Ashi-Garami",
-  "description": "Master the heel hook from Cross Ashi-Garami with expert finishing mechanics, safety protocols, and defensive strategies for this high-percentage leg lock.",
+  "description": "The Heel Hook from Cross Ashi-Garami uses crossed legs as a wedge on their hip. Strip the hands guarding the heel, cup it and turn your body to twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Cross Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Cross Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Cross Ashi-Garami",
   "description": "The heel hook from Cross Ashi-Garami is a rotational leg lock that twists the trapped heel to torque the knee ligaments, using the crossed-leg wedge to immobilize the opponent's hip and prevent counter-rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -118,7 +118,7 @@ The heel hook from Cross Ashi-Garami exploits the unique crossed leg configurati
 
 The key mechanical advantage lies in how the cross configuration amplifies rotational torque. The attacker's inside hook anchors behind the defender's hip while the outside leg crosses at shin level, locking the lower leg in place. With the heel cupped and the foot controlled, the attacker applies rotational force by turning the heel toward the ceiling while driving their hips forward. Because the defender cannot generate effective counter-rotation from this position, the breaking mechanics engage quickly once the grip is consolidated.
 
-This submission demands meticulous attention to safety in training. The mechanism attacks the ACL, MCL, and LCL simultaneously through rotational torque, and structural damage can occur before the defender feels significant pain. Both training partners must understand proper application speed, tap protocols, and release procedures. In competition, the heel hook from Cross Ashi-Garami has become a cornerstone technique, forcing all serious grapplers to develop both offensive proficiency and reliable defensive responses.
+This submission demands meticulous attention to safety. The mechanism attacks the ACL, MCL, and LCL simultaneously through rotational torque, and structural damage can occur before the defender feels significant pain. Both training partners must understand proper application speed, tap protocols, and release procedures. In competition, the heel hook from Cross Ashi-Garami has become a cornerstone technique, forcing all serious grapplers to develop both offensive proficiency and reliable defensive responses.
 
 **Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] · **From**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
@@ -224,7 +224,7 @@ This submission demands meticulous attention to safety in training. The mechanis
 
 - **Control the foot angle throughout the finish**: Pin the opponent's toes and forefoot against your chest using your forearms to prevent them from spi...
 
-- **Complete the finish with progressive pressure**: Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training,...
+- **Complete the finish with progressive pressure**: Continue the rotational pressure progressively, never jerking or accelerating suddenly. Apply force ...
 
 
 ### Common Mistakes
@@ -290,7 +290,7 @@ This submission demands meticulous attention to safety in training. The mechanis
 
 - Counter-entanglement entry to Inside Ashi-Garami or 50-50 Guard by threading your free leg when the attacker's inside leg becomes exposed
 
-- Spinning escape when the cross configuration is compromised, rotating in the direction of the heel hook to relieve torque and recover guard
+- Spinning escape when the cross configuration is compromised and your heel does not turn yet, rotating in the direction of the heel hook to relieve torque and recover guard
 
 
 </section>

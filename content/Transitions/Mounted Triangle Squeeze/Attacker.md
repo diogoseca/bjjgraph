@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Squeeze Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the mounted triangle squeeze mechanics from the attacker perspective. Step-by-step guide to tightening pressure, optimizing angle, and building toward the finish."
+description: "Mounted Triangle Squeeze begins with a check of your figure four. Draw their head toward the trapped arm, walk your hips to a sharper angle and tighten slowly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the mounted triangle squeeze mechanics from the attacker pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Squeeze Attacker",
-  "description": "Master the mounted triangle squeeze mechanics from the attacker perspective. Step-by-step guide to tightening pressure, optimizing angle, and building toward the finish.",
+  "description": "Mounted Triangle Squeeze begins with a check of your figure four. Draw their head toward the trapped arm, walk your hips to a sharper angle and tighten slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the mounted triangle squeeze mechanics from the attacker pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

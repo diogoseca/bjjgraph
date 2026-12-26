@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Attack Sequence | BJJ Technique | BJJ Graph"
-description: "Master Turtle Transition attacks in BJJ. Complete guide to back takes, front headlock entries, and crucifix setups from top turtle with 58% success rate."
+description: "The Turtle Attack Sequence goes from Turtle to Back Control. Chest on the back and the seat belt first, then the near hook and the far hook last."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Turtle Transition attacks in BJJ. Complete guide to back ta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Attack Sequence",
-  "description": "Master Turtle Transition attacks in BJJ. Complete guide to back takes, front headlock entries, and crucifix setups from top turtle with 58% success rate.",
+  "description": "The Turtle Attack Sequence goes from Turtle to Back Control. Chest on the back and the seat belt first, then the near hook and the far hook last.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Turtle Transition attacks in BJJ. Complete guide to back ta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle Attack Sequence", "item": "https://bjjgraph.org/Transitions/Turtle-Attack-Sequence" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Turtle Transition attacks in BJJ. Complete guide to back ta
   "@type": "DefinedTerm",
   "name": "Turtle Attack Sequence",
   "description": "The Turtle Attack Sequence is the systematic top-turtle assault in BJJ where the attacker converts positional advantage into back control, front headlock submissions, or crucifix entries before the bottom player can roll, sit through, or stand to recover.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

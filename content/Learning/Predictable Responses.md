@@ -1,6 +1,6 @@
 ---
 title: "Read the response | BJJ Learning | BJJ Graph"
-description: "Learn to recognize a partner’s actual response to your attack instead of assuming a reflex. Practice clear cues, two useful follow-ups, and a reset when control is lost."
+description: "Predictable Responses is about building follow-ups on what you can see. You practice two likely reactions and the body position that opens each next move."
 tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-strategy"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-s
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Read the response",
-  "description": "Learn to recognize a partner’s actual response to your attack instead of assuming a reflex. Practice clear cues, two useful follow-ups, and a reset when control is lost.",
+  "description": "Predictable Responses is about building follow-ups on what you can see. You practice two likely reactions and the body position that opens each next move.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Predictable-Responses",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-s
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Read the response", "item": "https://bjjgraph.org/Learning/Predictable-Responses"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-s
   "@type": "DefinedTerm",
   "name": "Read the response",
   "description": "Useful follow-ups begin with the response you can observe, not the reaction you expected an opponent to give.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

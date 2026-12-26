@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { bootVideoCards as boot, CARD } from "../fixtures/video-cards"
 
 /** v1.256.4 (filmfix) — the current node's video card, owner 2026-11-11, dev preview:
@@ -77,6 +77,7 @@ function expectCentred(now: Awaited<ReturnType<typeof triangle>>, fresh: Awaited
 
 /** A touch tap at the target's measured centre, refused unless the target (or a child) owns that point. */
 async function tap(page: Page, selector: string, what: string) {
+  await handTakes(page)   // Watch lies on a card of the hand: not in the half second after the sort (press-after-sort.spec.ts)
   const hit = await page.evaluate((sel) => {
     const el = document.querySelector(sel)!, r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
     const top = document.elementFromPoint(x, y)

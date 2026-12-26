@@ -1,6 +1,6 @@
 {
   "name": "Technical Mount to S Mount",
-  "description": "Master the Technical Mount to S Mount transition in BJJ. Learn perpendicular hip rotation, arm isolation mechanics, and body angle adjustments for armbar setups.",
+  "description": "Technical Mount to S Mount turns your hips around their isolated arm. Secure the arm, shift weight to the posted leg and swing the other across the torso.",
   "summary": "Technical Mount to S Mount is a mount-offense transition that pivots the hips around the opponent's isolated arm, converting Technical Mount's diagonal stepped-leg angle into S Mount's fully perpendicular alignment to maximize armbar finishing leverage.",
   "tags": [
     "bjj",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Technical Mount to S Mount Attacker",
-    "description": "Master executing the Technical Mount to S Mount transition. Complete guide covering hip rotation mechanics, arm isolation maintenance, weight transfer principles, and perpendicular angle establishment for armbar setups.",
+    "description": "In Technical Mount to S Mount, your hips stay tight to their shoulder as you rotate until you sit square across them, ready to attack their arm.",
     "overview": "Executing the Technical Mount to S Mount transition requires converting your diagonal body position into a fully perpendicular alignment while maintaining unbroken control of the opponent's isolated arm. The transition begins from an established Technical Mount where your posted leg provides base and your inside leg hooks underneath the opponent. The critical movement is a controlled hip rotation that swings your body perpendicular to your opponent's torso, positioning both legs in the characteristic S-shape—one over the head and one across the chest. Throughout this rotation, your two-on-one grip on the opponent's arm must remain secure, as any lapse in arm control during the weight shift creates immediate escape opportunities. The transition rewards practitioners who combine patient arm control with decisive rotational commitment, and represents the final positioning step before high-percentage armbar attacks.",
     "key_principles": [
       "Arm control precedes rotation—never begin the hip rotation until two-on-one grip is fully secured on wrist and elbow with the arm extended",
@@ -162,12 +162,12 @@
       {
         "step_number": 6,
         "action": "Settle hips and establish final S Mount control",
-        "description": "Lower your hips into the final S Mount position, driving your weight down through the hip-to-shoulder connection. Adjust your grips for armbar finishing position—the arm should now be extended across your centerline with your hips tight against their shoulder. Both legs provide structural control preventing escape in any direction."
+        "description": "Lower your hips into the final S Mount position, driving your weight down through the hip-to-shoulder connection. Adjust your grips for armbar finishing position—the arm should now lie across your centerline with your hips tight against their shoulder. Both legs provide structural control preventing escape in any direction."
       },
       {
         "step_number": 7,
         "action": "Verify control and prepare submission attack",
-        "description": "Confirm that your legs are creating immovable barriers on both sides, your hips are sealed against their shoulder, and the isolated arm is fully extended across your body. From this established position you can immediately attack the armbar by falling back, or maintain S Mount pressure while assessing the opponent's defensive reactions to choose your next attack."
+        "description": "Confirm that your legs are creating immovable barriers on both sides, your hips are sealed against their shoulder, and the isolated arm lies across your body. From this established position you can immediately attack the armbar by leaning back while the arm is still bent and straightening it slowly after that, or maintain S Mount pressure while assessing the opponent's defensive reactions to choose your next attack."
       }
     ],
     "common_counters": [
@@ -356,7 +356,7 @@
       },
       {
         "question": "If you can't reach S Mount, which attacking chains remain from Technical Mount?",
-        "answer": "From Technical Mount with arm control maintained, you have several high-percentage options. The armbar can be attacked directly from Technical Mount without needing S Mount by swinging the posted leg over the opponent's head and sitting back. If the opponent turns away to defend, immediately transition to back control by following their rotation and establishing seat belt grip and hooks. The mounted triangle becomes available if the opponent pulls their arm back but leaves their head exposed. Gift wrap control can be established if their free arm crosses their body defensively. Technical Mount itself is a powerful attacking position, and the S Mount transition is one option among several rather than the only viable path forward.",
+        "answer": "From Technical Mount with arm control maintained, you have several high-percentage options. The armbar can be attacked directly from Technical Mount without needing S Mount by swinging the posted leg over the opponent's head and sitting back while the arm is still bent. If the opponent turns away to defend, immediately transition to back control by following their rotation and establishing seat belt grip and hooks. The mounted triangle becomes available if the opponent pulls their arm back but leaves their head exposed. Gift wrap control can be established if their free arm crosses their body defensively. Technical Mount itself is a powerful attacking position, and the S Mount transition is one option among several rather than the only viable path forward.",
         "answer_line": "Armbar, back take, triangle",
         "distractors": {
           "plausible": [
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Technical Mount to S Mount Defender",
-    "description": "Defend against the Technical Mount to S Mount transition in BJJ. Learn recognition cues, arm protection timing, and escape mechanics to prevent your opponent from achieving the dominant perpendicular angle.",
+    "description": "Get your arm back before Technical Mount to S Mount is complete. Bend the elbow, pull it to your chest and hold your collar, or bridge as their weight shifts.",
     "overview": "Defending the Technical Mount to S Mount transition requires recognizing the opponent's rotational intent and acting during the narrow window when their weight shifts during the movement. From the bottom of Technical Mount, you are already in a highly disadvantageous position with one arm isolated and controlled. The opponent's transition to S Mount represents a significant escalation of danger—S Mount provides even better armbar mechanics and eliminates many of the escape options available from Technical Mount. Your defensive priority is preventing the perpendicular body angle from being established, either by retracting the isolated arm before the rotation completes, disrupting the rotation with timed bridging or hip escapes, or exploiting the momentary instability of the mid-rotation weight shift to reverse position entirely. Understanding the specific moments during the transition where the opponent is most vulnerable gives you the tactical knowledge to time your defensive actions for maximum effectiveness.",
     "key_principles": [
       "Recognize the rotation initiation immediately—the opponent shifting weight to their posted leg and beginning hip turn signals the S Mount transition",

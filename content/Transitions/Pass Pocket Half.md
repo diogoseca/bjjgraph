@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Pocket Half | BJJ Technique | BJJ Graph"
-description: "Master the Pocket Half Guard pass in BJJ. Complete guide to completing the pass from underhook control to side control with systematic pressure techniques."
+description: "Pass Pocket Half comes after you have won the underhook. Deepen it, drive your hips down to close the pocket, flatten them and only then pull your leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pocket Half Guard pass in BJJ. Complete guide to comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Pocket Half",
-  "description": "Master the Pocket Half Guard pass in BJJ. Complete guide to completing the pass from underhook control to side control with systematic pressure techniques.",
+  "description": "Pass Pocket Half comes after you have won the underhook. Deepen it, drive your hips down to close the pocket, flatten them and only then pull your leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Pocket Half Guard pass in BJJ. Complete guide to comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Pocket Half", "item": "https://bjjgraph.org/Transitions/Pass-Pocket-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Pocket Half Guard pass in BJJ. Complete guide to comple
   "@type": "DefinedTerm",
   "name": "Pass Pocket Half",
   "description": "Pass Pocket Half is a pressure-based half guard pass in which the top player, having already won the underhook battle, collapses the pocket space and methodically extracts the trapped leg to advance from Pocket Half Guard top to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

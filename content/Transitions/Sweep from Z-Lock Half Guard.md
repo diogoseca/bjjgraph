@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Z-Lock Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown tension with butterfly elevation to execute this advanced half guard sweep to side control."
+description: "The Sweep from Z-Lock Half Guard waits for their weight to come forward: the lockdown leg whips down, the butterfly hook lifts and your underhook turns them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Z-Lock Half Guard",
-  "description": "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown tension with butterfly elevation to execute this advanced half guard sweep to side control.",
+  "description": "The Sweep from Z-Lock Half Guard waits for their weight to come forward: the lockdown leg whips down, the butterfly hook lifts and your underhook turns them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Z-Lock Half Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Z-Lock-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown t
   "@type": "DefinedTerm",
   "name": "Sweep from Z-Lock Half Guard",
   "description": "The Sweep from Z-Lock Half Guard is an advanced lockdown sweep where the bottom player combines lockdown tension with butterfly-hook elevation to off-balance a pressuring opponent along two vectors at once and come up to side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

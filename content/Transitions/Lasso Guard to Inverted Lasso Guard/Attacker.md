@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Inverted Lasso Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition to inverted lasso guard. Step-by-step inversion mechanics, grip retention, timing, and training methods for lasso inversion."
+description: "Lasso Guard to Inverted Lasso Guard: roll diagonally over your shoulder blade toward the lasso side, using their forward pressure, then send in your free leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the transition to inverted lasso guard. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Inverted Lasso Guard Attacker",
-  "description": "How to execute the transition to inverted lasso guard. Step-by-step inversion mechanics, grip retention, timing, and training methods for lasso inversion.",
+  "description": "Lasso Guard to Inverted Lasso Guard: roll diagonally over your shoulder blade toward the lasso side, using their forward pressure, then send in your free leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the transition to inverted lasso guard. Step-by-ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

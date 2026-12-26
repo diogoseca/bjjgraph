@@ -1,7 +1,7 @@
 {
   "name": "Hand Fight to Turtle from Back",
   "summary": "Hand Fight to Turtle from Back is a back-control escape where the bottom player strips the opponent's harness grip through two-on-one hand fighting, then rotates out to the turtle position to regain vision and recovery options.",
-  "description": "Master hand fighting to escape back control and reach turtle position in BJJ. Systematic guide to grip stripping, hip movement, and defensive transitions.",
+  "description": "Hand Fight to Turtle from Back starts with your chin down. Strip and pin the choking arm, clear the bottom hook and rotate until you are on your knees.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Hand Fight to Turtle from Back Attacker",
-    "description": "Learn to execute the hand fight to turtle escape from back control. Step-by-step grip stripping, hip mechanics, and systematic escape sequences for BJJ practitioners.",
+    "description": "In Hand Fight to Turtle from Back, your grip work goes in order: the choking arm, then the harness, then the hooks, so that you can turn out from under them.",
     "overview": "As the practitioner trapped in back control, your primary objective is to systematically dismantle the opponent's controlling grips before rotating to turtle. This requires disciplined hand fighting that addresses the choking threat first, then the harness control, and finally the hook control. Each phase builds on the previous one, and rushing any step typically results in the opponent re-establishing control or finding a submission opening. The technique demands patience, precise grip manipulation, and coordinated hip movement timed to moments when the opponent's grip control is compromised. The two-on-one principle is your primary weapon: using both of your hands against one of theirs creates the mechanical advantage necessary to strip grips that a single hand cannot overcome.",
     "key_principles": [
       "Defend the neck first through chin tuck and two-on-one control on the choking arm before initiating any escape sequence",
@@ -390,7 +390,7 @@
   },
   "defender": {
     "name": "Hand Fight to Turtle from Back Defender",
-    "description": "Learn to counter hand fighting escapes when you have back control. Grip retention, hook maintenance, and transition strategies to prevent turtle escape in BJJ.",
+    "description": "Against Hand Fight to Turtle from Back, you have their back. Regrip the harness, follow the turn over into Mount, or threaten the rear naked choke.",
     "overview": "As the practitioner maintaining back control, your objective is to prevent the opponent from successfully stripping your controlling grips and rotating to turtle. This requires understanding the escape sequence your opponent will follow and proactively countering each phase before momentum builds. The most effective defense combines persistent grip re-establishment with strategic positional transitions when control is compromised. Recognizing the early cues of this escape, particularly the deliberate two-on-one hand fighting and controlled hip shifting, allows you to address it proactively. When prevention fails, the ability to follow the opponent's rotation into mount rather than losing position entirely transforms a defensive failure into a positional transition that maintains your dominance.",
     "key_principles": [
       "Maintain constant forward chest pressure against opponent's back to limit space for hip movement and rotation mechanics",

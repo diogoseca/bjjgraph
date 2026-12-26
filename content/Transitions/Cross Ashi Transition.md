@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi Transition | BJJ Technique | BJJ Graph"
-description: "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-step mechanics for switching leg configurations to improve heel hook angles and control."
+description: "The Cross Ashi Transition moves your outside leg from Ushiro Ashi-Garami across their trapped shin, keeping the heel, for a better heel hook angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi Transition",
-  "description": "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-step mechanics for switching leg configurations to improve heel hook angles and control.",
+  "description": "The Cross Ashi Transition moves your outside leg from Ushiro Ashi-Garami across their trapped shin, keeping the heel, for a better heel hook angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Ashi Transition", "item": "https://bjjgraph.org/Transitions/Cross-Ashi-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-
   "@type": "DefinedTerm",
   "name": "Cross Ashi Transition",
   "description": "The Cross Ashi Transition is a leg-entanglement repositioning that shifts the attacker from Ushiro Ashi-Garami to Cross Ashi-Garami, reconfiguring the figure-four to recover stronger heel-hook angles and control when the reverse-ashi attack stalls.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

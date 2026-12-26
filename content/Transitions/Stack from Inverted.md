@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted | BJJ Technique | BJJ Graph"
-description: "Master the stack pass from inverted guard in BJJ. Complete guide to stacking mechanics, pressure control, and passing against inverted guard opponents."
+description: "Stack from Inverted grips their pants or hips as they invert, then drives your chest down to fold them over their head and pass on one side into half."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stack pass from inverted guard in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted",
-  "description": "Master the stack pass from inverted guard in BJJ. Complete guide to stacking mechanics, pressure control, and passing against inverted guard opponents.",
+  "description": "Stack from Inverted grips their pants or hips as they invert, then drives your chest down to fold them over their head and pass on one side into half.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the stack pass from inverted guard in BJJ. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Inverted", "item": "https://bjjgraph.org/Transitions/Stack-from-Inverted" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the stack pass from inverted guard in BJJ. Complete guide t
   "@type": "DefinedTerm",
   "name": "Stack from Inverted",
   "description": "Stack from Inverted is a pressure-passing transition where the top player folds an inverting opponent's hips back over their head, collapsing their rotational mobility to shut down berimbolo and back-take threats and pass into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

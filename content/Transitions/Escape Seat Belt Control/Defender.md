@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Seat Belt Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain seat belt back control against escape attempts. Counter grip breaks, preserve hooks, and transition to mount or submissions when opponent escapes."
+description: "On their back, you answer Escape Seat Belt Control by tightening the harness and hooks, going for the choke when a hand leaves the neck, or taking mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to maintain seat belt back control against escape attempts. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Seat Belt Control Defender",
-  "description": "Learn to maintain seat belt back control against escape attempts. Counter grip breaks, preserve hooks, and transition to mount or submissions when opponent escapes.",
+  "description": "On their back, you answer Escape Seat Belt Control by tightening the harness and hooks, going for the choke when a hand leaves the neck, or taking mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to maintain seat belt back control against escape attempts. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Armbar from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Flying Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "To stop a Flying Armbar from Closed Guard, pull your arm back when both their hands take it. If they jump, sprawl your hips or stack them mid turn."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Flying Armbar in BJJ. Recognition, escape pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Armbar from Closed Guard Defender",
-  "description": "How to defend against Flying Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "To stop a Flying Armbar from Closed Guard, pull your arm back when both their hands take it. If they jump, sprawl your hips or stack them mid turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Flying Armbar in BJJ. Recognition, escape pa
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flying Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard/Defender"
     }
   ]
 }
@@ -298,7 +298,7 @@ If the attacker does initiate the jump, your response depends on timing. During 
 <p class="section-subtitle">How do you escape Flying Armbar from Closed Guard?</p>
 
 - Stack and drive forward: Once the attacker has landed, drive your weight forward onto their chest and shoulders while keeping your trapped arm bent. Walk your feet toward their head to increase stacking pressure. As they compress, extract your elbow by pulling it toward your own hip while maintaining forward pressure.
-- Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward the ceiling and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.
+- Hitchhiker escape: If the attacker has secured a strong armbar position but your elbow is still bent, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side. Once the arm is straight, do not roll: tap.
 - Turn and stack to guard: Rotate your body 90 degrees toward the attacker while clasping your hands together. Drive your weight forward to stack them, then use the stacking pressure to free your elbow and drive it to the mat beside their hip. Once your arm clears their hip line, immediately pass to side control or re-establish guard top position.
 
 
@@ -370,7 +370,7 @@ Partner establishes two-on-one grips from guard at slow speed while you practice
 Partner simulates the flying armbar entry at 30-50% speed while you practice the sprawl defense and the stacking defense. Partner does not complete full rotation - they initiate the jump and you respond with the appropriate defensive movement. Focus on timing your sprawl to the moment of hip elevation and your stack drive to the moment of aerial rotation. Gradually increase partner's speed to 70% over multiple sessions.
 
 **Phase 3: Post-Landing Escape Drilling** - Escaping established armbar positions from aerial entries
-Partner lands in armbar position (placed gently, not from actual jump) and you practice the hitchhiker escape, stack escape, and grip defense from the specific angles created by flying armbar landings. Focus on the clasp-and-turn defense first as it is the most immediately applicable. Drill each escape path 20-30 times per side with progressive resistance from 30% to 70%.
+Partner lands in armbar position (placed gently, not from actual jump) and you practice the hitchhiker escape, stack escape, and grip defense from the specific angles created by flying armbar landings. Focus on the clasp-and-turn defense first as it is the most immediately applicable. Drill each escape path 20-30 times per side with progressive resistance from 30% to 70%. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Full Sequence Defense with Live Resistance** - Integrating all defensive phases against realistic attacks
 Positional sparring where partner attempts flying armbars at 60-80% intensity while you implement the complete defensive sequence: grip denial, sprawl/stack reactions, and post-landing escapes. Begin with partner announcing their intention, then progress to unannounced attempts. This phase develops the pattern recognition and automatic defensive responses needed for competition and live rolling scenarios.

@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Kesa Gatame to Side Control transition in BJJ. Learn grip changes, hip repositioning, and crossface establishment for secure positional advancement."
+description: "Kesa Gatame to Side Control trades the scarf hold for a chest pin. Slide your far arm into a crossface, let go of the arm you trapped and turn your hips square."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kesa Gatame to Side Control transition in BJJ. Learn gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Side Control",
-  "description": "Master the Kesa Gatame to Side Control transition in BJJ. Learn grip changes, hip repositioning, and crossface establishment for secure positional advancement.",
+  "description": "Kesa Gatame to Side Control trades the scarf hold for a chest pin. Slide your far arm into a crossface, let go of the arm you trapped and turn your hips square.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kesa Gatame to Side Control transition in BJJ. Learn gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame to Side Control", "item": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Kesa Gatame to Side Control transition in BJJ. Learn gr
   "@type": "DefinedTerm",
   "name": "Kesa Gatame to Side Control",
   "description": "Kesa Gatame to Side Control is a top-control transition in which the player rotates from the perpendicular kesa-gatame pinning angle into standard chest-to-chest side control, trading scarf hold's hip pressure for side control's broader submission and advancement options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

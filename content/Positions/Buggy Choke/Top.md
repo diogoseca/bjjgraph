@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke Top | BJJ Position Guide | BJJ Graph"
-description: "Buggy Choke top perspective: Watch for an arm reaching past your head and connecting to the same-side leg. Use balanced posture and safe inside frames before the loop closes."
+description: "Buggy Choke Top defends while holding side control. Watch for an arm reaching past your head to the same-side leg, and frame inside before the loop closes."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Buggy Choke top perspective: Watch for an arm reaching past your h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke Top",
-  "description": "Buggy Choke top perspective: Watch for an arm reaching past your head and connecting to the same-side leg. Use balanced posture and safe inside frames before the loop closes.",
+  "description": "Buggy Choke Top defends while holding side control. Watch for an arm reaching past your head to the same-side leg, and frame inside before the loop closes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -128,13 +128,13 @@ description: "Buggy Choke top perspective: Watch for an arm reaching past your h
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke Top",
-      "item": "https://bjjgraph.org/Positions/Buggy-Choke-Top"
+      "item": "https://bjjgraph.org/Positions/Buggy-Choke/Top"
     }
   ]
 }

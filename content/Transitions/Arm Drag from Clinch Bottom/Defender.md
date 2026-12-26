@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch Bottom Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the arm drag from clinch. Recognition cues, arm retraction timing, hip re-squaring techniques, and counter-attack options."
+description: "Defending the Arm Drag from Clinch Bottom, pull your arm back and keep your hips facing them. If they step past, you can shoot into their exposed hip."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the arm drag from clinch. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch Bottom Defender",
-  "description": "Complete guide to defending the arm drag from clinch. Recognition cues, arm retraction timing, hip re-squaring techniques, and counter-attack options.",
+  "description": "Defending the Arm Drag from Clinch Bottom, pull your arm back and keep your hips facing them. If they step past, you can shoot into their exposed hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the arm drag from clinch. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie | BJJ Submission Family | BJJ Graph"
-description: "Master the Peruvian Necktie in BJJ. Complete guide covering front headlock setup, leg threading mechanics, finishing sequence, and defensive escapes with safety protocols."
+description: "The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle. A leg thrown over their back helps lever your forearm into the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Peruvian Necktie",
-  "description": "Master the Peruvian Necktie in BJJ. Complete guide covering front headlock setup, leg threading mechanics, finishing sequence, and defensive escapes with safety protocols.",
+  "description": "The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle. A leg thrown over their back helps lever your forearm into the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Peruvian Necktie", "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
   "@type": "DefinedTerm",
   "name": "Peruvian Necktie",
   "description": "The Peruvian Necktie is a front-headlock blood choke where the attacker threads a leg over the bent-forward opponent's back to create a fulcrum, levering the choking forearm into both carotid arteries for a fast tap from turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

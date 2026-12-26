@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Spider Guard | BJJ Submission | BJJ Graph"
-description: "Master Triangle from Spider Guard. Setup from spider hooks, angle creation, finish mechanics. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Triangle Choke from Spider Guard uses the feet on the biceps to break posture and move an arm. Throw the leg over the shoulder and lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle from Spider Guard. Setup from spider hooks, angle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Spider Guard",
-  "description": "Master Triangle from Spider Guard. Setup from spider hooks, angle creation, finish mechanics. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Triangle Choke from Spider Guard uses the feet on the biceps to break posture and move an arm. Throw the leg over the shoulder and lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Triangle from Spider Guard. Setup from spider hooks, angle 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Spider Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Spider Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Triangle from Spider Guard. Setup from spider hooks, angle 
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Spider Guard",
   "description": "The Triangle Choke from Spider Guard is a gi blood choke where the bottom player uses sleeve and feet-on-biceps control to isolate an arm, throw a leg over the shoulder, and compress the carotid arteries until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -201,9 +201,9 @@ Building directly on spider guard's distance control and posture breaking, this 
 
 - **Lock arm across body**: Grab opponent's trapped arm (the one inside the triangle) and pull it across their body toward your ...
 
-- **Squeeze and lift hips**: With everything locked in position, squeeze your knees together forcefully while simultaneously lift...
+- **Squeeze and lift hips**: With everything locked in position, squeeze your knees together slowly while simultaneously lifting ...
 
-- **Maintain and finish**: Continue squeezing knees, lifting hips, and pulling head down until opponent taps. If they attempt t...
+- **Maintain and finish**: Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they...
 
 
 ### Common Mistakes
@@ -265,11 +265,11 @@ Building directly on spider guard's distance control and posture breaking, this 
 ### Escape Paths
 
 
-- Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared, stand with wide base and work to pry the triangle open by pushing their top leg off your neck.
+- Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared and the pressure is off, stand up under control with wide base and push their top leg off your neck. If both sides of your neck stay pressed, tap.
 
 - When stacking is available (before full angle), drive your weight forward through your shoulder into their face and chest. Pin their hips flat to the mat with your pressure, then use your free hand to control their top leg and push it over your head. As the triangle opens, immediately pass to side control before they can recover guard.
 
-- If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip.
+- If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip. If this does not open the triangle at once, tap.
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Matrix Back Take in BJJ. Attacking perspective with setup requirements, step-by-step execution, counters, and training progressions."
+description: "The Matrix Back Take gets past a tight turtle without forcing it. Sink your near arm deep, step your near leg into the gap and slide your hips underneath."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Matrix Back Take in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix Back Take Attacker",
-  "description": "How to execute the Matrix Back Take in BJJ. Attacking perspective with setup requirements, step-by-step execution, counters, and training progressions.",
+  "description": "The Matrix Back Take gets past a tight turtle without forcing it. Sink your near arm deep, step your near leg into the gap and slide your hips underneath.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Matrix Back Take in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

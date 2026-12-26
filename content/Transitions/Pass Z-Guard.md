@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master passing the Z-Guard in BJJ. Complete guide to collapsing the knee shield, winning the underhook battle, and completing the pass to side control."
+description: "Pass Z-Guard attacks their raised knee shield from an angle. Win the underhook or crossface, press the shield down, clear the legs and take Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the Z-Guard in BJJ. Complete guide to collapsing th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Guard",
-  "description": "Master passing the Z-Guard in BJJ. Complete guide to collapsing the knee shield, winning the underhook battle, and completing the pass to side control.",
+  "description": "Pass Z-Guard attacks their raised knee shield from an angle. Win the underhook or crossface, press the shield down, clear the legs and take Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing the Z-Guard in BJJ. Complete guide to collapsing th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Z-Guard", "item": "https://bjjgraph.org/Transitions/Pass-Z-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master passing the Z-Guard in BJJ. Complete guide to collapsing th
   "@type": "DefinedTerm",
   "name": "Pass Z-Guard",
   "description": "Pass Z-Guard is a top-game guard pass that dismantles the bottom player's elevated knee shield through angular pressure and the underhook battle, then clears the legs to settle into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

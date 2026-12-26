@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inverted Guard | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from inverted guard with inverted entry mechanics, leg entanglement transitions, finishing details, and essential safety protocols."
+description: "The Heel Hook from Inverted Guard starts up on your shoulders. Thread your legs around the standing passer's lead leg, catch the heel and turn to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from inverted guard with inverted entry mecha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inverted Guard",
-  "description": "Master the heel hook from inverted guard with inverted entry mechanics, leg entanglement transitions, finishing details, and essential safety protocols.",
+  "description": "The Heel Hook from Inverted Guard starts up on your shoulders. Thread your legs around the standing passer\u0027s lead leg, catch the heel and turn to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from inverted guard with inverted entry mecha
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inverted Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inverted Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the heel hook from inverted guard with inverted entry mecha
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inverted Guard",
   "description": "The Heel Hook from Inverted Guard is an inverted leg-lock entry where the bottom player threads their legs around a standing passer's lead leg, secures heel control, and rotates into ashi garami to attack the knee ligaments through lateral rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -199,13 +199,13 @@ Strategically, this submission functions best within a broader inverted guard at
 
 - **Capture the heel with two-on-one grip**: Reach both hands to secure the opponent's heel, cupping it with your primary hand while your seconda...
 
-- **Hip switch to ashi garami**: Rotate your hips from the inverted inverted position into an inside ashi garami configuration, clamp...
+- **Hip switch to ashi garami**: Rotate your hips from the inverted position into an inside ashi garami configuration, clamping the o...
 
 - **Lock leg triangle and align the knee**: Close your legs in a figure-four or triangle configuration around the opponent's trapped leg and squ...
 
 - **Apply controlled rotational pressure**: Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not...
 
-- **Complete the finish or transition**: If the opponent does not tap, maintain steady pressure and micro-adjust your knee pinch and heel gri...
+- **Complete the finish or transition**: If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel ...
 
 
 ### Common Mistakes
@@ -241,7 +241,7 @@ Strategically, this submission functions best within a broader inverted guard at
 
 - Never attempt explosive extraction once the attacker has secured heel grip and locked their leg triangle
 
-- Match the direction of rotation rather than fighting against it when caught in the finishing position
+- Turn with the rotation, not against it, before the grip is locked; once the heel turns, tap
 
 - Tap early and decisively - knee ligament damage occurs before pain signals arrive and is often career-altering
 
@@ -269,7 +269,7 @@ Strategically, this submission functions best within a broader inverted guard at
 
 - Straighten the trapped leg and step backward to extract from the entanglement before heel grip is secured
 
-- Rotate your entire body in the direction of applied torque to neutralize the rotational differential on the knee
+- As soon as the grip closes and before the heel turns, rotate your entire body with the hold: one try. Once the heel turns, tap at once
 
 - Drive forward to flatten the opponent's inversion and close guard around their torso to eliminate attack angles
 

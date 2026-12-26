@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Dead Orchard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Escape from Dead Orchard (attacker): The bottom player faces the opponent and keeps the hips close beneath the shoulders. The legs form a high figure-four around the shoulder line, with both opposing arms inside. Release any wrist, neck or elbow loading before opening the high-leg enclosure."
+description: "Escape from Dead Orchard means letting go of your own leg trap. Ease off the wrist, neck and elbow first, lower the high leg and bring your knees inside."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Escape from Dead Orchard (attacker): The bottom player faces the o
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Dead Orchard Attacker",
-  "description": "Escape from Dead Orchard (attacker): The bottom player faces the opponent and keeps the hips close beneath the shoulders. The legs form a high figure-four around the shoulder line, with both opposing arms inside. Release any wrist, neck or elbow loading before opening the high-leg enclosure.",
+  "description": "Escape from Dead Orchard means letting go of your own leg trap. Ease off the wrist, neck and elbow first, lower the high leg and bring your knees inside.",
   "alternateName": ["Dead Orchard guard reset"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "Escape from Dead Orchard (attacker): The bottom player faces the o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

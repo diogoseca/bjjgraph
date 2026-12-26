@@ -4,7 +4,7 @@
 
 ---
 title: "Back Turn from Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guide to countering the back turn from technical mount top. Recognize the turn early, follow to back control, or catch the armbar mid-rotation for maximum positional advantage."
+description: "You are on top when the Back Turn from Technical Mount comes. Watch the far shoulder, keep hold of the arm for the armbar or follow the turn to the back."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Guide to countering the back turn from technical mount top. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Turn from Technical Mount Defender",
-  "description": "Guide to countering the back turn from technical mount top. Recognize the turn early, follow to back control, or catch the armbar mid-rotation for maximum positional advantage.",
+  "description": "You are on top when the Back Turn from Technical Mount comes. Watch the far shoulder, keep hold of the arm for the armbar or follow the turn to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "Guide to countering the back turn from technical mount top. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

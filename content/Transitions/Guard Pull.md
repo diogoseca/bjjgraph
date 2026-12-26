@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the Guard Pull transition in BJJ. Complete guide from standing to seated guard with grip control, timing, and position-specific entries."
+description: "The Guard Pull trades top position for your own guard: you take grips while standing, sit down under control and draw them in with your legs ready."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guard Pull transition in BJJ. Complete guide from stand
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pull",
-  "description": "Master the Guard Pull transition in BJJ. Complete guide from standing to seated guard with grip control, timing, and position-specific entries.",
+  "description": "The Guard Pull trades top position for your own guard: you take grips while standing, sit down under control and draw them in with your legs ready.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Guard Pull transition in BJJ. Complete guide from stand
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pull", "item": "https://bjjgraph.org/Transitions/Guard-Pull" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Guard Pull transition in BJJ. Complete guide from stand
   "@type": "DefinedTerm",
   "name": "Guard Pull",
   "description": "The Guard Pull is a Brazilian Jiu-Jitsu transition where a standing grappler uses grips to sit down and pull their opponent into a chosen bottom guard, deliberately conceding top position to start the fight from their preferred guard game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

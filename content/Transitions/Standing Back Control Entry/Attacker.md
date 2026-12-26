@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Back Control Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Standing Back Control Entry in BJJ. Learn to follow opponents to standing with systematic hook management, seatbelt retention, and chest connection."
+description: "Standing Back Control Entry reads their hips as they load to rise. You tighten the seatbelt, set hooks deeper and come up with them, never losing contact."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for Standing Back Control Entry in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Back Control Entry Attacker",
-  "description": "Master the attacker perspective for Standing Back Control Entry in BJJ. Learn to follow opponents to standing with systematic hook management, seatbelt retention, and chest connection.",
+  "description": "Standing Back Control Entry reads their hips as they load to rise. You tighten the seatbelt, set hooks deeper and come up with them, never losing contact.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for Standing Back Control Entry in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

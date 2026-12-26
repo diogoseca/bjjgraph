@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Entry | BJJ Technique | BJJ Graph"
-description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opponent's arm from guard. Complete guide with setup, execution, and defense."
+description: "A Squid Guard Entry threads their own lapel around their posting arm as they pressure forward, then adds a collar grip, leg frames and an angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Entry",
-  "description": "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opponent\u0027s arm from guard. Complete guide with setup, execution, and defense.",
+  "description": "A Squid Guard Entry threads their own lapel around their posting arm as they pressure forward, then adds a collar grip, leg frames and an angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Squid Guard Entry", "item": "https://bjjgraph.org/Transitions/Squid-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opp
   "@type": "DefinedTerm",
   "name": "Squid Guard Entry",
   "description": "Squid Guard Entry is a gi-specific lapel guard transition where the bottom player threads the opponent's own lapel around their posting arm, trapping it to neutralize pressure passing and open sweeps, back takes, and omoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from 3-4 Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder lock setup, grip mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Americana from 3-4 Mount puts a figure four on their near arm. Pin the wrist to the mat, settle chest weight and paint the wrist toward their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from 3-4 Mount",
-  "description": "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder lock setup, grip mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Americana from 3-4 Mount puts a figure four on their near arm. Pin the wrist to the mat, settle chest weight and paint the wrist toward their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-3-4-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-3-4-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder 
   "@type": "DefinedTerm",
   "name": "Americana from 3-4 Mount",
   "description": "The Americana from 3-4 Mount is a figure-four shoulder lock that forces external rotation of the near-side shoulder, using the asymmetric mount's posted-leg base and chest pressure to pin the shoulder flat while painting the wrist toward the hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -189,7 +189,7 @@ Strategically, the Americana from 3-4 Mount functions as the centerpiece of a su
 
 - **Paint the wrist toward the hip in a controlled arc**: Maintaining the wrist pinned to the mat surface, slowly slide the opponent's hand in an arc toward t...
 
-- **Apply finishing rotation until tap**: Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward ...
+- **Apply finishing rotation, then hold**: Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward ...
 
 
 ### Common Mistakes

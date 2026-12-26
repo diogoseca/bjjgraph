@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Triangle Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover guard position from triangle control as the trapped top player in BJJ. Complete guide covering posture management, hand fighting, and systematic extraction from the triangle to reestablish closed guard top."
+description: "Guard Recovery from Triangle Control gets the trapped top player out. Posture up, grip the locking ankle, turn to your caught arm, stack and free your head."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to recover guard position from triangle control as the trapp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Triangle Control Attacker",
-  "description": "Learn to recover guard position from triangle control as the trapped top player in BJJ. Complete guide covering posture management, hand fighting, and systematic extraction from the triangle to reestablish closed guard top.",
+  "description": "Guard Recovery from Triangle Control gets the trapped top player out. Posture up, grip the locking ankle, turn to your caught arm, stack and free your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to recover guard position from triangle control as the trapp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -382,7 +382,7 @@ Begin in triangle control at full resistance. Top player works the complete esca
 
 <p class="section-subtitle">What are the safety concerns for Guard Recovery from Triangle Control?</p>
 
-Triangle escape carries moderate injury risk to the neck and shoulders. The cervical spine is under compression from the opponent's legs and can be strained if explosive posturing is attempted against a fully locked triangle. If the choke is deep and posture cannot be established within the first five seconds, tap early rather than risking loss of consciousness during a prolonged escape attempt. The trapped shoulder is vulnerable to rotator cuff strain when the arm is forcefully extracted—use incremental movement rather than explosive pulling. Communicate with training partners about the tightness of their triangle squeeze, particularly when drilling, to prevent inadvertent loss of consciousness during repetition work.
+Triangle escape carries moderate injury risk to the neck and shoulders. The cervical spine is under compression from the opponent's legs and can be strained if explosive posturing is attempted against a fully locked triangle. If the choke is deep and you cannot establish posture at once, tap rather than risking loss of consciousness during a prolonged escape attempt. The trapped shoulder is vulnerable to rotator cuff strain when the arm is forcefully extracted—use incremental movement rather than explosive pulling. Communicate with training partners about the tightness of their triangle squeeze, particularly when drilling, to prevent inadvertent loss of consciousness during repetition work.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Armbar from High Mount in BJJ. Recognition cues, early prevention, hand-fighting defense, and escape sequences when caught in the submission."
+description: "Against the Armbar from High Mount, clasp your hands or grip your collar once an arm is being isolated. Hip escape toward their legs while they rotate."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
       "name": "High Mount Armbar, defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when your arm is fully extended with the attacker's hips positioned under your elbow and their knees pinched around your upper arm. At this point, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips under your elbow and their knees pinched around your upper arm. From there, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from High Mount Defender",
-  "description": "Defend and escape the Armbar from High Mount in BJJ. Recognition cues, early prevention, hand-fighting defense, and escape sequences when caught in the submission.",
+  "description": "Against the Armbar from High Mount, clasp your hands or grip your collar once an arm is being isolated. Hip escape toward their legs while they rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount/Defender"
     }
   ]
 }
@@ -305,7 +305,7 @@ Defending the Armbar from High Mount requires a layered approach that begins wit
 
 - Bridge during leg swing to displace attacker and recover closed guard
 - Hip escape during sit-back phase to insert knee and recover half guard
-- Stack the attacker by turning into them and driving forward when they attempt to finish
+- Stack the attacker by turning into them and driving forward before the arm is straight
 - Extract the trapped arm during grip transition moments and immediately re-establish defensive posture
 
 
@@ -377,7 +377,7 @@ Partner slowly demonstrates the armbar setup sequence from high mount while you 
 Partner establishes high mount and attempts arm isolation at moderate resistance. Practice keeping elbows tight, hands protecting neck, and clasping hands when arm isolation begins. Focus on maintaining defensive posture for 60-second rounds without attempting escapes—pure survival and structure.
 
 **Phase 3: Escape Timing** - Executing escapes during the correct timing windows
-Partner performs the full armbar sequence at controlled speed. Practice bridging during the leg swing, hip escaping during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing. Develop the ability to read the correct moment for each escape.
+Partner performs the full armbar sequence at controlled speed. Practice bridging during the leg swing, hip escaping during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing. Develop the ability to read the correct moment for each escape. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defense** - Defending against full-resistance armbar attempts
 Positional sparring from high mount bottom against full resistance. Defender works to prevent the armbar and escape to guard; attacker works to finish. Track success rate over multiple rounds and identify which phase of defense needs the most improvement.

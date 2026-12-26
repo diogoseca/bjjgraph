@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Standing Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against sweeps from Standing Guard in BJJ. Recognition cues, base recovery techniques, counter-passing strategies, and balance maintenance for standing guard passers facing sweep threats."
+description: "Facing a Sweep from Standing Guard, bend your knees, keep your chest upright and strip ankle grips early. Watch for changes in how their feet push your hips."
 ---
 
 
@@ -72,10 +72,10 @@ description: "Complete defensive guide against sweeps from Standing Guard in BJJ
     },
     {
       "@type": "Question",
-      "name": "They hooked both your ankles and started the sickle sweep—what is your emergency response?",
+      "name": "Your far ankle is hooked, the sickle sweep starts: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the sweep is already in motion and your ankles are trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your feet free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity."
+        "text": "If the sweep is already in motion and your ankle is trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your foot free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defensive guide against sweeps from Standing Guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Standing Guard Defender",
-  "description": "Complete defensive guide against sweeps from Standing Guard in BJJ. Recognition cues, base recovery techniques, counter-passing strategies, and balance maintenance for standing guard passers facing sweep threats.",
+  "description": "Facing a Sweep from Standing Guard, bend your knees, keep your chest upright and strip ankle grips early. Watch for changes in how their feet push your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against sweeps from Standing Guard in BJJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

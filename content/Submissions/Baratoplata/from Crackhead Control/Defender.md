@@ -113,19 +113,19 @@ description: "Recognize Baratoplata from Crackhead Control and interrupt its req
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Baratoplata from Crackhead Control",
-      "item": "https://bjjgraph.org/Submissions/Baratoplata-from-Crackhead-Control"
+      "item": "https://bjjgraph.org/Submissions/Baratoplata/from-Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Baratoplata-from-Crackhead-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Baratoplata/from-Crackhead-Control/Defender"
     }
   ]
 }

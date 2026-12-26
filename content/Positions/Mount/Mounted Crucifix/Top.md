@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Top | BJJ Position Guide | BJJ Graph"
-description: "Dominate with mounted crucifix top position in BJJ. Complete guide covering arm isolation, submission attacks, back takes, and maintaining this devastating control position."
+description: "Mounted Crucifix Top starts from a stable mount. Thread your legs over their arms with hip movement, not force, and keep your knees tight so none slips out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Dominate with mounted crucifix top position in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Top",
-  "description": "Dominate with mounted crucifix top position in BJJ. Complete guide covering arm isolation, submission attacks, back takes, and maintaining this devastating control position.",
+  "description": "Mounted Crucifix Top starts from a stable mount. Thread your legs over their arms with hip movement, not force, and keep your knees tight so none slips out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Dominate with mounted crucifix top position in BJJ. Complete guide
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Top",
-      "item": "https://bjjgraph.org/Positions/Mounted-Crucifix-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/Mounted-Crucifix/Top"
     }
   ]
 }

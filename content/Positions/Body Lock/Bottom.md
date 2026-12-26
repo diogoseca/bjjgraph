@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defensive strategies and escape techniques when opponent has established body lock control. Learn to defend mat returns, break grips, and recover neutral position."
+description: "Body Lock Bottom means their arms are locked around your torso. Fight the hands at once, post on their hips to make space and sit to guard if you must."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Defensive strategies and escape techniques when opponent has estab
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Bottom",
-  "description": "Defensive strategies and escape techniques when opponent has established body lock control. Learn to defend mat returns, break grips, and recover neutral position.",
+  "description": "Body Lock Bottom means their arms are locked around your torso. Fight the hands at once, post on their hips to make space and sit to guard if you must.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Defensive strategies and escape techniques when opponent has estab
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Body Lock Bottom",
-      "item": "https://bjjgraph.org/Positions/Body-Lock-Bottom"
+      "item": "https://bjjgraph.org/Positions/Body-Lock/Bottom"
     }
   ]
 }

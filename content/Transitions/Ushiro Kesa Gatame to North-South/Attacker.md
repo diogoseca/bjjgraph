@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Ushiro Kesa Gatame to North-South transition. Step-by-step guide covering rotation mechanics, pressure transfer, and arm control throughout the pin change."
+description: "Your chest rolls but never lifts in Ushiro Kesa Gatame to North-South. Turn your hips toward their head, step around and swap the far arm trap for underhooks."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Execute the Ushiro Kesa Gatame to North-South transition. Step-by-
     {
       "@type": "HowToStep",
       "name": "Complete rotation to north-south alignment",
-      "text": "Continue walking your feet until your body achieves the full perpendicular alignment characteristic of north-south, with your head near the opponent's hip and their head near yours. Your chest should now be directly over their upper chest and shoulders. Ensure your hips have completed the full arc and are not still angled toward the reverse kesa orientation.",
+      "text": "Continue walking your feet until your body achieves the full in-line alignment characteristic of north-south, with your head near the opponent's hip and their head near yours. Your chest should now be directly over their upper chest and shoulders. Ensure your hips have completed the full arc and are not still angled toward the reverse kesa orientation.",
       "position": 6
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Ushiro Kesa Gatame to North-South transition. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to North-South Attacker",
-  "description": "Execute the Ushiro Kesa Gatame to North-South transition. Step-by-step guide covering rotation mechanics, pressure transfer, and arm control throughout the pin change.",
+  "description": "Your chest rolls but never lifts in Ushiro Kesa Gatame to North-South. Turn your hips toward their head, step around and swap the far arm trap for underhooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Ushiro Kesa Gatame to North-South transition. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -182,7 +182,7 @@ description: "Execute the Ushiro Kesa Gatame to North-South transition. Step-by-
 
 <section id="overview" class="content-section">
 
-Executing the Ushiro Kesa Gatame to North-South transition requires maintaining continuous chest pressure while rotating your body approximately ninety degrees around your opponent's upper torso. The key lies in treating your chest as a rolling contact point that never lifts during the transition. Your starting position in reverse kesa already orients you facing the opponent's legs, so the rotation moves you toward their head until you achieve the characteristic perpendicular alignment of north-south. Throughout this arc, your primary concern is preventing any gap in pressure that would allow the bottom player to insert frames or begin hip escape sequences. The transition demands coordinated movement of your feet, hips, chest, and arms working in concert rather than sequential isolation of each element.
+Executing the Ushiro Kesa Gatame to North-South transition requires maintaining continuous chest pressure while rotating your body approximately ninety degrees around your opponent's upper torso. The key lies in treating your chest as a rolling contact point that never lifts during the transition. Your starting position in reverse kesa already orients you facing the opponent's legs, so the rotation moves you toward their head until you achieve the characteristic in-line alignment of north-south. Throughout this arc, your primary concern is preventing any gap in pressure that would allow the bottom player to insert frames or begin hip escape sequences. The transition demands coordinated movement of your feet, hips, chest, and arms working in concert rather than sequential isolation of each element.
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
@@ -234,7 +234,7 @@ Executing the Ushiro Kesa Gatame to North-South transition requires maintaining 
 3. **Walk feet in small steps around opponent's head**: As your hips rotate, walk your feet in small controlled steps around the opponent's head. Each step should be short and deliberate, maintaining your base width throughout. Never cross your feet or bring them close together during the walk, as this creates a narrow base vulnerable to bridging. Your feet trace a semicircular arc around their head.
 4. **Maintain chest pressure through the rotation midpoint**: The midpoint of the rotation is the most vulnerable phase where your body is perpendicular to the opponent's centerline with your weight transitioning between positions. Drive your chest pressure downward deliberately through this phase. If you feel any lightness in your chest contact, pause and re-settle your weight before continuing. The opponent will attempt to exploit any gap at this moment.
 5. **Transfer arm control to north-south configuration**: As you pass the midpoint, begin transitioning your arm control from the reverse kesa far-arm clamp to north-south underhooks. Secure the new underhook grip with one hand before releasing the old grip with the other, creating overlapping control. Never allow both of the opponent's arms to be free simultaneously during this exchange, as they will immediately insert frames.
-6. **Complete rotation to north-south alignment**: Continue walking your feet until your body achieves the full perpendicular alignment characteristic of north-south, with your head near the opponent's hip and their head near yours. Your chest should now be directly over their upper chest and shoulders. Ensure your hips have completed the full arc and are not still angled toward the reverse kesa orientation.
+6. **Complete rotation to north-south alignment**: Continue walking your feet until your body achieves the full in-line alignment characteristic of north-south, with your head near the opponent's hip and their head near yours. Your chest should now be directly over their upper chest and shoulders. Ensure your hips have completed the full arc and are not still angled toward the reverse kesa orientation.
 7. **Settle weight and establish north-south pressure**: Immediately upon completing the rotation, drive your weight forward and downward into the opponent's chest. Establish underhook control on both arms or secure one arm while pinching the other with your elbow. Widen your base by extending your legs and lowering your hips. The first three seconds in north-south are critical for preventing the opponent from establishing defensive frames before your pressure consolidates.
 
 

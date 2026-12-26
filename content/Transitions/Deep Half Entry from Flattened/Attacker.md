@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry from Flattened Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Deep Half Entry from Flattened Half Guard. Step-by-step technique guide covering timing, hip mechanics, and underhook establishment for escaping crushing pressure into deep half guard."
+description: "With Deep Half Entry from Flattened, you slip your near arm through as they shift, turn toward their legs and dive under, wedging your shoulder inside."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Deep Half Entry from Flattened Half Guard. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry from Flattened Attacker",
-  "description": "Learn to execute the Deep Half Entry from Flattened Half Guard. Step-by-step technique guide covering timing, hip mechanics, and underhook establishment for escaping crushing pressure into deep half guard.",
+  "description": "With Deep Half Entry from Flattened, you slip your near arm through as they shift, turn toward their legs and dive under, wedging your shoulder inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Deep Half Entry from Flattened Half Guard. St
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

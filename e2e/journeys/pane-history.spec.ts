@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { barTakes, journey } from "../dsl"
+import { barTakes, handTakes, journey } from "../dsl"
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -228,6 +228,7 @@ test("a short roll archives both the opening position and the submission it fini
   })).toBe(sub)
   const finish = page.locator('[data-choice-group="you"] [data-choice-action="finish"]')
   await expect(finish).toHaveCount(1)
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await finish.click() // own-card click commits Finish
 
   // pump the verdict hold (6.6s) and the 0.8s hand-off that runs startRoll, which is where a

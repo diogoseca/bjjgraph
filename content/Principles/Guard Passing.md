@@ -79,7 +79,7 @@ description: "Guard passing clears the opponent’s grips, legs, and hip movemen
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Guard Passing", "item": "https://bjjgraph.org/Principles/Guard-Passing"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Guard passing clears the opponent’s grips, legs, and hip movemen
   "@type": "DefinedTerm",
   "name": "Guard Passing",
   "description": "Guard passing is moving beyond an opponent’s legs and securing a pin by managing their grips, frames, hooks, and hip movement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

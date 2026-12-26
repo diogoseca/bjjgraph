@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Extract to Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn Frame and Extract to Half Guard escape from Inside Sankaku in BJJ. Step-by-step defensive technique to recover Half Guard safely and protect against heel hooks."
+description: "Frame and Extract to Half Guard pins your heel to your own hip, frames on their hip and knee, then draws your trapped leg out of Inside Sankaku."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Frame and Extract to Half Guard escape from Inside Sankaku i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Extract to Half Guard",
-  "description": "Learn Frame and Extract to Half Guard escape from Inside Sankaku in BJJ. Step-by-step defensive technique to recover Half Guard safely and protect against heel hooks.",
+  "description": "Frame and Extract to Half Guard pins your heel to your own hip, frames on their hip and knee, then draws your trapped leg out of Inside Sankaku.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Frame and Extract to Half Guard escape from Inside Sankaku i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Extract to Half Guard", "item": "https://bjjgraph.org/Transitions/Frame-and-Extract-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Frame and Extract to Half Guard escape from Inside Sankaku i
   "@type": "DefinedTerm",
   "name": "Frame and Extract to Half Guard",
   "description": "Frame and Extract to Half Guard is a defensive escape from Inside Sankaku that frames the opponent's hips and knee line to create separation, then extracts the trapped leg into Half Guard while hiding the heel from inside heel hook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

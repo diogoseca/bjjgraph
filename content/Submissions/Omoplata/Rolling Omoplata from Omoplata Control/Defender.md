@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Omoplata from Omoplata Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Omoplata in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Rolling Omoplata in BJJ. Recognition, escape
       "name": "At what stage of the rolling omoplata is tapping safer than continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tapping becomes the safest option once the attacker has achieved all three finishing criteria: their hips are perpendicular to your spine with direct pressure on your shoulder joint, your arm is fully extended and you cannot retract it or grip your clothing, and their leg across your head prevents you from turning or posturing. At this point, continued resistance primarily risks shoulder injury rather than creating viable escape opportunities. The shoulder joint can fail catastrophically with minimal additional pressure once these conditions are met. In training, tapping at this stage preserves your training longevity - no technique is worth a torn rotator cuff or dislocated shoulder. In competition, the same calculation applies unless the match stakes justify the injury risk."
+        "text": "Tapping becomes the safest option as soon as you feel pressure on your shoulder joint that you cannot relieve. At the latest: your arm is extended, you cannot retract it or grip your clothing, and their leg across your head keeps you from turning. At this point, continued resistance primarily risks shoulder injury rather than creating viable escape opportunities. The shoulder joint can fail catastrophically with minimal additional pressure once these conditions are met. In training, tapping at this stage preserves your training longevity - no technique is worth a torn rotator cuff or dislocated shoulder. In competition, the same applies."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Omoplata in BJJ. Recognition, escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Omoplata from Omoplata Control Defender",
-  "description": "How to defend against Rolling Omoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Rolling Omoplata in BJJ. Recognition, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rolling Omoplata from Omoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Omoplata-from-Omoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/Rolling-Omoplata-from-Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Omoplata-from-Omoplata-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/Rolling-Omoplata-from-Omoplata-Control/Defender"
     }
   ]
 }
@@ -366,7 +366,7 @@ Turn into the attacker while defending the grip, use your posture and weight to 
 ### 3. Remaining flat on your stomach after the attacker completes the roll instead of immediately working an escape
 
 - **Consequence**: Allows the attacker to achieve the perpendicular angle, lock their legs, and begin applying finishing pressure with maximum leverage on your shoulder
-- **Correction**: The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Static defense from a flat position is the worst-case scenario against this submission.
+- **Correction**: The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Once your shoulder is under pressure and it does not go at once, tap. Static defense from a flat position is the worst-case scenario against this submission.
 
 ### 4. Attempting to roll forward without controlling the direction or timing of the roll
 
@@ -390,7 +390,7 @@ Partner slowly performs rolling omoplata entries from various positions while yo
 Partner initiates rolling omoplata entries at moderate speed while you practice immediate arm retraction and posture recovery. Focus on pulling elbows tight, posturing up, and denying the rolling momentum. Drill from multiple scramble scenarios. Success is measured by preventing the roll from completing rather than escaping after completion.
 
 **Phase 3: Late-Stage Escape Drilling** - Escaping from completed rolling omoplata positions
-Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt.
+Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt. Roll only before your shoulder is under pressure; once it is, tap.
 
 **Phase 4: Live Defensive Integration** - Applying defensive skills during live rolling
 Positional sparring starting from guard situations and scrambles where the attacker is actively seeking rolling omoplata entries. Defend at full intensity, chaining recognition, early prevention, and late-stage escapes as needed. Track your success rate at each defensive stage. Develop the instinct to protect extended arms during scrambles without conscious thought.

@@ -1,7 +1,7 @@
 {
   "name": "Truck to Back Control",
   "summary": "Truck to Back Control is a 10th Planet transition where the top player trades the truck's figure-four leg entanglement and boot pressure for standard back control, threading both hooks behind the opponent to reach the sport's highest-scoring position.",
-  "description": "Master the Truck to Back Control transition in BJJ. Learn hook insertion timing, seatbelt transfer, and systematic progression to the dominant back position.",
+  "description": "Truck to Back Control slides you from across their body to behind it. Keep the chest connection, set the bottom hook first, then free your top leg.",
   "tags": [
     "bjj",
     "transition",
@@ -122,7 +122,7 @@
   ],
   "attacker": {
     "name": "Truck to Back Control Attacker",
-    "description": "Execute the Truck to Back Control transition with precise hook insertion timing and seatbelt transfer. Systematic guide to converting truck entanglement into dominant 4-point back position.",
+    "description": "Truck to Back Control trades the leg entanglement for both hooks. Let go of the boot to set the lower one, heels to the hip crease and feet uncrossed.",
     "overview": "As the attacker executing the Truck to Back Control transition, your objective is to systematically convert the perpendicular truck entanglement into traditional back control with both hooks established and seatbelt secured. This transition requires precise timing and coordination between releasing your leg entanglement and threading your hooks, with constant upper body pressure maintained throughout to prevent escape. The key insight is treating this as a progressive exchange rather than an abrupt position change: maintain chest-to-back connection as you slide from perpendicular to parallel alignment, using the momentum of your weight shift to facilitate hook insertion while keeping the opponent pinned on their side. The transition is most reliable when the opponent is focused on defending truck-specific submissions, creating a natural window where their attention is directed away from preventing the back take.",
     "key_principles": [
       "Maintain constant chest-to-back connection throughout the entire transition to prevent opponent from creating space or turning to face you",
@@ -224,9 +224,9 @@
         "correction": "Begin the chest-to-back alignment shift first, sliding from perpendicular toward parallel behind the opponent before attempting hook threading."
       },
       {
-        "error": "Inserting hooks too shallow with feet barely crossing opponent's midline",
+        "error": "Inserting hooks too shallow, with only the toes inside opponent's thighs",
         "consequence": "Shallow hooks are easily cleared by the opponent's hands or hip movement, and do not provide sufficient control to prevent rotation or escape",
-        "correction": "Drive hooks deep with feet crossing the opponent's midline, heels pressing into the hip crease. Squeeze knees together to lock the hook position."
+        "correction": "Drive hooks deep along the inner thighs, feet never crossed, heels pressing into the hip crease. Squeeze knees together to lock the hook position."
       },
       {
         "error": "Rushing the transition without reading the opponent's defensive focus",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Truck to Back Control Defender",
-    "description": "Defend against the Truck to Back Control transition in BJJ. Learn to recognize the transition window, exploit the leg switch vulnerability, and escape before hooks are established.",
+    "description": "As they swap legs, Truck to Back Control leaves you a gap. Frame on their chest with both hands, hip escape away and strip the first hook as it lands.",
     "overview": "As the defender facing the Truck to Back Control transition, you are in one of the most critical defensive moments of the truck position exchange. The opponent is attempting to upgrade from the already dangerous truck position to back control, which scores 4 points and provides access to rear naked choke and the full back attack arsenal. The brief window during their leg switch represents your best opportunity to escape or counter, as the attacker must temporarily release leg entanglement before establishing hooks. Your primary objectives are recognizing the transition early through shifts in pressure and alignment, then acting decisively during the vulnerability window when the opponent has neither truck entanglement nor back control hooks fully established. Success requires maintaining composure and executing practiced defensive responses during a narrow timing window, rather than panicking into energy-wasting movements.",
     "key_principles": [
       "Recognize the transition initiation early through changes in chest pressure direction, boot pressure reduction, and alignment shift from perpendicular to parallel",

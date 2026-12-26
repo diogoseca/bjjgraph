@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Toreando pass from Headquarters Position. Step-by-step bullfighter pass technique with grip setups, lateral movement mechanics, and side control consolidation."
+description: "Toreando from Headquarters adds a grip on their other leg to the one you control. Push both aside, step the opposite way and drop into Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Toreando pass from Headquarters Po
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando from Headquarters Attacker",
-  "description": "Complete guide to executing the Toreando pass from Headquarters Position. Step-by-step bullfighter pass technique with grip setups, lateral movement mechanics, and side control consolidation.",
+  "description": "Toreando from Headquarters adds a grip on their other leg to the one you control. Push both aside, step the opposite way and drop into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Toreando pass from Headquarters Po
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

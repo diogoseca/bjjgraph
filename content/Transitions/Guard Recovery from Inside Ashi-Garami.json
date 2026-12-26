@@ -1,7 +1,7 @@
 {
   "name": "Guard Recovery from Inside Ashi-Garami",
   "summary": "Guard Recovery from Inside Ashi-Garami is the bottom player's escape from a failed leg entanglement—sequentially releasing the leg controls, framing on the opponent's hips, and rotating to recompose an active open guard before the opponent can pass or counter-entangle.",
-  "description": "Master guard recovery from Inside Ashi-Garami. Complete guide covering leg disengagement timing, hip rotation mechanics, and guard recomposition.",
+  "description": "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: you unhook one leg at a time, face their torso and put your legs back in the way.",
   "tags": [
     "bjj",
     "transition",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Inside Ashi-Garami Attacker",
-    "description": "Learn to recover guard from Inside Ashi-Garami as the bottom player in BJJ. Complete guide covering leg disengagement timing, frame establishment, and open guard recomposition from a failing leg entanglement.",
+    "description": "Guard Recovery from Inside Ashi-Garami grips their leg first, unhooks your inside leg, turns your hips to their torso, then frees the outside leg.",
     "overview": "As the bottom player in a failing Inside Ashi-Garami, your primary challenge is transitioning from a leg entanglement where both your legs are committed to controlling the opponent's leg into a guard position where your legs create barriers between you and the opponent's torso. This requires a fundamentally different leg orientation—from wrapping around a single leg to creating distance across the opponent's hips and midsection. The recovery window is created by the opponent's defensive movement as they extract their leg, and your success depends on timing the guard recomposition to coincide with their extraction rather than fighting to maintain a failing entanglement. You must release your leg controls, reposition your hips to face the opponent, and establish guard frames before they can capitalize on the disengagement to advance to top position.",
     "key_principles": [
       "Release the entanglement proactively when heel hook or ankle lock defense is successful rather than burning energy holding a compromised position",
@@ -390,7 +390,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Inside Ashi-Garami Defender",
-    "description": "Prevent guard recovery from Inside Ashi-Garami as the top player in BJJ. Guide to capitalizing on leg disengagement by advancing position through counter-entanglement, standing, or pressure passing.",
+    "description": "Guard Recovery from Inside Ashi-Garami releases your leg, so act at once. Stand up, press in as their hips turn, or step over a leg and entangle them.",
     "overview": "As the top player whose leg is being released from Inside Ashi-Garami, the bottom player's disengagement creates an opportunity to advance from a defensive leg entanglement to an offensive top position. Your primary advantages during this transition are the bottom player's need to rotate their hips and reposition both legs—processes that take time and create vulnerability. You can exploit this window by counter-entangling with your own ashi garami, standing to establish combat base above their recovering guard, or driving forward with pressure to flatten them before guard recomposition completes. The key is recognizing the disengagement cues and immediately choosing your advancement path rather than passively allowing the bottom player to compose guard at their own pace.",
     "key_principles": [
       "React immediately to the leg release—the transition window is your highest-percentage moment to advance from the entanglement to top position",

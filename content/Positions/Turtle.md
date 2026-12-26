@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle | BJJ Position Guide | BJJ Graph"
-description: "Master turtle position in BJJ. Strategic guide covering defensive escapes, guard recovery, and back defense with complete bottom and top perspective analysis."
+description: "The turtle is a kneeling shape on hands and knees with a rounded back. One player guards against submissions and seeks guard; the other hunts the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master turtle position in BJJ. Strategic guide covering defensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle",
-  "description": "Master turtle position in BJJ. Strategic guide covering defensive escapes, guard recovery, and back defense with complete bottom and top perspective analysis.",
+  "description": "The turtle is a kneeling shape on hands and knees with a rounded back. One player guards against submissions and seeks guard; the other hunts the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master turtle position in BJJ. Strategic guide covering defensive 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle", "item": "https://bjjgraph.org/Positions/Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master turtle position in BJJ. Strategic guide covering defensive 
   "@type": "DefinedTerm",
   "name": "Turtle",
   "description": "The turtle is a transitional BJJ position where a practitioner kneels on hands and knees with a rounded back, trading rear exposure for submission protection while the bottom hunts guard recovery and the top hunts the back take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

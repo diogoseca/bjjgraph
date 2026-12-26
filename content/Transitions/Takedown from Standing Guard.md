@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown from Standing Guard | BJJ Technique | BJJ Graph"
-description: "Master the Takedown from Standing Guard in BJJ. Learn level changes, penetration steps, grip setups, and finishing mechanics for competition takedowns."
+description: "A Takedown from Standing Guard wins a grip, changes level and attacks with a single leg, double leg, body lock or trip, to land in Half Guard or Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Takedown from Standing Guard in BJJ. Learn level change
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown from Standing Guard",
-  "description": "Master the Takedown from Standing Guard in BJJ. Learn level changes, penetration steps, grip setups, and finishing mechanics for competition takedowns.",
+  "description": "A Takedown from Standing Guard wins a grip, changes level and attacks with a single leg, double leg, body lock or trip, to land in Half Guard or Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Takedown from Standing Guard in BJJ. Learn level change
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Takedown from Standing Guard", "item": "https://bjjgraph.org/Transitions/Takedown-from-Standing-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Takedown from Standing Guard in BJJ. Learn level change
   "@type": "DefinedTerm",
   "name": "Takedown from Standing Guard",
   "description": "Takedown from Standing Guard is a top-player technique that converts a standing grip-fighting exchange into top ground position using wrestling-based entries—single leg, double leg, body lock, or trip—most often landing in half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

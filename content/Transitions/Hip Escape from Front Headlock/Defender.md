@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the hip escape from front headlock in BJJ. Maintain front headlock control by recognizing escape cues, applying sprawl pressure, and advancing to side control."
+description: "To stop the Hip Escape from Front Headlock, sprawl and drive your chest down on the upper back. Hold the far shoulder, or step around to side control."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Counter the hip escape from front headlock in BJJ. Maintain front 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Front Headlock Defender",
-  "description": "Counter the hip escape from front headlock in BJJ. Maintain front headlock control by recognizing escape cues, applying sprawl pressure, and advancing to side control.",
+  "description": "To stop the Hip Escape from Front Headlock, sprawl and drive your chest down on the upper back. Hold the far shoulder, or step around to side control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Counter the hip escape from front headlock in BJJ. Maintain front 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

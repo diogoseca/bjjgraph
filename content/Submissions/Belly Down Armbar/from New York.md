@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from New York | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from New York rubber guard. Learn overhook arm isolation, prone rotation mechanics, and high-leverage finishing details."
+description: "From New York, the Belly Down Armbar turns your deep overhook into arm isolation. Swing your outside leg over their head, shrimp out and rotate prone."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from New York rubber guard. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from New York",
-  "description": "Master the belly down armbar finish from New York rubber guard. Learn overhook arm isolation, prone rotation mechanics, and high-leverage finishing details.",
+  "description": "From New York, the Belly Down Armbar turns your deep overhook into arm isolation. Swing your outside leg over their head, shrimp out and rotate prone.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from New York rubber guard. Le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from New York", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-New-York" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from New York", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-New-York" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from New York rubber guard. Le
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from New York",
   "description": "The Belly Down Armbar from New York is a 10th Planet Rubber Guard finish where the bottom player converts a deep overhook into arm isolation, rotates belly-down, and hyperextends the trapped elbow between their thighs for a high-leverage tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -187,7 +187,7 @@ Biomechanically, the belly down finish multiplies the attacker's leverage by con
 
 - Use hip movement rather than upper body torque to drive the belly down rotation for maximum control retention
 
-- Apply finishing pressure through hip elevation against the mat, not by pulling the arm - let gravity assist the hyperextension
+- Finish by pressing the hips into the mat, not by pulling the arm - let gravity assist the hyperextension
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -207,7 +207,7 @@ Biomechanically, the belly down finish multiplies the attacker's leverage by con
 
 - **Rotate belly down**: Commit to the belly down rotation by turning face-down toward the mat while keeping the arm pinned t...
 
-- **Finish with hip elevation**: With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, elevate y...
+- **Finish with hip pressure**: With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, press you...
 
 
 ### Common Mistakes

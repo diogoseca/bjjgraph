@@ -79,7 +79,7 @@ description: "Control point hierarchy helps you choose which grip or contact mat
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Control Point Hierarchy", "item": "https://bjjgraph.org/Principles/Control-Point-Hierarchy"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Control point hierarchy helps you choose which grip or contact mat
   "@type": "DefinedTerm",
   "name": "Control Point Hierarchy",
   "description": "Control point hierarchy ranks the grips and contacts that matter most for a particular position, attack, or escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Quarter Guard",
   "summary": "The Kimura from Quarter Guard is a figure-four shoulder lock applied from the dominant top passing position, attacking the bottom player's near arm with forced internal rotation as their underhook or framing attempts expose the wrist.",
-  "description": "Master the Kimura shoulder lock from Quarter Guard top. Expert guide covering figure-four grip attacks, finishing mechanics, counters, and training drills for BJJ.",
+  "description": "The Kimura from Quarter Guard comes when your pass is nearly done. Keep the crossface, take the wrist with your far hand and pin their elbow to your hip.",
   "tags": [
     "bjj",
     "submission",
@@ -147,7 +147,7 @@
   ],
   "attacker": {
     "name": "Kimura from Quarter Guard Attacker",
-    "description": "Learn to attack with the Kimura from Quarter Guard top position. Step-by-step execution guide covering grip mechanics, finishing details, counter responses, and progressive training methods.",
+    "description": "On top of Quarter Guard, your Kimura waits for their underhook or frame. Catch the wrist first, slide the crossface arm under and turn your hips.",
     "overview": "Attacking the Kimura from Quarter Guard requires integrating submission mechanics with passing pressure. The top player must recognize the moment when the bottom player's arm becomes vulnerable—typically during underhook attempts or framing sequences—and transition smoothly from pass-focused pressure to figure-four grip control. The key advantage of this position is that your weight distribution and crossface already restrict the defender's escape options, allowing you to focus on wrist isolation and rotational finishing mechanics rather than fighting for positional control. The quarter guard creates a natural funnel where the bottom player's defensive arm movements expose the exact angles needed for kimura entry, making this one of the highest-percentage submission setups available during guard passing sequences.",
     "key_principles": [
       "Control the wrist before committing to the figure-four—premature grip attempts telegraph your intention and allow preemptive defense",
@@ -199,12 +199,12 @@
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
         "description": "Using hip rotation and body weight rather than arm strength alone, drive the bottom player's wrist in a paintbrush arc toward the mat down by their hip and lower back, behind their body. Maintain the elbow pin throughout the rotation as the shoulder enters progressively deeper internal rotation toward the submission finish.",
-        "timing": "3-5 seconds of slow progressive rotation in training"
+        "timing": "3-5 seconds of slow progressive rotation"
       },
       {
         "step_number": 7,
         "action": "Complete the finish and release on tap",
-        "description": "Continue smooth progressive rotational pressure until the opponent taps. Keep your base wide and weight heavy through the final phase to resist any last-attempt bridge escapes. Release immediately upon feeling or hearing the tap signal and return the arm gently to neutral position.",
+        "description": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Keep your base wide and weight heavy through the final phase to resist any last-attempt bridge escapes. Release immediately upon feeling or hearing the tap signal and return the arm gently to neutral position.",
         "timing": "Immediate release upon tap signal"
       }
     ],
@@ -218,19 +218,19 @@
       {
         "counter": "Grab own shorts or belt with trapped hand to anchor wrist against rotation",
         "effectiveness": "Medium",
-        "your_response": "Increase chest pressure to limit anchoring capability, then use circular figure-four motion at changing angles the grip cannot sustain, or bump their gripping hand free with your knee",
+        "your_response": "Increase chest pressure to limit anchoring capability, then hold the figure-four still and peel the grip, or bump their gripping hand free with your knee; stop the moment it opens",
         "targets_outcome": "Quarter Guard/Top"
       },
       {
         "counter": "Bridge and roll toward the trapped arm to disrupt base and break grip",
         "effectiveness": "Medium",
-        "your_response": "Widen base by stepping far leg out and dropping weight through chest onto upper body to flatten opponent back down, or follow the roll direction maintaining grip to finish from new angle",
+        "your_response": "Widen base by stepping far leg out and dropping weight through chest onto upper body to flatten opponent back down, or follow the roll with the grip closed but without turning the arm, and finish slowly from the new angle once you both lie still",
         "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Turn aggressively into attacker to reduce available rotational angle",
         "effectiveness": "Low",
-        "your_response": "Increase crossface pressure to flatten them back or follow their rotation to maintain the finishing angle, adjusting your hip position to preserve the rotational path as they turn",
+        "your_response": "Increase crossface pressure to flatten them back or follow their turn with the grip closed but without turning the arm, and go on slowly once they stop",
         "targets_outcome": "Half Guard/Top"
       }
     ],
@@ -261,9 +261,9 @@
         "correction": "Maintain wide base with far leg posted and hips low throughout the finish, distributing weight across the opponent's upper body while applying rotation"
       },
       {
-        "error": "Rushing the rotation at competition speed during training",
+        "error": "Rushing the rotation",
         "consequence": "Risks serious shoulder injury to training partner including rotator cuff tears and labral damage requiring months of recovery",
-        "correction": "Apply rotation over three to five seconds minimum in training, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit"
+        "correction": "Apply rotation over three to five seconds minimum, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit"
       }
     ],
     "training_progressions": [
@@ -280,7 +280,7 @@
       {
         "phase": "Resistance Drilling",
         "focus": "Finishing against progressive defense",
-        "description": "Partner applies increasing resistance including straightening the arm, grabbing shorts, bridging toward trapped arm, and turning in while you maintain grip control and complete the rotation"
+        "description": "Partner applies increasing resistance including straightening the arm, grabbing shorts, bridging toward trapped arm, and turning in while you keep the grip closed; complete the rotation only when the partner lies still, slowly, and stop at the first firm resistance"
       },
       {
         "phase": "Chain Attacks",
@@ -296,7 +296,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Kimura from Quarter Guard primarily attack?",
-        "answer": "The Kimura primarily attacks the shoulder joint, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, teres minor, and subscapularis muscles, the glenoid labrum, and the shoulder capsule through forced internal rotation that exceeds the joint's natural range of motion.",
+        "answer": "The Kimura primarily attacks the shoulder joint, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, teres minor, and subscapularis muscles, the glenoid labrum, and the shoulder capsule through internal rotation to the end of the joint's range of motion.",
         "safety_critical": false,
         "answer_line": "Shoulder joint (internal rotation)",
         "distractors": {
@@ -356,7 +356,7 @@
       },
       {
         "question": "Quarter guard Kimura: they bridge toward the trapped arm mid-finish—how do you keep control?",
-        "answer": "Widen your base by stepping your far leg out while keeping your near knee tight to their hip. Drop your weight heavily through your chest onto their upper body to flatten them back down. If the bridge continues despite weight adjustment, follow the roll direction and maintain the grip—you can finish the kimura from the resulting position or transition to side control with the grip intact.",
+        "answer": "Widen your base by stepping your far leg out while keeping your near knee tight to their hip. Drop your weight heavily through your chest onto their upper body to flatten them back down. If the bridge continues despite weight adjustment, follow the roll with the grip closed but without turning the arm—you can finish the kimura slowly from the resulting position or transition to side control with the grip intact.",
         "safety_critical": false,
         "answer_line": "Widen base, drop chest to flatten",
         "distractors": {
@@ -391,11 +391,11 @@
         "answer_line": "Stop, unwind slowly, then release",
         "distractors": {
           "plausible": [
-            "Let go of grip instantly, walk off",
+            "Open your guard, keep the lock on",
             "Hold position and ask if okay"
           ],
           "trap": [
-            "Let the arm spring back fast"
+            "Turn a little more, then let go"
           ]
         }
       },
@@ -416,9 +416,9 @@
       },
       {
         "question": "Your opponent grabs their own shorts to anchor against the rotation—how do you break this defense?",
-        "answer": "Address the shorts grip by first increasing your chest pressure to limit their ability to maintain the anchor. Then use a circular motion with the figure-four, arcing the wrist in a wider circle that creates changing angles the static shorts grip cannot sustain. You can also bump their gripping hand free with your knee or hip. If the grip persists, consider transitioning to an americana by switching the rotational direction.",
+        "answer": "Address the shorts grip by first increasing your chest pressure to limit their ability to maintain the anchor. Then hold the figure-four still and peel the fingers off the shorts. You can also bump their gripping hand free with your knee or hip. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip persists, consider transitioning to an americana by switching the rotational direction.",
         "safety_critical": false,
-        "answer_line": "More chest pressure, circle grip",
+        "answer_line": "Chest pressure, then peel the grip",
         "distractors": {
           "plausible": [
             "Pull straight through harder",
@@ -469,7 +469,7 @@
   },
   "defender": {
     "name": "Kimura from Quarter Guard Defender",
-    "description": "Defend against the Kimura from Quarter Guard. Learn recognition cues, grip breaking, escape techniques, and recovery strategies to survive this shoulder lock attack.",
+    "description": "Your underhook or frame in Quarter Guard can give them the Kimura. Straighten the arm, keep its elbow at your ribs and fight the grip before it locks.",
     "overview": "Defending the Kimura from Quarter Guard demands early recognition and immediate grip prevention, as the compromised quarter guard position already limits your mobility and framing options significantly. The defender must balance the need to maintain underhook control for sweeps with the risk of exposing their arm to the figure-four grip. Successful defense requires understanding the attacker's grip sequence and intervening before the figure-four locks fully, using body rotation, grip fighting, and guard recovery to neutralize the threat before the shoulder enters dangerous rotation. The quarter guard bottom position adds urgency because your reduced leg engagement means you cannot generate the powerful hip escapes available from full half guard, making early grip prevention far more important than late-stage escape attempts.",
     "key_principles": [
       "Recognize the kimura threat early—once the figure-four is fully locked, escape difficulty increases dramatically with each passing second",
@@ -581,12 +581,12 @@
       },
       {
         "question": "At what point should you tap to the Kimura from Quarter Guard to prevent injury?",
-        "answer": "Tap immediately when you feel the shoulder rotation passing the point where you can actively resist or reverse the submission. Specific indicators include sharp or increasing pain in the shoulder joint, inability to prevent further rotation despite maximum effort, and feeling your shoulder forced past its comfortable range of motion. In training, tap early—the shoulder is vulnerable to injuries requiring months of recovery and potentially surgery. Never wait to test your limits once significant rotation has begun.",
+        "answer": "Tap immediately when you feel the shoulder rotation passing the point where you can actively resist or reverse the submission. The signs are that you cannot prevent further rotation, or that your shoulder is being forced toward the end of its range. Do not wait for pain: the damage often comes first. Tap early—the shoulder is vulnerable to injuries requiring months of recovery and potentially surgery. Never wait to test your limits once significant rotation has begun.",
         "safety_critical": true,
-        "answer_line": "Tap early, at first shoulder pain",
+        "answer_line": "Tap once you can't stop the rotation",
         "distractors": {
           "plausible": [
-            "Only after your escape fails",
+            "After one more escape attempt",
             "Once rotation is nearly maxed"
           ],
           "trap": [
@@ -634,7 +634,7 @@
       {
         "phase": "Escape Mechanics",
         "focus": "Bridge and roll technique with grip breaking",
-        "description": "Start with a completed figure-four grip and practice bridge timing, directional control toward the trapped arm, and grip-breaking mechanics under controlled conditions with progressive resistance"
+        "description": "Start with a completed figure-four grip and practice bridge timing, directional control toward the trapped arm, and grip-breaking mechanics under controlled conditions with progressive resistance; the partner turns nothing, and you tap as soon as your shoulder begins to turn"
       },
       {
         "phase": "Prevention Integration",

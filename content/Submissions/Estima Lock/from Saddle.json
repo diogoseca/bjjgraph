@@ -1,7 +1,7 @@
 {
   "name": "Estima Lock from Saddle",
   "summary": "The Estima Lock from Saddle is a foot lock that seals the opponent's foot in your armpit and forces dorsiflexion through back extension, attacking the Lisfranc joint and ankle ligaments as the highest-percentage counter to heel hook defense.",
-  "description": "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners.",
+  "description": "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back.",
   "tags": [
     "bjj",
     "submission",
@@ -140,7 +140,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Heel Hook Bait to Estima Lock",
-      "description": "Aggressively attack the inside heel hook to force the opponent to hide their heel by rotating the knee inward. As the dorsal foot surface becomes exposed, release the heel grip and immediately capture the foot in your armpit. The genuine heel hook threat is essential—a token attempt will not generate the defensive commitment needed to expose the foot.",
+      "description": "Take the inside heel hook grip, without turning the heel, to force the opponent to hide their heel by rotating the knee inward. As the dorsal foot surface becomes exposed, release the heel grip and immediately capture the foot in your armpit. The genuine heel hook threat is essential—a token attempt will not generate the defensive commitment needed to expose the foot.",
       "when_to_use": "When the opponent has strong heel-hiding defense and consistently denies heel hook access from Saddle"
     },
     {
@@ -156,7 +156,7 @@
   ],
   "attacker": {
     "name": "Estima Lock from Saddle Attacker",
-    "description": "Master the Estima Lock attack from Saddle with step-by-step execution, grip mechanics, common counters, and progressive training drills for competition.",
+    "description": "A Saddle Estima Lock begins with a real heel hook threat. When they turn the knee in and flex the ankle, reach over the foot and trap it under your arm.",
     "overview": "Attacking with the Estima Lock from Saddle requires precise transition from heel hook positioning to foot capture without sacrificing the leg entanglement that makes the position dominant. The key insight is that the Estima Lock becomes available precisely when heel hook defense is strongest—the opponent's act of hiding their heel rotates their foot into the ideal orientation for the Estima Lock grip. Mastering this transition creates a submission system where the opponent's best defense to one attack feeds directly into the setup for the next, eliminating safe resting positions from bottom Saddle and forcing a genuine submission dilemma that compounds with each defensive cycle.",
     "key_principles": [
       "Maintain Saddle leg entanglement throughout the entire transition—never sacrifice lower body control to chase the foot",
@@ -208,7 +208,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, increasing gradually. Use your free hand to control the toes for additional leverage if needed.",
+        "description": "With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, and at firm resistance hold there and wait for the tap. Use your free hand to control the toes, not to add force.",
         "timing": "5-7 seconds minimum—NEVER rush the finish"
       },
       {
@@ -321,7 +321,7 @@
       },
       {
         "question": "Their foot resistance drops in your Estima Lock with no tap — what signs mean a break is near?",
-        "answer": "Decreasing resistance often indicates ligament fatigue or the beginning of partial tearing rather than voluntary relaxation. Key indicators include the foot becoming progressively more compliant to dorsiflexion pressure, subtle popping or crepitus sensations transmitted through your grip, and the opponent's body language shifting from active technical defense to distress signals. At this point, slow application speed dramatically and verbally check with your training partner. In competition, maintain controlled pressure without jerking to allow adequate tap opportunity.",
+        "answer": "Decreasing resistance often indicates ligament fatigue or the beginning of partial tearing rather than voluntary relaxation. Key indicators include the foot becoming progressively more compliant to dorsiflexion pressure, subtle popping or crepitus sensations transmitted through your grip, and the opponent's body language shifting from active technical defense to distress signals. At this point, take the pressure off and check with your training partner. In competition too, never add pressure once the resistance drops.",
         "safety_critical": true,
         "answer_line": "Compliance, crepitus, distress cues",
         "distractors": {
@@ -547,7 +547,7 @@
       },
       {
         "question": "When should you tap to the Estima Lock from Saddle to prevent serious injury?",
-        "answer": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping, sharp pain in the midfoot or ankle, or your foot being bent beyond its normal range, tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation.",
+        "answer": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping or sharp pain in the midfoot or ankle, or your foot is bent beyond its normal range, you are late: tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation.",
         "safety_critical": true,
         "answer_line": "Tap as extension pressure begins",
         "distractors": {

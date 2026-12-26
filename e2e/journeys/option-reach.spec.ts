@@ -1,5 +1,5 @@
 import { test, expect, Page } from "@playwright/test"
-import { journey, canonical, recordDiff } from "../dsl"
+import { handTakes, journey, canonical, recordDiff } from "../dsl"
 
 /**
  * AN OPTION IS PLAYED ONLY WHEN THE PLAYER CAN SEE WHAT THEY ARE PLAYING (FOLLOW2, v1.293.3)
@@ -127,7 +127,8 @@ const clear = (page: Page, n: number) => page.evaluate((n) => {
 const drawerRight = (page: Page) => page.evaluate(() => ((window as W).__neural.drillRef.current as HTMLElement).getBoundingClientRect().right)
 /** the hand's row moved sideways by so much (what a wheel or a drag over it does; the fixture, not the claim) */
 const slideHand = (page: Page, by: number) => page.evaluate((by) => { const a = (window as W).__neural; a._trayStop && a._trayStop(); (a.optionsRef.current as HTMLElement).scrollLeft += by }, by)
-const noFocus = (page: Page) => page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+// nothing focused, and the hand takes a key: not in the half second after it sorted itself (press-after-sort.spec.ts)
+const noFocus = async (page: Page) => { await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()); await handTakes(page) }
 const rigged = async (j: any) => { await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01]) }
 
 // ORDER1 (v1.294.0): THE COMPARISON ITSELF, both ways. Equal but for the order their keys were written in is no
@@ -394,6 +395,7 @@ test.describe("641x800, the drawer open beside the board", () => {
   test("beside the open drawer at 641: a press on the end of a card half under the drawer plays it, as ever", async ({ page }) => {
     const { j, edge } = await firstCardHalfUnder(page)
     await rigged(j)
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const c = (await cardAt(page, 1))!
     const at = await page.evaluate(({ tech, from }) => { const b = document.querySelector(`[data-tech="${tech}"] .ng-choice-title-button`) as HTMLElement, r = b.getBoundingClientRect(); for (let x = Math.max(from + 6, r.left + 4); x < r.right - 4; x += 4) { const t = document.elementFromPoint(x, r.top + r.height / 2); if (t && b.contains(t)) return { x, y: r.top + r.height / 2 } } return null }, { tech: c.tech, from: edge })
     expect(at, "premise: the card's title shows beside the drawer").not.toBeNull()
@@ -420,7 +422,7 @@ test.describe("641x800, the drawer open beside the board", () => {
   })
 
   test("Enter on a focused card is a key: under the drawer it brings the card clear and plays nothing; held, its repeat does nothing; pressed again, it plays", async ({ page }) => {
-    const { j } = await firstCardHalfUnder(page)
+    const { j } = await firstCardHalfUnder(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const was = await game(page), c = (await cardAt(page, 1))!
     await rigged(j)
     const focused = await page.evaluate((tech) => { const b = document.querySelector(`[data-tech="${tech}"] [data-choice-execute]`) as HTMLElement; b.focus({ preventScroll: true }); return document.activeElement === b }, c.tech)

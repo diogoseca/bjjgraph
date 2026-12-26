@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters for defeating lasso hooks."
+description: "Attacking with the Lasso Guard Pass, do not fight the lever head on. Stand, step your outside leg past, clear the hook and drive your knee into their hip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Pass Attacker",
-  "description": "How to execute Lasso Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters for defeating lasso hooks.",
+  "description": "Attacking with the Lasso Guard Pass, do not fight the lever head on. Stand, step your outside leg past, clear the hook and drive your knee into their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

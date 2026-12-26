@@ -129,7 +129,7 @@ description: "Defend against the Stack from Williams Guard in BJJ. Learn recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

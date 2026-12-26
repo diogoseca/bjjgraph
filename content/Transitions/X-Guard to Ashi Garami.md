@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg entanglement entry with systematic control breakdown. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way, let the bottom hook go, move that leg across the hip and lock the knee line down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Ashi Garami",
-  "description": "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg entanglement entry with systematic control breakdown. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way, let the bottom hook go, move that leg across the hip and lock the knee line down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard to Ashi Garami", "item": "https://bjjgraph.org/Transitions/X-Guard-to-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg
   "@type": "DefinedTerm",
   "name": "X-Guard to Ashi Garami",
   "description": "X-Guard to Ashi Garami is a bottom-position transition that reconfigures X-Guard's trapped-leg control into an Inside Ashi-Garami leg entanglement, converting a sweep threat into direct access to ankle locks and heel hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

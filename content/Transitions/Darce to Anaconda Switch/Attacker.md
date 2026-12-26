@@ -4,7 +4,7 @@
 
 ---
 title: "Darce to Anaconda Switch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Darce to Anaconda Switch. Learn grip reconfiguration timing, pressure maintenance during transition, and chain attack sequencing between front headlock choke systems."
+description: "Darce to Anaconda Switch is your change of choke from on top: drive in with your chest, hold their head, open the lock and re-thread in one motion."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacking mechanics of the Darce to Anaconda Switch. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce to Anaconda Switch Attacker",
-  "description": "Master the attacking mechanics of the Darce to Anaconda Switch. Learn grip reconfiguration timing, pressure maintenance during transition, and chain attack sequencing between front headlock choke systems.",
+  "description": "Darce to Anaconda Switch is your change of choke from on top: drive in with your chest, hold their head, open the lock and re-thread in one motion.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the attacking mechanics of the Darce to Anaconda Switch. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

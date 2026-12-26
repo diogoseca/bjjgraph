@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Top Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Triangle from Top in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When the Arm Triangle from Top is coming, pull your near arm back to your hip. If the grip is set, turn into them and walk your hips away from the choke."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Triangle from Top in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Top Defender",
-  "description": "How to defend against Arm Triangle from Top in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When the Arm Triangle from Top is coming, pull your near arm back to your hip. If the grip is set, turn into them and walk your hips away from the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Arm Triangle from Top in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -326,7 +326,7 @@ Insert your knee across the attacker's hip during the walk-around transition whe
 ### 5. Panicking and using explosive energy bursts rather than methodical defensive technique once the choke begins tightening
 
 - **Consequence**: Explosive panic movements increase blood pressure and oxygen consumption, accelerating the onset of unconsciousness from the blood choke. Uncontrolled movement also opens additional space for the attacker to improve their angle
-- **Correction**: Remain calm and work methodically through defensive options in order: attempt to wedge your trapped hand toward your face, turn toward the attacker, walk your hips away. If no option is working within 2-3 seconds of full compression, tap immediately—this is a blood choke and unconsciousness arrives rapidly
+- **Correction**: Remain calm and work methodically through defensive options in order: attempt to wedge your trapped hand toward your face, turn toward the attacker, walk your hips away. If the choke is fully on and no option relieves it at once, tap immediately—this is a blood choke and unconsciousness arrives rapidly
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Double Jump to Mount transition in BJJ. Complete guide to step-over mechanics from turtle attack hooks to establishing dominant mount control."
+description: "When taking the back is off, Double Jump to Mount pulls your leg hooks out in turn and steps across the flattened, face down player to sit on them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Jump to Mount transition in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump to Mount",
-  "description": "Master the Double Jump to Mount transition in BJJ. Complete guide to step-over mechanics from turtle attack hooks to establishing dominant mount control.",
+  "description": "When taking the back is off, Double Jump to Mount pulls your leg hooks out in turn and steps across the flattened, face down player to sit on them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Double Jump to Mount transition in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Jump to Mount", "item": "https://bjjgraph.org/Transitions/Double-Jump-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Double Jump to Mount transition in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Double Jump to Mount",
   "description": "Double Jump to Mount is a turtle-attack transition where the top player extracts both inside leg hooks and steps over a flattened, belly-down opponent to establish dominant mount when back-taking is no longer viable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

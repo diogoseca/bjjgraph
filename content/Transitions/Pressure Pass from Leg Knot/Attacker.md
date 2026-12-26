@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass from Leg Knot Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Pressure Pass from Leg Knot as the top player. Step-by-step guide covering upper body control, systematic leg extraction, and pressure mechanics to advance past leg entanglements."
+description: "With the Pressure Pass from Leg Knot you win the upper body before moving your leg. Press through chest and hips, not your arms, and slide instead of pulling."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Pressure Pass from Leg Knot as the top player. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass from Leg Knot Attacker",
-  "description": "Execute the Pressure Pass from Leg Knot as the top player. Step-by-step guide covering upper body control, systematic leg extraction, and pressure mechanics to advance past leg entanglements.",
+  "description": "With the Pressure Pass from Leg Knot you win the upper body before moving your leg. Press through chest and hips, not your arms, and slide instead of pulling.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Pressure Pass from Leg Knot as the top player. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

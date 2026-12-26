@@ -1,7 +1,7 @@
 {
   "name": "Defensive Roll",
   "summary": "The Defensive Roll is an explosive escape from Twister Control in which the bottom player redirects the opponent's spinal rotation into a forward roll, freeing the trapped leg and surfacing in Turtle or Half Guard before the twister can finish.",
-  "description": "Learn the Defensive Roll escape from Twister Control. Step-by-step technique to reverse spinal rotation and escape to safety. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Defensive Roll gets you out of Twister Control. Guard the neck, post the free arm and roll with the twist, not against it, to reach Turtle.",
   "tags": [
     "bjj",
     "transition",
@@ -100,7 +100,7 @@
   ],
   "attacker": {
     "name": "Defensive Roll Attacker",
-    "description": "How to execute the Defensive Roll escape from Twister Control in BJJ. Step-by-step execution, timing windows, and counters.",
+    "description": "The Defensive Roll is your way out of Twister Control: tuck your chin, post your free arm, drive your hips with the twist and pull your trapped leg clear.",
     "overview": "The Defensive Roll is a critical escape technique when caught in Twister Control, one of the most dangerous positions in no-gi grappling. This technique leverages the momentum of your opponent's rotational control against them, using a calculated rolling motion to reduce spinal torque and escape to a recoverable position. The key insight is that while Twister Control creates tremendous rotational pressure, this same rotation can be redirected through proper timing and body mechanics to facilitate escape.\n\nFrom a biomechanical perspective, the Defensive Roll works by accepting and then redirecting the rotational energy rather than fighting it directly. When an opponent establishes Twister Control, they create torque through your spine by controlling your upper and lower body in opposing directions. Fighting this rotation with pure strength is typically futile and often accelerates the submission. Instead, the Defensive Roll channels this rotation into a forward rolling motion that reduces spinal stress and creates an opportunity to disentangle your trapped leg.\n\nStrategically, this escape must be initiated at the correct moment in the Twister Control sequence. Attempting the roll too early, before the opponent has committed to their controls, allows them to easily readjust. Waiting too long means the spinal rotation is too severe and the escape window has closed. The ideal timing is when the opponent is transitioning their grip to hunt for the Twister finish, as this creates a brief window where their leg control may momentarily weaken. Success requires commitment to the rolling direction and immediate follow-through to a defensive position such as Turtle or Half Guard retention.",
     "key_principles": [
       "Work with the rotation rather than against it - redirect rather than resist the opponent's torque",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Defensive Roll Defender",
-    "description": "How to prevent the Defensive Roll escape from Twister Control. Recognition cues, counter-strategies, and maintaining control.",
+    "description": "Stopping the Defensive Roll from Twister Control means pinning their posting wrist and tightening your legs, or riding the roll with them to take the back.",
     "overview": "As the Twister Control top player, your goal when the bottom player attempts the Defensive Roll is to maintain your rotational control and either prevent the escape entirely or follow the roll into a dominant position. The Defensive Roll is the bottom player's highest-percentage explosive escape from Twister Control, so understanding its mechanics from the top perspective is essential for finishing the Twister or transitioning to alternative attacks. Your defensive strategy centers on three pillars: maintaining leg entanglement integrity, reading the timing of the escape attempt, and having contingency positions ready if the roll partially succeeds.\n\nThe critical insight for the defender is that the Defensive Roll requires specific conditions to work - a momentary loosening of leg control, a free posting arm, and committed hip drive in the rolling direction. By denying any one of these conditions, you can shut down the escape before it begins. Tight leg control through the Truck configuration prevents the bottom player from generating enough rolling momentum, while controlling their posting arm eliminates their ability to guide the roll. The most effective strategy is proactive: finish the Twister or transition to alternative attacks before the bottom player can identify and exploit the timing window for the Defensive Roll.",
     "key_principles": [
       "Maintain constant leg entanglement pressure to deny the rolling momentum the bottom player needs",

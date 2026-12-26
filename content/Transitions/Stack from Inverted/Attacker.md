@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the stack pass from inverted guard. Step-by-step stacking mechanics, grip controls, pressure angles, and common opponent counters with expert responses."
+description: "Stack from Inverted grips their pants as they go upside down. Step in, fold them with your chest and hips, pick a side and finish in Half Guard top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the stack pass from inverted guard. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted Attacker",
-  "description": "Learn to execute the stack pass from inverted guard. Step-by-step stacking mechanics, grip controls, pressure angles, and common opponent counters with expert responses.",
+  "description": "Stack from Inverted grips their pants as they go upside down. Step in, fold them with your chest and hips, pick a side and finish in Half Guard top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the stack pass from inverted guard. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master High Mount Top position in BJJ. Advanced mount control with elevated knee positioning for maximum submission opportunities and systematic pressure application."
+description: "High Mount Top walks your knees up step by step while your chest leans over theirs. Stay ready to flow to S Mount or Technical Mount when they move."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master High Mount Top position in BJJ. Advanced mount control with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount Top",
-  "description": "Master High Mount Top position in BJJ. Advanced mount control with elevated knee positioning for maximum submission opportunities and systematic pressure application.",
+  "description": "High Mount Top walks your knees up step by step while your chest leans over theirs. Stay ready to flow to S Mount or Technical Mount when they move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master High Mount Top position in BJJ. Advanced mount control with
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Mount Top",
-      "item": "https://bjjgraph.org/Positions/High-Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/High-Mount/Top"
     }
   ]
 }

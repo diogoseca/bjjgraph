@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Outside Ashi Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To defend the Outside Ashi Entry, stay upright and fight the ankle grip. As they drop, sprawl your leg back or step it over their head and body."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Outside Ashi Entry in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi Entry Defender",
-  "description": "How to defend against Outside Ashi Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To defend the Outside Ashi Entry, stay upright and fight the ankle grip. As they drop, sprawl your leg back or step it over their head and body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Outside Ashi Entry in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

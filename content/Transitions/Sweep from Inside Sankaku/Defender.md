@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Sweep from Inside Sankaku. Learn to recognize sweep attempts, maintain base and control, and counter the bottom player's reversal while preserving submission opportunities."
+description: "Defending the Sweep from Inside Sankaku, you are on top. Post your far hand and widen your base, move on to the Saddle, or strip their grips early."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending the Sweep from Inside Sankaku. Learn to recognize
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inside Sankaku Defender",
-  "description": "Master defending the Sweep from Inside Sankaku. Learn to recognize sweep attempts, maintain base and control, and counter the bottom player's reversal while preserving submission opportunities.",
+  "description": "Defending the Sweep from Inside Sankaku, you are on top. Post your far hand and widen your base, move on to the Saddle, or strip their grips early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending the Sweep from Inside Sankaku. Learn to recognize
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

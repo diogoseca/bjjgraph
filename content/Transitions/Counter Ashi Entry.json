@@ -1,6 +1,6 @@
 {
   "name": "Counter Ashi Entry",
-  "description": "Learn Counter Ashi Entry in BJJ. Establish your own leg entanglement from defensive position. Complete guide with execution steps and counters.",
+  "description": "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on the caught leg, thread your free leg between theirs and take Outside Ashi.",
   "summary": "Counter Ashi Entry is a counter-offensive leg-lock technique where, while an opponent holds your leg in Ashi Garami, you thread your own free leg into a reciprocal entanglement to seize positional advantage in the resulting bilateral exchange.",
   "tags": [
     "bjj",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Counter Ashi Entry Attacker",
-    "description": "How to execute Counter Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Counter Ashi Entry has you, with a leg caught, hold your base, slip your free leg inside as they adjust and sit your hips through into Outside Ashi-Garami.",
     "overview": "**Counter Ashi Entry** transforms a defensive leg entanglement scenario into an offensive opportunity by establishing your own leg control while the opponent holds your leg. When caught in an Ashi Garami position from top, rather than simply extracting the trapped leg, the Counter Ashi Entry allows you to insert your free leg and establish reciprocal leg entanglement. This creates a bilateral exchange where both practitioners have leg attack opportunities, but the counter-attacker often gains positional advantage through superior timing and angle creation.\n\nThe technique exploits the inherent vulnerability in leg entanglement exchanges—the attacker's focus on maintaining their control often leaves their own legs exposed. By threading your free leg between the opponent's legs while maintaining base with your trapped leg, you create an Inside Ashi or Outside Ashi configuration that threatens the original attacker. This counter-offensive approach has become increasingly sophisticated in modern no-gi grappling, where leg lock exchanges frequently determine match outcomes.\n\nStrategically, Counter Ashi Entry represents the counter-attacking philosophy within the leg lock game. Rather than purely defensive extraction, it embraces the bilateral nature of leg entanglements and seeks to gain superior position within the exchange. Success requires understanding positional hierarchy, recognizing optimal entry timing, and maintaining awareness of both offensive opportunities and defensive vulnerabilities throughout the transition.",
     "key_principles": [
       "Maintain base through the trapped leg while inserting the free leg for counter-entanglement",
@@ -390,7 +390,7 @@
   },
   "defender": {
     "name": "Counter Ashi Entry Defender",
-    "description": "How to defend against Counter Ashi Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Facing Counter Ashi Entry from your Ashi Garami, squeeze your knees together and keep your hips on theirs so their free leg finds no room inside.",
     "overview": "Defending against **Counter Ashi Entry** requires the original Ashi Garami bottom player to recognize when the top player begins threading their free leg to establish reciprocal entanglement. As the original attacker holding Ashi Garami from bottom, you have positional advantage—but that advantage evaporates quickly if the opponent successfully inserts their leg and establishes inside space control. The defender's primary objective is to prevent the counter-entry from completing while maintaining or advancing their own leg entanglement position.\n\nThe critical defensive window exists during the opponent's leg insertion phase, before they consolidate inside space control or secure upper body connection. Once the counter-entangler achieves both leg insertion and upper body grip, the resulting bilateral exchange often favors them due to momentum and angle advantages. Effective defense combines hip positioning to deny inside space, grip maintenance to prevent upper body anchoring, and acceleration of your own offensive sequence to force the opponent into pure defense rather than counter-attack.\n\nUnderstanding when the top player is likely to attempt Counter Ashi Entry allows you to preemptively close defensive gaps. The technique is most commonly attempted during grip adjustments, positional transitions, or when you pause offensive pressure—recognizing these windows lets you either tighten your position preemptively or accelerate your own attack to remove the counter-entry opportunity entirely.",
     "key_principles": [
       "Maintain tight hip-to-hip connection to deny inside space for opponent's free leg insertion",

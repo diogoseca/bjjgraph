@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Pocket Half Guard Top in BJJ. Complete guide covering control maintenance, passing options, and pressure tactics. Dominant passing position with 65% success rate."
+description: "Pocket Half Guard Top has won the underhook and flattened the half guard. Stay chest to chest on a wide base, then go for the Knee Slice Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Pocket Half Guard Top in BJJ. Complete guide covering contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Guard Top",
-  "description": "Master Pocket Half Guard Top in BJJ. Complete guide covering control maintenance, passing options, and pressure tactics. Dominant passing position with 65% success rate.",
+  "description": "Pocket Half Guard Top has won the underhook and flattened the half guard. Stay chest to chest on a wide base, then go for the Knee Slice Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Pocket Half Guard Top in BJJ. Complete guide covering contr
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Pocket Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Pocket-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Pocket-Half-Guard/Top"
     }
   ]
 }

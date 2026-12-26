@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Technical Mount Bottom escape guide in BJJ. Comprehensive defense covering armbar prevention, hip escape timing, guard recovery, and survival principles from this high-risk position."
+description: "Technical Mount Bottom puts their stepped leg near your head or shoulder. Keep the threatened arm bent and close to your chest, and frame to make space."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Technical Mount Bottom escape guide in BJJ. Comprehensive defense 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount Bottom",
-  "description": "Technical Mount Bottom escape guide in BJJ. Comprehensive defense covering armbar prevention, hip escape timing, guard recovery, and survival principles from this high-risk position.",
+  "description": "Technical Mount Bottom puts their stepped leg near your head or shoulder. Keep the threatened arm bent and close to your chest, and frame to make space.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Technical Mount Bottom escape guide in BJJ. Comprehensive defense 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Technical Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/Technical-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/Technical-Mount/Bottom"
     }
   ]
 }

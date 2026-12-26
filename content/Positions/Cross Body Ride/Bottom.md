@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body Ride Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Cross Body Ride Bottom in BJJ. Complete guide covering escapes, transitions, and survival tactics against perpendicular turtle pressure."
+description: "Cross Body Ride Bottom leaves you in turtle with a rider lying across your back. Tuck your chin, keep elbows to ribs and frame with your forearms for space."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Cross Body Ride Bottom in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body Ride Bottom",
-  "description": "Master defensive strategies from Cross Body Ride Bottom in BJJ. Complete guide covering escapes, transitions, and survival tactics against perpendicular turtle pressure.",
+  "description": "Cross Body Ride Bottom leaves you in turtle with a rider lying across your back. Tuck your chin, keep elbows to ribs and frame with your forearms for space.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive strategies from Cross Body Ride Bottom in BJJ. Co
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Body Ride Bottom",
-      "item": "https://bjjgraph.org/Positions/Cross-Body-Ride-Bottom"
+      "item": "https://bjjgraph.org/Positions/Cross-Body-Ride/Bottom"
     }
   ]
 }

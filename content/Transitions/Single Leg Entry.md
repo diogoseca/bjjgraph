@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Entry | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses."
+description: "The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Entry",
-  "description": "Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses.",
+  "description": "The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg Entry", "item": "https://bjjgraph.org/Transitions/Single-Leg-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@type": "DefinedTerm",
   "name": "Single Leg Entry",
   "description": "The Single Leg Entry is a wrestling-based takedown from standing where you change levels, step deep into your opponent's base, and capture one leg against your chest to break their balance and establish top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -244,7 +244,7 @@ From a strategic perspective, the single leg entry represents a crucial bridge b
 
 - **Sprawl and establish front headlock - drop hips back explosively while driving weight onto opponent's upper back, then circle to their head side and secure a front headlock grip** - When: As soon as you recognize the level change and penetration step, before opponent secures tight leg control. Most effective during the first 0.5 seconds of the shot attempt.
 
-- **Whizzer defense with hip turn - secure a deep overhook on opponent's far arm while simultaneously turning your hips away from them and pushing their head down with your free hand** - When: When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their far arm is accessible.
+- **Whizzer defense with hip turn - secure a deep overhook on opponent's near arm while simultaneously turning your hips away from them and pushing their head down with your free hand** - When: When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their near arm is accessible.
 
 - **Guillotine counter - as opponent shoots and their head drops below your chest, wrap their neck with your arm in a guillotine configuration while defending the leg capture** - When: When opponent's head positioning is too high or in the centerline during their entry, giving you access to their neck. Most effective against sloppy entries where head position is not tight to your hip.
 

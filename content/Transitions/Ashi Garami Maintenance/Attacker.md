@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master attacking Ashi Garami maintenance with systematic connection point management, hip following mechanics, and re-hooking sequences to retain leg entanglement control."
+description: "Ashi Garami Maintenance ranks your inside hook above the other contacts. Seat it behind their leg, wedge your inside knee and keep two upper grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking Ashi Garami maintenance with systematic connectio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Maintenance Attacker",
-  "description": "Master attacking Ashi Garami maintenance with systematic connection point management, hip following mechanics, and re-hooking sequences to retain leg entanglement control.",
+  "description": "Ashi Garami Maintenance ranks your inside hook above the other contacts. Seat it behind their leg, wedge your inside knee and keep two upper grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master attacking Ashi Garami maintenance with systematic connectio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

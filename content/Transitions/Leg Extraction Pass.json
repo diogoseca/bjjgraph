@@ -1,7 +1,7 @@
 {
   "name": "Leg Extraction Pass",
   "summary": "The Leg Extraction Pass frees the top player's leg from an opponent's leg entanglement by neutralizing the heel grip and driving the knee to the mat to strip hooks, then advancing directly to half guard or side control top.",
-  "description": "Master the Leg Extraction Pass from leg entanglements. Step-by-step guide to freeing your trapped leg, clearing hooks, and advancing to half guard top.",
+  "description": "The Leg Extraction Pass frees your leg from their entanglement. Clear the heel grip, drive your chest forward, put your trapped knee to the mat and pass.",
   "tags": [
     "bjj",
     "transition",
@@ -131,7 +131,7 @@
   ],
   "attacker": {
     "name": "Leg Extraction Pass Attacker",
-    "description": "Complete guide to executing the Leg Extraction Pass. Learn to systematically free your trapped leg from entanglements and advance to dominant top position.",
+    "description": "The Leg Extraction Pass drives your trapped knee to the mat, which straightens the leg and strips their hooks. Post your free leg wide, then switch your hips.",
     "overview": "As the attacker executing the Leg Extraction Pass, your objective is to dismantle the opponent's leg entanglement control structure while simultaneously advancing your hips past their guard to establish a dominant top position. This requires a methodical approach that addresses each component of their control — hooks, triangles, grips, and hip positioning — in the correct sequence. Rushing the extraction exposes your heel and knee to submission attacks, while being too passive allows the opponent to tighten their entanglement and set up finishes. The successful extraction balances urgency with technical precision, using forward pressure, leg straightening mechanics, and systematic hook clearing to convert a defensive situation into a passing opportunity. Your upper body must lead the extraction by establishing control points (crossface, underhook, or collar tie) that anchor your forward progress while your lower body works to clear the entanglement.",
     "key_principles": [
       "Address the opponent's heel grip and foot control first — if they cannot control your foot, their entanglement loses finishing potential and you buy time for extraction",
@@ -416,7 +416,7 @@
   },
   "defender": {
     "name": "Leg Extraction Pass Defender",
-    "description": "Complete defensive guide against the Leg Extraction Pass. Learn to retain leg entanglements, re-pummel hooks, and prevent the top player from advancing position.",
+    "description": "Stopping the Leg Extraction Pass, you hold the heel and put each cleared hook back. Threaten a sweep, a heel hook or ankle lock, or move to the saddle.",
     "overview": "As the defender against the Leg Extraction Pass, your objective is to maintain the leg entanglement and either finish a submission before the extraction completes or re-enter the entanglement each time the opponent clears a hook. Your position begins with an advantage — you have established leg control and the opponent is trying to escape — but this advantage erodes quickly if the top player executes the extraction methodically. The defensive game requires constant activity: re-pummeling hooks that are cleared, attacking heel and ankle grips to maintain submission threat pressure, and using sweep attempts to destabilize the opponent's base during their extraction process. Passive defense that simply holds the entanglement will fail against a systematic extraction because the top player's forward pressure progressively dismantles static control structures. Your goal is to create a dilemma where the opponent must choose between defending submissions and advancing their extraction, with neither option being safe to pursue fully.",
     "key_principles": [
       "Maintain active heel and ankle control throughout — your submission grip is both an offensive threat and the primary mechanism that slows or stops the extraction process",

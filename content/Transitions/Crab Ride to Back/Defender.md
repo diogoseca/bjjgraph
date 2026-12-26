@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, defensive options, and escape strategies from this high-pressure turtle control position."
+description: "Defending Crab Ride to Back, protect your near arm first. Sit through before the seatbelt closes, strip the hooking ankle or granby roll away from it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride to Back Defender",
-  "description": "How to defend against Crab Ride to Back in BJJ. Recognition cues, defensive options, and escape strategies from this high-pressure turtle control position.",
+  "description": "Defending Crab Ride to Back, protect your near arm first. Sit through before the seatbelt closes, strip the hooking ankle or granby roll away from it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

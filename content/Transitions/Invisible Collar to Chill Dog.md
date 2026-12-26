@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar to Chill Dog | BJJ Technique | BJJ Graph"
-description: "The bottom holder opens the second Invisible Collar leg while retaining the neck-cleared knee hug, returning to Chill Dog with the first high-leg connection supported."
+description: "Invisible Collar to Chill Dog is a return to the earlier hold. The bottom player opens the reinforcing leg while the neck-cleared knee hug stays in place."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar to Chill Dog",
-  "description": "The bottom holder opens the second Invisible Collar leg while retaining the neck-cleared knee hug, returning to Chill Dog with the first high-leg connection supported.",
+  "description": "Invisible Collar to Chill Dog is a return to the earlier hold. The bottom player opens the reinforcing leg while the neck-cleared knee hug stays in place.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Invisible Collar to Chill Dog", "item": "https://bjjgraph.org/Transitions/Invisible-Collar-to-Chill-Dog" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
   "@type": "DefinedTerm",
   "name": "Invisible Collar to Chill Dog",
   "description": "The bottom holder opens the second Invisible Collar leg while retaining the neck-cleared knee hug, returning to Chill Dog with the first high-leg connection supported.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

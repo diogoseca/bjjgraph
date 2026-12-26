@@ -4,7 +4,7 @@
 
 ---
 title: "Deashi Harai Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Deashi Harai in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Deashi Harai, you strip the sleeve grip and keep your steps short. As the sweep nears your ankle, draw that foot back and shift onto your rear leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Deashi Harai in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deashi Harai Defender",
-  "description": "How to defend against Deashi Harai in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Deashi Harai, you strip the sleeve grip and keep your steps short. As the sweep nears your ankle, draw that foot back and shift onto your rear leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Deashi Harai in BJJ. Recognition cues, defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

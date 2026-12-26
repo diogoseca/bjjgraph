@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Top | BJJ Technique | BJJ Graph"
-description: "Master the Arm Triangle from Top in BJJ. Complete guide to setup from Side Control, walk-around finish, and chain attacks with defensive strategies."
+description: "The Arm Triangle from Top starts with a crossface in Side Control. Push their near elbow across, tuck your head by it, lock your hands and walk around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Top in BJJ. Complete guide to setup f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Top",
-  "description": "Master the Arm Triangle from Top in BJJ. Complete guide to setup from Side Control, walk-around finish, and chain attacks with defensive strategies.",
+  "description": "The Arm Triangle from Top starts with a crossface in Side Control. Push their near elbow across, tuck your head by it, lock your hands and walk around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Arm Triangle from Top in BJJ. Complete guide to setup f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Top", "item": "https://bjjgraph.org/Transitions/Arm-Triangle-from-Top" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Arm Triangle from Top in BJJ. Complete guide to setup f
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Top",
   "description": "The Arm Triangle from Top is a head-and-arm blood choke that drives the opponent's own arm across their neck so their bicep occludes one carotid while your shoulder compresses the other, finished by walking around and sprawling low to the opposite side.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

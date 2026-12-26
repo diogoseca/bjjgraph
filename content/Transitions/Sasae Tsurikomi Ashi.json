@@ -1,6 +1,6 @@
 {
   "name": "Sasae Tsurikomi Ashi",
-  "description": "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo foot sweep with kuzushi setup, timing, foot placement, and combination attacks from standing.",
+  "description": "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepping ankle while your sleeve and collar grips lift and turn them over it to the mat.",
   "tags": [
     "bjj",
     "transition",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Sasae Tsurikomi Ashi Attacker",
-    "description": "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Sasae Tsurikomi Ashi begins with a high collar and sleeve. As they step, place your foot in front of their ankle, pull around in an arc and follow down.",
     "overview": "Sasae Tsurikomi Ashi (propping drawing ankle throw) is a classic judo foot sweep technique that has been successfully adapted into modern Brazilian Jiu-Jitsu for standing exchanges. This technique exploits forward momentum and circular movement, using precise timing to block the opponent's ankle while simultaneously lifting and pulling their upper body. The beauty of Sasae Tsurikomi Ashi lies in its minimal force requirement - when executed with proper timing, the opponent's own movement and weight distribution do most of the work. Unlike power-based takedowns, this technique relies on kuzushi (off-balancing) and precise placement of the blocking foot. The throw is particularly effective against opponents who step forward aggressively or maintain an upright, forward-leaning posture. In BJJ competition, this technique offers a clean takedown that can lead directly to dominant positions, making it valuable for competitors who prefer technical entries over wrestling-heavy approaches.",
     "key_principles": [
       "Create circular movement through grip manipulation to generate rotational momentum",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Sasae Tsurikomi Ashi Defender",
-    "description": "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Sasae Tsurikomi Ashi needs your balance broken forward. As the target, bend your knees, pull your foot back and circle away, or break the collar grip.",
     "overview": "Defending Sasae Tsurikomi Ashi requires early recognition and proactive posture management rather than reactive scrambling once the throw is in motion. The technique depends entirely on kuzushi - if the attacker cannot break your balance forward, the foot block has no effect. Your defensive priority is to deny the off-balancing by maintaining a strong base with low hips and active grip fighting that prevents the attacker from establishing the lifting pulls they need. When you feel the characteristic circular pull and forward pressure that precedes Sasae, your immediate response must address the direction of force rather than the foot placement itself. Experienced defenders recognize that the foot block is merely the final element of a three-part sequence (circular movement, kuzushi, block), and that disrupting any earlier element makes the technique impossible to complete. Understanding this sequence gives you multiple defensive windows rather than a single desperate reaction at the moment of the sweep.",
     "key_principles": [
       "Maintain low center of gravity with bent knees and hips slightly back to resist forward kuzushi",
@@ -525,7 +525,7 @@
       },
       {
         "question": "When is pulling guard the correct defensive response to Sasae Tsurikomi Ashi?",
-        "answer": "Pulling guard is appropriate when the kuzushi has already caught you partially off-balance and you cannot recover standing base in time. Rather than being thrown flat and conceding a clean takedown with your opponent landing in top position, you control the descent by gripping sleeves, sitting through, and establishing a guard like De La Riva before you hit the mat. This converts a potential three-point score into a contested guard engagement.",
+        "answer": "Pulling guard is appropriate when the kuzushi has already caught you partially off-balance and you cannot recover standing base in time. Rather than being thrown flat and conceding a clean takedown with your opponent landing in top position, you control the descent by gripping sleeves, sitting through, and establishing a guard like De La Riva before you hit the mat. This converts a potential two-point takedown into a contested guard engagement.",
         "answer_line": "When kuzushi already broke base",
         "distractors": {
           "plausible": [

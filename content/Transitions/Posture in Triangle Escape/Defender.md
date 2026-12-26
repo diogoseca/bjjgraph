@@ -4,7 +4,7 @@
 
 ---
 title: "Posture in Triangle Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent posture recovery against your triangle choke in BJJ. Maintain choking pressure through hip extension, head control, and angle preservation to stop triangle escapes."
+description: "Posture in Triangle Escape is your opponent trying to sit up in your triangle. Pull the head down with both hands, extend your hips and walk them sideways."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture in Triangle Escape Defender",
-  "description": "Prevent posture recovery against your triangle choke in BJJ. Maintain choking pressure through hip extension, head control, and angle preservation to stop triangle escapes.",
+  "description": "Posture in Triangle Escape is your opponent trying to sit up in your triangle. Pull the head down with both hands, extend your hips and walk them sideways.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

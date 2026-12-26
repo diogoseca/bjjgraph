@@ -1,7 +1,7 @@
 {
   "name": "Gift Wrap to Back",
   "summary": "Gift Wrap to Back is a high-percentage mount-to-back transition where the top player feeds the opponent's near arm across their own neck and traps it, forcing back exposure and rotation into back control.",
-  "description": "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back Control using arm control. Complete guide with setup, execution, and defense.",
+  "description": "Gift Wrap to Back pins their near arm across their own neck from S Mount. You walk around their head until they turn and you can set your hooks.",
   "tags": [
     "bjj",
     "transition",
@@ -84,7 +84,7 @@
   ],
   "attacker": {
     "name": "Gift Wrap to Back Attacker",
-    "description": "How to execute Gift Wrap to Back in BJJ. Attacking perspective with setup from S Mount, execution steps, grip mechanics, and counter responses.",
+    "description": "In Gift Wrap to Back you hold their near wrist, reach under their neck to take it over, then walk around their head past the far shoulder and hook in.",
     "overview": "The Gift Wrap to Back transition represents one of the most reliable pathways from mount to back control in Brazilian Jiu-Jitsu. This technique capitalizes on the opponent's natural defensive instinct to turn away from submission threats by using their own arm against them. When you establish the gift wrap grip—wrapping their arm across their body and securing it with your hand reaching under their neck—you create a mechanical trap that forces them to expose their back.\n\nFrom S Mount, the gift wrap becomes particularly powerful because you already have advantageous positioning with perpendicular hip alignment and natural arm isolation. When the opponent attempts to protect their isolated arm by turning toward it, you capitalize by feeding their arm across their centerline and securing the gift wrap configuration. This control eliminates their ability to face you while creating the rotational momentum needed to take the back.\n\nThe strategic value of this transition lies in its forcing function—the opponent must choose between defending the arm attack (which exposes the back) or preventing the back take (which exposes the arm). This dilemma creation is fundamental to high-level positional grappling. The gift wrap control also travels with you during the transition, providing continuous control through the movement rather than requiring you to release and re-establish grips.",
     "key_principles": [
       "Control the arm across their centerline before initiating rotation—the gift wrap must be established, not chased",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Gift Wrap to Back Defender",
-    "description": "How to defend against Gift Wrap to Back in BJJ. Recognition cues, defensive options, and escape strategies from the bottom perspective.",
+    "description": "Defending Gift Wrap to Back under S Mount: do not turn away. Keep your arm from crossing your body and face them before the wrap locks on your neck.",
     "overview": "Defending the Gift Wrap to Back requires understanding that the technique exploits your natural instinct to turn away from arm attacks. When trapped in S Mount bottom, turning away to protect your isolated arm is the exact reaction the attacker needs to establish the gift wrap and take your back. The defender's challenge is managing the dilemma between arm defense and back exposure without conceding either.\n\nThe critical defensive window exists before the gift wrap grip is fully secured. Once your arm is wrapped across your body and the attacker's hand connects under your neck, defensive options narrow dramatically. Early recognition of the arm feed—feeling your wrist being pushed across your centerline—is essential for mounting an effective defense. The longer you wait to react, the more the attacker's control compounds and the fewer options remain available.\n\nDefensive strategy centers on three priorities: preventing your arm from crossing your centerline, maintaining the ability to face your attacker, and creating enough space through hip movement to recover guard if positional escape becomes necessary. The defender must resist the instinct to turn away and instead address the arm control directly while preserving structural integrity.",
     "key_principles": [
       "Keep your elbows tight to your body and resist letting your arm cross your centerline—this is the single most important preventive action",

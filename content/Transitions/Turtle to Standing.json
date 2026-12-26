@@ -1,6 +1,6 @@
 {
   "name": "Turtle to Standing",
-  "description": "Master the Turtle to Standing escape in BJJ. Learn systematic standup technique from turtle position with proper base, timing, and defensive posture.",
+  "description": "Turtle to Standing posts a hand, lunges a leg forward and drives your hips up in one motion, then circles you away with your neck protected.",
   "tags": [
     "bjj",
     "transition",
@@ -126,7 +126,7 @@
   "position_integration": "The Turtle to Standing transition occupies a critical node in the BJJ defensive hierarchy, bridging the gap between the vulnerable turtle position and neutral standing engagement. Within the escape priority framework, standing from turtle ranks as the highest-value option when available because it completely resets the positional exchange rather than merely improving to a guard position where the opponent retains top pressure. This transition integrates directly with wrestling-based defensive systems where turtle is a common transitional state during scrambles and failed takedown attempts. The technique also connects to competition strategy: successful completion prevents opponent scoring while demonstrating the active defense that referees require. For guard players, standing from turtle creates the opportunity to re-pull guard on their own terms. For wrestlers, it restores their preferred standing engagement. The ability to threaten this escape influences the entire turtle dynamic, forcing top players to commit more aggressively to controls, which opens secondary escape pathways like granby rolls, sit-throughs, and deep half guard entries.",
   "attacker": {
     "name": "Turtle to Standing Attacker",
-    "description": "How to execute Turtle to Standing escape in BJJ. Complete attacking guide with setup, execution steps, and counter-responses for standing up from turtle.",
+    "description": "Turtle to Standing begins with a choice of side, away from their weight. Plant your hand, drive the lead leg forward, extend your hips and circle off.",
     "overview": "Executing the Turtle to Standing transition requires coordinating explosive hip extension with strategic hand posting, directional choice, and continuous neck protection. The attacker in this context is the bottom player escaping turtle, and the technique succeeds when you generate enough upward and forward momentum to overcome opponent's downward pressure while maintaining defensive integrity against chokes and back takes. The critical principle is that this escape must be executed as a single explosive movement rather than a gradual rise. Every moment spent in transition between turtle and standing is a moment of vulnerability where the opponent can attack the exposed neck, insert hooks, or drive you flat. Timing the attempt to coincide with the opponent's weight shifting or grip adjustment creates the optimal window. The direction of the stand should always move away from the opponent's center of mass, and the first action after reaching feet must be creating distance through lateral footwork rather than standing directly into the opponent's chest.",
     "key_principles": [
       "Execute the entire stand-up as one explosive coordinated movement, not a gradual rise",
@@ -458,7 +458,7 @@
   },
   "defender": {
     "name": "Turtle to Standing Defender",
-    "description": "How to prevent the Turtle to Standing escape in BJJ. Recognition cues, control strategies, and counter-attacks from the top turtle position.",
+    "description": "Against Turtle to Standing, keep your chest heavy and get grips early. As they post, drive them down, lock a seatbelt or circle to a front headlock.",
     "overview": "As the top player in turtle, your objective when the bottom player attempts to stand is to maintain control and either keep them on the mat or capitalize on their movement to advance to a superior position such as back control. The defender in this context is the turtle top player who must recognize the stand-up attempt early through specific physical cues and respond with the appropriate counter-strategy. The critical defensive principle is that preventing the stand-up requires forward pressure and grip establishment before the explosive phase begins. Once the bottom player commits to the explosive upward drive, your ability to stop them drops dramatically. Therefore, early recognition and pre-emptive grip and weight management are the foundation of effective defense. The secondary principle is converting failed prevention into position advancement: if the bottom player partially stands, their movement creates opportunities for seatbelt control, front headlock transitions, or leg attacks that would not be available against a static turtle.",
     "key_principles": [
       "Maintain continuous heavy chest pressure on opponent's upper back to compress their turtle and limit explosive hip extension",

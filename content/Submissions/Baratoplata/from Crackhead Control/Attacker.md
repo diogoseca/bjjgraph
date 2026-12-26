@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata from Crackhead Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "A Baratoplata attempt from Crackhead Control requires a separate Duda-style arm isolation and shoulder enclosure after the high clinch; the starting clinch is not a finished lock."
+description: "In Crackhead Control you keep the upper body close and make room to isolate an arm. Enclose the shoulder for the Baratoplata and take up the slack slowly."
 ---
 
 
@@ -124,7 +124,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baratoplata from Crackhead Control Attacker",
-  "description": "A Baratoplata attempt from Crackhead Control requires a separate Duda-style arm isolation and shoulder enclosure after the high clinch; the starting clinch is not a finished lock.",
+  "description": "In Crackhead Control you keep the upper body close and make room to isolate an arm. Enclose the shoulder for the Baratoplata and take up the slack slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Baratoplata from Crackhead Control",
-      "item": "https://bjjgraph.org/Submissions/Baratoplata-from-Crackhead-Control"
+      "item": "https://bjjgraph.org/Submissions/Baratoplata/from-Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Baratoplata-from-Crackhead-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Baratoplata/from-Crackhead-Control/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pass with Distance Creation | BJJ Technique | BJJ Graph"
-description: "Master the Standing Guard Pass with Distance Creation from Ringworm Guard in BJJ. Step-by-step lapel extraction and passing. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Standing Guard Pass with Distance Creation beats Ringworm Guard from your feet. Stand tall, pull the lapel out with both hands, then pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Guard Pass with Distance Creation from Ringwor
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pass with Distance Creation",
-  "description": "Master the Standing Guard Pass with Distance Creation from Ringworm Guard in BJJ. Step-by-step lapel extraction and passing. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Standing Guard Pass with Distance Creation beats Ringworm Guard from your feet. Stand tall, pull the lapel out with both hands, then pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Standing Guard Pass with Distance Creation from Ringwor
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Guard Pass with Distance Creation", "item": "https://bjjgraph.org/Transitions/Standing-Guard-Pass-with-Distance-Creation" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Standing Guard Pass with Distance Creation from Ringwor
   "@type": "DefinedTerm",
   "name": "Standing Guard Pass with Distance Creation",
   "description": "The Standing Guard Pass with Distance Creation is a top guard pass against Ringworm Guard where you stand fully upright to nullify the lapel wrap's leverage, strip it with both hands while circling away, then pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Williams Guard Sweep in BJJ. Complete guide to executing this shoulder lock-powered sweep to mount with setup, mechanics, and counter strategies."
+description: "The Williams Guard Sweep holds their arm in a shoulder lock so they cannot post on that side, then lifts with a butterfly hook and rolls them into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Williams Guard Sweep in BJJ. Complete guide to executin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard Sweep",
-  "description": "Master the Williams Guard Sweep in BJJ. Complete guide to executing this shoulder lock-powered sweep to mount with setup, mechanics, and counter strategies.",
+  "description": "The Williams Guard Sweep holds their arm in a shoulder lock so they cannot post on that side, then lifts with a butterfly hook and rolls them into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Williams Guard Sweep in BJJ. Complete guide to executin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Williams Guard Sweep", "item": "https://bjjgraph.org/Transitions/Williams-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Williams Guard Sweep in BJJ. Complete guide to executin
   "@type": "DefinedTerm",
   "name": "Williams Guard Sweep",
   "description": "The Williams Guard Sweep is a bottom open-guard reversal that pairs butterfly-hook elevation with forward shoulder-lock pressure to deny the opponent a post and topple them directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

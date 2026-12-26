@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Flattened Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Comprehensive defense guide for stopping the knee slide from flattened half guard. Recognition cues, prevention timing, and recovery strategies for BJJ practitioners."
+description: "Flat under the Knee Slide from Flattened Half, block the knee before fighting their upper body. Frame on it or shrimp as their weight comes forward."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Comprehensive defense guide for stopping the knee slide from flatt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Flattened Half Defender",
-  "description": "Comprehensive defense guide for stopping the knee slide from flattened half guard. Recognition cues, prevention timing, and recovery strategies for BJJ practitioners.",
+  "description": "Flat under the Knee Slide from Flattened Half, block the knee before fighting their upper body. Frame on it or shrimp as their weight comes forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Comprehensive defense guide for stopping the knee slide from flatt
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

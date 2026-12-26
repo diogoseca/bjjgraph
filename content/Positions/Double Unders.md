@@ -4,7 +4,7 @@
 
 ---
 title: "Double Unders | BJJ Position Guide | BJJ Graph"
-description: "Master Double Unders position in BJJ. Strategic guide covering when to use double underhook control, pressure passing mechanics, and defensive survival with complete perspective analysis."
+description: "Double Unders is a passing control: the top player threads both arms under the legs and clasps behind the back, folding the hips to remove the frames."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Double Unders position in BJJ. Strategic guide covering whe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Unders",
-  "description": "Master Double Unders position in BJJ. Strategic guide covering when to use double underhook control, pressure passing mechanics, and defensive survival with complete perspective analysis.",
+  "description": "Double Unders is a passing control: the top player threads both arms under the legs and clasps behind the back, folding the hips to remove the frames.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Double Unders position in BJJ. Strategic guide covering whe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Double Unders", "item": "https://bjjgraph.org/Positions/Double-Unders" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Double Unders position in BJJ. Strategic guide covering whe
   "@type": "DefinedTerm",
   "name": "Double Unders",
   "description": "Double Unders is a guard-passing control where the top player threads both arms under the opponent's legs and clasps behind their back, stacking the hips to kill frames and force the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Defend against the Stack Pass from Meathook as the bottom Rubber G
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

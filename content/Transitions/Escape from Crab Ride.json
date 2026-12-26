@@ -1,6 +1,6 @@
 {
   "name": "Escape from Crab Ride",
-  "description": "Master the Escape from Crab Ride in BJJ. Learn systematic techniques to strip hooks, recover guard, and prevent back takes from this critical defensive position.",
+  "description": "The Escape from Crab Ride works from turtle: drive your hips away from their hook, peel it off with your hand and stop the second one from going in.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Escape from Crab Ride Attacker",
-    "description": "Learn to execute the Escape from Crab Ride in BJJ. Step-by-step guide covering hook stripping, hip movement, guard recovery, and defensive positioning against crab ride control.",
+    "description": "Escape from Crab Ride has you tuck in, find which side is hooked, handle their grips, drive your hips away and cup the hook off before turning.",
     "overview": "Executing the Escape from Crab Ride requires a systematic approach that addresses the three layers of control the top player maintains: the hook under your hip, the upper body grips, and the chest-to-back pressure. As the escaper, your primary objective is to strip the hook and recover guard before the opponent can insert a second hook and consolidate full back control. The escape demands coordinated movement between your upper and lower body, combining frame creation and grip fighting with explosive hip displacement. Understanding the mechanical vulnerabilities of crab ride, particularly its reliance on a single hook and perpendicular alignment, allows you to exploit specific windows where the control structure is weakest. Successful execution typically results in half guard recovery, though well-timed attempts can yield more favorable positions including butterfly guard or even scramble opportunities.",
     "key_principles": [
       "Address the hook first because it is the primary anchor preventing your escape and enabling all other control",
@@ -418,7 +418,7 @@
   },
   "defender": {
     "name": "Escape from Crab Ride Defender",
-    "description": "Learn to counter the Escape from Crab Ride in BJJ. Guide covering hook retention, pressure maintenance, and position advancement when your opponent attempts to escape crab ride.",
+    "description": "Riding on top, you counter Escape from Crab Ride by digging your hook deeper, adding the second as their hips move or sprawling them flat with a crossface.",
     "overview": "As the defender against the Escape from Crab Ride, your role is the crab ride top player working to maintain control and advance position while your opponent attempts to strip your hook and recover guard. Your objective is twofold: prevent the escape from succeeding by retaining your hook and upper body control, and capitalize on the opponent's escape movements to advance to full back control or other dominant positions. The escape attempt itself creates opportunities because the bottom player must compromise their defensive structure to generate the hip movement needed for the escape. Understanding how to read escape attempts and respond with appropriate counters transforms the opponent's escape effort into your positional advancement. Maintaining heavy chest pressure, following hip movement with hook adjustments, and timing your second hook insertion with the opponent's escape direction are the core skills that determine whether you retain or lose the position.",
     "key_principles": [
       "Maintain constant chest-to-back pressure to limit the space available for hip escape movement",

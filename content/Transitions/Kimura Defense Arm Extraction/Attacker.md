@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense Arm Extraction Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Kimura Defense Arm Extraction. Learn systematic grip-breaking mechanics, posture management, and arm recovery techniques to escape the Kimura Trap and resume guard passing."
+description: "The Kimura Defense Arm Extraction gets your arm out of a Kimura when you are on top. Press with your chest, post your free hand and straighten the arm."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker perspective for Kimura Defense Arm Extraction.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense Arm Extraction Attacker",
-  "description": "Master the attacker perspective for Kimura Defense Arm Extraction. Learn systematic grip-breaking mechanics, posture management, and arm recovery techniques to escape the Kimura Trap and resume guard passing.",
+  "description": "The Kimura Defense Arm Extraction gets your arm out of a Kimura when you are on top. Press with your chest, post your free hand and straighten the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the attacker perspective for Kimura Defense Arm Extraction.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fighting from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to counter hand fighting defense from back control in BJJ. Maintain back control, defeat two-on-one grips, and finish submissions against active hand fighters."
+description: "Meeting Hand Fighting from Back when you have their back, you switch choking arms, pummel in again under their hands or move to the Gift Wrap."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fighting from Back Defender",
-  "description": "How to counter hand fighting defense from back control in BJJ. Maintain back control, defeat two-on-one grips, and finish submissions against active hand fighters.",
+  "description": "Meeting Hand Fighting from Back when you have their back, you switch choking arms, pummel in again under their hands or move to the Gift Wrap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

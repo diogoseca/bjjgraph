@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols."
+description: "The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and let your weight settle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body",
-  "description": "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols.",
+  "description": "The Short Choke from Cross Body slides your far forearm under a turtled opponent\u0027s chin. Control their head first, lock your hands and let your weight settle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Cross Body", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Cross Body", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Short Choke from Cross Body",
   "description": "The Short Choke from Cross Body is a no-gi blood choke that threads the attacker's forearm under a turtled opponent's chin from the cross body ride, compressing both carotid arteries with driving chest-to-back pressure to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -70,11 +70,11 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
 
 <section id="overview" class="content-section">
 
-As the primary finishing threat of the cross body ride attack system, the Short Choke converts perpendicular control over a turtled opponent into a fight-ending submission. The attacker threads their choking forearm under the opponent's chin while maintaining perpendicular chest-to-back pressure, using body weight and arm compression to attack both carotid arteries simultaneously. This submission capitalizes on the unique control dynamics of the cross body ride, where the attacker's weight distribution and perpendicular angle create a choking platform that becomes extremely difficult to defend once the forearm is positioned beneath the chin.
+As the primary finishing threat of the cross body ride attack system, the Short Choke converts perpendicular control over a turtled opponent into a fight-ending submission. The attacker threads their choking forearm under the opponent's chin while maintaining perpendicular chest-to-back pressure, closing the arms slowly on both carotid arteries. This submission capitalizes on the unique control dynamics of the cross body ride, where the attacker's weight distribution and perpendicular angle create a choking platform that becomes extremely difficult to defend once the forearm is positioned beneath the chin.
 
 Strategically, the Short Choke creates a forcing function within the cross body ride attack system. When the opponent dedicates both hands to defending the choke by fighting grips and protecting the neck, they sacrifice the posting ability needed to prevent back takes and crucifix entries. When they prioritize preventing positional advancement by maintaining strong base and arm position, the choking arm can be threaded more easily under the exposed chin. This systematic dilemma structure is what makes the cross body ride such a potent attacking platform and the Short Choke its primary finishing threat.
 
-The choke operates on blood restriction principles, compressing the carotid arteries bilaterally. When applied correctly with proper forearm positioning and body weight pressure, unconsciousness can occur within eight to twelve seconds of a fully locked submission. The cross body angle provides significant mechanical advantages because the attacker uses their entire body weight to drive the forearm into the neck rather than relying solely on arm squeeze, making this choke particularly effective even against larger opponents or in fatigued conditions where grip strength is compromised.
+The choke operates on blood restriction principles, compressing the carotid arteries bilaterally. When applied correctly with proper forearm positioning and body weight pressure, unconsciousness can occur within eight to twelve seconds of a fully locked submission. The cross body angle provides significant mechanical advantages because the weight on their back holds them in place while the arms close slowly, making this choke particularly effective even against larger opponents or in fatigued conditions where grip strength is compromised.
 
 **Starting Position**: [[Positions/Cross Body Ride]] · **From**: [[Positions/Cross Body Ride]] (Top)
 
@@ -116,7 +116,7 @@ The choke operates on blood restriction principles, compressing the carotid arte
 ### Key Principles
 
 
-- Maintain perpendicular chest-to-back pressure throughout the entire choke sequence to maximize body weight transfer into the forearm
+- Maintain perpendicular chest-to-back pressure throughout the entire choke sequence so that they stay in place while the arms close
 
 - Establish head control before threading the choking arm to limit the opponent's ability to tuck their chin defensively
 
@@ -124,7 +124,7 @@ The choke operates on blood restriction principles, compressing the carotid arte
 
 - Keep near-side hip control active to prevent rolling escapes during the submission attempt
 
-- Apply progressive pressure using body weight through the cross body angle rather than isolated arm squeeze
+- Apply the pressure progressively, with your weight resting on their back, never dropped into the neck
 
 - Create submission dilemmas by threatening back takes and crucifix entries to open the neck for the choke
 
@@ -140,15 +140,15 @@ The choke operates on blood restriction principles, compressing the carotid arte
 
 - **Control the Opponent's Head**: Use your near-side arm to control the opponent's head by cupping their chin or establishing a crossf...
 
-- **Thread the Choking Arm Under the Chin**: Slide your far-side forearm under the opponent's chin from the far side, driving the blade of your w...
+- **Thread the Choking Arm Under the Chin**: Slide your far-side forearm under the opponent's chin from the far side, bringing your wrist past th...
 
 - **Secure the Grip Configuration**: Lock your hands together using a palm-to-palm grip, gable grip, or grab your own bicep to create a s...
 
 - **Eliminate Remaining Defensive Space**: Tighten your entire body around the opponent by driving your chest deeper into their back and pullin...
 
-- **Apply Progressive Choking Pressure**: Drive your body weight downward through the cross body connection while simultaneously squeezing you...
+- **Apply Progressive Choking Pressure**: Let your weight rest on their back through the cross body connection while you draw your choking arm...
 
-- **Monitor Response and Complete the Finish**: Maintain steady increasing pressure while monitoring the opponent for tap signals including hand tap...
+- **Monitor Response and Complete the Finish**: Once both sides of the neck are closed, hold the pressure as it is, adding nothing, while monitoring...
 
 
 ### Common Mistakes
@@ -156,7 +156,7 @@ The choke operates on blood restriction principles, compressing the carotid arte
 
 - **Lifting chest off opponent's back to focus on pulling with arms**
   - Consequence: Eliminates the body weight advantage that provides most of the choking force and creates space for the opponent to escape, turn, or recover guard
-  - Correction: Maintain heavy chest-to-back contact throughout the entire choke, using body weight as the primary force multiplier rather than isolated arm strength
+  - Correction: Maintain heavy chest-to-back contact throughout the entire choke, with your weight resting on their back while the arms close slowly
 
 - **Attempting to thread choking arm before establishing any head control**
   - Consequence: Opponent tucks chin effectively, completely blocking the forearm from reaching the neck and stalling the attack while you burn energy fighting their defense
@@ -212,7 +212,7 @@ The choke operates on blood restriction principles, compressing the carotid arte
 
 - Hip escape toward the attacker's legs to create distance and insert knee shield for half guard recovery
 
-- Granby roll to invert when attacker commits weight forward, recovering to open guard facing the opponent
+- Granby roll to invert when attacker commits weight forward, before the grip is locked, recovering to open guard facing the opponent
 
 - Turn into the attacker while fighting the choking grip to establish half guard or closed guard position
 
@@ -225,10 +225,10 @@ The choke operates on blood restriction principles, compressing the carotid arte
 ## Variations
 
 
-**Standard Forearm Short Choke**: Thread the far-side forearm under the opponent's chin with the wrist blade positioned across both carotid arteries. Lock a palm-to-palm or gable grip behind the neck and finish by driving body weight through the cross body angle into the choking arm. (When to use: Primary variation when the opponent's chin is accessible and they are focused on defending back take rather than protecting the neck)
+**Standard Forearm Short Choke**: Thread the far-side forearm under the opponent's chin until the wrist is past the windpipe and the forearm closes both sides of the neck. Lock a palm-to-palm or gable grip behind the neck and finish by closing the arms slowly, with your weight resting on their back. (When to use: Primary variation when the opponent's chin is accessible and they are focused on defending back take rather than protecting the neck)
 
 
-**Cross-Face Entry Short Choke**: Establish aggressive crossface pressure from the near side to forcefully turn the opponent's head away, creating space on the far side for the choking arm to thread under the exposed chin. The crossface sets up the precise angle needed for forearm insertion against a chin-tucking defender. (When to use: When the opponent maintains a strong chin tuck and you need to mechanically create an angle to access the neck)
+**Cross-Face Entry Short Choke**: Use steady crossface pressure from the near side to turn the opponent's head away, without twisting the neck, creating space on the far side for the choking arm to thread under the exposed chin. The crossface sets up the precise angle needed for forearm insertion against a chin-tucking defender. (When to use: When the opponent maintains a strong chin tuck and you need to mechanically create an angle to access the neck)
 
 
 **Arm Trap Short Choke**: Control the opponent's near-side arm by trapping it against your body or pinning it under your knee, eliminating one of their defensive hands before threading the choking arm. This reduces the grip fighting required to establish the choke from two-on-one defense to single-hand defense. (When to use: When the opponent is effectively using both hands to prevent the forearm from reaching the neck and direct grip fighting is not progressing)

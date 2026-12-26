@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cues, grip defense techniques, escape timing, and guard recovery strategies against this high-percentage shoulder lock."
+description: "The Kimura from Shoulder of Justice needs your near arm to reach out. Keep it tight despite the jaw pressure, clasp your hands and shrimp your hips away."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
     {
       "@type": "HowToStep",
       "name": "Shrimp hips away explosively to create distance and recover knee shield or half guard",
-      "text": "When the attacker sits back to create rotational clearance for the finish, momentarily disconnecting their hips from yours If successful: Creates enough distance to insert knee and recover half guard, removing the submission threat entirely",
+      "text": "When the attacker sits back before the finish, momentarily disconnecting their hips from yours; once the arm turns and you cannot stop it, tap If successful: Creates enough distance to insert knee and recover half guard, removing the submission threat entirely",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
       "name": "Your opponent has secured a figure-four grip on your arm—what is your primary defensive action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately clasp both hands together as tightly as possible with your fingers interlocked, and pull your elbow forcefully against your ribs. This two-pronged defense prevents the arm from being isolated and limits the rotational arc. Simultaneously, bridge toward the attacker to disrupt their base. If you can turn your body toward them, you further reduce the rotation angle available. Do not attempt to simply pull your arm free—the figure-four provides too much mechanical advantage for that to work."
+        "text": "Immediately clasp both hands together as tightly as possible with your fingers interlocked, and pull your elbow forcefully against your ribs. This two-pronged defense prevents the arm from being isolated and limits the rotational arc. Simultaneously, bridge toward the attacker to disrupt their base. If you can turn your body toward them, you further reduce the rotation angle available. Do not attempt to simply pull your arm free—the figure-four provides too much mechanical advantage for that to work. If the arm is already turning and you cannot stop it at once, tap."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
       "name": "The attacker has the kimura locked and is rotating—what should you do as the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel your shoulder reaching its rotational limit. The kimura can cause catastrophic shoulder damage before pain becomes severe enough to process. If you still have defensive options, clasp your free hand onto the trapped wrist, turn your entire body toward the attacker to reduce the rotation angle, and bridge to disrupt their base. Never try to tough out a locked kimura that is being rotated—the injury risk is too severe and the escape probability at this stage is extremely low."
+        "text": "Tap immediately if you cannot stop the rotation; do not wait until your shoulder reaches its limit. The kimura can cause catastrophic shoulder damage before pain becomes severe enough to process. Only if you can still stop the rotation, clasp your free hand onto the trapped wrist, turn your entire body toward the attacker to reduce the rotation angle, and bridge to disrupt their base. Never try to tough out a locked kimura that is being rotated—the injury risk is too severe and the escape probability at this stage is extremely low."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Shoulder of Justice Defender",
-  "description": "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cues, grip defense techniques, escape timing, and guard recovery strategies against this high-percentage shoulder lock.",
+  "description": "The Kimura from Shoulder of Justice needs your near arm to reach out. Keep it tight despite the jaw pressure, clasp your hands and shrimp your hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice/Defender"
     }
   ]
 }
@@ -274,7 +274,7 @@ Defending the Kimura from Shoulder of Justice requires early recognition and dis
 
 ### 3. Shrimp hips away explosively to create distance and recover knee shield or half guard
 
-- **When to use**: When the attacker sits back to create rotational clearance for the finish, momentarily disconnecting their hips from yours
+- **When to use**: When the attacker sits back before the finish, momentarily disconnecting their hips from yours; once the arm turns and you cannot stop it, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates enough distance to insert knee and recover half guard, removing the submission threat entirely
 - **Risk**: If attacker follows your hips and maintains grip, you may end up in a worse position with the kimura still locked
@@ -333,7 +333,7 @@ Successfully clasp hands and maintain grip defense until the attacker abandons t
 ### 3. Attempting explosive scramble movements after the figure-four grip is fully secured
 
 - **Consequence**: Wastes energy against a mechanically superior position and can cause self-inflicted shoulder injury through uncontrolled movements against the locked grip
-- **Correction**: If the grip is fully locked, focus on clasping hands, pulling elbow tight, and waiting for a transition moment rather than wild scrambling
+- **Correction**: If the grip is fully locked, focus on clasping hands, pulling elbow tight, rather than wild scrambling; once the arm turns and you cannot stop it, tap
 
 ### 4. Turning away from the attacker to relieve shoulder pressure during the kimura setup
 
@@ -359,13 +359,13 @@ Successfully clasp hands and maintain grip defense until the attacker abandons t
 Partner establishes Shoulder of Justice and alternates between maintaining pressure and initiating kimura setups. Defender practices recognizing the transition from pressure to submission and responding with immediate hand clasping and elbow protection. No escape attempts—pure recognition training with 20+ repetitions per round.
 
 **Phase 2: Grip Defense Mechanics** - Hand clasping technique, elbow positioning, and turning into the attacker
-Partner secures the figure-four grip at various stages of completion. Defender practices clasping hands, pulling elbow tight, turning toward attacker, and bridging to disrupt base. Focus on the mechanical details of each defensive action in isolation before combining them into fluid defensive sequences.
+Partner secures the figure-four grip at various stages of completion. Defender practices clasping hands, pulling elbow tight, turning toward attacker, and bridging to disrupt base. Focus on the mechanical details of each defensive action in isolation before combining them into fluid defensive sequences. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Escape Timing and Guard Recovery** - Recognizing escape windows and converting defense into guard recovery
-Partner applies kimura with progressive resistance. Defender works on timing bridges and hip escapes to the moments when attacker transitions their weight for the finish. Practice converting successful kimura defense into half guard recovery using the space created during the scramble.
+Partner applies kimura with progressive resistance. Defender works on timing bridges and hip escapes to the moments when the attacker moves their weight, before the arm turns; once it turns and you cannot stop it, tap. Practice converting successful kimura defense into half guard recovery using the space created during the scramble.
 
 **Phase 4: Live Defensive Sparring** - Full-resistance positional sparring from Shoulder of Justice bottom
-Positional rounds starting from Shoulder of Justice bottom against unrestricted top player. Defender must survive all submission attempts including but not limited to the kimura. Track success rate of prevention versus late-stage escapes and work to increase the ratio of early prevention through arm discipline.
+Positional rounds starting from Shoulder of Justice bottom against unrestricted top player. Defender defends all submission attempts, not only the kimura, and taps as soon as a turn cannot be stopped. Track success rate of prevention versus late-stage escapes and work to increase the ratio of early prevention through arm discipline.
 
 
 

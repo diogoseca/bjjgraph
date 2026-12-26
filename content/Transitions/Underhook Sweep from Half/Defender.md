@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Underhook Sweep from Half in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To defend the Underhook Sweep from Half Guard, whizzer their arm, post your far leg wide and drop a heavy crossface with your hips sprawled back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Half Defender",
-  "description": "How to defend against Underhook Sweep from Half in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To defend the Underhook Sweep from Half Guard, whizzer their arm, post your far leg wide and drop a heavy crossface with your hips sprawled back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

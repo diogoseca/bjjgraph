@@ -1,7 +1,7 @@
 {
   "name": "Old School",
   "slug": "old-school",
-  "description": "Master Old School position in BJJ half guard. Strategic guide covering lockdown control, sweep mechanics, and defensive counters with complete perspective analysis.",
+  "description": "Old School is a half guard that joins the lockdown with a deep underhook and head control. It threatens the Old School Sweep to mount and the Electric Chair.",
   "variant_uniqueness": "Lockdown creates sweep leverage vs pressure",
   "summary": "Old School is a 10th Planet half guard variant where the bottom player combines lockdown leg control, a deep underhook, and head control to threaten the signature Old School Sweep to mount and the Electric Chair submission, while the top player counters with whizzer and crossface pressure.",
   "overview": "Old School position represents a critical battleground in modern half guard, where the lockdown creates a powerful control system that transforms half guard from defensive holding to offensive launching pad. This position gained prominence through the 10th Planet system, establishing lockdown-based attacks as legitimate alternatives to traditional half guard approaches. The position exists in constant tension between bottom's sweeping threats and top's passing pressure, creating a dynamic chess match of control and counter-control.\n\nFrom bottom perspective, Old School provides immediate offensive threats through the signature Old School Sweep, Electric Chair submissions, and various lockdown-based attacks. The lockdown's figure-four leg configuration immobilizes the opponent's trapped leg while creating leverage for powerful rotational sweeps. Combined with underhook and head control, bottom creates a multi-layered threat system that forces top into defensive reactions.\n\nFrom top perspective, Old School demands sophisticated pressure management and positional awareness to neutralize lockdown threats while advancing toward passing positions. The whizzer and crossface create defensive structure that prevents sweeps, but maintaining this structure while working toward passes requires patience and systematic pressure application. Success depends on reading opponent's transition windows and capitalizing on momentary lapses in lockdown tension.",
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Old School Top",
-    "description": "Master Old School Top in BJJ half guard. Control opponent's lockdown with whizzer and crossface pressure while working systematic passes to side control or mount.",
+    "description": "Old School Top is the answer when a lockdown traps your leg. Set a whizzer at once, turn their head away with a heavy crossface and post your free leg wide.",
     "tags": [
       "bjj",
       "position",
@@ -484,7 +484,7 @@
   },
   "bottom": {
     "name": "Old School Bottom",
-    "description": "Master Old School Bottom position in BJJ half guard. Classic 10th Planet sweep with lockdown control. Secure underhook and head control for powerful sweep to mount or back.",
+    "description": "Old School Bottom pulls their head toward your underhook side while your lockdown stretches the leg. Sweep them as their weight comes forward.",
     "tags": [
       "bjj",
       "position",

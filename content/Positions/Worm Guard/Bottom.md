@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with sleeve and pant control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%."
+description: "Worm Guard Bottom weaves the opponent's lapel under their leg and around your shin. Hold it tight and the leg is stuck for sweeps and the triangle."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Bottom",
-  "description": "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with sleeve and pant control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "Worm Guard Bottom weaves the opponent's lapel under their leg and around your shin. Hold it tight and the leg is stuck for sweeps and the triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Worm Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Worm-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Worm-Guard/Bottom"
     }
   ]
 }

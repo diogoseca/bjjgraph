@@ -129,7 +129,7 @@ description: "Defend against posture escape attempts from Rubber Guard bottom. M
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

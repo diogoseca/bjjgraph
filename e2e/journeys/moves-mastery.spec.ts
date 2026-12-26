@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** MOVES MASTERY, STAGE 2 (v1.256.0, owner U124 a and U122 a, 11 Nov 2026).
  *
@@ -149,6 +149,7 @@ async function line(page: Page, j: ReturnType<typeof journey>) {
 
 /** A point on the card's title row that a real pointer reaches (§6.1) */
 async function pointOn(page: Page, sel: string) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate((sel) => {
     const c = document.querySelector(sel) as HTMLElement
     c.scrollIntoView({ inline: "nearest", block: "nearest" })
@@ -345,7 +346,11 @@ test("the card's seal and the map's gold: known, then the flashcards learned too
   // over its fill) changes pixels too and dilutes that mean (rgb(161,141,105), saturation 0.348 against 0.35, on the first
   // build of the inset), so the claim is read on the pixels that are themselves gold: the inside adds them
   console.log(`[moves-mastery] map marks: recalled ${m1.near} px rgb(${m1.mean}) ${m1.goldPx} gold, the deck learned too ${m2.near} px rgb(${m2.mean}) ${m2.goldPx} gold`)
-  expect(m2.goldPx, `...in gold: the inside adds gold pixels (${m1.goldPx} -> ${m2.goldPx})`).toBeGreaterThan(m1.goldPx * 1.5)
+  // v1.427.0: was "more than one and a half times as many", which passed by half a pixel at the moment dev took the picture (89 -> 134) and
+  // failed by half a pixel at another (91 -> 136). Every orb breathes with the game clock, so the outline alone counts 90 to 100 within
+  // four seconds, and a ratio multiplies that. The claim is what the INSIDE adds, so the added pixels are asked for: 45 at both moments,
+  // 1 when the app does not draw it (91 -> 92). The limit lies half way, above the 10 the breath can make
+  expect(m2.goldPx - m1.goldPx, `...in gold: the inside adds gold pixels (${m1.goldPx} -> ${m2.goldPx})`).toBeGreaterThan(22)
   const ratio = m2.near / m1.near
   // v1.272.0: was ratio 1.6 to 2.6, "the map's outline about doubles" (U122 a's level 2); v1.280.0: was x0.8 to x1.25,
   // "the dot does not grow"; now the inside gold fills the orb within its border on top of the 1 px line (x2.27 measured on

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Mount to Mount transition in BJJ. Complete guide to rotating from reverse mount into standard mount with control retention."
+description: "Reverse Mount to Mount turns you to face their head. Sink your hips, post a hand on the side you pick, pivot on the inside knee and swing the other leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Mount to Mount transition in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Mount",
-  "description": "Master the Reverse Mount to Mount transition in BJJ. Complete guide to rotating from reverse mount into standard mount with control retention.",
+  "description": "Reverse Mount to Mount turns you to face their head. Sink your hips, post a hand on the side you pick, pivot on the inside knee and swing the other leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse Mount to Mount transition in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Mount to Mount", "item": "https://bjjgraph.org/Transitions/Reverse-Mount-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reverse Mount to Mount transition in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Reverse Mount to Mount",
   "description": "Reverse Mount to Mount is the 180-degree rotation that converts the unstable, backward-facing reverse mount into standard mount, trading a transient pin for jiu-jitsu's highest-percentage control-and-submission platform while keeping constant hip pressure throughout the turn.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

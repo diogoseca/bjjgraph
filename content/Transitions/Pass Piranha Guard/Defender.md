@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Piranha Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against Piranha Guard passing in BJJ. Guard retention strategies, sweep timing, and counter-attacks to maintain your lapel guard or reverse position against systematic passers."
+description: "As they try to Pass Piranha Guard, feed the stripped lapel back through your legs. Keep it tight, move your hips and sweep when they commit to one side."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against Piranha Guard passing in BJJ. Guard retention strat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Piranha Guard Defender",
-  "description": "Defend against Piranha Guard passing in BJJ. Guard retention strategies, sweep timing, and counter-attacks to maintain your lapel guard or reverse position against systematic passers.",
+  "description": "As they try to Pass Piranha Guard, feed the stripped lapel back through your legs. Keep it tight, move your hips and sweep when they commit to one side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against Piranha Guard passing in BJJ. Guard retention strat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

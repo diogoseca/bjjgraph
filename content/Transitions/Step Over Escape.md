@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over Escape | BJJ Technique | BJJ Graph"
-description: "Master the Step Over Escape from Darce Control in BJJ. Leg-over technique to relieve choke pressure and recover guard. Success: Beginner 30%, Advanced 65%."
+description: "The Step Over Escape answers Darce Control. Turn in with the chin tucked, bridge and swing the far leg over the head to change the choke's angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Step Over Escape from Darce Control in BJJ. Leg-over te
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over Escape",
-  "description": "Master the Step Over Escape from Darce Control in BJJ. Leg-over technique to relieve choke pressure and recover guard. Success: Beginner 30%, Advanced 65%.",
+  "description": "The Step Over Escape answers Darce Control. Turn in with the chin tucked, bridge and swing the far leg over the head to change the choke\u0027s angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Step Over Escape from Darce Control in BJJ. Leg-over te
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Step Over Escape", "item": "https://bjjgraph.org/Transitions/Step-Over-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Step Over Escape from Darce Control in BJJ. Leg-over te
   "@type": "DefinedTerm",
   "name": "Step Over Escape",
   "description": "The Step Over Escape is a Darce Control defense where the bottom player swings their far leg over the opponent's head to rotate their torso perpendicular to the choking arm, breaking the choke angle and recovering open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

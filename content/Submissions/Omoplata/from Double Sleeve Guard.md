@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Double Sleeve Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata shoulder lock from double sleeve guard. Learn grip manipulation, leg swing mechanics, and finishing details for this high-percentage setup."
+description: "The Omoplata from Double Sleeve Guard lets you choose which arm to attack. Hip out, drag that sleeve across your body, free your foot and swing the leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata shoulder lock from double sleeve guard. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Double Sleeve Guard",
-  "description": "Master the omoplata shoulder lock from double sleeve guard. Learn grip manipulation, leg swing mechanics, and finishing details for this high-percentage setup.",
+  "description": "The Omoplata from Double Sleeve Guard lets you choose which arm to attack. Hip out, drag that sleeve across your body, free your foot and swing the leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata shoulder lock from double sleeve guard. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Double Sleeve Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Double Sleeve Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the omoplata shoulder lock from double sleeve guard. Learn 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Double Sleeve Guard",
-  "description": "The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply external rotation for a finish or sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply internal rotation for a finish or sweep.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the omoplata shoulder lock from double sleeve guard. Learn 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply external rotation for a finish or sweep.**
+**The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply internal rotation for a finish or sweep.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

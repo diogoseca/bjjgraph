@@ -1,6 +1,6 @@
 {
   "name": "Backstep Around Worm Guard",
-  "description": "Master the backstep pass against worm guard in BJJ. Navigate lapel configurations by circling behind opponent's guard structure for dominant position.",
+  "description": "Backstep Around Worm Guard frees a leg tied by your own lapel. Press with your shoulder, swing that leg back and circle to the top of Turtle or Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Backstep Around Worm Guard Attacker",
-    "description": "How to execute Backstep Around Worm Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For Backstep Around Worm Guard, grab their collar and far sleeve, drop your hips and pin with your shoulder before stepping the wrapped leg behind you.",
     "overview": "The backstep around worm guard is a fundamental guard passing solution that addresses the unique mechanical problems created by lapel-based guard configurations. When an opponent establishes worm guard by threading your lapel around your lead leg, standard pressure passing becomes ineffective because the fabric creates a persistent barrier preventing hip contact and forward progression.\n\nThe backstep works by changing the vector of your passing approach entirely. Rather than fighting through the lapel obstruction with forward pressure, you rotate your trapped leg backward while circling your body around the opponent's guard structure. This movement uses the opponent's lapel grip against them—their commitment to the fabric configuration actually facilitates your escape by providing a pivot point for your rotation.\n\nStrategically, this pass is most effective when opponent has committed heavily to the worm guard configuration but hasn't yet loaded offensive attacks. The timing window opens when they're focused on maintaining the wrap rather than attacking. The backstep creates a race condition: you're attempting to navigate around their guard faster than they can adjust the lapel configuration to follow your movement. Understanding this dynamic is essential for both execution timing and recognizing when opponents are setting traps by appearing committed to static worm guard while actually waiting to take your back.",
     "key_principles": [
       "Rotate your trapped leg backward rather than pulling it forward through the lapel obstruction",
@@ -395,7 +395,7 @@
   },
   "defender": {
     "name": "Backstep Around Worm Guard Defender",
-    "description": "How to defend against Backstep Around Worm Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Worm Guard players meeting Backstep Around Worm Guard should hold the sleeve, then pick one: sit up and take the back, or redirect the lapel to follow.",
     "overview": "Defending the backstep from worm guard requires understanding that the passer is attempting to change their passing vector from forward to rotational. As the worm guard player, your lapel configuration is your primary weapon, but it becomes a liability if the passer successfully navigates around it. The key defensive insight is that the backstep creates a transitional window where the passer is temporarily vulnerable—their back is partially exposed during the rotation, and their grips are occupied with controlling you rather than blocking your movement.\n\nSuccessful defense hinges on early recognition and immediate response. The moment you feel the passer shifting weight backward rather than driving forward, you must decide between two primary strategies: follow the rotation aggressively to take their back, or reconfigure your lapel control to track their new angle. Waiting to see which option is better typically means both windows close. The defender who commits decisively to one strategy will outperform the defender who hedges between both.\n\nThe highest-percentage counter is the sit-up back take, which capitalizes on the passer's rotational momentum. However, this requires releasing your worm guard grip—a significant commitment. If the sit-up fails, you've lost your guard configuration entirely. Understanding when the passer's shoulder pressure is light enough to allow the sit-up versus when you should instead focus on re-configuring the lapel to follow their movement is the critical skill that separates effective worm guard defense from reactive scrambling.",
     "key_principles": [
       "Recognize backstep initiation immediately through weight shift and angle change cues",

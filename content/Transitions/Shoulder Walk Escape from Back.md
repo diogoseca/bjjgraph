@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder Walk Escape from Back | BJJ Technique | BJJ Graph"
-description: "Master the shoulder walk escape from back control in BJJ. Complete guide to sliding below hooks and recovering position using systematic shoulder movement."
+description: "The shoulder walk escape inches your torso down by driving off each shoulder in turn while you protect your neck, until their hooks are loose to clear."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the shoulder walk escape from back control in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder Walk Escape from Back",
-  "description": "Master the shoulder walk escape from back control in BJJ. Complete guide to sliding below hooks and recovering position using systematic shoulder movement.",
+  "description": "The shoulder walk escape inches your torso down by driving off each shoulder in turn while you protect your neck, until their hooks are loose to clear.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the shoulder walk escape from back control in BJJ. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder Walk Escape from Back", "item": "https://bjjgraph.org/Transitions/Shoulder-Walk-Escape-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the shoulder walk escape from back control in BJJ. Complete
   "@type": "DefinedTerm",
   "name": "Shoulder Walk Escape from Back",
   "description": "The shoulder walk escape is a grinding back-control escape in which the bottom player drives off alternating shoulders to slide their torso downward inch by inch, progressively shallowing the opponent's hooks until a single hip escape clears them.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

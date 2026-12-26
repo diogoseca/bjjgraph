@@ -1,7 +1,7 @@
 {
   "name": "Ashi Garami Maintenance",
   "summary": "Ashi Garami Maintenance is the skill of retaining bottom leg-entanglement control by managing connection points, following the opponent's hips, and re-hooking cleared grips to deny extraction before advancing the leg-lock hierarchy.",
-  "description": "Master Ashi Garami maintenance in BJJ. Complete guide to systematic leg entanglement retention, connection point management, and escape prevention drills.",
+  "description": "Ashi Garami Maintenance keeps you on their leg from the bottom. Stay close with your hips, hold ankle grips, follow their turns and hook again when cleared.",
   "tags": [
     "leg lock maintenance",
     "ashi garami retention",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Ashi Garami Maintenance Attacker",
-    "description": "Master attacking Ashi Garami maintenance with systematic connection point management, hip following mechanics, and re-hooking sequences to retain leg entanglement control.",
+    "description": "Ashi Garami Maintenance ranks your inside hook above the other contacts. Seat it behind their leg, wedge your inside knee and keep two upper grips.",
     "overview": "Maintaining Ashi Garami from the attacking perspective requires constant vigilance over multiple connection points while simultaneously managing offensive advancement opportunities. The attacker must treat maintenance not as a passive holding pattern but as an active system of micro-adjustments that follow the defender's movement, re-establish cleared hooks, and transition between grip configurations. Success demands understanding which connection points are most threatened at any moment and prioritizing their preservation over secondary concerns. The most effective maintainers create a suffocating sensation for the defender through patient, relentless reconnection that exhausts defensive energy reserves and opens windows for hierarchical advancement toward finishing positions.",
     "key_principles": [
       "Connection Point Hierarchy: Prioritize inside leg hook maintenance above all other connections, as it controls the primary escape axis and must be re-established first when cleared",
@@ -404,7 +404,7 @@
   },
   "defender": {
     "name": "Ashi Garami Maintenance Defender",
-    "description": "Master defending against Ashi Garami maintenance with systematic extraction sequences, heel protection mechanics, and counter-entanglement strategies.",
+    "description": "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pummel your knee inside or entangle their leg.",
     "overview": "Defending against Ashi Garami maintenance requires recognizing the quality of your opponent's control and identifying which connection points to target for extraction. The defender must resist the urge to explosively rip free, instead employing systematic mechanical clearing that addresses each hook and grip individually while maintaining heel protection throughout. Understanding the attacker's maintenance priorities enables the defender to create dilemmas where addressing one extraction vector opens another, eventually overwhelming the attacker's ability to re-establish all connections simultaneously. Patience and methodical technique execution outperform desperate explosive efforts in nearly every scenario, as controlled extraction preserves joint safety and prevents the positional deterioration that comes from panic responses.",
     "key_principles": [
       "Heel Protection Priority: Maintain straight leg alignment or hidden heel positioning throughout all extraction sequences to prevent finishing opportunities",

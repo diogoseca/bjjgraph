@@ -79,7 +79,7 @@ description: "Blood chokes compress blood vessels in the neck; placement, positi
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Blood Chokes", "item": "https://bjjgraph.org/Principles/Blood-Chokes"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Blood chokes compress blood vessels in the neck; placement, positi
   "@type": "DefinedTerm",
   "name": "Blood Chokes",
   "description": "Blood chokes are submissions that compress blood vessels in the neck, reducing blood flow to the brain.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

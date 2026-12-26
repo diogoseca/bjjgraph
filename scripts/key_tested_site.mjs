@@ -44,7 +44,12 @@ const writes = (js) => (js.match(/window\.__SUPABASE_URL\s*=[^=]/g) || []).lengt
 try {
   const site = readFileSync(target, "utf8"), stamp = (site.match(STAMP) || [])[0];
   if (!stamp) throw new Error(`${target} carries no version stamp`);
-  const [plain, keyed] = (await Promise.all([emitted("keyless", "", ""), emitted("keyed", URL_, KEY)])).map((js) => js.replace(STAMP, () => stamp));
+  // ONE AFTER THE OTHER, NEVER AT ONCE (v1.425.1). Each has a corpus and an output of its own, but every site build writes its own code first,
+  // to the SAME files (source/quartz/.quartz-cache/transpiled-build.mjs and the chunks beside it, quartz/cli/build.js), and then imports them.
+  // Started together, one read a chunk the other had half written: "chunk-….mjs does not provide an export named PerfTimer".
+  // Held by tests/key_tested_site.test.mjs, whose stand-in for the builder is red as soon as two overlap.
+  const plain = (await emitted("keyless", "", "")).replace(STAMP, () => stamp);
+  const keyed = (await emitted("keyed", URL_, KEY)).replace(STAMP, () => stamp);
   if (site !== plain) fail(`${target} (${site.length} characters, ${writes(site)} writes of the key) is not what the emitter writes without one (${plain.length}): it is keyed already, or built from other sources`);
   else if (writes(plain) !== 0 || writes(keyed) !== 1 || !keyed.includes(URL_) || !keyed.includes(KEY)) fail(`the emitter wrote the key ${writes(plain)} times without one and ${writes(keyed)} times with one; expected 0 and 1`);
   else {

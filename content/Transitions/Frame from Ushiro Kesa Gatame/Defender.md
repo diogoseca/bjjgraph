@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the frame escape from Ushiro Kesa Gatame. Master pressure maintenance, frame neutralization, and transition timing to maintain top control."
+description: "Stopping the Frame from Ushiro Kesa Gatame: drive your hips through their frames, move toward North-South, or attack the near arm while the far one frames."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to prevent and counter the frame escape from Ushiro Kesa Gat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Ushiro Kesa Gatame Defender",
-  "description": "Learn to prevent and counter the frame escape from Ushiro Kesa Gatame. Master pressure maintenance, frame neutralization, and transition timing to maintain top control.",
+  "description": "Stopping the Frame from Ushiro Kesa Gatame: drive your hips through their frames, move toward North-South, or attack the near arm while the far one frames.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Learn to prevent and counter the frame escape from Ushiro Kesa Gat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

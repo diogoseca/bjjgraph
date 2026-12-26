@@ -1,6 +1,6 @@
 {
   "name": "Reversal from Flattened Half Guard",
-  "description": "Master the reversal from flattened half guard in BJJ. Learn underhook-based sweeps, bridge mechanics, and timing to escape bottom and achieve top position.",
+  "description": "The Reversal from Flattened Half Guard needs the far underhook first. Then bridge diagonally to that side, using your leg hook as a lever, and follow them over.",
   "summary": "The Reversal from Flattened Half Guard is a bottom-game sweep in which the pinned half guard player wins a deep far-side underhook, then bridges diagonally off the trapped-leg hook to overturn the top player and land directly in side control.",
   "tags": [
     "bjj",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "Reversal from Flattened Half Guard Attacker",
-    "description": "Learn to execute the reversal from flattened half guard as the bottom player. Underhook mechanics, bridge timing, and sweep execution for achieving top position.",
+    "description": "Reversal from Flattened Half Guard goes straight to Side Control. Shrimp a little to win the underhook, bridge toward that side and drive through to the top.",
     "overview": "As the attacker executing this reversal, you are the bottom player in flattened half guard who has decided to pursue a direct positional reversal rather than incremental frame recovery. This offensive choice requires you to fight for an underhook from a compromised position, generate sufficient bridge power to disrupt the top player's base, and drive through the reversal with committed body mechanics. The technique demands a shift from survival mentality to offensive initiative while still operating under heavy pressure. Your success depends on winning the underhook battle, timing your bridge to coincide with the top player's static moments, and committing fully to the sweep direction once initiated. Half-measures result in energy waste and potential position loss, so the reversal must be executed with conviction once the prerequisites are established.",
     "key_principles": [
       "Win the underhook before initiating the bridge - the underhook is the non-negotiable prerequisite for any reversal attempt",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Reversal from Flattened Half Guard Defender",
-    "description": "Learn to defend and prevent the reversal from flattened half guard as the top player. Recognize sweep attempts, maintain base, and counter to advance position.",
+    "description": "On top of a flat half guard, stop Reversal from Flattened Half Guard with a whizzer, a wide post on the underhook side or hips back and a heavy crossface.",
     "overview": "As the defender against this reversal, you are the top player in flattened half guard who must prevent the bottom player from achieving a positional reversal to side control. Your primary task is recognizing the underhook acquisition that precedes every reversal attempt and addressing it before the bottom player can combine the underhook with a committed bridge. Skilled bottom players will disguise reversal setups as frame recovery attempts, making early recognition essential. Your defensive strategy operates on two levels: preventing the prerequisites from being established, and maintaining base if the bridge is initiated. The most effective defense is proactive - denying the underhook through sustained shoulder pressure and hip positioning that keeps the bottom player truly flat. When prevention fails, your reactive defense depends on posting, hip sprawling, and potentially capitalizing on the failed attempt to advance to mount.",
     "key_principles": [
       "Deny the underhook proactively through sustained crossface pressure and hip positioning that limits the bottom player's arm threading",

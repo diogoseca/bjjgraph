@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In and Face Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turn In and Face in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Turn In and Face, you hold the Buggy Choke. Sprawl and drive chest pressure to stop the turn, or follow it with your hips and insert hooks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In and Face Defender",
-  "description": "How to defend against Turn In and Face in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Turn In and Face, you hold the Buggy Choke. Sprawl and drive chest pressure to stop the turn, or follow it with your hips and insert hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

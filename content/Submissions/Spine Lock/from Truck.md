@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Spine Lock submission in BJJ. Advanced spinal compression applied from the truck and twister control positions, targeting the lumbar vertebrae."
+description: "The Spine Lock from Truck keeps hold of one leg while your hips drive into the lower back. Upper body control stops them from turning out of the bend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck",
-  "description": "Master the Spine Lock submission in BJJ. Advanced spinal compression applied from the truck and twister control positions, targeting the lumbar vertebrae.",
+  "description": "The Spine Lock from Truck keeps hold of one leg while your hips drive into the lower back. Upper body control stops them from turning out of the bend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Spine Lock from Truck", "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Spine Lock from Truck", "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@type": "DefinedTerm",
   "name": "Spine Lock from Truck",
   "description": "The Spine Lock from Truck is an advanced no-gi spinal compression submission that drives hip pressure into the opponent's lumbar spine from the 10th Planet truck position, forcing hyperextension that compels a tap to avoid disc or vertebral injury.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -144,7 +144,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - **Increase spinal curvature**: As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You ...
 
-- **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. The discomfort should build gradually unti...
+- **Hold still and wait for the tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as the...
 
 
 ### Common Mistakes
@@ -182,11 +182,11 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Create lateral movement to shift attacker's hip alignment off the lumbar spine centerline
 
-- Tap early when escape is no longer viable - spinal injuries do not provide adequate warning before permanent damage
+- Tap before the pressure comes, as soon as you cannot shift them at once - spinal injuries do not provide adequate warning before permanent damage
 
 - Use frames against the attacker's hips to prevent them from settling weight onto the lower back
 
-- Maintain breathing control despite the discomfort to prevent panic-driven movements that worsen positioning
+- Keep breathing calmly to prevent panic-driven movements, but do not sit out discomfort in the back: tap
 
 
 ### Recognition Cues
@@ -198,7 +198,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Attacker's posture becomes upright with chest elevated rather than lying flat against your back, indicating they are loading weight through their hips for compression
 
-- Sensation of your spine being forced into hyperextension or increased curvature in the lower back region, accompanied by restricted ability to breathe deeply
+- Sensation of your spine being forced into hyperextension or increased curvature in the lower back region, accompanied by restricted ability to breathe deeply: this is no longer a cue to escape, tap
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)
@@ -208,7 +208,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Lateral hip shift to displace attacker's compression alignment followed by standard Truck bottom escape sequences (granby roll, leg extraction, hip escape to guard)
 
-- Forward roll through the compression to collapse the Truck structure and recover to turtle or half guard position
+- Before the pressure is on your back: forward roll to collapse the Truck structure and recover to turtle or half guard position
 
 - Aggressive leg extraction to remove the anchor of the Truck, then immediate transition to guard recovery before attacker can re-establish control
 
@@ -221,10 +221,10 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 ## Variations
 
 
-**Twister to Spine Lock transition**: From Twister control position, if opponent defends the neck or you cannot secure the face crank, transition pressure to pure spinal compression by maintaining leg control and adjusting hip position to drive into lower back. (When to use: When opponent successfully defends Twister grip on upper body but remains trapped in leg control)
+**Twister to Spine Lock transition**: From Twister control position, if opponent defends the neck or you cannot secure the face crank, change slowly to pure spinal compression by maintaining leg control and adjusting hip position to drive into lower back. (When to use: When opponent successfully defends Twister grip on upper body but remains trapped in leg control)
 
 
-**Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If opponent is flexible or tough and doesn't tap to leg compression, maintain position and transition to spine lock by shifting hip pressure to their lower back while keeping leg secured. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)
+**Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If the leg compression brings no tap, add nothing to it: take the pressure off the calf, keep the leg secured, and move your hip pressure slowly to their lower back for the spine lock. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)
 
 
 **Electric Chair to Spine Lock**: From Electric Chair position in half guard, if sweep is defended, transition to Truck and establish spine lock by maintaining leg control while inverting opponent and applying spinal compression. (When to use: When opponent posts and prevents Electric Chair sweep, creating opportunity for back exposure)

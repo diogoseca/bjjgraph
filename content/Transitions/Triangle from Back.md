@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Back | BJJ Technique | BJJ Graph"
-description: "Learn Triangle from Back in BJJ. Step-by-step setup from Harness to Rear Triangle control. Master the leg threading sequence and chain attacks."
+description: "The Triangle from Back answers hands buried on your choking arm. Thread a leg over the shoulder from the harness and lock the head and one arm inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle from Back in BJJ. Step-by-step setup from Harness t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Back",
-  "description": "Learn Triangle from Back in BJJ. Step-by-step setup from Harness to Rear Triangle control. Master the leg threading sequence and chain attacks.",
+  "description": "The Triangle from Back answers hands buried on your choking arm. Thread a leg over the shoulder from the harness and lock the head and one arm inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Triangle from Back in BJJ. Step-by-step setup from Harness t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Back", "item": "https://bjjgraph.org/Transitions/Triangle-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Triangle from Back in BJJ. Step-by-step setup from Harness t
   "@type": "DefinedTerm",
   "name": "Triangle from Back",
   "description": "The Triangle from Back is an advanced back attack where the top player threads one leg over the opponent's defending shoulder from the harness, locking a figure-four around the head and one trapped arm to establish Rear Triangle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

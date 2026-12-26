@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete breakdown of setup, hook-elevation mechanics, counters, and defenses to come up on top."
+description: "The Underhook Sweep loads them onto your Butterfly Guard hook. Fall to your shoulder as that hook lifts, pull their far arm across and come up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep",
-  "description": "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete breakdown of setup, hook-elevation mechanics, counters, and defenses to come up on top.",
+  "description": "The Underhook Sweep loads them onto your Butterfly Guard hook. Fall to your shoulder as that hook lifts, pull their far arm across and come up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete b
   "@type": "DefinedTerm",
   "name": "Underhook Sweep",
   "description": "The Underhook Sweep is a butterfly guard reversal where the seated bottom player secures a deep underhook, loads the opponent onto a butterfly hook, and falls to the shoulder to elevate and roll them over, coming up to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

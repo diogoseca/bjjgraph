@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Lockdown Defense | BJJ Technique | BJJ Graph"
-description: "Master Back Take from Lockdown Defense in BJJ. Counter the Electric Chair with backstep technique to establish dominant back control position."
+description: "The Back Take from Lockdown Defense is for when you are on top, caught in the Electric Chair. As their hips extend, backstep your leg free and circle behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Back Take from Lockdown Defense in BJJ. Counter the Electri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Lockdown Defense",
-  "description": "Master Back Take from Lockdown Defense in BJJ. Counter the Electric Chair with backstep technique to establish dominant back control position.",
+  "description": "The Back Take from Lockdown Defense is for when you are on top, caught in the Electric Chair. As their hips extend, backstep your leg free and circle behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Back Take from Lockdown Defense in BJJ. Counter the Electri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Lockdown Defense", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Lockdown-Defense" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Back Take from Lockdown Defense in BJJ. Counter the Electri
   "@type": "DefinedTerm",
   "name": "Back Take from Lockdown Defense",
   "description": "Back Take from Lockdown Defense is a counter-offensive transition where the top player caught in the Electric Chair times a backstep against the bottom player's hip-extension commitment to clear the lockdown and circle into dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

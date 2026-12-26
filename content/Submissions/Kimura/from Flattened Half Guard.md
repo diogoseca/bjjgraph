@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Flattened Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from flattened half guard top. Expert guide covering grip capture, pressure finishing mechanics, and counter management."
+description: "The Kimura from Flattened Half Guard keeps your chest on the bottom player while you catch their far wrist, slide your far arm under the elbow and turn it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Flattened Half Guard",
-  "description": "Master the Kimura shoulder lock from flattened half guard top. Expert guide covering grip capture, pressure finishing mechanics, and counter management.",
+  "description": "The Kimura from Flattened Half Guard keeps your chest on the bottom player while you catch their far wrist, slide your far arm under the elbow and turn it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Flattened Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Flattened-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Flattened Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Flattened-Half-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
   "@type": "DefinedTerm",
   "name": "Kimura from Flattened Half Guard",
   "description": "The Kimura from Flattened Half Guard is a top-position shoulder lock that captures the bottom player's far arm in a figure-four grip while sustained chest pressure pins them flat, stripping away the hip mobility they need to defend the rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -224,7 +224,7 @@ The finishing mechanics differ from standard Kimura applications because the fla
 
 - **Initiate controlled internal rotation**: Begin rotating their forearm toward their hip using your figure-four grip as a lever. The rotation s...
 
-- **Complete the finish with hip pressure**: As you feel the shoulder reaching its rotational limit, drive your hips forward while maintaining th...
+- **Close in with your hips and hold**: When the shoulder resists, bring your hips in close, slowly, without turning the arm any further. Th...
 
 
 ### Common Mistakes
@@ -236,7 +236,7 @@ The finishing mechanics differ from standard Kimura applications because the fla
 
 - **Attempting to finish with arm strength alone rather than using hip rotation and body weight**
   - Consequence: Burns grip and arm endurance quickly, produces inconsistent finishing pressure, and allows stronger opponents to resist the rotation through muscular defense
-  - Correction: Drive the finish through hip rotation and forward pressure — your arms maintain the grip structure while your hips and body weight generate the rotational torque needed to overcome shoulder resistance
+  - Correction: Drive the finish through hip rotation and forward pressure — your arms maintain the grip structure while your hips and body weight generate the slow rotation, up to the first firm resistance in the shoulder
 
 - **Attacking the near arm instead of the far arm from crossface position**
   - Consequence: The near arm is protected by your own body position and the opponent can easily retract it beneath your chest — this also sacrifices crossface control for a low-percentage grip attempt

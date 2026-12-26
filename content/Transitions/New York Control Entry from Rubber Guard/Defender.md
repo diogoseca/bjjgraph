@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Entry from Rubber Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the New York Control entry from Rubber Guard in BJJ. Recognition cues, posture and arm-extraction defenses, and escape strategies."
+description: "Block the New York Control Entry from Rubber Guard when their leg lightens off your back. Recover posture, or free your arm while their hand is busy."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the New York Control entry from Rubber Guard in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Entry from Rubber Guard Defender",
-  "description": "How to defend the New York Control entry from Rubber Guard in BJJ. Recognition cues, posture and arm-extraction defenses, and escape strategies.",
+  "description": "Block the New York Control Entry from Rubber Guard when their leg lightens off your back. Recover posture, or free your arm while their hand is busy.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,7 +107,7 @@ description: "How to defend the New York Control entry from Rubber Guard in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

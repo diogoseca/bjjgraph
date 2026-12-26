@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step consolidation from leg drag position into stable side control with expert techniques."
+description: "Leg Drag Pass to Side Control locks in the pass. Get your crossface before letting go of the leg, then block their far hip and turn across their body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step cons
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass to Side Control",
-  "description": "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step consolidation from leg drag position into stable side control with expert techniques.",
+  "description": "Leg Drag Pass to Side Control locks in the pass. Get your crossface before letting go of the leg, then block their far hip and turn across their body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step cons
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Pass to Side Control", "item": "https://bjjgraph.org/Transitions/Leg-Drag-Pass-to-Side-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step cons
   "@type": "DefinedTerm",
   "name": "Leg Drag Pass to Side Control",
   "description": "Leg Drag Pass to Side Control is the consolidation transition in which a passer converts temporary leg-drag control into stable, scoring side control by establishing crossface and hip pressure before releasing the trapped leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

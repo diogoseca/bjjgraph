@@ -140,13 +140,13 @@ description: "Defensive guide to escaping Russian Cowboy position. Learn surviva
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Russian Cowboy Bottom",
-      "item": "https://bjjgraph.org/Positions/Russian-Cowboy-Bottom"
+      "item": "https://bjjgraph.org/Positions/Russian-Cowboy/Bottom"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "Deashi Harai",
   "summary": "Deashi Harai is a Judo foot sweep adapted for BJJ that brushes the opponent's advancing lead foot away the instant their weight commits forward, off-balancing them backward into a controlled fall to top side control.",
-  "description": "Learn Deashi Harai in BJJ. Step-by-step execution from Standing Position to Side Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "Deashi Harai is a foot sweep from standing. Time it as the opponent's weight commits to the lead leg, then follow the fall into Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -97,7 +97,7 @@
   ],
   "attacker": {
     "name": "Deashi Harai Attacker",
-    "description": "How to execute Deashi Harai in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Deashi Harai is yours to time: as their lead foot takes weight, you brush it away while your grips pull them up and back, then follow them to the mat.",
     "overview": "Deashi Harai, also known as the advanced foot sweep, is a foundational Judo technique that has been successfully integrated into modern Brazilian Jiu-Jitsu standup game. This technique exploits the opponent's forward momentum and weight transfer, using precise timing to sweep their leading leg as it advances. Unlike more forceful throws, Deashi Harai relies on perfect synchronization between grip control, body positioning, and the sweeping action of your foot against the opponent's ankle or lower shin.\n\nThe technique is particularly effective in BJJ because it requires minimal strength and maximum timing, making it accessible to practitioners of all sizes. When executed correctly, Deashi Harai creates an immediate off-balancing effect that sends the opponent backward and to the side, allowing the thrower to maintain superior grips and establish dominant top position as they follow through to the ground. The beauty of this technique lies in its subtlety—rather than forcing the opponent down, you're simply removing their base at the exact moment they commit their weight forward.\n\nIn the BJJ context, Deashi Harai serves as both a scoring takedown and a strategic tool for controlling the pace of engagement. It works exceptionally well against opponents who use aggressive forward pressure or attempt to establish collar-and-sleeve grips, as these actions naturally create the weight transfer necessary for the sweep to succeed. The technique also chains effectively with other foot sweeps and throws, creating a comprehensive standup system that keeps opponents defensive and hesitant.",
     "key_principles": [
       "Execute the sweep when opponent's weight commits forward onto their lead leg",
@@ -341,7 +341,7 @@
       },
       {
         "question": "They post a hand on the mat as they fall from your Deashi Harai. How do you adjust?",
-        "answer": "If the opponent posts their hand, your upper body grip work was insufficient. Increase the lifting and backward pull with your collar grip to elevate their posture and deny the posting hand access to the mat. If the post is already established, maintain your grips and immediately circle toward the posted arm side to collapse it, or transition to a second sweep attempt on their remaining base leg. The post indicates you need to emphasize the tsurikomi (lifting-pulling) action more aggressively in your grip work.",
+        "answer": "If the opponent posts their hand, your upper body grip work was insufficient. Increase the lifting and backward pull with your collar grip to elevate their posture and deny the posting hand access to the mat. If the hand already stands on the mat, do not press on over it: a straight arm under a fall can break. Keep your grips, hold them up a little and pull the sleeve of that arm, so that they come down on their side, or let them stand up and sweep again. The post indicates you need to emphasize the tsurikomi (lifting-pulling) action more aggressively in your grip work.",
         "answer_line": "Lift/pull collar more, deny post",
         "distractors": {
           "plausible": [
@@ -349,7 +349,7 @@
             "Switch to a different grip set"
           ],
           "trap": [
-            "Release collar and grab the wrist"
+            "Let go of both grips as they fall"
           ]
         }
       },
@@ -419,7 +419,7 @@
   },
   "defender": {
     "name": "Deashi Harai Defender",
-    "description": "How to defend against Deashi Harai in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending Deashi Harai, you strip the sleeve grip and keep your steps short. As the sweep nears your ankle, draw that foot back and shift onto your rear leg.",
     "overview": "Defending against Deashi Harai requires an understanding of the biomechanical principles that make foot sweeps effective and the ability to recognize the setup phase before the sweep arrives. Because Deashi Harai depends entirely on timing and weight distribution, the defender's primary advantage lies in disrupting the attacker's timing window and denying the weight transfer conditions that make the technique possible. Unlike defending against powerful throws where you must absorb force, Deashi Harai defense is about denying the precise conditions your opponent needs.\n\nThe defensive framework for Deashi Harai operates on three levels: prevention through grip denial and stance management, reaction through base recovery and weight redistribution when the sweep is initiated, and counter-offense through capitalizing on the attacker's commitment to create your own offensive opportunities. At the prevention level, maintaining a low athletic stance with active footwork prevents the static weight transfer the attacker needs. At the reaction level, developing the proprioceptive awareness to feel when your base is being attacked and instantly lighten or retract the targeted leg is essential. At the counter level, recognizing that the attacker's sweeping leg is temporarily non-weight-bearing creates windows for your own throws or takedowns.\n\nFor experienced practitioners, Deashi Harai defense also involves understanding the common combinations your opponent will chain when the initial sweep fails. Knowing that a defended Deashi Harai often leads to Kosoto Gari, Kouchi Gari, or Osoto Gari allows you to prepare secondary defenses and avoid being caught by follow-up attacks that exploit your defensive adjustments.",
     "key_principles": [
       "Maintain a low, dynamic stance with weight distributed across both feet to deny the single-leg weight commitment your opponent needs",

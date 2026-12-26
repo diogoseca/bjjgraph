@@ -1,7 +1,7 @@
 {
   "name": "Underhook Sweep from Pocket Half",
   "summary": "The Underhook Sweep from Pocket Half is a come-up reversal from pocket half guard bottom that converts a deep cross-back underhook plus the passer's forward pressure into a drive that lands you in side control top.",
-  "description": "Master the Underhook Sweep from Pocket Half Guard. Step-by-step guide covering deep underhook mechanics, timing windows, and counter defense for BJJ practitioners.",
+  "description": "From Pocket Half, this Underhook Sweep comes up in stages: onto your elbow, then your hand, then your knees, driving through them as they push in.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Underhook Sweep from Pocket Half Attacker",
-    "description": "Complete attacking guide for the Underhook Sweep from Pocket Half Guard. Covers setup, come-up mechanics, underhook leverage, timing, and chain attacks when the sweep is defended.",
+    "description": "The Underhook Sweep from Pocket Half needs a deep grip across their back. Shrimp slightly, rise to elbow and hand, then thrust your hips and drive over.",
     "overview": "As the attacker executing the Underhook Sweep from Pocket Half Guard, your objective is to convert your deep underhook control and pocket space into a powerful come-up sweep that lands you in side control top. The sweep relies on three integrated mechanics: underhook pulling power that controls the opponent's upper body, hip drive that generates forward momentum, and leg leverage from the half guard lock that prevents the opponent from basing out. The critical insight is that this sweep works with the opponent's pressure rather than against it - their forward weight commitment becomes the energy that powers the reversal. Your job is to time the come-up when the opponent's base is compromised, maintain underhook depth throughout the transition, and drive through to completion rather than stalling in intermediate positions.",
     "key_principles": [
       "Underhook depth determines sweep power - the deeper the grip across their back, the more control you have over their upper body rotation during the come-up",
@@ -380,7 +380,7 @@
   },
   "defender": {
     "name": "Underhook Sweep from Pocket Half Defender",
-    "description": "Complete defensive guide against the Underhook Sweep from Pocket Half Guard. Covers recognition, prevention, counter techniques, and guard passing strategies from the top position.",
+    "description": "On top against the Underhook Sweep from Pocket Half, never lean in hard while they hold the underhook. Whizzer it, sprawl your hips and keep one leg posted.",
     "overview": "As the defender against the Underhook Sweep from Pocket Half Guard, you are in the top position and your objective is to prevent the bottom player from converting their deep underhook into a successful come-up sweep. Defense begins with prevention - denying the setup conditions that make the sweep viable. The primary defensive principles center on controlling the underhook battle, maintaining wide base, and managing your weight distribution to avoid feeding forward momentum into the sweep. When the sweep attempt begins, your responses must be immediate and decisive, as the come-up builds momentum rapidly and becomes exponentially harder to stop once the bottom player reaches their knees. Understanding the sweep's mechanical requirements allows you to systematically remove the conditions needed for success.",
     "key_principles": [
       "Never commit excessive forward pressure when the opponent has a deep underhook - forward weight is the fuel that powers this sweep",

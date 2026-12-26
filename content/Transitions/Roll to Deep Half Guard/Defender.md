@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Deep Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Roll to Deep Half Guard in BJJ. Recognition cues, defensive options, and strategies for maintaining buggy choke or transitioning."
+description: "Stopping the Roll to Deep Half Guard falls to you, the choke holder. Sprawl before it builds, drop the choke for their back, or post your far leg wide."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Roll to Deep Half Guard in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Deep Half Guard Defender",
-  "description": "How to defend against Roll to Deep Half Guard in BJJ. Recognition cues, defensive options, and strategies for maintaining buggy choke or transitioning.",
+  "description": "Stopping the Roll to Deep Half Guard falls to you, the choke holder. Sprawl before it builds, drop the choke for their back, or post your far leg wide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Roll to Deep Half Guard in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Pass | BJJ Technique | BJJ Graph"
-description: "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inverted Guard to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead hand and commit to the turn, because a pause lets their leg hooks in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inver
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Pass",
-  "description": "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inverted Guard to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead hand and commit to the turn, because a pause lets their leg hooks in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inver
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cartwheel Pass", "item": "https://bjjgraph.org/Transitions/Cartwheel-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inver
   "@type": "DefinedTerm",
   "name": "Cartwheel Pass",
   "description": "The Cartwheel Pass is an athletic guard pass against inverted guards like Inverted Guard, where the top player plants their hands beside the opponent's hips and cartwheels over the elevated legs to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

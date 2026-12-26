@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Squid Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies for top players facing lapel arm wrap."
+description: "Stop a Squid Guard Entry while the lapel is still being fed. Retract your posting arm, circle it like a windshield wiper to strip the cloth or backstep."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Squid Guard Entry in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Entry Defender",
-  "description": "How to defend against Squid Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies for top players facing lapel arm wrap.",
+  "description": "Stop a Squid Guard Entry while the lapel is still being fed. Retract your posting arm, circle it like a windshield wiper to strip the cloth or backstep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Squid Guard Entry in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

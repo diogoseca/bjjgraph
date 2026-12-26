@@ -1,7 +1,7 @@
 {
   "name": "Seat Belt to Full Back Control",
   "summary": "Seat Belt to Full Back Control is the consolidation transition that converts a seat belt grip into complete, hooks-in back control, adding the hip dominance that prevents escape and scores four points in IBJJF competition.",
-  "description": "Master the Seat Belt to Full Back Control transition in BJJ. Secure hooks and consolidate dominant 4-point back position from seat belt grip for maximum control.",
+  "description": "Seat Belt to Full Back Control adds your hooks to the upper grip. The bottom hook goes inside their thigh first, then the top one inside the far thigh.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Seat Belt to Full Back Control Attacker",
-    "description": "Master hook insertion from seat belt back control. Learn systematic sequences for converting grip control into dominant 4-point back position with both hooks secured.",
+    "description": "Seat Belt to Full Back Control is built leg by leg. Keep your chest on their back, angle the leg near the mat, hook, then bring in the top foot and squeeze.",
     "overview": "As the attacker executing Seat Belt to Full Back Control, your objective is converting the upper body dominance of the seat belt grip into complete positional control by inserting both leg hooks inside the defender's thighs. The seat belt provides the structural foundation—maintaining chest-to-back pressure and preventing the defender from turning to face you—while hook insertion adds the critical hip control layer that transforms a grip-dependent position into a mechanically dominant one. The key challenge is threading each hook without creating enough space for the defender to exploit the momentary adjustment. This requires understanding the timing relationship between seat belt pressure maintenance and leg positioning, recognizing when the defender's defensive attention is occupied elsewhere, and executing hook insertion with precision rather than force.",
     "key_principles": [
       "Maintain seat belt grip integrity throughout the entire hook insertion sequence—never sacrifice upper body control for leg positioning",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Seat Belt to Full Back Control Defender",
-    "description": "Learn to prevent hook insertion from seat belt back control. Defensive protocols for knee clamping, hip movement, and exploiting the hook insertion window to escape.",
+    "description": "Denying Seat Belt to Full Back Control means knees together and feet tucked in. As a hook comes, hip out toward that side, fight the grip and guard your neck.",
     "overview": "As the defender against Seat Belt to Full Back Control, your objective is preventing the attacker from converting their seat belt grip into the complete, mechanically dominant back control position by blocking hook insertion. The attacker's seat belt grip alone, while dangerous, lacks the hip control that makes back control truly inescapable. Your window of opportunity exists during the hook insertion phase when the attacker must temporarily adjust their leg positioning, momentarily compromising their base and creating exploitable gaps in their control structure. Understanding that hook insertion is the critical transition point—not the seat belt grip itself—allows you to focus your defensive energy on the highest-value defensive actions. Your primary tools are knee clamping to physically block hook entry, timed hip escapes to exploit the insertion vulnerability window, and grip fighting to force the attacker into solving upper body problems that prevent them from focusing on hook threading.",
     "key_principles": [
       "Keep knees pressed together as the primary physical barrier against hook insertion between your thighs",

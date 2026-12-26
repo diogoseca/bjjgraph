@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Defense | BJJ Technique | BJJ Graph"
-description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Essential escape technique using hip movement to neutralize ankle lock pressure. Success: 30-65%."
+description: "Hip Rotation Defense answers Straight Ankle Lock Control. Bend the trapped knee, turn the hip so the lock loses its angle, then pull the knee out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Esse
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Defense",
-  "description": "Master Hip Rotation Defense from Straight Ankle Lock Control. Essential escape technique using hip movement to neutralize ankle lock pressure. Success: 30-65%.",
+  "description": "Hip Rotation Defense answers Straight Ankle Lock Control. Bend the trapped knee, turn the hip so the lock loses its angle, then pull the knee out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Esse
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Rotation Defense", "item": "https://bjjgraph.org/Transitions/Hip-Rotation-Defense" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Esse
   "@type": "DefinedTerm",
   "name": "Hip Rotation Defense",
   "description": "Hip Rotation Defense is the foundational escape from straight ankle lock control, rotating the hips in the direction that complicates the attacker's transition to break perpendicular alignment, relieve Achilles pressure, and open knee extraction or guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass K-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the K-Guard pass from the attacker perspective. Step-by-step guide to neutralizing inverted hooks, controlling hips, and completing the pass to side control in BJJ."
+description: "Pass K-Guard keeps your hips low and strips their grips. Drive the trapped knee down to kill the inverted hook, then handle the butterfly hook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the K-Guard pass from the attacker perspective. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass K-Guard Attacker",
-  "description": "Learn to execute the K-Guard pass from the attacker perspective. Step-by-step guide to neutralizing inverted hooks, controlling hips, and completing the pass to side control in BJJ.",
+  "description": "Pass K-Guard keeps your hips low and strips their grips. Drive the trapped knee down to kill the inverted hook, then handle the butterfly hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the K-Guard pass from the attacker perspective. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

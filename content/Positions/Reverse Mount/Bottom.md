@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Reverse Mount Bottom. Learn systematic escapes, re-guards, and survival tactics from this critical defensive position."
+description: "Reverse Mount Bottom is a survival spot. Keep your elbows tight, tuck your chin, make space with hip escapes, then turn to face them and trap a leg."
 ---
 
 
@@ -67,42 +67,42 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What happens if you staying flat on stomach without attempting to turn or create angle?",
+      "name": "What happens if you pushing at their hips or back with straight arms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Allows opponent to easily flatten defender completely, establish hooks, and transition to back control or apply rear naked choke The correct approach is: Constantly work to turn shoulders, create angles, and prevent complete flattening by keeping one shoulder off mat and hips mobile"
+        "text": "They reach behind them, take the wrist and fall into the armbar The correct approach is: Keep your elbows tight to your ribs and let your hips and feet do the moving. If you use your arms at all, use the forearm as a frame, with the elbow bent and close to your body"
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if you extending arms away from body in panic response?",
+      "name": "What happens if you lying still and waiting for them to move on?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Exposes arms to kimura attacks, arm triangles, and other submissions while eliminating defensive frames needed for escape The correct approach is: Keep elbows tight to ribs, hands protecting neck, using compact defensive posture until escape opportunity presents itself"
+        "text": "They turn round into mount or drop to side control without any trouble, and both hold you better than reverse mount does The correct approach is: Keep making small hip escapes to one side, and save the big bridge for the moment when their weight moves"
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if you failing to protect neck immediately when position is established?",
+      "name": "What happens if you bridging straight up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Allows opponent easy access to rear naked choke or other collar chokes, potentially ending match quickly The correct approach is: First action must be chin tuck with hands protecting collar/neck area, prioritizing choke defense above all other concerns"
+        "text": "They ride the bridge and land in the same place, and you have spent your strength for nothing The correct approach is: Move your hips to one side first, then bridge at an angle in that direction, so that they come down beside your center and not back on it"
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if you attempting to roll or bridge without creating necessary angles first?",
+      "name": "What happens if you turning away from them without trapping a leg?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wastes energy on ineffective escape attempts while opponent maintains control and advances position The correct approach is: Use hip movement to create angles first, then time explosive bridge or roll when opponent's weight is off-balance or shifted"
+        "text": "Your back is open, and they put the hooks in and take back control The correct approach is: Turn to face them and drive your inside knee across their thigh in the same motion. If you do end up on your knees, do not rest there: start the next escape at once"
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if you giving up and accepting the position without continuous escape attempts?",
+      "name": "What happens if you waiting until they have finished turning round?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Allows opponent to methodically advance to back control or secure submissions with minimal resistance The correct approach is: Maintain constant movement and defensive posture, looking for any opportunity to improve position even when situation appears dire"
+        "text": "The gap closes, and you are under standard mount, where they face you and can control your head and arms The correct approach is: Act in the middle of their turn, when they balance on the narrowest base: drive a knee into the gap, or bridge"
       }
     }
   ]
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Bottom",
-  "description": "Master defensive strategies from Reverse Mount Bottom. Learn systematic escapes, re-guards, and survival tactics from this critical defensive position.",
+  "description": "Reverse Mount Bottom is a survival spot. Keep your elbows tight, tuck your chin, make space with hip escapes, then turn to face them and trap a leg.",
   "disambiguatingDescription": "Often confused with Mount \u2014 Mount faces toward your opponent, not away.",
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/Reverse-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Reverse-Mount/Bottom"
     }
   ]
 }
@@ -187,11 +187,11 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
 </aside>
 <section id="overview" class="content-section">
 
-Reverse Mount Bottom is a highly defensive position where the practitioner is mounted but facing away from their opponent, with the opponent's hips on their back or lower torso. This is an extremely vulnerable position that requires immediate defensive action to prevent submissions, particularly rear naked chokes and back takes. Unlike traditional mount bottom, the defender cannot use frames or visual cues as effectively, making this position particularly dangerous.
+Reverse Mount Bottom is the place underneath: you lie flat on your back, and the other player sits on your chest or upper belly, facing your feet. Their knees press on both sides of your ribs, their feet lie near your shoulders, and their back blocks your view. It earns them no points, because a mount counts only when they face your head. It is also the loosest of the mounts: they hold neither your head nor your shoulders, and they cannot see your hands.
 
-The primary objective is rapid escape to less compromising positions through systematic hip movement, turning, and re-guarding sequences. This position often occurs during scrambles, failed takedown defenses, or when an opponent successfully transitions from turtle or other positions. The defender's back is exposed, creating immediate submission threats and eliminating the visual feedback normally available in face-to-face defensive positions.
+They seldom stay. From here they turn round into mount, drop to side control, or reach behind them for an arm that is away from your body and fall into the armbar. So your arms come first: elbows tight to your ribs, hands close to your chest, no pushing at their back. Nobody can reach your neck easily while they face away. Guard it when you turn to your knees, and when they face you again.
 
-Understanding the escape hierarchy and maintaining composure under pressure are critical for survival and eventual position improvement from this highly unfavorable state. The defender must balance immediate neck protection with continuous movement toward improved positions, never allowing the opponent to settle their weight and establish complete control.
+You have two ways out, and both begin with your hips. Escape Reverse Mount moves the hips out to one side in small steps, then adds a bridge at an angle, a turn to face them and a knee that traps a leg: half guard. Bridge from Reverse Mount moves them off to one side with one strong bridge and turns you to your knees: turtle. Both carry the same risk. If you turn away without trapping a leg, your back is open and they put the hooks in. The best moment for either is when their weight moves, above all when they begin to turn round.
 
 **Other side**: [[Positions/Reverse Mount/Top|Reverse Mount from the top]] · **Both sides**: [[Positions/Reverse Mount|Reverse Mount]]
 
@@ -223,10 +223,10 @@ Understanding the escape hierarchy and maintaining composure under pressure are 
 
 <p class="section-subtitle">What is Reverse Mount (Bottom)?</p>
 
-- Opponent's hips positioned on defender's lower back, lumbar region, or glutes with weight distributed downward through their pelvis, creating heavy pressure on the spine and restricting torso mobility
-- Defender face-down or on their side with back exposed to opponent, shoulders pressed toward mat, unable to establish visual contact or traditional defensive frames against upper body attacks from behind
-- Opponent has access to defender's back, neck, and arms from behind, with ability to establish hooks or seat belt control points without defender's direct visual awareness of hand positioning
-- Defender's hips pinned to mat with limited mobility, torso twisted or flattened with opponent controlling from superior position behind and above, eliminating traditional mount escape mechanics
+- You lie flat on your back with your shoulders on the mat, and they sit with their hips on your chest or upper belly, facing your feet
+- Their knees press against both sides of your ribs, their feet lie near or past your shoulders, and their back blocks your view of their hands
+- Their hands are on the mat or down at your hips and legs, so nobody holds your head or your shoulders
+- Your feet can still push against the mat, so you can bridge and hip escape, but the weight on your chest makes it hard to sit up or to turn before you have an angle
 
 
 </section>
@@ -237,10 +237,10 @@ Understanding the escape hierarchy and maintaining composure under pressure are 
 
 <p class="section-subtitle">What do you need before playing Reverse Mount (Bottom)?</p>
 
-- Opponent successfully achieved reverse mount through scramble, turtle attack, or failed escape attempt
-- Defender's back is exposed with opponent achieving top position from behind
-- Opponent has established hip-to-back contact with weight distribution favoring control
-- Defender is unable to face opponent or establish traditional bottom mount defensive structures
+- They got onto your chest facing your feet: from north-south, out of a scramble, or after a back take that failed
+- You are flat on your back with your shoulders on the mat
+- Their weight has settled on your chest, with both knees on the mat beside your ribs
+- You have not turned to your side yet, and none of their legs is trapped between yours
 
 
 </section>
@@ -251,13 +251,13 @@ Understanding the escape hierarchy and maintaining composure under pressure are 
 
 <p class="section-subtitle">What are the key principles for defending Reverse Mount?</p>
 
-- Immediately protect neck with chin tucked and hands defending collar/throat area to prevent rear naked choke
-- Prevent opponent from establishing hooks or seat belt control by keeping elbows tight and hips heavy
-- Create movement through hip escapes and shoulder rolls to turn into opponent and establish frames
-- Never allow opponent to flatten you completely - maintain some angle and keep trying to turn
-- Prioritize survival and escape over attempting sweeps or submissions from this inferior position
-- Use explosive bridge and turn movements to create space and opportunities to re-guard or escape to less dangerous positions
-- Keep one shoulder off the mat when possible to maintain escape options and prevent complete flattening
+- Keep your elbows tight to your ribs and your hands close to your chest: a straight arm is what their armbar needs
+- Move your hips out to one side before you bridge; a bridge straight up only drops them back in the middle
+- Go when their weight moves: when they reach for an arm, move a hand, or begin to turn round
+- Have a knee ready: when they turn round, drive it into the gap and you have half guard
+- Trap one of their legs while you turn, not after
+- Never turn away and stop there: with your back open and no leg trapped, they put the hooks in
+- Go by feel: you cannot see their hands, and they cannot see yours
 
 
 </section>
@@ -268,17 +268,17 @@ Understanding the escape hierarchy and maintaining composure under pressure are 
 
 <p class="section-subtitle">What should you do from Reverse Mount (Bottom)?</p>
 
-**If opponent is establishing seat belt control or attempting rear naked choke:**
+**If you have turned to your side and they start to take your back:**
 - Execute **[[Transitions/Hand Fighting from Back/Attacker|Hand Fighting from Back]]** → [[Positions/Turtle]] (Probability: 40%)
 - Execute **[[Transitions/Elbow Escape to Guard/Attacker|Elbow Escape to Guard]]** → [[Positions/Half Guard]] (Probability: 30%)
 
 
-**If opponent has not yet established hooks or full control:**
+**If they have only just sat down and their knees are not wide yet:**
 - Execute **[[Transitions/Bridge and Roll/Attacker|Bridge and Roll]]** → [[Positions/Half Guard]] (Probability: 45%)
 - Execute **[[Transitions/Hip Escape to Guard/Attacker|Hip Escape to Guard]]** → [[Positions/Open Guard]] (Probability: 35%)
 
 
-**If opponent is high on back with weight shifted forward:**
+**If they lean forward over your legs and their weight leaves your chest:**
 - Execute **[[Transitions/Sit Through to Guard/Attacker|Sit Through to Guard]]** → [[Positions/Turtle]] (Probability: 30%)
 - Execute **[[Transitions/Frame and Shrimp to Guard/Attacker|Frame and Shrimp to Guard]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 25%)
 
@@ -298,35 +298,35 @@ Understanding the escape hierarchy and maintaining composure under pressure are 
 
 <p class="section-subtitle">What mistakes should you avoid when defending Reverse Mount?</p>
 
-### 1. Staying flat on stomach without attempting to turn or create angle
+### 1. Pushing at their hips or back with straight arms
 
-- ❌ **Consequence**: Allows opponent to easily flatten defender completely, establish hooks, and transition to back control or apply rear naked choke
-- ✅ **Correction**: Constantly work to turn shoulders, create angles, and prevent complete flattening by keeping one shoulder off mat and hips mobile
+- ❌ **Consequence**: They reach behind them, take the wrist and fall into the armbar
+- ✅ **Correction**: Keep your elbows tight to your ribs and let your hips and feet do the moving. If you use your arms at all, use the forearm as a frame, with the elbow bent and close to your body
 
-### 2. Extending arms away from body in panic response
+### 2. Lying still and waiting for them to move on
 
-- ❌ **Consequence**: Exposes arms to kimura attacks, arm triangles, and other submissions while eliminating defensive frames needed for escape
-- ✅ **Correction**: Keep elbows tight to ribs, hands protecting neck, using compact defensive posture until escape opportunity presents itself
+- ❌ **Consequence**: They turn round into mount or drop to side control without any trouble, and both hold you better than reverse mount does
+- ✅ **Correction**: Keep making small hip escapes to one side, and save the big bridge for the moment when their weight moves
 
-### 3. Failing to protect neck immediately when position is established
+### 3. Bridging straight up
 
-- ❌ **Consequence**: Allows opponent easy access to rear naked choke or other collar chokes, potentially ending match quickly
-- ✅ **Correction**: First action must be chin tuck with hands protecting collar/neck area, prioritizing choke defense above all other concerns
+- ❌ **Consequence**: They ride the bridge and land in the same place, and you have spent your strength for nothing
+- ✅ **Correction**: Move your hips to one side first, then bridge at an angle in that direction, so that they come down beside your center and not back on it
 
-### 4. Attempting to roll or bridge without creating necessary angles first
+### 4. Turning away from them without trapping a leg
 
-- ❌ **Consequence**: Wastes energy on ineffective escape attempts while opponent maintains control and advances position
-- ✅ **Correction**: Use hip movement to create angles first, then time explosive bridge or roll when opponent's weight is off-balance or shifted
+- ❌ **Consequence**: Your back is open, and they put the hooks in and take back control
+- ✅ **Correction**: Turn to face them and drive your inside knee across their thigh in the same motion. If you do end up on your knees, do not rest there: start the next escape at once
 
-### 5. Giving up and accepting the position without continuous escape attempts
+### 5. Waiting until they have finished turning round
 
-- ❌ **Consequence**: Allows opponent to methodically advance to back control or secure submissions with minimal resistance
-- ✅ **Correction**: Maintain constant movement and defensive posture, looking for any opportunity to improve position even when situation appears dire
+- ❌ **Consequence**: The gap closes, and you are under standard mount, where they face you and can control your head and arms
+- ✅ **Correction**: Act in the middle of their turn, when they balance on the narrowest base: drive a knee into the gap, or bridge
 
-### 6. Trying to turn into opponent too quickly without establishing frames
+### 6. Stopping halfway through your own turn
 
-- ❌ **Consequence**: Turns directly into mount bottom or gives up arms for kimura/armbar without improving defensive situation
-- ✅ **Correction**: Create space with hip escapes first, establish frames on hips or knees, then turn strategically when opponent's weight allows
+- ❌ **Consequence**: They settle their weight again, and now you are half on your side with part of your back open
+- ✅ **Correction**: Once you have started, go on. If you meet resistance, keep turning and change the angle of your knee until one of their legs is trapped
 
 
 
@@ -340,28 +340,28 @@ Understanding the escape hierarchy and maintaining composure under pressure are 
 
 ### Reverse Mount Escape Flow Drill
 
-Partner establishes reverse mount with light pressure. Bottom practitioner practices continuous hip escapes, shoulder rolls, and bridging movements to escape to turtle or guard. Focus on movement patterns rather than strength. Reset when escape is achieved or opponent transitions to back control.
+Your partner sits in reverse mount with light weight. Hip escape to one side, bridge at an angle, turn to face them and trap a leg: half guard. Go slowly and change sides each time. Every third time, use the bridge to turn to your knees instead, so that you know both ways out.
 
 **Duration**: 5 minutes per round, 3-4 rounds
 
 
-### Neck Defense Under Pressure
+### Elbows In Under Pressure
 
-Bottom practitioner starts in reverse mount bottom with opponent applying moderate pressure attempting rear naked choke setup. Bottom person must defend neck with proper hand fighting, chin position, and posture while simultaneously working escape sequences. Increase pressure gradually as defensive skills improve. Focus on maintaining calm under submission threat.
+Your partner sits in reverse mount and keeps reaching behind them for your arms, without finishing the armbar. Keep your elbows on your ribs, pull back any arm they catch, and go on making small hip escapes while you do it. Your partner lets go at once when you tap.
 
 **Duration**: 3 minutes per round, 4-5 rounds
 
 
 ### Positional Sparring - Reverse Mount Survival
 
-Start in reverse mount bottom position. Bottom practitioner's goal is to escape to turtle, half guard, or full guard within 2 minutes. Top practitioner attempts to transition to back control or secure submission. Reset if submission occurs or successful escape achieved. Track escape success rate to measure improvement over time.
+Start flat on your back under reverse mount. You try to reach half guard, open guard or turtle within 2 minutes. Your partner tries to turn round to mount, to drop to side control, or to catch an arm. Start again after every escape and every change of position, and count how often you get out.
 
 **Duration**: 2-minute rounds, 6-8 rounds with different partners
 
 
 ### Progressive Resistance Bridging
 
-Partner sits in reverse mount with progressively increasing weight and control. Bottom practitioner practices explosive bridge and turn movements to create space and escape angles. Start with 50% resistance, increase to 75%, then 100% as technique improves. Focus on timing bridge with opponent's weight shifts and breathing patterns.
+Your partner sits in reverse mount and adds weight round by round. Move your hips to one side, then bridge at an angle at the moment they shift their weight or reach for something. Start with 50% resistance, go to 75%, then to 100% when the timing is right.
 
 **Duration**: 4 minutes per resistance level
 
@@ -394,9 +394,9 @@ Partner sits in reverse mount with progressively increasing weight and control. 
 - **[[Positions/Reverse Mount]]** - Sibling variant - opposite perspective of same position
 - **[[Positions/Mount]]** - Related defensive position with similar escape priorities
 - **[[Positions/Back Control]]** - Common progression if escape fails and opponent establishes hooks
-- **[[Positions/Turtle]]** - Primary escape target from reverse mount
-- **[[Positions/Half Guard]]** - Secondary escape target providing better defensive structure
-- **[[Transitions/Bridge and Roll]]** - Key escape transition technique
+- **[[Positions/Turtle]]** - Where the angled bridge takes you: on your knees, and still in need of the next escape
+- **[[Positions/Half Guard]]** - First escape target: one of their legs trapped, and a guard to play from
+- **[[Transitions/Bridge and Roll]]** - The bridge from standard mount, where they face you and an arm can be trapped
 - **[[Transitions/Elbow Escape to Guard]]** - Alternative escape technique to create space and recover guard
 - **[[Transitions/Frame and Shrimp to Guard]]** - Foundational escape movement pattern for re-guarding
 

@@ -1,7 +1,7 @@
 {
   "name": "Limp Leg Escape to Pass",
   "summary": "The Limp Leg Escape to Pass is the top player's primary counter to the Electric Chair, deliberately relaxing the trapped leg to erase the lockdown's leverage point, then extracting and chaining directly into a half-guard pass.",
-  "description": "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify lockdown pressure through deliberate leg relaxation and systematic extraction to pass.",
+  "description": "The Limp Leg Escape to Pass counters the Electric Chair. Get a crossface, relax your trapped leg fully, part their feet and pull your knee through to pass.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Limp Leg Escape to Pass Attacker",
-    "description": "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Limp Leg Escape to Pass answers the Electric Chair by not pulling. Slack muscles leave their Lockdown little to work on, so your knee can slide through.",
     "overview": "The Limp Leg Escape is the fundamental defensive technique for escaping the Electric Chair position from top half guard. When caught in the opponent's lockdown with their hips extended and splitting pressure applied, the natural instinct is to pull the trapped leg out forcefully. This approach fails because muscular tension makes the leg rigid and more susceptible to the joint manipulation that defines the Electric Chair submission. The limp leg concept reverses this paradigm by deliberately relaxing the trapped leg, reducing its diameter and making extraction significantly easier.\n\nThis escape exemplifies the counter-intuitive nature of high-level grappling defense. By removing tension from the trapped leg, the practitioner eliminates the fulcrum that the bottom player needs to create splitting pressure. A relaxed leg is harder to control and manipulate because it provides no resistance point for the lockdown's leverage mechanics. Combined with proper upper body positioning and forward pressure, the limp leg creates space for systematic extraction while neutralizing the submission threat.\n\nThe technique integrates seamlessly with standard half guard passing strategies. Once the leg is extracted through the limp leg mechanics, the top player can immediately transition to knee slice, smash pass, or other high-percentage passing sequences. Understanding this escape is essential for any practitioner facing lockdown-based half guards, as it provides the primary pathway out of an otherwise dangerous position.",
     "key_principles": [
       "Completely relax the trapped leg to reduce its circumference and eliminate the resistance point that enables lockdown leverage",
@@ -382,12 +382,12 @@
         }
       }
     ],
-    "safety_considerations": "The Limp Leg Escape carries lower injury risk than many techniques because it relies on relaxation rather than force. However, practitioners must be aware that forcing extraction through a tight lockdown with a tense leg can cause significant knee and ankle strain. Always relax the leg fully before attempting extraction. During training, communicate clearly with partners about the intensity of lockdown pressure. If you feel sharp pain in the knee or ankle during the escape attempt, tap immediately rather than forcing through. Partners should release lockdown pressure if the top player taps or indicates discomfort. Progressive resistance drilling allows the body to adapt to the position's demands safely.",
+    "safety_considerations": "The Limp Leg Escape carries lower injury risk than many techniques because it relies on relaxation rather than force. However, practitioners must be aware that forcing extraction through a tight lockdown with a tense leg can cause significant knee and ankle strain. Always relax the leg fully before attempting extraction. During training, communicate clearly with partners about the intensity of lockdown pressure. If the lockdown twists your knee or ankle and you cannot relieve it, tap immediately rather than forcing through; do not wait for sharp pain. Partners should release lockdown pressure if the top player taps or indicates discomfort. Progressive resistance drilling allows the body to adapt to the position's demands safely.",
     "clips": []
   },
   "defender": {
     "name": "Limp Leg Escape to Pass Defender",
-    "description": "How to defend against Limp Leg Escape to Pass in BJJ. Recognition cues, defensive options, and strategies to retain Electric Chair control.",
+    "description": "As the bottom player facing the Limp Leg Escape to Pass, stretch the Lockdown when their leg goes slack, dive to Deep Half Guard or hit the Old School sweep.",
     "overview": "As the bottom player in Electric Chair, your opponent's limp leg escape is the primary threat to your position. The defender's role is to maintain lockdown integrity, maximize splitting pressure, and transition to alternative attacks before the top player completes extraction. Recognizing the early stages of the escape attempt is critical because the limp leg concept works by systematically removing the tension and structural connection your lockdown depends on. Once the top player has fully relaxed the leg and begun addressing the foot triangle, recovery becomes exponentially more difficult.\n\nYour defensive framework centers on three priorities: maintaining the lockdown figure-four at all costs, preventing the top player from establishing effective crossface control, and having alternative attack pathways prepared when you sense the lockdown weakening. The most effective defense is proactive rather than reactive. Rather than waiting for the opponent to initiate extraction, you should continuously threaten sweeps and submissions that force them to address your offense instead of methodically working through the escape sequence. The Electric Chair position is inherently offensive for the bottom player, and maintaining that offensive initiative is the strongest form of defense against the limp leg escape.",
     "key_principles": [
       "Maintain constant lockdown tension by pulling your heel down and extending your hips - a tight lockdown is exponentially harder to escape than a loose one",

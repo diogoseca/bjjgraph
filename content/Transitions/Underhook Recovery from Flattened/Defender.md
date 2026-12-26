@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Recovery from Flattened Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent underhook recovery when maintaining flattened half guard top. Techniques for pressure maintenance, whizzer defense, and pass completion during opponent escape attempts."
+description: "Against Underhook Recovery from Flattened, you are on top. Drive the crossface, keep your near elbow tight and finish the pass while they are hip escaping."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Recovery from Flattened Defender",
-  "description": "Learn to prevent underhook recovery when maintaining flattened half guard top. Techniques for pressure maintenance, whizzer defense, and pass completion during opponent escape attempts.",
+  "description": "Against Underhook Recovery from Flattened, you are on top. Drive the crossface, keep your near elbow tight and finish the pass while they are hip escaping.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

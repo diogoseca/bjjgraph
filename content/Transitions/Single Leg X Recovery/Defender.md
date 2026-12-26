@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg X Recovery in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control."
+description: "Single Leg X Recovery is their try to free a leg from your Ushiro Ashi-Garami. Watch their hips, then drive your inside leg deep, take the heel or sprawl."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg X Recovery in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Recovery Defender",
-  "description": "How to defend against Single Leg X Recovery in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control.",
+  "description": "Single Leg X Recovery is their try to free a leg from your Ushiro Ashi-Garami. Watch their hips, then drive your inside leg deep, take the heel or sprawl.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Single Leg X Recovery in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

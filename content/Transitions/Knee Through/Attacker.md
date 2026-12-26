@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Knee Through pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter responses."
+description: "Knee Through drives your trapped knee straight forward, not across. Put shoulder pressure on first, stack hips behind shoulders and free the leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Knee Through pass in BJJ. Complete attacking gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through Attacker",
-  "description": "How to execute the Knee Through pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter responses.",
+  "description": "Knee Through drives your trapped knee straight forward, not across. Put shoulder pressure on first, stack hips behind shoulders and free the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Knee Through pass in BJJ. Complete attacking gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

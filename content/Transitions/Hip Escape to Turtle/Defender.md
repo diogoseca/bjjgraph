@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain body triangle and prevent Hip Escape to Turtle in BJJ. Recognition cues, retention strategies, and counter-attacks from the controlling position."
+description: "Countering Hip Escape to Turtle, you squeeze harder as they turn toward your locked leg, follow their hips and attack the neck when their hands drop."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to maintain body triangle and prevent Hip Escape to Turtle in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Turtle Defender",
-  "description": "How to maintain body triangle and prevent Hip Escape to Turtle in BJJ. Recognition cues, retention strategies, and counter-attacks from the controlling position.",
+  "description": "Countering Hip Escape to Turtle, you squeeze harder as they turn toward your locked leg, follow their hips and attack the neck when their hands drop.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to maintain body triangle and prevent Hip Escape to Turtle in 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

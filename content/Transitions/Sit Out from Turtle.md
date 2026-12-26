@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Out from Turtle | BJJ Technique | BJJ Graph"
-description: "Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, posting technique, guard recovery timing, and complete attacker-defender strategies."
+description: "A Sit Out from Turtle posts your near hand, kicks your far leg through underneath and turns your hips so you face them and pull your guard back in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sit out escape from turtle in BJJ. Learn hip rotation m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Out from Turtle",
-  "description": "Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, posting technique, guard recovery timing, and complete attacker-defender strategies.",
+  "description": "A Sit Out from Turtle posts your near hand, kicks your far leg through underneath and turns your hips so you face them and pull your guard back in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the sit out escape from turtle in BJJ. Learn hip rotation m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Out from Turtle", "item": "https://bjjgraph.org/Transitions/Sit-Out-from-Turtle" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the sit out escape from turtle in BJJ. Learn hip rotation m
   "@type": "DefinedTerm",
   "name": "Sit Out from Turtle",
   "description": "The Sit Out from Turtle is a wrestling-derived escape where the bottom player posts a hand and rotates the hips 180 degrees to thread a leg through and face the opponent, recovering guard from turtle bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

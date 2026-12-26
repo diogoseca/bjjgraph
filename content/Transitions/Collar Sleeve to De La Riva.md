@@ -27,7 +27,7 @@ description: "Transition from collar sleeve guard to De La Riva guard in BJJ. Le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Sleeve to De La Riva", "item": "https://bjjgraph.org/Transitions/Collar-Sleeve-to-De-La-Riva" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Transition from collar sleeve guard to De La Riva guard in BJJ. Le
   "@type": "DefinedTerm",
   "name": "Collar Sleeve to De La Riva",
   "description": "Collar Sleeve to De La Riva is a gi guard switch where the bottom player threads a De La Riva hook around a standing passer's lead leg and converts the sleeve grip to ankle control, trading collar-sleeve's posture break for DLR's off-balancing leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

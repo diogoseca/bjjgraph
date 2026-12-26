@@ -4,7 +4,7 @@
 
 ---
 title: "Re-flatten from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Re-flatten from Dogfight in BJJ. Learn crossface pressure, whizzer mechanics, and hip drive techniques to collapse your opponent back to half guard."
+description: "The Re-flatten from Dogfight puts a kneeling opponent flat in Half Guard. Set whizzer and crossface, drop your level, torque the whizzer and drive forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Re-flatten from Dogfight in BJJ. Learn crossface pressu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-flatten from Dogfight",
-  "description": "Master the Re-flatten from Dogfight in BJJ. Learn crossface pressure, whizzer mechanics, and hip drive techniques to collapse your opponent back to half guard.",
+  "description": "The Re-flatten from Dogfight puts a kneeling opponent flat in Half Guard. Set whizzer and crossface, drop your level, torque the whizzer and drive forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Re-flatten from Dogfight in BJJ. Learn crossface pressu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Re-flatten from Dogfight", "item": "https://bjjgraph.org/Transitions/Re-flatten-from-Dogfight" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Re-flatten from Dogfight in BJJ. Learn crossface pressu
   "@type": "DefinedTerm",
   "name": "Re-flatten from Dogfight",
   "description": "The Re-flatten from Dogfight is the top player's technique for collapsing an elevated, kneeling dogfight opponent back to flat half guard, using crossface pressure, whizzer torque, and forward hip drive to break their underhook posture.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

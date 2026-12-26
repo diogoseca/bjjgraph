@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Crab Ride | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Crab Ride in BJJ. Learn systematic techniques to strip hooks, recover guard, and prevent back takes from this critical defensive position."
+description: "The Escape from Crab Ride works from turtle: drive your hips away from their hook, peel it off with your hand and stop the second one from going in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Crab Ride in BJJ. Learn systematic techniqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Crab Ride",
-  "description": "Master the Escape from Crab Ride in BJJ. Learn systematic techniques to strip hooks, recover guard, and prevent back takes from this critical defensive position.",
+  "description": "The Escape from Crab Ride works from turtle: drive your hips away from their hook, peel it off with your hand and stop the second one from going in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape from Crab Ride in BJJ. Learn systematic techniqu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Crab Ride", "item": "https://bjjgraph.org/Transitions/Escape-from-Crab-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Escape from Crab Ride in BJJ. Learn systematic techniqu
   "@type": "DefinedTerm",
   "name": "Escape from Crab Ride",
   "description": "Escape from Crab Ride is a defensive transition from turtle bottom that strips the top player's single hook, blocks the second-hook insertion, and recovers half guard before crab ride consolidates into full back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

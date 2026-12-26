@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Electric Chair",
   "summary": "The Sweep from Electric Chair is a high-percentage lockdown half-guard reversal that exploits the position's split-or-be-swept dilemma to roll the top player over their trapped leg and arrive in dominant mount.",
-  "description": "Master the Sweep from Electric Chair in BJJ. Complete lockdown sweep guide covering setup, execution mechanics, and defensive counters for all levels.",
+  "description": "In the Sweep from Electric Chair you hold the lockdown, an underhook and their near ankle. Extend your hips, then drive them over and follow them on top.",
   "tags": [
     "bjj",
     "transition",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "Sweep from Electric Chair Attacker",
-    "description": "Master executing the Sweep from Electric Chair in BJJ. Step-by-step lockdown sweep mechanics with setup requirements, timing windows, and chain attack options.",
+    "description": "The Sweep from Electric Chair forces them to deal with the split or be rolled. Sweep as they defend, without letting the lockdown loosen at any point.",
     "overview": "The Sweep from Electric Chair is executed from bottom lockdown half guard, using the Electric Chair position's splitting pressure to create an irrecoverable off-balance that rolls the opponent directly into mount. As the attacker, your primary weapons are the coordinated lockdown tension, deep underhook leverage, and ankle control that together create a sweeping mechanism the opponent cannot resist once fully committed. Success depends on establishing all three control points before committing to the sweep, then executing a powerful hip extension that converts submission pressure into sweeping momentum. The technique rewards patience in setup and explosive commitment in execution.",
     "key_principles": [
       "Maintain lockdown tension throughout the entire sweep - any loosening allows leg extraction and sweep failure",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Sweep from Electric Chair Defender",
-    "description": "Defend and counter the Sweep from Electric Chair in BJJ. Recognition cues, defensive frameworks, and counter strategies for stopping lockdown sweeps effectively.",
+    "description": "The Sweep from Electric Chair puts a split and a roll on you at once. Press your chest in, post the far hand, whizzer the underhook and work your leg free.",
     "overview": "Defending the Sweep from Electric Chair requires early recognition of the lockdown setup and systematic counter-measures targeting the three control points that make the sweep possible. As the defender in the top position, you face the dual threat of submission and sweep, making prioritization critical. Your primary objectives are to neutralize the splitting pressure, prevent the underhook from reaching optimal depth, and work systematically to extract your trapped leg from the lockdown configuration. Success demands patience, proper forward weight distribution, and understanding that rushing the escape with explosive movements often creates worse positions than the one you are currently defending. The key insight is that every element of the Electric Chair depends on the lockdown remaining intact, so methodical lockdown breaking is your most reliable defensive strategy.",
     "key_principles": [
       "Recognize the Electric Chair setup early before all three control points are fully established",

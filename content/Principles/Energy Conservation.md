@@ -79,7 +79,7 @@ description: "Energy conservation means using structure, useful grips, and well-
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Energy Conservation", "item": "https://bjjgraph.org/Principles/Energy-Conservation"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Energy conservation means using structure, useful grips, and well-
   "@type": "DefinedTerm",
   "name": "Energy Conservation",
   "description": "Energy conservation means avoiding unnecessary tension and spending effort on movements that improve your position or address an immediate threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

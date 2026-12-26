@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-step guide covering rotation timing, knee clearance, and mount consolidation with arm trap."
+description: "Gift Wrap to Technical Mount rides their turn toward you: drop the far hook, clear their hips and post that leg over, never freeing the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Technical Mount",
-  "description": "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-step guide covering rotation timing, knee clearance, and mount consolidation with arm trap.",
+  "description": "Gift Wrap to Technical Mount rides their turn toward you: drop the far hook, clear their hips and post that leg over, never freeing the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap to Technical Mount", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-to-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-ste
   "@type": "DefinedTerm",
   "name": "Gift Wrap to Technical Mount",
   "description": "Gift Wrap to Technical Mount is a back-control advancement where the attacker rides the defender's defensive hip rotation into technical mount while keeping one arm trapped, preserving the arm-isolation advantage for higher-percentage mounted submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

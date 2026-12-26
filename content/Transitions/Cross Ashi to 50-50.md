@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi to 50-50 | BJJ Technique | BJJ Graph"
-description: "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg repositioning mechanics, grip transfers, and timing for strategic leg entanglement changes."
+description: "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into the mirror position. You give up twisting pressure for even, steadier control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg reposi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi to 50-50",
-  "description": "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg repositioning mechanics, grip transfers, and timing for strategic leg entanglement changes.",
+  "description": "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into the mirror position. You give up twisting pressure for even, steadier control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg reposi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Ashi to 50-50", "item": "https://bjjgraph.org/Transitions/Cross-Ashi-to-50-50" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg reposi
   "@type": "DefinedTerm",
   "name": "Cross Ashi to 50-50",
   "description": "Cross Ashi to 50-50 is a leg-lock transition where the top player uncrosses their outside leg from cross ashi-garami and threads it into the mirrored 50-50 entanglement, trading rotational heel-hook pressure for symmetric control and fresh attack angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

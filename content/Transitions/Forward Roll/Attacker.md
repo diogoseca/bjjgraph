@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by-step execution, setup requirements, counters, and training progressions for guard recovery."
+description: "A Forward Roll gets you up from Turtle before back control settles. With chin tucked and hands ahead, push off, roll shoulder to far hip and sit up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll Attacker",
-  "description": "How to execute the Forward Roll escape from turtle in BJJ. Step-by-step execution, setup requirements, counters, and training progressions for guard recovery.",
+  "description": "A Forward Roll gets you up from Turtle before back control settles. With chin tucked and hands ahead, push off, roll shoulder to far hip and sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

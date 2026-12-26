@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel to De La Riva in BJJ. Attacking perspective with setup, execution steps, and counters for transitioning between guard systems."
+description: "Lapel to De La Riva from Lapel Guard: angle your hips toward their near leg, hook it with your outside leg and use lapel tension to take them off balance."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Lapel to De La Riva in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to De La Riva Attacker",
-  "description": "How to execute Lapel to De La Riva in BJJ. Attacking perspective with setup, execution steps, and counters for transitioning between guard systems.",
+  "description": "Lapel to De La Riva from Lapel Guard: angle your hips toward their near leg, hook it with your outside leg and use lapel tension to take them off balance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Lapel to De La Riva in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

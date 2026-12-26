@@ -129,7 +129,7 @@ description: "Defend against the Transition to Leg Hook from Half Guard Bottom. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

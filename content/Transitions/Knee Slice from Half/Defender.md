@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Knee Slice from Half in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing the Knee Slice from Half, deny the crossface and win the underhook. A knee shield holds them off, or dive under their hips into Deep Half Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Half Defender",
-  "description": "How to defend against Knee Slice from Half in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing the Knee Slice from Half, deny the crossface and win the underhook. A knee shield holds them off, or dive under their hips into Deep Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain leg drag control by shutting down frames and hip escapes to consolidate dominant position."
+description: "Shutting down Frame and Shrimp to Guard from Leg Drag Control: collapse the shoulder frame, follow their hips with yours and keep your chest on them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp to Guard Defender",
-  "description": "How to defend against Frame and Shrimp to Guard in BJJ. Maintain leg drag control by shutting down frames and hip escapes to consolidate dominant position.",
+  "description": "Shutting down Frame and Shrimp to Guard from Leg Drag Control: collapse the shoulder frame, follow their hips with yours and keep your chest on them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

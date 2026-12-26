@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Cross Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the outside heel hook from cross ashi-garami. Recognition cues, grip fighting, escape timing, and counter-entanglement strategies."
+description: "Defending the Outside Heel Hook from Cross Ashi-Garami, flex your knee and hide the heel. Break their hand grip, or enter their legs with your free one."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
     {
       "@type": "HowToStep",
       "name": "Counter-entanglement entry—thread your free leg into the attacker's leg configuration to enter your own ashi-garami control",
-      "text": "When the attacker's inside leg becomes exposed during a grip change or positional adjustment, or when they overcommit to the heel hook finish If successful: Establishes your own leg entanglement control, converting a purely defensive situation into a neutral or favorable exchange",
+      "text": "When the attacker's inside leg becomes exposed during a grip change or positional adjustment and nobody holds your heel; once it is held, do not race them If successful: Establishes your own leg entanglement control, converting a purely defensive situation into a neutral or favorable exchange",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
       "name": "What is the safest way to tap to the outside heel hook from cross ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap verbally first by clearly saying 'tap' since your hands may be engaged in grip fighting. Simultaneously tap physically with your free hand on the attacker's body or the mat. If both hands are trapped, use your free foot to tap the mat or the attacker's body. The critical timing is to tap before or at the moment rotation begins with a locked grip—once the ligaments are loaded, any delay increases injury risk. Never try to tough out a locked heel hook in training. Tap early and reset."
+        "text": "Tap verbally first by clearly saying 'tap' since your hands may be engaged in grip fighting. Simultaneously tap physically with your free hand on the attacker's body or the mat. If both hands are trapped, use your free foot to tap the mat or the attacker's body. The critical timing is to tap before or at the moment rotation begins with a locked grip—once the ligaments are loaded, any delay increases injury risk. Never try to tough out a locked heel hook. Tap early and reset."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Cross Ashi-Garami Defender",
-  "description": "Learn to defend the outside heel hook from cross ashi-garami. Recognition cues, grip fighting, escape timing, and counter-entanglement strategies.",
+  "description": "Defending the Outside Heel Hook from Cross Ashi-Garami, flex your knee and hide the heel. Break their hand grip, or enter their legs with your free one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }
@@ -185,7 +185,7 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
 
 Defending the outside heel hook from cross ashi-garami requires a layered approach that begins with immediate recognition and escalates through grip fighting, positional escape, and counter-entanglement options. The cross ashi configuration gives the attacker superior hip control compared to standard ashi-garami, which means the defender's window for effective action is narrower and the consequences of delayed response are more severe. The primary defensive priority is preventing the attacker from establishing a deep heel cup grip—once both hands are locked on the heel with elbows tight, the submission is nearly inescapable and the only safe option is to tap.
 
-Successful defense requires calm, systematic decision-making under pressure. The defender must resist the urge to make explosive rotational escapes, which often feed directly into the heel hook's finishing mechanics. Instead, the focus should be on maintaining a flexed knee (boot defense), aggressive hand fighting to prevent grip establishment, and recognizing escape windows that appear during the attacker's positional adjustments. Counter-entanglement entries—threading into your own ashi-garami control—provide the highest-reward defensive option when the attacker overcommits to the finish.
+Successful defense requires calm, systematic decision-making under pressure. The defender must resist the urge to make explosive rotational escapes, which often feed directly into the heel hook's finishing mechanics. Instead, the focus should be on maintaining a flexed knee (boot defense), aggressive hand fighting to prevent grip establishment, and recognizing escape windows that appear during the attacker's positional adjustments. Counter-entanglement entries—threading into your own ashi-garami control—provide the highest-reward defensive option while no hand holds your heel; once they hold it, do not race them.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
@@ -276,7 +276,7 @@ Successful defense requires calm, systematic decision-making under pressure. The
 
 ### 3. Counter-entanglement entry—thread your free leg into the attacker's leg configuration to enter your own ashi-garami control
 
-- **When to use**: When the attacker's inside leg becomes exposed during a grip change or positional adjustment, or when they overcommit to the heel hook finish
+- **When to use**: When the attacker's inside leg becomes exposed during a grip change or positional adjustment and nobody holds your heel; once it is held, do not race them
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Establishes your own leg entanglement control, converting a purely defensive situation into a neutral or favorable exchange
 - **Risk**: If timed poorly, you may expose your trapped leg further by loosening your defensive configuration. Only attempt when a clear opening exists.
@@ -306,7 +306,7 @@ Successful defense requires calm, systematic decision-making under pressure. The
 
 ### → [[Positions/Closed Guard]]
 
-Execute a counter-entanglement entry when the attacker overcommits to the heel hook finish and their inside hook becomes shallow. Thread your free leg to establish your own ashi-garami control, then use the positional exchange to recover to a neutral guard position.
+Execute a counter-entanglement entry while the attacker is still reaching for the heel and their inside hook becomes shallow. Thread your free leg to establish your own ashi-garami control, then use the positional exchange to recover to a neutral guard position.
 
 
 
@@ -358,7 +358,7 @@ Partner attempts to establish heel cup grip at progressive resistance (50-80%). 
 Partner alternates between tight cross ashi control and deliberate positional adjustments that create escape openings. Practice recognizing the window and executing immediate escape—leg extraction, counter-entanglement, or sit-up escape. 5-minute rounds with partner varying the timing of openings.
 
 **Phase 4: Live Defensive Sparring** - Full defensive sequence under live conditions
-Start in cross ashi-garami bottom against a partner attacking heel hooks at 70-90% intensity. Apply the complete defensive layering—boot defense, hand fighting, frame management, escape timing—under realistic pressure. Focus on surviving, escaping, or tapping safely. 3-minute rounds.
+Start in cross ashi-garami bottom against a partner attacking heel hooks at 70-90% intensity. Apply the complete defensive layering—boot defense, hand fighting, frame management, escape timing—under realistic pressure. Focus on surviving, escaping, or tapping safely. 3-minute rounds. In live rounds too the attacker stops at the first resistance, and you tap as soon as the heel turns.
 
 
 

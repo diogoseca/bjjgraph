@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Pocket Half Pass in BJJ. Step-by-step guide to completing the guard pass from pocket half guard top using systematic pressure, leg extraction, and side control consolidation."
+description: "The Pocket Half Pass needs them flat first. Keep pulling on the underhook, rotate your trapped foot out, drop your hips to theirs and hold the crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Pocket Half Pass in BJJ. Step-by-step guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Pass Attacker",
-  "description": "Master executing the Pocket Half Pass in BJJ. Step-by-step guide to completing the guard pass from pocket half guard top using systematic pressure, leg extraction, and side control consolidation.",
+  "description": "The Pocket Half Pass needs them flat first. Keep pulling on the underhook, rotate your trapped foot out, drop your hips to theirs and hold the crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Pocket Half Pass in BJJ. Step-by-step guide t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

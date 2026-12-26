@@ -4,7 +4,7 @@
 
 ---
 title: "Scramble to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Scramble to Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Scramble to Guard out of Twister Control waits for their adjustments or submission tries. Tuck your chin, free the trapped leg, turn and set your frames."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Scramble to Guard in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scramble to Guard Attacker",
-  "description": "How to execute Scramble to Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Scramble to Guard out of Twister Control waits for their adjustments or submission tries. Tuck your chin, free the trapped leg, turn and set your frames.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Scramble to Guard in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

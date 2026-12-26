@@ -1,6 +1,6 @@
 {
   "name": "Russian Lasso Sweep",
-  "description": "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-step execution guide covering grips, hip mechanics, and sweep timing for side control.",
+  "description": "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Collar and sleeve grips pull while your other leg pushes their hip, tipping them over.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Russian Lasso Sweep Attacker",
-    "description": "Complete attacking guide for the Russian Lasso Sweep. Master grip sequences, hip mechanics, and rotational timing to execute this high-percentage sweep from Russian Leg Lasso guard into dominant side control.",
+    "description": "The Russian Lasso Sweep needs the deep lasso, a far collar grip and a sleeve. Break their posture, lift your hips and pull sideways as your other leg pushes.",
     "overview": "The Russian Lasso Sweep from the attacker's perspective demands precise coordination of the lasso fulcrum, collar grip pull, and hip elevation to generate the rotational force that topples the opponent. The sweeper must first establish the three-point control system—deep lasso, far-side collar grip, and sleeve control—then systematically break the opponent's posture through grip fighting before exploiting the momentary weight displacement. The sweep's effectiveness relies on the fulcrum principle: the lasso leg creates the pivot point while the collar grip directs the force vector and the non-lasso leg provides the secondary push that completes the rotation. Success requires loading the sweep before committing—rushing the rotation without proper posture disruption results in the opponent simply basing out and settling their weight.",
     "key_principles": [
       "Use the lasso as an active fulcrum by driving the lasso leg upward during the sweep to amplify rotational force rather than treating it as a passive hold",
@@ -371,7 +371,7 @@
   },
   "defender": {
     "name": "Russian Lasso Sweep Defender",
-    "description": "Complete defensive guide against the Russian Lasso Sweep. Learn recognition cues, prevention strategies, and recovery techniques when facing this rotational sweep from Russian Leg Lasso guard.",
+    "description": "Facing the Russian Lasso Sweep, strip the collar grip with both hands, sprawl your hips back or post your free hand on the side they are tipping you to.",
     "overview": "Defending the Russian Lasso Sweep requires early recognition of the setup conditions and systematic prevention of the mechanical advantages that make the sweep possible. The defender—the top player caught in the Russian Leg Lasso—must maintain upright posture with hips back, aggressively fight to prevent or break the collar grip that provides directional control, and position their base wide enough to resist the rotational forces the sweep generates. Understanding the fulcrum principle behind the sweep allows intelligent defenders to position themselves where the lasso's mechanical advantage is neutralized rather than trying to muscle through the sweep once it is loaded. Prevention is far more energy-efficient than recovery—once the sweeper has broken your posture and loaded all three control points, the sweep becomes extremely difficult to stop through strength alone.",
     "key_principles": [
       "Maintain upright posture with hips driven back to prevent the forward weight shift that the sweep mechanics require to function",

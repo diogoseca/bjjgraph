@@ -1,7 +1,7 @@
 {
   "name": "Standing Rear Clinch",
   "slug": "standing-rear-clinch",
-  "description": "Master Standing Rear Clinch in BJJ. Dominant back control from standing with 70% takedown success. Complete guide covering control mechanics and transitions.",
+  "description": "Standing Rear Clinch is back control on the feet, chest to back. One player looks for the takedown, the other has to guard the neck and break the grip.",
   "variant_uniqueness": "Standing elevation enables explosive takedowns",
   "summary": "Standing Rear Clinch is a dominant standing control position in which one grappler attaches chest-to-back behind a standing opponent—via seatbelt, body lock, or collar ties—to set up rear takedowns, back control, and standing chokes.",
   "overview": "Bridging the worlds of wrestling and Brazilian Jiu-Jitsu, the Standing Rear Clinch is where the takedown phase and the back-attack game overlap, rewarding the grappler who can convert chest-to-back contact into a finish before the action reaches the mat. The controlling player attaches behind a standing opponent and secures a body lock, seatbelt, or collar-tie configuration to dictate when and how the engagement hits the ground. The standing variant offers unique tactical advantages over ground-based back control, letting the controlling player set the pace of the transition while maintaining dominant positional control.\n\nStrategically, Standing Rear Clinch provides multiple advancement pathways including rear takedowns like mat returns or back steps to establish back control on the ground, bodylock passes if the opponent sits to guard, or standing submission attacks. The position requires sophisticated weight distribution management, hip positioning, and grip fighting to prevent opponents from hand fighting free or executing reversal techniques. Understanding these mechanics is essential for competitors who want to control the pace of standing exchanges and systematically advance to more dominant positions.\n\nThe Standing Rear Clinch holds particular importance in no-gi grappling and MMA contexts where wrestling-based positions dominate the standing phase, though it remains highly relevant in gi competition where collar and sleeve grips integrate with traditional bodylock and seatbelt controls. Mastery allows practitioners to neutralize guard pullers, force action in stalling situations, and create scoring opportunities through takedowns and back exposure while maintaining offensive initiative throughout the standing phase.",
@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Standing Rear Clinch Top",
-    "description": "Master Standing Rear Clinch in BJJ. Dominant back control from standing with 70% takedown success. Complete guide covering control mechanics and transitions.",
+    "description": "Standing Rear Clinch Top keeps the chest on the back and the hips a little to the side. Lock a seat belt or a body lock, then bring them down to the mat.",
     "tags": [
       "bjj",
       "position",
@@ -540,7 +540,7 @@
   },
   "bottom": {
     "name": "Standing Rear Clinch Bottom",
-    "description": "Escape the Standing Rear Clinch in BJJ. Defensive guide to surviving standing back exposure: defend the neck, fight hands, lower your base, and switch or turn to face your opponent.",
+    "description": "Standing Rear Clinch Bottom means they are behind you while you stand. Guard the neck, fight the hands, bend your knees and step sideways, not forward.",
     "tags": [
       "bjj",
       "position",

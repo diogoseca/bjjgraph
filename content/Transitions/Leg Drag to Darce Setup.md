@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Darce Setup | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag to Darce Setup transition. Step-by-step execution when opponent turtles from leg drag. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Leg Drag to Darce Setup starts as the opponent turtles out of the leg drag. Let the shoulder go, thread the choking arm and lock the grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag to Darce Setup transition. Step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Darce Setup",
-  "description": "Master the Leg Drag to Darce Setup transition. Step-by-step execution when opponent turtles from leg drag. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Leg Drag to Darce Setup starts as the opponent turtles out of the leg drag. Let the shoulder go, thread the choking arm and lock the grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Drag to Darce Setup transition. Step-by-step execut
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Darce Setup", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Darce-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Leg Drag to Darce Setup transition. Step-by-step execut
   "@type": "DefinedTerm",
   "name": "Leg Drag to Darce Setup",
   "description": "Leg Drag to Darce Setup is a transitional attack that exploits an opponent's turtle escape from leg drag control, threading the choking arm under their near armpit and across the neck to establish Darce Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1025,7 +1025,7 @@
   {
    "id": "boot-loading",
    "area": "Loading and errors",
-   "name": "Loading the graph… (spinner over an empty dark map)",
+   "name": "Loading the graph… (said to a screen reader; on the screen the outline of the map, faint)",
    "reach": "Open bjjgraph.org/ (or any app page). It shows until the graph file is fetched and ingested.",
    "needs": "",
    "drawnBy": "neural/src/xdc-template.html:loaderRef (hidden by neural/src/app.src.jsx:boot)",

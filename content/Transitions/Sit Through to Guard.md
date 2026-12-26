@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through to Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sit Through to Guard escape from turtle. Complete guide with setup, execution steps, timing cues, and defensive counters for all levels."
+description: "The Sit Through to Guard posts your near hand, frames with the far arm and threads your near leg through, so you turn to face them and close a guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sit Through to Guard escape from turtle. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through to Guard",
-  "description": "Master the Sit Through to Guard escape from turtle. Complete guide with setup, execution steps, timing cues, and defensive counters for all levels.",
+  "description": "The Sit Through to Guard posts your near hand, frames with the far arm and threads your near leg through, so you turn to face them and close a guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sit Through to Guard escape from turtle. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Through to Guard", "item": "https://bjjgraph.org/Transitions/Sit-Through-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sit Through to Guard escape from turtle. Complete guide
   "@type": "DefinedTerm",
   "name": "Sit Through to Guard",
   "description": "The Sit Through to Guard is a turtle-bottom escape where the bottom player posts an arm, frames against the opponent's forward pressure, and threads the near leg through to rotate from a four-point base into half guard or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

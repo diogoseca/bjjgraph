@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the guard pull from combat base bottom in BJJ. Step-by-step execution for breaking posture, closing distance, and establishing closed guard control."
+description: "Pulling guard from Combat Base starts with grips on the kneeling passer. Break their posture, hip out at an angle and wrap your legs into Closed Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the guard pull from combat base bottom in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Combat Base Attacker",
-  "description": "Master the guard pull from combat base bottom in BJJ. Step-by-step execution for breaking posture, closing distance, and establishing closed guard control.",
+  "description": "Pulling guard from Combat Base starts with grips on the kneeling passer. Break their posture, hip out at an angle and wrap your legs into Closed Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the guard pull from combat base bottom in BJJ. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

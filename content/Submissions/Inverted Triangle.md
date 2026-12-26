@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle | BJJ Submission Family | BJJ Graph"
-description: "Master the Inverted Triangle choke in BJJ. Complete guide covering setup from guard and scrambles, perpendicular finishing mechanics, and defensive counters."
+description: "The Inverted Triangle is a choke from a reversed angle. Your legs catch one of their arms across their own neck, often after a missed armbar or in a scramble."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Triangle choke in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Inverted Triangle",
-  "description": "Master the Inverted Triangle choke in BJJ. Complete guide covering setup from guard and scrambles, perpendicular finishing mechanics, and defensive counters.",
+  "description": "The Inverted Triangle is a choke from a reversed angle. Your legs catch one of their arms across their own neck, often after a missed armbar or in a scramble.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inverted Triangle choke in BJJ. Complete guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Triangle", "item": "https://bjjgraph.org/Submissions/Inverted-Triangle" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Inverted Triangle choke in BJJ. Complete guide covering
   "@type": "DefinedTerm",
   "name": "Inverted Triangle",
   "description": "The Inverted Triangle is a figure-four blood choke applied from a reversed, perpendicular body angle — often off a failed armbar, turtle, or scramble — that traps one of the opponent's own arms across their neck to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

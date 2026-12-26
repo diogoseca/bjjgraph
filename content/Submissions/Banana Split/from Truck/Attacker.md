@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details."
+description: "The Banana Split from Truck works by opposing forces. The twister hook anchors the near leg while you draw the other away. When the legs resist, hold there."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Pressure",
-      "text": "Continue to increase the leg split by pulling the far leg while driving the twister-hooked near leg in the opposite direction. The widening split and your hip rotation should create a banana-like bend across the opponent's hips and lower back. The submission comes from overstretching the groin, hip adductors, and lower back simultaneously. Apply pressure slowly over 5-7 seconds minimum, watching carefully for tap signals. Never jerk or spike the pressure - there is no structural limit before tissue tears.",
+      "text": "Continue to increase the leg split by pulling the far leg while driving the twister-hooked near leg in the opposite direction. The widening split and your hip rotation should create a banana-like bend across the opponent's hips and lower back. The submission comes from overstretching the groin, hip adductors, and lower back simultaneously. Apply pressure slowly over 5-7 seconds minimum, watching carefully for tap signals. Never jerk or spike the pressure. At the first firm resistance in the groin or the hips stop the split, hold there and wait for the tap - there is no structural limit before tissue tears.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "name": "What is the minimum time to take applying banana split pressure in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A minimum of 5-7 seconds with slow, progressive pressure application. The banana split targets muscle groups that can tear rapidly if pressure is applied too quickly. Unlike joint locks where you feel structural limits, compression submissions like the banana split create intense muscular pain that requires gradual application to allow safe tapping. Never spike or jerk the pressure."
+        "text": "A minimum of 5-7 seconds with slow, progressive pressure application. The banana split targets muscle groups that can tear rapidly if pressure is applied too quickly. Compression submissions like the banana split create intense muscular pain that requires gradual application to allow safe tapping. Never spike or jerk the pressure."
       }
     },
     {
@@ -79,7 +79,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "name": "What are the primary anatomical structures affected by the banana split submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The banana split primarily targets the hip adductors, groin complex, and lower back through forced leg splitting and spinal extension. The groin complex includes the gracilis and the adductor longus, brevis, and magnus. It creates compression and overstretching of these muscle groups rather than attacking specific joints, working by exceeding the opponent's flexibility limits in hip abduction, which vary significantly between individuals."
+        "text": "The banana split primarily targets the hip adductors, groin complex, and lower back through forced leg splitting and spinal extension. The groin complex includes the gracilis and the adductor longus, brevis, and magnus. It creates compression and overstretching of these muscle groups rather than attacking specific joints, working up to the opponent's flexibility limit in hip abduction, which varies significantly between individuals."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck Attacker",
-  "description": "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details.",
+  "description": "The Banana Split from Truck works by opposing forces. The twister hook anchors the near leg while you draw the other away. When the legs resist, hold there.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Banana Split from Truck",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck/Attacker"
     }
   ]
 }
@@ -311,8 +311,8 @@ The Banana Split from Truck requires establishing opposing forces on the opponen
 2. **Isolate the Far Leg**: Reach across with both hands to grab the opponent's free far leg at the ankle, knee, or lower thigh and pull it toward you, away from the twister-hooked leg. With the near leg already pinned by your hook, your hands only need to manage the one free leg. The goal is to prevent them from posting or establishing a wide base. This isolation is critical for the splitting mechanics to function and must be secured before loading pressure. (Timing: 1-2 seconds)
 3. **Create the Splitting Angle**: While maintaining the twister hook on the near leg, begin to pull the far leg toward you and away from their body. Simultaneously, drive the twister-hooked leg in the opposite direction by extending your hooking leg and rotating your hips. Your body position between their thighs should create the wedge that forces their legs apart. Stay tight to their hips and lower back to prevent them from rolling out of the truck to relieve the stretch. (Timing: 3-4 seconds)
 4. **Anchor the Hips and Prevent the Roll**: Keep your hips and shoulders glued to the opponent's lower back and hip line so they cannot roll, granby, or spin out of the truck to relieve pressure. From the truck your control is on their hips and trapped leg rather than their upper body; staying connected to the hips is essential for maintaining the submission structure and gives you the platform that amplifies the leg split. If they try to turn, follow their hips and re-square before continuing. (Timing: 1-2 seconds)
-5. **Extend the Twister-Hook Leg and Increase Split**: Straighten and extend your twister-hook leg while rotating your hips, driving the trapped leg away as your hands pull the far leg in the opposite direction. This opposing extension creates the additional splitting pressure, using your torso as a wedge between their thighs. The pressure should be applied progressively, not explosively. Monitor partner for tap signals as groin pressure increases rapidly once the split angle opens past their flexibility threshold. (Timing: 2-3 seconds)
-6. **Apply Finishing Pressure**: Continue to increase the leg split by pulling the far leg while driving the twister-hooked near leg in the opposite direction. The widening split and your hip rotation should create a banana-like bend across the opponent's hips and lower back. The submission comes from overstretching the groin, hip adductors, and lower back simultaneously. Apply pressure slowly over 5-7 seconds minimum, watching carefully for tap signals. Never jerk or spike the pressure - there is no structural limit before tissue tears. (Timing: 5-7 seconds minimum)
+5. **Extend the Twister-Hook Leg and Increase Split**: Straighten and extend your twister-hook leg while rotating your hips, driving the trapped leg away as your hands pull the far leg in the opposite direction. This opposing extension creates the additional splitting pressure, using your torso as a wedge between their thighs. The pressure should be applied progressively, not explosively. Monitor partner for tap signals as groin pressure increases rapidly once the split angle opens past their flexibility threshold. (Timing: Slowly, no faster than step 6)
+6. **Apply Finishing Pressure**: Continue to increase the leg split by pulling the far leg while driving the twister-hooked near leg in the opposite direction. The widening split and your hip rotation should create a banana-like bend across the opponent's hips and lower back. The submission comes from overstretching the groin, hip adductors, and lower back simultaneously. Apply pressure slowly over 5-7 seconds minimum, watching carefully for tap signals. Never jerk or spike the pressure. At the first firm resistance in the groin or the hips stop the split, hold there and wait for the tap - there is no structural limit before tissue tears. (Timing: 5-7 seconds minimum)
 
 
 </section>
@@ -353,7 +353,7 @@ The Banana Split from Truck requires establishing opposing forces on the opponen
 ### 1. Applying splitting pressure too quickly or explosively
 
 - **Consequence**: High risk of causing groin muscle tears or severe strains before partner can tap
-- **Correction**: Always apply pressure progressively over minimum 5-7 seconds. The banana split should feel like slowly increasing discomfort, not sudden pain. Communication with training partners is essential.
+- **Correction**: Always apply pressure progressively over minimum 5-7 seconds. Do not use your partner's discomfort as the gauge: as soon as the legs resist, hold there and wait for the tap. Communication with training partners is essential.
 
 ### 2. Failing to stay connected to the opponent's hips before loading the split
 
@@ -394,13 +394,13 @@ The Banana Split from Truck requires establishing opposing forces on the opponen
 Practice the full entry sequence from the truck without applying any finishing pressure. Focus on seating a deep twister hook, isolating the far leg with multiple grip options, and creating the correct wedge angle with your body. Partner remains passive. Build muscle memory for the grip sequence and body positioning over 2-3 sessions.
 
 **Phase 2: Controlled Splitting With Communication** - Progressive pressure application and partner communication
-Apply light splitting pressure while maintaining constant verbal communication with your training partner about their comfort level and flexibility limits. Practice the 5-7 second progressive pressure application and immediate release on tap. Develop sensitivity for recognizing breaking point indicators. Partner provides feedback on pressure quality.
+Apply light splitting pressure while maintaining constant verbal communication with your training partner about their comfort level and flexibility limits. Practice the 5-7 second progressive pressure application and immediate release on tap. Learn to feel the first firm resistance, and stop there. Partner provides feedback on pressure quality.
 
 **Phase 3: Counter Recognition and Chains** - Defending common escapes and transitioning to alternative attacks
 Partner provides moderate resistance and attempts specific counters (squaring out, leg extraction, rolling/granby escape). Practice maintaining control through defensive reactions and transitioning to the calf slicer, back take, or other truck attacks when the banana split is defended. Develop the ability to chain submissions from the truck.
 
 **Phase 4: Live Positional Sparring** - Competition-realistic application and timing
-Positional sparring starting from the truck. Work to establish and finish the banana split against full resistance while maintaining safety awareness. Practice recognizing when to commit to the finish versus when to transition to alternative truck attacks. Develop timing for isolating the far leg during live exchanges.
+Positional sparring starting from the truck. Work to establish and finish the banana split against full resistance while maintaining safety awareness. Practice recognizing when to commit to the finish versus when to transition to alternative truck attacks. Develop timing for isolating the far leg during live exchanges. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

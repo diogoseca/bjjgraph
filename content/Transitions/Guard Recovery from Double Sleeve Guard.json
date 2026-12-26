@@ -1,7 +1,7 @@
 {
   "name": "Guard Recovery from Double Sleeve Guard",
   "summary": "Guard Recovery from Double Sleeve Guard is a defensive transition where the bottom player, after sleeve grips are stripped, retracts the legs and closes guard around the passer's torso before they can establish combat base or complete a pass.",
-  "description": "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-step guide covering grip transitions, leg retraction, and closed guard reestablishment.",
+  "description": "Guard Recovery from Double Sleeve Guard is for stripped grips: pull your near leg back, use any sleeve still held and lock your ankles behind them.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Double Sleeve Guard Attacker",
-    "description": "Learn to recover closed guard from double sleeve guard as the bottom player in BJJ. Complete guide covering grip transition, leg retraction, and closed guard reestablishment when sleeve control is compromised.",
+    "description": "When your Double Sleeve Guard grips get stripped, Guard Recovery keeps any sleeve left, retracts the near leg and swings the far one around them.",
     "overview": "As the bottom player in double sleeve guard, your primary threat comes from the opponent breaking your bilateral sleeve grips and collapsing the distance that your open guard relies on. When one or both grips fail, your extended legs lose their primary control mechanism and the opponent can advance past your feet-on-hips or bicep frames. Guard recovery requires a rapid transition from the distance-based sleeve control game to a close-range closed guard position. You must retract your legs from their extended pushing position, use your remaining grip and hip movement to prevent the passer from establishing combat base, and close your guard around their torso before they can consolidate a passing position. The critical window for this recovery is narrow—once the opponent strips both grips and drives forward, you have approximately two to three seconds before they advance past your leg barriers entirely.",
     "key_principles": [
       "Recognize grip failure immediately and begin recovery before both sleeves are stripped—do not wait to reestablish broken grips under pressure",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Double Sleeve Guard Defender",
-    "description": "Prevent guard recovery from double sleeve guard as the top player in BJJ. Guide to maintaining passing advantage through grip stripping, pressure advancement, and guard closure prevention.",
+    "description": "Guard Recovery from Double Sleeve Guard begins as you strip the grips. Drive through the middle, or catch the ankles as they draw back and steer them aside.",
     "overview": "As the top player against double sleeve guard, your opponent's guard recovery attempt represents the critical transition point between their open guard retention and your passing success. When you strip one or both sleeve grips, you have a narrow window to advance past the bottom player's legs before they can retract and close guard. Your objective is to capitalize on grip failure by immediately driving forward with passing pressure, preventing the hip escape that creates guard closure angle, and either establishing combat base for systematic passing or completing a pass before the bottom player can reorganize their leg barriers. Understanding the bottom player's recovery mechanics—grip retention priority, leg retraction timing, and hip escape direction—allows you to exploit each phase of their recovery sequence rather than simply chasing their legs.",
     "key_principles": [
       "Strip grips aggressively and advance immediately—the two-to-three-second window after grip failure is your highest-percentage passing opportunity",

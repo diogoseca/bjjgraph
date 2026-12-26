@@ -27,7 +27,7 @@ description: "Moving to North-South after a Buggy Choke requires the top player 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Buggy Choke to North-South", "item": "https://bjjgraph.org/Transitions/Buggy-Choke-to-North-South" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Moving to North-South after a Buggy Choke requires the top player 
   "@type": "DefinedTerm",
   "name": "Buggy Choke to North-South",
   "description": "Moving to North-South after a Buggy Choke requires the top player to clear the bottom player's head-and-arm loop before establishing the next control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

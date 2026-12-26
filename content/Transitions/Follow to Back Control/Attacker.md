@@ -4,7 +4,7 @@
 
 ---
 title: "Follow to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Follow to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami."
+description: "Follow to Back Control begins once they commit to turning away. Uncross your legs, chase with your hips, take the seat belt, then add one hook at a time."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Follow to Back Control in BJJ. Attacking perspectiv
     {
       "@type": "HowToStep",
       "name": "Flatten and insert top hook",
-      "text": "Use chest pressure and the bottom hook to flatten opponent onto their side or belly. As they flatten, thread your top hook inside their top thigh. Lock both ankles together or triangle your legs for maximum control consolidation.",
+      "text": "Use chest pressure and the bottom hook to flatten opponent onto their side or belly. As they flatten, thread your top hook inside their top thigh. Keep both hooks in, feet never crossed, or lock a body triangle for maximum control consolidation.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "How to execute Follow to Back Control in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Follow to Back Control Attacker",
-  "description": "How to execute Follow to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami.",
+  "description": "Follow to Back Control begins once they commit to turning away. Uncross your legs, chase with your hips, take the seat belt, then add one hook at a time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Follow to Back Control in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -232,7 +232,7 @@ Success depends on three sequential priorities: follow with hips to eliminate sp
 3. **Follow with hips**: Drive your hips forward and around to follow opponent's rotation. Your pelvis should track their hip movement, staying connected to their body rather than reaching with your arms. Hip-to-hip connection prevents space creation.
 4. **Establish seat belt**: As your chest arrives at their upper back, immediately secure the seat belt grip with one arm over their shoulder and one under their opposite armpit. Clasp hands together tightly at their sternum level. Over-arm should be on the choking side.
 5. **Insert bottom hook**: With seat belt secured, insert your bottom hook (the leg closest to the mat) by threading your instep inside their bottom thigh. This hook controls their hip rotation and prevents them from completing a granby roll to escape.
-6. **Flatten and insert top hook**: Use chest pressure and the bottom hook to flatten opponent onto their side or belly. As they flatten, thread your top hook inside their top thigh. Lock both ankles together or triangle your legs for maximum control consolidation.
+6. **Flatten and insert top hook**: Use chest pressure and the bottom hook to flatten opponent onto their side or belly. As they flatten, thread your top hook inside their top thigh. Keep both hooks in, feet never crossed, or lock a body triangle for maximum control consolidation.
 
 
 </section>

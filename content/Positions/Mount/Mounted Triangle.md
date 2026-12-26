@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle | BJJ Position Guide | BJJ Graph"
-description: "Master mounted triangle position in BJJ. High-risk, high-reward position combining mount control with triangle mechanics for devastating submissions."
+description: "Mounted Triangle keeps you on top with a leg over their shoulder and under their neck. Control the head and keep adjusting the angle to tighten the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master mounted triangle position in BJJ. High-risk, high-reward po
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle",
-  "description": "Master mounted triangle position in BJJ. High-risk, high-reward position combining mount control with triangle mechanics for devastating submissions.",
+  "description": "Mounted Triangle keeps you on top with a leg over their shoulder and under their neck. Control the head and keep adjusting the angle to tighten the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master mounted triangle position in BJJ. High-risk, high-reward po
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mounted Triangle", "item": "https://bjjgraph.org/Positions/Mounted-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Mounted Triangle", "item": "https://bjjgraph.org/Positions/Mount/Mounted-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master mounted triangle position in BJJ. High-risk, high-reward po
   "@type": "DefinedTerm",
   "name": "Mounted Triangle",
   "description": "Mounted Triangle is a hybrid top position where the attacker threads one leg over the opponent's shoulder and under their neck while retaining mount, fusing positional control with an immediate triangle-choke and armbar threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

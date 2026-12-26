@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Ten Finger Guillotine from Front Headlock position. Complete guide to grip mechanics, finishing sequences, counters, and defensive escapes."
+description: "The Ten Finger Guillotine from Front Headlock needs the choking arm set deep first. Your other hand reaches under to meet it, with elbows tight to your ribs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine from Front Headlock position. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Front Headlock",
-  "description": "Master the Ten Finger Guillotine from Front Headlock position. Complete guide to grip mechanics, finishing sequences, counters, and defensive escapes.",
+  "description": "The Ten Finger Guillotine from Front Headlock needs the choking arm set deep first. Your other hand reaches under to meet it, with elbows tight to your ribs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ten Finger Guillotine from Front Headlock position. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Ten Finger Guillotine from Front Headlock position. Com
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine from Front Headlock",
   "description": "The Ten Finger Guillotine from Front Headlock is a no-gi blood choke that interlaces all ten fingers in a palm-to-palm grip around a bent-forward opponent's neck, compressing both carotid arteries from the dominant front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -156,7 +156,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 ### Key Principles
 
 
-- Establish maximum choking arm depth before transitioning to ten finger grip—the forearm blade must cross the centerline of the throat
+- Establish maximum choking arm depth before transitioning to ten finger grip—the wrist must come past the windpipe to the far side of the neck
 
 - Keep elbows pinned to your ribcage throughout the finish to eliminate any gap between your arm and the opponent's neck
 
@@ -194,7 +194,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 
 - **Transitioning to ten finger grip before establishing sufficient choking arm depth**
   - Consequence: The interlocked fingers lock in a shallow position across the chin or face rather than the throat, producing discomfort but no actual choke, and the rigid grip makes readjustment difficult
-  - Correction: Always verify forearm blade position across the centerline of the throat before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
+  - Correction: Always check that the wrist is past the windpipe before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
 
 - **Releasing hip pressure or guard control during the grip transition phase**
   - Consequence: Opponent uses the momentary lapse to posture up, extract their head, or advance position to side control while the attacker is focused on hand configuration
@@ -218,7 +218,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 
 - Defend the grip transition before the fingers interlace—this is the highest-percentage window for escape
 
-- Maintain posture at all costs by driving the chin up and creating upward shoulder pressure through the attacker's grip
+- Maintain posture at all costs by lifting the head with the chin tucked and creating upward shoulder pressure through the attacker's grip
 
 - Use two-handed grip fighting to prevent the non-choking hand from reaching the choking hand during transition
 
@@ -263,7 +263,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 ## Variations
 
 
-**Standing Ten Finger from Front Headlock**: Applied while both practitioners are standing with the attacker having secured front headlock control. The standing variation uses gravity and hip positioning to amplify choking pressure, with the attacker stepping back and dropping their weight to increase compression on the neck. The choking arm threads under the chin from front headlock before interlacing fingers. (When to use: When you have front headlock control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
+**Standing Ten Finger from Front Headlock**: Applied while both practitioners are standing with the attacker having secured front headlock control. The standing variation is closed slowly with the arms while the attacker stands on a steady base. Do not drop your weight or let theirs hang from the neck. The choking arm threads under the chin from front headlock before interlacing fingers. (When to use: When you have front headlock control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
 
 
 **Closed Guard Ten Finger Finish**: Executed after pulling guard from front headlock or when the opponent drives into closed guard. The legs create a fulcrum on the opponent's back, amplifying the squeezing pressure of the interlocked fingers. Hip elevation and back arch generate additional compression without requiring raw grip strength. (When to use: When opponent drives you to your back from front headlock or you pull guard to maximize finishing leverage)

@@ -4,7 +4,7 @@
 
 ---
 title: "Sasae Tsurikomi Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Sasae Tsurikomi Ashi begins with a high collar and sleeve. As they step, place your foot in front of their ankle, pull around in an arc and follow down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sasae Tsurikomi Ashi Attacker",
-  "description": "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Sasae Tsurikomi Ashi begins with a high collar and sleeve. As they step, place your foot in front of their ankle, pull around in an arc and follow down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

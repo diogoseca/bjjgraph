@@ -1,6 +1,6 @@
 {
   "name": "Half Butterfly to Dogfight",
-  "description": "Master the Half Butterfly to Dogfight transition. Learn underhook mechanics, butterfly hook elevation, and timing to rise from half guard to dynamic dogfight.",
+  "description": "Half Butterfly to Dogfight rises from the bottom. Dig a deep underhook, load the butterfly hook, turn onto your side and lift up to your inside knee.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Half Butterfly to Dogfight Attacker",
-    "description": "Master executing the Half Butterfly to Dogfight transition. Complete guide to underhook mechanics, butterfly hook elevation, timing windows, and chaining into dogfight offense.",
+    "description": "Half Butterfly to Dogfight pairs a deep underhook with your butterfly hook. Keep squeezing the trapped leg as you rise, then control their far hip.",
     "overview": "As the attacker, you are the bottom player in half butterfly guard working to elevate to the dogfight position. Your primary tools are the deep underhook and the butterfly hook, which must work in concert to generate the upward and forward momentum needed to rise to your knees. The transition demands precise timing—rushing without proper grips results in being flattened, while waiting too long allows the top player to consolidate pressure. Success depends on coordinating the butterfly hook elevation with the underhook drive while maintaining half guard leg control throughout the rise. Once you reach dogfight, you have immediate access to sweeps, back takes, and further transitions that make this one of the highest-value positional improvements from bottom half guard.",
     "key_principles": [
       "Establish a deep underhook before attempting any elevation—the depth of the underhook determines your control throughout the entire transition",
@@ -369,7 +369,7 @@
   },
   "defender": {
     "name": "Half Butterfly to Dogfight Defender",
-    "description": "Learn to defend the Half Butterfly to Dogfight transition. Recognition cues, crossface timing, whizzer mechanics, and flattening techniques to shut down the elevation.",
+    "description": "Stopping Half Butterfly to Dogfight means denying the underhook. Crossface hard, drive your hips low and forward, or add a whizzer if they get it.",
     "overview": "As the defender, you are the top player in half butterfly working to prevent the bottom player from rising to the dogfight position. Your primary objective is to deny the underhook, maintain heavy chest pressure, and neutralize the butterfly hook's elevation power before the bottom player can coordinate their rise. The dogfight position is significantly more dangerous for the top player than half butterfly top, so preventing this transition is a high priority. Early recognition of the setup cues—particularly the underhook attempt and hook loading—gives you the best chance to shut down the transition before it gains momentum. Once the bottom player begins rising, your options narrow rapidly, making proactive defense far more effective than reactive recovery.",
     "key_principles": [
       "Deny the underhook as your first priority—without it, the bottom player cannot generate the forward drive needed for the transition",

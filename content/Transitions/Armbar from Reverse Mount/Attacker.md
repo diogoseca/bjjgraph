@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Reverse Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive armbar attack from reverse mount. Learn arm identification, two-point grip control, pivot mechanics, and chain attacks for high-percentage finishes from this unconventional position."
+description: "The Armbar from Reverse Mount reads their arm by touch. After the leg goes over, you fall back with the arm tight to your chest and pinch your knees around it."
 ---
 
 
@@ -45,7 +45,7 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
     {
       "@type": "HowToStep",
       "name": "Fall back while maintaining arm control",
-      "text": "With the leg over, lean back toward the opponent's head while pulling the controlled arm tight to your chest. Your hips should slide close to the opponent's shoulder as you recline, creating the lever arm necessary for hyperextension. Both hands maintain grip on the wrist and forearm throughout this transition, ensuring the arm stays centered on your body with the thumb oriented toward the ceiling for proper extension angle.",
+      "text": "With the leg over, lean back square to the opponent's torso while pulling the controlled arm tight to your chest. Your hips should slide close to the opponent's shoulder as you recline, creating the lever arm necessary for hyperextension. Both hands maintain grip on the wrist and forearm throughout this transition, ensuring the arm stays centered on your body with the thumb oriented toward the ceiling for proper extension angle.",
       "position": 5
     },
     {
@@ -130,7 +130,7 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Reverse Mount Attacker",
-  "description": "Master the offensive armbar attack from reverse mount. Learn arm identification, two-point grip control, pivot mechanics, and chain attacks for high-percentage finishes from this unconventional position.",
+  "description": "The Armbar from Reverse Mount reads their arm by touch. After the leg goes over, you fall back with the arm tight to your chest and pinch your knees around it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -273,7 +273,7 @@ Attacking the armbar from reverse mount requires a fundamentally different appro
 2. **Secure two-point grip on target arm**: Reach behind with your same-side hand and grip the opponent's wrist firmly, immediately pulling it across your hip line to prevent retraction. Your other hand reinforces control by gripping at the elbow or proximal forearm. This two-point control system prevents the opponent from bending the arm, retracting it, or clasping hands before you commit to the pivot. The wrist grip maintains distal control while the forearm grip guides positioning.
 3. **Shift weight and establish pivot angle**: Begin shifting your weight toward the side of the trapped arm while maintaining continuous hip pressure on the opponent's torso. Your inside knee drives into the opponent's ribcage to pin them and prevent them from following your lateral movement. This controlled weight shift creates the initial perpendicular angle necessary for the armbar while keeping the opponent flat and unable to generate escape movement.
 4. **Swing far leg over opponent's upper body**: With the arm secured and angle established, swing your far leg over the opponent's chest, shoulder, or face in a smooth arc. This leg must clear their head completely and land on the mat on the far side, creating the critical leg barrier that prevents the opponent from sitting up during the finish. Keep the leg swing tight and controlled rather than wide and sweeping to maintain speed and minimize the window for defensive reactions.
-5. **Fall back while maintaining arm control**: With the leg over, lean back toward the opponent's head while pulling the controlled arm tight to your chest. Your hips should slide close to the opponent's shoulder as you recline, creating the lever arm necessary for hyperextension. Both hands maintain grip on the wrist and forearm throughout this transition, ensuring the arm stays centered on your body with the thumb oriented toward the ceiling for proper extension angle.
+5. **Fall back while maintaining arm control**: With the leg over, lean back square to the opponent's torso while pulling the controlled arm tight to your chest. Your hips should slide close to the opponent's shoulder as you recline, creating the lever arm necessary for hyperextension. Both hands maintain grip on the wrist and forearm throughout this transition, ensuring the arm stays centered on your body with the thumb oriented toward the ceiling for proper extension angle.
 6. **Pinch knees and center the arm**: Squeeze your knees tightly together around the opponent's upper arm, with their arm centered along your body's midline. The controlled arm should cross your hip line with the thumb pointing upward. Your heels drive down into the opponent's upper body to prevent them from sitting up, rolling, or bridging out of the armbar position. The knee pinch is the primary retention mechanism that prevents arm extraction.
 7. **Establish complete armbar control position**: Secure the final armbar control configuration with the opponent's arm fully extended between your hips, knees pinched tightly, hips raised slightly to create tension on the elbow joint, and your body positioned perpendicular to the opponent's torso. From this established control position, the armbar finish can be applied by lifting hips incrementally while pulling the wrist toward your chest, hyperextending the elbow joint against your hip fulcrum.
 

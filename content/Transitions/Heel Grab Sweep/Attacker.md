@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Grab Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Heel Grab Sweep from Single Leg X Guard. Attacking perspective with setup, execution steps, timing cues, and counters."
+description: "For the Heel Grab Sweep, you set your inside leg deep, shift your hips away from it, then push with both legs while your hands drag their heel back."
 ---
 
 
@@ -117,7 +117,7 @@ description: "How to execute the Heel Grab Sweep from Single Leg X Guard. Attack
       "name": "Your opponent posts their hand behind them as you execute the sweep - what adjustment do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Redirect the sweep direction toward their posted hand rather than continuing to sweep them straight backward. Their posted arm becomes a fixed pivot point, and sweeping them toward that side overloads the post and forces them to either collapse on their arm or remove it. Alternatively, attack the posted arm directly with a Kimura grip entry since their hand is planted on the mat and their weight is committed, making the arm vulnerable to being isolated."
+        "text": "Do not push them onto that hand: a straight arm behind the back takes the whole fall, and that is how wrists and elbows break. Keep the heel and the X-hook and turn the sweep slowly to the side without a hand. If they stay half up, stop pulling and come up on top while they sit."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute the Heel Grab Sweep from Single Leg X Guard. Attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Grab Sweep Attacker",
-  "description": "How to execute the Heel Grab Sweep from Single Leg X Guard. Attacking perspective with setup, execution steps, timing cues, and counters.",
+  "description": "For the Heel Grab Sweep, you set your inside leg deep, shift your hips away from it, then push with both legs while your hands drag their heel back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Heel Grab Sweep from Single Leg X Guard. Attack
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -266,7 +266,7 @@ The Heel Grab Sweep is executed from Single Leg X Guard by controlling the oppon
 - **Opponent sits to the mat quickly, nullifying the sweeping mechanics entirely** (Effectiveness: High) - Your Response: Immediately transition to Ashi Garami or Outside Ashi-Garami, maintaining control of their trapped leg and attacking with heel hooks or alternative sweeps from the seated entanglement → Leads to [[Positions/X-Guard/Single Leg X-Guard]]
 - **Opponent grabs your belt or gi pants to anchor themselves and prevent backward displacement** (Effectiveness: Medium) - Your Response: Use their grip commitment as an opening for alternative sweeps like the Sickle Sweep, or attack their now-exposed arm with a Kimura grip entry from your guard position → Leads to [[Positions/X-Guard/Single Leg X-Guard]]
 - **Opponent circles their trapped leg and extracts it from your X-hook before you can execute** (Effectiveness: Low) - Your Response: Follow their leg movement and immediately transition to De La Riva Guard or Reverse De La Riva Guard, maintaining leg contact and attacking with sweeps from the new guard configuration → Leads to [[Positions/X-Guard/Single Leg X-Guard]]
-- **Opponent posts their hand on the mat behind them to prevent falling backward from the sweep** (Effectiveness: Medium) - Your Response: Redirect the sweep toward the direction of their posted hand, using their post as a pivot point, or attack the posted arm with a Kimura grip since their hand is planted and vulnerable → Leads to [[Positions/X-Guard/Single Leg X-Guard]]
+- **Opponent posts their hand on the mat behind them to prevent falling backward from the sweep** (Effectiveness: Medium) - Your Response: Do not push them onto that hand: a straight arm behind the back can break. Keep the heel and the hook and turn the sweep slowly to the side without a hand, or come up on top while they sit half up → Leads to [[Positions/X-Guard/Single Leg X-Guard]]
 
 
 </section>

@@ -27,8 +27,8 @@ description: "The high-elbow guillotine raises the supporting elbow over the sho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Hindulotine", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Hindulotine", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The high-elbow guillotine raises the supporting elbow over the sho
   "@type": "DefinedTerm",
   "name": "High Elbow Guillotine from Hindulotine",
   "description": "The High Elbow Guillotine is a guillotine variation that raises the supporting elbow over the opponent's shoulder to help close the neck enclosure and obstruct defensive shoulder movement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -222,9 +222,9 @@ Instructional sources: [Rob Biernacki and Stephan Kesting — guillotine control
 
 - **Raise the support elbow**: Bring the supporting elbow over the shoulder through a comfortable arm path....
 
-- **Close the enclosure**: Adjust body position and elbow connection gradually rather than cranking the neck upward....
+- **Close the enclosure**: Adjust body position and elbow connection gradually rather than cranking the neck upward. When both ...
 
-- **Release the grip**: Open the hands and remove all neck pressure on the first stop signal....
+- **Release the grip**: Open the hands and remove all neck pressure at the first stop signal, or if they go limp or quiet....
 
 
 ### Common Mistakes

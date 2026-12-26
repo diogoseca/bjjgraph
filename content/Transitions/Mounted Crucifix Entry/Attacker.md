@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mounted Crucifix Entry in BJJ. Attacking perspective with setup, execution steps, and counters from S Mount."
+description: "Mounted Crucifix Entry turns S Mount into control of both their arms. Watch for the far arm to cross, then thread your far leg over it and pinch your knees."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Mounted Crucifix Entry in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Entry Attacker",
-  "description": "How to execute Mounted Crucifix Entry in BJJ. Attacking perspective with setup, execution steps, and counters from S Mount.",
+  "description": "Mounted Crucifix Entry turns S Mount into control of both their arms. Watch for the far arm to cross, then thread your far leg over it and pinch your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Mounted Crucifix Entry in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

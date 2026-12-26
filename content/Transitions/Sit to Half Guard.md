@@ -4,7 +4,7 @@
 
 ---
 title: "Sit to Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defensive transition to recover guard position with setup, timing, and counter strategies."
+description: "Sit to Half Guard escapes the Buggy Choke. You post, drop your near hip to the mat, fit a knee shield and hook their far leg as you turn to face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit to Half Guard",
-  "description": "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defensive transition to recover guard position with setup, timing, and counter strategies.",
+  "description": "Sit to Half Guard escapes the Buggy Choke. You post, drop your near hip to the mat, fit a knee shield and hook their far leg as you turn to face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit to Half Guard", "item": "https://bjjgraph.org/Transitions/Sit-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defe
   "@type": "DefinedTerm",
   "name": "Sit to Half Guard",
   "description": "Sit to Half Guard is a defensive escape from the Buggy Choke where the bottom player sits through from turtle to recover a leg entanglement, exchanging a collapsing turtle for the stronger framing and offense of Half Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

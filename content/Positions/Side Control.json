@@ -1,7 +1,7 @@
 {
   "name": "Side Control",
   "slug": "side-control",
-  "description": "Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery.",
+  "description": "Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission.",
   "disambiguations": [
     {
       "name": "Shoulder of Justice",
@@ -15,8 +15,8 @@
     "Cem Quilos"
   ],
   "variant_uniqueness": "Perpendicular alignment maximizes control",
-  "summary": "Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, scoring 3 IBJJF points while threatening submissions and advances to mount, knee-on-belly, or the back.",
-  "overview": "Side Control (also known as side mount or cross-side) is one of the most fundamental and dominant positions in Brazilian Jiu-Jitsu, achieved when the top player lies perpendicularly across the opponent's torso, controlling them without the opponent's legs interfering. This position offers significant control and multiple attacking opportunities while providing a stable base from which to advance to more dominant positions. As one of the fundamental controlling positions in Brazilian Jiu-Jitsu, Side Control serves as a critical gateway between guard passing and more dominant positions like mount or back control. The position is valued at 3 points in IBJJF competition and is considered one of the most versatile positions for both maintaining control and launching attacks. Mastery of Side Control requires understanding weight distribution, pressure application, and the ability to transition fluidly between variations while maintaining constant offensive pressure. The perpendicular body alignment creates maximum control surface area while minimizing the opponent's leverage options, making it one of the most efficient positions for control relative to energy expenditure. From this position, the top player can methodically work toward submissions including Americana, kimura, and arm triangle chokes, advance to more dominant positions such as mount, north-south, or knee on belly, or simply maintain control to manage energy and score points. The psychological advantage is also significant - being trapped under side control is one of the most uncomfortable experiences in BJJ, and the constant threat of submissions and position advancement forces the bottom player into reactive, often desperate escape attempts that can be countered and capitalized upon. Understanding both the top and bottom perspectives of this position is essential for all BJJ practitioners, as it represents a critical stage in the positional hierarchy and offers numerous opportunities for both offensive advancement and defensive recovery depending on your position.",
+  "summary": "Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, worth 3 IBJJF points after a guard pass, while threatening submissions and advances to mount, knee-on-belly, or the back.",
+  "overview": "Side Control (also known as side mount or cross-side) is one of the most fundamental and dominant positions in Brazilian Jiu-Jitsu, achieved when the top player lies perpendicularly across the opponent's torso, controlling them without the opponent's legs interfering. This position offers significant control and multiple attacking opportunities while providing a stable base from which to advance to more dominant positions. As one of the fundamental controlling positions in Brazilian Jiu-Jitsu, Side Control serves as a critical gateway between guard passing and more dominant positions like mount or back control. Reaching it by passing the guard earns 3 points in IBJJF competition, and it is considered one of the most versatile positions for both maintaining control and launching attacks. Mastery of Side Control requires understanding weight distribution, pressure application, and the ability to transition fluidly between variations while maintaining constant offensive pressure. The perpendicular body alignment creates maximum control surface area while minimizing the opponent's leverage options, making it one of the most efficient positions for control relative to energy expenditure. From this position, the top player can methodically work toward submissions including Americana, kimura, and arm triangle chokes, advance to more dominant positions such as mount, north-south, or knee on belly, or simply maintain control to manage energy and score points. The psychological advantage is also significant - being trapped under side control is one of the most uncomfortable experiences in BJJ, and the constant threat of submissions and position advancement forces the bottom player into reactive, often desperate escape attempts that can be countered and capitalized upon. Understanding both the top and bottom perspectives of this position is essential for all BJJ practitioners, as it represents a critical stage in the positional hierarchy and offers numerous opportunities for both offensive advancement and defensive recovery depending on your position.",
   "key_principles": [
     "Distribute weight strategically across opponent's chest and hips using shoulder pressure, chest weight, and hip positioning to maximize control while maintaining mobility",
     "Eliminate space between bodies through constant pressure and connection, preventing opponent from creating frames or inserting defensive structures",
@@ -63,7 +63,7 @@
   ],
   "top": {
     "name": "Side Control Top",
-    "description": "Master Side Control Top in BJJ. Complete guide to submissions, transitions, pressure control, and positional advancement from the dominant side position.",
+    "description": "Side Control Top pins across their torso with a crossface. Your near hand blocks the far hip so a knee cannot slip back in, and your weight stays low.",
     "tags": [
       "side control top techniques and strategy",
       "bjj top game control position",
@@ -478,7 +478,7 @@
   },
   "bottom": {
     "name": "Side Control Bottom",
-    "description": "Master escaping Side Control Bottom in BJJ. Systematic defensive frameworks covering frames, guard recovery, and escape techniques for all skill levels.",
+    "description": "Under Side Control you are on your back with their chest across you. Make frames before their weight settles, shrimp for space and work back to your guard.",
     "tags": [
       "side control bottom escape techniques",
       "side control escape and defense",
@@ -706,9 +706,9 @@
         "correction": "Keep elbows tight to body, frame against opponent's hips and shoulders rather than pushing their head or chest directly"
       },
       {
-        "error": "Turning toward opponent attempting to face them",
-        "consequence": "Gives up back control, exposes neck to chokes, and transitions from bad position to worse position",
-        "correction": "Turn away from opponent if must turn, always protect back and neck, work systematic escape sequences rather than desperate turning"
+        "error": "Turning away from the opponent",
+        "consequence": "Opens the back: the top player only has to follow the turn to take it",
+        "correction": "Turn in to face the opponent, onto your near-side hip with frames in place; turn away only in an escape built on it, like the roll to turtle"
       },
       {
         "error": "Lying flat without creating any defensive structure",
@@ -834,7 +834,7 @@
   "flashcards_family": [
     {
       "question": "Side Control: what makes every version dominant, whatever the grips?",
-      "answer": "All side control variants share a perpendicular chest-to-chest alignment past the legs, taking the opponent's guard entirely out of play. This perpendicular relationship maximizes control surface area while denying the bottom player the hip and leg leverage they would have in any guard. Because the legs are neutralized, the bottom player cannot use their strongest defensive tools and must rely on framing and hip movement alone. This shared geometry is why side control scores three IBJJF points and sits above guard in the positional hierarchy across all its scarf-hold and cross-side expressions.",
+      "answer": "All side control variants share a perpendicular chest-to-chest alignment past the legs, taking the opponent's guard entirely out of play. This perpendicular relationship maximizes control surface area while denying the bottom player the hip and leg leverage they would have in any guard. Because the legs are neutralized, the bottom player cannot use their strongest defensive tools and must rely on framing and hip movement alone. This shared geometry is why passing the guard to side control scores three IBJJF points, and why side control sits above guard in the positional hierarchy across all its scarf-hold and cross-side expressions.",
       "distractors": {
         "plausible": [
           "Parallel alignment like mount",
@@ -848,7 +848,7 @@
       "id": "c7b64baa"
     },
     {
-      "question": "Side Control, top: where should your weight go in every version?",
+      "question": "Side Control: where does the top player's weight go in every version?",
       "answer": "In any side control variant, driving weight through the arms creates space beneath the chest that the bottom player can exploit with frames and hip escapes. Distributing weight low through the hips and torso instead keeps the connection heavy and eliminates the gaps needed for recovery. This lets the top player keep their hands light and mobile for grip fighting and submission entries rather than bearing load. The principle holds whether you are in a classic cross-side, a kesa-gatame scarf hold, or a reverse variant, because in all of them dead weight applied low is harder to move than propped-up weight applied high.",
       "answer_line": "Weight low through hips, not arms",
       "distractors": {
@@ -878,7 +878,7 @@
       "id": "bc66eeaf"
     },
     {
-      "question": "Side Control, top: which two body parts are the priority to control?",
+      "question": "Side Control: which two body parts must the top player control first?",
       "answer": "Head and far-arm control cuts off the two structures the bottom player relies on to generate escape movement. Pinning the head with a crossface or headlock prevents them from turning toward you and creating the angle needed to shrimp or come to their knees. Trapping the far arm removes their ability to frame across your body or underhook to reverse the position. Whether the variant emphasizes a crossface, a scarf-hold head clamp, or an underhook, neutralizing these two points is what converts a loose pin into inescapable control.",
       "answer_line": "Control head and far arm",
       "distractors": {
@@ -907,18 +907,19 @@
       }
     },
     {
-      "question": "What danger does the bottom player invite by turning to face the top player in side control?",
-      "answer": "Turning in to face the opponent from underneath any side control variant exposes the back and neck, converting a bad position into a worse one. As the bottom player rotates toward the top player, they present their spine and open the neck to chokes and back-take entries. The safe principle is to turn away from the opponent when rotation is necessary, keeping the back protected, or to work the escape without turning at all. This defensive rule is constant whether the pin is a scarf hold, a reverse variant, or standard cross-side, because the top player's advantage always increases the moment the back is offered.",
-      "answer_line": "Neck exposed to front chokes",
+      "question": "Side Control, bottom: which way do you turn, and why?",
+      "answer": "Turn in, onto your near-side hip, so that you face the top player with your frames in place. Your back stays out of their reach, and your knees can come between the two of you to recover half guard or closed guard. If you turn away instead, your back is open, and the top player only has to follow you to take it. That is why they use the crossface: it keeps your head turned away and stops you from facing them. Some escapes do turn away, like the ghost escape and the roll to turtle, but you do those on purpose and fast, with a frame in place.",
+      "answer_line": "In, to keep your back safe",
       "distractors": {
         "plausible": [
-          "Hips get pinned flat to the mat",
-          "Frames collapse and lose space"
+          "Away, to free your hips",
+          "Away, to hide your neck"
         ],
         "trap": [
-          "Turn away and give up your back"
+          "Neither, stay flat and wait"
         ]
-      }
+      },
+      "id": "3ab17185"
     },
     {
       "question": "Why must the top player keep threatening submissions or advances instead of holding side control?",
@@ -938,7 +939,7 @@
   "flashcards_position": [
     {
       "question": "Side Control: what body position sets it apart from other pins?",
-      "answer": "Side Control is defined by the top player lying chest-to-chest, perpendicular across the opponent's torso, past and clear of the legs. This transverse alignment is the essential feature: the two bodies form a rough cross rather than the parallel stacking seen in mount or the head-to-head reversal of north-south. Because the top player is past the legs, the bottom player cannot use guard or a knee shield to manage distance, which is precisely why guard recovery is the central escape objective. The perpendicular geometry maximizes the top player's control surface while minimizing the leverage the bottom player can generate with hips and knees.",
+      "answer": "Side Control is defined by the top player lying chest-to-chest, perpendicular across the opponent's torso, past and clear of the legs. This transverse alignment is the essential feature: the two bodies form a rough cross rather than the parallel stacking seen in mount or the in-line, opposite-facing pin of north-south. Because the top player is past the legs, the bottom player cannot use guard or a knee shield to manage distance, which is precisely why guard recovery is the central escape objective. The perpendicular geometry maximizes the top player's control surface while minimizing the leverage the bottom player can generate with hips and knees.",
       "distractors": {
         "plausible": [
           "Straddling the hips like mount",
@@ -952,7 +953,7 @@
       "id": "5f624ef5"
     },
     {
-      "question": "Side Control, top: why is the cross-body angle so easy to hold?",
+      "question": "Side Control: why is the cross-body angle so easy to hold?",
       "answer": "The perpendicular alignment spreads the top player's body weight across the widest possible section of the opponent's torso, turning skeletal structure and gravity into the primary control mechanism rather than muscular tension. Because the load is distributed over the chest and hips simultaneously, the top player can remain relatively relaxed while the bottom player must work against the full weight to create any space. Being past the legs also removes the opponent's strongest levers, the hips and knees, from the equation. This combination is why Side Control is rated low energy cost and long time-sustainability for the top while being exhausting to defend from underneath.",
       "answer_line": "Weight spread, low effort to hold",
       "distractors": {

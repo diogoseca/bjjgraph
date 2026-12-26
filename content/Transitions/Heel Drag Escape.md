@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Drag Escape | BJJ Technique | BJJ Graph"
-description: "Master the Heel Drag Escape from mount in BJJ. Learn precise heel hooking mechanics, optimal timing windows, and systematic half guard recovery chains."
+description: "The Heel Drag Escape gets you out from under Mount. Bump your hips, swing your heel over their planted foot and drag it across to catch Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Heel Drag Escape from mount in BJJ. Learn precise heel 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Drag Escape",
-  "description": "Master the Heel Drag Escape from mount in BJJ. Learn precise heel hooking mechanics, optimal timing windows, and systematic half guard recovery chains.",
+  "description": "The Heel Drag Escape gets you out from under Mount. Bump your hips, swing your heel over their planted foot and drag it across to catch Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Heel Drag Escape from mount in BJJ. Learn precise heel 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Drag Escape", "item": "https://bjjgraph.org/Transitions/Heel-Drag-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Heel Drag Escape from mount in BJJ. Learn precise heel 
   "@type": "DefinedTerm",
   "name": "Heel Drag Escape",
   "description": "The Heel Drag Escape is a low-energy mount escape where the bottom player hooks the top player's planted foot with their heel and drags it across the centerline to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard | BJJ Technique | BJJ Graph"
-description: "Learn Roll to Guard escape from back control in BJJ. Forward roll from harness bottom to guard recovery. Complete attacker and defender perspectives."
+description: "Roll to Guard escapes Harness in one diagonal forward roll. Hold their choking arm with both hands, deal with the hooks, keep that grip and finish facing them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll to Guard escape from back control in BJJ. Forward roll 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard",
-  "description": "Learn Roll to Guard escape from back control in BJJ. Forward roll from harness bottom to guard recovery. Complete attacker and defender perspectives.",
+  "description": "Roll to Guard escapes Harness in one diagonal forward roll. Hold their choking arm with both hands, deal with the hooks, keep that grip and finish facing them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Roll to Guard escape from back control in BJJ. Forward roll 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Guard", "item": "https://bjjgraph.org/Transitions/Roll-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Roll to Guard escape from back control in BJJ. Forward roll 
   "@type": "DefinedTerm",
   "name": "Roll to Guard",
   "description": "Roll to Guard is an explosive back escape from Harness Bottom in which the defender secures the choking arm and commits to a diagonal forward roll, reversing the position to recover closed or open guard facing the opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

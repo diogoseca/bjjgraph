@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Old School Pass in BJJ. Recognition cues, defensive strategies, and counter-techniques to maintain lockdown half guard position and prevent the guard pass to side control."
+description: "The Old School Pass tries to undo your Lockdown, underhook and head control. Keep all three, stay on your side and pump the Lockdown when they pull the leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Old School Pass in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Pass Defender",
-  "description": "Defend against the Old School Pass in BJJ. Recognition cues, defensive strategies, and counter-techniques to maintain lockdown half guard position and prevent the guard pass to side control.",
+  "description": "The Old School Pass tries to undo your Lockdown, underhook and head control. Keep all three, stay on your side and pump the Lockdown when they pull the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Old School Pass in BJJ. Recognition cues, defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

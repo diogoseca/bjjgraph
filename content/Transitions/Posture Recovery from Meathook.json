@@ -1,6 +1,6 @@
 {
   "name": "Posture Recovery from Meathook",
-  "description": "Master Posture Recovery from Meathook in BJJ. Learn systematic grip stripping, posture recovery mechanics, and guard passing from Rubber Guard control.",
+  "description": "Posture Recovery from Meathook puts freeing the trapped arm first. Widen your base with the free arm, weaken their grip and spiral the arm out as they move.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Posture Recovery from Meathook Attacker",
-    "description": "Master executing Posture Recovery from Meathook as the top player. Complete guide to arm extraction mechanics, base widening, grip stripping, and systematic posture restoration against Rubber Guard control.",
+    "description": "Posture Recovery from Meathook frees your arm from under their shin. Post the other arm wide, strip the head or collar grip and twist out as they adjust.",
     "overview": "As the attacker executing Posture Recovery from Meathook, you are the top player trapped in the Rubber Guard's arm isolation system. Your trapped arm is hooked under the bottom player's shin, your posture is broken by their collar or head grip, and multiple submission threats are escalating with every second you remain controlled. Your objective is to systematically extract your trapped arm through rotational mechanics, strip the controlling grip, and restore upright posture to resume guard passing. The execution demands precise timing—explosive extraction during the bottom player's transitional moments when hook pressure briefly loosens—combined with strategic base widening that generates the mechanical leverage needed to overcome the shin hook's resistance angle. Success requires accepting that maintaining top position during extraction may be impossible; conceding temporary guard recovery is preferable to remaining trapped in Meathook's submission web.",
     "key_principles": [
       "Arm extraction is the singular priority—all energy and attention must focus on freeing the trapped limb before any other objective",
@@ -337,7 +337,7 @@
   },
   "defender": {
     "name": "Posture Recovery from Meathook Defender",
-    "description": "Master defending against Posture Recovery from Meathook as the bottom player. Learn how to maintain shin hook control, counter extraction attempts, and transition to submissions or back takes during opponent's escape.",
+    "description": "When the top player tries Posture Recovery from Meathook, tighten your shin hook and pull the shoulder forward. An arm coming free can feed a triangle.",
     "overview": "As the defender resisting Posture Recovery from Meathook, you are the bottom player maintaining Rubber Guard's Meathook control while your opponent attempts to extract their trapped arm and recover posture. Your position begins with significant advantage—their arm is isolated under your shin hook, their posture is broken by your collar or head grip, and multiple submission pathways are available. Your objective is to either maintain the Meathook control long enough to advance to a finishing position, or capitalize on their recovery attempts by transitioning to submissions or taking the back. The defender must read the top player's escape timing and intentions, tightening control during extraction windows and flowing to attacks when escape movements create new openings. Every defensive response the top player makes should be channeled into your attack chain rather than simply resisted.",
     "key_principles": [
       "Constant shin hook pressure against the tricep prevents arm extraction—momentary loosening creates extraction windows your opponent will exploit",

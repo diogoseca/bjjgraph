@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Guard | BJJ Position Guide | BJJ Graph"
-description: "Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide."
+description: "De La Riva Guard hooks the opponent's lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master De La Riva Guard in BJJ. Hook-based open guard with berimbo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Guard",
-  "description": "Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide.",
+  "description": "De La Riva Guard hooks the opponent\u0027s lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo.",
   "alternateName": ["De La Riva", "DLR Guard", "DLR"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master De La Riva Guard in BJJ. Hook-based open guard with berimbo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva Guard", "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Master De La Riva Guard in BJJ. Hook-based open guard with berimbo
   "@type": "DefinedTerm",
   "name": "De La Riva Guard",
   "description": "De La Riva Guard is a hook-based open guard in which the bottom player wraps a foot around the opponent's lead leg to off-balance them, opening sweeps, berimbolo back-takes, and entries to X-Guard and leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -71,7 +71,7 @@ De La Riva Guard (DLR) is a sophisticated open guard variation where the bottom 
 
 Developed by Ricardo De La Riva in the 1980s as a counter to the traditional standing guard pass, this position revolutionized modern guard play by introducing a systematic approach to controlling the opponent's base from an off-angle relationship. The DLR hook creates a powerful mechanical advantage that disrupts the opponent's weight distribution and limits their passing options, forcing them into predictable responses that can be exploited through sweeps, back takes, or transitions to other guard systems. The position's effectiveness lies in its ability to create constant threats while maintaining defensive security, making it a cornerstone of contemporary competitive BJJ at all belt levels.
 
-The De La Riva system offers exceptional versatility for practitioners of all levels. Beginners can learn fundamental off-balancing principles and basic sweeps that work at percentage rates around 35-40%. Intermediate practitioners develop sophisticated berimbolo entries and guard retention strategies that increase success rates to 50-60%. Advanced competitors master the full DLR ecosystem, including kiss of the dragon variations, seamless transitions to X-Guard and Single Leg X, and leg entanglement systems that achieve success rates of 65-75% in competition. The position's adaptability to both gi and no-gi contexts, combined with its direct pathways to dominant positions like back control and mount, makes it an essential component of any modern BJJ game plan.
+The De La Riva system offers exceptional versatility for practitioners of all levels. Beginners can learn fundamental off-balancing principles and basic sweeps. Intermediate practitioners develop sophisticated berimbolo entries and guard retention strategies. Advanced competitors master the full DLR ecosystem, including kiss of the dragon variations, seamless transitions to X-Guard and Single Leg X, and leg entanglement systems. The position's adaptability to both gi and no-gi contexts, combined with its direct pathways to dominant positions like back control and mount, makes it an essential component of any modern BJJ game plan.
 
 The strategic genius of De La Riva Guard lies in its dilemma-based attack structure. Every defensive reaction by the top player opens a different offensive pathway for the guard player. Driving forward exposes the passer to berimbolo and inversion entries. Standing tall with weight back invites under-transitions to X-Guard and Single Leg X. Attempting to strip grips creates timing windows for basic sweeps. This layered threat matrix forces the top player into a reactive posture, constantly defending rather than initiating their own passing sequences. Understanding and exploiting this reaction-based framework is what separates competent DLR players from truly dangerous ones.
 

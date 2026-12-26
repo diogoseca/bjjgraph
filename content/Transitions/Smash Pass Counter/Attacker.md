@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Smash Pass Counter in BJJ. Attacking perspective with setup, execution steps, and counters for passing Ringworm Guard."
+description: "The Smash Pass Counter has you fall into the lapel wrap, turn their head by crossface, peel their grip from the lapel tail and pull out your leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Smash Pass Counter in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass Counter Attacker",
-  "description": "How to execute Smash Pass Counter in BJJ. Attacking perspective with setup, execution steps, and counters for passing Ringworm Guard.",
+  "description": "The Smash Pass Counter has you fall into the lapel wrap, turn their head by crossface, peel their grip from the lapel tail and pull out your leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Smash Pass Counter in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

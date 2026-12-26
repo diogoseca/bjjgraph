@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the transition to leg entanglement from Ashi Garami top position. Learn systematic entries, counter-entanglement setups, and positional advancement strategies."
+description: "Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped leg out. Grip their foot, drive forward and weave your free leg in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to leg entanglement from Ashi Garami top pos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Leg Entanglement",
-  "description": "Master the transition to leg entanglement from Ashi Garami top position. Learn systematic entries, counter-entanglement setups, and positional advancement strategies.",
+  "description": "Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped leg out. Grip their foot, drive forward and weave your free leg in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to leg entanglement from Ashi Garami top pos
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami to Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Ashi-Garami-to-Leg-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to leg entanglement from Ashi Garami top pos
   "@type": "DefinedTerm",
   "name": "Ashi Garami to Leg Entanglement",
   "description": "Ashi Garami to Leg Entanglement is a counter-offensive transition in which a top player trapped in an opponent's Ashi Garami threads their own free leg into a reciprocal entanglement, converting a defensive predicament into a bilateral leg-control exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

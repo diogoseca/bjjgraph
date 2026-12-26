@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition."
+description: "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar",
-  "description": "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition.",
+  "description": "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar", "item": "https://bjjgraph.org/Transitions/Kneebar" }
   ]
 }
@@ -65,8 +65,8 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kneebar",
-  "description": "The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that hyperextends the opponent's knee by trapping their leg against your hips and arching to drive straight-line breaking pressure against the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that takes the opponent's knee to the end of its straight line by trapping their leg against your hips and bringing the hips forward slowly.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -83,11 +83,11 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
 
 <section id="overview" class="content-section">
 
-**The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that hyperextends the opponent's knee by trapping their leg against your hips and arching to drive straight-line breaking pressure against the joint.**
+**The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that takes the opponent's knee to the end of its straight line by trapping their leg against your hips and bringing the hips forward slowly.**
 
-The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and applying breaking pressure against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.
+The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and straightening it slowly against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.
 
-This submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength to generate significant breaking pressure.
+This submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength; go slowly and stop when the leg is straight or gives no more.
 
 The kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.
 
@@ -178,7 +178,7 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 
 - **Position fulcrum**: Pull opponent's ankle toward your chest while positioning your hip bone or lower abdomen at or sligh...
 
-- **Apply breaking pressure**: Drive your hips forward while pulling their ankle toward your chest with both hands gripping their f...
+- **Straighten the leg slowly**: Bring your hips forward slowly while pulling their ankle toward your chest with both hands gripping ...
 
 
 ### Common Mistakes
@@ -210,9 +210,9 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 
 - Bend the knee immediately - a bent knee cannot be hyperextended, making knee flexion your most powerful and universal defensive response against kneebar attacks
 
-- Rotate your hip toward the attacker to align your leg with their extension force, neutralizing the lever mechanics that create hyperextension pressure on the joint
+- While the knee is bent, rotate your hip toward the attacker to align your leg with their extension force, neutralizing the lever mechanics that create hyperextension pressure on the joint
 
-- Fight for hip mobility above all else - if you can move your hips freely, you can always find an angle that defeats the kneebar mechanics regardless of their grip
+- Fight for hip mobility above all else - while your knee is bent, free hips let you find an angle that takes the kneebar away; once the leg is held straight, tap
 
 - Strip ankle grips early before the attacker establishes full control, as their finishing leverage depends on controlling your lower leg against their chest
 
@@ -240,7 +240,7 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 
 - **Boot and push escape - straighten your free leg and drive it into the attacker's hip or shoulder to create separation and extract your trapped leg** - When: When the attacker has begun establishing position but has not yet secured the leg triangle around your thigh - works best with explosive timing
 
-- **Roll toward the attacker - roll your body into the attacker to align your leg with their extension force, eliminating the hyperextension angle** - When: When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape
+- **Roll toward the attacker - roll your body into the attacker to align your leg with their extension force, eliminating the hyperextension angle** - When: When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape, but the leg is not yet straight
 
 
 </section>
@@ -251,10 +251,10 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 ## Variations
 
 
-**Belly-down kneebar**: Instead of finishing on your back, rotate to finish with your belly facing the mat. This variation provides additional control through gravity and prevents opponent from rolling toward you. Especially effective when opponent attempts the roll-toward counter. (When to use: When opponent attempts to roll toward you during standard kneebar or when you need maximum control for the finish)
+**Belly-down kneebar**: Instead of finishing on your back, rotate to finish with your belly facing the mat. This variation provides additional control through gravity and prevents opponent from rolling toward you. Especially effective when opponent attempts the roll-toward counter. Turn without pressure on the knee and extend slowly only once both of you are still, until the leg is straight or gives no more. (When to use: When opponent attempts to roll toward you during standard kneebar or when you need maximum control for the finish)
 
 
-**Standing kneebar**: Entry from standing position or when opponent attempts to stand from leg entanglement. As they rise, you drop your weight onto their extended leg while maintaining hip connection. Requires excellent timing but catches opponents off-guard. (When to use: When opponent attempts to stand out of leg entanglement or during scrambles to standing position)
+**Standing kneebar**: Entry from standing position or when opponent attempts to stand from leg entanglement. As they rise, close your legs around the thigh and sit down beside the leg while maintaining hip connection. Never drop your weight onto the straight leg. Requires excellent timing. (When to use: When opponent attempts to stand out of leg entanglement or during scrambles to standing position)
 
 
 **Reverse kneebar**: Attack the opposite leg from standard kneebar position by rotating your body the other direction. Creates unexpected attack angle and works well when opponent defends the primary leg effectively. (When to use: When opponent successfully defends standard kneebar on near leg but exposes far leg during defense)

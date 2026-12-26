@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, counters, and training progressions."
+description: "For the Knee Slice Pass from Half Guard, grip the collar and clear their bottom hook. Slide your knee across on a diagonal while you hold the far hip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Pass Attacker",
-  "description": "How to execute the Knee Slice Pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, counters, and training progressions.",
+  "description": "For the Knee Slice Pass from Half Guard, grip the collar and clear their bottom hook. Slide your knee across on a diagonal while you hold the far hip.",
   "alternateName": ["Knee Cut Pass", "Knee Cut", "Knee Slide Pass", "Knee Through Pass", "Knee Slide", "Knee Cut Through"],
   "isPartOf": {
     "@type": "WebSite",
@@ -162,7 +162,7 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Triangle from Diamond Guard",
-  "description": "Master the triangle setup from Diamond Guard in BJJ. Convert overhook and head control into a locked triangle through systematic grip switching and hip angling.",
+  "description": "For the Triangle from Diamond Guard, trade the hand on their head for a wrist grip, open your guard, angle your hips and shoot a leg over the neck.",
   "summary": "Triangle from Diamond Guard is a bottom-player submission entry that converts the diamond's overhook and head control into a locked triangle by switching to wrist control and shooting the choking leg over the opponent's neck.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Triangle from Diamond Guard Attacker",
-    "description": "Execute the triangle setup from Diamond Guard. Step-by-step guide to converting overhook and head control into a locked triangle with grip switching mechanics and hip angle creation.",
+    "description": "The overhook stays put in the Triangle from Diamond Guard. Angle your hips to that side, swing the choking leg over and walk the lock high behind their neck.",
     "overview": "As the attacker executing the triangle from Diamond Guard, you are leveraging an already-dominant control position to launch a submission entry that bypasses the two most common triangle defenses — posture recovery and arm posting. The overhook has already isolated one arm and eliminated posting ability, while the head control has already broken posture. Your challenge is executing a clean grip transition from head control to wrist control while simultaneously opening your guard and shooting your choking leg over the opponent's neck without losing the overhook or allowing posture recovery during the brief transition window. The key insight is that the grip switch moment is the highest-risk phase, and controlling this transition through proper sequencing and timing determines success or failure.",
     "key_principles": [
       "Maintain overhook depth throughout the entire transition — the overhook is your anchor and losing it collapses the entire attack",
@@ -217,7 +217,7 @@
       {
         "error": "Locking the triangle too low on the opponent's back instead of high behind the neck",
         "consequence": "A low lock lacks choking pressure and gives the opponent space to begin posture recovery and escape sequences even with the triangle technically locked",
-        "correction": "Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before crossing ankles"
+        "correction": "Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before tucking the ankle behind the knee"
       },
       {
         "error": "Attempting the triangle when the overhook is shallow with elbow only at bicep level",

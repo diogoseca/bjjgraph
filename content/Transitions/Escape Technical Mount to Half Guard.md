@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Technical Mount to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Technical Mount to Half Guard in BJJ. Complete guide covering hip escape timing, arm protection, and guard recovery from this dominant pin."
+description: "The Escape Technical Mount to Half Guard tucks the arm nearest their stepped leg, bridges as their weight moves and shrimps your knee into the gap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Technical Mount to Half Guard in BJJ. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Technical Mount to Half Guard",
-  "description": "Master the Escape from Technical Mount to Half Guard in BJJ. Complete guide covering hip escape timing, arm protection, and guard recovery from this dominant pin.",
+  "description": "The Escape Technical Mount to Half Guard tucks the arm nearest their stepped leg, bridges as their weight moves and shrimps your knee into the gap.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape from Technical Mount to Half Guard in BJJ. Compl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Technical Mount to Half Guard", "item": "https://bjjgraph.org/Transitions/Escape-Technical-Mount-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Escape from Technical Mount to Half Guard in BJJ. Compl
   "@type": "DefinedTerm",
   "name": "Escape Technical Mount to Half Guard",
   "description": "Escape Technical Mount to Half Guard is the primary guard-recovery pathway from technical mount bottom, chaining disciplined arm protection, a timed bridge-and-hip-escape, and aggressive knee insertion to trade a submission-heavy pin for the offensive options of half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

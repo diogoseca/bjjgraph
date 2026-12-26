@@ -1,7 +1,7 @@
 {
   "name": "Snap Down from Dogfight",
   "summary": "The Snap Down from Dogfight is a top-player attack that converts the kneeling underhook battle into front headlock control by sharply pulling the opponent's head down while sprawling the hips, weaponizing their own forward drive against them.",
-  "description": "Master the snap down from dogfight position in BJJ. Wrestling-based technique to establish front headlock control with detailed setup and execution guide.",
+  "description": "The Snap Down from Dogfight lets go of the whizzer to grab their head, pulls it down as your hips sprawl back and ends with front headlock control.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Snap Down from Dogfight Attacker",
-    "description": "Execute the snap down from dogfight to establish front headlock control. Complete attacking guide with collar tie mechanics, sprawl timing, and follow-up submission chains.",
+    "description": "Their forward drive is what the Snap Down from Dogfight uses. Swap the whizzer for a collar tie, pull down, sprawl and pin your chest on their upper back.",
     "overview": "As the attacker executing the snap down from dogfight, your objective is to convert the neutral kneeling underhook battle into dominant front headlock control by collapsing your opponent's posture through a sharp downward pull on their head and neck. This technique requires precise timing, explosive hip movement, and immediate consolidation of control once the opponent's posture breaks. The snap down is most effective when your opponent is aggressively driving forward with their underhook, as their forward commitment creates the momentum you redirect downward. Success depends on your ability to release the whizzer or convert your grip to head control at the exact moment your opponent commits their weight forward, then immediately sprawling your hips back to prevent them from recovering their base. Once front headlock is established, you gain access to the entire front headlock submission system including guillotines, anacondas, darces, and back takes.",
     "key_principles": [
       "Attack the opponent's head at the moment of maximum forward commitment, using their own driving momentum to accelerate the snap down and make recovery impossible",

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing Z-Lock Half Guard from the top position. Step-by-step breakdown of lockdown neutralization, leg extraction, and side control consolidation with counters to common defenses."
+description: "Pass Z-Lock takes the two hooks one at a time. Block their far hip, drive your trapped knee forward to ease the lockdown, then slice it across their thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to passing Z-Lock Half Guard from the top position.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Lock Attacker",
-  "description": "Complete guide to passing Z-Lock Half Guard from the top position. Step-by-step breakdown of lockdown neutralization, leg extraction, and side control consolidation with counters to common defenses.",
+  "description": "Pass Z-Lock takes the two hooks one at a time. Block their far hip, drive your trapped knee forward to ease the lockdown, then slice it across their thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to passing Z-Lock Half Guard from the top position.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

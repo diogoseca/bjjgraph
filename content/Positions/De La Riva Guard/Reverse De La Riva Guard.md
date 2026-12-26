@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse De La Riva Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse De La Riva Guard in BJJ. Strategic guide covering inverted hook mechanics, waiter sweeps, berimbolo entries, and kiss of the dragon back takes with complete perspective analysis."
+description: "Reverse De La Riva Guard turns the De La Riva hook around. The foot hooks behind one leg of the top player and tips them with rotation toward back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse De La Riva Guard in BJJ. Strategic guide covering i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse De La Riva Guard",
-  "description": "Master Reverse De La Riva Guard in BJJ. Strategic guide covering inverted hook mechanics, waiter sweeps, berimbolo entries, and kiss of the dragon back takes with complete perspective analysis.",
+  "description": "Reverse De La Riva Guard turns the De La Riva hook around. The foot hooks behind one leg of the top player and tips them with rotation toward back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Reverse De La Riva Guard in BJJ. Strategic guide covering i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse De La Riva Guard", "item": "https://bjjgraph.org/Positions/Reverse-De-La-Riva-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse De La Riva Guard", "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Reverse De La Riva Guard in BJJ. Strategic guide covering i
   "@type": "DefinedTerm",
   "name": "Reverse De La Riva Guard",
   "description": "Reverse De La Riva Guard is an advanced open guard where the bottom player threads an inverted hook behind the opponent's far leg, generating rotational off-balancing that opens berimbolo back-takes, waiter sweeps, and kiss of the dragon entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

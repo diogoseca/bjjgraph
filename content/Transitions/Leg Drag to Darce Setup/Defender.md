@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Darce Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Darce Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Leg Drag to Darce Setup, keep elbows on your ribs and chin down. Sit back into them, turn in for an underhook or strip the hand before it locks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Darce Setup in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Darce Setup Defender",
-  "description": "How to defend against Leg Drag to Darce Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Leg Drag to Darce Setup, keep elbows on your ribs and chin down. Sit back into them, turn in for an underhook or strip the hand before it locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Drag to Darce Setup in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

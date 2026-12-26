@@ -79,7 +79,7 @@ description: "Align limbs, torso, and base so frames and pressure remain support
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Structure", "item": "https://bjjgraph.org/Principles/Structure"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Align limbs, torso, and base so frames and pressure remain support
   "@type": "DefinedTerm",
   "name": "Structure",
   "description": "Structure is the coordinated alignment of your body segments and supports that lets you bear pressure, transfer force, or keep useful space.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

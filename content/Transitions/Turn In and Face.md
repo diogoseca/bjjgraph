@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In and Face | BJJ Technique | BJJ Graph"
-description: "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step-by-step rotation to eliminate choking angle and recover guard. Beginner 30%, Advanced 65%."
+description: "Turn In and Face answers the Buggy Choke. Turn toward the choking arm, not away from it, square your hips and bring the legs back between you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In and Face",
-  "description": "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step-by-step rotation to eliminate choking angle and recover guard. Beginner 30%, Advanced 65%.",
+  "description": "Turn In and Face answers the Buggy Choke. Turn toward the choking arm, not away from it, square your hips and bring the legs back between you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In and Face", "item": "https://bjjgraph.org/Transitions/Turn-In-and-Face" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step
   "@type": "DefinedTerm",
   "name": "Turn In and Face",
   "description": "Turn In and Face is a Buggy Choke escape where the bottom player rotates toward the threading arm to square up and face the opponent, collapsing the choking angle and recovering open or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

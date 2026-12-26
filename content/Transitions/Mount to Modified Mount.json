@@ -1,6 +1,6 @@
 {
   "name": "Mount to Modified Mount",
-  "description": "Master the Mount to Modified Mount transition in BJJ. Post one leg, climb the hips high, and convert symmetric mount into a bridge-resistant armbar platform.",
+  "description": "Mount to Modified Mount climbs your hips high, posts one leg out wide and keeps the other knee across their torso, ready for an attack on the arm.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Mount to Modified Mount Attacker",
-    "description": "Master the offensive mechanics of converting standard mount into modified mount. Learn to post the leg, climb the hips high, and pre-load armbar and triangle attacks.",
+    "description": "From standard Mount, Mount to Modified Mount walks your knees toward their armpits. You crossface, free a leg, post it wide and turn toward their shoulder.",
     "overview": "From the attacker's perspective, Mount to Modified Mount is a proactive choice to trade a sliver of even pinning pressure for a wide, bridge-proof base and a body already rotated toward submission. The attacker walks the knees up toward the opponent's armpits, posts one foot flat on the mat for a kickstand base, and shifts weight diagonally so the across-body knee keeps primary control while the posted leg defeats the upa. The key challenge is the climb: lifting the hips high without lightening the across-body knee, and posting close enough that no knee-shield space opens. Done correctly, the attacker arrives in a position one motion from the swing-over armbar or the mounted triangle, having neutralized the opponent's most explosive escape in the process.",
     "key_principles": [
       "Climb the knees high toward the opponent's armpits before posting so the hips load over the chest, not the belt line",
@@ -350,7 +350,7 @@
   },
   "defender": {
     "name": "Mount to Modified Mount Defender",
-    "description": "Defend against the Mount to Modified Mount transition in BJJ. Learn recognition cues, knee-shield timing, and how to exploit the posted leg before the armbar loads.",
+    "description": "In Mount to Modified Mount their hips climb high, then one leg posts wide. Keep your near elbow on your ribs and put a knee shield in the gap by that leg.",
     "overview": "Defending Mount to Modified Mount means disrupting the transition during the brief window when the top player climbs their hips and posts the leg, before the bridge-proof base and the armbar threat consolidate. Once the post settles and the hips rotate toward your shoulder, an armbar is one motion away and the kickstand has neutralized your bridge, so prevention is far easier than escape. The defender's best tools are reading the high-hips climb early, inserting a knee shield into the space a loose post creates, and protecting the near-side arm before it can be isolated. If the position fully establishes, the priority shifts to keeping the elbow bent and tight while working a frame-and-shrimp recovery toward half guard on the posted-leg side.",
     "key_principles": [
       "Recognize the hip climb toward your armpits as the setup, and react before the foot posts rather than after",

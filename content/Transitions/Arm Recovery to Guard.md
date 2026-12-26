@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery to Guard | BJJ Technique | BJJ Graph"
-description: "Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-by-step arm extraction to re-guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulder inward, bridge into the posting leg and slip the elbow out to get your guard back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery to Guard",
-  "description": "Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-by-step arm extraction to re-guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulder inward, bridge into the posting leg and slip the elbow out to get your guard back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Recovery to Guard", "item": "https://bjjgraph.org/Transitions/Arm-Recovery-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-b
   "@type": "DefinedTerm",
   "name": "Arm Recovery to Guard",
   "description": "Arm Recovery to Guard is a defensive transition from Kuzure Kesa Gatame bottom that extracts the trapped arm through internal shoulder rotation, a frame, and a perpendicular bridge to recover Closed Guard or Half Guard with both arms free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -123,19 +123,19 @@ description: "Defend against the belly down armbar finish from armbar control. R
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Armbar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Armbar-Control/Defender"
     }
   ]
 }

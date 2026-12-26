@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Pocket Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing."
+description: "Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reguard from Pocket Half Guard in BJJ. Recover standard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Pocket Half Guard",
-  "description": "Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing.",
+  "description": "Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reguard from Pocket Half Guard in BJJ. Recover standard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard from Pocket Half Guard", "item": "https://bjjgraph.org/Transitions/Reguard-from-Pocket-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reguard from Pocket Half Guard in BJJ. Recover standard
   "@type": "DefinedTerm",
   "name": "Reguard from Pocket Half Guard",
   "description": "Reguard from Pocket Half Guard is a defensive transition where the bottom player trades the deep underhook for a forearm frame and knee shield, retreating from a compromised pocket half guard into structurally sound standard half guard before the pass completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

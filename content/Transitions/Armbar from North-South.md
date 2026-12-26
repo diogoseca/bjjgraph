@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from North-South | BJJ Technique | BJJ Graph"
-description: "Master the Armbar from North-South in BJJ. Complete guide covering setup from North-South position, execution steps, counters, and defensive strategies."
+description: "The Armbar from North-South takes the near wrist and underhooks the elbow. You spin your hips toward that arm and land with a leg across their chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from North-South in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from North-South",
-  "description": "Master the Armbar from North-South in BJJ. Complete guide covering setup from North-South position, execution steps, counters, and defensive strategies.",
+  "description": "The Armbar from North-South takes the near wrist and underhooks the elbow. You spin your hips toward that arm and land with a leg across their chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Armbar from North-South in BJJ. Complete guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from North-South", "item": "https://bjjgraph.org/Transitions/Armbar-from-North-South" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Armbar from North-South in BJJ. Complete guide covering
   "@type": "DefinedTerm",
   "name": "Armbar from North-South",
   "description": "The Armbar from North-South is a top-position submission setup that isolates the opponent's near-side arm under perpendicular chest pressure, then rotates the hips to trap the extended elbow and transition into armbar control for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -178,7 +178,7 @@ The mechanical foundation relies on pivoting your body perpendicular to the oppo
 
 - **Secure arm position**: Pull their wrist to your chest with their thumb pointing up toward the ceiling. Their elbow should r...
 
-- **Apply breaking pressure**: Elevate your hips while pulling their wrist toward your chest and driving heels downward. The extens...
+- **Straighten the arm slowly**: Elevate your hips while pulling their wrist toward your chest and driving heels downward. Extend slo...
 
 
 ### Common Mistakes
@@ -226,7 +226,7 @@ The mechanical foundation relies on pivoting your body perpendicular to the oppo
 
 - Attacker shifts from maintaining equal chest pressure to focusing control on one of your arms with a distinct wrist grip and elbow underhook—this two-on-one grip change is the primary indicator
 
-- Attacker's hips begin rotating toward one side rather than maintaining the standard perpendicular North-South alignment, often accompanied by their far leg swinging upward
+- Attacker's hips begin rotating toward one side rather than maintaining the standard in-line North-South alignment, often accompanied by their far leg swinging upward
 
 - Attacker's weight shifts from distributed chest pressure across your torso to concentrated pressure along your shoulder line on the attacked arm side
 
@@ -240,7 +240,7 @@ The mechanical foundation relies on pivoting your body perpendicular to the oppo
 
 - **Bridge explosively toward the attacker's rotating side and insert your near-side knee between your bodies during their hip rotation** - When: During the attacker's hip rotation when their weight is shifting and base is momentarily compromised—timing is critical as this window lasts less than one second
 
-- **Bend the attacked arm forcefully, rotate thumb toward the ceiling, and use your free hand to grip the attacker's leg across your face and push it away** - When: When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense
+- **Bend the attacked arm forcefully and use your free hand to grip the attacker's leg across your face and push it away** - When: When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense
 
 
 </section>

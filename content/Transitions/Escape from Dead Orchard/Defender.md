@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Dead Orchard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Escape from Dead Orchard (defender): Treat a high leg triangle containing both your arms as an arm-lock threat even when the neck is not being choked. Keep the arms compact and avoid offering a straight arm while trying to force posture."
+description: "In the Escape from Dead Orchard both your arms sit in their legs. Treat it as an arm lock threat: keep them compact and never offer a straight arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Escape from Dead Orchard (defender): Treat a high leg triangle con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Dead Orchard Defender",
-  "description": "Escape from Dead Orchard (defender): Treat a high leg triangle containing both your arms as an arm-lock threat even when the neck is not being choked. Keep the arms compact and avoid offering a straight arm while trying to force posture.",
+  "description": "In the Escape from Dead Orchard both your arms sit in their legs. Treat it as an arm lock threat: keep them compact and never offer a straight arm.",
   "alternateName": ["Dead Orchard guard reset"],
   "isPartOf": {
     "@type": "WebSite",
@@ -130,7 +130,7 @@ description: "Escape from Dead Orchard (defender): Treat a high leg triangle con
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

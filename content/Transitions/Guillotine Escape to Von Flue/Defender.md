@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape to Von Flue Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Von Flue choke counter to your guillotine. Recognition cues, grip release timing, and guard retention strategies to avoid being submitted by your own grip."
+description: "The Guillotine Escape to Von Flue uses your own grip against you. When the pass is coming, let go and frame, or close your guard and hold them there."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
     {
       "@type": "HowToStep",
       "name": "Release guillotine grip immediately and frame for guard recovery using both arms",
-      "text": "As soon as opponent begins clearing your guard legs while passing to the choking arm side and you cannot prevent the pass If successful: You recover to open guard in a neutral position, avoiding the Von Flue entirely and retaining defensive guard structure for continued play",
+      "text": "As soon as opponent begins clearing your guard legs while passing away from your choking arm and you cannot prevent the pass If successful: You recover to open guard in a neutral position, avoiding the Von Flue entirely and retaining defensive guard structure for continued play",
       "position": 1
     },
     {
@@ -59,7 +59,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "name": "Holding a guillotine, what is the earliest cue that they are setting up a Von Flue counter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The earliest cue is when your opponent stops trying to strip your guillotine grip and instead begins walking their hips laterally toward your choking arm side. This directional change indicates they have accepted your grip and plan to weaponize it against you. Most practitioners instinctively try to strip the grip first, so the shift to pass-focused lateral movement is the critical warning signal."
+        "text": "The earliest cue is when your opponent stops trying to strip your guillotine grip and instead begins walking their hips laterally away from your choking arm. This directional change indicates they have accepted your grip and plan to weaponize it against you. Most practitioners instinctively try to strip the grip first, so the shift to pass-focused lateral movement is the critical warning signal."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "name": "What leg positioning best prevents the lateral guard pass that enables the Von Flue setup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Closed guard with legs locked high on the opponent's back provides the strongest prevention against the lateral pass required for Von Flue. If closed guard is not possible, a butterfly hook on the choking arm side combined with an overhook prevents lateral movement in that critical direction. Your legs must create barriers specifically on the choking arm side where the Von Flue requires the pass."
+        "text": "Closed guard with legs locked high on the opponent's back provides the strongest prevention against the lateral pass required for Von Flue. If closed guard is not possible, a butterfly hook on your free-arm side, away from the choking arm, combined with an overhook prevents lateral movement in that critical direction. Your legs must create barriers specifically on that free-arm side, where the Von Flue requires the pass."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "name": "What should your free arm be doing while you hold the guillotine to prevent the Von Flue counter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your free arm—the one reinforcing the choke or controlling the opponent's body—should actively block the opponent's hip on the choking arm side to prevent their lateral movement. If they begin walking their hips, use your free arm as a frame against their shoulder on the passing side to stall the pass. This arm is your early warning system and first line of defense against the lateral pass that enables the Von Flue."
+        "text": "Your free arm—the one reinforcing the choke or controlling the opponent's body—should actively block the opponent's hip on your free-arm side to prevent their lateral movement. If they begin walking their hips, use your free arm as a frame against their shoulder on the passing side to stall the pass. This arm is your early warning system and first line of defense against the lateral pass that enables the Von Flue."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape to Von Flue Defender",
-  "description": "Defend against the Von Flue choke counter to your guillotine. Recognition cues, grip release timing, and guard retention strategies to avoid being submitted by your own grip.",
+  "description": "The Guillotine Escape to Von Flue uses your own grip against you. When the pass is coming, let go and frame, or close your guard and hold them there.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -197,7 +197,7 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
 
 <section id="overview" class="content-section">
 
-As the defender in the Guillotine Escape to Von Flue scenario, you are the practitioner who initiated the guillotine attack from bottom guard and must now prevent your own grip from being weaponized against you. The critical defensive challenge is recognizing when your opponent begins passing toward your choking arm side—this is the moment your guillotine transitions from offensive weapon to defensive liability. Your primary defensive tools are guard retention to prevent the pass entirely, early grip release to abandon the guillotine before the Von Flue becomes possible, and grip adjustment to switch to higher-percentage guillotine variations that maintain the submission threat even during partial guard passing. Understanding the Von Flue counter fundamentally changes how you should approach guillotine attacks from bottom position—the guillotine is only safe while your guard integrity prevents the pass.
+As the defender in the Guillotine Escape to Von Flue scenario, you are the practitioner who initiated the guillotine attack from bottom guard and must now prevent your own grip from being weaponized against you. The critical defensive challenge is recognizing when your opponent begins passing to the side away from your choking arm—this is the moment your guillotine transitions from offensive weapon to defensive liability. Your primary defensive tools are guard retention to prevent the pass entirely, early grip release to abandon the guillotine before the Von Flue becomes possible, and grip adjustment to switch to higher-percentage guillotine variations that maintain the submission threat even during partial guard passing. Understanding the Von Flue counter fundamentally changes how you should approach guillotine attacks from bottom position—the guillotine is only safe while your guard integrity prevents the pass.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Bottom)
 
@@ -239,7 +239,7 @@ As the defender in the Guillotine Escape to Von Flue scenario, you are the pract
 
 <p class="section-subtitle">How do you know when someone is attempting Guillotine Escape to Von Flue?</p>
 
-- Opponent tucks chin and begins walking hips laterally toward your choking arm side instead of trying to posture up or strip your grip
+- Opponent tucks chin and begins walking hips laterally away from your choking arm instead of trying to posture up or strip your grip
 - Opponent stops attempting to break your guillotine grip and instead redirects all effort toward passing your guard laterally
 - Feeling opponent's weight shifting perpendicular to your body as they transition from inside your guard to beside you
 - Opponent's shoulder begins pressing into the side of your neck as they clear your legs during the guard pass
@@ -254,9 +254,9 @@ As the defender in the Guillotine Escape to Von Flue scenario, you are the pract
 
 <p class="section-subtitle">What are the key principles for defending Guillotine Escape to Von Flue?</p>
 
-- Recognize when your opponent begins passing toward your choking arm side—this directional change is the critical signal that Von Flue is being set up
+- Recognize when your opponent begins passing to the side away from your choking arm—this directional change is the critical signal that Von Flue is being set up
 - Release the guillotine grip proactively when the guard pass becomes imminent rather than stubbornly holding and exposing yourself to bilateral neck compression
-- Use your legs actively to prevent the guard pass—close your guard, establish butterfly hooks, or create shin frames specifically on the choking arm side
+- Use your legs actively to prevent the guard pass—close your guard, establish butterfly hooks, or create shin frames specifically on your free-arm side, away from the choking arm
 - If maintaining the guillotine, adjust to high elbow variation which offers better finishing mechanics and makes the opponent's lateral pass more difficult to complete
 - Monitor your own neck exposure continuously—once you feel shoulder pressure settling on your neck from side control, release the grip immediately without hesitation
 - Frame with your free arm against the opponent's hip to create space and prevent them from settling full weight into the Von Flue shoulder pressure position
@@ -272,7 +272,7 @@ As the defender in the Guillotine Escape to Von Flue scenario, you are the pract
 
 ### 1. Release guillotine grip immediately and frame for guard recovery using both arms
 
-- **When to use**: As soon as opponent begins clearing your guard legs while passing to the choking arm side and you cannot prevent the pass
+- **When to use**: As soon as opponent begins clearing your guard legs while passing away from your choking arm and you cannot prevent the pass
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: You recover to open guard in a neutral position, avoiding the Von Flue entirely and retaining defensive guard structure for continued play
 - **Risk**: If you release too late, opponent may already have established side control with shoulder pressure and you lose both the guillotine and guard position

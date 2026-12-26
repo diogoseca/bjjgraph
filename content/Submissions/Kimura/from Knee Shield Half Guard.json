@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Knee Shield Half Guard",
-  "description": "Master the Kimura from Knee Shield Half Guard. Complete guide to setup, grip mechanics, finishing sequence, and defensive counters for this bottom half guard shoulder lock.",
+  "description": "The Kimura from Knee Shield Half Guard uses the shield to hold space while you take a wrist. Hip away, pin the elbow to your body and turn the arm behind them.",
   "tags": [
     "bjj",
     "submission",
@@ -22,7 +22,7 @@
     "gi": 50,
     "nogi": 50
   },
-  "summary": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back to force a tap or open sweeps and back takes.",
+  "summary": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back for a tap, or opens the way to sweeps and back takes.",
   "overview": "The Kimura from Knee Shield Half Guard is a bottom-player shoulder lock attack that leverages the structural distance created by the knee shield frame. Unlike Kimura attempts from flat half guard where the top player's weight makes grip establishment difficult, the knee shield maintains separation that allows the bottom player to identify arm placement opportunities and thread the figure-four grip without being smashed. This makes it one of the more accessible Kimura entries from the bottom position.\n\nThe setup typically arises when the top player posts a hand on the mat for base, reaches across the body for grips, or extends an arm during a passing attempt. The bottom player captures the wrist with their near hand and threads the far arm under the opponent's tricep to establish the figure-four grip. The knee shield serves a critical dual function throughout the attack: it prevents the top player from driving forward to stack and escape while providing the bottom player with the hip mobility needed to create the perpendicular finishing angle.\n\nThis submission integrates naturally into the Kimura Trap system used extensively in modern competitive grappling. If the initial rotational finish is defended, the figure-four grip itself becomes a powerful control handle for sweeps, back takes, and transitions to other submissions. The grip is the position—even when the tap is not immediately available, maintaining the figure-four from knee shield creates a dominant control state that threatens multiple outcomes.",
   "safety_considerations": {
     "injury_risks": [
@@ -149,7 +149,7 @@
   ],
   "attacker": {
     "name": "Kimura from Knee Shield Half Guard Attacker",
-    "description": "Complete attacking guide for the Kimura from Knee Shield Half Guard. Learn grip establishment, angle creation, finishing mechanics, and how to handle common defensive responses.",
+    "description": "Your Kimura from Knee Shield Half Guard starts with their posting or reaching arm. Take the wrist, pass your far arm under the triceps and hip out.",
     "overview": "Attacking the Kimura from Knee Shield Half Guard requires patience in grip establishment and precise angle creation before committing to the finish. The knee shield serves dual purpose throughout the attack: maintaining defensive integrity so the guard is not passed during the attempt, and creating the space needed to capture and isolate the opponent's arm. The key to finishing lies in using hip escapes to create a perpendicular angle to the opponent's body, pinning the captured elbow tight to your torso, and applying smooth rotational pressure through the figure-four grip. The position offers excellent submission-to-sweep chains—if the finish is defended, the kimura grip becomes a control handle for transitions into the Kimura Trap system, sweeps, or back takes, making the initial grip threat valuable regardless of whether the tap comes immediately.",
     "key_principles": [
       "Maintain knee shield integrity while hunting for the wrist—never sacrifice the frame to reach for grips",
@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply the rotational finish",
-        "description": "With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement attacks the shoulder joint through forced internal rotation past its natural range of motion. Maintain tight control and watch for tap signals throughout the finish.",
+        "description": "With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement turns the shoulder inward. At its first firm resistance stop the wrist, wherever it is by then, hold it there with the elbow still pinned and wait for the tap. When it comes, ease the turn back before you open the grip.",
         "timing": "3-5 seconds progressive application in training"
       }
     ],
@@ -214,7 +214,7 @@
       {
         "counter": "Clasping hands together in gable grip defense after figure-four is established",
         "effectiveness": "Medium",
-        "your_response": "Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle.",
+        "your_response": "Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle.",
         "targets_outcome": "Knee Shield Half Guard/Bottom"
       },
       {
@@ -226,7 +226,7 @@
       {
         "counter": "Rolling toward the kimura direction to relieve shoulder pressure",
         "effectiveness": "Low",
-        "your_response": "Follow their roll by adjusting your hips and maintaining tight elbow-to-ribcage control. The forward roll frequently exposes the back—be ready to release the rotational finish and transition to back control while maintaining the kimura grip as a control handle.",
+        "your_response": "Follow their roll without turning the arm, by adjusting your hips and maintaining tight elbow-to-ribcage control. The forward roll frequently exposes the back—be ready to release the rotational finish and transition to back control while maintaining the kimura grip as a control handle.",
         "targets_outcome": "Knee Shield Half Guard/Bottom"
       }
     ],
@@ -287,7 +287,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Knee Shield Half Guard primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that amplifies rotational force well beyond the shoulder's natural range of motion, making it capable of causing serious structural damage.",
+        "answer": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that multiplies the turning force, so the shoulder reaches the end of its range quickly and is seriously damaged if the turn goes on.",
         "safety_critical": false,
         "answer_line": "Shoulder joint, forced rotation",
         "distractors": {
@@ -317,7 +317,7 @@
       },
       {
         "question": "When should you stop applying Kimura rotation in training?",
-        "answer": "Stop immediately upon any tap signal—verbal, hand tap, or foot tap. In training, also monitor for the shoulder approaching maximum internal rotation (visible resistance in the joint), visible discomfort or tension in the trapped arm, and any verbal distress. Shoulder locks cause gradual damage before acute pain, so apply pressure slowly enough that your partner has adequate time to recognize danger and tap before structural damage occurs.",
+        "answer": "Stop immediately upon any tap signal—verbal, hand tap, or foot tap. Before any tap, stop turning and hold at the first firm resistance in the joint or when the trapped arm tenses; at any sound of distress let go as at a tap. Shoulder locks cause gradual damage before acute pain, so apply pressure slowly enough that your partner has adequate time to recognize danger and tap before structural damage occurs.",
         "safety_critical": true,
         "answer_line": "Any tap — verbal, hand, or foot",
         "distractors": {
@@ -332,7 +332,7 @@
       },
       {
         "question": "They clasp a gable grip to defend your knee shield Kimura: how do you break through?",
-        "answer": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish.",
+        "answer": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish.",
         "safety_critical": false,
         "answer_line": "Drive elbow down, walk to fingers",
         "distractors": {
@@ -378,7 +378,7 @@
       },
       {
         "question": "They roll toward your knee shield Kimura to relieve pressure: what adjustment stops the escape?",
-        "answer": "Follow their roll by maintaining tight elbow-to-ribcage control and adjusting your hips to stay perpendicular to their body as they rotate. Do not fight the roll—use it. Their forward roll frequently exposes the back, creating an opportunity to transition to back control while maintaining the kimura grip. Keep your bottom leg hook active to control their rotation speed and prevent them from completing a full escape roll.",
+        "answer": "Follow their roll without turning the arm, by maintaining tight elbow-to-ribcage control and adjusting your hips to stay perpendicular to their body as they rotate. Do not fight the roll—use it. Their forward roll frequently exposes the back, creating an opportunity to transition to back control while maintaining the kimura grip. Keep your bottom leg hook active to control their rotation speed and prevent them from completing a full escape roll.",
         "safety_critical": false,
         "answer_line": "Follow the roll and take the back",
         "distractors": {
@@ -444,7 +444,7 @@
   },
   "defender": {
     "name": "Kimura from Knee Shield Half Guard Defender",
-    "description": "Defend against the Kimura from Knee Shield Half Guard. Recognition cues, grip defense, escape techniques, and prevention strategies for this bottom half guard shoulder lock attack.",
+    "description": "The Kimura from Knee Shield Half Guard comes from below at an arm you post. Pull your elbow in, clasp your hands and drive forward to collapse the shield.",
     "overview": "Defending the Kimura from Knee Shield Half Guard requires early recognition and immediate action to prevent grip establishment. Once the figure-four grip is fully locked with elbows tight, escape becomes significantly more difficult and the risk of shoulder injury increases with every second of delay. The defender must prioritize keeping their elbows close to their body, avoiding posting hands on the mat within the opponent's reach, and recognizing the moment the bottom player begins hunting for the wrist. Prevention through posture control and arm discipline is far more effective than attempting to escape a fully locked submission. When caught, the defender must act decisively—straightening the arm before the figure-four locks, clasping hands in gable grip defense if the grip is established, or driving forward to collapse the knee shield and eliminate the finishing angle.",
     "key_principles": [
       "Keep elbows tucked close to your body—never post hands on the mat within the opponent's reach from knee shield",
@@ -486,7 +486,7 @@
     "escape_paths": [
       "Straighten the captured arm forcefully and retract elbow tight to the body before the figure-four grip is fully established",
       "Clasp hands in gable grip and drive forward with heavy pressure while walking toward the opponent's head to relieve rotation angle",
-      "Roll toward the kimura direction to relieve rotational shoulder pressure while working to separate the attacker's figure-four connection"
+      "Before the arm is being turned, roll toward the kimura direction while working to separate the attacker's figure-four connection; once it turns, tap"
     ],
     "favorable_outcomes": [
       {
@@ -551,7 +551,7 @@
       },
       {
         "question": "Knee Shield top, their Kimura: what defense fits each stage?",
-        "answer": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction to relieve pressure while working to separate the attacker's grip. Prevention is always easier than late-stage escape.",
+        "answer": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction at once to relieve the pressure: one try, and if your arm still turns, tap. Prevention is always easier than late-stage escape.",
         "safety_critical": false,
         "answer_line": "Retract early, gable mid, roll late",
         "distractors": {
@@ -591,12 +591,12 @@
       {
         "phase": "Phase 2: Grip Defense",
         "focus": "Preventing and breaking the figure-four grip",
-        "description": "Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to maintain gable grip under rotational pressure."
+        "description": "Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to hold the gable grip. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Live Defense",
         "focus": "Full resistance defensive integration",
-        "description": "Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and late-stage rolling escapes. Track which defensive stage you reach most often to identify where your prevention is breaking down."
+        "description": "Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and rolling escapes before the arm turns. Tap as soon as you cannot stop the turn. Track which defensive stage you reach most often to identify where your prevention is breaking down."
       }
     ],
     "clips": [

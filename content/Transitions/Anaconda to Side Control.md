@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control."
+description: "When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda to Side Control",
-  "description": "Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control.",
+  "description": "When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda to Side Control", "item": "https://bjjgraph.org/Transitions/Anaconda-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@type": "DefinedTerm",
   "name": "Anaconda to Side Control",
   "description": "Anaconda to Side Control is a positional advancement that converts the anaconda front-headlock grip into a dominant side-control pin via a committed gator roll, often arriving with the choke even tighter than before.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -87,7 +87,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
 
 Within the front headlock and head-and-arm choke system, this transition is the attacker's insurance policy: when the anaconda strangle itself stalls against a stubborn defender, the gator roll keeps the action moving forward into a scoring pin rather than surrendering the grip. From Anaconda Control, the attacker uses a gator roll — a forward rolling motion that carries the opponent underneath — to arrive in side control with chest pressure established across the opponent's torso. This transition is essential when the anaconda choke itself is not immediately available or when the opponent's defensive posture makes finishing the choke impractical from the current angle.
 
-Strategically, this transition serves a dual purpose within the anaconda system. First, it advances the attacker to a high-value controlling position worth three points in IBJJF competition, establishing crossface and hip control that opens entirely new submission chains including americana, kimura, and arm triangle. Second, the rolling motion itself can tighten the anaconda grip, meaning the attacker may arrive in side control with an even tighter choke than they started with, threatening both positional dominance and immediate submission simultaneously.
+Strategically, this transition serves a dual purpose within the anaconda system. First, it advances the attacker to a high-value controlling position, establishing crossface and hip control that opens entirely new submission chains including americana, kimura, and arm triangle. Second, the rolling motion itself can tighten the anaconda grip, meaning the attacker may arrive in side control with an even tighter choke than they started with, threatening both positional dominance and immediate submission simultaneously.
 
 The critical challenge lies in maintaining grip integrity throughout the rotation while preventing the opponent from basing out, posting a hand, or scrambling during the momentum shift. The roll demands full commitment — hesitation allows the defender to establish defensive frames and potentially reverse the position entirely. Understanding the biomechanics of the roll, proper hip positioning before initiation, and the decision point between maintaining the anaconda grip or transitioning to standard side control grips upon arrival is what separates effective execution from positional loss.
 

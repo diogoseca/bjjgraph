@@ -79,7 +79,7 @@ description: "Action and reaction uses a credible threat to draw a defense, then
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Action and Reaction", "item": "https://bjjgraph.org/Principles/Action-and-Reaction"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Action and reaction uses a credible threat to draw a defense, then
   "@type": "DefinedTerm",
   "name": "Action and Reaction",
   "description": "Action and reaction means using one threat to draw a defensive response, then attacking the opening that response creates.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

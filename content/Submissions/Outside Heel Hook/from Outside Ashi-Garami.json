@@ -1,6 +1,6 @@
 {
   "name": "Outside Heel Hook from Outside Ashi-Garami",
-  "description": "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners.",
+  "description": "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist.",
   "summary": "The outside heel hook from outside ashi-garami is a rotational knee submission that twists the trapped heel laterally from a figure-four entanglement, attacking the ACL and LCL to produce one of no-gi grappling's highest-percentage leg-lock finishes.",
   "tags": [
     "bjj",
@@ -24,7 +24,7 @@
     "gi": 45,
     "nogi": 45
   },
-  "overview": "From the outside ashi-garami entanglement, the attacker's figure-four leg configuration naturally isolates the opponent's leg while their perpendicular body alignment creates rotational leverage against the knee joint. The outside angle provides direct access to the heel, making this a mechanically efficient finishing position that rewards technical precision over raw strength. Because the finish is available directly from a foundational entanglement rather than requiring advancement to saddle or inside ashi first, it sees heavy use across no-gi and submission-only competition.\n\nThe attacker cups the opponent's heel with both hands in a figure-four or butterfly grip, then applies controlled rotational force by turning the heel laterally while extending their hips. Because outside ashi-garami attacks from an outside angle, the rotation targets the lateral collateral ligament complex and can compromise the anterior cruciate ligament. This makes the technique exceptionally dangerous and demands strict adherence to safety protocols during training.\n\nUnlike finishing from saddle or inside ashi where both legs are controlled, outside ashi-garami leaves the opponent's far leg free, creating viable escape routes. The attacker must balance maintaining the leg triangle with committing their upper body to the heel hook grip. This tension between control and attack makes timing critical and distinguishes the technique from more dominant finishing positions where positional security allows deliberate finishing attempts.",
+  "overview": "From the outside ashi-garami entanglement, the attacker's figure-four leg configuration naturally isolates the opponent's leg while their perpendicular body alignment creates rotational leverage against the knee joint. The outside angle provides direct access to the heel, making this a mechanically efficient finishing position that rewards technical precision over raw strength. Because the finish is available directly from a foundational entanglement rather than requiring advancement to saddle or inside ashi first, it sees heavy use across no-gi and submission-only competition.\n\nThe attacker cups the opponent's heel with both hands in a figure-four or butterfly grip, then applies controlled rotational force by turning the heel laterally while extending their hips. Because outside ashi-garami attacks from an outside angle, the rotation targets the lateral collateral ligament complex and can compromise the anterior cruciate ligament. This makes the technique exceptionally dangerous and demands strict adherence to safety protocols.\n\nUnlike finishing from saddle or inside ashi where both legs are controlled, outside ashi-garami leaves the opponent's far leg free, creating viable escape routes. The attacker must balance maintaining the leg triangle with committing their upper body to the heel hook grip. This tension between control and attack makes timing critical and distinguishes the technique from more dominant finishing positions where positional security allows deliberate finishing attempts.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -58,7 +58,7 @@
         "recovery_time": "4-8 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training, NEVER sudden rotation",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure, NEVER sudden rotation",
     "tap_signals": [
       "Verbal tap (primary)",
       "Physical hand tap on partner or mat",
@@ -157,7 +157,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standard heel cup finish",
-      "description": "Classical outside heel hook using a figure-four grip with the near-side hand cupping the heel and the far-side hand threading under to lock. Hip extension drives the breaking pressure while upper body rotation targets the lateral knee structures.",
+      "description": "Classical outside heel hook using a figure-four grip with the near-side hand cupping the heel and the far-side hand threading under to lock. Hip extension and upper body rotation work together, slowly, and both stop when the slack is gone.",
       "when_to_use": "When you have clean heel access and your opponent has not yet established a boot defense or begun rolling"
     },
     {
@@ -167,14 +167,14 @@
     },
     {
       "variation_name": "Chest-to-foot finish",
-      "description": "Rather than rotating with arms, pull the heel tight to your chest and use your entire torso rotation to apply breaking pressure. This variation generates more torque with less arm fatigue.",
+      "description": "Rather than rotating with arms, pull the heel tight to your chest and turn slowly with your entire torso, only until the slack is gone. This variation generates more torque with less arm fatigue.",
       "when_to_use": "Against larger opponents or when your arm grip is fatiguing during an extended finishing sequence"
     }
   ],
   "attacker": {
     "name": "from Outside Ashi-Garami Attacker",
-    "description": "Complete attacking guide for the outside heel hook from outside ashi-garami covering grip mechanics, hip extension, rotational finishing, and safety protocols.",
-    "overview": "Attacking the outside heel hook from outside ashi-garami requires establishing proper heel access while maintaining the figure-four leg triangle configuration. The attacker must manage the tension between maintaining positional control through their legs and committing their upper body to the heel hook grip. Success depends on proper sequencing: secure the heel cup, establish rotational control, extend the hips to create breaking pressure, and apply slow controlled rotation. The outside angle provides natural leverage against the lateral knee structures, but the opponent's free far leg creates escape opportunities that demand precise timing. The finish is most effective when the opponent is occupied defending position rather than actively working leg extraction.",
+    "description": "With the Outside Heel Hook from Outside Ashi-Garami, your near hand takes the heel and the far hand locks under it. Pull your inside leg tight before rotating.",
+    "overview": "Attacking the outside heel hook from outside ashi-garami requires establishing proper heel access while maintaining the figure-four leg triangle configuration. The attacker must manage the tension between maintaining positional control through their legs and committing their upper body to the heel hook grip. Success depends on proper sequencing: secure the heel cup, establish rotational control, extend the hips slowly, and turn under control until the slack is gone. The outside angle provides natural leverage against the lateral knee structures, but the opponent's free far leg creates escape opportunities that demand precise timing. The finish is most effective when the opponent is occupied defending position rather than actively working leg extraction.",
     "key_principles": [
       "Secure heel access before committing to the finish - premature rotation without proper grip wastes the attempt and alerts the opponent",
       "Maintain tight figure-four leg configuration throughout the finishing sequence to prevent leg extraction during the submission attempt",
@@ -225,7 +225,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled lateral rotation",
-        "description": "While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. Feel for the breaking point and stop immediately upon tap. The lateral rotation attacks the LCL and ACL simultaneously.",
+        "description": "While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds. When the slack is gone, hold there and wait for the tap. The lateral rotation attacks the LCL and ACL simultaneously.",
         "timing": "5-7 seconds minimum progressive rotation"
       }
     ],
@@ -239,13 +239,13 @@
       {
         "counter": "Leg straightening and extraction - opponent fights to straighten their leg and pull it free from the figure-four",
         "effectiveness": "Medium",
-        "your_response": "Maintain constant clamp pressure with your legs, use hip extension to prevent full straightening, and accelerate your finishing sequence before extraction completes",
+        "your_response": "Maintain constant clamp pressure with your legs, use hip extension to prevent full straightening, and let the heel go if the leg still slips out: never turn faster to beat the extraction",
         "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Rolling with the rotation - opponent rolls their entire body in the direction of the heel hook rotation to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll while maintaining grip and leg configuration, the rotation still creates ligament stress even when they roll, or transition to inside ashi as their roll exposes the far leg",
+        "your_response": "Follow their roll while maintaining grip and leg configuration, without turning the heel any further: their own roll already loads the knee. Or transition to inside ashi as their roll exposes the far leg",
         "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
@@ -269,7 +269,7 @@
       {
         "error": "Explosive rotation instead of progressive pressure",
         "consequence": "Serious risk of knee injury to training partner due to the speed at which heel hooks cause damage, and the explosive motion telegraphs the finish allowing experienced opponents to defend",
-        "correction": "Apply slow steady rotation over a minimum of 5-7 seconds in training, feel for resistance gradually increasing, and stop immediately upon any tap signal"
+        "correction": "Apply slow steady rotation over a minimum of 5-7 seconds, in competition too, stop turning at the first firm resistance and hold there, and let go immediately upon any tap signal"
       },
       {
         "error": "Gripping too high on the foot instead of cupping the heel bone",
@@ -362,7 +362,7 @@
       },
       {
         "question": "At what point during the finishing sequence does the opponent lose the ability to safely defend?",
-        "answer": "The point of no escape occurs when hip extension has straightened the leg and rotational pressure has engaged the ligaments beyond their neutral range. Before this point, the opponent can boot defend, straighten and extract, or roll with the rotation. Once the heel is cupped with a locked figure-four grip, elbows are clamped, and hip extension has created a rigid straight-leg structure, the defender's only safe option is to tap immediately. This is why progressive application speed is critical in training.",
+        "answer": "The point of no escape occurs when hip extension has straightened the leg and rotational pressure has engaged the ligaments beyond their neutral range. Before this point, the opponent can boot defend, straighten and extract, or roll with the rotation. Once the heel is cupped with a locked figure-four grip, elbows are clamped, and hip extension has created a rigid straight-leg structure, the defender's only safe option is to tap immediately. This is why progressive application speed is critical.",
         "safety_critical": true,
         "answer_line": "Leg straight, figure-four locked",
         "distractors": {
@@ -377,7 +377,7 @@
       },
       {
         "question": "Why must rotation be applied progressively over 5-7 seconds minimum during training?",
-        "answer": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. Unlike joint locks where increasing pain provides a clear warning signal before structural damage, the heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible.",
+        "answer": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. The heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation creates unacceptable injury risk because the damage occurs before any tap signal is possible.",
         "safety_critical": true,
         "answer_line": "Damage precedes pain signal",
         "distractors": {
@@ -422,7 +422,7 @@
       },
       {
         "question": "How does the outside heel hook finish differ in competition versus training application?",
-        "answer": "In competition, practitioners may apply the heel hook faster and with more commitment since the stakes of losing the grip are higher. However, responsible competitors still apply progressively rather than explosively. In training, the minimum 5-7 second application window is mandatory, and both partners should communicate clearly before engaging in heel hook exchanges. The mechanical technique is identical, but training demands more deliberate speed control, earlier tapping, and verbal communication about pressure levels throughout the attempt.",
+        "answer": "In competition, practitioners may take the heel faster, since the stakes of losing the grip are higher. The turn itself stays as slow as in training: until the slack is gone, and hold there. The minimum 5-7 second application window is mandatory, and in training both partners should communicate clearly before engaging in heel hook exchanges. The mechanical technique is identical, but training adds earlier tapping and verbal communication about pressure levels throughout the attempt.",
         "safety_critical": true,
         "answer_line": "Same mechanics, stay progressive",
         "distractors": {
@@ -452,13 +452,13 @@
       },
       {
         "question": "They roll with your rotation to relieve pressure; do you follow the roll or transition?",
-        "answer": "Evaluate whether the roll is truly relieving pressure or just repositioning. If your grip is secure and elbows remain clamped, follow the roll while maintaining your grip because the rotational force on the knee ligaments persists even as the body rotates. If the roll creates enough slack for them to begin extracting their leg, transition to inside ashi by threading your leg through as their rotation exposes the far side, giving you a higher-percentage inside heel hook opportunity.",
+        "answer": "Evaluate whether the roll is truly relieving pressure or just repositioning. If your grip is secure and elbows remain clamped, follow the roll while maintaining your grip, without turning the heel any further: their own roll already loads the knee. Go on slowly once you both lie still. If the roll creates enough slack for them to begin extracting their leg, transition to inside ashi by threading your leg through as their rotation exposes the far side, giving you a higher-percentage inside heel hook opportunity.",
         "safety_critical": false,
         "answer_line": "Follow roll if grip stays secure",
         "distractors": {
           "plausible": [
-            "Always release and reset guard",
-            "Stop rotating to be safe"
+            "Stand up with the heel still locked",
+            "Turn harder before they get out"
           ],
           "trap": [
             "Let go and chase a takedown"
@@ -488,7 +488,7 @@
   },
   "defender": {
     "name": "from Outside Ashi-Garami Defender",
-    "description": "Complete defensive guide against the outside heel hook from outside ashi-garami covering recognition, escape timing, boot defense, and safe tapping protocols.",
+    "description": "Defending the Outside Heel Hook from Outside Ashi-Garami goes in order: hide your heel behind the other knee, stop their rotation, then work to pull free.",
     "overview": "Defending the outside heel hook from outside ashi-garami requires immediate recognition and prioritized defensive responses executed in the correct sequence. The defender must first protect their heel from being accessed by the attacker, then prevent rotational control from being established, and finally work systematic escape sequences that address both the leg entanglement and the submission grip. Defense before the heel is cupped is dramatically more effective than defense after rotation begins, making early recognition the single most important defensive skill. Once rotation engages the knee ligaments, the only safe response is an immediate tap - there is no reliable late-stage escape from a locked outside heel hook.",
     "key_principles": [
       "Defend the heel first and foremost - hide it behind your opposite knee or tuck it against your body before the attacker can establish a grip",
@@ -516,17 +516,17 @@
       },
       {
         "action": "Grip strip and leg extraction - fight the heel cup grip while straightening leg to pull free from figure-four",
-        "when_to_use": "When attacker has partial but not fully locked grip on your heel, and their leg triangle has some looseness",
+        "when_to_use": "As the hand reaches your heel, before the grip closes, and their leg triangle has some looseness. Once the heel turns, do not pull: tap at once",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete escape from leg entanglement returning to neutral or advantageous position",
         "risk": "If the leg triangle tightens during extraction attempt, you may accelerate the submission by straightening into their extension pressure"
       },
       {
         "action": "Roll with rotation and counter-entangle - roll in the direction of the heel hook rotation while establishing your own leg control",
-        "when_to_use": "When the attacker has established grip and begun rotation, as a last resort before tapping",
+        "when_to_use": "As the attacker takes the grip, before the rotation reaches your knee; once your knee is being turned, tap",
         "targets_outcome": "Outside Ashi-Garami/Bottom",
         "if_successful": "Reduces rotational pressure on knee and may create a scramble or mutual leg entanglement situation",
-        "risk": "If rotation has already engaged the ligaments significantly, rolling may not relieve enough pressure and you should tap instead"
+        "risk": "If the rotation is already on your knee, rolling may not relieve enough pressure: tap instead"
       },
       {
         "action": "Standing posture escape - post on free leg and drive upward to create height advantage and extraction angle",
@@ -539,7 +539,7 @@
     "escape_paths": [
       "Boot defense to heel hide, followed by standing posture and leg extraction through internal hip rotation while controlling the attacker's gripping hand",
       "Grip strip on partially established heel cup, immediate leg straightening and extraction before the attacker can re-establish the figure-four lock",
-      "Counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling to neutralize rotational pressure"
+      "Before the heel turns, counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling with the hold"
     ],
     "favorable_outcomes": [
       {
@@ -591,7 +591,7 @@
       },
       {
         "question": "When is the correct time to tap to an outside heel hook and why is early tapping critical?",
-        "answer": "Tap immediately at the first sensation of rotational pressure on your knee joint. Unlike other submissions where increasing pain provides a gradual warning before structural damage, heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe.",
+        "answer": "Tap immediately at the first sensation of rotational pressure on your knee joint. Heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe.",
         "safety_critical": true,
         "answer_line": "Tap at first rotational pressure",
         "distractors": {
@@ -606,7 +606,7 @@
       },
       {
         "question": "What defensive options are available against the outside heel hook from outside ashi-garami?",
-        "answer": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. If they have begun rotation, you can attempt to roll with the direction of rotation to reduce pressure, but if significant rotational force is engaged, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement.",
+        "answer": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. You can roll with the direction of the rotation before it reaches your knee; once your knee is being turned, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement.",
         "safety_critical": false,
         "answer_line": "Boot defense before grip locks",
         "distractors": {

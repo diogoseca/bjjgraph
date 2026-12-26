@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Spider Sweep in BJJ. Complete guide to executing this high-percentage sweep from Spider Guard using sleeve grips and bicep pressure to Mount."
+description: "The Spider Sweep pulls one of their sleeves across your body as the opposite foot pushes up on the bicep, tipping them diagonally so you reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider Sweep in BJJ. Complete guide to executing this h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Sweep",
-  "description": "Master the Spider Sweep in BJJ. Complete guide to executing this high-percentage sweep from Spider Guard using sleeve grips and bicep pressure to Mount.",
+  "description": "The Spider Sweep pulls one of their sleeves across your body as the opposite foot pushes up on the bicep, tipping them diagonally so you reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Spider Sweep in BJJ. Complete guide to executing this h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Sweep", "item": "https://bjjgraph.org/Transitions/Spider-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Spider Sweep in BJJ. Complete guide to executing this h
   "@type": "DefinedTerm",
   "name": "Spider Sweep",
   "description": "The Spider Sweep is a gi sweep from Spider Guard Bottom that pairs a cross-body sleeve pull with opposite-foot bicep pressure to scissor the opponent's base along a diagonal axis and reverse them to Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

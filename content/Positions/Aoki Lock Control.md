@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock Control | BJJ Position Guide | BJJ Graph"
-description: "Aoki Lock Control captures a turned-out foot against the attacker's upper body while the legs manage the opponent's hip, preparing a rotational foot lock that can also stress the knee."
+description: "Aoki Lock Control holds a turned-out foot near the armpit while the legs manage the hip. It prepares a rotational foot lock that can also stress the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Aoki Lock Control captures a turned-out foot against the attacker'
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock Control",
-  "description": "Aoki Lock Control captures a turned-out foot against the attacker\u0027s upper body while the legs manage the opponent\u0027s hip, preparing a rotational foot lock that can also stress the knee.",
+  "description": "Aoki Lock Control holds a turned-out foot near the armpit while the legs manage the hip. It prepares a rotational foot lock that can also stress the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Aoki Lock Control captures a turned-out foot against the attacker'
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Aoki Lock Control", "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Aoki Lock Control captures a turned-out foot against the attacker'
   "@type": "DefinedTerm",
   "name": "Aoki Lock Control",
   "description": "Aoki Lock Control captures a turned-out foot against the attacker's upper body while the legs manage the opponent's hip, preparing a rotational foot lock that can also stress the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Saddle in BJJ. Recognition of the heel-hook-to-kneebar transition, escape paths, and safety-first defensive strategy."
+description: "Trapped in the Saddle, meet the Kneebar as their grip leaves your heel. Curl your leg back, hold your shin and break their prayer grip at your ankle."
 ---
 
 
@@ -77,7 +77,7 @@ description: "How to defend against the kneebar from Saddle in BJJ. Recognition 
       "name": "Saddle defense: how do you set knee and heel versus both attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The key is maintaining a moderate defensive posture that addresses both threats simultaneously rather than fully committing to defending one. Keep a moderate knee bend that prevents full hyperextension for the kneebar while keeping the heel partially hidden from heel hook access. Use grip fighting to address whichever attack the opponent is currently loading. When they transition grips between attacks, use that transition window for escape attempts rather than trying to perfect defense against the currently loaded submission. Accept that you cannot fully prevent both attacks simultaneously, and focus on survival and incremental escape progress rather than complete defensive shutdown."
+        "text": "The key is maintaining a moderate defensive posture that addresses both threats simultaneously rather than fully committing to defending one. Keep a moderate knee bend that prevents full hyperextension for the kneebar while keeping the heel partially hidden from heel hook access. Use grip fighting to address whichever attack the opponent is currently loading. When they transition grips between attacks, use that transition window for escape attempts rather than trying to perfect defense against the currently loaded submission. Accept that you cannot fully prevent both attacks simultaneously, so work on getting out rather than on complete defensive shutdown, and tap as soon as the heel turns or the knee cannot be bent again at once."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Saddle in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle Defender",
-  "description": "How to defend against the kneebar from Saddle in BJJ. Recognition of the heel-hook-to-kneebar transition, escape paths, and safety-first defensive strategy.",
+  "description": "Trapped in the Saddle, meet the Kneebar as their grip leaves your heel. Curl your leg back, hold your shin and break their prayer grip at your ankle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against the kneebar from Saddle in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle/Defender"
     }
   ]
 }
@@ -187,7 +187,7 @@ Defending the kneebar from Saddle requires recognizing the specific moment when 
 
 The most dangerous phase occurs during the opponent's grip transition from heel hook to kneebar positioning. This brief window when their hands are moving between configurations creates your best escape opportunity, as their grip control is momentarily weakened while their Saddle legs alone hold you in place. Defensive priorities follow a strict hierarchy: first, prevent the opponent from centering your knee above their hip crease by bending your knee aggressively; second, if the kneebar angle is established, attack their ankle grip with two-on-one grip fighting to prevent the tight prayer grip needed for finishing; third, if the finish is being applied, tap immediately rather than attempting a late escape that could add dangerous rotational forces to an already hyperextended knee.
 
-Critical safety awareness is non-negotiable when defending kneebars from the Saddle. The position's structural control means your opponent can generate significant hyperextension force with minimal effort, and the margin between survivable pressure and catastrophic ligament damage is extremely small. If your opponent achieves the prayer grip on your ankle with your knee positioned above their hips and begins hip extension, tap immediately. No training session or competition is worth a PCL tear that requires surgery and 6-12 months of rehabilitation.
+Critical safety awareness is non-negotiable when defending kneebars from the Saddle. The position's structural control means your opponent can generate significant hyperextension force with minimal effort, and the margin between survivable pressure and catastrophic ligament damage is extremely small. If your opponent achieves the prayer grip on your ankle with your knee positioned above their hips and pulls your leg straight, tap immediately. No training session or competition is worth a PCL tear that requires surgery and 6-12 months of rehabilitation.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
@@ -248,7 +248,7 @@ Critical safety awareness is non-negotiable when defending kneebars from the Sad
 - Use two-on-one grip fighting to strip the opponent's ankle control before they can lock the prayer grip that secures the kneebar finish
 - Drive your body toward the opponent rather than pulling away - closing distance collapses the lever arm needed for hyperextension
 - Use your free leg to frame on the opponent's hips and create rotational angles that disrupt their perpendicular Saddle alignment
-- Tap immediately if the opponent achieves full kneebar control with prayer grip and begins hip extension - late escapes risk catastrophic knee injury
+- Tap immediately if the opponent achieves full kneebar control with prayer grip and pulls your leg straight - late escapes risk catastrophic knee injury
 
 
 </section>
@@ -362,13 +362,13 @@ Successfully defend the kneebar through knee flexion and grip fighting to return
 Partner starts in established Saddle and performs slow-motion grip transitions from heel hook to kneebar configuration. Defender practices recognizing the transition cue and immediately responding with knee flexion and shin grip. No finishing pressure applied. Perform 20-30 repetitions focusing on reaction speed to the grip change and developing the instinct to bend the knee rather than straighten it.
 
 **Phase 2: Grip Defense and Knee Flexion Under Pressure** - Maintaining defensive knee bend and grip integrity against progressive resistance
-Partner achieves kneebar positioning at 50% speed and attempts to straighten the defender's leg through grip fighting and positioning adjustments. Defender practices maintaining the bent knee and shin grip against increasing resistance from 40% to 70% over multiple sessions. Partner also attempts two-on-one grip breaks to test defender's grip integrity. No finishing pressure applied.
+Partner achieves kneebar positioning at 50% speed and attempts to straighten the defender's leg through grip fighting and positioning adjustments. Defender practices maintaining the bent knee and shin grip against increasing resistance from 40% to 70% over multiple sessions. Partner also attempts two-on-one grip breaks with the hips still, so that nothing presses when the grip opens. No finishing pressure applied.
 
 **Phase 3: Safety Awareness and Tap Discipline** - Recognizing the point of no return and developing immediate tap response
-Partner achieves full kneebar control including prayer grip and straight leg, then applies VERY slow progressive finishing pressure. Defender practices identifying the exact moment when escape is no longer viable and tapping cleanly and immediately. Build the critical discipline to tap early rather than fighting through dangerous positions. Discuss safety protocols after each repetition. This phase prevents the training injuries that occur when defenders attempt late escapes.
+Partner achieves full kneebar control including the prayer grip, with the knee still bent, then straightens the leg VERY slowly and never presses past straight. Tap as soon as you cannot bend the knee again at once. Build the critical discipline to tap early rather than fighting through dangerous positions. Discuss safety protocols after each repetition. This phase prevents the training injuries that occur when defenders attempt late escapes.
 
 **Phase 4: Live Defensive Sparring from Saddle** - Integrating kneebar defense into complete Saddle survival strategy
-Positional sparring rounds starting from Saddle bottom. Partner attacks with the full submission dilemma system including heel hooks, kneebars, and secondary leg locks. Defender practices recognition, grip defense, escape timing, and managing the dual-threat system at progressive intensity from 70% to full competition speed. Track which defensive responses work at each stage and develop a personal defensive hierarchy.
+Positional sparring rounds starting from Saddle bottom. Partner attacks with the full submission dilemma system including heel hooks, kneebars, and secondary leg locks. Defender practices recognition, grip defense, escape timing, and managing the dual-threat system at progressive intensity from 70% to full competition speed. Track which defensive responses work at each stage and develop a personal defensive hierarchy. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke."
+description: "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control",
-  "description": "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Darce Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Darce Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@type": "DefinedTerm",
   "name": "Darce Choke from Darce Control",
   "description": "The Darce Choke from Darce Control is an arm-in blood choke finished by locking a figure-four grip, dropping the hip to the mat, and extending the body to compress both carotid arteries against the opponent's trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -166,7 +166,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 
 - Extension finishes the choke: after the hip drop, straighten your body to elongate the choking structure and maximize carotid compression
 
-- Continuous micro-adjustments: small positional changes in response to defensive movement keep tightening the choke rather than maintaining static pressure
+- Micro-adjustments only while there is still space: small positional changes answer their defensive movement, and once both sides of the neck are closed you hold still
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -186,7 +186,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 
 - **Extend body to finish**: Straighten your body by extending your legs away from opponent while maintaining the grip and should...
 
-- **Monitor and release**: Watch for tap signals including hand tap, foot tap, verbal tap, or body going limp. Release immediat...
+- **Monitor and release**: Watch for tap signals including hand tap, foot tap, verbal tap, or the body going limp or quiet. Rel...
 
 
 ### Common Mistakes
@@ -248,7 +248,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 
 - Arm extraction to turtle recovery—free the trapped arm and re-establish turtle or seated guard
 
-- Granby roll to closed guard—invert through the choke to break the grip angle and pull opponent into your guard
+- Granby roll to closed guard—before the choke is sealed, invert toward the choking arm to break the grip angle and pull opponent into your guard
 
 - Step over to scramble—clear your leg over opponent's head to create a reversal or guard recovery opportunity
 
@@ -267,7 +267,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 **Walk-Around Finish**: Maintain the Darce grip while walking your hips around toward opponent's head in a quarter-circle arc. Each step tightens the choke incrementally by changing the compression angle. Finish by sprawling once hips reach the optimal perpendicular angle. (When to use: When opponent is in turtle and you cannot immediately drop your hip due to their base preventing you from getting to the correct side)
 
 
-**Gable Grip Variation**: Instead of the traditional figure-four (RNC-style) grip, lock a palm-to-palm gable grip behind opponent's far shoulder. Provides stronger initial squeezing power and is faster to secure, though it offers less of a ratcheting effect than the figure-four. (When to use: When opponent is actively defending the figure-four lock or when your arms are fatigued and you need maximum grip strength for a quick finish)
+**Gable Grip Variation**: Instead of the traditional figure-four (RNC-style) grip, lock a palm-to-palm gable grip behind opponent's far shoulder. It is faster to secure, though it offers less of a ratcheting effect than the figure-four. (When to use: When opponent is actively defending the figure-four lock or when your arms are fatigued and you need a grip that is quicker to close; the squeeze stays slow)
 
 
 

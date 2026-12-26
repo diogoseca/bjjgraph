@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover guard from combat base as the bottom player in BJJ. Complete guide covering framing mechanics, hip escape timing, and closed guard reestablishment."
+description: "Guard Recovery from Combat Base starts with a forearm across their collarbone. Grip the sleeve, hip escape, add a shin frame and wrap the far leg behind."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover guard from combat base as the bottom player in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Combat Base Attacker",
-  "description": "Learn to recover guard from combat base as the bottom player in BJJ. Complete guide covering framing mechanics, hip escape timing, and closed guard reestablishment.",
+  "description": "Guard Recovery from Combat Base starts with a forearm across their collarbone. Grip the sleeve, hip escape, add a shin frame and wrap the far leg behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to recover guard from combat base as the bottom player in BJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Gogoplata to Armbar",
   "summary": "Gogoplata to Armbar is a rubber-guard chain attack where the bottom player abandons the shin-across-throat gogoplata to secure wrist control, pivot the hips ninety degrees, and isolate the opponent's extended arm for an armbar finish.",
-  "description": "Master the gogoplata to armbar chain in BJJ. Complete guide to transitioning from shin-across-throat control to armbar when opponents defend the choke.",
+  "description": "Gogoplata to Armbar is for when they posture and reach out. You catch the wrist, unhook your foot, turn your hips and swing that leg over their head.",
   "tags": [
     "bjj",
     "transition",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Gogoplata to Armbar Attacker",
-    "description": "Execute the gogoplata to armbar chain attack from bottom position. Learn hip pivot mechanics, wrist control timing, and leg swing techniques for high-percentage armbar transitions from rubber guard.",
+    "description": "Gogoplata to Armbar answers an arm stretched out to defend the choke. Own the wrist before your foot lets go, pivot to a right angle and pinch your knees.",
     "overview": "The gogoplata to armbar transition exploits a fundamental defensive dilemma. When opponents defend the gogoplata by extending their arms or posturing up, they expose the very limbs that the bottom player can attack with an armbar. The attacker must develop sensitivity to recognize these defensive patterns and execute a precise hip pivot that transitions from shin-across-throat compression to perpendicular arm isolation. Success depends on securing wrist control before abandoning the gogoplata configuration, ensuring continuity of offensive pressure throughout the transition. The transition rewards patience and pattern recognition over explosive athleticism, as the correct timing window is created by the opponent's own defensive reactions rather than forced by the attacker.",
     "key_principles": [
       "Secure wrist control on the target arm before releasing the gogoplata foot configuration to maintain offensive continuity throughout the transition",
@@ -408,7 +408,7 @@
   },
   "defender": {
     "name": "Gogoplata to Armbar Defender",
-    "description": "Defend against the gogoplata to armbar chain attack. Learn recognition cues, arm protection timing, and escape strategies to survive this advanced rubber guard submission transition.",
+    "description": "Gogoplata to Armbar opens a gap when their foot leaves your head. Tuck your arms, clasp your hands if a wrist is caught, and stack as they pivot.",
     "overview": "Defending the gogoplata to armbar transition requires awareness of the chain attack concept and the ability to recognize the switch point between submissions. The defender, trapped in gogoplata control, must balance between defending the primary choke threat and protecting against the armbar transition. The critical defensive window occurs during the attacker's hip pivot phase, where the transition between gogoplata and armbar creates a brief moment of reduced control. Defenders who recognize this window and react with proper posture recovery or arm protection can prevent the armbar from establishing while potentially escaping the submission chain entirely. Understanding that every gogoplata defense carries armbar risk fundamentally changes defensive strategy from isolated submission defense to comprehensive chain awareness.",
     "key_principles": [
       "Keep arms tucked tight against your body to deny the wrist control that initiates the armbar transition while still defending the gogoplata with head positioning",
@@ -416,7 +416,7 @@
       "Maintain forward pressure during the pivot phase to compromise the attacker's hip angle and prevent perpendicular alignment for the armbar",
       "Address the armbar threat immediately during the pivot rather than waiting until armbar control is fully established when escape becomes exponentially harder",
       "Use the brief reduction in control during the transition to attempt explosive posture recovery and escape from the entire submission chain",
-      "Bend the targeted arm immediately and rotate thumb toward ceiling if wrist control is established to create the strongest anatomical defense against extension"
+      "Bend the targeted arm immediately if wrist control is established, and clasp your hands to hold the bend"
     ],
     "recognition_cues": [
       "Attacker grips your wrist or forearm with increased intensity while still maintaining the gogoplata foot position behind your head",
@@ -475,7 +475,7 @@
       {
         "error": "Attempting to pull trapped arm straight backward once the attacker has secured wrist control",
         "consequence": "The attacker's grip strengthens under linear tension and the pulling motion extends your own arm toward the armbar finishing position, effectively doing the attacker's work for them",
-        "correction": "Bend the arm forcefully and rotate it so the thumb points toward the ceiling. Pull your wrist toward your own chest rather than away from the attacker, using the stronger flexion muscles to resist extension."
+        "correction": "Bend the arm forcefully and clasp your hands. Pull your wrist toward your own chest rather than away from the attacker, using the stronger flexion muscles to resist extension."
       },
       {
         "error": "Failing to recognize the chain attack pattern and defending each submission as an isolated event",
@@ -514,8 +514,8 @@
       },
       {
         "question": "They swing a leg over your head with partial armbar control from gogoplata: what do you do?",
-        "answer": "Immediately implement standard armbar defense: bend the trapped arm forcefully, rotate your thumb toward the ceiling, grip your own wrist with your free hand to reinforce the bend, and begin stacking forward or executing a hitchhiker escape. The transition creates slightly loosened leg control compared to a standard armbar setup from mount, so your defensive window is narrow but real. Prioritize preventing full arm extension above all other concerns.",
-        "answer_line": "Bend arm, thumb up, stack",
+        "answer": "Immediately implement standard armbar defense: bend the trapped arm forcefully, grip your own wrist with your free hand to reinforce the bend, and begin stacking forward or executing a hitchhiker escape. The transition creates slightly loosened leg control compared to a standard armbar setup from mount, so your defensive window is narrow but real. Prioritize preventing full arm extension above all other concerns.",
+        "answer_line": "Bend arm, grip your wrist, stack",
         "distractors": {
           "plausible": [
             "Pull the arm back sharply",
@@ -542,7 +542,7 @@
       },
       {
         "question": "What body position should you take the instant you sense the gogoplata becoming an armbar?",
-        "answer": "Immediately turn your body toward the side of the trapped arm while bending the elbow forcefully and rotating your thumb toward the ceiling. This combined action creates the strongest anatomical defense against arm extension while positioning your body to stack forward into the attacker. Avoid remaining square-shouldered to the attacker as this gives them optimal leverage for the finish. The side-turned position also facilitates the hitchhiker escape if standard armbar defense fails.",
+        "answer": "Immediately turn your body toward the side of the trapped arm while bending the elbow forcefully. This combined action creates the strongest anatomical defense against arm extension while positioning your body to stack forward into the attacker. Avoid remaining square-shouldered to the attacker as this gives them optimal leverage for the finish. The side-turned position also facilitates the hitchhiker escape if standard armbar defense fails.",
         "answer_line": "Turn toward trapped arm, bend it",
         "distractors": {
           "plausible": [

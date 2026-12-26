@@ -1,7 +1,7 @@
 {
   "name": "Posture Recovery from Mission Control",
   "summary": "Posture Recovery from Mission Control is the top player's systematic escape from 10th Planet rubber guard, using grip fighting, weight redistribution, and progressive space creation to break the shoulder isolation and return to closed guard top.",
-  "description": "Master posture recovery from Mission Control in BJJ. Complete guide to breaking rubber guard, fighting grips, and escaping shoulder isolation from top position.",
+  "description": "Posture Recovery from Mission Control goes by small steps. You strip the head grips, shift weight off the trapped shoulder, raise your chin and free the arm.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Posture Recovery from Mission Control Attacker",
-    "description": "Learn to execute posture recovery from Mission Control as the top player. Systematic approach to breaking rubber guard through grip fighting, weight redistribution, and progressive escape from shoulder isolation.",
+    "description": "Trapped under rubber guard? Posture Recovery from Mission Control strips the head grip first, then moves your weight, frames on the hip and frees the arm.",
     "overview": "Executing posture recovery from Mission Control requires understanding that this is a process of gradual structural degradation, not a single explosive escape. The top player must progress through defined phases - immediate threat management, grip fighting, progressive posture improvement, and arm extraction - while defending against the bottom player's submission attempts and positional transitions throughout. Success depends on patience, precise grip fighting, and recognizing the micro-windows where the bottom player's control momentarily weakens due to grip fatigue or dropped hip elevation. The technique rewards disciplined practitioners who resist the urge to explode out of the position and instead commit to the systematic process of dismantling the rubber guard's control structure piece by piece.",
     "key_principles": [
       "Head control is the keystone - strip the bottom player's head grips before attempting any postural changes, as head control sustains the entire Mission Control structure",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Posture Recovery from Mission Control Defender",
-    "description": "Master defending against posture recovery from Mission Control. Maintain rubber guard control through grip retention, hip elevation adjustments, and counter-transitions to advanced positions when escape progresses.",
+    "description": "Holding rubber guard against Posture Recovery from Mission Control means pulling the head back down, keeping your hips high and threatening submissions.",
     "overview": "Defending against posture recovery from Mission Control requires the bottom player to maintain the structural integrity of their rubber guard position while actively countering the top player's escape attempts. The defender must continuously re-establish head control, maintain hip elevation, and threaten submissions to disrupt the systematic posture recovery process. When posture recovery progresses beyond the point of retention, the defender should transition offensively to New York, triangle, or other advanced rubber guard attacks rather than fighting a losing grip battle to maintain the original Mission Control configuration. Understanding the attacker's phase-based approach allows the defender to identify which phase the escape has reached and deploy the appropriate counter for maximum effectiveness.",
     "key_principles": [
       "Head control is the primary retention mechanism - re-pull aggressively every time the top player strips your grip rather than accepting any postural improvement",

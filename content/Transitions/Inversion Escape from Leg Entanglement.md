@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery."
+description: "Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape from Leg Entanglement",
-  "description": "Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery.",
+  "description": "Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion Escape from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Inversion-Escape-from-Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@type": "DefinedTerm",
   "name": "Inversion Escape from Leg Entanglement",
   "description": "The Inversion Escape from Leg Entanglement is a rolling defensive technique where the trapped bottom player inverts over the shoulder on the entangled side to carry their knee past the attacker's leg lines, extract the foot, and recover to butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -148,11 +148,11 @@ Modern leg lock defense integrates the inversion escape as one option within a c
 
 - **Attempting the inversion after the opponent has already secured a deep heel grip with figure-four configuration**
   - Consequence: The rotational force of the inversion amplifies the mechanical stress on the knee ligaments, dramatically increasing injury risk and converting a survivable position into an immediate tap situation
-  - Correction: Always verify that the heel is not controlled before initiating the inversion. If a deep heel grip exists, address the grip through two-on-one fighting or switch to a non-rotational escape method
+  - Correction: Always verify that the heel is not controlled before initiating the inversion. If a hand holds the heel, strip the grip two-on-one with one try before it turns; if it stays closed, tap
 
 - **Half-committing to the inversion and stopping midway through the roll with back exposed**
   - Consequence: You end up in a worse position than you started, often with your back exposed and the opponent still controlling the leg, now with better angles for advancing to saddle or finishing
-  - Correction: Once the inversion is initiated, commit fully to completing the roll to seated position. The technique has no safe midpoint - either complete it or do not start it
+  - Correction: Once the inversion is initiated, commit fully to completing the roll to seated position. The technique has no safe midpoint - either complete it or do not start it. The one exception: if a grip closes on the heel, stop and tap
 
 - **Rolling over the wrong shoulder, inverting away from the trapped leg instead of over the trapped side**
   - Consequence: The rotation tightens the entanglement rather than loosening it, pulling the knee deeper into the opponent's control structure and potentially creating additional joint stress

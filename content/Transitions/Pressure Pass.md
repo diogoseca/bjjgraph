@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass | BJJ Technique | BJJ Graph"
-description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure guard passing with systematic weight distribution, crossface control, and incremental advancement."
+description: "The Pressure Pass works from Combat Base by weight, not speed. You pin their legs, drive your chest in, take a crossface or underhook and clear the near leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass",
-  "description": "Master the Pressure Pass in BJJ. Complete guide to heavy pressure guard passing with systematic weight distribution, crossface control, and incremental advancement.",
+  "description": "The Pressure Pass works from Combat Base by weight, not speed. You pin their legs, drive your chest in, take a crossface or underhook and clear the near leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Pass", "item": "https://bjjgraph.org/Transitions/Pressure-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure 
   "@type": "DefinedTerm",
   "name": "Pressure Pass",
   "description": "The Pressure Pass is a guard pass in which the top player uses heavy, methodical weight distribution with crossface and hip control to flatten the opponent and incrementally advance from Combat Base to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

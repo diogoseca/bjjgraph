@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Double Jump | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Double Jump from Half Guard Top. Establish bilateral leg hooks for back control entries using explosive timing and systematic weight transfer."
+description: "Half Guard to Double Jump catches a bottom player turning to turtle. Free your trapped leg, follow chest to back and put both hooks inside their thighs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Double Jump from Half Guard Top. Establis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Double Jump",
-  "description": "Master the Transition to Double Jump from Half Guard Top. Establish bilateral leg hooks for back control entries using explosive timing and systematic weight transfer.",
+  "description": "Half Guard to Double Jump catches a bottom player turning to turtle. Free your trapped leg, follow chest to back and put both hooks inside their thighs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Double Jump from Half Guard Top. Establis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Double Jump", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to Double Jump from Half Guard Top. Establis
   "@type": "DefinedTerm",
   "name": "Half Guard to Double Jump",
   "description": "Half Guard to Double Jump is a top-side transition that intercepts the opponent's turtle escape from half guard bottom, inserting bilateral leg hooks to seize Double Jump control and open immediate back-take attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

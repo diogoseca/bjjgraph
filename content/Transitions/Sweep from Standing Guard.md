@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Standing Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Standing Guard in BJJ. Complete guide to off-balancing a standing opponent from guard position and achieving dominant top control."
+description: "The Sweep from Standing Guard sets both feet on their hips and grips their far ankle. One foot drops behind the ankle while the other pushes them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Standing Guard in BJJ. Complete guide to off
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Standing Guard",
-  "description": "Master the Sweep from Standing Guard in BJJ. Complete guide to off-balancing a standing opponent from guard position and achieving dominant top control.",
+  "description": "The Sweep from Standing Guard sets both feet on their hips and grips their far ankle. One foot drops behind the ankle while the other pushes them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Standing Guard in BJJ. Complete guide to off
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Standing Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Standing-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sweep from Standing Guard in BJJ. Complete guide to off
   "@type": "DefinedTerm",
   "name": "Sweep from Standing Guard",
   "description": "The Sweep from Standing Guard is a bottom-player reversal that off-balances a standing passer by pushing their hips with the feet while pulling their ankles or upper body, toppling them and coming up into top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -172,7 +172,7 @@ Strategic timing separates successful sweep attempts from wasted energy. The opt
 
 - **Read the weight shift**: Feel through your feet on the opponent's hips for directional weight commitment. When the opponent s...
 
-- **Drop the sweeping foot behind the ankle**: Remove one foot from the hip and hook it behind the opponent's near-side ankle or behind both ankles...
+- **Drop the sweeping foot behind the ankle**: Remove one foot from the hip and hook that leg behind the opponent's near or far ankle, depending on...
 
 - **Execute the coordinated push-pull**: Simultaneously push forward with the hip foot driving the opponent's pelvis backward while pulling t...
 
@@ -258,7 +258,7 @@ Strategic timing separates successful sweep attempts from wasted energy. The opt
 **Tripod Sweep**: Place one foot on the opponent's same-side hip, grip the far ankle with the same-side hand, and hook behind the near ankle with the other foot. Push the hip foot forward while pulling the ankle grip and scooping the near ankle to topple the opponent backward over their heels. (When to use: When opponent has a wide stance with weight distributed evenly between both feet, allowing you to attack both ankles simultaneously while controlling distance with the hip foot.)
 
 
-**Sickle Sweep**: From feet-on-hips position, drop both feet behind the opponent's ankles in a sickle motion while pulling their upper body forward with collar and sleeve grips. The coordinated leg sweep and upper body pull creates an irrecoverable forward fall. (When to use: When opponent leans their weight forward over their toes during a passing attempt, making them vulnerable to having their feet swept backward while their upper body is pulled forward.)
+**Sickle Sweep**: From feet-on-hips position, keep one foot on the hip and swing the other leg behind the opponent's far ankle in a sickle motion while pulling their upper body forward with collar and sleeve grips. The push on the hip, the sweep and the pull together topple them sideways. (When to use: When opponent leans their weight forward over their toes during a passing attempt, making them vulnerable to having the far foot swept away while their upper body is pulled forward.)
 
 
 **Technical Standup to Ankle Pick**: Use a technical standup motion from open guard to rise to a single leg or ankle pick position. Control the opponent's lead ankle while posting on the opposite hand, then drive forward to finish the takedown and establish top position. (When to use: When opponent gives excessive distance and you cannot effectively reach their ankles from supine guard, requiring you to close the distance by standing up into an offensive wrestling position.)

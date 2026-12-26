@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Hindulotine Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-strap or equivalent front head control without twisting the jaw. Bring the forearm into the neck space while keeping the head aligned."
+description: "For a Guillotine Choke from Hindulotine you must grip again. Hold the head with a chin strap, place the choking forearm, join the support hand, then close in."
 ---
 
 
@@ -45,13 +45,13 @@ description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-str
     {
       "@type": "HowToStep",
       "name": "Close space gradually",
-      "text": "Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank.",
+      "text": "Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank. When the space is gone on both sides of the neck, hold still and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Release the neck",
-      "text": "Open both hands and remove body pressure immediately on a tap.",
+      "text": "Open both hands and remove body pressure immediately at a tap, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-str
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Hindulotine Attacker",
-  "description": "Guillotine Choke from Hindulotine (attacker): Establish a chin-strap or equivalent front head control without twisting the jaw. Bring the forearm into the neck space while keeping the head aligned.",
+  "description": "For a Guillotine Choke from Hindulotine you must grip again. Hold the head with a chin strap, place the choking forearm, join the support hand, then close in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-str
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine/Attacker"
     }
   ]
 }
@@ -315,8 +315,8 @@ If the opponent clears your legs to the weak side, stop trying to finish the gui
 2. **Place the choking forearm**: Bring the forearm into the neck space while keeping the head aligned.
 3. **Connect the support hand**: Secure the selected grip without pulling the head backward.
 4. **Control the body relationship**: Use a stable base or guard connection so the opponent cannot freely circle around the choke.
-5. **Close space gradually**: Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank.
-6. **Release the neck**: Open both hands and remove body pressure immediately on a tap.
+5. **Close space gradually**: Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank. When the space is gone on both sides of the neck, hold still and wait for the tap.
+6. **Release the neck**: Open both hands and remove body pressure immediately at a tap, or if they go limp or quiet.
 
 
 </section>

@@ -1,6 +1,6 @@
 {
   "name": "Arm Drag Sweep",
-  "description": "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step execution, back take decision points, and defensive counters for this versatile sweep.",
+  "description": "The Arm Drag Sweep from Closed Guard pulls their arm across and moves your hips away from it. Sweep them as they fall, or take the back if they post.",
   "tags": [
     "bjj",
     "technique",
@@ -125,7 +125,7 @@
   "position_integration": "The arm drag sweep occupies a central position in the guard player's offensive system, serving as a bridge between guard maintenance, sweeping attacks, and back-taking opportunities. From a systematic perspective, it integrates into multiple guard positions: closed guard, butterfly guard, seated guard, and various open guard configurations. The technique's versatility makes it an essential connecting movement that allows practitioners to maintain offensive pressure while adapting to opponent reactions. In the hierarchy of guard attacks, the arm drag sweep sits alongside fundamental sweeps like scissor, hip bump, and flower sweeps, but offers unique advantages in its ability to transition seamlessly to back control—one of BJJ's most dominant positions. The technique also serves as an entry point to submission chains: when the sweep is stuffed by posting, kimura attacks become available; when opponent pulls back, triangle and omoplata setups emerge; when the back is exposed, rear naked choke opportunities appear. This makes the arm drag sweep not just a position-changing technique, but a systematic pressure tool that forces opponents into defensive dilemmas where all their options lead to disadvantageous positions.",
   "attacker": {
     "name": "Arm Drag Sweep Attacker",
-    "description": "How to execute the Arm Drag Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and chain attacks from closed guard.",
+    "description": "The Arm Drag Sweep has two endings from the bottom. Grip the wrist, reach around their arm and pull it across, then come up to Back Control or Side Control.",
     "overview": "The Arm Drag Sweep is a fundamental yet highly effective technique that combines off-balancing principles with opportunistic back-taking opportunities. Unlike traditional sweeps that focus solely on achieving top position, the arm drag creates a dual threat: either sweeping the opponent to a dominant position or transitioning directly to back control. This versatility makes it an essential tool in any guard player's arsenal, particularly from closed guard, butterfly guard, and seated guard positions.\n\nThe technique exploits the opponent's forward pressure and arm positioning by redirecting their momentum while simultaneously removing one of their posts. When executed properly, the arm drag creates a chain reaction: the opponent loses their base, their posture breaks, and their defensive structure collapses. The key differentiator from a pure arm drag to back take is the sweeping motion that uses hip movement and angle creation to destabilize the opponent's entire structure.\n\nWhat makes the arm drag sweep particularly powerful in modern BJJ is its adaptability across gi and no-gi contexts, its effectiveness against both conservative and aggressive opponents, and its natural integration into submission chains. The technique serves as a gateway movement that opens multiple attacking sequences while maintaining offensive pressure throughout the transition.",
     "key_principles": [
       "Control the opponent's arm and redirect their momentum rather than opposing it directly",
@@ -149,12 +149,12 @@
       {
         "step_number": 1,
         "action": "Establish primary control",
-        "description": "From guard position, secure a firm grip on your opponent's wrist or sleeve with your same-side hand (right hand controls their right wrist). This grip should be strong enough to redirect the arm but not telegraph your intentions. Simultaneously, break their posture slightly forward by pulling with your guard or using your legs to close distance. Your opponent should feel engaged but not threatened at this stage."
+        "description": "From guard position, secure a firm grip on your opponent's wrist or sleeve with your same-side hand (left hand controls their right wrist). This grip should be strong enough to redirect the arm but not telegraph your intentions. Simultaneously, break their posture slightly forward by pulling with your guard or using your legs to close distance. Your opponent should feel engaged but not threatened at this stage."
       },
       {
         "step_number": 2,
         "action": "Secure secondary control",
-        "description": "With your opposite hand (left hand), reach over or around their controlled arm to grip their tricep, lat muscle, or back of their shoulder. In gi, this can be a deep collar grip or lat grip. In no-gi, grip the tricep or wrap around the back. This second grip is critical for preventing them from posting with this arm and for generating the dragging force. The combination of wrist/sleeve control and upper arm control creates a strong mechanical advantage."
+        "description": "With your opposite hand (right hand), reach over or around their controlled arm to grip their tricep, lat muscle, or back of their shoulder. In gi, this can be a deep collar grip or lat grip. In no-gi, grip the tricep or wrap around the back. This second grip is critical for preventing them from posting with this arm and for generating the dragging force. The combination of wrist/sleeve control and upper arm control creates a strong mechanical advantage."
       },
       {
         "step_number": 3,
@@ -315,7 +315,7 @@
       },
       {
         "question": "In the arm drag, what does each hand do and where does it grip?",
-        "answer": "The same-side hand (right hand on their right wrist) controls direction and prevents the arm from returning to a posting position. It pulls laterally across their centerline. The opposite hand (left hand on their tricep, lat, or shoulder) provides the pushing force that drives the arm deep past their hip and prevents them from pulling the elbow back. These two grips create a push-pull mechanism: the wrist hand redirects while the upper arm hand generates depth. Without the secondary grip, the opponent can simply retract their elbow and recover. Without the primary grip, you cannot control the direction of the drag.",
+        "answer": "The same-side hand (left hand on their right wrist) controls direction and prevents the arm from returning to a posting position. It pulls laterally across their centerline. The opposite hand (right hand on their tricep, lat, or shoulder) provides the pushing force that drives the arm deep past their hip and prevents them from pulling the elbow back. These two grips create a push-pull mechanism: the wrist hand redirects while the upper arm hand generates depth. Without the secondary grip, the opponent can simply retract their elbow and recover. Without the primary grip, you cannot control the direction of the drag.",
         "answer_line": "Wrist pulls, tricep hand pushes deep",
         "distractors": {
           "plausible": [
@@ -433,7 +433,7 @@
   },
   "defender": {
     "name": "Arm Drag Sweep Defender",
-    "description": "How to defend against the Arm Drag Sweep in BJJ. Recognition cues, defensive options, posture recovery, and escape strategies from the top position.",
+    "description": "Defending the Arm Drag Sweep, pull your elbow back to your ribs and drive your hips down. You can also turn toward the drag or stand up to strip it.",
     "overview": "Defending the arm drag sweep requires understanding the technique's dual-threat nature: the attacker is simultaneously threatening a sweep to top position and a transition to back control. As the top player inside closed guard, your defensive priorities shift from standard guard passing to immediate arm recovery, posture maintenance, and base preservation the moment you recognize the arm drag setup. The defense operates on a timeline—early recognition allows simple grip fighting and posture recovery, while late recognition requires emergency base posting and scramble defense.\n\nThe most critical defensive concept is that your response to the arm drag directly determines which threat materializes. If you post your free arm to prevent the sweep, you expose your back. If you turn aggressively to face the opponent, you may walk into a submission setup. Effective defense requires a balanced response that addresses both threats simultaneously: recovering the dragged arm while maintaining structural posture and hip alignment that prevents both the sweep and the back exposure. Understanding this dual-threat dynamic allows you to make informed defensive choices rather than reactive ones that solve one problem while creating another.",
     "key_principles": [
       "Maintain elbow connection to your ribs to prevent the arm from being dragged across your centerline",

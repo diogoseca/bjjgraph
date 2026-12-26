@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Reverse Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Sweep from Reverse Half Guard. Recognition cues, base defense, and counter strategies to prevent the reversal and maintain top position."
+description: "Stopping the Sweep from Reverse Half Guard, ease your forward pressure, post on the sweep side and pull out the trapped leg so the sweep has no base."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending the Sweep from Reverse Half Guard. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Reverse Half Guard Defender",
-  "description": "Master defending the Sweep from Reverse Half Guard. Recognition cues, base defense, and counter strategies to prevent the reversal and maintain top position.",
+  "description": "Stopping the Sweep from Reverse Half Guard, ease your forward pressure, post on the sweep side and pull out the trapped leg so the sweep has no base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending the Sweep from Reverse Half Guard. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

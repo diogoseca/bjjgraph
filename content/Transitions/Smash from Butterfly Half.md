@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Half | BJJ Technique | BJJ Graph"
-description: "Master the smash pass from butterfly half guard. Learn to kill the butterfly hook, apply crushing pressure, and complete the pass to dominant side control."
+description: "Smash from Butterfly Half breaks their posture, pins the butterfly hook under your hips and chest, then slides your trapped leg out toward Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the smash pass from butterfly half guard. Learn to kill the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Half",
-  "description": "Master the smash pass from butterfly half guard. Learn to kill the butterfly hook, apply crushing pressure, and complete the pass to dominant side control.",
+  "description": "Smash from Butterfly Half breaks their posture, pins the butterfly hook under your hips and chest, then slides your trapped leg out toward Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the smash pass from butterfly half guard. Learn to kill the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash from Butterfly Half", "item": "https://bjjgraph.org/Transitions/Smash-from-Butterfly-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the smash pass from butterfly half guard. Learn to kill the
   "@type": "DefinedTerm",
   "name": "Smash from Butterfly Half",
   "description": "Smash from Butterfly Half is a pressure-based guard pass in which the top player pins and kills the opponent's butterfly hook with heavy hip and chest weight, then extracts the trapped leg to advance into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

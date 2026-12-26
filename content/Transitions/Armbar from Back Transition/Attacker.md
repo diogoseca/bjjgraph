@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Armbar from Back Transition in BJJ. Complete attacking guide with setup from standing back control, execution steps, timing cues, and counter responses."
+description: "The Armbar from Back Transition trades a choke for an elbow lock. Hold the arm with both hands, pivot on the leg across their face and clamp your knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Transition Attacker",
-  "description": "How to execute the Armbar from Back Transition in BJJ. Complete attacking guide with setup from standing back control, execution steps, timing cues, and counter responses.",
+  "description": "The Armbar from Back Transition trades a choke for an elbow lock. Hold the arm with both hands, pivot on the leg across their face and clamp your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass Over Lapel Barrier | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guard by driving forward pressure to fold opponent and pass despite fabric entanglement."
+description: "Stack Pass Over Lapel Barrier folds them instead of clearing the lapel. You drive a shoulder into their thighs, push the knees toward their face and walk past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass Over Lapel Barrier",
-  "description": "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guard by driving forward pressure to fold opponent and pass despite fabric entanglement.",
+  "description": "Stack Pass Over Lapel Barrier folds them instead of clearing the lapel. You drive a shoulder into their thighs, push the knees toward their face and walk past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass Over Lapel Barrier", "item": "https://bjjgraph.org/Transitions/Stack-Pass-Over-Lapel-Barrier" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guar
   "@type": "DefinedTerm",
   "name": "Stack Pass Over Lapel Barrier",
   "description": "Stack Pass Over Lapel Barrier is a high-pressure gi guard pass that defeats lapel guard by driving the opponent's knees toward their face, compressing their spine to nullify the fabric entanglement and complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

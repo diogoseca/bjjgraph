@@ -1,6 +1,6 @@
 {
   "name": "Roll Escape from Cross Body Ride",
-  "description": "Master the Roll Escape from Cross Body Ride in BJJ. Complete guide to recovering half guard through explosive rolling mechanics from turtle bottom position.",
+  "description": "The Roll Escape from Cross Body Ride rolls into the rider's weight to throw it off. Tuck your chin, load your knee, commit fully and clamp Half Guard.",
   "tags": [
     "bjj",
     "escape",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Roll Escape from Cross Body Ride Attacker",
-    "description": "Execute the Roll Escape from Cross Body Ride in BJJ. Step-by-step guide covering timing, rolling mechanics, and immediate half guard recovery from turtle bottom.",
+    "description": "Feel where the rider's chest leans before the Roll Escape from Cross Body Ride. Roll all the way, thread your inside leg through and frame from your side.",
     "overview": "Executing the Roll Escape from Cross Body Ride demands precise timing, full commitment, and immediate post-roll guard insertion. As the bottom player trapped under perpendicular back pressure, your objective is to generate rotational momentum that displaces the rider's weight past the point of recovery, then immediately establish half guard entanglement before the rider can reattach control. The technique requires reading the rider's weight distribution to identify the optimal roll direction, then committing explosively to the rotation during a window of momentary instability. Unlike hip escapes which can be chained incrementally, the roll escape is binary—partial execution leaves you in a worse position, so the decision to roll must be definitive and the follow-through immediate.",
     "key_principles": [
       "Commit fully to the roll direction once initiated—half-measures expose the back without creating separation",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Roll Escape from Cross Body Ride Defender",
-    "description": "Defend against the Roll Escape from Cross Body Ride in BJJ. Learn recognition cues, weight adjustments, and strategies to maintain cross body control or capitalize for back control.",
+    "description": "The Roll Escape from Cross Body Ride feeds on weight that leans to one side. Stay centered, pin the near hip with your knee, or follow the roll to the back.",
     "overview": "Defending against the Roll Escape from Cross Body Ride requires the top player to maintain balanced perpendicular pressure while staying alert to rotational escape attempts from the bottom player. Unlike lateral hip escapes which create progressive separation, the roll escape is an explosive all-or-nothing movement that can rapidly reverse the positional dynamic if undetected. The defender's primary objective is to prevent the roll from generating sufficient momentum by maintaining centered weight distribution and controlling the bottom player's hip mobility. When a roll attempt is detected, the defender faces a critical decision: drive weight to kill the rotation and maintain the ride, or flow with the roll momentum and transition to back control by inserting hooks as the bottom player rotates. Mastering this defensive decision point—maintain versus advance—is the key skill for riders facing roll escape attempts.",
     "key_principles": [
       "Maintain centered perpendicular pressure that does not over-commit to either side, removing the asymmetric weight distribution the roll exploits",

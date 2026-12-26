@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata to Armbar | BJJ Technique | BJJ Graph"
-description: "Master the gogoplata to armbar chain in BJJ. Complete guide to transitioning from shin-across-throat control to armbar when opponents defend the choke."
+description: "Gogoplata to Armbar is for when they posture and reach out. You catch the wrist, unhook your foot, turn your hips and swing that leg over their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the gogoplata to armbar chain in BJJ. Complete guide to tra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata to Armbar",
-  "description": "Master the gogoplata to armbar chain in BJJ. Complete guide to transitioning from shin-across-throat control to armbar when opponents defend the choke.",
+  "description": "Gogoplata to Armbar is for when they posture and reach out. You catch the wrist, unhook your foot, turn your hips and swing that leg over their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the gogoplata to armbar chain in BJJ. Complete guide to tra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata to Armbar", "item": "https://bjjgraph.org/Transitions/Gogoplata-to-Armbar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the gogoplata to armbar chain in BJJ. Complete guide to tra
   "@type": "DefinedTerm",
   "name": "Gogoplata to Armbar",
   "description": "Gogoplata to Armbar is a rubber-guard chain attack where the bottom player abandons the shin-across-throat gogoplata to secure wrist control, pivot the hips ninety degrees, and isolate the opponent's extended arm for an armbar finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -218,7 +218,7 @@ Strategically, the gogoplata to armbar chain creates a powerful offensive dilemm
 
 - Use the brief reduction in control during the transition to attempt explosive posture recovery and escape from the entire submission chain
 
-- Bend the targeted arm immediately and rotate thumb toward ceiling if wrist control is established to create the strongest anatomical defense against extension
+- Bend the targeted arm immediately if wrist control is established, and clasp your hands to hold the bend
 
 
 ### Recognition Cues

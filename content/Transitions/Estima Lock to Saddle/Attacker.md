@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Estima Lock to Saddle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "With Estima Lock to Saddle, you move your grip to control the leg, circle your hips outward, feed your inside leg through and triangle over your own ankle."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Estima Lock to Saddle in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Saddle Attacker",
-  "description": "How to execute Estima Lock to Saddle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "With Estima Lock to Saddle, you move your grip to control the leg, circle your hips outward, feed your inside leg through and triangle over your own ankle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Estima Lock to Saddle in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

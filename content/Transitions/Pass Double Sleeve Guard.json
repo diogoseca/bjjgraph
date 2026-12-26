@@ -1,6 +1,6 @@
 {
   "name": "Pass Double Sleeve Guard",
-  "description": "Master passing Double Sleeve Guard in BJJ. Complete guide to breaking bilateral sleeve grips, creating angles, and completing the pass to side control.",
+  "description": "Pass Double Sleeve Guard breaks the shallower sleeve grip first. Grab a leg at once, step to that side, deal with the second grip and drive your hips past.",
   "summary": "Passing Double Sleeve Guard is the top player's systematic dismantling of an opponent's bilateral sleeve grips and foot frames — breaking grips, securing leg control, creating a lateral angle, and clearing the legs to complete the pass to side control.",
   "tags": [
     "guard-pass",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Pass Double Sleeve Guard Attacker",
-    "description": "Complete attacking guide for passing Double Sleeve Guard. Step-by-step grip breaking mechanics, angle creation, and pass completion techniques for the top player.",
+    "description": "Pass Double Sleeve Guard stands on a wide base and turns a wrist free. Take a leg at once, step to that side, break the other grip and pass their legs.",
     "overview": "As the attacker passing Double Sleeve Guard, your primary objective is to systematically dismantle the guard player's bilateral sleeve control while maintaining posture and base. The pass requires a methodical approach: first neutralize the grips that give the guard player their control framework, then immediately establish your own controlling grips before they can recover. The critical insight is that the sleeve grips and foot placement work as an integrated system — breaking grips without addressing the feet, or vice versa, leaves the pass incomplete and the guard player can quickly reset. Your posture is your most important asset; every successful double sleeve sweep and submission entry requires breaking your posture forward, so maintaining upright alignment with hips back defeats the majority of the guard player's offensive threats before they begin.",
     "key_principles": [
       "Maintain upright posture with hips back throughout the entire passing sequence to resist forward pulling and eliminate sweep angles",
@@ -423,7 +423,7 @@
   },
   "defender": {
     "name": "Pass Double Sleeve Guard Defender",
-    "description": "Complete defensive guide for retaining Double Sleeve Guard against passing attempts. Recognition cues, guard retention techniques, and sweep opportunities for the bottom player.",
+    "description": "To stop the pass on your Double Sleeve Guard, keep tension in both sleeve grips and your feet active. Re-grip as soon as they break one and follow their angle.",
     "overview": "As the defender in Double Sleeve Guard, your objective is to maintain your bilateral sleeve control and active foot positioning to prevent the top player from advancing to side control. Your guard structure depends on the integrated system of sleeve grips and foot frames working together — if either component is compromised, your defensive capability degrades rapidly. The key defensive principle is early recognition of the passer's intentions through their grip fighting patterns and body positioning. Every guard pass attempt creates an offensive opportunity for you, as the passer must commit weight and position to advance. By reading their passing direction early and maintaining grip tension, you can redirect their momentum into sweeps or transition to stronger guard configurations. Your primary weapons are grip retention, active feet that follow the passer's movement, and the ability to transition between double sleeve, spider guard, and lasso guard fluidly based on how the passer approaches.",
     "key_principles": [
       "Maintain constant bilateral grip tension with elbows close to body and wrists curled inward for maximum grip strength",

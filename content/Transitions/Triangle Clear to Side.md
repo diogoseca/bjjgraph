@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Clear to Side | BJJ Technique | BJJ Graph"
-description: "Learn Triangle Clear to Side escape in BJJ. Step-by-step body triangle clearing from Back Control defense to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Triangle Clear to Side opens a Body Triangle. Attack the foot locked behind the knee, not the squeeze of the thighs, then turn to face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle Clear to Side escape in BJJ. Step-by-step body tria
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Clear to Side",
-  "description": "Learn Triangle Clear to Side escape in BJJ. Step-by-step body triangle clearing from Back Control defense to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Triangle Clear to Side opens a Body Triangle. Attack the foot locked behind the knee, not the squeeze of the thighs, then turn to face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Triangle Clear to Side escape in BJJ. Step-by-step body tria
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Clear to Side", "item": "https://bjjgraph.org/Transitions/Triangle-Clear-to-Side" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Triangle Clear to Side escape in BJJ. Step-by-step body tria
   "@type": "DefinedTerm",
   "name": "Triangle Clear to Side",
   "description": "Triangle Clear to Side is a defensive escape from body triangle back control in which the trapped player attacks the figure-four lock at the ankle, then rotates the hips laterally to extract and establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Back | BJJ Technique | BJJ Graph"
-description: "Master the Omoplata to Back transition in BJJ. Convert your opponent's forward roll escape into dominant back control with hooks and seatbelt grip."
+description: "Omoplata to Back follows their forward roll out of the shoulder lock. You ride the trapped shoulder through, then add a hook, the seatbelt and a second hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata to Back transition in BJJ. Convert your oppone
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Back",
-  "description": "Master the Omoplata to Back transition in BJJ. Convert your opponent\u0027s forward roll escape into dominant back control with hooks and seatbelt grip.",
+  "description": "Omoplata to Back follows their forward roll out of the shoulder lock. You ride the trapped shoulder through, then add a hook, the seatbelt and a second hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Omoplata to Back transition in BJJ. Convert your oppone
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata to Back", "item": "https://bjjgraph.org/Transitions/Omoplata-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Omoplata to Back transition in BJJ. Convert your oppone
   "@type": "DefinedTerm",
   "name": "Omoplata to Back",
   "description": "Omoplata to Back is a guard transition that converts an opponent's forward-roll escape from the omoplata shoulder lock into dominant back control by riding the trapped shoulder through the roll and securing hooks plus a seatbelt grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down to Front Headlock | BJJ Technique | BJJ Graph"
-description: "Master the Snap Down to Front Headlock in BJJ. Complete guide covering clinch entries, execution mechanics, and front headlock control transitions."
+description: "Snap Down to Front Headlock starts in the Clinch. You take the back of their head and a second grip, draw their weight forward and pull the head down hard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Snap Down to Front Headlock in BJJ. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down to Front Headlock",
-  "description": "Master the Snap Down to Front Headlock in BJJ. Complete guide covering clinch entries, execution mechanics, and front headlock control transitions.",
+  "description": "Snap Down to Front Headlock starts in the Clinch. You take the back of their head and a second grip, draw their weight forward and pull the head down hard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Snap Down to Front Headlock in BJJ. Complete guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Snap Down to Front Headlock", "item": "https://bjjgraph.org/Transitions/Snap-Down-to-Front-Headlock" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Snap Down to Front Headlock in BJJ. Complete guide cove
   "@type": "DefinedTerm",
   "name": "Snap Down to Front Headlock",
   "description": "The Snap Down to Front Headlock is a wrestling-based clinch technique where you explosively pull a standing opponent's head down and across your centerline to break their posture and establish dominant front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

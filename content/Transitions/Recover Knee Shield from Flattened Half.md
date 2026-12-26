@@ -4,7 +4,7 @@
 
 ---
 title: "Recover Knee Shield from Flattened Half | BJJ Technique | BJJ Graph"
-description: "Master recovering knee shield from flattened half guard in BJJ. Complete guide to frame recovery, hip escape sequences, and shield reinsertion for escaping pressure."
+description: "Recover Knee Shield from Flattened Half starts with calm breathing and a fight for the underhook. Shrimp in small steps and bring your shin across their hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master recovering knee shield from flattened half guard in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recover Knee Shield from Flattened Half",
-  "description": "Master recovering knee shield from flattened half guard in BJJ. Complete guide to frame recovery, hip escape sequences, and shield reinsertion for escaping pressure.",
+  "description": "Recover Knee Shield from Flattened Half starts with calm breathing and a fight for the underhook. Shrimp in small steps and bring your shin across their hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master recovering knee shield from flattened half guard in BJJ. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Recover Knee Shield from Flattened Half", "item": "https://bjjgraph.org/Transitions/Recover-Knee-Shield-from-Flattened-Half" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master recovering knee shield from flattened half guard in BJJ. Co
   "@type": "DefinedTerm",
   "name": "Recover Knee Shield from Flattened Half",
   "description": "Recovering Knee Shield from Flattened Half is the bottom-player half-guard transition that fights for an underhook, hip-escapes in increments, and drives the top-leg shin across the opponent's hip line to rebuild the knee shield frame and escape pinning pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

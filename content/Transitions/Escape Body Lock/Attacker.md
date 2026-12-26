@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Body Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide to breaking grip control, generating hip escape force, and recovering from body lock bottom position."
+description: "For Escape Body Lock, feel how their hands are joined around you and pull at the weaker side with both of yours. Switch your hips and reach clinch or turtle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Body Lock Attacker",
-  "description": "Execute the Escape Body Lock technique in BJJ. Step-by-step guide to breaking grip control, generating hip escape force, and recovering from body lock bottom position.",
+  "description": "For Escape Body Lock, feel how their hands are joined around you and pull at the weaker side with both of yours. Switch your hips and reach clinch or turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

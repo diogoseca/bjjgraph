@@ -79,7 +79,7 @@ description: "Direct body weight through useful contact points to limit movement
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Pressure", "item": "https://bjjgraph.org/Principles/Pressure"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Direct body weight through useful contact points to limit movement
   "@type": "DefinedTerm",
   "name": "Pressure",
   "description": "Pressure is force directed through body contact to restrict an opponent’s movement, supported by your balance, weight placement, and choice of angle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

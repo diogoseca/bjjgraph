@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine."
+description: "The Spine Lock is a family of submissions from the Truck and Twister positions. It slowly bends or twists the whole spine rather than attacking one joint."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Spine Lock",
-  "description": "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine.",
+  "description": "The Spine Lock is a family of submissions from the Truck and Twister positions. It slowly bends or twists the whole spine rather than attacking one joint.",
   "alternateName": ["Spinal Lock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Spine Lock", "item": "https://bjjgraph.org/Submissions/Spine-Lock" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@type": "DefinedTerm",
   "name": "Spine Lock",
   "description": "The Spine Lock is a compression submission family from the 10th Planet truck and twister positions that bends or torques the opponent's spine beyond its safe range, forcing a tap through whole-column pressure rather than isolating a single joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -169,7 +169,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 <summary>Mechanical variations (how the choke is finished)</summary>
 
 - **Twister to Spine Lock transition**: From Twister control position, if opponent defends the neck or you cannot secure the face crank, transition pressure to pure spinal compression by maintaining leg control and adjusting hip position to drive into lower back. (When to use: When opponent successfully defends Twister grip on upper body but remains trapped in leg control)
-- **Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If opponent is flexible or tough and doesn't tap to leg compression, maintain position and transition to spine lock by shifting hip pressure to their lower back while keeping leg secured. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)
+- **Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If the leg compression brings no tap, add nothing to it: take the pressure off the calf, keep the leg secured, and move your hip pressure slowly to their lower back for the spine lock. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)
 - **Electric Chair to Spine Lock**: From Electric Chair position in half guard, if sweep is defended, transition to Truck and establish spine lock by maintaining leg control while inverting opponent and applying spinal compression. (When to use: When opponent posts and prevents Electric Chair sweep, creating opportunity for back exposure)
 
 

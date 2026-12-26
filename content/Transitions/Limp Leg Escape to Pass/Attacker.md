@@ -4,7 +4,7 @@
 
 ---
 title: "Limp Leg Escape to Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Limp Leg Escape to Pass answers the Electric Chair by not pulling. Slack muscles leave their Lockdown little to work on, so your knee can slide through."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp Leg Escape to Pass Attacker",
-  "description": "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Limp Leg Escape to Pass answers the Electric Chair by not pulling. Slack muscles leave their Lockdown little to work on, so your knee can slide through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -329,7 +329,7 @@ Positional sparring starting in Electric Chair. Top player works complete escape
 
 <p class="section-subtitle">What are the safety concerns for Limp Leg Escape to Pass?</p>
 
-The Limp Leg Escape carries lower injury risk than many techniques because it relies on relaxation rather than force. However, practitioners must be aware that forcing extraction through a tight lockdown with a tense leg can cause significant knee and ankle strain. Always relax the leg fully before attempting extraction. During training, communicate clearly with partners about the intensity of lockdown pressure. If you feel sharp pain in the knee or ankle during the escape attempt, tap immediately rather than forcing through. Partners should release lockdown pressure if the top player taps or indicates discomfort. Progressive resistance drilling allows the body to adapt to the position's demands safely.
+The Limp Leg Escape carries lower injury risk than many techniques because it relies on relaxation rather than force. However, practitioners must be aware that forcing extraction through a tight lockdown with a tense leg can cause significant knee and ankle strain. Always relax the leg fully before attempting extraction. During training, communicate clearly with partners about the intensity of lockdown pressure. If the lockdown twists your knee or ankle and you cannot relieve it, tap immediately rather than forcing through; do not wait for sharp pain. Partners should release lockdown pressure if the top player taps or indicates discomfort. Progressive resistance drilling allows the body to adapt to the position's demands safely.
 
 </section>
 

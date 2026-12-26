@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Despite Lapel Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Knee Slice Despite Lapel in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Knee Slice Despite Lapel, keep tension in the lapel. Rewrap it round the slicing leg, sit up toward the back or insert a knee shield."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Knee Slice Despite Lapel in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Despite Lapel Defender",
-  "description": "How to defend against Knee Slice Despite Lapel in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Knee Slice Despite Lapel, keep tension in the lapel. Rewrap it round the slicing leg, sit up toward the back or insert a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Knee Slice Despite Lapel in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

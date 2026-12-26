@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Complete guide covering rotational mechanics, heel protection, and turtle recovery options."
+description: "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the way. Flex your foot, hold their inside knee, push off their hip and land on your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion to Turtle",
-  "description": "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Complete guide covering rotational mechanics, heel protection, and turtle recovery options.",
+  "description": "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the way. Flex your foot, hold their inside knee, push off their hip and land on your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion to Turtle", "item": "https://bjjgraph.org/Transitions/Inversion-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Com
   "@type": "DefinedTerm",
   "name": "Inversion to Turtle",
   "description": "Inversion to Turtle is a defensive escape from Ushiro Ashi-Garami in which the trapped player commits to a full hip rotation, stripping the leg entanglement to land in turtle and trading imminent heel hook danger for manageable back exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

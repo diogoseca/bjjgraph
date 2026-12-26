@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Counter | BJJ Technique | BJJ Graph"
-description: "Master the Guillotine Counter in BJJ. Systematic defense turning a dangerous choke into dominant Side Control through posture, pressure, and circular escape."
+description: "The Guillotine Counter tucks your chin, controls the choking arm and drives into them while you circle away, pull your head out and take Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Counter in BJJ. Systematic defense turning a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Counter",
-  "description": "Master the Guillotine Counter in BJJ. Systematic defense turning a dangerous choke into dominant Side Control through posture, pressure, and circular escape.",
+  "description": "The Guillotine Counter tucks your chin, controls the choking arm and drives into them while you circle away, pull your head out and take Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Guillotine Counter in BJJ. Systematic defense turning a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Counter", "item": "https://bjjgraph.org/Transitions/Guillotine-Counter" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Guillotine Counter in BJJ. Systematic defense turning a
   "@type": "DefinedTerm",
   "name": "Guillotine Counter",
   "description": "The Guillotine Counter is a systematic escape in which the trapped player tucks the chin, controls the choking arm, and drives forward pressure while circling away from the choke to extract the head and pass to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Knee Slice from Closed Guard",
-  "description": "Master the knee slice pass from closed guard in BJJ. Complete guide covering guard opening, knee insertion, crossface pressure, and defense strategies.",
+  "description": "Knee Slice from Closed Guard never pauses at open guard. As their ankles part, push down the near knee, cut yours over the thigh and take Half Guard top.",
   "summary": "Knee Slice from Closed Guard is a compound guard pass that chains the guard break directly into a diagonal knee-cut across the opponent's thigh, advancing to half guard top before they can recover an open guard.",
   "tags": [
     "bjj",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Knee Slice from Closed Guard Attacker",
-    "description": "Learn to execute the knee slice pass from closed guard top. Guard opening mechanics, knee placement, crossface control, and completing the pass to half guard.",
+    "description": "Knee Slice from Closed Guard begins by sitting tall and breaking the ankles apart with a knee. Keep your hips low as you cut into Half Guard.",
     "overview": "The knee slice from closed guard top demands a seamless chain from posture establishment through guard opening into immediate passing pressure. As the attacker, your objective is to deny the bottom player any recovery time between guard break and pass initiation. The technique rewards decisive, committed movement where the guard opening and knee insertion function as a single coordinated action rather than two separate steps. Success requires precise crossface timing, diagonal hip pressure, and relentless forward drive that overwhelms defensive frames before they can be established. Mastering this transition transforms guard opening from a vulnerable moment into an immediate passing opportunity.",
     "key_principles": [
       "Chain the guard break directly into the knee slice as one continuous movement to eliminate the recovery window for the bottom player",
@@ -422,7 +422,7 @@
   },
   "defender": {
     "name": "Knee Slice from Closed Guard Defender",
-    "description": "Learn to defend and counter the knee slice pass from closed guard bottom. Recognition cues, guard retention, counter-sweeps, and knee shield defense strategies.",
+    "description": "Defending the Knee Slice from Closed Guard happens as your guard opens. Lock your ankles again, set a shin across their hip or underhook and sweep.",
     "overview": "Defending the knee slice from closed guard requires recognizing the pass attempt early and responding during the narrow window between guard opening and knee insertion. As the bottom player, your closed guard is your primary offensive platform, and you must fight aggressively to prevent the transition from guard opening into an immediate passing sequence. Your defensive toolkit includes re-closing the guard before the knee penetrates, establishing knee shield frames to block the slice path, and exploiting the attacker's forward commitment for counter-sweeps. Timing is critical because each defensive option has a specific window where it is most effective, and the correct response depends on how far the knee slice has progressed when you recognize it.",
     "key_principles": [
       "Recognize the knee slice attempt during the guard break phase before the knee begins to cross your thigh, when defensive options are most available",

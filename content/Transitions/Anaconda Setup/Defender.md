@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Anaconda Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Anaconda Setup, keep your chin tucked and elbow tight. Sit back to guard, circle away from the choking arm, or stand up and face them."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Anaconda Setup in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Setup Defender",
-  "description": "How to defend against Anaconda Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Anaconda Setup, keep your chin tucked and elbow tight. Sit back to guard, circle away from the choking arm, or stand up and face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Anaconda Setup in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

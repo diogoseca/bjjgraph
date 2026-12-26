@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timing, shin insertion mechanics, grip sequences, and follow-up transitions to escape systematic passing pressure."
+description: "Shin-to-Shin from Headquarters breaks their chain of knee cuts and leg drags. Grip first, escape your hips toward the posted leg and push up with your shin."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin from Headquarters Attacker",
-  "description": "Master the Shin-to-Shin entry from Headquarters bottom. Learn timing, shin insertion mechanics, grip sequences, and follow-up transitions to escape systematic passing pressure.",
+  "description": "Shin-to-Shin from Headquarters breaks their chain of knee cuts and leg drags. Grip first, escape your hips toward the posted leg and push up with your shin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

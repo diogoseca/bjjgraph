@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke from Anaconda Control | BJJ Submission | BJJ Graph"
-description: "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies."
+description: "From Anaconda Control, the Anaconda Choke threads your arm under their neck and near arm. Lock a figure four, roll to your side and drive your hips in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke from Anaconda Control",
-  "description": "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies.",
+  "description": "From Anaconda Control, the Anaconda Choke threads your arm under their neck and near arm. Lock a figure four, roll to your side and drive your hips in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Anaconda Choke from Anaconda Control", "item": "https://bjjgraph.org/Submissions/Anaconda-Choke-from-Anaconda-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Anaconda Choke from Anaconda Control", "item": "https://bjjgraph.org/Submissions/Anaconda-Choke/from-Anaconda-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@type": "DefinedTerm",
   "name": "Anaconda Choke from Anaconda Control",
   "description": "The Anaconda Choke from Anaconda Control is a front-headlock blood choke in which you thread an arm under the opponent's neck and trapped near-arm, lock a figure-four grip, and roll to your side to compress both carotid arteries simultaneously.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -266,9 +266,9 @@ The technique has become a staple in modern BJJ competition, with the Anaconda-t
 
 - Move your hips away from your opponent's chest to reduce the driving pressure that tightens the figure-four grip
 
-- Never remain static under Anaconda control - constant defensive movement prevents your opponent from settling into the finishing position
+- Never remain static under Anaconda control - constant defensive movement prevents your opponent from settling into the finishing position; once the choke is closed, stop and tap
 
-- If the figure-four is locked and the roll is initiated, focus on surviving the transition and attacking the grip during the positional chaos of the roll
+- If the figure-four is locked and the roll begins, go with it and do not fight the grip on the way; as soon as both sides of your neck are pressed, tap
 
 
 ### Recognition Cues
@@ -294,7 +294,7 @@ The technique has become a staple in modern BJJ competition, with the Anaconda-t
 
 - Hand fight the choking wrist with your free hand to create neck space, then drive forward to posture up and disengage from front headlock
 
-- If rolled to the finishing position, bridge explosively toward opponent while attacking their grip with both hands, then scramble to top position or guard
+- If rolled to the finishing position, bridge toward opponent once while attacking their grip with both hands, then scramble to top position or guard; if the choke stays closed, tap
 
 
 </section>

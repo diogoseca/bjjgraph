@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the triangle setup from Diamond Guard. Step-by-step guide to converting overhook and head control into a locked triangle with grip switching mechanics and hip angle creation."
+description: "The overhook stays put in the Triangle from Diamond Guard. Angle your hips to that side, swing the choking leg over and walk the lock high behind their neck."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the triangle setup from Diamond Guard. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Diamond Guard Attacker",
-  "description": "Execute the triangle setup from Diamond Guard. Step-by-step guide to converting overhook and head control into a locked triangle with grip switching mechanics and hip angle creation.",
+  "description": "The overhook stays put in the Triangle from Diamond Guard. Angle your hips to that side, swing the choking leg over and walk the lock high behind their neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the triangle setup from Diamond Guard. Step-by-step guide 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -336,7 +336,7 @@ As the attacker executing the triangle from Diamond Guard, you are leveraging an
 ### 5. Locking the triangle too low on the opponent's back instead of high behind the neck
 
 - **Consequence**: A low lock lacks choking pressure and gives the opponent space to begin posture recovery and escape sequences even with the triangle technically locked
-- **Correction**: Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before crossing ankles
+- **Correction**: Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before tucking the ankle behind the knee
 
 ### 6. Attempting the triangle when the overhook is shallow with elbow only at bicep level
 

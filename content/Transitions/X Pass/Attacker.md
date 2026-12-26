@@ -4,7 +4,7 @@
 
 ---
 title: "X Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "X Pass (attacker): Stay balanced over the open guard with the feet able to move. Use appropriate upper-body and knee-line grips or posts to limit the guard player following the pass."
+description: "The X Pass works on a loose leg connection, not a locked one. Grip shoulders and knees, weight your supporting leg, kick the other back and circle outside."
 ---
 
 
@@ -124,7 +124,7 @@ description: "X Pass (attacker): Stay balanced over the open guard with the feet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X Pass Attacker",
-  "description": "X Pass (attacker): Stay balanced over the open guard with the feet able to move. Use appropriate upper-body and knee-line grips or posts to limit the guard player following the pass.",
+  "description": "The X Pass works on a loose leg connection, not a locked one. Grip shoulders and knees, weight your supporting leg, kick the other back and circle outside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "X Pass (attacker): Stay balanced over the open guard with the feet
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

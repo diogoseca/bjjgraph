@@ -1,6 +1,6 @@
 {
   "name": "Turtle from Side Control Bottom",
-  "description": "Master the turtle turn escape from side control bottom in BJJ. Complete guide covering turning mechanics, timing, and grip fighting for positional recovery.",
+  "description": "Turtle from Side Control Bottom gets you off your back to hands and knees. Frame on their hip, bridge, turn and join elbow to knee, then keep moving.",
   "summary": "Turtle from Side Control Bottom is a defensive escape in which the pinned bottom player frames, bridges, and rotates to hands and knees, trading the flat side-control pin for a transitional turtle from which to recover guard or stand.",
   "tags": [
     "escape",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Turtle from Side Control Bottom Attacker",
-    "description": "Master the turtle turn execution from side control bottom. Learn frame establishment, turning mechanics, elbow-knee connection, and timing for successful positional escape.",
+    "description": "With Turtle from Side Control Bottom, your frame makes space before any turn. Bridge, roll to your side, rise to hands and knees and start the next escape.",
     "overview": "Executing the turtle turn from side control bottom requires precise timing, disciplined frame establishment, and controlled rotational mechanics. As the bottom player, your primary objective is to create enough separation from the opponent's chest pressure to initiate a turning motion toward your knees while maintaining a tight defensive structure throughout. The transition demands reading your opponent's weight distribution and capitalizing on momentary shifts in their pressure to execute the turn before they can follow and establish back control. Success depends on seamless integration of framing, hip movement, and the critical elbow-to-knee connection that protects against back exposure during the most vulnerable phase of the turn. This is not a desperation move but a calculated positional improvement that opens multiple subsequent escape pathways from the turtle position.",
     "key_principles": [
       "Establish frames before initiating any turning motion to create the space needed for the rotation and prevent the opponent from following",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Turtle from Side Control Bottom Defender",
-    "description": "Learn to prevent the turtle turn escape from side control top. Complete guide to maintaining control, blocking turns, and capitalizing on failed escape attempts.",
+    "description": "To block Turtle from Side Control Bottom, drive a heavy crossface, keep your hips on theirs and control their near arm. If they turn, take the seatbelt.",
     "overview": "As the top player in side control, preventing the bottom player's turtle turn is essential for maintaining your dominant position and continuing your offensive game plan. The turtle turn represents one of the most common escape attempts from side control bottom, and your ability to recognize and counter it directly impacts your positional control retention rate. Understanding the bottom player's mechanics allows you to position your weight and grips to either block the turn entirely, follow it to establish back control, or use their movement to advance to mount. The defender must balance between applying heavy pressure to prevent the turn and maintaining enough mobility to follow the bottom player's movement if the turn develops past the blocking point. Recognizing the turn early in its development gives you the greatest number of counter-options and the highest probability of maintaining or improving your position.",
     "key_principles": [
       "Maintain heavy crossface pressure driving opponent's head away to prevent the initial turning motion from developing",

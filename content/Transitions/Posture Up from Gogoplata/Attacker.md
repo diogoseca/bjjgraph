@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Gogoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Posture Up escape from Gogoplata Control. Step-by-step guide covering head extraction, hip drive mechanics, and safe recovery to open guard top."
+description: "Posture Up from Gogoplata starts by judging how tight the choke is. Hold their hips, loosen the foot behind your head, then drive back to reach Open Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Posture Up escape from Gogoplata Control. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Gogoplata Attacker",
-  "description": "Learn to execute the Posture Up escape from Gogoplata Control. Step-by-step guide covering head extraction, hip drive mechanics, and safe recovery to open guard top.",
+  "description": "Posture Up from Gogoplata starts by judging how tight the choke is. Hold their hips, loosen the foot behind your head, then drive back to reach Open Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Posture Up escape from Gogoplata Control. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

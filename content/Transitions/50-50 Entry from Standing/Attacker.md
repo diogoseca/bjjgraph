@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry from Standing Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute 50-50 Entry from Standing in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The 50-50 Entry from Standing is a guard pull. Grip their upper body, take the ankle or shin, sit, thread your outside leg and square your hips to them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute 50-50 Entry from Standing in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry from Standing Attacker",
-  "description": "How to execute 50-50 Entry from Standing in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The 50-50 Entry from Standing is a guard pull. Grip their upper body, take the ankle or shin, sit, thread your outside leg and square your hips to them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute 50-50 Entry from Standing in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

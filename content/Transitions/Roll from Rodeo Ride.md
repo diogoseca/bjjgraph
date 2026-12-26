@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rolling mechanics to recover half guard from turtle against dynamic Rodeo Ride pressure."
+description: "Roll from Rodeo Ride uses the rider's forward weight from Turtle. Free your posting arm, angle your hips away, roll through and thread your legs into guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Rodeo Ride",
-  "description": "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rolling mechanics to recover half guard from turtle against dynamic Rodeo Ride pressure.",
+  "description": "Roll from Rodeo Ride uses the rider\u0027s forward weight from Turtle. Free your posting arm, angle your hips away, roll through and thread your legs into guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll from Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Roll-from-Rodeo-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rol
   "@type": "DefinedTerm",
   "name": "Roll from Rodeo Ride",
   "description": "Roll from Rodeo Ride is a defensive rolling escape from bottom turtle that uses explosive hip-driven rotation to exploit the rider's forward weight commitment, recovering half or open guard before the opponent can advance to back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

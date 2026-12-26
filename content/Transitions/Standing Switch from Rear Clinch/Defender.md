@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch from Rear Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Standing Switch from Rear Clinch. Recognition cues, prevention strategies, and counters to maintain your standing rear clinch control position."
+description: "When they try the Standing Switch from Rear Clinch, stay square behind them. Widen your feet, drive your hips in as they turn, or return them to the mat."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Standing Switch from Rear Clinch. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch from Rear Clinch Defender",
-  "description": "Defend against the Standing Switch from Rear Clinch. Recognition cues, prevention strategies, and counters to maintain your standing rear clinch control position.",
+  "description": "When they try the Standing Switch from Rear Clinch, stay square behind them. Widen your feet, drive your hips in as they turn, or return them to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Standing Switch from Rear Clinch. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

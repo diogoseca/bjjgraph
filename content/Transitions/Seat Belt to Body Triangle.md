@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Body Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to lock figure-four legs from back control for superior retention and submission pressure."
+description: "Seat Belt to Body Triangle keeps your grip while one leg crosses their torso and locks behind your other knee, for a squeeze that makes breathing harder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Body Triangle",
-  "description": "Master the Seat Belt to Body Triangle transition in BJJ. Learn to lock figure-four legs from back control for superior retention and submission pressure.",
+  "description": "Seat Belt to Body Triangle keeps your grip while one leg crosses their torso and locks behind your other knee, for a squeeze that makes breathing harder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Seat Belt to Body Triangle", "item": "https://bjjgraph.org/Transitions/Seat-Belt-to-Body-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to 
   "@type": "DefinedTerm",
   "name": "Seat Belt to Body Triangle",
   "description": "The Seat Belt to Body Triangle is a back-control upgrade in which the attacker threads one leg across the opponent's torso and locks a figure-four behind their own knee, trading hook mobility for a breathing-restricting compression lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

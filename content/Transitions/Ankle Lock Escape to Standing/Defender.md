@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Escape to Standing Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master preventing the ankle lock escape to standing. Complete guide to maintaining ankle control, reading escape cues, and counter-transitioning against standing escape attempts."
+description: "Defending the Ankle Lock Escape to Standing, deepen your grip on their Achilles and close a leg triangle, or follow them up and come out on top."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master preventing the ankle lock escape to standing. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Escape to Standing Defender",
-  "description": "Master preventing the ankle lock escape to standing. Complete guide to maintaining ankle control, reading escape cues, and counter-transitioning against standing escape attempts.",
+  "description": "Defending the Ankle Lock Escape to Standing, deepen your grip on their Achilles and close a leg triangle, or follow them up and come out on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master preventing the ankle lock escape to standing. Complete guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

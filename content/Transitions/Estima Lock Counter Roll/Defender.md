@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Counter Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the Estima Lock Counter Roll. Recognition cues, base adjustments, and transition strategies to maintain leg entanglement control against rolling escapes."
+description: "You hold the Estima Lock, and the Estima Lock Counter Roll is coming. Drive your hips in, backstep to Saddle with their turn or base wide and block it."
 ---
 
 
@@ -20,8 +20,8 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Drive hips forward into the trapped leg and increase rotational finishing pressure to eliminate rolling space",
-      "text": "When you recognize free leg posting and upper body angling before the roll has initiated—preventive response during the setup phase If successful: Bottom player cannot generate rolling momentum and remains trapped in the Estima Lock with increased submission pressure",
+      "name": "Drive hips forward into the trapped leg to eliminate rolling space",
+      "text": "When you recognize free leg posting and upper body angling before the roll has initiated—preventive response during the setup phase If successful: Bottom player cannot generate rolling momentum and remains trapped in the Estima Lock",
       "position": 1
     },
     {
@@ -33,7 +33,7 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
     {
       "@type": "HowToStep",
       "name": "Base out wide with far hand and drive shoulder pressure into the bottom player's turning shoulder to stuff the roll",
-      "text": "During the initial phase of the roll when rotational momentum is still building and can be stopped with structural resistance If successful: Roll is stopped in its early phase and bottom player returns to trapped defensive position with Estima Lock still fully applied",
+      "text": "During the initial phase of the roll when rotational momentum is still building and can be stopped with structural resistance If successful: Roll is stopped in its early phase and bottom player returns to trapped defensive position with the Estima Lock still in place",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
       "name": "Why finish the Estima Lock decisively instead of holding it at moderate tension?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Moderate holding tension creates an extended window where the bottom player can assess their situation, identify the counter roll opportunity, and methodically position their body for the escape. Decisive finishing pressure forces an immediate tap or creates urgency that prevents the deliberate setup the counter roll requires. The counter roll specifically exploits the gap between grip consolidation and submission completion—closing that gap through aggressive finishing removes the technique from the bottom player's available escape options entirely."
+        "text": "Moderate holding tension creates an extended window where the bottom player can assess their situation, identify the counter roll opportunity, and methodically position their body for the escape. A finish that begins as soon as the grip is set, and then goes slowly to the first firm resistance, leaves no time for the deliberate setup the counter roll requires. The counter roll specifically exploits the gap between grip consolidation and submission completion—closing that gap early removes the technique from the bottom player's available escape options entirely."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Counter Roll Defender",
-  "description": "Learn to prevent and counter the Estima Lock Counter Roll. Recognition cues, base adjustments, and transition strategies to maintain leg entanglement control against rolling escapes.",
+  "description": "You hold the Estima Lock, and the Estima Lock Counter Roll is coming. Drive your hips in, backstep to Saddle with their turn or base wide and block it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -156,7 +156,7 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
 
 <section id="overview" class="content-section">
 
-Defending against the Estima Lock Counter Roll requires the Estima Lock holder to recognize the bottom player's rolling setup and respond with base adjustments, grip modifications, or positional transitions that prevent the roll from completing successfully. The defender's primary advantage lies in awareness—understanding that the counter roll requires specific setup conditions including free leg posting, upper body angling, and directional commitment, and disrupting those conditions before the roll gains momentum. Effective defense combines preventive measures that remove the roll's prerequisites with reactive techniques that convert failed roll attempts into deeper entanglements or accelerated submission finishes. The defender who anticipates the counter roll transforms a potential vulnerability into an offensive opportunity, using the opponent's movement to transition into saddle position or finish the Estima Lock during the moment of maximum ankle exposure.
+Defending against the Estima Lock Counter Roll requires the Estima Lock holder to recognize the bottom player's rolling setup and respond with base adjustments, grip modifications, or positional transitions that prevent the roll from completing successfully. The defender's primary advantage lies in awareness—understanding that the counter roll requires specific setup conditions including free leg posting, upper body angling, and directional commitment, and disrupting those conditions before the roll gains momentum. Effective defense combines preventive measures that remove the roll's prerequisites with reactive techniques that convert failed roll attempts into deeper entanglements. The defender who anticipates the counter roll transforms a potential vulnerability into an offensive opportunity, using the opponent's movement to transition into saddle position. Add no pressure to the lock while they roll: their own weight already turns the ankle.
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Bottom)
 
@@ -193,7 +193,7 @@ Defending against the Estima Lock Counter Roll requires the Estima Lock holder t
 - Control the bottom player's far hip or shoulder with your free hand to prevent the upper body angle creation that precedes every roll attempt
 - Be prepared to transition grip to saddle or toe hold if the roll begins, converting the escape attempt into a worse entanglement for the bottom player
 - Recognize the counter roll in its earliest stages and respond immediately—the technique becomes exponentially harder to stop once rotational momentum builds
-- Apply decisive finishing pressure during the grip consolidation window rather than allowing extended holding periods that invite escape planning
+- Begin the slow finish as soon as the grip is set rather than allowing extended holding periods that invite escape planning
 
 
 </section>
@@ -204,11 +204,11 @@ Defending against the Estima Lock Counter Roll requires the Estima Lock holder t
 
 <p class="section-subtitle">What can you do to defend against Estima Lock Counter Roll?</p>
 
-### 1. Drive hips forward into the trapped leg and increase rotational finishing pressure to eliminate rolling space
+### 1. Drive hips forward into the trapped leg to eliminate rolling space
 
 - **When to use**: When you recognize free leg posting and upper body angling before the roll has initiated—preventive response during the setup phase
 - **Targets**: [[Positions/Estima Lock Control]]
-- **If successful**: Bottom player cannot generate rolling momentum and remains trapped in the Estima Lock with increased submission pressure
+- **If successful**: Bottom player cannot generate rolling momentum and remains trapped in the Estima Lock
 - **Risk**: Over-committing forward pressure without maintaining wide base can be exploited if the bottom player switches to a different escape method
 
 ### 2. Follow the roll direction and backstep into saddle position during the opponent's rotation
@@ -222,7 +222,7 @@ Defending against the Estima Lock Counter Roll requires the Estima Lock holder t
 
 - **When to use**: During the initial phase of the roll when rotational momentum is still building and can be stopped with structural resistance
 - **Targets**: [[Positions/Estima Lock Control]]
-- **If successful**: Roll is stopped in its early phase and bottom player returns to trapped defensive position with Estima Lock still fully applied
+- **If successful**: Roll is stopped in its early phase and bottom player returns to trapped defensive position with the Estima Lock still in place
 - **Risk**: Removing one hand from the grip to base temporarily weakens the submission hold and may create a window for conventional grip escape
 
 ### 4. Transition grip to toe hold configuration as the rotation begins, attacking the newly exposed foot angle
@@ -230,7 +230,7 @@ Defending against the Estima Lock Counter Roll requires the Estima Lock holder t
 - **When to use**: When the roll creates a grip angle change that makes maintaining the Estima Lock configuration difficult but exposes the toes for alternative attack
 - **Targets**: [[Positions/Estima Lock Control]]
 - **If successful**: New submission threat halts the roll immediately as the bottom player must address the toe hold defense, resetting the escape to a new defensive crisis
-- **Risk**: Grip transition during dynamic movement may result in losing all foot control if the toe hold grip is not established cleanly
+- **Risk**: Grip transition during dynamic movement may result in losing all foot control if the toe hold grip is not established cleanly. Take the grip only, and add no pressure until the roll has stopped
 
 
 
@@ -244,7 +244,7 @@ Defending against the Estima Lock Counter Roll requires the Estima Lock holder t
 
 ### → [[Positions/Estima Lock Control]]
 
-Prevent the roll entirely by maintaining heavy hip pressure, widening your base when setup cues are detected, and controlling the bottom player's far shoulder to block the rotation. Drive forward finishing pressure when free leg posting is identified to close the escape window.
+Prevent the roll entirely by maintaining heavy hip pressure, widening your base when setup cues are detected, and controlling the bottom player's far shoulder to block the rotation. Drive your hips forward when you see the free leg post, to close the escape window.
 
 ### → [[Positions/Ashi Garami/Saddle]]
 
@@ -278,7 +278,7 @@ When the roll cannot be prevented, follow the rotation and backstep into saddle 
 ### 4. Applying insufficient finishing pressure during the initial grip consolidation period
 
 - **Consequence**: Extended holding at moderate pressure gives the bottom player time to assess options, plan the counter roll setup, and position their body optimally for the escape attempt
-- **Correction**: Once grip consolidation is achieved, apply decisive finishing pressure through hip engagement and rotational force—closing the escape window by threatening the tap removes the counter roll opportunity entirely
+- **Correction**: Once the grip is set, begin the slow finish and stop at the first firm resistance—a finish that starts early leaves no time for the counter roll
 
 
 

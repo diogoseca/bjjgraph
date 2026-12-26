@@ -1,7 +1,7 @@
 {
   "name": "Guard Recovery from Jailbreak",
   "summary": "Guard Recovery from Jailbreak is a defensive transition where the bottom player, after a stalled Jailbreak escape, uses post-inversion framing and hip escapes to reinsert legs and rebuild open guard before the passer consolidates side control.",
-  "description": "Master guard recovery from the Jailbreak position in BJJ. Complete guide to post-inversion framing, hip escape mechanics, and open guard recomposition techniques.",
+  "description": "Guard Recovery from Jailbreak is for a stalled roll. Check where your hips point, frame on their upper body, square up and bring your near knee in.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Jailbreak Attacker",
-    "description": "Learn to recover open guard from a failed Jailbreak position in BJJ. Complete guide covering post-inversion framing, hip escape mechanics, and guard recomposition from scramble positions.",
+    "description": "Guard Recovery from Jailbreak first checks which way your hips face. Frame on their upper body, shrimp until square, put a knee in and a foot on their hip.",
     "overview": "As the bottom player in a failed Jailbreak position, you are in a compromised state where the explosive roll or inversion did not achieve the desired turtle or back take outcome. Your body may be partially inverted, twisted, or displaced from a standard guard position, and the top player is likely driving forward to consolidate side control or flatten you out. Guard recovery from this position requires rapid spatial awareness—identifying which direction your hips face relative to the opponent—followed by systematic framing to create distance, hip escaping to realign your body, and reinserting your legs between you and the passer to establish a functional open guard. The Jailbreak's explosive nature means you may have residual momentum that can be redirected into recovery movement, but you must act decisively within the first few seconds before the top player settles their weight and locks down a control position.",
     "key_principles": [
       "Assess your body orientation immediately after the failed Jailbreak and identify the shortest path to reinserting your legs between you and the opponent",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Jailbreak Defender",
-    "description": "Prevent guard recovery from Jailbreak as the top player in BJJ. Guide to consolidating position after defending a Jailbreak attempt through pressure application, underhook establishment, and side control advancement.",
+    "description": "When a Jailbreak stalls, Guard Recovery needs a hip escape. Press a crossface in while they are twisted, take the near underhook and pin the near hip.",
     "overview": "As the top player after defending a Jailbreak attempt, you are in a strong position to consolidate side control or advance your position before the bottom player can recompose their guard. The failed Jailbreak has left your opponent in a compromised position—potentially partially inverted, twisted, or displaced from any functional guard configuration. Your objective is to capitalize on their disorientation by driving heavy pressure into their frames, establishing underhooks and crossface control, and consolidating a dominant position before they can systematically reinsert their legs and establish open guard. The critical window is the first three to five seconds after the Jailbreak fails, when the bottom player is most disoriented and their body is least aligned for effective guard recovery mechanics.",
     "key_principles": [
       "Drive forward immediately after the Jailbreak fails to capitalize on the bottom player's disorientation and compromised body alignment",

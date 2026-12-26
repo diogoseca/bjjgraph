@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard to Worm Guard | BJJ Technique | BJJ Graph"
-description: "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconfiguration for deeper control with systematic threading mechanics and timing."
+description: "Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure another grip, hip away, release for a moment and pass the lapel under their thigh to your shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard to Worm Guard",
-  "description": "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconfiguration for deeper control with systematic threading mechanics and timing.",
+  "description": "Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure another grip, hip away, release for a moment and pass the lapel under their thigh to your shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconf
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm Guard to Worm Guard", "item": "https://bjjgraph.org/Transitions/Ringworm-Guard-to-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconf
   "@type": "DefinedTerm",
   "name": "Ringworm Guard to Worm Guard",
   "description": "Ringworm Guard to Worm Guard is a gi lapel-guard reconfiguration in which the bottom player rethreads the opponent's lapel from around their leg to deep underneath it, upgrading into Worm Guard's tighter control and higher-percentage sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

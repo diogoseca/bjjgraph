@@ -4,7 +4,7 @@
 
 ---
 title: "Shrimp Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Shrimp Escape in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective."
+description: "When they Shrimp Escape from your Side Control, follow their hips with a heavy crossface, pin their thigh before the knee gets in or step over to Mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Shrimp Escape in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shrimp Escape Defender",
-  "description": "How to defend against Shrimp Escape in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective.",
+  "description": "When they Shrimp Escape from your Side Control, follow their hips with a heavy crossface, pin their thigh before the knee gets in or step over to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Shrimp Escape in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

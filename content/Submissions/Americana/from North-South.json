@@ -1,7 +1,7 @@
 {
   "name": "Americana from North-South",
-  "summary": "The Americana from North-South is a figure-four shoulder lock applied from the perpendicular North-South pin, where the top player traps the defender's near elbow with ribcage weight and paints the wrist toward the mat to force damaging external shoulder rotation.",
-  "description": "Master the Americana shoulder lock from North-South position. Complete guide covering unique perpendicular setup, grip mechanics, finishing details, and defenses.",
+  "summary": "The Americana from North-South is a figure-four shoulder lock applied from the in-line North-South pin, where the top player traps the defender's near elbow with ribcage weight and paints the wrist toward the mat to force damaging external shoulder rotation.",
+  "description": "The Americana from North-South traps their near elbow under your ribcage. With the figure four locked, you drive their hand to the mat in a smooth arc.",
   "tags": [
     "bjj",
     "submission",
@@ -24,7 +24,7 @@
     "gi": 68,
     "nogi": 68
   },
-  "overview": "The Americana from North-South exploits the perpendicular body alignment unique to this position, creating a powerful angle for attacking the defender's shoulder through forced external rotation. Unlike mount or side control Americanas where the attacker and defender are roughly parallel, the North-South angle allows the attacker's chest to serve as an anchor point directly over the defender's elbow, creating exceptional mechanical advantage for the figure-four shoulder lock.\n\nThe setup opportunity most commonly arises when the bottom player extends an arm while attempting to frame against or escape the crushing North-South pressure. The top player capitalizes by pinning the exposed elbow with their ribcage weight and securing a figure-four wrist grip. The perpendicular alignment severely limits the defender's ability to employ standard Americana defenses such as grabbing their own belt or connecting their hands, because the top player's body weight compresses the defender's range of motion across the upper torso.\n\nStrategically, this submission functions as a natural chain attack from North-South control. When the defender commits arms to framing against the chest pressure, one arm inevitably becomes more vulnerable to isolation. The finish requires the attacker to maintain constant downward pressure while painting the defender's hand toward the mat in an arc, creating the rotational force that attacks the glenohumeral joint and rotator cuff structures.",
+  "overview": "The Americana from North-South exploits the in-line body alignment unique to this position, creating a powerful angle for attacking the defender's shoulder through forced external rotation. Unlike mount or side control Americanas where the attacker and defender are roughly parallel, the North-South angle allows the attacker's chest to serve as an anchor point directly over the defender's elbow, creating exceptional mechanical advantage for the figure-four shoulder lock.\n\nThe setup opportunity most commonly arises when the bottom player extends an arm while attempting to frame against or escape the crushing North-South pressure. The top player capitalizes by pinning the exposed elbow with their ribcage weight and securing a figure-four wrist grip. The in-line alignment severely limits the defender's ability to employ standard Americana defenses such as grabbing their own belt or connecting their hands, because the top player's body weight compresses the defender's range of motion across the upper torso.\n\nStrategically, this submission functions as a natural chain attack from North-South control. When the defender commits arms to framing against the chest pressure, one arm inevitably becomes more vulnerable to isolation. The finish requires the attacker to maintain constant downward pressure while painting the defender's hand toward the mat in an arc, creating the rotational force that attacks the glenohumeral joint and rotator cuff structures.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -134,8 +134,8 @@
   ],
   "attacker": {
     "name": "Americana from North-South Attacker",
-    "description": "Learn to attack the Americana shoulder lock from North-South. Step-by-step guide to grip setup, elbow pinning, paint-brush finish, and countering defenses.",
-    "overview": "Attacking with the Americana from North-South requires capitalizing on the crushing chest pressure inherent to the position while isolating the defender's near arm for the figure-four lock. The perpendicular body alignment creates a unique angle of attack where your ribcage weight naturally pins the defender's elbow while you secure the wrist and rotate the shoulder into submission. Success depends on maintaining positional dominance throughout the entire attack sequence, because any loss of chest pressure during the grip work allows defensive escapes. The key mechanical insight is that your body structure generates the finishing force, not your arms.",
+    "description": "In North-South your ribcage holds their elbow while your hands build the Americana. Turn it slowly to firm resistance, then hold and wait for the tap.",
+    "overview": "Attacking with the Americana from North-South requires capitalizing on the crushing chest pressure inherent to the position while isolating the defender's near arm for the figure-four lock. The in-line body alignment creates a unique angle of attack where your ribcage weight naturally pins the defender's elbow while you secure the wrist and rotate the shoulder into submission. Success depends on maintaining positional dominance throughout the entire attack sequence, because any loss of chest pressure during the grip work allows defensive escapes. The key mechanical insight is that your body structure generates the finishing force, not your arms.",
     "key_principles": [
       "Maintain unrelenting chest-to-chest pressure throughout the entire submission sequence to prevent the defender from creating space or establishing defensive frames",
       "Isolate the near-side arm by driving your ribcage weight over the defender's elbow before attempting to secure any wrist grips",
@@ -186,13 +186,13 @@
         "step_number": 6,
         "action": "Apply Paint-Brush Finish",
         "description": "Drive the defender's hand toward the mat in a smooth controlled arc by rotating your grip assembly while maintaining the elbow pin. The motion resembles painting a fence where the hand moves in a semicircular path toward the mat while the elbow stays fixed. Apply pressure progressively over three to five seconds allowing time for the defender to recognize danger and tap safely.",
-        "timing": "3-5 seconds to finish"
+        "timing": "3-5 seconds, slowly"
       },
       {
         "step_number": 7,
-        "action": "Increase Leverage if Needed",
-        "description": "If the initial arc does not produce a tap, increase the rotational force by slightly walking your base toward the defender's head to change the attack angle on the shoulder joint. Press your chest more heavily onto the pinned elbow to prevent any upward escape of the arm. Maintain constant awareness of the defender's tap signals throughout this intensification phase.",
-        "timing": "2-3 seconds additional pressure"
+        "action": "Check the Lock if No Tap Comes",
+        "description": "If you feel firm resistance in the joint, add no force: hold there and wait for the tap. If the arm still turns freely, the elbow has slipped: press your chest onto it, walk your base slightly toward the defender's head, and turn slowly again. Watch for tap signals throughout.",
+        "timing": "Hold, without adding pressure"
       }
     ],
     "common_counters": [
@@ -205,19 +205,19 @@
       {
         "counter": "Gripping own shorts or connecting hands to resist shoulder rotation",
         "effectiveness": "Medium",
-        "your_response": "Increase chest pressure to compress the defensive grip point, or reposition your figure-four higher on their wrist for increased peeling leverage. Alternatively switch to a kimura by reversing the attack direction, which often breaks the defensive connection.",
+        "your_response": "Increase chest pressure to compress the defensive grip point, or reposition your figure-four higher on their wrist for increased peeling leverage. Stop the moment the hands come apart, so that the arm does not turn under your weight. Alternatively switch to a kimura by reversing the attack direction, which often breaks the defensive connection.",
         "targets_outcome": "North-South/Top"
       },
       {
         "counter": "Explosive bridge to create space and retract the trapped arm",
         "effectiveness": "Low",
-        "your_response": "Ride the bridge by sprawling your hips and widening your base. Maintain the figure-four grip throughout the bridge. As the defender returns to the mat after their bridge fails, immediately re-apply rotational pressure before they establish a secondary defense.",
+        "your_response": "Ride the bridge by sprawling your hips and widening your base. Maintain the figure-four grip throughout the bridge. During the bridge you only hold the grip; once the defender lies flat again, go on with the turn slowly.",
         "targets_outcome": "North-South/Top"
       },
       {
         "counter": "Hip escaping to change body angle and reduce shoulder rotation vulnerability",
         "effectiveness": "Medium",
-        "your_response": "Follow their hip escape by adjusting your perpendicular angle to maintain chest-over-elbow alignment. If they create significant space, consolidate back to North-South control before re-attacking. Their hip escape often exposes the far arm for a kimura transition.",
+        "your_response": "Follow their hip escape by adjusting your angle to maintain chest-over-elbow alignment. If they create significant space, consolidate back to North-South control before re-attacking. Their hip escape often exposes the far arm for a kimura transition.",
         "targets_outcome": "Half Guard/Top"
       }
     ],
@@ -278,7 +278,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Americana from North-South primarily attack?",
-        "answer": "The Americana attacks the glenohumeral shoulder joint through forced external rotation, specifically stressing the rotator cuff muscles including the supraspinatus, infraspinatus, subscapularis, and teres minor, as well as the shoulder capsule ligaments and AC joint. The rotational force is generated by fixing the elbow position and driving the hand in an arc toward the mat, creating a lever that exceeds the shoulder's natural range of external rotation.",
+        "answer": "The Americana attacks the glenohumeral shoulder joint through forced external rotation, specifically stressing the rotator cuff muscles including the supraspinatus, infraspinatus, subscapularis, and teres minor, as well as the shoulder capsule ligaments and AC joint. The rotational force is generated by fixing the elbow position and driving the hand in an arc toward the mat, creating a lever that takes the shoulder to the end of its external rotation.",
         "safety_critical": false,
         "answer_line": "Shoulder, forced external rotation",
         "distractors": {
@@ -308,7 +308,7 @@
       },
       {
         "question": "Why must the defender's elbow remain at or below shoulder level during the finish?",
-        "answer": "When the elbow is at or below shoulder level, the figure-four grip creates a mechanical lever that forces the shoulder into external rotation beyond its safe range. If the elbow rises above shoulder level, the rotational axis shifts and the force vector changes from dangerous external rotation to a less effective angle the shoulder can tolerate. The elbow position is the fulcrum of the entire submission, and pinning it with your chest weight ensures it stays in the optimal zone for the finish.",
+        "answer": "When the elbow is at or below shoulder level, the figure-four grip creates a mechanical lever that turns the shoulder outward to the end of its range. If the elbow rises above shoulder level, the rotational axis shifts and the force vector changes from dangerous external rotation to a less effective angle the shoulder can tolerate. The elbow position is the fulcrum of the entire submission, and pinning it with your chest weight ensures it stays in the optimal zone for the finish.",
         "safety_critical": false,
         "answer_line": "Keeps force in external rotation",
         "distractors": {
@@ -328,7 +328,7 @@
         "answer_line": "Slow and progressive, 3-5 seconds",
         "distractors": {
           "plausible": [
-            "Hold it static and just wait",
+            "One second, if it is smooth",
             "Pump the arm in short bursts"
           ],
           "trap": [
@@ -368,12 +368,12 @@
       },
       {
         "question": "They grab their own shorts to block the North-South rotation — how do you break that grip?",
-        "answer": "First increase your chest pressure on their elbow to compress the defensive grip and limit their hand strength. Then reposition your figure-four higher on their wrist toward the thumb side, where you have superior peeling leverage. Alternatively, switch to a kimura by reversing the attack direction. Their own defensive grip becomes a liability when the rotational force reverses, creating a powerful submission chain that punishes the defensive grip.",
+        "answer": "First increase your chest pressure on their elbow to compress the defensive grip and limit their hand strength. Then reposition your figure-four higher on their wrist toward the thumb side, where you have superior peeling leverage. Stop the moment the grip opens, so that the arm does not turn under your weight. Alternatively, switch to a kimura by reversing the attack direction. Their own defensive grip becomes a liability when the rotational force reverses, creating a powerful submission chain that punishes the defensive grip.",
         "safety_critical": false,
         "answer_line": "Add chest pressure, go kimura",
         "distractors": {
           "plausible": [
-            "Peel their fingers off one by one",
+            "Rip their hand off the shorts",
             "Switch to attacking the far arm"
           ],
           "trap": [
@@ -383,7 +383,7 @@
       },
       {
         "question": "What sets the North-South Americana apart from the mount or side control versions?",
-        "answer": "The North-South alignment creates a unique perpendicular angle of attack where your chest naturally pins the defender's elbow through direct weight distribution rather than requiring arm-based pinning. The defender's standard Americana defenses are weaker because the crushing chest pressure restricts their torso mobility and prevents them from connecting their hands across their body. However, the grip work is more technically demanding due to the inverted angle relative to the defender's arm.",
+        "answer": "The North-South alignment creates a unique angle of attack where your chest naturally pins the defender's elbow through direct weight distribution rather than requiring arm-based pinning. The defender's standard Americana defenses are weaker because the crushing chest pressure restricts their torso mobility and prevents them from connecting their hands across their body. However, the grip work is more technically demanding due to the inverted angle relative to the defender's arm.",
         "safety_critical": false,
         "answer_line": "Chest pins elbow, tougher grip angle",
         "distractors": {
@@ -398,12 +398,12 @@
       },
       {
         "question": "In competition your Americana is locked but they won't tap despite distress — what do you do?",
-        "answer": "Maintain steady pressure without increasing it suddenly or explosively. Look to the referee for intervention, as they should be monitoring for joint compromise. In training you should release if you believe injury is imminent regardless of the tap because training partner safety always takes priority. In competition the referee bears responsibility for stopping the match when the defender is in danger. Never apply explosive force to force a tap as this dramatically increases injury severity.",
+        "answer": "Maintain steady pressure without increasing it. Look to the referee for intervention, as they should be monitoring for joint compromise. In training you should release if you believe injury is imminent regardless of the tap because training partner safety always takes priority. In competition do not leave it to the referee alone: a cry is a tap, and if you feel the shoulder give, let go. Never apply explosive force to force a tap as this dramatically increases injury severity.",
         "safety_critical": true,
         "answer_line": "Hold steady, look to the referee",
         "distractors": {
           "plausible": [
-            "Loosen up and wait for a tap",
+            "Add a little every second",
             "Call out to your corner coach"
           ],
           "trap": [
@@ -462,7 +462,7 @@
     "key_principles": [
       "Keep elbows tight to your body at all times and never allow your arm to extend away from your torso where it can be isolated and pinned",
       "Recognize the submission attempt early by feeling the attacker's weight shift toward your near arm and their hands beginning to work on your wrist",
-      "Use hip escapes to change your body angle relative to the attacker, reducing the effectiveness of their perpendicular alignment over your elbow",
+      "Use hip escapes to change your body angle relative to the attacker, reducing the effectiveness of their chest over your elbow",
       "Fight the grip before the figure-four is completed because once both hands connect escape difficulty increases dramatically",
       "Protect your near arm by actively framing rather than leaving it flat on the mat where it becomes an easy isolation target",
       "Maintain mental composure under crushing North-South pressure to execute technical defensive movements rather than wasting energy on panic scrambles"
@@ -483,21 +483,21 @@
       },
       {
         "action": "Connect hands or grip own clothing to resist shoulder rotation",
-        "when_to_use": "Mid-stage after figure-four is partially secured but before full rotational pressure is applied",
+        "when_to_use": "Mid-stage after figure-four is partially secured but before the arm begins to turn; if it still turns, tap",
         "targets_outcome": "North-South/Top",
         "if_successful": "Stalls the submission and forces attacker to work grip breaks, buying time for escape or position change",
         "risk": "Consumes energy in a grip fight from a disadvantageous position and is not a long-term solution"
       },
       {
         "action": "Explosive hip escape to change body angle and recover guard",
-        "when_to_use": "At any stage but most effective before the figure-four is fully locked, timed during attacker's weight shift",
+        "when_to_use": "Before the figure-four is locked, timed during attacker's weight shift; once it is locked, no explosive move",
         "targets_outcome": "Half Guard/Top",
-        "if_successful": "Changes the perpendicular alignment and allows knee insertion for half guard recovery",
+        "if_successful": "Changes the in-line alignment and allows knee insertion for half guard recovery",
         "risk": "Requires significant energy expenditure and may expose the far arm if the hip escape is incomplete"
       },
       {
         "action": "Bridge toward the attacked arm to disrupt attacker's base",
-        "when_to_use": "When the attacker commits weight to the figure-four and their base becomes compromised on one side",
+        "when_to_use": "Before the arm turns, when the attacker commits weight to the figure-four and their base becomes compromised on one side",
         "targets_outcome": "North-South/Top",
         "if_successful": "Disrupts the attacker's base and weight distribution, potentially allowing arm retraction during their recovery",
         "risk": "Bridge must be powerful enough to disturb balance or it wastes energy without creating any escape opportunity"
@@ -505,7 +505,7 @@
     ],
     "escape_paths": [
       "Hip escape to half guard by inserting knee between bodies during the attacker's grip transition when their weight shifts off center",
-      "Bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability",
+      "Before the arm turns, bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability",
       "Straighten the arm and pull elbow tight to body before the figure-four completes, denying the grip configuration entirely"
     ],
     "favorable_outcomes": [
@@ -558,7 +558,7 @@
       },
       {
         "question": "What is the safest way to tap when caught in the Americana from North-South?",
-        "answer": "Tap clearly and repeatedly using any available method. Your free hand should tap firmly on the attacker's body or the mat with at least two distinct taps. If your hands are trapped, use verbal tapping by clearly saying tap, or tap with your feet on the mat. Do not wait until the pain becomes severe to tap because the shoulder joint can sustain permanent damage very quickly once the rotational force is established. Tap early and tap often in training.",
+        "answer": "Tap clearly and repeatedly using any available method. Your free hand should tap firmly on the attacker's body or the mat with at least two distinct taps. If your hands are trapped, use verbal tapping by clearly saying tap, or tap with your feet on the mat. Do not wait for pain before you tap, because the shoulder joint can sustain permanent damage very quickly once the rotational force is established. Tap early and tap often.",
         "safety_critical": true,
         "answer_line": "Tap clearly twice, voice, or feet",
         "distractors": {
@@ -573,7 +573,7 @@
       },
       {
         "question": "What defensive options are available against the Americana at different stages of the attack?",
-        "answer": "In the early stage before the grip is secured, straighten your arm to deny the figure-four configuration or perform a hip escape to change your body angle. In the mid-stage after partial grip, connect your hands or grab your own clothing to resist the rotation. In the late stage with full rotation, your only option is tapping because fighting a locked Americana risks serious shoulder injury. The earlier you defend, the higher your success rate.",
+        "answer": "In the early stage before the grip is secured, straighten your arm to deny the figure-four configuration or perform a hip escape to change your body angle. In the mid-stage after partial grip, connect your hands or grab your own clothing to resist the rotation. In the late stage, once the arm turns and you cannot stop it at once, your only option is tapping because fighting a locked Americana risks serious shoulder injury. The earlier you defend, the higher your success rate.",
         "safety_critical": false,
         "answer_line": "Straighten arm before grip sets",
         "distractors": {
@@ -588,7 +588,7 @@
       },
       {
         "question": "Why is hip escaping particularly effective as a defense against the North-South Americana?",
-        "answer": "The Americana from North-South depends on the perpendicular chest-over-elbow alignment for its mechanical advantage. Hip escaping changes your body angle relative to the attacker, disrupting this alignment and reducing the effectiveness of their elbow pin. The movement also creates space to insert your knee between your bodies, potentially recovering half guard. The attacker must choose between following your hip escape and abandoning the grip, or maintaining the grip while losing positional control.",
+        "answer": "The Americana from North-South depends on the chest-over-elbow alignment for its mechanical advantage. Hip escaping changes your body angle relative to the attacker, disrupting this alignment and reducing the effectiveness of their elbow pin. The movement also creates space to insert your knee between your bodies, potentially recovering half guard. The attacker must choose between following your hip escape and abandoning the grip, or maintaining the grip while losing positional control.",
         "safety_critical": false,
         "answer_line": "Breaks chest-over-elbow alignment",
         "distractors": {
@@ -608,7 +608,7 @@
         "answer_line": "Panicked explosive scrambling",
         "distractors": {
           "plausible": [
-            "Tapping far too early",
+            "Keeping the elbow too tight",
             "Holding your breath under load"
           ],
           "trap": [

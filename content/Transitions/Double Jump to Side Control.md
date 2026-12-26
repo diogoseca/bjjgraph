@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Double Jump to Side Control transition in BJJ. Systematic approach to consolidating side control from turtle top leg hooks when back take is defended."
+description: "When the back will not open, Double Jump to Side Control takes out your hooks one at a time and walks your hips around the turtle to flatten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Jump to Side Control transition in BJJ. Systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump to Side Control",
-  "description": "Master the Double Jump to Side Control transition in BJJ. Systematic approach to consolidating side control from turtle top leg hooks when back take is defended.",
+  "description": "When the back will not open, Double Jump to Side Control takes out your hooks one at a time and walks your hips around the turtle to flatten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Double Jump to Side Control transition in BJJ. Systemat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Jump to Side Control", "item": "https://bjjgraph.org/Transitions/Double-Jump-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Double Jump to Side Control transition in BJJ. Systemat
   "@type": "DefinedTerm",
   "name": "Double Jump to Side Control",
   "description": "Double Jump to Side Control is a positional consolidation transition where the top player abandons bilateral leg hooks and walks their hips laterally around a sealed turtle defender to establish dominant side control when the back-take is defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

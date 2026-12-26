@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Takedown Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg Takedown in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When a Single Leg Takedown catches you, sprawl with a whizzer and crossface, or pull your leg out. Good stance and distance stop the shot before it lands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg Takedown in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Takedown Defender",
-  "description": "How to defend against Single Leg Takedown in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When a Single Leg Takedown catches you, sprawl with a whizzer and crossface, or pull your leg out. Good stance and distance stop the shot before it lands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Single Leg Takedown in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -79,7 +79,7 @@ description: "Build and preserve positional control when attacking, and change c
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Position-Over-Submission Approach", "item": "https://bjjgraph.org/Principles/Position-Over-Submission-Approach"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Build and preserve positional control when attacking, and change c
   "@type": "DefinedTerm",
   "name": "Position-Over-Submission Approach",
   "description": "A position-over-submission approach prioritizes reliable body control before committing to a finish, so an unsuccessful attack can still leave you in a useful position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

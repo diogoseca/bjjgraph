@@ -1,7 +1,7 @@
 {
   "name": "Triangle Escape",
   "summary": "The Triangle Escape is the trapped player's defensive sequence for breaking out of a triangle choke by recovering posture, pinning the trapped arm, stacking the opponent's hips, and circling toward the trapped-arm side to free the head.",
-  "description": "Master Triangle Escape in BJJ. Defensive strategies to escape triangle chokes with posture, stacking, and circular movement. Beginner 30%, Advanced 70%.",
+  "description": "The Triangle Escape starts with posture. Keep the trapped arm tight to your body so the legs cannot lock, stack the weight and circle to that side.",
   "tags": [
     "bjj",
     "escape",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Triangle Escape Attacker",
-    "description": "How to execute Triangle Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Triangle Escape posts your free hand, stacks their hips and steps the outside leg around. Once the legs open, pull your head out and pass.",
     "overview": "The Triangle Escape is a critical defensive technique for escaping one of Brazilian Jiu-Jitsu's most dominant submission positions. When caught in a triangle choke, the defender faces a race against time as blood flow to the brain becomes restricted. Understanding the mechanics of the triangle allows practitioners to identify escape windows and execute proper defensive sequences. The escape requires a combination of posture management, pressure redirection, and strategic positioning to break the configuration before the choke becomes fully locked. Early recognition and immediate defensive action dramatically increase escape success rates, making this skill essential for all practitioners. The triangle escape encompasses multiple strategies depending on the stage of the attack, from preventing the initial lock to escaping fully secured positions. Advanced practitioners develop sensitivity to triangle entries and can abort attacks before they materialize, while beginners must focus on fundamental escape mechanics and preventing the worst-case scenario of a fully locked submission.",
     "key_principles": [
       "Prevent leg lock completion by keeping trapped arm tight to body",
@@ -169,7 +169,7 @@
       {
         "counter": "Opponent locks figure-four tighter and extends hips to finish choke",
         "effectiveness": "High",
-        "your_response": "This is worst-case scenario requiring immediate tap if pressure is unbearable. If still fighting, maximize stack pressure, keep posture tall, and accelerate circular escape movement. Consider tap to preserve safety.",
+        "your_response": "This is the worst case: if you cannot relieve the pressure at once, tap. If there is still space, maximize stack pressure, keep posture tall, and accelerate circular escape movement.",
         "targets_outcome": "Triangle Control/Top"
       }
     ],
@@ -379,7 +379,7 @@
         }
       }
     ],
-    "safety_considerations": "Triangle escapes involve defending against a choke that restricts blood flow to the brain, making safety paramount. Never ignore signs of loss of consciousness including tunnel vision, ringing in ears, or feeling faint—tap immediately if these occur. During training, partners should monitor each other for color changes in face or eyes and release immediately if verbal tap is not possible. Aggressive stacking can cause neck and spine injuries to the person applying triangle, so control your pressure and avoid dropping full body weight suddenly. The can opener variant specifically can cause serious cervical spine injury and should only be practiced with experienced partners at controlled intensity. Newer practitioners should focus on early prevention rather than late-stage desperate escapes, as panic under choking pressure leads to injury-causing explosive movements. Always communicate with training partners about acceptable pressure levels and never train triangle escapes with partners significantly less experienced than yourself.",
+    "safety_considerations": "Triangle escapes involve defending against a choke that restricts blood flow to the brain, making safety paramount. Tap as soon as the choke is locked and you cannot relieve it. Tunnel vision, ringing in ears, or feeling faint mean you are already late—tap immediately. During training, partners should monitor each other for color changes in face or eyes and release immediately if verbal tap is not possible. Aggressive stacking can cause neck and spine injuries to the person applying triangle, so control your pressure and avoid dropping full body weight suddenly. The can opener variant specifically can cause serious cervical spine injury and should only be practiced with experienced partners at controlled intensity. Newer practitioners should focus on early prevention rather than late-stage desperate escapes, as panic under choking pressure leads to injury-causing explosive movements. Always communicate with training partners about acceptable pressure levels and never train triangle escapes with partners significantly less experienced than yourself.",
     "clips": [
       {
         "id": "MdsD3i8l3ao",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Triangle Escape Defender",
-    "description": "How to defend against Triangle Escape in BJJ. Recognition cues, defensive options, and strategies to maintain triangle control when opponent attempts to escape.",
+    "description": "Holding your choke against the Triangle Escape, pull their head down and shift your hips as they circle to keep the angle. If they posture up, go to an armbar.",
     "overview": "The Triangle Escape Defender perspective covers the bottom player's strategy for maintaining triangle control when the trapped opponent initiates escape sequences. As the person holding the triangle, your objective is to recognize escape attempts early and counter them before they develop momentum. The defender in this context is the triangle holder who must protect their submission position against systematic posture recovery, stacking pressure, and circular movement. Successful triangle retention requires active hip management, constant angle adjustment, and the ability to transition to secondary attacks when the primary choke is compromised. Understanding the escaper's sequence allows you to anticipate each step and insert defensive counters at the most effective moments, transforming failed escape attempts into deeper submission threats or transition opportunities to armbar, omoplata, or back control.",
     "key_principles": [
       "Maintain constant downward pressure on the escaper's head using grips on the back of the skull or collar to prevent posture recovery",

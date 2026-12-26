@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Knee Slide from Combat Base. Early recognition cues, preventive frames, knee shield insertion, and half guard retention techniques to stop the pass."
+description: "Stop the Knee Slide from Combat Base before the knee crosses your thigh. Frame on the crossface shoulder, add a shin shield or turn in for an underhook."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Combat Base Defender",
-  "description": "Complete guide to defending the Knee Slide from Combat Base. Early recognition cues, preventive frames, knee shield insertion, and half guard retention techniques to stop the pass.",
+  "description": "Stop the Knee Slide from Combat Base before the knee crosses your thigh. Frame on the crossface shoulder, add a shin shield or turn in for an underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

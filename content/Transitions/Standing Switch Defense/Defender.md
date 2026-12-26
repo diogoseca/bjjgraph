@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "Understand how to overcome the Standing Switch Defense in BJJ. Recognition cues, escape chains, timing windows, and follow-up options for completing the switch against a prepared controller."
+description: "Standing Switch Defense is their answer when you switch out of a rear clinch. Strip the grip arm first, drop your hips and commit, or sit out from one knee."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Understand how to overcome the Standing Switch Defense in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch Defense Defender",
-  "description": "Understand how to overcome the Standing Switch Defense in BJJ. Recognition cues, escape chains, timing windows, and follow-up options for completing the switch against a prepared controller.",
+  "description": "Standing Switch Defense is their answer when you switch out of a rear clinch. Strip the grip arm first, drop your hips and commit, or sit out from one knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Understand how to overcome the Standing Switch Defense in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

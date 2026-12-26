@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Escape Chill Dog (attacker): The bottom player is on the back or hip with a high rubber-guard leg across the upper back. One of the top player's arms is isolated beside the bottom player rather than framing inside. Release any wrist, neck or elbow loading before opening the high-leg enclosure."
+description: "In Escape Chill Dog you are the one holding the high guard. Ease any pressure on wrist, neck or elbow, lower your leg and bring forearms and knees inside."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Chill Dog Attacker",
-  "description": "Escape Chill Dog (attacker): The bottom player is on the back or hip with a high rubber-guard leg across the upper back. One of the top player's arms is isolated beside the bottom player rather than framing inside. Release any wrist, neck or elbow loading before opening the high-leg enclosure.",
+  "description": "In Escape Chill Dog you are the one holding the high guard. Ease any pressure on wrist, neck or elbow, lower your leg and bring forearms and knees inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard."
+description: "Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Diamond Guard",
-  "description": "Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard.",
+  "description": "Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Kimura-from-Diamond-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@type": "DefinedTerm",
   "name": "Kimura from Diamond Guard",
   "description": "The Kimura from Diamond Guard is a bottom closed-guard attack that converts the diamond frame's existing overhook into a figure-four shoulder lock on the trapped arm, using the opponent's broken posture to power a hip-bump sweep into Kimura Trap top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -197,7 +197,7 @@ The Kimura from Diamond Guard occupies a critical junction in the diamond guard 
 
 - **Load Hips for Sweep**: From the angled position with your outside foot planted, begin loading your hips for the sweep by en...
 
-- **Execute Hip Bump Sweep**: Drive explosively through your planted foot and bridge your hips into the opponent while rotating th...
+- **Execute Hip Bump Sweep**: Drive explosively through your planted foot and bridge your hips into the opponent while the Kimura ...
 
 - **Consolidate Kimura Trap Top Position**: As you arrive on top, immediately establish heavy chest pressure on the opponent's torso while keepi...
 
@@ -233,7 +233,7 @@ The Kimura from Diamond Guard occupies a critical junction in the diamond guard 
 
 - Prioritize arm extraction over posture recovery during the initial transition moment
 
-- If the grip locks, defend the sweep rather than the submission — they will try to sweep first and finish from top
+- If the grip locks, defend the sweep rather than the submission — they will try to sweep first and finish from top; tap if they begin to turn the arm and you cannot stop it at once
 
 - Widen your base and lower your center of gravity the moment you feel the figure-four configuration forming
 
@@ -277,10 +277,10 @@ The Kimura from Diamond Guard occupies a critical junction in the diamond guard 
 **No-Gi Wrist Control Variation**: In no-gi, the wrist control during transition uses a C-grip or monkey grip on the opponent's wrist rather than sleeve grips. The overhook tends to be shallower without gi friction, so the bottom player compensates by clamping the overhook arm tighter using the bicep and forearm as a vise. The figure-four locks on bare skin with wrist-to-wrist grip. (When to use: No-gi grappling or when opponent has short sleeves that prevent reliable sleeve gripping)
 
 
-**Immediate Finish Attempt**: Rather than sweeping to top, the bottom player secures the Kimura grip and immediately attacks the shoulder joint by pulling the opponent's wrist toward the ceiling while pinching elbows together. This is lower percentage from bottom but can catch opponents who freeze after the grip locks. Works best when the opponent's arm is already extended and their posture is deeply compromised. (When to use: When the opponent's arm is fully extended and they are not defending actively, or when element of surprise is available)
+**Immediate Finish Attempt**: Rather than sweeping to top, the bottom player secures the Kimura grip and attacks the shoulder joint slowly, taking the opponent's wrist behind their back while pinching elbows together, to the first firm resistance; hold there, wait for the tap and let go at once. This is lower percentage from bottom but can catch opponents who freeze after the grip locks. Works best when the opponent's arm is already extended and their posture is deeply compromised. (When to use: When the opponent's arm is fully extended and they are not defending actively, or when you can keep their posture broken)
 
 
-**Sweep-Priority Hip Bump**: Prioritizes the sweeping motion over the submission grip by initiating the hip bump immediately as the Kimura grip is secured, before the opponent has time to brace. The bottom player plants their foot and bridges explosively into the opponent while the grip is still being tightened, using momentum rather than settled control to achieve the sweep. (When to use: Against opponents who react quickly to Kimura grips and would successfully defend if given time to establish defensive posture)
+**Sweep-Priority Hip Bump**: Prioritizes the sweeping motion over the submission grip by initiating the hip bump immediately as the Kimura grip is secured, before the opponent has time to brace. The bottom player plants their foot and bridges into the opponent as soon as the grip is closed, using momentum rather than settled control to achieve the sweep. The grip holds the arm and does not turn it. (When to use: Against opponents who react quickly to Kimura grips and would successfully defend if given time to establish defensive posture)
 
 
 

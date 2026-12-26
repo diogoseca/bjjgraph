@@ -107,7 +107,7 @@ description: "Recognize and respond to Lapel Clear from Demi Guard while protect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

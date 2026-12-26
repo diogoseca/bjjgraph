@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Darce | BJJ Technique | BJJ Graph"
-description: "Master the Frame Escape from Darce in BJJ. Complete guide to framing techniques, space creation, and guard recovery when caught in Darce choke control."
+description: "The Frame Escape from Darce works before the choke is tight: frame on their far hip, shrimp, turn toward them and draw your trapped arm out to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame Escape from Darce in BJJ. Complete guide to frami
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Darce",
-  "description": "Master the Frame Escape from Darce in BJJ. Complete guide to framing techniques, space creation, and guard recovery when caught in Darce choke control.",
+  "description": "The Frame Escape from Darce works before the choke is tight: frame on their far hip, shrimp, turn toward them and draw your trapped arm out to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Frame Escape from Darce in BJJ. Complete guide to frami
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Darce", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Darce" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Frame Escape from Darce in BJJ. Complete guide to frami
   "@type": "DefinedTerm",
   "name": "Frame Escape from Darce",
   "description": "The Frame Escape from Darce is a defensive escape from bottom Darce Control in which the trapped player wedges structural forearm frames against the attacker's hip or shoulder, then hip-escapes and extracts the trapped arm to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

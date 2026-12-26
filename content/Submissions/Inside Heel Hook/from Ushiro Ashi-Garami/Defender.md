@@ -27,7 +27,7 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
     {
       "@type": "HowToStep",
       "name": "Continue rotation to turtle while protecting heel throughout the turning movement",
-      "text": "When entanglement is not too deep and you can generate rotational momentum to complete the escape If successful: Clears the leg entanglement entirely and reaches turtle, a significantly safer defensive position",
+      "text": "When entanglement is not too deep and your heel is still hidden; once the heel is held, do not roll on If successful: Clears the leg entanglement entirely and reaches turtle, a significantly safer defensive position",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "name": "When should you tap to the inside heel hook from ushiro ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel rotational pressure on your knee that your defensive techniques cannot stop. Unlike arm locks where there is a gradual pain curve, heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery."
+        "text": "Tap immediately when you feel any rotational pressure on your knee. Heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "name": "What defensive options are available against the inside heel hook from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primary options include: (1) boot defense with dorsiflexion to deny heel access while working escape, (2) continued rotation to turtle to complete the escape while protecting the heel throughout, (3) grip stripping and leg extraction by controlling attacker's wrists and pulling the trapped leg free, and (4) counter-entanglement by entering your own ashi-garami on the attacker's exposed legs during their grip adjustment phase. Select based on entanglement depth and attacker's control level."
+        "text": "Primary options include: (1) boot defense with dorsiflexion to deny heel access while working escape, (2) continued rotation to turtle to complete the escape while protecting the heel throughout, (3) grip stripping and leg extraction by controlling attacker's wrists and pulling the trapped leg free, and (4) counter-entanglement by entering your own ashi-garami on the attacker's exposed legs during their grip adjustment phase. Select based on entanglement depth and attacker's control level. All of them belong before the heel turns; once it turns, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "name": "Why is stopping your inversion halfway more dangerous than committing to complete rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stopping halfway creates the worst defensive scenario: you are inverted (reducing your leverage and balance), fully entangled (the attacker's figure-four is intact), and stationary (giving the attacker time to establish optimal finishing grips). Completing the rotation to turtle either clears the entanglement or transitions to a position where the attacker must abandon the heel hook. The brief risk of heel exposure during continued rotation is far less than the sustained risk of remaining in deep ushiro bottom."
+        "text": "Stopping halfway creates the worst defensive scenario: you are inverted (reducing your leverage and balance), fully entangled (the attacker's figure-four is intact), and stationary (giving the attacker time to establish optimal finishing grips). Completing the rotation to turtle either clears the entanglement or transitions to a position where the attacker must abandon the heel hook. This holds only while your heel is hidden: once they hold the heel and it begins to turn, do not finish the rotation, tap."
       }
     }
   ]
@@ -129,19 +129,19 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami/Defender"
     }
   ]
 }
@@ -254,7 +254,7 @@ Defending the inside heel hook from ushiro ashi-garami requires immediate recogn
 
 ### 2. Continue rotation to turtle while protecting heel throughout the turning movement
 
-- **When to use**: When entanglement is not too deep and you can generate rotational momentum to complete the escape
+- **When to use**: When entanglement is not too deep and your heel is still hidden; once the heel is held, do not roll on
 - **Targets**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **If successful**: Clears the leg entanglement entirely and reaches turtle, a significantly safer defensive position
 - **Risk**: Rotating while the heel is exposed can accelerate the submission if the attacker has partial grip
@@ -322,7 +322,7 @@ Maintain boot defense long enough to frustrate the attacker's finishing attempt,
 ### 2. Stopping the inversion halfway instead of committing to completing the rotation
 
 - **Consequence**: Creates the worst-case scenario of being inverted while fully entangled, maximizing the attacker's leverage and minimizing your defensive options
-- **Correction**: Once inversion begins, commit to completing the rotation to turtle. Stopping in ushiro ashi-garami bottom is far more dangerous than any risk of continued rotation
+- **Correction**: Once inversion begins, commit to completing the rotation to turtle, as long as nobody holds your heel. Once a closed grip turns the heel, stop and tap: turning on injures the knee
 
 ### 3. Attempting to stand immediately without first clearing the leg entanglement
 
@@ -336,8 +336,8 @@ Maintain boot defense long enough to frustrate the attacker's finishing attempt,
 
 ### 5. Refusing to tap when rotational pressure is felt on the knee joint
 
-- **Consequence**: Heel hook damage occurs extremely fast once ligaments reach their limit and there is no gradual pain warning like with arm locks—by the time you feel significant pain, structural damage has already occurred
-- **Correction**: Tap immediately when you feel any rotational pressure on the knee that you cannot stop through defensive technique. There is no ego worth a torn ACL and 12 months of rehabilitation
+- **Consequence**: Heel hook damage occurs extremely fast once ligaments reach their limit and there is no pain warning—by the time you feel significant pain, structural damage has already occurred
+- **Correction**: Tap immediately when you feel any rotational pressure on the knee. There is no ego worth a torn ACL and 12 months of rehabilitation
 
 
 

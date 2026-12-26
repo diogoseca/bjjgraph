@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from DLR | BJJ Technique | BJJ Graph"
-description: "Master the leg drag pass from De La Riva Guard. Complete BJJ guide covering grip sequences, hook clearing, timing windows, and defensive counters for all levels."
+description: "Leg Drag from DLR starts with a pants grip on the hooked side. You circle your leg free of the De La Riva hook and pull their leg across the body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg drag pass from De La Riva Guard. Complete BJJ guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from DLR",
-  "description": "Master the leg drag pass from De La Riva Guard. Complete BJJ guide covering grip sequences, hook clearing, timing windows, and defensive counters for all levels.",
+  "description": "Leg Drag from DLR starts with a pants grip on the hooked side. You circle your leg free of the De La Riva hook and pull their leg across the body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the leg drag pass from De La Riva Guard. Complete BJJ guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag from DLR", "item": "https://bjjgraph.org/Transitions/Leg-Drag-from-DLR" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the leg drag pass from De La Riva Guard. Complete BJJ guide
   "@type": "DefinedTerm",
   "name": "Leg Drag from DLR",
   "description": "Leg Drag from DLR is a guard pass where the top player clears the De La Riva hook, controls the bottom player's leg, and drags it across their centerline to establish dominant leg drag control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -28,7 +28,7 @@ Schema markup is generated automatically by Jinja2 templates during build.
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Hip Bump Sweep",
-  "description": "Learn how to execute Hip Bump Sweep from Closed Guard Bottom to Mount.",
+  "description": "The Hip Bump Sweep starts in Closed Guard. Sit up into the opponent, trap the posting arm and bump with the hip to come up in Mount.",
   "step": [
     {"@type": "HowToStep", "name": "Setup", "text": "Establish collar grip..."},
     {"@type": "HowToStep", "name": "Movement", "text": "Begin sit-up motion..."}
@@ -89,24 +89,26 @@ Examples:
 
 **Positions:**
 ```
-Master [Position] in BJJ. Complete guide covering control, techniques, and transitions. Point value: [X]. Interactive visualization included.
+[Position] is [top, bottom or neutral]: [who is where, in one line]. [What holds it], and [two or three things that follow from it].
 ```
 
 **Transitions:**
 ```
-Learn [Technique] in BJJ. Step-by-step from [Start] to [End].
+The [Technique] starts in [Start]. [The one grip or act that makes it work], then [the movement] to [End].
 ```
 
-A description names no success rate by belt or experience level: rates are authored per ruleset (gi, no-gi) only.
+A description names no success rate at all, on any page: the page shows the one from `success_rate`, which moves with each calibration, and a sentence does not. `validate:json` fails on a percent sign in a description, names excepted (100% Sweep).
 
 **Submissions:**
 ```
-Master [Submission] safely. Complete guide with safety protocols, execution steps, and training progressions.
+The [Submission] attacks [the joint or the neck] from [Start]. [How the pressure is made]. [What to be careful with, in a few words].
 ```
+
+Say what it is and how it works, with facts from the page's own file. Do not open with Master, Learn or Complete guide: thousands of pages would start alike, and the first words are the ones a search result shows.
 
 ### Description Length
 
-- Target: 150-160 characters
+- Target: 140-160 characters
 - Never exceed 160 (truncated in search results)
 
 ---
@@ -339,7 +341,7 @@ The daily content improvement bot (`content-improvement-bot.yml`) applies SEO en
 ### Before Publishing Content
 
 - [ ] Title follows format: `[Name] | [Type] | BJJ Graph`
-- [ ] Description is 150-160 characters
+- [ ] Description is 140-160 characters
 - [ ] 3+ internal wikilinks included
 - [ ] No success rate by belt or experience level (rates are per ruleset, `{gi, nogi}`)
 - [ ] Schema markup will be auto-generated from template

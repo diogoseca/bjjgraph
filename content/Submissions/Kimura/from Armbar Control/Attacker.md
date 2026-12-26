@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Armbar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Armbar Control. Step-by-step guide covering grip transitions, figure-four setup, and rotational finishing details."
+description: "Switching to a Kimura from Armbar Control, keep hip contact and lock the figure four before you give up other holds. Shift your hips toward their head."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to attack with the Kimura from Armbar Control. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Internal Rotation",
-      "text": "Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. In training, apply pressure progressively over three to five seconds, giving your partner time to recognize the danger and tap safely.",
+      "text": "Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. Apply pressure progressively over three to five seconds or more, giving your partner time to recognize the danger and tap safely.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the Finish with Combined Pressure",
-      "text": "Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation until your partner taps. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place.",
+      "text": "Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation slowly. At firm resistance in the joint, hold there and wait for the tap. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Learn to attack with the Kimura from Armbar Control. Step-by-step 
       "name": "They clasp their hands to block the kimura rotation — what is your immediate adjustment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wedge your top hand between their clasped hands and lever them apart using a peeling motion. If the grip is too strong, maintain your figure-four and use your legs to apply sustained downward pressure on their head while keeping rotational tension on the shoulder. Their grip will fatigue before your positional control does. You can also switch back to armbar if they straighten their arm to re-clasp."
+        "text": "Wedge your top hand between their clasped hands and lever them apart using a peeling motion. If the grip is too strong, maintain your figure-four and use your legs to apply sustained downward pressure on their head while you hold the figure-four still, without turning it. Their grip will tire before your control does. You can also switch back to armbar if they straighten their arm to re-clasp."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from Armbar Control. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Armbar Control Attacker",
-  "description": "Learn to attack with the Kimura from Armbar Control. Step-by-step guide covering grip transitions, figure-four setup, and rotational finishing details.",
+  "description": "Switching to a Kimura from Armbar Control, keep hip contact and lock the figure four before you give up other holds. Shift your hips toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Kimura from Armbar Control. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Armbar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Armbar-Control/Attacker"
     }
   ]
 }
@@ -296,8 +296,8 @@ Attacking with the Kimura from Armbar Control requires recognizing the precise m
 3. **Thread the Figure-Four Grip**: Release your near-side hand from wrist control and thread it under the opponent's bent forearm from the outside. Your hand passes beneath their forearm and grabs your own opposite wrist, creating the classic figure-four kimura grip with your arms interlocking securely around their forearm. (Timing: 1-2 seconds - must be decisive and smooth)
 4. **Secure Elbow-to-Chest Contact**: Pull the opponent's bent elbow tight against your chest using the figure-four grip. This creates the critical fulcrum point for the rotational finish. The closer their elbow sits to your sternum, the greater the mechanical advantage you generate when applying the internal rotation to the shoulder. (Timing: 0.5-1 second to establish contact)
 5. **Adjust Hip Angle for Rotation**: Scoot your hips slightly toward the opponent's head to create the optimal angle for internal rotation of their shoulder joint. Your hip bone should press firmly into the back of their shoulder, anchoring the joint in place while your arms control the lever formed by their forearm. (Timing: 1-2 seconds for positional adjustment)
-6. **Apply Controlled Internal Rotation**: Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. In training, apply pressure progressively over three to five seconds, giving your partner time to recognize the danger and tap safely. (Timing: 3-5 seconds progressive application in training)
-7. **Complete the Finish with Combined Pressure**: Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation until your partner taps. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place. (Timing: 1-3 seconds to finish once rotation begins)
+6. **Apply Controlled Internal Rotation**: Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. Apply pressure progressively over three to five seconds or more, giving your partner time to recognize the danger and tap safely. (Timing: 3-5 seconds, progressive)
+7. **Complete the Finish with Combined Pressure**: Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation slowly. At firm resistance in the joint, hold there and wait for the tap. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place. (Timing: 3-5 seconds, slowly, then hold)
 
 
 </section>
@@ -321,10 +321,10 @@ Attacking with the Kimura from Armbar Control requires recognizing the precise m
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Armbar Control?</p>
 
-- **Straightening the arm to return to armbar defense dynamics** (Effectiveness: High) - Your Response: If they straighten before you lock the figure-four, immediately revert to the armbar finish by pulling their wrist to your chest and elevating your hips. The dilemma works both ways - switching back to armbar is the correct response. → Leads to [[Positions/Armbar Control]]
-- **Clasping hands together or gripping own wrist to block rotation** (Effectiveness: Medium) - Your Response: Peel their grip by wedging your top hand between their clasped hands and levering apart. Alternatively, use your legs to apply additional downward pressure on their head while maintaining the figure-four, exhausting their grip strength over time. → Leads to [[Positions/Armbar Control]]
-- **Rolling toward the kimura side to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining your figure-four grip and leg control. As they rotate, adjust your hip position to stay perpendicular to their shoulder. If they complete a full roll, you may transition to a mounted kimura position. → Leads to [[Positions/Closed Guard]]
-- **Sitting up explosively to stack and create posture** (Effectiveness: Low) - Your Response: The leg across their face should prevent this. If they begin to sit up, drive your leg down across their neck and use the figure-four grip to pull their arm down simultaneously. Their posture attempt actually increases shoulder vulnerability. → Leads to [[Positions/Armbar Control]]
+- **Straightening the arm to return to armbar defense dynamics** (Effectiveness: High) - Your Response: If they straighten before you lock the figure-four, go back to the armbar: pull their wrist to your chest, and since the arm is straight or nearly so by then, raise your hips only slowly, or not at all. The dilemma works both ways - switching back to armbar is the correct response. → Leads to [[Positions/Armbar Control]]
+- **Clasping hands together or gripping own wrist to block rotation** (Effectiveness: Medium) - Your Response: Peel their grip by wedging your top hand between their clasped hands and levering apart. Alternatively, press your legs down on their head while the figure-four stays still, until their grip tires; stop the moment it opens. → Leads to [[Positions/Armbar Control]]
+- **Rolling toward the kimura side to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow the roll with the figure-four grip closed but without turning the arm, and keep leg control. As they rotate, adjust your hip position to stay perpendicular to their shoulder. If they complete a full roll, you may transition to a mounted kimura position. → Leads to [[Positions/Closed Guard]]
+- **Sitting up explosively to stack and create posture** (Effectiveness: Low) - Your Response: The leg across their face should prevent this. If they begin to sit up, press your leg against the side of their head, never on the throat, and hold the figure-four still. Their own movement loads the shoulder, so turn nothing until they lie flat again. → Leads to [[Positions/Armbar Control]]
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Toss Pass from Double Unders Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Toss Pass from Double Unders in BJJ. Recognition cues, frame timing, and guard recovery strategies to counter explosive lateral passing techniques effectively."
+description: "A shift in grips or head position warns of the Toss Pass from Double Unders. Set a butterfly hook on the toss side, frame diagonally and do not fight the throw."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Toss Pass from Double Unders in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toss Pass from Double Unders Defender",
-  "description": "Defend the Toss Pass from Double Unders in BJJ. Recognition cues, frame timing, and guard recovery strategies to counter explosive lateral passing techniques effectively.",
+  "description": "A shift in grips or head position warns of the Toss Pass from Double Unders. Set a butterfly hook on the toss side, frame diagonally and do not fight the throw.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend the Toss Pass from Double Unders in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

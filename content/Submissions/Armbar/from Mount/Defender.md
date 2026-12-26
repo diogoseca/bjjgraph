@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees."
 ---
 
 
@@ -27,7 +27,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape by turning toward the trapped arm and rolling to knees",
-      "text": "When attacker has established the armbar position with both legs but has not eliminated the space between your arm and their chest. Requires timing and commitment. If successful: You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position",
+      "text": "When attacker has established the armbar position with both legs but your elbow is still bent. Once the arm is straight, do not roll: tap. If successful: You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position",
       "position": 2
     },
     {
@@ -75,7 +75,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "name": "Mount Armbar: when should you tap instead of continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel your arm reaching full extension with the attacker's hips tight to your shoulder and knees clamped around your head. Additional indicators requiring immediate tap include: any popping or cracking sensation in the elbow, sharp pain in the joint, inability to bend the arm despite effort, and the feeling of the joint being mechanically locked with no remaining defensive space. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury."
+        "text": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips tight to your shoulder and knees clamped around your head. Do not wait for pain: a popping or cracking sensation or sharp pain in the elbow means you are already late. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "name": "Mount Armbar, both legs over, hands still clasped: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free."
+        "text": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free. If the clasp opens and your arm is pulled straight, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Mount Defender",
-  "description": "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount/Defender"
     }
   ]
 }
@@ -317,10 +317,10 @@ Defensive hierarchy follows a strict sequence: prevent arm isolation first, disr
 
 ### 2. Hitchhiker escape by turning toward the trapped arm and rolling to knees
 
-- **When to use**: When attacker has established the armbar position with both legs but has not eliminated the space between your arm and their chest. Requires timing and commitment.
+- **When to use**: When attacker has established the armbar position with both legs but your elbow is still bent. Once the arm is straight, do not roll: tap.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position
-- **Risk**: If attacker has tight chest-to-arm contact and strong knee squeeze, the rotation is blocked and you exhaust energy without escaping
+- **Risk**: If attacker has tight chest-to-arm contact and strong knee squeeze, the rotation is blocked. If your arm is pulled straight by then, tap
 
 ### 3. Pull arm back to body before leg swing completes
 

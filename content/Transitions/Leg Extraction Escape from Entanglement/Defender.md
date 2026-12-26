@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape from Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Leg Extraction Escape from your leg entanglement. Counter-strategies for maintaining control when opponent attempts to clear hooks and withdraw."
+description: "Against the Leg Extraction Escape from Entanglement you are the one holding the leg. Follow their hips with yours, and put back each hook as soon as it goes."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape from Entanglement Defender",
-  "description": "Defend against the Leg Extraction Escape from your leg entanglement. Counter-strategies for maintaining control when opponent attempts to clear hooks and withdraw.",
+  "description": "Against the Leg Extraction Escape from Entanglement you are the one holding the leg. Follow their hips with yours, and put back each hook as soon as it goes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

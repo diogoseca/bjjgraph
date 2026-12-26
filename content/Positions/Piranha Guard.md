@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Piranha Guard in BJJ. Advanced lapel-based guard with powerful sweeps and back takes. Complete strategic guide covering both bottom and top perspectives with 65% sweep success rate."
+description: "Piranha Guard feeds the opponent's own lapel through your legs to break the posture. Keep the lapel tight and it gives sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Piranha Guard in BJJ. Advanced lapel-based guard with power
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha Guard",
-  "description": "Master Piranha Guard in BJJ. Advanced lapel-based guard with powerful sweeps and back takes. Complete strategic guide covering both bottom and top perspectives with 65% sweep success rate.",
+  "description": "Piranha Guard feeds the opponent\u0027s own lapel through your legs to break the posture. Keep the lapel tight and it gives sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Piranha Guard in BJJ. Advanced lapel-based guard with power
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Piranha Guard", "item": "https://bjjgraph.org/Positions/Piranha-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Piranha Guard in BJJ. Advanced lapel-based guard with power
   "@type": "DefinedTerm",
   "name": "Piranha Guard",
   "description": "Piranha Guard is an advanced gi guard in which the bottom player threads the opponent's lapel between their own legs, creating pulley-like leverage that breaks posture and powers sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

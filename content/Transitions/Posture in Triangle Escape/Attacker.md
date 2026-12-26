@@ -4,7 +4,7 @@
 
 ---
 title: "Posture in Triangle Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by-step guide to hip-driven spinal alignment, free hand placement, and systematic pressure against locked triangles."
+description: "For Posture in Triangle Escape, put your free hand on their hip and walk your knees under you. Extend your spine with the hips, and tap if the choke stays on."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture in Triangle Escape Attacker",
-  "description": "Execute posture recovery to escape triangle chokes in BJJ. Step-by-step guide to hip-driven spinal alignment, free hand placement, and systematic pressure against locked triangles.",
+  "description": "For Posture in Triangle Escape, put your free hand on their hip and walk your knees under you. Extend your spine with the hips, and tap if the choke stays on.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -283,7 +283,7 @@ As the practitioner caught in the triangle, your primary objective is recovering
 - Chin tucked to chest to reduce immediate choking pressure and protect carotid arteries during escape initiation
 - Free arm available for posting on mat or controlling opponent's hip to establish base and prevent angle adjustment
 - At least one knee or foot posted on mat providing a platform for hip-driven upward force generation
-- Sufficient consciousness and blood flow to execute sustained multi-step posture recovery sequence
+- The choke is not fully on: posture still relieves the pressure on your neck; if it does not, tap
 
 
 </section>
@@ -406,7 +406,7 @@ Positional sparring starting in locked triangle with partner at full competition
 
 <p class="section-subtitle">What are the safety concerns for Posture in Triangle Escape?</p>
 
-Posture recovery during triangle escapes involves direct resistance against an active choking mechanism that compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Never attempt to fight through a fully locked triangle past the point where you feel tunnel vision, lightheadedness, or bilateral neck pressure distortion. Tap immediately when consciousness is threatened rather than risking loss of consciousness during the posture attempt. The stacking component places compressive force on the opponent's cervical spine, so stack gradually rather than explosively during training to protect your partner. Training partners should communicate openly about pressure levels and release immediately upon tap. Never explosively jerk your head upward against locked triangle pressure, as this risks cervical vertebrae compression injuries.
+Posture recovery during triangle escapes involves direct resistance against an active choking mechanism that compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Never fight through a fully locked triangle: once it presses on both sides of your neck and posture does not relieve it, tap. Tunnel vision or lightheadedness mean you are late. The stacking component places compressive force on the opponent's cervical spine, so stack gradually rather than explosively during training to protect your partner. Training partners should communicate openly about pressure levels and release immediately upon tap. Never explosively jerk your head upward against locked triangle pressure, as this risks cervical vertebrae compression injuries.
 
 </section>
 

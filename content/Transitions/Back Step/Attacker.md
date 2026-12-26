@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Step in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Back Step clears Outside Ashi-Garami. Control the near arm, push their top leg off, swing your trapped leg back over them and settle with a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step Attacker",
-  "description": "How to execute Back Step in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Back Step clears Outside Ashi-Garami. Control the near arm, push their top leg off, swing your trapped leg back over them and settle with a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
