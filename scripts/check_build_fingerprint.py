@@ -76,12 +76,22 @@ graphBytes, shard names and sizes). So any content change moves those rows (OCQ2
 They get their own, lighter re-seed all the same: --update-app-assets. It requires the
 WHOLE tree to be porcelain-clean, regenerates everything the bundles read
 (`npm run regenerate:neural`: data, MDP, bundles), records the HEAD and its tree in
-_meta.app_provenance, and rewrites ONLY app_assets. Until v1.208.4 it checked only neural/
+_meta.app_provenance, and rewrites ONLY app_assets and the counts below. Until v1.208.4 it checked only neural/
 inputs and ran build.mjs against whatever generated data was on disk, so it could seed those
 four rows from STALE local data. It refuses a dirty or untracked file anywhere, and a bundle
-that bakes a version other than package.json's. Census, bundle and HTML rows are not
+that bakes a version other than package.json's. Every other census, bundle and HTML row is not
 touched and keep the guarded capture's receipt. The gate that matters is unchanged:
 e2e-full rebuilds the site and compares every emitted app file to these rows.
+
+THE COUNTS AN APP FILE MOVES BY BEING THERE (v1.428.1). A file added to or removed from static/neural/app/ also moves
+census.files, census.static_files, by_dir.static and by_class.<its class>. Until v1.428.0 the re-seed left them alone and they
+were set by hand from the numbers of a CI build. Now the baseline names how many files are NOT the app's (_meta.outside_app,
+written by the guarded --update), and each of these counts is that number plus the app's rows, by name and through the same
+coverage() the gate counts with. NOT the old rows against the new ones: two branches that each add a file change the same line
+to the same number, git merges it without a conflict, both rows are there and their difference is nothing (--check-baseline and
+the gate refuse such a baseline, and the re-seed sets it right). When the counts have to move, the re-seed refuses if a page
+or a static file outside app/ was added or removed since the capture's commit: that needs a capture. What only a build can
+show (a new emitter, a generated payload file beside app/) it cannot see; it moves no count for it, so the gate stays red.
 
 Format 5 (v1.205.1) applies the same rule to ONE bundle row: /postscript.js carries the deploy's
 build stamp (window.__NEURAL_BUILD), which the app loader keys neural.js?v= on. Its literal is
@@ -119,7 +129,7 @@ manifest (~16 MB compressed, 15,769 entries) is neither.
 USAGE
 -----
   python3 scripts/check_build_fingerprint.py --update   # (re)seed the committed census
-  python3 scripts/check_build_fingerprint.py --update-app-assets  # re-seed app rows only
+  python3 scripts/check_build_fingerprint.py --update-app-assets  # re-seed app rows, and their counts, only
   python3 scripts/check_build_fingerprint.py            # gate
   python3 scripts/check_build_fingerprint.py --floors-only   # Tier 0 only, no baseline
   python3 scripts/check_build_fingerprint.py --check-baseline # merge/schema check, no build
@@ -143,7 +153,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # ONE implementation of "walk the emit and describe it". This file used to carry its own
 # rglob + stat loop; two walks meant two answers to the same question, which is the defect
 # CLAUDE.md 6.5 is about.
-from emit_fingerprint import coverage, scan_tree  # noqa: E402
+from emit_fingerprint import classify, coverage, scan_tree  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "source" / "public"
@@ -188,6 +198,10 @@ VERSION_STAND_IN = b"<package.json version>"
 # content-derived MDP manifest, so the rows must come from this commit's own regenerated data
 # (D-280). The inputs are therefore the WHOLE committed tree, checked porcelain-clean.
 APP_BUILD = ("npm", "run", "regenerate:neural")
+# What the site emits by name outside app/, for the re-seed's question "did only the app change since the capture?".
+EMITTED_OUTSIDE_APP = ("content", "source/quartz/static", ":(exclude)content/.obsidian")
+# Classes whose files move more than the four counts, by what is in them: coverage() reads these.
+COUNTED_BY_CONTENT = ("html", "xml", "gzip")
 RETIRED_DATE_CARDINALITIES = frozenset((
     "property=article:published_time", "property=article:modified_time",
 ))
@@ -402,10 +416,58 @@ def check_app_assets(record: dict, label: str) -> list[str]:
     return problems
 
 
+def file_counts(rec: dict) -> dict[tuple[str, str], int]:
+    """The counts of a census that a file moves by being there, as {(block, key): n}."""
+    census, by_dir, by_class = (rec.get(k) or {} for k in ("census", "by_dir", "by_class"))
+    return {**{("census", k): census.get(k, 0) for k in ("files", "static_files")},
+            ("by_dir", "static"): by_dir.get("static", 0), **{("by_class", c): n for c, n in by_class.items()}}
+
+
+def app_counts(rec: dict) -> dict[tuple[str, str], int]:
+    """The app rows' own share of those counts, by name alone, counted as the gate counts a tree."""
+    names = rec["app_assets"]["files"]
+    cov = coverage({n: {"cls": classify(n)} for n in names})
+    return file_counts({"census": cov, "by_dir": {"static": len(names)}, "by_class": cov["by_class"]})
+
+
+def outside_app(rec: dict) -> dict[str, int]:
+    """_meta.outside_app: the same counts without the app's files, as {"block.key": n}."""
+    app = app_counts(rec)
+    return {".".join(k): n - app.get(k, 0) for k, n in sorted(file_counts(rec).items())}
+
+
+def with_app_files(base: dict, rows: dict) -> tuple[dict, dict]:
+    """`base` with these app rows and the counts that go with them, and what moved: {"block.key": (old, new)}."""
+    new = json.loads(json.dumps(base))
+    new["app_assets"] = {"count": len(rows), "files": rows}
+    outside = new["_meta"].setdefault("outside_app", outside_app(base))
+    app, was, moved = app_counts(new), file_counts(base), {}
+    for block, key in sorted(set(was) | set(app)):
+        n = outside.get(f"{block}.{key}", 0) + app.get((block, key), 0)
+        if n != was.get((block, key), 0):
+            moved[f"{block}.{key}"] = (was.get((block, key), 0), n)
+            new.setdefault(block, {})[key] = n
+            if block == "by_class" and not n:
+                del new[block][key]   # as a capture writes it: a class with no file has no line
+    return new, moved
+
+
+def check_file_counts(base: dict) -> list[str]:
+    """Counts and app rows belong together: each count is _meta.outside_app plus the app's own files."""
+    fix = "npm run validate:build-shape:app sets it right"
+    if not isinstance(base.get("_meta", {}).get("outside_app"), dict):
+        return [f"baseline _meta.outside_app is missing: how many files are not the app's; {fix}"]
+    moved = with_app_files(base, base["app_assets"]["files"])[1]
+    return [f"baseline {key}: {was:,}, but the files outside app/ and the app's rows make {n:,}: rows and counts do not belong "
+            f"together (a merge that kept two rows and one count?); {fix}" for key, (was, n) in moved.items()]
+
+
 def check_baseline(base: dict) -> list[str]:
     if not isinstance(base, dict):
         return ["baseline must be a JSON object"]
     problems = check_app_assets(base, "baseline")
+    if not problems:
+        problems += check_file_counts(base)
     for name in BUNDLES:
         row = (base.get("bundles") or {}).get(name)
         # A raw row for a versioned bundle (a format-4 row merged back in) would compare unequal on
@@ -476,8 +538,10 @@ def capture(jobs: int, tree: Path = None, *, receipt_args=None, version: str | N
         by_dir[rel.split("/")[0] if "/" in rel else "<root>"] = \
             by_dir.get(rel.split("/")[0] if "/" in rel else "<root>", 0) + 1
 
+    by_class = cov.get("by_class", {})
     return {
         "_meta": {"format": FORMAT, "capture_tree": str(tree.resolve()),
+                  "outside_app": outside_app({"census": cov, "by_dir": by_dir, "by_class": by_class, "app_assets": app}),
                   **({'content_provenance': receipt} if receipt else {})},
         "bundles": bundles,
         "app_assets": app,
@@ -496,7 +560,7 @@ def capture(jobs: int, tree: Path = None, *, receipt_args=None, version: str | N
                             if k not in RETIRED_DATE_CARDINALITIES},
         "jsonld_types": cov.get("distinct_jsonld_types", {}),
         "meta_keys": cov.get("distinct_meta_keys", {}),
-        "by_class": cov.get("by_class", {}),
+        "by_class": by_class,
         "by_dir": dict(sorted(by_dir.items())),
     }
 
@@ -584,7 +648,8 @@ NOTE = (
     "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a "
     "guarded capture's receipt) whenever the emit legitimately changes (content edits move "
     "article_links and the @type histogram), or with --update-app-assets when only "
-    "static/neural/app/** moved, and say in the commit message what moved and why. This is the "
+    "static/neural/app/** moved (its rows, and the counts a file moves by being there: "
+    "_meta.outside_app plus the rows), and say in the commit message what moved and why. This is the "
     "cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an "
     "external golden snapshot.")
 
@@ -594,10 +659,23 @@ def git(root: Path, *args: str) -> str:
                           capture_output=True, text=True).stdout
 
 
+def check_outside_unchanged(base: dict, root: Path) -> list[str]:
+    """No page and no static file outside app/ was added or removed since the commit the census was captured at."""
+    since = (base["_meta"].get("content_provenance") or {}).get("capture_git_head")
+    try:
+        names = git(root, "diff", "--name-status", "--no-renames", "--diff-filter=AD", str(since), "HEAD", "--", *EMITTED_OUTSIDE_APP)
+    except subprocess.CalledProcessError:
+        return [f"the commit the census was captured at ({since}) is not in this clone, so nothing can say that only the app "
+                "changed since: fetch it"]
+    return [f"{'added' if line[0] == 'A' else 'removed'} outside app/ since the capture ({since[:12]}): {line[2:]}. The counts move "
+            "for more than the app; that needs the guarded --update" for line in names.splitlines()]
+
+
 def update_app_assets(baseline: Path, root: Path = ROOT, build: tuple = APP_BUILD) -> dict:
     """--update-app-assets: regenerate the app data and bundles from a porcelain-clean tree and
-    rewrite ONLY app_assets, _meta.app_provenance, _meta.format and _note. It is heavy (the MDP
-    step), so run it under the build lock. See the module docstring."""
+    rewrite ONLY app_assets, the counts an app file moves by being there, _meta.app_provenance,
+    _meta.outside_app, _meta.format and _note. It is heavy (the MDP step), so run it under the build
+    lock. See the module docstring."""
     try:
         base = json.loads(baseline.read_text())
     except (OSError, ValueError) as e:
@@ -640,13 +718,16 @@ def update_app_assets(baseline: Path, root: Path = ROOT, build: tuple = APP_BUIL
     problems += [f"app asset {n}: the bundle build did not produce it" for n, pat in VERSIONED_APP_ASSETS.items()
                  if pat is not None and n not in baked]
     esbuild = root / "source" / "node_modules" / "esbuild" / "package.json"
-    new = json.loads(json.dumps(base))
-    new["app_assets"] = {"count": len(rows), "files": rows}
+    new, moved = with_app_files(base, rows)
+    if moved:
+        problems += check_outside_unchanged(base, root)
+    problems += [f"app asset {n}: a file of class {classify(n)} is counted by what is in it, which only a build can measure"
+                 for n in rows if classify(n) in COUNTED_BY_CONTENT]
     # NOTE (v1.401.0, the independent reader's L7; no change): `git_head` names the commit this re-seed ran on, and nothing checks
     # it against history. A branch whose commit MESSAGES are later rewritten (trees, parents and dates kept) leaves it naming a
     # commit no ref reaches (v1.401.0's first push: e9d614da2, the same tree as 085fff4cd). `inputs.tree` names the tree and
     # survives such a rewrite: compare that.
-    new["_meta"] = {**base["_meta"], "format": FORMAT, "app_provenance": {
+    new["_meta"] = {**new["_meta"], "format": FORMAT, "app_provenance": {
         "schema": "app-assets-rebuild-v2", "git_head": head, "package_version": version,
         "inputs": {"tree": git(root, "rev-parse", "HEAD^{tree}").strip()},
         "esbuild": json.loads(esbuild.read_text())["version"] if esbuild.is_file() else None,
@@ -671,9 +752,14 @@ def update_app_assets(baseline: Path, root: Path = ROOT, build: tuple = APP_BUIL
         else:
             state = f"CHANGED {o['bytes']:,} -> {n['bytes']:,} B"
         print(f"  {name}: {state}")
+    for key, (o, n) in moved.items():
+        print(f"  {key}: {o:,} -> {n:,} ({n - o:+,})")
+    if not moved:
+        print("  the counts stand: as many app files of each class as before")
     baseline.write_text(json.dumps(new, indent=1, sort_keys=True) + "\n")
     print(f"✓ {len(rows)} app rows re-seeded -> {baseline} from a rebuild at HEAD {head[:12]} "
-          f"(version {version}); census, bundles and the content receipt untouched")
+          f"(version {version}); {len(moved)} count(s) moved with them; every other census row, the bundles and the "
+          "content receipt untouched")
     return new
 
 
@@ -687,8 +773,8 @@ def main() -> None:
     modes.add_argument("--check-baseline", action="store_true",
                        help="validate baseline format/app inventory/retired rows only; no tree walk")
     modes.add_argument("--update-app-assets", action="store_true",
-                       help="re-seed ONLY the app rows from a fresh neural/dist build of clean "
-                            "committed inputs; census rows and their receipt are untouched")
+                       help="re-seed ONLY the app rows, and the counts an added or removed app file "
+                            "moves, from a fresh neural/dist build of clean committed inputs")
     ap.add_argument("--baseline", type=Path, default=BASELINE,
                     help="baseline to check or update (default committed census)")
     ap.add_argument("--jobs", type=int, default=min(8, (os.cpu_count() or 4)))
@@ -714,7 +800,8 @@ def main() -> None:
                 print("FAIL baseline:", problem)
             sys.exit(1)
         print(f"baseline contract: format={FORMAT}, app covered_files={base['app_assets']['count']}, "
-              f"retired_date_keys_absent={len(RETIRED_DATE_CARDINALITIES)}")
+              f"retired_date_keys_absent={len(RETIRED_DATE_CARDINALITIES)}, files={base['census']['files']:,} "
+              f"({base['_meta']['outside_app']['census.files']:,} outside app/)")
         prov = base["_meta"].get("app_provenance")
         print("app rows provenance: " + (
             f"rebuilt by --update-app-assets at {prov['git_head'][:12]} (version {prov['package_version']})"
@@ -787,7 +874,8 @@ def main() -> None:
             print(f"  ... and {len(problems) - 80} more")
         print("\n  If these are legitimate (a content edit moves article_links and the "
               "@type\n  histogram), re-seed with --update and say what moved in the commit "
-              "message.")
+              "message.\n  If only files under static/neural/app/ moved, and the counts with them: "
+              "npm run validate:build-shape:app.")
         sys.exit(1)
 
     print(f"✓ build fingerprint OK — census equal on {len(CENSUS_KEYS)} counts, "
