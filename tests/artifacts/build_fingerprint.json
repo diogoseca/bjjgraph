@@ -54,10 +54,24 @@
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
-  "counts_set_by_hand": "v1.428.0: census.files, census.static_files, by_class.js and by_dir.static are NOT from the capture named here. They are what GitHub Actions run 51784031420 (job \"Build tested site\", commit 87d134cc9cfe3083f873820bf222ff7263748d17) printed as measured on its own build, each one more than the capture had: the one new file is static/neural/app/edge-line.js, whose row is in app_assets. Everything else is the capture's, output_identity too. The next capture (--update) replaces this line with its own.",
-  "format": 5
+  "format": 5,
+  "outside_app": {
+   "by_class.binary": 18,
+   "by_class.css": 2,
+   "by_class.gzip": 1,
+   "by_class.html": 6121,
+   "by_class.js": 4,
+   "by_class.json_opaque": 4990,
+   "by_class.json_semantic": 5,
+   "by_class.text_opaque": 4604,
+   "by_class.text_semantic": 7,
+   "by_class.xml": 13,
+   "by_dir.static": 5075,
+   "census.files": 15765,
+   "census.static_files": 5075
+  }
  },
- "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
+ "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved (its rows, and the counts a file moves by being there: _meta.outside_app plus the rows), and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
   "count": 16,
   "files": {

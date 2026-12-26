@@ -193,6 +193,12 @@ jobs:
       - name: Build-shape app-row controls (fixtures, no build)
         run: python3 -B scripts/emit_mutation_test.py --app-assets
 
+      # And the committed census itself, no build (v1.428.1): two branches that each add an app file merge
+      # without a conflict into two rows and ONE count. Here it is red in a second; the gate on the built
+      # site would say it after ten minutes.
+      - name: Build census holds together (rows and counts, no build)
+        run: python3 -B scripts/check_build_fingerprint.py --check-baseline
+
       # THE FROZEN SURFACES, BOTH SCOPES (v1.205.2).
       #   pipeline (D-27): plugins/transformers/** + plugins/filters/**, a RE-HOST with zero
       #     intended behavioural changes, so a drive-by cleanup and a migration defect are
