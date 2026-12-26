@@ -1017,6 +1017,8 @@ export const controls = [
   // WHAT IS LIT, AND THE MAP COVERED WHILE THE HAND CHANGES (`_plays` with `_mapCovered`)
   ['lit-the-whole-list-after-a-box', 'map-covered.spec.ts', 'a move landed under a box',
     [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'LIT: the lines lit are the cards of the new hand'],
+  // THE RESULT'S WORDS (v1.428.2): no name while the roll's result stands
+  ['result-name-through-the-words', 'result-words.spec.ts', '390x691 a finish', [['(this.endZoom||this.deckShown&&this.isMobile())', '(this.deckShown&&this.isMobile())']], 'WORDS: nothing of the map'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
