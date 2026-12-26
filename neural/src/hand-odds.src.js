@@ -357,7 +357,7 @@ const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14, NG_ODDS_LONGEST = 30;
  *   hand(own, threats, table)  `table`: your cards as they lie, once the hand is on the table. { cards: Map of the options to what their cards show, best, order, danger }, or null
  */
 export function ngHandOdds(app, K, ways, graph, done) {
-  let nodes, frame, board, stamp, sharp, age, steps, read, timer, dirty, broken, rested = 0;
+  let nodes, frame, board, stamp, sharp, age, steps, read, timer, dirty, broken;
   // What a sum is made of. Which decks are loaded counts only while you are caught, and only for somebody who knows something.
   const record = () => {
     const decks = app.flashcards?.decks || {}, prep = app._knowledgePrep() || {}, knows = k => prep[k] || sharp[k];
@@ -393,16 +393,16 @@ export function ngHandOdds(app, K, ways, graph, done) {
       return null;
     }
   };
-  const breath = () => {
-    const page = performance.now() - rested, within = (ms, low, high) => Math.min(Math.max(ms, low), high);
+  const breath = page => {
+    const within = (ms, low, high) => Math.min(Math.max(ms, low), high);
     return globalThis.document?.hidden ? Infinity : app._waitingSubmission || !app._handNumbers?.() ? within(page, NG_ODDS_HURRY, NG_ODDS_LONGEST) : within(page / 3, NG_ODDS_BREATH, NG_ODDS_HURRY);
   };
   const breathe = () => {
+    const from = performance.now();   // the page's turn begins
     timer ||= setTimeout(() => {
       timer = 0;
       if (app.__ngDestroyed) return;
-      safely(() => { if (dirty && !fits()) begin(0); dirty = false; if (steps) work(breath()); });
-      rested = performance.now();
+      safely(() => { if (dirty && !fits()) begin(0); dirty = false; if (steps) work(breath(performance.now() - from)); });
       if (steps) breathe(); else done();
     });
   };

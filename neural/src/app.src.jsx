@@ -11080,7 +11080,7 @@ class Component extends DCLogic {
     let staged;
     this._beltStarting = true;
     try { staged = this.rollFromPosition(seat ? this._seatMember(start, seat) : start, undefined, seat); }
-    catch (e) { this._beltTest = null; throw e; }
+    catch (e) { this._beltTest = null; this.maxMoves = this._drawnMoves; this._odds?.changed(); throw e; }
     finally { this._beltStarting = false; }
     if (staged === false) { this._beltTest = was || null; this.hideCenter(); return; }
     this._gameValueChanged("capstone-context");
@@ -21798,7 +21798,7 @@ class Component extends DCLogic {
     this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
     this._lastActor = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
-    this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
+    this.moveCount = 0; this.maxMoves = this._drawnMoves = 9 + ((this.rng("max-moves") * 4) | 0);
     if (this._beltStarting) this.maxMoves = this._beltTest.maxMoves;   // the authored budget, before the deal: the hand is worked out for it
     // THE OPPONENT'S "OFF" IS A STUDY, NOT A WEAKER OPPONENT (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices:
     // Normal · Off (new)"). Until this, "off" only zeroed the opponent's sampled skill: moves still missed (the opponent's position
