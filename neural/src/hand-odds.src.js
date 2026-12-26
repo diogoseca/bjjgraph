@@ -73,10 +73,8 @@ export function ngOdds(app, ways, K) {
   const deck = idx => once("deck", idx, () => Object.assign(look, { currentPos: null }).deckKeyFor(nodes[idx]));
   const moves = seat => once("moves", seat, () => stand(look, seat).optionsFor(seat >> 1, sideOf(seat)));
   const enters = o => o.action === "enter" || (!o.action && o.node.ty === "submissions");
-  // The ways out of a finish. None in a finish the ruleset leaves out: the solver counts such a place as nobody's win, and so
-  // does this, although the game deals its escapes (one move of the corpus leads into one, in no-gi; the test names it).
-  const escapes = finish => once("out", finish, () => app.rsAllows(nodes[finish])
-    ? look.submissionDefenses({ ty: "submissions", idx: finish, pi: nodes[finish].pi, cal: { defenses: ways.get(finish) } }) : []);
+  // The ways out of a finish. (No move leads into a finish the ruleset leaves out; the test keeps count.)
+  const escapes = finish => once("out", finish, () => look.submissionDefenses({ ty: "submissions", idx: finish, pi: nodes[finish].pi, cal: { defenses: ways.get(finish) } }));
   // The other player gets out of your finish: they stand where the way leads, and you across from them.
   const across = way => {
     const n = nodes[way.res], role = ngOddsFlip(way.destinationRole);

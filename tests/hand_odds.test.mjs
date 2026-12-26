@@ -173,13 +173,15 @@ test("the sum looks and never touches: no draw, no sound, nothing written to the
   assert.ok(slices > 50, `the work comes in ${slices} pieces`);
 });
 
-test("the one move into a finish the ruleset leaves out", () => {
-  const into = [];
+// The solver counts such a finish as nobody's win and the game deals its escapes, so the two would differ there. Until v1.425 one move led into one.
+test("no move leads into a finish the ruleset leaves out", () => {
+  const into = []; let finishes = 0;
   for (const frame of FRAMES) { const a = apps[frame];
     for (const n of a.nodes) if (n.ty === "transitions" && n.role === "attacker" && a.rsAllows(n)) for (const o of n.cal?.outcomes || []) {
       const to = a.resolveOutcomeTo(o.to), f = to.idx >= 0 && a.submissionNode(a.nodes[to.idx]);
+      if (f) finishes++;
       if (f && !a.rsAllows(f)) into.push(`${frame}: ${n.id} > ${f.id}`);
     } }
-  assert.deepEqual([...new Set(into)], ["nogi: Transitions/Inside-Sankaku-Heel-Hook > Submissions/Inside-Heel-Hook/from-Inside-Sankaku"],
-    "mended? Then take the `rsAllows` line out of `escapes` in hand-odds.src.js, and this test with it");
+  assert.ok(finishes > 20, `${finishes} outcomes lead into a finish`);
+  assert.deepEqual([...new Set(into)], [], "the outcome's own text decides where it leads (content/)");
 });
