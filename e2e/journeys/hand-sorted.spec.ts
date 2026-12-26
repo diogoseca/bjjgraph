@@ -23,6 +23,10 @@ import { handNumbersIn, journey } from "../dsl"
  * STILL holds on every machine; NUMBERS is asked of the plain runs only, where nothing is slowed or held back: a slowed machine may
  * run out of the landing's wait (`NG_ODDS_WAIT_MS`), and then LATE is the promise.
  *
+ * WHAT THIS REPLACED. A hand that sorted itself needed two more things, and both are gone with it: for half a second after the sort it
+ * took no press (v1.424.8, press-after-sort.spec.ts), and the cards slid to their new places (v1.425.2, sort-slide.spec.ts). STILL is
+ * what holds now: a press plays the card it was aimed at because no card moves. Only the player's own press sorts a hand on the table.
+ *
  * MUTANTS of the served bundle, each red at the claim named here (rows `hand-*` of tests/artifacts/neural_app_mutants.mjs): a hand laid down
  * as dealt (SORTED) · a hand that sorts itself when its numbers come (STILL, in LATE) or after an answer (ANSWER) · a landing that waits
  * for ever (the first hand) or not at all (LATE).

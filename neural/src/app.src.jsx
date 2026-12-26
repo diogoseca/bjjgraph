@@ -18154,6 +18154,7 @@ class Component extends DCLogic {
     this._optList = order;
     sorted.forEach((c, i) => {
       c.num = i + 1;
+      c.card.parentElement.appendChild(c.card);
       const number = c.card.querySelector("[data-choice-number]");
       if (number) number.textContent = c.num <= 9 && this.get("cardNumbers", true) ? c.num : "";
     });

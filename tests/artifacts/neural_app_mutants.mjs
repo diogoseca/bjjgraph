@@ -484,6 +484,16 @@ export const controls = [
     [['this.fx("hand_odds_late",{}),o()', 'this.fx("hand_odds_late",{})']], 'the first hand comes'],
   ['hand-never-waits', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
     [['this._oddsGo||!this._oddsLoad||s())return!1', 'this._oddsGo||!this._oddsLoad||s()||1)return!1']], 'LATE: the landing waited for the file'],
+  // THE BELT LESSONS COME IN A LATER FILE (v1.429.0, late-panels.spec.ts): landed and not drawn; drawn only once the mouse has left the
+  // drawer, as other late files are; no word that they are coming; a failed load kept as the answer for good.
+  ['late-lessons-not-drawn', 'late-panels.spec.ts', '1440x900 the belt lessons on a slow line',
+    [['&&this._practiceCorridor()};this._panePress?(this._paneOwed||(this._paneOwed=[])).push(e):e()', '&&this._practiceCorridor()};0']], 'drawn the moment they land'],
+  ['late-lessons-wait-for-the-pointer', 'late-panels.spec.ts', '1440x900 the belt lessons on a slow line',
+    [['&&this._practiceCorridor()};this._panePress?(this._paneOwed||(this._paneOwed=[])).push(e):e()', '&&this._practiceCorridor()};this._afterPress(e)']], 'drawn the moment they land'],
+  ['late-lessons-without-a-word', 'late-panels.spec.ts', '390x631 the belt lessons on a slow line',
+    [['t.corridor.append(s,t.support),e||', 't.corridor.append(t.support),e||']], 'the place says that they are coming'],
+  ['late-lessons-failure-kept', 'late-panels.spec.ts', "390x631 the belt lessons' file does not come",
+    [['this._corridorLoad=null,this._corridorTries=t+1', 'this._corridorTries=t+1']], 'Retry asks again, and they are drawn'],
   // The state's own Win % never there (`currentWinView`): the film's seat row prints "—".
   ['winbar3-view-unpublished', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
     [['currentWinView(){let t=this._handNumbers();return{text:t&&!this._odds.busy()?t.best.value:"\\u2014"', 'currentWinView(){return{text:"\\u2014"']],
