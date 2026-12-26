@@ -1,4 +1,4 @@
-// "THE MAP IS THE WAY", one of the introduction's three tellings (v1.427.0): app/intro-map.js, fetched only for its group. The words stand
+// "THE MAP IS THE WAY", one of the introduction's three tellings (v1.430.0): app/intro-map.js, fetched only for its group. The words stand
 // over the map and the camera flies from place to place; the first moves are name tags at their own ends of the lines. Everything the
 // three share is intro.src.js, handed in as `T`.
 const WORDS = {

@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Hitchhiker Escape from Armbar Attacker",
-    "description": "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rotational escape mechanics covering thumb positioning, bridge timing, body rotation, and guard recovery from armbar control.",
+    "description": "The Hitchhiker Escape from Armbar takes a full turn of the body, not part of one. Keep your elbow bent, spin toward your thumb, free the arm and face them.",
     "overview": "As the attacker executing the Hitchhiker Escape, your objective is to exploit the single-plane limitation of the armbar by introducing rotation perpendicular to the extension force. The escape begins with rotating the trapped arm so the thumb points toward your own head, then committing to a full-body rotation in that direction using a coordinated hip bridge. Every element of the escape works together: the thumb rotation changes the angle of the elbow joint relative to the opponent's hips, the bridge creates momentum, the free hand controls the opponent's leg to create space, and the body rotation carries you past the danger zone where the armbar is effective. Success requires understanding that this is a whole-body movement, not merely an arm escape. Your hips, core, and legs must drive the rotation while the arm position facilitates extraction through the rotational path you create.",
     "key_principles": [
       "Thumb rotation toward your own head initiates the escape by changing the elbow joint's orientation relative to the opponent's extension plane",
@@ -583,7 +583,7 @@
   },
   "defender": {
     "name": "Hitchhiker Escape from Armbar Defender",
-    "description": "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to recognize the thumb rotation, counter with knee squeeze and hip adjustments, and transition to belly-down armbar or mount.",
+    "description": "A Hitchhiker Escape from Armbar begins when their thumb turns to their head. Squeeze your knees and raise your hips, or follow them to a belly-down armbar.",
     "overview": "As the defender maintaining the armbar against a hitchhiker escape attempt, your objective is to prevent the rotational extraction of the trapped arm while either maintaining submission control or transitioning to an equally dominant position. The hitchhiker escape exploits the single-plane nature of the armbar by introducing perpendicular rotation, so your defensive strategy must address this rotational threat directly. This means maintaining tight knee control to prevent the body turn, keeping hips connected to the shoulder to preserve leverage, and being prepared to follow the rotation into a belly-down armbar if the escape gains momentum. Understanding the escape's mechanics from the defender's perspective allows you to recognize the attempt early and shut it down before the rotation generates enough momentum to succeed.",
     "key_principles": [
       "Maintain tight knee squeeze throughout the armbar to create friction against any rotational attempt",

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Strip from Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend your diamond guard overhook against stripping attempts in BJJ. Learn recognition cues, active grip retention, and counter-attacks to maintain offensive control."
+description: "In the Overhook Strip from Diamond Guard they try to circle an elbow out of your hold. Sink it deeper, pull the head in or shoot a leg over for the triangle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend your diamond guard overhook against stripping attempts in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Strip from Diamond Guard Defender",
-  "description": "Defend your diamond guard overhook against stripping attempts in BJJ. Learn recognition cues, active grip retention, and counter-attacks to maintain offensive control.",
+  "description": "In the Overhook Strip from Diamond Guard they try to circle an elbow out of your hold. Sink it deeper, pull the head in or shoot a leg over for the triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Grip and Hip Release | BJJ Technique | BJJ Graph"
-description: "The caught player releases the Aoki foot grip early, frees the hip connection, and confirms top Ashi Garami or facing open guard before attempting another action."
+description: "The Aoki Grip and Hip Release is an early way out for a caught foot. The top player opens the grip, frees the hip and ends in Ashi Garami or Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Grip and Hip Release",
-  "description": "The caught player releases the Aoki foot grip early, frees the hip connection, and confirms top Ashi Garami or facing open guard before attempting another action.",
+  "description": "The Aoki Grip and Hip Release is an early way out for a caught foot. The top player opens the grip, frees the hip and ends in Ashi Garami or Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

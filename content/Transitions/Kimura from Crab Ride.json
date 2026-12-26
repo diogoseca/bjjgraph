@@ -174,7 +174,7 @@
       {
         "counter": "Opponent rolls away explosively to relieve kimura pressure and escape the ride",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining the figure-four grip. As they roll, transition your body to stay connected and advance to side control or north-south kimura position. Their rolling momentum actually helps you achieve a better finishing angle than you had from crab ride.",
+        "your_response": "Follow the roll with the figure-four grip closed but without turning the arm. As they roll, transition your body to stay connected and advance to side control or north-south kimura position. Their rolling momentum actually helps you achieve a better finishing angle than you had from crab ride.",
         "targets_outcome": "Half Guard/Top"
       },
       {
@@ -330,8 +330,8 @@
       },
       {
         "question": "Your opponent begins rolling forward as you establish the kimura grip - how do you maintain control?",
-        "answer": "Follow the roll by maintaining the figure-four grip while adjusting your body position to stay connected throughout the motion. As they roll, your crab ride transitions naturally into a side-body or top position, which actually improves your finishing angle. Keep your elbows tight and let the rolling momentum carry you into Kimura Trap or north-south kimura position. The critical error would be trying to resist the roll by pulling backward, which breaks the grip under the momentum.",
-        "answer_line": "Follow the roll, keep grip tight",
+        "answer": "Follow the roll with the figure-four grip closed but without turning the arm, and adjust your body position to stay connected throughout the motion. As they roll, your crab ride transitions naturally into a side-body or top position, which actually improves your finishing angle. Keep your elbows tight and let the rolling momentum carry you into Kimura Trap or north-south kimura position. The critical error would be trying to resist the roll by pulling backward, which breaks the grip under the momentum.",
+        "answer_line": "Follow the roll, arm not turned",
         "distractors": {
           "plausible": [
             "Release grip and reset position",

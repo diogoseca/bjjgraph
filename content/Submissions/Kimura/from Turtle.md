@@ -249,7 +249,7 @@ Capitalizing on the natural arm exposure of the defensive turtle, the Kimura fro
 
 - **Applying explosive rotational pressure or jerking the arm suddenly**
   - Consequence: Severe injury risk including rotator cuff tears, shoulder dislocation, and potential permanent damage to the shoulder joint
-  - Correction: Always apply rotational pressure slowly and progressively over minimum 3-5 seconds in training. The submission should feel like a continuous, controlled pressure increase. Focus on structural control and positioning rather than speed of application. Remember that in training, your partner's safety is paramount.
+  - Correction: Always apply rotational pressure slowly and progressively over minimum 3-5 seconds. The submission should feel like a continuous, controlled pressure increase. Focus on structural control and positioning rather than speed of application. Your partner's safety is paramount.
 
 - **Failing to control opponent's posture and base before attempting submission**
   - Consequence: Opponent easily escapes by rolling forward, standing up, or pulling arm back to safety, wasting the attacking opportunity
@@ -305,13 +305,13 @@ Capitalizing on the natural arm exposure of the defensive turtle, the Kimura fro
 ### Escape Paths
 
 
-- Roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted
+- Before the arm turns, roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted
 
 - Sit back into the attacker while turning to face them, inserting butterfly hooks or recovering closed guard to neutralize the shoulder lock angle
 
 - Explosively stand while clamping the elbow tight, using the elevation change to break the attacker's chest connection and transition to a standing grappling position
 
-- Granby roll away from the trapped arm, using the rotation to extract the arm and recover a defensive guard position
+- Granby roll toward the trapped arm side, chin tucked, before the arm turns, and recover a defensive guard position
 
 
 </section>
@@ -322,7 +322,7 @@ Capitalizing on the natural arm exposure of the defensive turtle, the Kimura fro
 ## Variations
 
 
-**Rolling Kimura from Turtle**: Instead of finishing the Kimura from top position, use the figure-four grip to initiate a forward roll, taking the opponent with you. As you roll, you transition through guard or sweep positions, often ending in mount or side control with the Kimura grip still secured. This variation is excellent when the opponent is defending the submission by keeping their base strong. (When to use: When opponent has strong defensive posture and won't give up the submission from top turtle; when you want to secure dominant position while maintaining submission threat)
+**Rolling Kimura from Turtle**: Instead of finishing the Kimura from top position, use the figure-four grip to initiate a forward roll, taking the opponent with you. Hold the grip still and do not turn the arm: the roll itself loads the shoulder. As you roll, you transition through guard or sweep positions, often ending in mount or side control with the Kimura grip still secured. This variation is excellent when the opponent is defending the submission by keeping their base strong. (When to use: When opponent has strong defensive posture and won't give up the submission from top turtle; when you want to secure dominant position while maintaining submission threat)
 
 
 **Kimura from Front Headlock Position**: When opponent is in turtle and you control the front headlock position, their far arm often posts forward for base. Thread your arm under this posted arm to establish the Kimura grip. This variation often involves more of a sideways angle and can transition easily to back takes or continued front headlock attacks. (When to use: When controlling front headlock and opponent posts far arm forward; when transitioning from failed choke attempts in front headlock position)

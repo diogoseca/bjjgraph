@@ -362,13 +362,13 @@ Step your free leg over the attacker's head to establish a defensive hook, rotat
 Partner initiates slow-motion kneebar entries from various guard positions while you practice recognizing the hip pivot cue and responding with forward pressure, base maintenance, and space denial. No finishing pressure applied. Focus on developing the instinct to drive forward rather than pull away when the kneebar is initiated. Perform 20-30 repetitions per round.
 
 **Phase 2: Grip Defense and Leg Extraction** - Defensive grip fighting and escaping partial leg isolation
-Partner achieves the perpendicular position at 50% speed and you practice the defensive grip sequence: grabbing your own knee, maintaining grip integrity against two-on-one breaks, and working to extract your leg while posturing up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions.
+Partner achieves the perpendicular position at 50% speed and you practice the defensive grip sequence: grabbing your own knee, maintaining grip integrity against two-on-one breaks, and working to extract your leg while posturing up. Include the free leg step-over defense. Partner opens the grip only with the hands and keeps the hips still, so that the leg never snaps straight. Resistance goes from 40% to 70% over multiple sessions.
 
 **Phase 3: Late Defense and Safety Awareness** - Recognizing the point of no return and developing tap discipline
-Partner achieves full kneebar control including leg triangle and heel grip, then applies VERY slow progressive finishing pressure. Practice identifying the moment when escape is no longer viable and tapping cleanly. Develop the discipline to tap early rather than fighting through dangerous positions. Discuss and review the safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries.
+Partner achieves full kneebar control including leg triangle and heel grip, with your knee still bent, and then straightens the leg VERY slowly. Tap as soon as you cannot bend the knee again at once. Partner stops at that tap: nobody waits until the leg is straight and pressed. Discuss and review the safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries.
 
 **Phase 4: Live Defensive Sparring** - Integrating kneebar defense into live guard passing scenarios
-Positional sparring rounds where you work guard passing while your partner has the kneebar as their primary attack. Integrate recognition, early defense, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage of the kneebar entry and develop your personal defensive hierarchy based on your body type and flexibility.
+Positional sparring rounds where you work guard passing while your partner has the kneebar as their primary attack. Integrate recognition, early defense, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage of the kneebar entry and develop your personal defensive hierarchy based on your body type and flexibility. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

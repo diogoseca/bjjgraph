@@ -51,7 +51,7 @@ description: "The Toe Hold from Ashi Garami uses brief chances when the bottom p
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing pressure with full body mechanics",
-      "text": "Drive your hips slightly forward while continuing the medial rotation to create compound pressure on the ankle joint. The combination of rotational torque and linear pressure through the foot produces the breaking mechanism. Maintain steady, increasing force rather than jerking or pulsing. In training, apply incrementally and wait for the tap signal before any significant pressure increase.",
+      "text": "Drive your hips slightly forward while continuing the medial rotation to create compound pressure on the ankle joint. The combination of rotational torque and linear pressure through the foot produces the breaking mechanism. Turn slowly, without jerking or pulsing, and only until the slack is gone: then hold there and wait for the tap. If none comes, add nothing: let go.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "The Toe Hold from Ashi Garami uses brief chances when the bottom p
       "name": "What are the key safety considerations when applying the toe hold in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply pressure extremely slowly over 5-7 seconds minimum from grip to finish. Never grip individual toes. Never use explosive rotational force. Always cup across the ball of foot distributing force across multiple structures. Pause at each pressure increment to allow tap opportunity. The Lisfranc joint can suffer catastrophic injury from sudden force that requires surgical intervention."
+        "text": "Apply pressure extremely slowly over 5-7 seconds minimum from grip to finish. Never grip individual toes. Never use explosive rotational force. Always cup across the ball of foot distributing force across multiple structures. Pause at each pressure increment to allow tap opportunity. When the slack is gone, stop and hold. The Lisfranc joint can suffer catastrophic injury from sudden force that requires surgical intervention."
       }
     },
     {
@@ -309,7 +309,7 @@ Executing the toe hold from Ashi Garami top position requires recognizing the na
 3. **Establish figure-four reinforcement grip**: Thread your opposite hand under the opponent's ankle and grip your own wrist, creating the kimura-style figure-four configuration. Your reinforcing hand locks onto your gripping wrist, not your forearm. This double-lock structure provides the mechanical leverage needed to generate controlled rotational force through the ankle joint complex. (Timing: 2-3 seconds)
 4. **Pin the knee line with leg pressure**: Squeeze your legs together to clamp the opponent's knee between your thighs, preventing them from retracting their foot or straightening their leg to escape the grip. The knee must remain bent at approximately 90 degrees for the toe hold mechanics to function. Without knee line control, the opponent can simply extend their leg and strip the grip. (Timing: Simultaneous with step 3)
 5. **Begin controlled medial rotation**: Rotate the opponent's foot inward (medially) by turning your entire torso rather than just twisting with your arms. Your elbows stay tight to your body as your chest and shoulders drive the rotation. The foot should move in a controlled arc toward the opponent's opposite hip, loading the lateral ankle ligaments progressively. (Timing: 3-5 seconds, gradual increase)
-6. **Apply progressive finishing pressure with full body mechanics**: Drive your hips slightly forward while continuing the medial rotation to create compound pressure on the ankle joint. The combination of rotational torque and linear pressure through the foot produces the breaking mechanism. Maintain steady, increasing force rather than jerking or pulsing. In training, apply incrementally and wait for the tap signal before any significant pressure increase. (Timing: 5-7 seconds to completion)
+6. **Apply progressive finishing pressure with full body mechanics**: Drive your hips slightly forward while continuing the medial rotation to create compound pressure on the ankle joint. The combination of rotational torque and linear pressure through the foot produces the breaking mechanism. Turn slowly, without jerking or pulsing, and only until the slack is gone: then hold there and wait for the tap. If none comes, add nothing: let go. (Timing: 5-7 seconds at least, then hold)
 
 
 </section>
@@ -335,7 +335,7 @@ Executing the toe hold from Ashi Garami top position requires recognizing the na
 
 - **Foot retraction - opponent pulls foot back and curls toes before figure-four grip is established** (Effectiveness: High) - Your Response: Anticipate the retraction window and secure the cup grip decisively in one motion. If the foot retracts fully, abandon the attempt and return to primary Ashi Garami defense rather than chasing the grip. → Leads to [[Positions/Ashi Garami]]
 - **Grip stripping - opponent uses both hands to pry your figure-four grip apart at the wrist connection** (Effectiveness: Medium) - Your Response: Tighten the figure-four by pulling your elbows into your ribs and engaging your lats. If grip is partially broken, reset the wrist connection immediately rather than forcing with a compromised grip. → Leads to [[Positions/Ashi Garami]]
-- **Rolling toward you - opponent rotates their body toward you to relieve rotational pressure on the ankle** (Effectiveness: Medium) - Your Response: Follow the roll by adjusting your hip angle and maintaining the rotational vector relative to their new body position. Their roll often exposes the heel for a transition to heel hook if you release the toe hold grip. → Leads to [[Positions/Ashi Garami]]
+- **Rolling toward you - opponent rotates their body toward you to relieve rotational pressure on the ankle** (Effectiveness: Medium) - Your Response: Follow the roll by adjusting your hip angle, without turning the foot any further until they lie still: their roll already twists it. Their roll often exposes the heel for a transition to heel hook if you release the toe hold grip. → Leads to [[Positions/Ashi Garami]]
 - **Leg straightening with hip escape - opponent extends their leg forcefully while shrimping away to break knee line control** (Effectiveness: High) - Your Response: If the knee line opens, the toe hold becomes mechanically compromised. Release the grip and immediately re-engage your leg entanglement control or transition to an ankle lock on the now-extended leg. → Leads to [[Positions/Closed Guard]]
 
 
@@ -355,7 +355,7 @@ Executing the toe hold from Ashi Garami top position requires recognizing the na
 ### 2. Applying explosive rotational force instead of gradual progressive pressure
 
 - **Consequence**: Causes sudden ligament tears before the opponent can tap, creating serious injury risk especially to the Lisfranc joint and lateral ankle ligaments
-- **Correction**: Build rotational pressure over 5-7 seconds minimum, using torso rotation rather than arm jerking, and pause at each increment to allow tap opportunity
+- **Correction**: Build rotational pressure over 5-7 seconds minimum, using torso rotation rather than arm jerking, pause at each increment to allow tap opportunity, and stop when the slack is gone
 
 ### 3. Neglecting knee line control before applying rotational pressure to the foot
 

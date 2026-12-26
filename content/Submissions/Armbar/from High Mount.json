@@ -201,7 +201,7 @@
       {
         "step_number": 4,
         "action": "Swing your far leg over the defender's head",
-        "description": "Using your posted hand and planted foot as a stable base, swing your far leg over the defender's face and head in a controlled arc. The leg should clear the head completely and the calf should land across the defender's throat and upper chest area. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up or turn away.",
+        "description": "Using your posted hand and planted foot as a stable base, swing your far leg over the defender's face and head in a controlled arc. The leg should clear the head completely and the calf should land across the defender's upper chest, not on the throat. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up or turn away.",
         "timing": "1-2 seconds for leg swing"
       },
       {
@@ -219,7 +219,7 @@
       {
         "step_number": 7,
         "action": "Elevate hips for controlled finish",
-        "description": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure progressively and steadily, giving your training partner time to recognize the submission and tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
+        "description": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
         "timing": "2-4 seconds for controlled application"
       }
     ],
@@ -227,7 +227,7 @@
       {
         "counter": "Defender clasps hands together to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use the RNC-style grip break by pulling their wrist toward you while driving your hips into the grip connection. Alternatively, attack the americana on the bent arm or switch to a mounted triangle by threading your leg under the neck.",
+        "your_response": "Use the RNC-style grip break by pulling their wrist toward you while driving your hips into the grip connection. Alternatively, attack the americana on the bent arm or switch to a mounted triangle by threading your leg under the neck. The moment the grip opens, stop: the arm must not shoot straight.",
         "targets_outcome": "High Mount/Top"
       },
       {
@@ -269,7 +269,7 @@
       {
         "error": "Swinging the leg too wide over the defender's head",
         "consequence": "Creates space for the defender to sit up, turn into you, or escape underneath the elevated leg",
-        "correction": "Keep the leg swing tight and controlled, clearing the head by the minimum distance necessary, with the calf landing directly across the throat"
+        "correction": "Keep the leg swing tight and controlled, clearing the head by the minimum distance necessary, with the calf landing across the upper chest, never on the throat"
       },
       {
         "error": "Falling backward too fast during the sit-back phase",
@@ -322,7 +322,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Armbar from High Mount primarily attack?",
-        "answer": "The armbar attacks the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow while the wrist is anchored to the chest, creating a lever that forces the joint beyond its natural range of extension. The primary structures at risk are the ulnar collateral ligament, the annular ligament, and the joint capsule itself. Secondary stress is placed on the shoulder girdle when the defender resists by pulling the arm.",
+        "answer": "The armbar attacks the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow while the wrist is anchored to the chest, creating a lever that straightens the arm; past straight the joint is hyperextended. The primary structures at risk are the ulnar collateral ligament, the annular ligament, and the joint capsule itself. Secondary stress is placed on the shoulder girdle when the defender resists by pulling the arm.",
         "safety_critical": true,
         "answer_line": "Elbow joint hyperextension",
         "distractors": {
@@ -337,7 +337,7 @@
       },
       {
         "question": "What signs show the high mount armbar is at the breaking point and you must slow down?",
-        "answer": "Key indicators include the defender's arm reaching full extension with the elbow crease aligned against your hips, the defender's body beginning to rise off the mat as they follow the pressure, visible straightening of the arm with the defender unable to re-bend it, and the defender's verbal or physical reactions indicating pain. At this point, any additional hip elevation must be slow and controlled. If the defender has not tapped and the arm is fully extended, hold the position rather than driving further.",
+        "answer": "Key indicators include the defender's arm reaching full extension with the elbow crease aligned against your hips, the defender's body beginning to rise off the mat as they follow the pressure, visible straightening of the arm with the defender unable to re-bend it, and the defender's verbal or physical reactions indicating pain. At this point lift no further: hold and wait for the tap. A cry or any other sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm straight, body rising off mat",
         "distractors": {
@@ -366,8 +366,8 @@
       },
       {
         "question": "They posture and sit up during the high mount armbar finish — what adjustment stops it?",
-        "answer": "The leg crossing the defender's face and throat is your primary posture control tool. Drive the calf down across their neck and use your hamstring to pull their head back to the mat. Simultaneously, angle your body slightly away from them to increase the distance they need to cover to stack you. If they continue to posture successfully, triangle your legs over their head and under their arm to create an additional control layer. Never sacrifice the hip-to-elbow connection to fight the posture.",
-        "answer_line": "Leg over neck pins their head",
+        "answer": "The leg crossing the defender's head is your primary posture control tool. Lay it over the side of the head, never on the throat, and use your hamstring to bring their head back to the mat. Simultaneously, angle your body slightly away from them to increase the distance they need to cover to stack you. If they continue to posture successfully, triangle your legs over their head and under their arm to create an additional control layer. Never sacrifice the hip-to-elbow connection to fight the posture.",
+        "answer_line": "Leg over the head pins them",
         "distractors": {
           "plausible": [
             "Push down on their shoulders",
@@ -380,7 +380,7 @@
       },
       {
         "question": "What is the point of no escape in the Armbar from High Mount, and how do you recognize it?",
-        "answer": "The point of no escape occurs when the defender's arm is fully extended with their thumb pointing upward, your knees are pinched tightly around their upper arm controlling rotation, your hips are positioned directly beneath their elbow joint, and the leg over their head prevents them from sitting up or turning. At this stage, any hip elevation produces immediate joint pressure. The defender's only remaining option is to tap. Attempting to resist from this position risks self-injury because the elbow is already loaded.",
+        "answer": "The point of no escape occurs when the defender's arm is fully extended with their thumb pointing upward, your knees are pinched tightly around their upper arm controlling rotation, your hips are positioned directly beneath their elbow joint, and the leg over their head prevents them from sitting up or turning. At this stage the elbow is at its end already: do not lift your hips, hold and wait for the tap. The defender's only remaining option is to tap. Attempting to resist from this position risks self-injury because the elbow is already loaded.",
         "safety_critical": true,
         "answer_line": "Thumb up, knees pinched tight",
         "distractors": {
@@ -480,7 +480,7 @@
   },
   "defender": {
     "name": "from High Mount Defender",
-    "description": "Defend and escape the Armbar from High Mount in BJJ. Recognition cues, early prevention, hand-fighting defense, and escape sequences when caught in the submission.",
+    "description": "Against the Armbar from High Mount, clasp your hands or grip your collar once an arm is being isolated. Hip escape toward their legs while they rotate.",
     "overview": "Defending the Armbar from High Mount requires a layered approach that begins with prevention and ends with emergency escape. The ideal defense prevents the attacker from ever isolating your arm in the first place—keeping elbows tight, hands protecting your neck, and maintaining defensive frames that prevent the attacker from establishing the two-on-one grip needed to begin the submission sequence. Once arm isolation begins, defense shifts to grip fighting, arm retraction, and exploiting the attacker's weight shifts during their transition from mount to armbar position. The defender must recognize that every phase of the armbar setup creates a momentary positional weakness in the attacker's base, and these windows are the escape opportunities. Understanding which defensive action matches each phase of the attack is the foundation of high-level armbar defense from high mount.",
     "key_principles": [
       "Keep elbows connected to your torso at all times—extended arms become immediate armbar targets",
@@ -530,7 +530,7 @@
     "escape_paths": [
       "Bridge during leg swing to displace attacker and recover closed guard",
       "Hip escape during sit-back phase to insert knee and recover half guard",
-      "Stack the attacker by turning into them and driving forward when they attempt to finish",
+      "Stack the attacker by turning into them and driving forward before the arm is straight",
       "Extract the trapped arm during grip transition moments and immediately re-establish defensive posture"
     ],
     "favorable_outcomes": [
@@ -663,7 +663,7 @@
       {
         "phase": "Phase 3: Escape Timing",
         "focus": "Executing escapes during the correct timing windows",
-        "description": "Partner performs the full armbar sequence at controlled speed. Practice bridging during the leg swing, hip escaping during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing. Develop the ability to read the correct moment for each escape."
+        "description": "Partner performs the full armbar sequence at controlled speed. Practice bridging during the leg swing, hip escaping during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing. Develop the ability to read the correct moment for each escape. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense",

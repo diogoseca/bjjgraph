@@ -33,7 +33,7 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
     {
       "@type": "HowToStep",
       "name": "Counter-attack opponent's exposed leg with your own kneebar or heel hook threat",
-      "text": "When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously If successful: Opponent must abandon their attack to defend their own leg, or a mutual submission exchange occurs where the faster or better-positioned practitioner wins",
+      "text": "Before your own knee is under pressure, when opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously If successful: Opponent must abandon their attack to defend their own leg, but if your own knee is already under pressure, tap instead of racing",
       "position": 3
     },
     {
@@ -75,7 +75,7 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
       "name": "At what point should you tap rather than continue defending the kneebar in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint with your foot secured in their armpit. Do not wait for their hips to extend: the knee can be damaged within seconds, and resisting any longer risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead."
+        "text": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint with your foot secured in their armpit. Do not wait for their hips to extend: the knee can be damaged within seconds, and resisting any longer risks severe ligament damage. Tapping here is the correct decision—it preserves your knees for decades of training ahead."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
       "name": "How does the symmetrical nature of 50-50 create unique defensive opportunities against the kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The 50-50 position is symmetrical, meaning both practitioners have their legs entangled in approximately equal configurations. While your opponent attacks your knee, their own leg is also exposed and accessible to you. This creates a counter-attack opportunity where you can threaten their knee or heel (in legal rule sets), forcing them to choose between finishing their submission and defending their own leg. This mutual threat dynamic is unique to 50-50 and does not exist in other kneebar positions where only one person's leg is entangled."
+        "text": "The 50-50 position is symmetrical, meaning both practitioners have their legs entangled in approximately equal configurations. While your opponent attacks your knee, their own leg is also exposed and accessible to you. This creates a counter-attack opportunity where you can threaten their knee or heel (in legal rule sets), forcing them to choose between finishing their submission and defending their own leg. Do this only before your own knee is under pressure; after that, tap instead of racing. This mutual threat dynamic is unique to 50-50 and does not exist in other kneebar positions where only one person's leg is entangled."
       }
     },
     {
@@ -189,7 +189,7 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
 
 <section id="overview" class="content-section">
 
-Defending the kneebar from 50-50 Guard requires immediate recognition and systematic response to prevent hyperextension of your knee joint. The 50-50 position creates a unique defensive challenge because your leg is deeply entangled with the attacker's legs, making simple extraction nearly impossible once they establish proper controls. Your defensive priorities follow a strict hierarchy: first, prevent the attacker from securing your foot in their armpit; second, deny them proper hip alignment across your knee joint; third, create rotation or space to relieve hyperextension pressure.
+Defending the kneebar from 50-50 Guard requires immediate recognition and systematic response to prevent hyperextension of your knee joint. The 50-50 position creates a unique defensive challenge because your leg is deeply entangled with the attacker's legs, making simple extraction nearly impossible once they establish proper controls. Your defensive priorities follow a strict hierarchy: first, prevent the attacker from securing your foot in their armpit; second, deny them proper hip alignment across your knee joint; third, create rotation or space while the knee is still bent. Once the leg is straight, do not twist: tap.
 
 The symmetrical nature of 50-50 provides a critical defensive advantage that other kneebar positions do not—you have access to the attacker's legs for counter-attacks. This creates a mutual threat dynamic where your counter-attack on their knee or heel forces them to choose between finishing their submission and defending their own leg. Understanding this offensive-defensive duality is essential for surviving kneebar attempts from 50-50.
 
@@ -238,7 +238,7 @@ Successful defense depends on early recognition and proactive response. Once the
 
 - Opponent reaches for your foot and begins pulling it toward their armpit—this is the earliest warning sign and your best window for prevention
 - Opponent's body angle shifts to become perpendicular to your trapped leg, indicating they are positioning their hip as a fulcrum across your knee
-- You feel your opponent's hip bone pressing against the back of your knee joint while their legs squeeze tightly around your thigh
+- You feel your opponent's hip bone pressing against the front of your knee joint while their legs squeeze tightly around your thigh
 - Opponent's free hand moves to your belt, hip, or far leg rather than engaging in grip fighting—this indicates they are establishing upper body control to prevent you from sitting up
 
 
@@ -252,10 +252,10 @@ Successful defense depends on early recognition and proactive response. Once the
 
 - Prevent foot capture: Your foot must never be secured in opponent's armpit—constant foot movement and retraction is your first line of defense
 - Deny hip alignment: If opponent captures your foot, immediately work to prevent their hip from positioning across your knee joint by creating angles
-- Rotate your knee: Turning your knee inward or outward changes the plane of pressure and can relieve or prevent hyperextension
+- Rotate your knee while it is still bent: Turning it inward or outward changes the plane of pressure; once the leg is straight, do not twist, tap
 - Sit up and face opponent: Establishing upper body engagement and facing the attacker neutralizes the kneebar angle and creates escape opportunities
 - Counter-attack their exposed leg: The 50-50 position gives you access to their legs—threatening their knee or heel forces them to address your offense
-- Tap early in training: If the attacker establishes full control with hip across your knee and foot locked, tap immediately rather than risking ligament damage
+- Tap early, in competition too: If the attacker establishes full control with hip across your knee and foot locked, tap immediately rather than risking ligament damage
 
 
 </section>
@@ -284,9 +284,9 @@ Successful defense depends on early recognition and proactive response. Once the
 
 ### 3. Counter-attack opponent's exposed leg with your own kneebar or heel hook threat
 
-- **When to use**: When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously
+- **When to use**: Before your own knee is under pressure, when opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously
 - **Targets**: [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **If successful**: Opponent must abandon their attack to defend their own leg, or a mutual submission exchange occurs where the faster or better-positioned practitioner wins
+- **If successful**: Opponent must abandon their attack to defend their own leg, but if your own knee is already under pressure, tap instead of racing
 - **Risk**: Counter-attacking while being attacked creates a race condition—if your technique is slower, you may be submitted before your counter takes effect
 
 ### 4. Bridge and roll to invert the position, using hip elevation to disrupt opponent's hip alignment
@@ -306,9 +306,9 @@ Successful defense depends on early recognition and proactive response. Once the
 
 <p class="section-subtitle">How do you escape Kneebar from 50-50?</p>
 
-- Rotate knee inward aggressively while pulling foot free from armpit control, then immediately establish distance by pushing off opponent's hip with your free leg and sitting up to face them
-- Bridge explosively to displace opponent's hip from your knee line, then thread your leg out of the entanglement using internal hip rotation while opponent is off-balance from the bridge
-- Establish counter leg entanglement on opponent's exposed leg, creating mutual threat that forces them to release your leg and address their own defense
+- While the knee is still bent, rotate it inward while pulling foot free from armpit control, then immediately establish distance by pushing off opponent's hip with your free leg and sitting up to face them
+- Before the finishing pressure starts, bridge hard to displace opponent's hip from your knee line, then thread your leg out of the entanglement using internal hip rotation while opponent is off-balance from the bridge
+- Before your own knee is under pressure, establish counter leg entanglement on opponent's exposed leg, creating mutual threat that forces them to release your leg and address their own defense
 
 
 </section>
@@ -355,7 +355,7 @@ Counter-attack opponent's exposed leg during their kneebar attempt, forcing them
 ### 4. Refusing to tap when the kneebar is fully locked with hip across knee and progressive pressure applied
 
 - **Consequence**: ACL/PCL rupture requiring 9-12 months recovery and reconstructive surgery—the kneebar can cause permanent damage within seconds of the point of no return
-- **Correction**: Tap at once when the attacker's hip is across your knee and your foot is locked. Do not wait for them to extend. In training, there is no shame in tapping early—the goal is to learn, not to prove toughness. Recognize the point of no escape and protect your career.
+- **Correction**: Tap at once when the attacker's hip is across your knee and your foot is locked. Do not wait for them to extend. There is no shame in tapping early—the goal is to learn, not to prove toughness. Recognize the point of no escape and protect your career.
 
 
 
@@ -374,7 +374,7 @@ Partner slowly establishes kneebar controls from 50-50 while you practice identi
 Partner attempts to capture your foot and establish hip position at 30-50% speed. Practice retracting your foot, rotating your knee inward, and denying armpit control. Drill the sit-up response when foot is partially captured. Focus on the first 3 seconds of the kneebar setup, which is when defense is most effective. No finishing pressure applied by partner.
 
 **Phase 3: Escape and Counter-Attack Integration** - Bridge escapes and counter leg entanglements
-Partner establishes partial kneebar control (foot captured, hip partially positioned) at 50-70% resistance. Practice bridge and roll escapes, knee rotation escapes, and counter-attack entries to opponent's exposed leg. Integrate decision-making between escape paths based on attacker's control quality. Begin live positional sparring from kneebar defense position.
+Partner establishes partial kneebar control (foot captured, hip partially positioned) at 50-70% resistance. Practice bridge and roll escapes, knee rotation escapes, and counter-attack entries to opponent's exposed leg. Integrate decision-making between escape paths based on attacker's control quality. Begin live positional sparring from there, and tap as soon as the hip is across your knee and the foot is locked.
 
 
 

@@ -172,7 +172,7 @@ Strategically, the Collar Drag occupies a central role in standing exchanges bec
 
 - **Create tension and load the grips**: Pull both grips slightly toward you to create tension in their upper body. This loading phase disgui...
 
-- **Explosive collar pull across centerline**: Violently pull the collar grip across their body toward your left hip while simultaneously pushing o...
+- **Explosive collar pull across centerline**: Violently pull the collar grip across their body toward your right hip while simultaneously pushing ...
 
 - **Step offline at 45-degree angle**: As you pull the collar, step your left foot outside and past their right foot at a 45-degree angle, ...
 
@@ -190,7 +190,7 @@ Strategically, the Collar Drag occupies a central role in standing exchanges bec
 
 - **Failing to step offline at proper 45-degree angle, instead pulling straight back**
   - Consequence: Opponent maintains ability to face you and counter; you end up in neutral position or worse, exposing yourself to their takedown attempts
-  - Correction: Drill footwork separately: as you pull collar to your left, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward.
+  - Correction: Drill footwork separately: as you pull collar to your right, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward.
 
 - **Releasing grips too early before securing back position or follow-up control**
   - Consequence: Opponent easily spins back to face you; loses the advantage created by the initial drag

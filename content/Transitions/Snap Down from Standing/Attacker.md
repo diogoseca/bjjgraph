@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Standing Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the snap down from standing in BJJ. Step-by-step guide to breaking opponent posture, establishing collar tie control, and transitioning to front headlock attacks."
+description: "Timing carries the Snap Down from Standing. Push and pull until their weight tips forward, snap the head down with a step back and add your chest weight."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the snap down from standing in BJJ. Step-by-step guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Standing Attacker",
-  "description": "Execute the snap down from standing in BJJ. Step-by-step guide to breaking opponent posture, establishing collar tie control, and transitioning to front headlock attacks.",
+  "description": "Timing carries the Snap Down from Standing. Push and pull until their weight tips forward, snap the head down with a step back and add your chest weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

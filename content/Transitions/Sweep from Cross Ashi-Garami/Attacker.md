@@ -101,7 +101,7 @@ description: "From the bottom of Cross Ashi-Garami, this sweep hits as they chan
       "name": "You feel rotation on your heel as you start the cross ashi sweep: what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Abandon the sweep immediately and address the heel hook threat. Continuing the sweep during active heel hook rotation dramatically increases knee injury risk because the sweep motion can amplify the rotational force on the trapped joint. Fight the heel hook grips, align your body with the rotation direction to reduce torque, and only reconsider the sweep after the immediate submission threat is neutralized. Safety always takes priority over positional advancement."
+        "text": "Stop the sweep at once and tap. The sweep would turn your body against the held heel and can injure the knee before it hurts. The time to fight the grip is earlier: as soon as a hand closes on the heel, before it turns, strip it with one try, and go back to the sweep only when the heel is free. Safety always takes priority over positional advancement."
       }
     },
     {
@@ -261,7 +261,7 @@ As the attacker executing the Sweep from Cross Ashi-Garami, you are the bottom p
 <p class="section-subtitle">How might your opponent counter Sweep from Cross Ashi-Garami?</p>
 
 - **Opponent posts their free hand on the mat to maintain seated base when they feel the sweep initiation** (Effectiveness: High) - Your Response: If the opponent posts, they must release one hand from heel control. Immediately strip the remaining grip and work to extract the trapped leg while they are occupied with base recovery. Transition to leg extraction or counter-entanglement rather than continuing the sweep. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Opponent attacks heel hook aggressively during the sweep attempt, using your rotational motion to enhance the submission** (Effectiveness: High) - Your Response: If you feel heel hook rotation beginning during the sweep, abandon the sweep immediately and address the heel hook threat first. Straighten the trapped leg, fight grips, and rotate your body to align with the rotational force rather than against it. Never continue a sweep into an active heel hook application. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Opponent attacks heel hook aggressively during the sweep attempt, using your rotational motion to enhance the submission** (Effectiveness: High) - Your Response: If the grip closes on your heel during the sweep, stop the sweep and strip the grip with one try, before the heel turns. Once it turns, tap at once. Never continue a sweep into an active heel hook application. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Opponent threads their legs deeper into Saddle configuration as you bridge, using your upward hip motion to advance the entanglement** (Effectiveness: Medium) - Your Response: If you feel the opponent transitioning to Saddle during the sweep, redirect your energy toward preventing the Saddle completion. Pull your knee toward your chest and fight to keep your legs uncrossed. If Saddle is established, switch to Saddle-specific escape protocols rather than continuing the sweep. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Opponent drops their weight backward and widens their base by extending legs, absorbing the sweep force** (Effectiveness: Medium) - Your Response: When the opponent widens their base backward, their leg control loosens. Use this as an opportunity to switch from sweep to leg extraction—their extended posture creates space between their legs that the trapped leg can be withdrawn through. Alternatively, their backward lean may expose sit-up sweep angles. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
 
@@ -282,7 +282,7 @@ As the attacker executing the Sweep from Cross Ashi-Garami, you are the bottom p
 ### 2. Initiating the sweep while the opponent is actively applying a heel hook with rotation
 
 - **Consequence**: The sweep motion amplifies rotational force on the trapped knee, dramatically increasing injury risk and potentially causing serious ligament damage
-- **Correction**: Never attempt the sweep during active heel hook application. First neutralize the submission threat by fighting grips and aligning your body, then look for the sweep opportunity once the immediate danger has passed.
+- **Correction**: Never attempt the sweep during active heel hook application. Once the heel turns, tap. If a hand only holds the heel, strip it with one try first, and look for the sweep when the heel is free.
 
 ### 3. Half-committing to the sweep and stalling midway through the rotation
 
@@ -327,7 +327,7 @@ Partner begins providing graduated resistance from 30% to 80%. Focus on recogniz
 Practice the sweep as part of a broader escape chain: attempt sweep, if blocked transition to counter-entanglement or leg extraction. Develop the ability to read which option is available based on the opponent's defensive reaction. Include scenarios where the sweep is the secondary option after a failed leg extraction or counter-entanglement creates a better angle for the sweep.
 
 **Phase 5: Live Positional Sparring** - Applying the sweep in full-resistance rolling from cross ashi
-Begin rounds in cross ashi bottom position with the sweep as the primary objective. Partner rolls at full intensity with realistic heel hook threats. Develop the judgment to distinguish between safe sweep opportunities and moments when the heel hook threat takes priority. Track success rates across training sessions and identify which sweep variant works best against different body types and styles.
+Begin rounds in cross ashi bottom position with the sweep as the primary objective. Partner defends with full resistance and shows the heel hook without finishing it. Develop the judgment to distinguish between safe sweep opportunities and moments when the heel hook threat takes priority. Track success rates across training sessions and identify which sweep variant works best against different body types and styles.
 
 
 

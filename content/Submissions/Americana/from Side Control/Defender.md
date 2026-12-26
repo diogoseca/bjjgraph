@@ -27,7 +27,7 @@ description: "Under Side Control, stop the Americana early by holding your own c
     {
       "@type": "HowToStep",
       "name": "Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body",
-      "text": "During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness If successful: You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
+      "text": "During the grip transition phase when the opponent lifts their weight to slide their far arm under yours, creating a momentary base weakness If successful: You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
       "position": 2
     },
     {
@@ -83,7 +83,7 @@ description: "Under Side Control, stop the Americana early by holding your own c
       "name": "Americana, wrist caught but no figure-four yet: how do you stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm over yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission."
+        "text": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm under yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission."
       }
     },
     {
@@ -235,7 +235,7 @@ The critical defensive window is during the grip establishment phase. Once your 
 <p class="section-subtitle">How do you know when someone is attempting Americana from Side Control?</p>
 
 - Opponent's near-side hand slides underneath your elbow or grabs your wrist while maintaining side control, indicating the beginning of arm isolation
-- Opponent shifts their weight forward and removes their cross-face to bring their far arm over your trapped arm, signaling figure-four grip establishment
+- Opponent shifts their weight forward and removes their cross-face to slide their far arm under your trapped arm, signaling figure-four grip establishment
 - You feel your wrist being pinned to the mat while simultaneous pressure appears under your elbow from their forearm threading through
 - Opponent begins walking their grip toward your head, repositioning your elbow in line with your shoulder to create the 90-degree angle
 
@@ -275,7 +275,7 @@ The critical defensive window is during the grip establishment phase. Once your 
 
 ### 2. Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body
 
-- **When to use**: During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness
+- **When to use**: During the grip transition phase when the opponent lifts their weight to slide their far arm under yours, creating a momentary base weakness
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You recover to closed guard or half guard by using their submission commitment to create space for hip escape
 - **Risk**: If mistimed, the turn can accelerate the submission by placing your shoulder in a worse angle for the lock
@@ -377,7 +377,7 @@ Partner slowly establishes the Americana setup sequence while you practice recog
 Partner attempts the Americana at 50% speed and resistance. Practice preventing the wrist capture by maintaining defensive grips, and practice breaking the grip during the figure-four transition phase. Focus on the timing window between wrist capture and completed figure-four. Drill escaping before the lock is fully established.
 
 **Phase 3: Late-Stage Defense and Escape Integration** - Escaping partially locked submissions through body movement
-Partner establishes the figure-four grip but does not apply full rotation. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively.
+Partner establishes the figure-four grip, turns nothing, and lets go if your shoulder begins to turn. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively.
 
 **Phase 4: Live Situational Defense** - Full resistance defense with tap discipline
 Start under side control with partner attempting Americana at full resistance. Practice the complete defensive sequence: prevention, early escape, late escape, and tapping when caught. Emphasize recognizing the tap point and tapping early rather than risking injury. Track your defensive success rate and identify which phase your defenses fail most often.

@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize control adjustments, time arm recovery attempts, and create escape opportunities from this dominant position."
+description: "Under Gift Wrap Maintenance, guard your neck with the free arm and stay on your side. As they adjust, turn the trapped shoulder forward and shrimp that way."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Maintenance Defender",
-  "description": "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize control adjustments, time arm recovery attempts, and create escape opportunities from this dominant position.",
+  "description": "Under Gift Wrap Maintenance, guard your neck with the free arm and stay on your side. As they adjust, turn the trapped shoulder forward and shrimp that way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

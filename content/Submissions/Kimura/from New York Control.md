@@ -220,11 +220,11 @@ The finishing mechanics require precise hip escape movement to create the rotati
 
 - **Hip escape to create finishing angle**: Perform a sharp hip escape toward the trapped arm side, creating approximately a forty-five degree a...
 
-- **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use combined leg pressure and h...
+- **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use your legs to peel their def...
 
 - **Apply controlled rotational pressure**: With proper angle established and defensive grips broken, rotate the opponent's wrist toward the mat...
 
-- **Complete the finish**: Continue driving the wrist toward the mat while maintaining your hip escape angle and active leg pre...
+- **Complete the finish**: Continue the same turn slowly while maintaining your hip escape angle and active leg pressure across...
 
 
 ### Common Mistakes
@@ -288,7 +288,7 @@ The finishing mechanics require precise hip escape movement to create the rotati
 
 - Stack and circle toward the trapped arm to collapse the finishing angle, then drive forward to pass guard
 
-- Roll toward the Kimura direction to relieve shoulder pressure and scramble to a neutral position
+- Before the arm is being turned, roll toward the Kimura direction and scramble to a neutral position; once it turns, tap
 
 
 </section>

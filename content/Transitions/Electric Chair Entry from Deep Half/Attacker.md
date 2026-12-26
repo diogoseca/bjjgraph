@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Entry from Deep Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-step lockdown threading, hip mechanics, grip sequencing, and common counter responses for the attacking practitioner."
+description: "In the Electric Chair Entry from Deep Half, keep your underhook on the far leg. Thread your outside leg, lock a foot behind your knee and extend your hips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Entry from Deep Half Attacker",
-  "description": "Execute the Electric Chair entry from Deep Half Guard. Step-by-step lockdown threading, hip mechanics, grip sequencing, and common counter responses for the attacking practitioner.",
+  "description": "In the Electric Chair Entry from Deep Half, keep your underhook on the far leg. Thread your outside leg, lock a foot behind your knee and extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

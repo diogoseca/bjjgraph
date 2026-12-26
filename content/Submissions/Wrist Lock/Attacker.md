@@ -4,7 +4,7 @@
 
 ---
 title: "Wrist Lock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the planted hand, fold the palm into flexion against the forearm, and finish safely with minimal motion."
+description: "Your Wrist Lock from Closed Guard punishes a straight, planted hand. Clamp its palm to your sternum or hip, block the elbow and fold the wrist slowly."
 ---
 
 
@@ -50,14 +50,14 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
     },
     {
       "@type": "HowToStep",
-      "name": "Close the angle to end range",
-      "text": "Continue the flexion smoothly until the opponent's wrist reaches its end range, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating.",
+      "name": "Close the angle to firm resistance",
+      "text": "Continue the flexion smoothly until you feel firm resistance in the opponent's wrist, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Finish and release on the tap",
-      "text": "Apply the final increment of flexion over a couple of seconds and release the instant the opponent taps, allowing their hand to return to neutral without snapping it back.",
+      "text": "Hold there without adding flexion, wait for the tap, and release the instant it comes, allowing their hand to return to neutral without snapping it back.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Wrist Lock Attacker",
-  "description": "Finish the Wrist Lock (mão de vaca) from closed guard: trap the planted hand, fold the palm into flexion against the forearm, and finish safely with minimal motion.",
+  "description": "Your Wrist Lock from Closed Guard punishes a straight, planted hand. Clamp its palm to your sternum or hip, block the elbow and fold the wrist slowly.",
   "alternateName": ["Wristlock", "M\u00e3o de Vaca", "Mao de Vaca", "Flexion Wristlock"],
   "isPartOf": {
     "@type": "WebSite",
@@ -320,8 +320,8 @@ As the attacker, your job is to recognize a straight, planted, or gripping hand 
 3. **Control the elbow line**: Trap or frame against the opponent's elbow so their arm cannot bend or rotate to follow the wrist, ensuring all the pressure stays in the wrist joint rather than dissipating into the arm. (Timing: As you pin the palm, before adding flexion)
 4. **Begin the flexion fold**: Drive the opponent's fingertips and palm down toward the inside of their forearm, folding the wrist into flexion while the forearm stays pinned in place. (Timing: Once the palm and elbow are controlled)
 5. **Add body weight or rotation**: Use your chest, hips, or a slight rotation of your torso to drive the fold rather than relying on hand strength alone, keeping the motion small and controlled. (Timing: As the wrist begins to load)
-6. **Close the angle to end range**: Continue the flexion smoothly until the opponent's wrist reaches its end range, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating. (Timing: The finishing phase, applied slowly)
-7. **Finish and release on the tap**: Apply the final increment of flexion over a couple of seconds and release the instant the opponent taps, allowing their hand to return to neutral without snapping it back. (Timing: Final phase, always with safety priority)
+6. **Close the angle to firm resistance**: Continue the flexion smoothly until you feel firm resistance in the opponent's wrist, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating. (Timing: The finishing phase, applied slowly)
+7. **Finish and release on the tap**: Hold there without adding flexion, wait for the tap, and release the instant it comes, allowing their hand to return to neutral without snapping it back. (Timing: Final phase, always with safety priority)
 
 
 </section>

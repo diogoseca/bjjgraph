@@ -83,7 +83,7 @@ description: "The Arm Triangle from Kesa Gatame threatens you once they push you
       "name": "Head-and-arm locked from Kesa Gatame, angle not yet walked — what escapes remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard to eliminate the finishing angle."
+        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard to eliminate the finishing angle. If both sides of your neck are already pressed, tap instead."
       }
     },
     {
@@ -409,7 +409,7 @@ Partner performs the Kesa Gatame to arm triangle transition at 25% speed. Practi
 Partner attempts the grip switch from Kesa Gatame at 50% speed. Practice retracting your near arm below your chin the moment you feel the head wrap release. Alternate between successful retractions and intentional failures where partner locks the arm triangle to build escape recognition. 3-minute rounds.
 
 **Phase 3: Escape from locked position** - Turning into the attacker and disrupting the finishing angle when already caught
-Start with the arm triangle grip already locked from Kesa Gatame but not finished. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build timing for when to bridge versus when to turn in. 3-minute rounds.
+Start with the arm triangle grip already locked from Kesa Gatame but not finished. Partner walks to the angle without squeezing the neck, and you tap as soon as both sides are pressed. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build timing for when to bridge versus when to turn in. 3-minute rounds.
 
 **Phase 4: Live defensive sparring from Kesa Gatame** - Full-speed defense against all attacks from bottom Kesa Gatame including the arm triangle
 Partner starts in Kesa Gatame top with full offensive options including arm triangle, americana, and kimura attacks. Defend all attacks with emphasis on near-arm positioning awareness to prevent the arm triangle setup. 5-minute rounds, reset on escape or submission.

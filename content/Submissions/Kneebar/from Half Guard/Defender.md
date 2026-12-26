@@ -69,7 +69,7 @@ description: "On top in Half Guard, stop the Kneebar before they turn square. Cr
       "name": "Kneebar locked in: what emergency defense comes before the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) With the knee bent, and only then, drive your hips toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers."
+        "text": "Do this once, at once. The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) With the knee bent, and only then, drive your hips toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers."
       }
     }
   ]
@@ -167,7 +167,7 @@ description: "On top in Half Guard, stop the Kneebar before they turn square. Cr
 
 <section id="overview" class="content-section">
 
-Defending the kneebar from half guard requires early recognition and decisive action before the attacker completes their perpendicular rotation and establishes leg isolation. The defender's primary advantage is that they start in top half guard—a position of relative superiority—and the attacker must execute a multi-step transition to reach the kneebar. Every phase of that transition presents defensive windows. The critical defensive principle is preventing the attacker from achieving perpendicular alignment and controlling your hip. Once full leg isolation and hip control are established, escape becomes exponentially more difficult and injury risk increases significantly. Early-stage defense focuses on posture maintenance, base recovery, and preventing the hip rotation that initiates the kneebar sequence. Late-stage defense shifts to knee rotation, grip fighting against the fulcrum, and controlled extraction of the trapped leg. Understanding the attacker's mechanical requirements—perpendicular angle, centerline fulcrum, hip control—allows the defender to systematically deny each element and force the attacker back to guard retention.
+Defending the kneebar from half guard requires early recognition and decisive action before the attacker completes their perpendicular rotation and establishes leg isolation. The defender's primary advantage is that they start in top half guard—a position of relative superiority—and the attacker must execute a multi-step transition to reach the kneebar. Every phase of that transition presents defensive windows. The critical defensive principle is preventing the attacker from achieving perpendicular alignment and controlling your hip. Once full leg isolation and hip control are established, escape becomes exponentially more difficult and injury risk increases significantly. Early-stage defense focuses on posture maintenance, base recovery, and preventing the hip rotation that initiates the kneebar sequence. Late-stage defense is one try, at once: bend the knee, turn it inward while it is bent, and pull the leg out. If the knee does not bend, tap. Understanding the attacker's mechanical requirements—perpendicular angle, centerline fulcrum, hip control—allows the defender to systematically deny each element and force the attacker back to guard retention.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
@@ -228,7 +228,7 @@ Defending the kneebar from half guard requires early recognition and decisive ac
 - Rotate your trapped knee inward (toward the attacker) to eliminate the hyperextension angle required for the submission
 - Never allow the attacker to control your hip with their hands—fight grips immediately when they reach for your hip or belt
 - Keep your base wide and weight distributed forward to prevent being off-balanced during the transition phase
-- If caught in late-stage kneebar, address the most dangerous element first: bend your knee and rotate it inward before fighting grips
+- If caught in late-stage kneebar, make one try to bend your knee, at once; if it bends, rotate it inward and fight the grips; if it does not, tap
 - When extracting your leg, drive your hips toward the attacker rather than pulling away, which actually strengthens their control
 
 
@@ -274,7 +274,7 @@ Defending the kneebar from half guard requires early recognition and decisive ac
 <p class="section-subtitle">How do you escape Kneebar from Half Guard?</p>
 
 - Rotate your knee inward while bending the trapped leg, then drive your hips forward toward the attacker to collapse the fulcrum point and extract your leg back to top half guard
-- Step your free leg over the attacker's body toward their far hip, using the step-over to create rotation that breaks their figure-four leg configuration and allows you to advance to side control
+- Before the figure-four is locked, step your free leg over the attacker's body toward their far hip, using the step-over to create rotation that breaks their figure-four leg configuration and allows you to advance to side control
 
 
 </section>
@@ -316,7 +316,7 @@ When attacker commits to the leg attack and releases upper body control, step ov
 ### 3. Attempting to stand up to escape the kneebar once leg isolation is established
 
 - **Consequence**: Standing adds your own body weight to the hyperextension force on your knee—you are essentially finishing the submission on yourself by straightening and loading the trapped leg
-- **Correction**: Stay low and address the kneebar on the ground. Bend your trapped knee, rotate it inward, and fight the attacker's hip grips before attempting any upward movement. Only stand after you have broken the figure-four configuration and eliminated the fulcrum.
+- **Correction**: Stay low and address the kneebar on the ground. Bend your trapped knee, rotate it inward, and fight the attacker's hip grips before attempting any upward movement. If the knee does not bend at once, tap. Only stand after you have broken the figure-four configuration and eliminated the fulcrum.
 
 
 
@@ -335,7 +335,7 @@ Partner slowly initiates kneebar entry from bottom half guard at 25% speed. Defe
 Partner establishes kneebar position with figure-four leg isolation but does not apply finishing pressure. Defender practices the escape sequence: knee rotation inward, hip drive forward, grip fighting against hip control, and leg extraction. Drill at 50% resistance. Emphasis on never pulling the leg backward and always driving hips toward the attacker. Include emergency tap drilling to build appropriate safety reflexes.
 
 **Phase 3: Integrated Defense with Counter-Offense** - Combining kneebar defense with guard passing and position advancement
-Positional sparring from top half guard at 70-80% resistance. Bottom player freely attempts kneebars, sweeps, and other attacks. Top player integrates kneebar defense into their passing game—recognizing threats, defending appropriately, and immediately resuming passing or advancing to side control after successful defense. Track how often the kneebar entry is denied at the early stage versus requiring late-stage escape.
+Positional sparring from top half guard at 70-80% resistance. Bottom player freely attempts kneebars, sweeps, and other attacks. Top player integrates kneebar defense into their passing game—recognizing threats, defending appropriately, and immediately resuming passing or advancing to side control after successful defense. Track how often the kneebar entry is denied at the early stage versus requiring late-stage escape. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

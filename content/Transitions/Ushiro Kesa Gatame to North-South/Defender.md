@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Ushiro Kesa Gatame to North-South transition. Recognition cues, timing windows, and techniques to prevent pin advancement or recover half guard."
+description: "Act while Ushiro Kesa Gatame to North-South is still turning. Frame on their chest midway, or hip escape and slide your near knee in for Half Guard."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend and counter the Ushiro Kesa Gatame to North-South transitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to North-South Defender",
-  "description": "Defend and counter the Ushiro Kesa Gatame to North-South transition. Recognition cues, timing windows, and techniques to prevent pin advancement or recover half guard.",
+  "description": "Act while Ushiro Kesa Gatame to North-South is still turning. Frame on their chest midway, or hip escape and slide your near knee in for Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

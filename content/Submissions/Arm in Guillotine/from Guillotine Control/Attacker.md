@@ -51,13 +51,13 @@ description: "Your Guillotine Control already holds the neck; for the Arm in Gui
     {
       "@type": "HowToStep",
       "name": "Apply finishing squeeze with controlled arch",
-      "text": "Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head down with your clasped hands. Create a shearing force where your forearm drives into the near-side carotid while the trapped arm and shoulder compress the far side. Arch your back slightly to add your core and lat muscles to the compression chain.",
+      "text": "Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head down with your clasped hands. Create a shearing force where your forearm drives into the near-side carotid while the trapped arm and shoulder compress the far side. Arch your back slightly to add your core and lat muscles to the compression chain. When the neck is closed on both sides, do not lift or arch any further.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain and monitor for tap",
-      "text": "Hold the finishing pressure steady without jerking or pulsing. Monitor your opponent constantly for tap signals including hand taps, foot taps, verbal submission, or going limp. The arm-in variation can produce unconsciousness rapidly due to bilateral carotid compression. Release immediately upon any signal and check your partner's responsiveness.",
+      "text": "Hold the finishing pressure steady without jerking, pulsing or adding to it. Monitor your opponent constantly for tap signals including hand taps, foot taps, verbal submission, going limp or going quiet. The arm-in variation can produce unconsciousness rapidly due to bilateral carotid compression. Release immediately upon any signal and check your partner's responsiveness.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Your Guillotine Control already holds the neck; for the Arm in Gui
       "name": "Arm-In Guillotine: what physical signs show they are close to tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Signs include rapid facial color change (reddening then potential purple discoloration), increased desperation in escape attempts, weakening of defensive hand fighting, audible breathing changes or gurgling sounds, and involuntary body tension followed by sudden relaxation. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness."
+        "text": "The signs are a face that reddens and escape attempts that turn frantic: hold the pressure, add nothing and wait for the tap. Purple color, hand fighting that weakens, gurgling, or a body that tenses and then relaxes come later: they are passing out, so let go at once, without waiting for a tap. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Your Guillotine Control already holds the neck; for the Arm in Gui
       "name": "In the arm-in guillotine from guillotine control, they posture with their free arm—what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately drive your hips forward into their upper back while sprawling your legs behind you to add bodyweight pressure against their posturing effort. Angle your shoulder pressure into the side of their free posting arm to collapse their base. If they continue gaining height, pull their head down sharply with your clasped hands while simultaneously curling your choking forearm deeper into the neck. The single-arm posture is mechanically weaker than two-arm posture, so consistent forward pressure typically collapses it."
+        "text": "Immediately drive your hips forward into their upper back while sprawling your legs behind you to add bodyweight pressure against their posturing effort. Angle your shoulder pressure into the side of their free posting arm to collapse their base. If they continue gaining height, bring their head down with your body weight and your clasped hands, without a jerk, while curling your choking forearm deeper into the neck. The single-arm posture is mechanically weaker than two-arm posture, so consistent forward pressure typically collapses it."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Your Guillotine Control already holds the neck; for the Arm in Gui
       "name": "What is the most common error that prevents finishing the arm-in guillotine from guillotine control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common error is gripping too shallow with the forearm positioned across the chin or jaw rather than deep against the neck structures. This produces pain and discomfort but no vascular compression, allowing the opponent to defend indefinitely. The correction is to ensure your wrist blade crosses directly over the trachea and near-side carotid artery by sliding the grip deeper before clasping your hands. If the grip is too shallow, momentarily adjust by releasing and re-entering deeper rather than forcing a finish from a poor position."
+        "text": "The most common error is gripping too shallow with the forearm positioned across the chin or jaw rather than deep against the neck structures. This produces pain and discomfort but no vascular compression, allowing the opponent to defend indefinitely. The correction is to ensure your wrist blade goes past the windpipe and lies on the near-side carotid artery, by sliding the grip deeper before clasping your hands. If the grip is too shallow, momentarily adjust by releasing and re-entering deeper rather than forcing a finish from a poor position."
       }
     }
   ]
@@ -277,8 +277,8 @@ Executing the arm-in guillotine from guillotine control requires precise grip ad
 3. **Eliminate all space**: Pull your choking elbow tight against your own ribs and close any gap between your forearm and the opponent's neck. The choke functions through compression, not space—any air between your arm and their throat allows blood flow and breathing. Squeeze your elbows together as if trying to touch them in front of your chest. (Timing: 1-2 seconds concurrent with grip adjustment)
 4. **Angle body toward choking side**: Rotate your torso slightly toward the side of your choking arm, creating an angular advantage that shortens the compression distance across the neck. This angle also makes it harder for the opponent to posture straight up because their escape path now requires lateral movement as well as vertical extension against your grip. (Timing: 1-2 seconds of positional adjustment)
 5. **Drive hips forward and establish finishing platform**: Push your hips forward into the opponent's upper back and shoulders while sprawling your legs back. This drives their head and neck deeper into your choking arm and prevents them from sitting back or creating distance. Your bodyweight becomes the primary force multiplier rather than arm strength alone. (Timing: 2-3 seconds of progressive pressure)
-6. **Apply finishing squeeze with controlled arch**: Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head down with your clasped hands. Create a shearing force where your forearm drives into the near-side carotid while the trapped arm and shoulder compress the far side. Arch your back slightly to add your core and lat muscles to the compression chain. (Timing: 3-5 seconds of progressive, controlled application)
-7. **Maintain and monitor for tap**: Hold the finishing pressure steady without jerking or pulsing. Monitor your opponent constantly for tap signals including hand taps, foot taps, verbal submission, or going limp. The arm-in variation can produce unconsciousness rapidly due to bilateral carotid compression. Release immediately upon any signal and check your partner's responsiveness. (Timing: Ongoing until tap or release)
+6. **Apply finishing squeeze with controlled arch**: Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head down with your clasped hands. Create a shearing force where your forearm drives into the near-side carotid while the trapped arm and shoulder compress the far side. Arch your back slightly to add your core and lat muscles to the compression chain. When the neck is closed on both sides, do not lift or arch any further. (Timing: 3-5 seconds of progressive, controlled application)
+7. **Maintain and monitor for tap**: Hold the finishing pressure steady without jerking, pulsing or adding to it. Monitor your opponent constantly for tap signals including hand taps, foot taps, verbal submission, going limp or going quiet. The arm-in variation can produce unconsciousness rapidly due to bilateral carotid compression. Release immediately upon any signal and check your partner's responsiveness. (Timing: Ongoing until tap or release)
 
 
 </section>
@@ -304,8 +304,8 @@ Executing the arm-in guillotine from guillotine control requires precise grip ad
 
 - **Posturing up with free arm by posting on attacker's hip or mat** (Effectiveness: High) - Your Response: Follow their posture by driving hips forward and sprawling harder. If they create significant space, immediately re-break posture by pulling head down with both hands. Use your bodyweight to collapse their posting arm by angling your shoulder pressure into their free arm side. → Leads to [[Positions/Guillotine Control]]
 - **Driving forward to flatten attacker and set up Von Flue choke counter** (Effectiveness: Medium) - Your Response: Maintain top position by sprawling and circling away from their drive. If you feel them stacking weight, use the momentum to transition to a hip bump sweep or adjust angle to prevent them from achieving shoulder-to-jaw pressure needed for Von Flue. Never allow your back to touch the mat while maintaining the guillotine. → Leads to [[Positions/Closed Guard]]
-- **Hand fighting with free arm to peel grip or extract head** (Effectiveness: Medium) - Your Response: Clasp your grip tighter and tuck your elbows closer to your body to protect the grip. If they target your locking hand, switch grip configurations from gable to S-grip or palm-to-palm to make peeling more difficult. Increase finishing pressure while they invest energy in hand fighting rather than positional escape. → Leads to [[Positions/Guillotine Control]]
-- **Bridging and rolling to escape or reverse position** (Effectiveness: Low) - Your Response: Widen your base by spreading your knees and dropping your hips lower. The bridge requires significant space and two arms to be most effective—with one arm trapped, bridging produces minimal movement. Follow their roll direction and maintain top position while keeping the choking grip locked throughout their attempt. → Leads to [[Positions/Closed Guard]]
+- **Hand fighting with free arm to peel grip or extract head** (Effectiveness: Medium) - Your Response: Clasp your grip tighter and tuck your elbows closer to your body to protect the grip. If they target your locking hand, switch grip configurations from gable to S-grip or palm-to-palm to make peeling more difficult. Go on closing the choke slowly while they invest energy in hand fighting rather than positional escape. → Leads to [[Positions/Guillotine Control]]
+- **Bridging and rolling to escape or reverse position** (Effectiveness: Low) - Your Response: Widen your base by spreading your knees and dropping your hips lower. The bridge requires significant space and two arms to be most effective—with one arm trapped, bridging produces minimal movement. Follow their roll direction and keep the grip without squeezing or lifting while they move. Go on slowly once you both lie still. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -324,7 +324,7 @@ Executing the arm-in guillotine from guillotine control requires precise grip ad
 ### 2. Gripping too shallow with forearm across chin or face rather than deep against the neck
 
 - **Consequence**: No vascular compression occurs, opponent experiences pain but not submission threat, extended stalling while opponent works escape
-- **Correction**: Ensure blade of forearm crosses directly over the trachea and near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist bone into the throat notch.
+- **Correction**: Bring the blade of the forearm past the windpipe onto the side of the neck, over the near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist past the throat, never with the bone on the windpipe.
 
 ### 3. Pulling straight backward on the head instead of using angular compression
 
@@ -344,7 +344,7 @@ Executing the arm-in guillotine from guillotine control requires precise grip ad
 ### 6. Neglecting to monitor for tap signals during the finish
 
 - **Consequence**: Opponent loses consciousness because the arm-in variation compresses both carotids simultaneously, causing rapid blood flow restriction. Serious safety concern.
-- **Correction**: Maintain constant awareness of all tap signals. Apply pressure progressively and pause momentarily if you feel opponent go limp. The arm-in guillotine can render someone unconscious in under 5 seconds of full compression.
+- **Correction**: Maintain constant awareness of all tap signals. Apply pressure progressively and release at once if you feel the opponent go limp. The arm-in guillotine can render someone unconscious in under 5 seconds of full compression.
 
 
 

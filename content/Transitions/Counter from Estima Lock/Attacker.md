@@ -301,7 +301,7 @@ Executing the Counter from Estima Lock requires a systematic approach to escapin
 - **Opponent re-tightens grip and increases rotational pressure when sensing counter-rotation** (Effectiveness: High) - Your Response: Maintain counter-rotation and re-establish frames rather than fighting the grip directly; if pressure becomes dangerous, tap immediately and reset → Leads to [[Positions/Estima Lock Control]]
 - **Opponent follows hip escape movement to maintain hip-to-calf contact** (Effectiveness: Medium) - Your Response: Change direction of hip escape or use free leg to create a hook that prevents them from following; angle changes disrupt their tracking ability → Leads to [[Positions/Estima Lock Control]]
 - **Opponent releases grip and transitions to guard pass when sensing imminent escape** (Effectiveness: High) - Your Response: Immediately recover guard frames with both legs as soon as grip pressure releases; the transition moment is your window to establish active open guard → Leads to [[Positions/Side Control]]
-- **Opponent switches to toe hold grip when your counter-rotation exposes toes** (Effectiveness: Medium) - Your Response: Recognize the grip change and apply boot defense by pointing toes and flexing ankle; address the new submission threat before continuing escape sequence → Leads to [[Positions/Estima Lock Control]]
+- **Opponent switches to toe hold grip when your counter-rotation exposes toes** (Effectiveness: Medium) - Your Response: Recognize the grip change and apply boot defense by pulling your toes up toward your shin; address the new submission threat before continuing escape sequence → Leads to [[Positions/Estima Lock Control]]
 
 
 </section>

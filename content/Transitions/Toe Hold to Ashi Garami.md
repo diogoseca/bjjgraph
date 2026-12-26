@@ -176,7 +176,7 @@ Success depends on reading defensive reactions, maintaining hip-to-leg connectio
 
 - Fight the inside leg placement across your hip as the highest defensive priority since this leg establishes the primary control of ashi garami
 
-- Maintain internal rotation of your trapped foot throughout to limit heel exposure in the resulting ashi garami configuration
+- Keep your knee turned inward and your heel close to your own hip throughout to limit heel exposure in the resulting ashi garami configuration
 
 - Use your free leg actively to push on the attacker's hips or hook their legs during the transition vulnerability window
 

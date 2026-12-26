@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Pocket Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Sweep from Pocket Half Guard as the bottom player. Deep underhook hip-drive mechanics, timing windows, and follow-through technique to reach side control top."
+description: "The Sweep from Pocket Half Guard turns on a foot set at their near hip. Underhook to the far lat, angle your hips to the underhook side and bridge into them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Sweep from Pocket Half Guard as the bottom player. Dee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Pocket Half Guard Attacker",
-  "description": "Execute the Sweep from Pocket Half Guard as the bottom player. Deep underhook hip-drive mechanics, timing windows, and follow-through technique to reach side control top.",
+  "description": "The Sweep from Pocket Half Guard turns on a foot set at their near hip. Underhook to the far lat, angle your hips to the underhook side and bridge into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

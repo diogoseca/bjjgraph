@@ -1,4 +1,4 @@
-// MUTANTS OF THE INTRODUCTION'S CORE (v1.427.0), neural/src/intro.src.js: each is one change of one claim of tests/intro_core.test.mjs and
+// MUTANTS OF THE INTRODUCTION'S CORE (v1.430.0), neural/src/intro.src.js: each is one change of one claim of tests/intro_core.test.mjs and
 // must turn that claim's test red. Every mutant runs in a folder of its own, so the tree is never touched. Run: node tests/artifacts/intro_core_mutants.mjs
 // What the browser shows is e2e/journeys/introduction.spec.ts, whose mutants stand in its own header.
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";

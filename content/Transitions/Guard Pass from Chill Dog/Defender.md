@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Chill Dog Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guard Pass from Chill Dog (defender): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee."
+description: "Against a Guard Pass from Chill Dog, keep their hand on the mat and hug your knee before changing grips. Turn on your hip and move your arm around their head."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Guard Pass from Chill Dog (defender): Keep the opposing hand on th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Chill Dog Defender",
-  "description": "Guard Pass from Chill Dog (defender): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee.",
+  "description": "Against a Guard Pass from Chill Dog, keep their hand on the mat and hug your knee before changing grips. Turn on your hip and move your arm around their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

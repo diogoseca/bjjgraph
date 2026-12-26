@@ -266,7 +266,7 @@ Defending the Baseball Bat Choke from Knee on Belly requires recognizing the thr
 - **When to use**: When the attacker lifts their knee to initiate the spinning finish — this brief moment of reduced pinning pressure is your last escape window
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Recover to closed guard or half guard, nullifying the choke even if grips remain because the attacker cannot complete the spin
-- **Risk**: If grips are already deep, the attacker may complete the choke from inside your guard
+- **Risk**: If grips are already deep, the attacker may complete the choke from inside your guard; if both sides of your neck are pressed, tap
 
 ### 4. Cross-face frame and bridge to disrupt base before grips are established
 
@@ -353,7 +353,7 @@ Partner alternates between standard KOB grip adjustments and Baseball Bat Choke 
 Partner inserts first collar grip at 50% speed while bottom player practices immediate two-on-one grip strip. Focus on peeling fingers from collar fabric and redirecting the hand away from the collar. 20 reps per side.
 
 **Spin Escape Timing** - Hip escaping during the transition moment when the knee lifts for the spin
-Partner establishes double grips and initiates slow spin. Bottom player reads the knee lift and practices hip escape to guard recovery during the transition window. Gradually increase spin speed as timing improves.
+Partner establishes double grips and initiates slow spin. Bottom player reads the knee lift and practices hip escape to guard recovery during the transition window. The spin stays slow, and you tap as soon as the collar closes.
 
 **Full Defense Under Pressure** - Integrating recognition, grip prevention, and escape under full resistance
 Live positional rounds starting from Knee on Belly. Partner attempts Baseball Bat Choke with full intent. Bottom player practices the complete defensive sequence from recognition through escape or tap. 3-minute rounds with role switching.

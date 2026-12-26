@@ -4,7 +4,7 @@
 
 ---
 title: "Hindu Control to Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The bottom Hindu Control holder uses the taught kick-through response to establish a leg triangle around the neck and one arm, stopping at control before a separate finish."
+description: "In Hindu Control to Triangle, take all finishing pressure off the neck first. Support your raised knee with the hip angle, kick through and close your legs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindu Control to Triangle Attacker",
-  "description": "The bottom Hindu Control holder uses the taught kick-through response to establish a leg triangle around the neck and one arm, stopping at control before a separate finish.",
+  "description": "In Hindu Control to Triangle, take all finishing pressure off the neck first. Support your raised knee with the hip angle, kick through and close your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

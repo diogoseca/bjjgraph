@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Escape from Rodeo Ride in BJJ. Learn to recognize escape attempts, maintain rider control, and counter with back control transitions from Rodeo Ride top."
+description: "To stop the Escape from Rodeo Ride, regrip the near arm as soon as it slips and keep your hips tight. The space they make to get out is room for your hooks."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the Escape from Rodeo Ride in BJJ. Learn to recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Rodeo Ride Defender",
-  "description": "Defend against the Escape from Rodeo Ride in BJJ. Learn to recognize escape attempts, maintain rider control, and counter with back control transitions from Rodeo Ride top.",
+  "description": "To stop the Escape from Rodeo Ride, regrip the near arm as soon as it slips and keep your hips tight. The space they make to get out is room for your hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

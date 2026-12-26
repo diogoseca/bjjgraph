@@ -98,7 +98,7 @@
       "Maintain constant hip pressure throughout the transition to prevent space creation",
       "The leg drag position already controls the hips—use this control as the foundation for mount entry",
       "Step over with your far leg first while maintaining shoulder pressure to prevent opponent from sitting up",
-      "Your near knee slides across the opponent's belly as you complete the transition",
+      "Your near knee stays tight against their near side as you complete the transition",
       "Keep your weight forward during the step-over to prevent the opponent from bridging you off",
       "The transition must be continuous—any pause allows the opponent to insert frames or escape",
       "Settle your weight low on the mount immediately to prevent elbow-knee escape attempts"
@@ -132,8 +132,8 @@
       },
       {
         "step_number": 5,
-        "action": "Slide near knee across belly",
-        "description": "As your far leg establishes position, slide your near knee across the opponent's abdomen to complete the mount. Your knee should travel along their belly rather than leaving space that would allow a knee shield insertion. Maintain forward pressure throughout."
+        "action": "Close the near knee in tight",
+        "description": "As your far leg establishes position, close your near knee in tight against their near side to complete the mount. Your knee should travel along their belly rather than leaving space that would allow a knee shield insertion. Maintain forward pressure throughout."
       },
       {
         "step_number": 6,
@@ -149,7 +149,7 @@
         "targets_outcome": "Leg Drag Control/Top"
       },
       {
-        "counter": "Opponent inserts a knee shield as you attempt to slide your near knee across",
+        "counter": "Opponent inserts a knee shield as you step your far leg across",
         "effectiveness": "Medium",
         "your_response": "If you feel a knee entering, immediately redirect to knee on belly or backstep to re-establish leg drag. Do not force the mount against an established knee shield—this wastes energy and creates scramble opportunities.",
         "targets_outcome": "Half Guard/Bottom"
@@ -198,7 +198,7 @@
       {
         "phase": "Week 1-2",
         "focus": "Basic mechanics",
-        "description": "Practice the step-over movement from static leg drag control with a compliant partner. Focus on the sequence: maintain pressure, far leg steps over, near knee slides across. Repeat until the movement feels natural and continuous."
+        "description": "Practice the step-over movement from static leg drag control with a compliant partner. Focus on the sequence: maintain pressure, far leg steps over, near knee closes in tight. Repeat until the movement feels natural and continuous."
       },
       {
         "phase": "Week 3-4",
@@ -288,7 +288,7 @@
         }
       },
       {
-        "question": "Your opponent inserts a knee shield as you slide your near knee across—what is the correct response?",
+        "question": "Your opponent inserts a knee shield as you step your far leg across—what is the correct response?",
         "answer": "Do not force the mount against an established knee shield. Instead, redirect immediately to knee on belly by posting your knee on their belly while maintaining upper body control, or backstep to re-establish leg drag position. Fighting through a knee shield wastes energy and creates scramble opportunities that favor the bottom player.",
         "answer_line": "Redirect to knee-on-belly",
         "distractors": {
@@ -299,7 +299,8 @@
           "trap": [
             "Force the knee through shield"
           ]
-        }
+        },
+        "id": "9c896be0"
       },
       {
         "question": "How do you decide between transitioning to mount versus following to back control from leg drag?",
@@ -394,7 +395,7 @@
         "when_to_use": "The moment you feel the opponent release leg control or begin lifting their far leg to step over—timing is critical, act on the first cue",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You recover half guard with knee shield established, completely nullifying the mount attempt and returning to a playable guard position",
-        "risk": "If timed too late, the passer's near knee is already across your belly and your knee shield gets trapped underneath, worsening your position"
+        "risk": "If timed too late, the passer's far leg is already across your belly and your knee shield gets trapped underneath, worsening your position"
       },
       {
         "action": "Frame on the passer's shoulder and hip with both arms while hip escaping away to create distance and prevent them from completing the step-over",

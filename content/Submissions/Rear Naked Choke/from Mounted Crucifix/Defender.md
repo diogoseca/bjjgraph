@@ -39,7 +39,7 @@ description: "Defensive guide for surviving and escaping the rear naked choke fr
     {
       "@type": "HowToStep",
       "name": "Two-hand grip fight on choking arm before figure-four lock completes",
-      "text": "If one arm is partially free and the choking arm has entered beneath your chin but the figure-four is not yet locked If successful: Prevents the figure-four lock from completing, keeping the choke ineffective and creating an extended grip battle that favors the defender's endurance",
+      "text": "If one arm is partially free and the choking arm has entered beneath your chin but the figure-four is not yet locked If successful: Prevents the figure-four lock from completing, keeping the choke ineffective and buying the time to free the other arm",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defensive guide for surviving and escaping the rear naked choke fr
       "name": "Why tap as soon as the figure-four locks from mounted crucifix in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four lock completes behind your head with the choking arm deep across both carotids, the blood choke finishes in approximately 4-10 seconds. From mounted crucifix, you have no hands available to fight the grip. Unconsciousness from bilateral carotid compression occurs suddenly without gradual warning - you feel fine one moment and are unconscious the next. In training, tapping at grip completion rather than full squeeze prevents the risk of being caught by this rapid onset."
+        "text": "Once the figure-four lock completes behind your head with the choking arm deep across both carotids, the blood choke finishes in approximately 4-10 seconds. From mounted crucifix, you have no hands available to fight the grip. Unconsciousness from bilateral carotid compression occurs suddenly without gradual warning - you feel fine one moment and are unconscious the next. Your hands are trapped, so tap with your voice or a foot. Tapping at grip completion rather than full squeeze prevents the risk of being caught by this rapid onset."
       }
     },
     {
@@ -194,7 +194,7 @@ Defending the rear naked choke from mounted crucifix is one of the most challeng
 - Accept inferior positions like turtle or half guard if they allow arm freedom and neck safety
 - Conserve energy for critical escape windows rather than continuous ineffective bridging
 - Turn toward the choking arm side to reduce leverage rather than away which exposes the neck further
-- Tap early in training - this choke from mounted crucifix completes extremely quickly once the grip locks
+- Tap early - this choke from mounted crucifix completes extremely quickly once the grip locks
 
 
 </section>
@@ -219,7 +219,7 @@ Defending the rear naked choke from mounted crucifix is one of the most challeng
 - **When to use**: When opponent releases one hand from positional control to begin threading the choke, creating a momentary balance vulnerability
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Disrupts opponent's base and may create enough space for arm extraction and guard recovery, potentially reversing to closed guard
-- **Risk**: Uses significant energy and if bridge fails you are exhausted with the same positional disadvantage plus opponent may accelerate the choke
+- **Risk**: Uses significant energy and if bridge fails you are exhausted with the same positional disadvantage plus opponent may accelerate the choke; when it locks, tap with your voice or a foot
 
 ### 3. Hip rotation and arm extraction during choke setup
 
@@ -232,8 +232,8 @@ Defending the rear naked choke from mounted crucifix is one of the most challeng
 
 - **When to use**: If one arm is partially free and the choking arm has entered beneath your chin but the figure-four is not yet locked
 - **Targets**: [[Positions/Mount/Mounted Crucifix]]
-- **If successful**: Prevents the figure-four lock from completing, keeping the choke ineffective and creating an extended grip battle that favors the defender's endurance
-- **Risk**: Only viable if at least one arm has mobility - engaging in grip fight without arm freedom is impossible
+- **If successful**: Prevents the figure-four lock from completing, keeping the choke ineffective and buying the time to free the other arm
+- **Risk**: Only viable if at least one arm has mobility - engaging in grip fight without arm freedom is impossible; when the figure-four locks, tap with your voice or a foot
 
 
 
@@ -295,7 +295,7 @@ Execute a well-timed explosive bridge during the attacker's grip transition phas
 ### 5. Waiting too long to tap once the figure-four grip is fully locked behind the head
 
 - **Consequence**: The blood choke from mounted crucifix completes in seconds once fully locked. Waiting for the squeeze to feel unbearable risks unconsciousness, which occurs suddenly without gradual warning.
-- **Correction**: In training, tap as soon as the full figure-four locks if you have no immediate escape. The choke is mechanically complete at that point. Develop recognition to tap at grip completion rather than full compression.
+- **Correction**: Tap as soon as the full figure-four locks. The choke is mechanically complete at that point. Develop recognition to tap at grip completion rather than full compression.
 
 
 
@@ -317,7 +317,7 @@ Partner maintains mounted crucifix with 30-50% leg pressure. Defender practices 
 Partner applies choke with moderate resistance. Defender chains chin protection into arm extraction into mount escape to guard recovery. Practice timing bridges to partner's grip transitions. Build the complete defensive sequence from recognition through escape at increasing resistance levels.
 
 **Phase 4 - Full Resistance Positional Sparring** - Applying defensive skills against fully resisting attacker from mounted crucifix
-Start in mounted crucifix with partner attacking RNC at full intensity. Defender applies all learned defensive skills under pressure. Develop the composure and timing needed to survive and escape when all techniques are being applied against active resistance. Track escape success rate to measure improvement.
+Start in mounted crucifix with partner attacking at full speed up to the grip and closing the RNC slowly. Tap with your voice or a foot when it locks. Defender applies all learned defensive skills under pressure. Develop the composure and timing needed to escape when all techniques are being applied against active resistance. Track escape success rate to measure improvement.
 
 
 

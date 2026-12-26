@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to Mission Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Crackhead Control to Mission Control (defender): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem."
+description: "In Crackhead Control to Mission Control one leg comes down, but a high shin stays. Keep your elbows in, stay balanced and do not reach between the legs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to Mission Control Defender",
-  "description": "Crackhead Control to Mission Control (defender): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+  "description": "In Crackhead Control to Mission Control one leg comes down, but a high shin stays. Keep your elbows in, stay balanced and do not reach between the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

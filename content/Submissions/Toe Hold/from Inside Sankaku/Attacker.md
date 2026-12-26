@@ -51,13 +51,13 @@ description: "The Toe Hold from Inside Sankaku attacks when they hide the heel. 
     {
       "@type": "HowToStep",
       "name": "Apply rotational pressure",
-      "text": "Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt.",
+      "text": "Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt.",
       "position": 6
     },
     {
       "@type": "HowToStep",
-      "name": "Increase pressure incrementally",
-      "text": "Gradually increase rotational pressure over five to seven seconds minimum, allowing the opponent clear opportunity to recognize the submission threat and tap before any structural damage occurs to the ankle or foot.",
+      "name": "Take up the slack, then hold",
+      "text": "Gradually increase rotational pressure over five to seven seconds minimum, only until the slack is gone; then hold there and wait for the tap. The ankle and foot can be damaged before it hurts.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "The Toe Hold from Inside Sankaku attacks when they hide the heel. 
       "name": "Which breaking-point signs tell you the toe hold is near causing structural damage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You will feel a sudden decrease in resistance as the opponent's ankle reaches its end range of rotation. The foot begins to feel loose and you may feel small pops from the metatarsal joints. At this point, the submission is extremely close to causing structural damage. If the opponent has not tapped, hold the position without adding further pressure and verbally communicate with them to check if they want to continue."
+        "text": "You will feel a sudden decrease in resistance as the opponent's ankle reaches its end range of rotation. The foot begins to feel loose and you may feel small pops from the metatarsal joints. At this point, the submission is extremely close to causing structural damage. If you feel any of this, let go at once, whether they have tapped or not. Your own stop belongs earlier: at the first resistance hold and wait for the tap."
       }
     },
     {
@@ -296,8 +296,8 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 3. **Establish figure-four lock**: Thread your far hand under the opponent's foot and grip your own wrist, creating the figure-four configuration that locks the foot in place and prevents the opponent from pulling their toes free of your control. (Timing: 1-2 seconds)
 4. **Position the wrist blade**: Adjust your near-side wrist so the blade of your forearm sits firmly against the ball of the foot, creating the fulcrum point where rotational force will concentrate during the finishing sequence. (Timing: 1 second)
 5. **Tighten core connection**: Pull the captured foot tight against your chest and abdomen, eliminating all slack in the grip chain and bringing the attack close to your centerline for maximum leverage and rotational control. (Timing: 1 second)
-6. **Apply rotational pressure**: Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt. (Timing: 3-5 seconds gradual increase)
-7. **Increase pressure incrementally**: Gradually increase rotational pressure over five to seven seconds minimum, allowing the opponent clear opportunity to recognize the submission threat and tap before any structural damage occurs to the ankle or foot. (Timing: 5-7 seconds minimum)
+6. **Apply rotational pressure**: Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt. (Timing: 3-5 seconds gradual increase)
+7. **Take up the slack, then hold**: Gradually increase rotational pressure over five to seven seconds minimum, only until the slack is gone; then hold there and wait for the tap. The ankle and foot can be damaged before it hurts. (Timing: 5-7 seconds minimum)
 
 
 </section>
@@ -322,9 +322,9 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 <p class="section-subtitle">How might your opponent defend against Toe Hold from Inside Sankaku?</p>
 
 - **Straighten and boot the trapped leg to create distance and relieve rotational pressure on the ankle** (Effectiveness: High) - Your Response: Tighten Inside Sankaku leg configuration by squeezing knees together and driving hips forward to prevent extension. Use your outside leg to press down on their thigh above the knee. → Leads to [[Positions/Inside Sankaku]]
-- **Rotate entire body in the direction of the toe hold twist to neutralize the torque on the ankle joint** (Effectiveness: Medium) - Your Response: Follow their rotation and increase your own rotational pressure proportionally. If they rotate far enough, transition to the inside heel hook as their heel becomes exposed from the rotation. → Leads to [[Positions/Inside Sankaku]]
+- **Rotate entire body in the direction of the toe hold twist to neutralize the torque on the ankle joint** (Effectiveness: Medium) - Your Response: Follow their rotation with your body and hold the foot without turning it any further: their own turn already loads the ankle. If they rotate far enough, transition to the inside heel hook as their heel becomes exposed from the rotation. → Leads to [[Positions/Inside Sankaku]]
 - **Use both hands to strip the figure-four grip by prying fingers off the toes and breaking the wrist connection** (Effectiveness: Medium) - Your Response: Pinch elbows tighter to your ribcage and bury the foot deeper against your chest. If they commit both hands to grip fighting, their upper body defense is compromised for potential position changes. → Leads to [[Positions/Inside Sankaku]]
-- **Hip escape explosively backward to extract the trapped leg from Inside Sankaku entirely and recover to guard** (Effectiveness: High) - Your Response: Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance, prioritize maintaining the toe hold grip - the entanglement may loosen but the submission can still finish if the grip holds. → Leads to [[Positions/Closed Guard]]
+- **Hip escape explosively backward to extract the trapped leg from Inside Sankaku entirely and recover to guard** (Effectiveness: High) - Your Response: Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance or pull hard, let the foot go and rebuild the position: their own pull already twists the ankle. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -379,7 +379,7 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 Practice securing the toe hold grip on a stationary partner's foot. Focus on hand placement across the metatarsals, wrist blade positioning, and figure-four lock mechanics. No pressure application during this phase - build grip muscle memory only.
 
 **Controlled Application** - Pressure calibration and safety awareness
-With an established grip on a cooperative partner, practice extremely slow pressure application. Partner taps at first sign of discomfort. Develop feel for the submission mechanics, safe application speed, and the rotational range before structural damage.
+With an established grip on a cooperative partner, practice extremely slow pressure application. Partner taps at first sign of discomfort. Develop feel for the submission mechanics, safe application speed, and the point where the slack ends, where you always stop.
 
 **Chain Drilling** - Heel hook to toe hold transition flow
 Flow drill alternating between inside heel hook and toe hold based on partner's defensive reactions. When partner hides heel, transition to toe hold. When partner defends toes, return to heel hook. Build pattern recognition for when to switch attacks.

@@ -57,7 +57,7 @@ description: "Your shoulder lock grip in Williams Guard feeds straight into the 
     {
       "@type": "HowToStep",
       "name": "Extend hips to finish",
-      "text": "With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly and progressively, giving the opponent time to recognize the position and tap. Never jerk or spike—the mechanical advantage in belly down is enormous.",
+      "text": "With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "Your shoulder lock grip in Williams Guard feeds straight into the 
       "name": "From Williams Guard they clasp a prayer grip to resist extension—what adjustment do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintain the belly down position and tighten your knee squeeze around their upper arm. Attack the prayer grip by peeling the top hand's fingers, or rotate your body slightly toward their thumb side to break the grip structure through angular pressure rather than pulling straight. You can also walk your hips slightly higher on the arm to increase leverage. The belly down position gives you time and stability to systematically break the grip without losing position."
+        "text": "Maintain the belly down position and tighten your knee squeeze around their upper arm. Attack the prayer grip by peeling the top hand's fingers, or rotate your body slightly toward their thumb side to break the grip structure through angular pressure rather than pulling straight. The moment the grip opens, stop: the arm must not shoot straight. You can also walk your hips slightly higher on the arm to increase leverage. The belly down position gives you time and stability to systematically break the grip without losing position."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking with the belly down armbar from Williams Guard capitalizes on the arm 
 4. **Transition to wrist control**: As your leg crosses their face, smoothly transfer from the figure-four shoulder lock grip to a two-on-one wrist control, securing the arm at the wrist with both hands. This grip change must happen without creating any gap in control—slide your hands along the arm rather than releasing and regripping. (Timing: 1 second)
 5. **Rotate belly down**: Begin rotating your entire body toward the prone position by driving your hips over the controlled arm. Use your legs to generate rotational momentum while keeping the arm trapped between your thighs. Continue the rotation until you are face down with the opponent's arm secured between your legs and pulled tight to your chest. (Timing: 1-2 seconds)
 6. **Squeeze knees and align hips**: In the prone position, pinch your knees tightly around the opponent's upper arm just above the elbow. Position your hips directly over the back of their elbow joint. Pull their wrist to your chest with both hands to remove any slack. Your body weight should be settled and stable before applying extension. (Timing: 1 second)
-7. **Extend hips to finish**: With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly and progressively, giving the opponent time to recognize the position and tap. Never jerk or spike—the mechanical advantage in belly down is enormous. (Timing: 2-4 seconds, progressive)
+7. **Extend hips to finish**: With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous. (Timing: 2-4 seconds, progressive)
 
 
 </section>
@@ -302,9 +302,9 @@ Attacking with the belly down armbar from Williams Guard capitalizes on the arm 
 
 <p class="section-subtitle">How might your opponent defend against Belly Down Armbar from Williams Guard?</p>
 
-- **Opponent clasps hands together in a prayer grip or hitchhiker defense to prevent arm extension** (Effectiveness: High) - Your Response: Maintain belly down position and squeeze knees tighter. Use both hands to peel the clasped grip by attacking the top hand fingers. Alternatively, rotate slightly toward their thumb side to break the grip structure using angular pressure rather than straight pulling force. → Leads to [[Positions/Williams Guard]]
+- **Opponent clasps hands together in a prayer grip or hitchhiker defense to prevent arm extension** (Effectiveness: High) - Your Response: Maintain belly down position and squeeze knees tighter. Use both hands to peel the clasped grip by attacking the top hand fingers. Alternatively, rotate slightly toward their thumb side to break the grip structure using angular pressure rather than straight pulling force. The moment the grip opens, stop: the arm must not shoot straight. → Leads to [[Positions/Williams Guard]]
 - **Opponent stacks forward and drives weight into you during the rotation to prevent belly down completion** (Effectiveness: Medium) - Your Response: Use their forward momentum to accelerate your rotation rather than fighting it. Their stack actually helps you complete the belly down transition faster. Keep the arm controlled and let their drive carry you through the rotation to the prone finishing position. → Leads to [[Positions/Williams Guard]]
-- **Opponent rolls through the rotation to end up on top and extract their arm during the scramble** (Effectiveness: Medium) - Your Response: If they begin rolling, follow their momentum and maintain wrist control. You can transition to a standard armbar position from the roll or switch to omoplata if the arm angle changes. The key is never releasing the wrist during any scramble. → Leads to [[Positions/Side Control]]
+- **Opponent rolls through the rotation to end up on top and extract their arm during the scramble** (Effectiveness: Medium) - Your Response: If they begin rolling, follow their momentum and maintain wrist control. You can transition to a standard armbar position from the roll or switch to omoplata if the arm angle changes. Hold the wrist through the scramble but let the arm bend, and extend slowly only once you both lie still. → Leads to [[Positions/Side Control]]
 - **Opponent postures up aggressively before the leg crosses their face to prevent the armbar setup** (Effectiveness: High) - Your Response: If they posture before your leg crosses, abort the belly down attempt and use the shoulder lock pressure to transition to an omoplata or triangle instead. Their posture creates the hip space you need for these alternative attacks from Williams Guard. → Leads to [[Positions/Williams Guard]]
 
 

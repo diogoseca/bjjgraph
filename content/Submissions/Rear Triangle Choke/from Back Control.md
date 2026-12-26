@@ -232,7 +232,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 
 - **Applying full pressure immediately without giving partner time to tap**
   - Consequence: Risk of causing unconsciousness or serious injury before partner can signal tap
-  - Correction: Always apply pressure slowly and progressively over minimum 4-6 seconds in training. Watch for tap signals continuously and release immediately upon any signal.
+  - Correction: Always apply pressure slowly and progressively over minimum 4-6 seconds. Watch for tap signals continuously and release immediately upon any signal.
 
 - **Attempting triangle without first establishing strong back control**
   - Consequence: Losing dominant position entirely, allowing opponent to escape or reverse position
@@ -260,7 +260,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 
 - When the attacker shifts hips for the leg-over entry, immediately turn toward them to deny the angle and prevent leg insertion
 
-- If the triangle locks, prioritize posture by driving your trapped shoulder into the attacker and extending your spine to create space
+- If the triangle locks, make one try: drive your trapped shoulder into the attacker and straighten up; once both sides of your neck are pressed, tap
 
 - Work the trapped arm toward your hip to extract it from the triangle rather than pulling it straight out which tightens the choke
 
@@ -286,7 +286,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 ### Escape Paths
 
 
-- Turn into the attacker during or after triangle lock to convert rear triangle to front triangle position, then apply standard triangle escapes (posture, stack, arm extraction)
+- Turn into the attacker as the triangle locks, before it chokes, to convert rear triangle to front triangle position, then apply standard triangle escapes (posture, stack, arm extraction)
 
 - Extract trapped arm by walking it toward your hip using small incremental movements while maintaining posture, reducing the triangle to a weak head-only squeeze that can be peeled open
 

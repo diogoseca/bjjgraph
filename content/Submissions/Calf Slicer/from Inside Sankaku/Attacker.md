@@ -51,7 +51,7 @@ description: "A booted or hidden heel opens the Calf Slicer from Inside Sankaku.
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Finishing Pressure",
-      "text": "Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. Monitor your partner's response and release immediately upon any tap signal.",
+      "text": "Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. At firm resistance, hold there and wait for the tap, and release immediately when it comes.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "A booted or hidden heel opens the Calf Slicer from Inside Sankaku.
       "name": "How fast should you apply the calf slicer in training, and what happens if you go too fast?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer produces intense pain very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage."
+        "text": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer can do damage very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "A booted or hidden heel opens the Calf Slicer from Inside Sankaku.
       "name": "Your opponent rolls toward you to relieve calf slicer pressure — what submission becomes available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent rolls toward you to change the compression angle, their heel typically rotates toward your centerline, directly exposing the inside heel hook. Follow their roll while maintaining hip connection and transition your hands from the ankle grip to a heel hook configuration. This creates the core dilemma of the position — escaping the calf slicer by rolling feeds the inside heel hook, and defending the heel hook by straightening feeds the calf slicer."
+        "text": "When the opponent rolls toward you to change the compression angle, their heel typically rotates toward your centerline, directly exposing the inside heel hook. Follow their roll while maintaining hip connection and transition your hands from the ankle grip to a heel hook configuration. This creates the core dilemma of the position — escaping the calf slicer by rolling feeds the inside heel hook, and defending the heel hook by keeping the knee bent feeds the calf slicer."
       }
     },
     {
@@ -276,7 +276,7 @@ The calf slicer from inside sankaku represents one of the most effective seconda
 - Control the ankle with both hands to prevent the opponent from straightening or retracting their leg out of the compression
 - Generate compression by extending hips forward while pulling the foot toward your chest, creating opposing forces against the shin fulcrum
 - Chain the calf slicer with heel hook attempts to create genuine dilemmas where defending one attack exposes the other
-- Apply pressure gradually in training — the calf slicer produces pain faster than most opponents expect
+- Apply pressure gradually in training — the slicer can tear the calf before pain gives a warning
 
 
 </section>
@@ -309,7 +309,7 @@ The calf slicer from inside sankaku represents one of the most effective seconda
 3. **Secure Ankle Control**: Establish a firm two-on-one grip on the opponent's ankle or foot, clasping your hands together with the foot pulled toward your chest. Tuck their foot into your armpit for maximum control and to prevent them from kicking free or retracting the trapped limb. (Timing: Simultaneous with or immediately following shin placement)
 4. **Tighten the Figure-Four Anchor**: Squeeze your outside leg crossing over your inside leg to reinforce the sankaku configuration. This triangle lock holds the entire structure together and prevents the opponent from simply sliding their leg out during the finishing attempt. The tighter the figure-four, the more effective the compression. (Timing: Continuous — maintain tension throughout the entire finishing sequence)
 5. **Extend Hips and Pull Ankle**: Drive your hips forward into the entanglement while simultaneously pulling the opponent's ankle toward your chest with both hands. These opposing forces create the fulcrum compression, crushing the calf muscle against the hard edge of your shin bone. Coordinate both movements simultaneously for maximum effect. (Timing: 3-5 seconds — build pressure gradually and steadily)
-6. **Apply Controlled Finishing Pressure**: Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. Monitor your partner's response and release immediately upon any tap signal. (Timing: 5-7 seconds minimum application in training — never spike or jerk the pressure)
+6. **Apply Controlled Finishing Pressure**: Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. At firm resistance, hold there and wait for the tap, and release immediately when it comes. (Timing: 5-7 seconds minimum application in training — never spike or jerk the pressure)
 
 
 </section>
@@ -391,7 +391,7 @@ The calf slicer from inside sankaku represents one of the most effective seconda
 Practice threading the shin behind the knee crease from inside sankaku with a fully cooperative partner. Focus on precise tibia-on-popliteal-fossa placement, two-on-one grip establishment, and slow controlled compression. Drill 20 repetitions per side.
 
 **Phase 2 — Transition Chain Drilling** - Heel hook to calf slicer flow
-Start by attacking the inside heel hook. When your partner defends by straightening or hiding their heel, transition to the calf slicer. Then reverse — start the calf slicer, and when they defend, transition back to heel hook. Build the automatic reaction to defensive patterns.
+Start by attacking the inside heel hook. When your partner defends by bending the knee to hide their heel, transition to the calf slicer. Then reverse — start the calf slicer, and when they defend, transition back to heel hook. Build the automatic reaction to defensive patterns.
 
 **Phase 3 — Positional Sparring** - Live application with progressive resistance
 Begin in established inside sankaku with your partner providing 50% resistance. Work to identify openings for the calf slicer within the live exchange. Partner gradually increases resistance over sessions as your recognition and timing sharpen.

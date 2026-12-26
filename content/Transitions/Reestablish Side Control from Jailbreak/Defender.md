@@ -4,7 +4,7 @@
 
 ---
 title: "Reestablish Side Control from Jailbreak Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against Side Control reestablishment from Jailbreak. Complete guide to maintaining jailbreak escape momentum, countering top pressure, and recovering guard when the escape is shut down."
+description: "Reestablish Side Control from Jailbreak is the top player's answer to your roll. Keep the underhook, push off with your free leg and go as they lean forward."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against Side Control reestablishment from Jailbreak. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reestablish Side Control from Jailbreak Defender",
-  "description": "Defend against Side Control reestablishment from Jailbreak. Complete guide to maintaining jailbreak escape momentum, countering top pressure, and recovering guard when the escape is shut down.",
+  "description": "Reestablish Side Control from Jailbreak is the top player's answer to your roll. Keep the underhook, push off with your free leg and go as they lean forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

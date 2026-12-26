@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive guide for surviving and escaping the Gift Wrap from Back transition. Learn recognition cues, arm recovery mechanics, and escape timing from this dangerous position."
+description: "The Gift Wrap from Back wants one of your arms. Keep your elbows on your ribs, peel the hand off your forearm, and bridge out as they open the seatbelt."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap from Back Defender",
-  "description": "Defensive guide for surviving and escaping the Gift Wrap from Back transition. Learn recognition cues, arm recovery mechanics, and escape timing from this dangerous position.",
+  "description": "The Gift Wrap from Back wants one of your arms. Keep your elbows on your ribs, peel the hand off your forearm, and bridge out as they open the seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

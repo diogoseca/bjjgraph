@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the hip escape from Ushiro Kesa Gatame. Learn to recognize shrimping attempts, maintain pin pressure, and capitalize on failed escapes to advance to mount."
+description: "Escape Ushiro Kesa Gatame relies on small shrimps. Walk your hips after each one and keep your chest forward; when a gap opens, step over to mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the hip escape from Ushiro Kesa Gatame. Learn to re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Ushiro Kesa Gatame Defender",
-  "description": "Defend against the hip escape from Ushiro Kesa Gatame. Learn to recognize shrimping attempts, maintain pin pressure, and capitalize on failed escapes to advance to mount.",
+  "description": "Escape Ushiro Kesa Gatame relies on small shrimps. Walk your hips after each one and keep your chest forward; when a gap opens, step over to mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

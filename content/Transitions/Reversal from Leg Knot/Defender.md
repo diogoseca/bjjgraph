@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Leg Knot Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Reversal from Leg Knot as the top player. Maintain base during leg lock attacks, recognize reversal indicators, and counter-advance to Saddle position."
+description: "Watch their free leg, as it warns you of the Reversal from Leg Knot. Stay low and centered, keep one hand free to post and squeeze your knees when they turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Reversal from Leg Knot as the top player. Maintain base
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Leg Knot Defender",
-  "description": "Defend the Reversal from Leg Knot as the top player. Maintain base during leg lock attacks, recognize reversal indicators, and counter-advance to Saddle position.",
+  "description": "Watch their free leg, as it warns you of the Reversal from Leg Knot. Stay low and centered, keep one hand free to post and squeeze your knees when they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

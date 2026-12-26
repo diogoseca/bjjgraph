@@ -20,7 +20,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "overview": "Although it lives in the submission category, the Omoplata from Guard earns its place in a serious guard game as a positional hub rather than a pure finishing hold. By threading a leg over the opponent's shoulder and trapping the arm against your hip, you force a dilemma: defend the shoulder lock and concede a sweep, or roll and surrender the back. The finish itself comes from rotating the shoulder past its range through forward hip extension while the leg triangle and hip-to-back connection deny every escape lane.\n\nWhat makes the Omoplata so valuable for the developing player is its connectivity. A well-defended Triangle flows into it, a posture-up defense opens the armbar, a forward roll becomes a sweep to mount, and a turn-away becomes a back take. This web of follow-ups means the position keeps paying dividends even when the tap never comes, which is why it remains a staple from blue belt through the black-belt competition scene. Mastery rewards hip mobility, precise angle creation, and the discipline to maintain offensive pressure from underneath rather than chasing a single outcome.",
+  "overview": "Although it lives in the submission category, the Omoplata from Guard earns its place in a serious guard game as a positional hub rather than a pure finishing hold. By threading a leg over the opponent's shoulder and trapping the arm against your hip, you force a dilemma: defend the shoulder lock and concede a sweep, or roll and surrender the back. The finish itself comes from turning the shoulder to the end of its range through slow forward hip extension while the leg triangle and hip-to-back connection deny every escape lane.\n\nWhat makes the Omoplata so valuable for the developing player is its connectivity. A well-defended Triangle flows into it, a posture-up defense opens the armbar, a forward roll becomes a sweep to mount, and a turn-away becomes a back take. This web of follow-ups means the position keeps paying dividends even when the tap never comes, which is why it remains a staple from blue belt through the black-belt competition scene. Mastery rewards hip mobility, precise angle creation, and the discipline to maintain offensive pressure from underneath rather than chasing a single outcome.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -176,7 +176,7 @@
     "setup_requirements": [
       "Establish closed guard or open guard with at least one sleeve grip and posture control",
       "Break opponent's posture forward to prevent them from stacking or posturing out",
-      "Control opponent's arm with same-side grip (right hand controls their right arm for right-side Omoplata)",
+      "Control opponent's arm with same-side grip (left hand controls their right arm for right-side Omoplata)",
       "Create angle by shifting hips away from the controlled arm side",
       "Have enough hip flexibility to swing leg over opponent's shoulder while maintaining guard connection",
       "Establish overhook or deep grip on controlled arm to prevent early extraction",
@@ -186,25 +186,25 @@
       {
         "step_number": 1,
         "action": "Establish initial control and break posture",
-        "description": "From closed guard or open guard, secure a same-side sleeve grip (right hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
+        "description": "From closed guard or open guard, secure a same-side sleeve grip (left hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
         "timing": "2-3 seconds to establish solid control"
       },
       {
         "step_number": 2,
-        "action": "Swim arm under for overhook control",
-        "description": "Release or adjust your gripping hand and swim your same-side arm underneath their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
+        "action": "Wrap arm over for overhook control",
+        "description": "Release or adjust your gripping hand and wrap your same-side arm over their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
         "timing": "1-2 seconds, must be quick before they posture"
       },
       {
         "step_number": 3,
         "action": "Create angle and swing leg over shoulder",
-        "description": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your left). Open your guard and swing your same-side leg (right leg for right-side Omoplata) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
+        "description": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your right). Open your guard and swing your same-side leg (left leg for their right arm) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
         "timing": "One fluid motion, 2-3 seconds"
       },
       {
         "step_number": 4,
         "action": "Establish leg triangle and hip connection",
-        "description": "Bring your opposite leg (left leg for right-side Omoplata) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
+        "description": "Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
         "timing": "2-3 seconds to secure triangle"
       },
       {
@@ -216,13 +216,13 @@
       {
         "step_number": 6,
         "action": "Extend hips forward to apply shoulder lock",
-        "description": "With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates external rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow.",
+        "description": "With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates internal rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow.",
         "timing": "3-5 seconds SLOW progressive pressure"
       },
       {
         "step_number": 7,
         "action": "Control far arm and prevent escape adjustments",
-        "description": "Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, you can ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back.",
+        "description": "Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, stop pushing your hips and ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back.",
         "timing": "Continuous throughout finish"
       }
     ],
@@ -230,7 +230,7 @@
       {
         "counter": "Rolling forward over their trapped shoulder to relieve pressure",
         "effectiveness": "High",
-        "your_response": "Recognize the roll early and ride with them while maintaining leg triangle and hip connection. As they roll, immediately take mount position or transition to their back. The roll attempt is actually a sweep opportunity - use your momentum to secure top position.",
+        "your_response": "Recognize the roll early and ride with them with the leg triangle closed but without pushing your hips. As they roll, immediately take mount position or transition to their back. The roll attempt is actually a sweep opportunity - use your momentum to secure top position.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -285,9 +285,9 @@
         "correction": "Your leg should swing over the meat of their shoulder with your calf across their upper back, not over their head. The contact point is their shoulder, not their neck. This lower position gives you better leverage and control."
       },
       {
-        "error": "Applying explosive or jerking motion during the finish in training",
+        "error": "Applying explosive or jerking motion during the finish",
         "consequence": "SEVERE RISK: Immediate rotator cuff tear, shoulder dislocation, or labrum damage without warning",
-        "correction": "CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. Competition finishing speed is never appropriate for training."
+        "correction": "CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. In competition too, build it slowly and hold at the first resistance."
       },
       {
         "error": "Not recognizing opponent's defensive roll and attempting to force finish",
@@ -370,7 +370,7 @@
       },
       {
         "question": "How is the omoplata both submission and sweep, and which defensive reactions create the sweep?",
-        "answer": "The Omoplata creates mechanical pressure that forces opponent into predictable reactions. When they feel shoulder pressure, most opponents will either roll forward over their trapped shoulder or turn away toward the trapped arm. The forward roll can be ridden to sweep to mount position while maintaining the leg triangle. The turning motion exposes their back for a back take. This dual-threat nature makes the Omoplata valuable even when the submission finish is low percentage - the position forces movement that creates scoring opportunities.",
+        "answer": "The Omoplata creates mechanical pressure that forces opponent into predictable reactions. When they feel shoulder pressure, most opponents will either roll forward over their trapped shoulder or turn away toward the trapped arm. The forward roll can be ridden to sweep to mount position with the leg triangle closed but without pushing your hips. The turning motion exposes their back for a back take. This dual-threat nature makes the Omoplata valuable even when the submission finish is low percentage - the position forces movement that creates scoring opportunities.",
         "safety_critical": false,
         "answer_line": "Roll gives sweep, turn gives back",
         "distractors": {
@@ -400,7 +400,7 @@
       },
       {
         "question": "Why is the omoplata especially dangerous for partners with prior shoulder injury or instability?",
-        "answer": "The Omoplata applies rotational force and external rotation pressure directly to the shoulder joint and rotator cuff complex, which are commonly injured areas in grappling. Partners with previous shoulder dislocations often have permanent instability and reduced tolerance for rotational pressure, meaning they can suffer re-injury with much less force than someone with healthy shoulders. Additionally, rotator cuff injuries may not be fully healed even after returning to training, and the Omoplata's specific pressure vector can re-tear partially healed tissue. Training partners must communicate shoulder injury history, and practitioners should avoid finishing Omoplatas on partners with shoulder issues.",
+        "answer": "The Omoplata applies rotational force and internal rotation pressure directly to the shoulder joint and rotator cuff complex, which are commonly injured areas in grappling. Partners with previous shoulder dislocations often have permanent instability and reduced tolerance for rotational pressure, meaning they can suffer re-injury with much less force than someone with healthy shoulders. Additionally, rotator cuff injuries may not be fully healed even after returning to training, and the Omoplata's specific pressure vector can re-tear partially healed tissue. Training partners must communicate shoulder injury history, and practitioners should avoid finishing Omoplatas on partners with shoulder issues.",
         "safety_critical": true,
         "answer_line": "Rotational force on the shoulder",
         "distractors": {
@@ -430,12 +430,12 @@
       },
       {
         "question": "What application speed and pressure are appropriate for the omoplata in training versus competition?",
-        "answer": "In training, the Omoplata finish must be applied slowly over a minimum of 3-5 seconds with progressive, gradual pressure. You should stop at light to moderate pressure as soon as you feel resistance - never finish fully in training. The goal is to allow your partner to recognize the position and tap early. In competition, faster application is acceptable but still must be controlled and progressive, not explosive or jerking. However, competition finishing speed and pressure are never appropriate for training, as they create severe injury risk (rotator cuff tear, dislocation) without adequate warning for the partner to tap.",
+        "answer": "In training, the Omoplata finish must be applied slowly over a minimum of 3-5 seconds with progressive, gradual pressure. You should stop at light to moderate pressure as soon as you feel resistance - never finish fully in training. The goal is to allow your partner to recognize the position and tap early. In competition the setup may be faster, but the pressure still builds slowly and you hold at the first firm resistance until the tap. A fast finish creates severe injury risk (rotator cuff tear, dislocation) without adequate warning to tap.",
         "safety_critical": true,
         "answer_line": "Apply slow, stop at resistance",
         "distractors": {
           "plausible": [
-            "Match competition speed always",
+            "Faster once the grip is tight",
             "Fast in training, slow in comp"
           ],
           "trap": [
@@ -445,9 +445,9 @@
       },
       {
         "question": "Which structures does the omoplata attack, and what sensations signal the breaking point?",
-        "answer": "The Omoplata primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule through forced external rotation and extension. Secondary stress is placed on the AC joint and labrum. The breaking point approaches when the defender feels deep rotational tension in the posterior shoulder, sharp pain at the joint line, and inability to further rotate the shoulder internally. The attacker should feel increased resistance to hip extension and may notice the defender's body starting to twist to relieve pressure - these are signals to stop in training.",
+        "answer": "The Omoplata primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule through forced internal rotation and extension. Secondary stress is placed on the AC joint and labrum. The breaking point is near when the shoulder cannot turn any further. The attacker feels increased resistance to hip extension and may notice the defender's body starting to twist to relieve pressure - these are signals to stop, hold, and wait for the tap. Sharp pain at the joint line comes late, so do not wait for it.",
         "safety_critical": true,
-        "answer_line": "Rotator cuff strain, sharp pain",
+        "answer_line": "Rotator cuff; shoulder stops turning",
         "distractors": {
           "plausible": [
             "Only bicep tension signals limit",
@@ -475,7 +475,7 @@
       },
       {
         "question": "What defines the omoplata's point of no escape, and how do you recognize your opponent passed it?",
-        "answer": "The point of no escape occurs when your leg triangle is fully secured with hips flush against their back, their trapped arm is bent at approximately 90 degrees with elbow past their hip line, and their far arm is controlled preventing the posting escape. Visual indicators include: opponent's face is turned toward the mat (not toward you), their trapped shoulder is already in external rotation, and their body weight has shifted forward onto their trapped side. At this point, even minimal hip extension creates submission pressure. In training, this is actually where you should stop - recognizing the submission is secured without needing to finish with pressure.",
+        "answer": "The point of no escape occurs when your leg triangle is fully secured with hips flush against their back, their trapped arm is bent at approximately 90 degrees with elbow past their hip line, and their far arm is controlled preventing the posting escape. Visual indicators include: opponent's face is turned toward the mat (not toward you), their trapped shoulder is already in internal rotation, and their body weight has shifted forward onto their trapped side. At this point, even minimal hip extension creates submission pressure. This is where you should stop - recognizing the submission is secured without needing to finish with pressure.",
         "safety_critical": false,
         "answer_line": "Legs locked, hips flush, face down",
         "distractors": {
@@ -490,7 +490,7 @@
       },
       {
         "question": "Your opponent stays flat defending the omoplata — what adjustments maximize pressure with control?",
-        "answer": "Against a flat, defensive opponent: First, ensure your leg over their shoulder is hooked deeply with your heel pulling toward their far armpit. Second, use your free hand to grab their far hip or belt and pull them toward you, preventing them from staying flat. Third, walk your hips even closer to eliminate any remaining space. Fourth, lean your torso forward over their back to add body weight to the rotation. Fifth, extend hips forward while simultaneously pulling their far hip, creating a twisting motion that amplifies shoulder rotation. The combination of hip extension, body weight, and the pulling action on their far side creates finishing pressure even against stubborn defenders.",
+        "answer": "Against a flat, defensive opponent: First, ensure your leg over their shoulder is hooked deeply with your heel pulling toward their far armpit. Second, use your free hand to grab their far hip or belt and pull them toward you, preventing them from staying flat. Third, walk your hips even closer to eliminate any remaining space. Fourth, lean your torso forward over their back to add body weight to the rotation. Fifth, extend hips forward while simultaneously pulling their far hip, creating a twisting motion that amplifies shoulder rotation. The combination of hip extension, body weight, and the pulling action on their far side creates finishing pressure even against stubborn defenders. Build it slowly, stop at the first firm resistance, hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Deepen hook, pull far hip in",
         "distractors": {
@@ -540,7 +540,7 @@
       "Opponent breaks your posture and begins shifting their hips to an angle while controlling your sleeve or wrist with an overhook - this is the initial setup phase indicating Omoplata entry",
       "You feel opponent's leg swinging upward and over your shoulder while their opposite leg hooks under your torso - this is the leg insertion phase and your last high-percentage escape window",
       "Opponent begins sitting up perpendicular to you while their legs squeeze your trapped arm against their hip - this signals they are establishing the finishing position and escape difficulty increases dramatically",
-      "Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap or execute emergency escape immediately",
+      "Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap immediately",
       "Opponent releases their closed guard and creates a significant hip angle while maintaining overhook control on one of your arms - pre-entry warning sign"
     ],
     "defensive_options": [
@@ -567,7 +567,7 @@
       },
       {
         "action": "Turn palm up and hitchhiker escape to reduce shoulder rotation",
-        "when_to_use": "When Omoplata is nearly locked and other escapes have failed - this is a last-resort technique that reduces immediate injury risk while you work to create an escape angle",
+        "when_to_use": "When the omoplata is nearly locked - one last try to create an escape angle; if the pressure stays, tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Reduce shoulder pressure enough to create time for forward roll or arm extraction",
         "risk": "Does not escape the position on its own - only buys time. If opponent recognizes and adjusts grip, they can re-establish full pressure. Must be combined with another escape."
@@ -593,7 +593,7 @@
       {
         "error": "Attempting to pull the arm out after the leg triangle is fully secured",
         "consequence": "The leg triangle creates a mechanical lock that makes arm extraction nearly impossible. Pulling aggressively against this lock can self-inflict shoulder strain and wastes energy while opponent establishes finishing position.",
-        "correction": "If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape."
+        "correction": "If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense, while your shoulder is not under pressure yet; once it is, tap. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape."
       },
       {
         "error": "Rolling forward without commitment or proper timing",
@@ -619,7 +619,7 @@
     "flashcards": [
       {
         "question": "What are the three defensive windows against the omoplata, and which offers the best escape odds?",
-        "answer": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where options narrow to emergency roll or tap. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability.",
+        "answer": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where only the tap is left. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability.",
         "safety_critical": false,
         "answer_line": "Before leg swings over is easiest",
         "distractors": {
@@ -649,7 +649,7 @@
       },
       {
         "question": "How does turning your palm up ease omoplata pressure, and why is it not an escape by itself?",
-        "answer": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying additional time before the tap threshold. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape.",
+        "answer": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying a moment, no more: if the pressure stays, tap. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape.",
         "safety_critical": true,
         "answer_line": "Palm up eases the pressure",
         "distractors": {
@@ -664,7 +664,7 @@
       },
       {
         "question": "What posture maintenance habits prevent the Omoplata from being initiated in the first place?",
-        "answer": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent threading under your arm. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs.",
+        "answer": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent wrapping their arm over yours. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs.",
         "safety_critical": false,
         "answer_line": "Keep head over hips, fight overhook",
         "distractors": {
@@ -694,7 +694,7 @@
       },
       {
         "question": "Which signals mean you should tap to a locked omoplata instead of continuing to escape?",
-        "answer": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve through any movement; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached.",
+        "answer": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve at once; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached.",
         "safety_critical": true,
         "answer_line": "Shoulder pressure you can't relieve",
         "distractors": {
@@ -782,7 +782,7 @@
     },
     {
       "variation_name": "Omoplata Sweep to Mount",
-      "description": "When opponent begins to roll forward to escape the shoulder pressure, maintain your leg triangle and ride their roll. As they complete the forward roll, you end up in mount position with excellent control.",
+      "description": "When opponent begins to roll forward to escape the shoulder pressure, keep your leg triangle closed, stop pushing your hips and ride their roll. As they complete the forward roll, you end up in mount position with excellent control.",
       "when_to_use": "Deploy when opponent attempts the forward roll defense, which is their most common escape. Instead of preventing the roll, encourage it and follow through to secure mount. This sweep is often higher percentage than the submission finish."
     }
   ]

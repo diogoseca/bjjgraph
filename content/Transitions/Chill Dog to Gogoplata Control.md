@@ -4,7 +4,7 @@
 
 ---
 title: "Chill Dog to Gogoplata Control | BJJ Technique | BJJ Graph"
-description: "The bottom Chill Dog holder uses the cleared-neck angle to establish a shin-under-chin Gogoplata enclosure, stopping at controlled setup before any separate finish."
+description: "Chill Dog to Gogoplata Control moves the bottom player's shin under the opponent's chin. The neck is already cleared, and it ends in control, not a finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chill Dog to Gogoplata Control",
-  "description": "The bottom Chill Dog holder uses the cleared-neck angle to establish a shin-under-chin Gogoplata enclosure, stopping at controlled setup before any separate finish.",
+  "description": "Chill Dog to Gogoplata Control moves the bottom player\u0027s shin under the opponent\u0027s chin. The neck is already cleared, and it ends in control, not a finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

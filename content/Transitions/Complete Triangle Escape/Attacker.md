@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Triangle Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the complete triangle escape as the trapped practitioner. Step-by-step guide covering stacking pressure, circular stepping, arm extraction, and guard engagement."
+description: "For the Complete Triangle Escape, pin your trapped elbow to your ribs with a hand on their hip and knees wide. Stack, circle and draw the arm out elbow first."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Triangle Escape Attacker",
-  "description": "Execute the complete triangle escape as the trapped practitioner. Step-by-step guide covering stacking pressure, circular stepping, arm extraction, and guard engagement.",
+  "description": "For the Complete Triangle Escape, pin your trapped elbow to your ribs with a hand on their hip and knees wide. Stack, circle and draw the arm out elbow first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

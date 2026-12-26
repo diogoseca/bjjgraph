@@ -51,7 +51,7 @@ description: "For a Heel Hook from Inside Ashi-Garami, your inside leg stays acr
     {
       "@type": "HowToStep",
       "name": "Complete the finish with bridge and rotation",
-      "text": "Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to the rotational pressure. Maintain constant awareness of your partner's tap signals throughout this phase. The finish comes from the combined force of hip extension, heel rotation, and bridge pressure creating irresistible torque on the knee joint. Release immediately upon any tap signal.",
+      "text": "Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last slack. When the slack is gone, hold there and wait for the tap. Bridge and heel rotation load the knee ligaments together, so very little is needed. Release immediately upon any tap signal.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "For a Heel Hook from Inside Ashi-Garami, your inside leg stays acr
       "name": "Which signs in your opponent warn that the heel hook is nearing the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicators include feeling the opponent's knee beginning to rotate with the pressure rather than resisting it, any popping or clicking sensations transmitted through the grip, sudden changes in the opponent's breathing or vocalization, their body going rigid or suddenly limp, and feeling a 'give' in the ligament structure. In training, you must stop well before any of these indicators appear. The delayed pain response of ligament attacks means significant damage can occur before the defender feels enough pain to tap."
+        "text": "The primary indicators include feeling the opponent's knee beginning to rotate with the pressure rather than resisting it, any popping or clicking sensations transmitted through the grip, sudden changes in the opponent's breathing or vocalization, their body going rigid or suddenly limp, and feeling a 'give' in the ligament structure. Stop well before any of these indicators appear, in training and in competition: when the slack is gone, hold and wait for the tap. A sound of distress is a tap. The delayed pain response of ligament attacks means significant damage can occur before the defender feels enough pain to tap."
       }
     },
     {
@@ -237,7 +237,7 @@ Attacking the heel hook from Inside Ashi-Garami requires establishing secure leg
 - Transition from C-grip to figure-four grip progressively - rushing the grip change creates windows where the opponent can extract their heel and escape the entanglement
 - Generate rotational torque through hip extension and body turning rather than arm strength - structural force is sustainable and far more powerful than muscular effort
 - Maintain inside leg pressure across opponent's hip throughout the entire finishing sequence - this blocks their primary escape of turning toward you to relieve rotational stress
-- Apply submission pressure slowly and progressively in training - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it
+- Apply submission pressure slowly and progressively - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it
 - Keep chest connected to the trapped leg to prevent space creation - any gap between your torso and their leg allows defensive movement and grip stripping
 
 
@@ -270,8 +270,8 @@ Attacking the heel hook from Inside Ashi-Garami requires establishing secure leg
 2. **Secure initial heel control with C-grip**: Capture the opponent's heel by wrapping four fingers around the heel bone from the outside while placing your thumb on the Achilles tendon. Pull the heel firmly against your chest so there is zero space between their foot and your torso. This initial grip prevents heel extraction and sets up the transition to the finishing configuration. (Timing: 1-2 seconds for grip acquisition)
 3. **Transition to figure-four finishing grip**: Slide your primary gripping hand so that your wrist sits behind the opponent's Achilles tendon. Bring your secondary hand across and grip your own wrist, creating a figure-four (Kimura-style) grip configuration. Keep the heel pinned to your chest throughout the grip transition - do not allow any space to open during the changeover. (Timing: 2-3 seconds for smooth grip transition without heel slippage)
 4. **Clamp knees and isolate the joint**: Squeeze your knees together tightly to create a vise around the opponent's trapped leg, ensuring their knee cannot rotate freely. Your thighs should pin their lower leg in place so that all rotational stress transfers directly to the knee ligaments rather than being absorbed by leg movement. This isolation is what makes the heel hook mechanically effective. (Timing: 1-2 seconds to fully clamp and verify isolation)
-5. **Generate controlled rotational torque**: Begin turning the captured heel toward your centerline by rotating your forearms as a unit while simultaneously extending your hips away from the opponent. The combination of heel rotation and hip extension creates compound rotational force on the knee. Apply this force slowly and progressively, never jerking or explosively twisting. (Timing: 3-5 seconds of progressive pressure increase in training)
-6. **Complete the finish with bridge and rotation**: Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to the rotational pressure. Maintain constant awareness of your partner's tap signals throughout this phase. The finish comes from the combined force of hip extension, heel rotation, and bridge pressure creating irresistible torque on the knee joint. Release immediately upon any tap signal. (Timing: 2-4 seconds to complete, with immediate release on tap)
+5. **Generate controlled rotational torque**: Begin turning the captured heel toward your centerline by rotating your forearms as a unit while simultaneously extending your hips away from the opponent. The combination of heel rotation and hip extension creates compound rotational force on the knee. Apply this force slowly and progressively, never jerking or explosively twisting. (Timing: At least 5-7 seconds, until the slack is gone)
+6. **Complete the finish with bridge and rotation**: Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last slack. When the slack is gone, hold there and wait for the tap. Bridge and heel rotation load the knee ligaments together, so very little is needed. Release immediately upon any tap signal. (Timing: Slowly until the slack is gone, then hold; let go at once at the tap)
 
 
 </section>
@@ -337,7 +337,7 @@ Attacking the heel hook from Inside Ashi-Garami requires establishing secure leg
 ### 6. Applying heel hook explosively or at competition speed during training
 
 - **Consequence**: Catastrophic knee ligament damage to training partner, potentially ending their ability to train for 6-12 months or causing permanent joint instability and requiring surgical reconstruction
-- **Correction**: Always apply heel hooks slowly and progressively in training with a minimum 5-7 second ramp from initial contact to full pressure. Maintain constant verbal and physical awareness of tap signals. The training room is for building skill, not proving toughness.
+- **Correction**: Always apply heel hooks slowly and progressively with a minimum 5-7 second ramp until the slack is gone, and hold there, in competition too. Maintain constant verbal and physical awareness of tap signals. The training room is for building skill, not proving toughness.
 
 
 

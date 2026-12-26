@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Williams Guard | BJJ Technique | BJJ Graph"
-description: "Enter Williams Guard from Butterfly Guard in no-gi BJJ. Trap the opponent's arm with a deep overhook and figure-four shoulder lock to open sweeps and submissions."
+description: "Butterfly Guard to Williams Guard is a no-gi entry from a seated guard. A deep overhook on one arm becomes a figure four that locks the opponent's shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Enter Williams Guard from Butterfly Guard in no-gi BJJ. Trap the o
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Williams Guard",
-  "description": "Enter Williams Guard from Butterfly Guard in no-gi BJJ. Trap the opponent\u0027s arm with a deep overhook and figure-four shoulder lock to open sweeps and submissions.",
+  "description": "Butterfly Guard to Williams Guard is a no-gi entry from a seated guard. A deep overhook on one arm becomes a figure four that locks the opponent\u0027s shoulder.",
   "alternateName": ["Butterfly to Shoulder Lock Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

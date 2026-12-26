@@ -236,7 +236,7 @@ The defensive hierarchy follows three priorities: first, protect the neck by tuc
 - **When to use**: When you still have base and the attacker's leg control is not fully established - requires timing the posture attempt before they lock their legs around your hips
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: You create enough space to extract your head from the chin strap configuration and recover to a standing or neutral position
-- **Risk**: If their grip is deep, posturing can actually tighten the choke temporarily before you clear it, and you may lose balance if they have leg control
+- **Risk**: If their grip is deep, posturing can actually tighten the choke temporarily before you clear it, and you may lose balance if they have leg control; if both sides of your neck are pressed, tap
 
 ### 4. Roll through toward the choking arm side to invert the position and relieve choking pressure
 
@@ -258,7 +258,7 @@ The defensive hierarchy follows three priorities: first, protect the neck by tuc
 - Strip the choking arm grip at the wrist before the figure-four is secured, then tuck chin and work standard front headlock escapes including circling away, standing up, or shooting for a single leg
 - Turn into the attacker while framing on their hip to close the shoulder drive angle, then drive forward to scramble and recover closed guard or half guard
 - Posture up with explosive hip extension while using both hands to peel the choking arm off your chin, then immediately create distance and recover standing position
-- Roll through toward the choking arm side to disrupt the choking angle, then use the momentum to recover guard or create a scramble
+- Before the choke is sealed, roll through toward the choking arm side to disrupt the choking angle, then use the momentum to recover guard or create a scramble
 
 
 </section>
@@ -305,12 +305,12 @@ Turn into the attacker and drive forward to neutralize the shoulder drive angle,
 ### 4. Panicking and making explosive random movements when the choke begins to tighten
 
 - **Consequence**: Explosive uncontrolled movements burn energy rapidly and often tighten the choke rather than loosening it. Panic responses typically open space in the wrong direction, helping the attacker finish.
-- **Correction**: Stay calm and work systematically through your defensive options. Controlled movements with specific tactical goals are far more effective than explosive struggling. If the choke is tightening, focus on the specific defensive action most likely to succeed rather than moving in all directions.
+- **Correction**: Stay calm and work systematically through your defensive options. Controlled movements with specific tactical goals are far more effective than explosive struggling. If the choke is tightening, make one try with the action most likely to succeed. If both sides of your neck are pressed, tap.
 
 ### 5. Extending the neck and lifting the chin to try to breathe during the choke
 
 - **Consequence**: Lifting the chin opens more space for the attacker's forearm to sink deeper under the jaw, dramatically increasing choking pressure on both carotid arteries and accelerating unconsciousness.
-- **Correction**: Keep the chin tucked to your chest at all times regardless of how uncomfortable the position becomes. Breathing will be restricted but the choke will not finish as quickly with the chin tucked. The chin tuck buys you time to work your escape.
+- **Correction**: Keep the chin tucked to your chest from the start; it gives you the time for one try. If breathing becomes hard, something presses on your windpipe: tap, do not hold out.
 
 
 
@@ -329,10 +329,10 @@ Partner establishes front headlock and slowly begins threading the choking arm u
 Partner attempts to establish the full chin strap grip at moderate speed. Practice using both hands to fight the choking arm at the wrist while maintaining the chin tuck. Work on the timing window between threading and locking. Partner increases speed progressively across rounds. Include scenarios from standing, turtle, and guard positions.
 
 **Phase 3: Positional Escapes** - Executing full escape sequences after disrupting the choke
-Partner establishes partial chin strap control and you work complete escape sequences - turning in to closed guard, posturing up and extracting, or rolling through. Partner provides progressive resistance. Focus on the transition from grip fighting to positional escape without creating gaps where the choke retightens. Practice chaining defensive options when the first escape attempt fails.
+Partner establishes partial chin strap control and you work complete escape sequences - turning in to closed guard, posturing up and extracting, or rolling through. Partner provides progressive resistance, but does not squeeze while you move. Focus on the transition from grip fighting to positional escape without creating gaps where the choke retightens. Practice chaining defensive options when the first escape attempt fails.
 
 **Phase 4: Live Defense and Tapping Discipline** - Defending against chin strap attempts in live rolling with appropriate safety awareness
-Positional sparring starting from front headlock with partner attacking the chin strap at full speed. Practice implementing the full defensive hierarchy under realistic conditions. Emphasize tapping early and often when the choke is locked rather than fighting lost positions. Develop judgment for when to defend versus when to tap, prioritizing safety over ego in training.
+Positional sparring starting from front headlock with partner attacking the chin strap at full speed up to the grip and closing the choke slowly. Practice implementing the full defensive hierarchy under realistic conditions. Emphasize tapping early and often when the choke is locked rather than fighting lost positions. Develop judgment for when to defend versus when to tap, prioritizing safety over ego.
 
 
 

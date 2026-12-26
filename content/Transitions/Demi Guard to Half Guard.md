@@ -4,7 +4,7 @@
 
 ---
 title: "Demi Guard to Half Guard | BJJ Technique | BJJ Graph"
-description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Demi Guard to Half Guard is the recovery when the foot on lapel barrier fails. The bottom player keeps the frames and traps the nearby leg with both legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Demi Guard to Half Guard",
-  "description": "Demi Guard to Half Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Demi Guard to Half Guard is the recovery when the foot on lapel barrier fails. The bottom player keeps the frames and traps the nearby leg with both legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

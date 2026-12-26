@@ -50,7 +50,7 @@
         "recovery_time": "3-6 weeks with potential for chronic instability"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure",
     "tap_signals": [
       "Verbal tap (preferred for leg locks due to rapid injury onset)",
       "Multiple rapid hand taps on opponent or mat",
@@ -156,12 +156,12 @@
     },
     {
       "variation_name": "Kneebar During Escape Attempt",
-      "description": "When the bottom player attempts to escape Backside 50-50 by extending their legs and pushing away, their leg extension creates the ideal alignment for kneebar attack. As they straighten to push, capture the extending leg's heel and pivot perpendicular. Their own escape force drives their knee into your hip fulcrum, making the transition nearly effortless.",
+      "description": "When the bottom player attempts to escape Backside 50-50 by extending their legs and pushing away, their leg extension creates the ideal alignment for kneebar attack. As they straighten to push, capture the extending leg's heel and pivot perpendicular. Take only the position while they push, with your hips still: a leg that kicks straight against your hips loads its own knee. Press slowly once they stop.",
       "when_to_use": "When opponent is actively trying to disengage from the leg entanglement by pushing or straightening. Their escape momentum provides the energy for your kneebar entry."
     },
     {
       "variation_name": "Rolling Kneebar from Backside 50-50",
-      "description": "When the bottom player begins to turn to face you and re-establish standard 50-50 orientation, use their rotation as energy for a rolling kneebar entry. As they rotate, roll over your inside shoulder in the same direction while maintaining heel control on their near leg. The roll ends with you in a strong perpendicular kneebar position with their leg already isolated.",
+      "description": "When the bottom player begins to turn to face you and re-establish standard 50-50 orientation, use their rotation as energy for a rolling kneebar entry. As they rotate, roll over your inside shoulder in the same direction while maintaining heel control on their near leg. The roll ends with you in a strong perpendicular kneebar position with their leg already isolated. Press only then, slowly, when you both lie still.",
       "when_to_use": "Effective when the bottom player is actively working to turn and face you. Their rotational momentum aids your entry and the rolling motion catches them mid-transition when their defensive structure is weakest."
     },
     {
@@ -231,8 +231,8 @@
       {
         "step_number": 7,
         "action": "Apply progressive finishing pressure through hip extension",
-        "description": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. Engage your glutes and thrust your hips toward the ceiling in a controlled hip bridge motion. Do NOT arch your back - the power source is hip extension, not lumbar flexion. The pressure point should be just above their kneecap against the bottom of your abdomen. In training, apply pressure over minimum 5-7 seconds, stopping immediately at any tap signal. The submission should feel like slowly increasing hydraulic pressure, never a sudden spike.",
-        "timing": "5-7 seconds minimum in training"
+        "description": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. Engage your glutes and thrust your hips toward the ceiling in a controlled hip bridge motion. Do NOT arch your back - the power source is hip extension, not lumbar flexion. The pressure point should be just above their kneecap against the bottom of your abdomen. Apply pressure over minimum 5-7 seconds, in competition too, never with a sudden spike. When the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap, and let go immediately when it comes.",
+        "timing": "5-7 seconds minimum, in competition too"
       }
     ],
     "common_counters": [
@@ -257,7 +257,7 @@
       {
         "counter": "Bottom player rolls in the direction of the kneebar to relieve hyperextension pressure on the knee",
         "effectiveness": "Low",
-        "your_response": "Maintain tight heel control and follow their roll, adjusting your leg triangle and hip position as they rotate. The roll often ends with you in an even stronger finishing position because they have moved into your pressure rather than away from it. Be prepared to immediately re-apply hip extension once the roll stabilizes.",
+        "your_response": "Maintain tight heel control and follow their roll, adjusting your leg triangle and hip position as they rotate. Take your hips off the knee while they roll, because the roll loads it by itself. Press again slowly only once they lie still.",
         "targets_outcome": "game-over"
       }
     ],
@@ -280,7 +280,7 @@
       {
         "error": "Jerking or spiking the kneebar with sudden explosive finishing pressure",
         "consequence": "IMMEDIATE SEVERE KNEE INJURY to training partner - PCL tear, MCL rupture, or meniscus damage requiring surgery and 6-12 months recovery",
-        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds in training. The submission must feel like slowly increasing tension, never a sudden spike. Your partner needs time to recognize the danger and tap. This is non-negotiable for training safety."
+        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds, in training and in competition. The submission must feel like slowly increasing tension, never a sudden spike. Your partner needs time to recognize the danger and tap. When the leg is straight or gives no more, hold there, in competition too."
       },
       {
         "error": "Neglecting upper body control with the free leg after establishing the kneebar position",
@@ -312,7 +312,7 @@
       {
         "phase": "Phase 3: Submission Chain Integration",
         "focus": "Flowing between heel hook threat and kneebar entry from Backside 50-50",
-        "description": "Drill the offensive chain starting from heel hook attack in Backside 50-50 top. When partner defends the heel hook by hiding their heel, immediately transition to the kneebar entry. When partner defends the kneebar by grabbing their leg, transition back to heel hook. Develop the ability to read defensive reactions and chain between attacks fluidly. Introduce slow progressive finishing pressure with verbal partner communication on a 1-10 scale."
+        "description": "Drill the offensive chain starting from heel hook attack in Backside 50-50 top. When partner defends the heel hook by hiding their heel, immediately transition to the kneebar entry. When partner defends the kneebar by grabbing their leg, transition back to heel hook. Develop the ability to read defensive reactions and chain between attacks fluidly. Introduce the slow finish: stop when the leg is straight or gives no more, and hold for the tap."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
@@ -323,7 +323,7 @@
     "flashcards": [
       {
         "question": "Which structure does the Backside 50-50 kneebar primarily attack, and by what injury mechanism?",
-        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning your lower abdomen or hip flexors as a fulcrum point just above the opponent's kneecap, then extending your hips upward to create a lever that forces the knee beyond its natural range of extension. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under compressive or rotational forces if the heel is not properly controlled during application.",
+        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning your lower abdomen or hip flexors as a fulcrum point just above the opponent's kneecap, then extending your hips upward to create a lever that straightens the knee; past straight the knee is hyperextended. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under compressive or rotational forces if the heel is not properly controlled during application.",
         "safety_critical": true,
         "answer_line": "PCL via hip-driven hyperextension",
         "distractors": {
@@ -353,7 +353,7 @@
       },
       {
         "question": "Which three simultaneous controls mark the point of no escape in the Backside 50-50 kneebar?",
-        "answer": "The point of no escape occurs when you have achieved three simultaneous conditions: a fully perpendicular hip angle with your abdomen positioned as a fulcrum directly above the opponent's kneecap, a locked figure-four leg triangle preventing any possibility of leg extraction, and tight heel control with the opponent's heel pulled flush against your chest eliminating all space. Once all three elements are secured and hip extension begins, the mechanical advantage is overwhelming. Prior to achieving all three, various escapes remain viable including sitting up, grip fighting, rotating the trapped leg, or stepping the free leg over your head.",
+        "answer": "The point of no escape occurs when you have achieved three simultaneous conditions: a fully perpendicular hip angle with your abdomen positioned as a fulcrum directly above the opponent's kneecap, a locked figure-four leg triangle preventing any possibility of leg extraction, and tight heel control with the opponent's heel pulled flush against your chest eliminating all space. Once all three elements are secured there is no hurry: extend slowly, hold when the leg is straight, and wait for the tap. Prior to achieving all three, various escapes remain viable including sitting up, grip fighting, rotating the trapped leg, or stepping the free leg over your head.",
         "safety_critical": false,
         "answer_line": "90°, triangle locked, heel tight",
         "distractors": {
@@ -362,7 +362,7 @@
             "Any leg triangle stops escape"
           ],
           "trap": [
-            "Sit back and wait for tap"
+            "Rip the hips up before all three"
           ]
         }
       },
@@ -428,7 +428,7 @@
       },
       {
         "question": "They posture up by pushing on your free leg frame during the kneebar: what adjustment secures it?",
-        "answer": "When the opponent pushes against your free leg frame attempting to sit up, immediately increase the pushing pressure with that leg while simultaneously tightening the figure-four leg triangle squeeze and scooting your hips further away from their body. If they continue generating upward force, angle your free leg foot toward their far shoulder to redirect their posture sideways rather than straight up. Simultaneously accelerate the finishing pressure through hip extension. If they break through the frame entirely and achieve upright posture, immediately transition back to Backside 50-50 control or threaten a sweep rather than forcing a compromised finish.",
+        "answer": "When the opponent pushes against your free leg frame attempting to sit up, immediately increase the pushing pressure with that leg while simultaneously tightening the figure-four leg triangle squeeze and scooting your hips further away from their body. If they continue generating upward force, angle your free leg foot toward their far shoulder to redirect their posture sideways rather than straight up. Extend the hips slowly; when the leg is straight, hold there and wait for the tap. If they break through the frame entirely and achieve upright posture, immediately transition back to Backside 50-50 control or threaten a sweep rather than forcing a compromised finish.",
         "safety_critical": false,
         "answer_line": "Push harder, tighten, scoot back",
         "distractors": {
@@ -642,17 +642,17 @@
       {
         "phase": "Phase 2: Grip Defense and Leg Extraction",
         "focus": "Defensive grip fighting and escaping partial leg isolation from Backside 50-50",
-        "description": "Partner achieves the perpendicular kneebar position at 50% speed and you practice the defensive grip sequence: grabbing your own knee, maintaining grip integrity against two-on-one breaks, and working to extract your leg while posturing up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions. No finishing pressure applied."
+        "description": "Partner achieves the perpendicular kneebar position at 50% speed and you practice the defensive grip sequence: grabbing your own knee, maintaining grip integrity against two-on-one breaks, and working to extract your leg while posturing up. Include the free leg step-over defense. Partner opens the grip only with the hands and keeps the hips still, so that the leg never snaps straight. Resistance goes from 40% to 70% over multiple sessions. No finishing pressure applied."
       },
       {
         "phase": "Phase 3: Safety Awareness and Tap Discipline",
         "focus": "Recognizing the point of no return and developing clean tap habits",
-        "description": "Partner achieves full kneebar control including figure-four leg triangle and heel grip, then applies VERY slow progressive finishing pressure. Practice identifying the moment when escape is no longer viable and tapping cleanly and early. Develop the discipline to tap before pressure reaches dangerous levels rather than fighting through locked positions. This phase builds the critical safety awareness that prevents knee injuries in training and competition."
+        "description": "Partner achieves full kneebar control including figure-four leg triangle and heel grip, with your knee still bent, and then straightens the leg VERY slowly. Tap as soon as you cannot bend the knee again at once. Partner stops at that tap: nobody waits until the leg is straight and pressed. This phase builds the critical safety awareness that prevents knee injuries in training and competition."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",
         "focus": "Defending kneebar threats within live Backside 50-50 bottom scenarios",
-        "description": "Positional sparring rounds starting from Backside 50-50 bottom while your partner attacks with heel hooks and kneebars at progressive intensity. Integrate recognition, transition window exploitation, grip defense, and escape sequences into live rolling. Track which defensive responses work at each stage of the kneebar entry and develop your personal defensive hierarchy based on your reaction time and flexibility."
+        "description": "Positional sparring rounds starting from Backside 50-50 bottom while your partner attacks with heel hooks and kneebars at progressive intensity. Integrate recognition, transition window exploitation, grip defense, and escape sequences into live rolling. Track which defensive responses work at each stage of the kneebar entry and develop your personal defensive hierarchy based on your reaction time and flexibility. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses."
       }
     ],
     "clips": [

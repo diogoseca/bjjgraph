@@ -1,6 +1,6 @@
 ---
 title: "Connect your attacks | BJJ Learning | BJJ Graph"
-description: "Build short BJJ combinations around real defensive cues and shared controls. Practice the handoff between actions, including how to stop when the next move is unavailable."
+description: "Technique Chaining links an attack to a follow-up through a defensive cue and shared controls. Practice the handoff: which grip stays and which one changes."
 tags: ["bjj", "strategy", "technique-chaining", "combinations", "attack-sequences", "offense"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "technique-chaining", "combinations", "attack-sequence
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Connect your attacks",
-  "description": "Build short BJJ combinations around real defensive cues and shared controls. Practice the handoff between actions, including how to stop when the next move is unavailable.",
+  "description": "Technique Chaining links an attack to a follow-up through a defensive cue and shared controls. Practice the handoff: which grip stays and which one changes.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Technique-Chaining",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

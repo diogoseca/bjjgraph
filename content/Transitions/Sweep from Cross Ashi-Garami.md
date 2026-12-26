@@ -152,7 +152,7 @@ Strategically, the sweep occupies a unique role in the defensive leg entanglemen
 
 - **Initiating the sweep while the opponent is actively applying a heel hook with rotation**
   - Consequence: The sweep motion amplifies rotational force on the trapped knee, dramatically increasing injury risk and potentially causing serious ligament damage
-  - Correction: Never attempt the sweep during active heel hook application. First neutralize the submission threat by fighting grips and aligning your body, then look for the sweep opportunity once the immediate danger has passed.
+  - Correction: Never attempt the sweep during active heel hook application. Once the heel turns, tap. If a hand only holds the heel, strip it with one try first, and look for the sweep when the heel is free.
 
 - **Half-committing to the sweep and stalling midway through the rotation**
   - Consequence: The partially completed sweep leaves the bottom player in an exposed position with the heel more accessible and the opponent able to advance to Saddle or finish the heel hook
@@ -176,7 +176,7 @@ Strategically, the sweep occupies a unique role in the defensive leg entanglemen
 
 - Keep at least one hand available to post if needed, rather than committing both hands fully to heel or ankle grips at all times
 
-- Punish sweep attempts with immediate submission acceleration—the opponent's bridging motion often exposes the heel for finishing
+- Use the heel hook threat only before the sweep moves—once the opponent bridges and turns, add no pressure to the heel and look after your base
 
 - If the sweep begins to succeed, prioritize transitioning to Saddle rather than fighting a losing battle to maintain cross ashi
 
@@ -202,7 +202,7 @@ Strategically, the sweep occupies a unique role in the defensive leg entanglemen
 
 - **Post free hand on the mat in the direction of the sweep to maintain base and absorb the rotational force** - When: Immediately when you feel the opponent initiating the hip bridge or sit-up motion and your balance is threatened
 
-- **Attack heel hook aggressively using the opponent's bridging motion to enhance rotational finishing mechanics** - When: When the opponent commits to the sweep and their hip bridge creates leg extension that exposes the heel for finishing
+- **Threaten the heel hook while the opponent is still setting up the sweep, before their hips move** - When: When the opponent reaches for upper body control or plants the foot and your base is still stable; once they bridge and turn, do not tighten the grip
 
 - **Thread legs into Saddle configuration during the opponent's upward motion, capitalizing on the hip elevation to advance the entanglement** - When: When the sweep is gaining momentum and maintaining cross ashi is becoming difficult, redirect to a more dominant entanglement position
 

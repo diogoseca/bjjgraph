@@ -54,7 +54,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The small joints of the foot fail with less force than larger joints. This is NOT a technique to snap on in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The small joints of the foot fail with less force than larger joints. This is NOT a technique to snap on.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -155,7 +155,7 @@
     },
     {
       "variation_name": "Two-on-one toe hold finish",
-      "description": "Instead of figure-four, use both hands gripping the toes directly and twist medially while driving your body weight forward through the entanglement for maximum rotational force.",
+      "description": "Instead of the figure-four, wrap both hands over the whole forefoot, never over single toes, and turn it slowly inward. Your body weight only keeps the foot in place; stop when the slack is gone.",
       "when_to_use": "When opponent's foot is well-controlled by your leg entanglement and a figure-four is not necessary for sufficient leverage"
     }
   ],
@@ -212,14 +212,14 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Apply pressure over 5-7 seconds minimum. Never jerk or snap.",
+        "description": "Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Take 5-7 seconds minimum, and turn only until the slack is gone. Never jerk or snap.",
         "timing": "5-7 seconds minimum application"
       },
       {
         "step_number": 7,
         "action": "Complete the finish",
-        "description": "Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradually while maintaining your leg triangle. Your body weight should assist the finish by settling your hips slightly forward. Be ready to release immediately upon any tap signal.",
-        "timing": "2-5 seconds to finish after pressure begins"
+        "description": "Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ask them, or let go. Let your body weight hold the pressure for you, with your hips settled slightly forward. Be ready to release immediately upon any tap signal.",
+        "timing": "Hold without turning further; let go at once at the tap"
       }
     ],
     "common_counters": [
@@ -262,7 +262,7 @@
       {
         "error": "Applying rotational pressure too quickly or jerking the foot",
         "consequence": "Sudden force causes immediate ligament tears or fractures before the opponent can tap, potentially causing serious injury to a training partner",
-        "correction": "Apply pressure over 5-7 seconds minimum. The toe hold should feel like steadily increasing torque, not a sudden twist. Your training partner needs time to recognize the pressure and tap."
+        "correction": "Apply pressure over 5-7 seconds minimum. The toe hold should feel like one slow turn that ends where the slack is gone, not a sudden twist. Your training partner needs time to recognize the pressure and tap."
       },
       {
         "error": "Telegraphing the transition by looking at the foot or adjusting body position before releasing heel grip",
@@ -304,7 +304,7 @@
       {
         "phase": "Live Application",
         "focus": "Positional sparring from Honey Hole with full submission chain",
-        "description": "Positional sparring starting from Honey Hole. Attacker works heel hook and toe hold chain. Defender works all escapes. 70-80% intensity. Focus on applying training-speed toe holds when the opening presents itself. Reset after submission or escape."
+        "description": "Positional sparring starting from Honey Hole. Attacker works heel hook and toe hold chain. Defender works all escapes. 70-80% intensity. Focus on applying training-speed toe holds when the opening presents itself. Reset after submission or escape. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -364,13 +364,13 @@
             "Triangle set, no torque yet"
           ],
           "trap": [
-            "Ease off once they go limp"
+            "Twist harder once they go limp"
           ]
         }
       },
       {
         "question": "What is the most common finishing error when applying the toe hold from Honey Hole?",
-        "answer": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with less force and less warning than knee ligaments. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque.",
+        "answer": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with little force and almost no warning. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque.",
         "safety_critical": true,
         "answer_line": "Applying rotation too fast",
         "distractors": {
@@ -385,13 +385,13 @@
       },
       {
         "question": "They straighten the trapped leg during your toe hold from honey hole—what do you adjust?",
-        "answer": "A straightening leg actually improves your toe hold mechanics by removing the protective bend that absorbs rotational force. Maintain your figure-four grip and continue applying medial rotation. However, also recognize that leg straightening may indicate the opponent is attempting to push off your hip to create escape space. Counter by driving your crossing leg deeper across their hip and scooting your hips forward to close the distance before they can extend fully.",
+        "answer": "A straightening leg takes away the bend that absorbs the turn, so ankle and knee are loaded much sooner: stop turning. Leg straightening may also mean the opponent is about to push off your hip to create escape space. Drive your crossing leg deeper across their hip and scoot your hips forward to close the distance before they can extend fully. If the leg goes straight, let the toe hold go.",
         "safety_critical": false,
-        "answer_line": "Keep rotating, deepen hip control",
+        "answer_line": "Stop turning, deepen hip control",
         "distractors": {
           "plausible": [
-            "Release grip and reset position",
-            "Switch immediately to heel hook"
+            "Keep turning, it helps you now",
+            "Pull their toes toward you"
           ],
           "trap": [
             "Back hips away to reset space"
@@ -400,7 +400,7 @@
       },
       {
         "question": "They flex the foot and curl the toes—how do you adjust your toe hold grip?",
-        "answer": "Use your forearm across the sole of the foot as a pry bar to work against the flexion. Slide your grip slightly higher on the foot so your forearm crosses the metatarsal heads rather than the toes themselves. Maintain figure-four pressure and use small pulsing adjustments to gradually overcome the flexion. Foot flexion is fatiguing for the defender and will weaken within 10-15 seconds if you maintain steady counter-pressure without wasting energy fighting it explosively.",
+        "answer": "Use your forearm across the sole of the foot as a pry bar to work against the flexion. Slide your grip slightly higher on the foot so your forearm crosses the metatarsal heads rather than the toes themselves. Keep the figure-four still, without pulsing and without turning the foot yet. Foot flexion is fatiguing for the defender and will weaken within 10-15 seconds if you simply hold the grip and wait.",
         "safety_critical": false,
         "answer_line": "Pry with forearm, grip higher",
         "distractors": {
@@ -415,13 +415,13 @@
       },
       {
         "question": "What safety protocols must you follow when training the toe hold from Honey Hole?",
-        "answer": "Apply all pressure over 5-7 seconds minimum with no sudden rotational force. Always grip across multiple toes and the ball of foot, never isolate individual toes. Maintain clear tap access for your partner at all times. Stop immediately at any unusual popping sound or sign of discomfort. Never combine toe hold pressure with explosive hip extension. Release gradually upon tap rather than dropping the foot. Verify your partner is okay before continuing.",
+        "answer": "Apply all pressure over 5-7 seconds minimum with no sudden rotational force. Always grip across multiple toes and the ball of foot, never isolate individual toes. Maintain clear tap access for your partner at all times. Stop immediately at any unusual popping sound or sign of discomfort. Never combine toe hold pressure with explosive hip extension. At the tap take the pressure off at once, then let the foot down rather than dropping it. Verify your partner is okay before continuing.",
         "safety_critical": true,
         "answer_line": "Slow 5-7 sec, grip whole foot",
         "distractors": {
           "plausible": [
             "Grip big toe only, go slow",
-            "Release fast the moment they tap"
+            "Three seconds is slow enough"
           ],
           "trap": [
             "Snap it quick like a heel hook"
@@ -478,7 +478,7 @@
     "overview": "Defending the toe hold from Honey Hole requires recognizing the grip transition from heel hook to toe hold, which creates a brief but critical escape window. The moment your opponent releases your heel and reaches for your toes, you have approximately one second to explosively rotate or extract your leg before the figure-four grip establishes. Once the toe hold grip locks in from Honey Hole, escape becomes extremely difficult because the inside leg triangle prevents the hip rotation needed to relieve rotational pressure on your ankle. Your best defense is prevention through early recognition and immediate explosive response during the grip transition rather than attempting to fight the established toe hold. If you cannot escape and feel rotational pressure building on your foot, tap immediately—the small joints of the foot fail with less warning than knee ligaments.",
     "key_principles": [
       "Recognize the grip transition from heel hook to toe hold as your primary escape window",
-      "React explosively during the transition—half-measures and delayed responses fail from Honey Hole",
+      "React at once in the transition, while no hand holds your foot—delayed responses fail from Honey Hole",
       "Prevent figure-four grip establishment because once locked the toe hold is nearly inescapable",
       "Tap immediately when rotational pressure begins on your foot—foot ligaments fail with minimal warning",
       "Keep your free leg active and posted for escape leverage throughout the entanglement",
@@ -501,7 +501,7 @@
       },
       {
         "action": "Two-on-one grip strip on the figure-four",
-        "when_to_use": "When opponent has established figure-four grip but has not yet applied significant rotational pressure",
+        "when_to_use": "When the opponent has the figure-four grip but the foot does not turn yet; once it turns, tap",
         "targets_outcome": "Honey Hole/Top",
         "if_successful": "Breaks the toe hold grip and returns to standard Honey Hole position without immediate submission threat",
         "risk": "Grip fighting delays positional escape and opponent may transition back to heel hook"
@@ -514,7 +514,8 @@
         "risk": "Straightening the leg can improve opponent's toe hold mechanics if the triangle remains tight"
       },
       {
-        "action": "Curl toes and maximally plantar flex foot",
+        "id": "bb54b198",
+        "action": "Pull the foot up toward your shin, toes curled",
         "when_to_use": "As a delay tactic while planning primary escape when opponent is reaching for toes",
         "targets_outcome": "Honey Hole/Top",
         "if_successful": "Delays figure-four grip establishment by 5-10 seconds, buying time for positional escape",
@@ -524,7 +525,7 @@
     "escape_paths": [
       "Explosive hip rotation into 50-50 guard during the grip transition window before figure-four locks",
       "Boot the foot free by straightening the leg and pushing off opponent's hip when triangle loosens",
-      "Inversion escape by rolling toward opponent's legs to clear the entanglement geometry"
+      "Before a grip is on your foot: inversion escape by rolling toward opponent's legs to clear the entanglement geometry"
     ],
     "favorable_outcomes": [
       {
@@ -541,7 +542,7 @@
       {
         "error": "Attempting to pull the foot straight back out of the figure-four grip",
         "consequence": "Linear pulling against the figure-four is mechanically ineffective and can actually tighten the grip while burning critical energy needed for rotational escape",
-        "correction": "Use rotational movement to escape. Rotate your entire body in the direction of the applied toe hold pressure to relieve torque while simultaneously working to free your hip from the leg triangle."
+        "correction": "Before the foot turns, rotate your entire body in the direction of the toe hold while working to free your hip from the leg triangle: one try. Once the foot turns, tap at once."
       },
       {
         "error": "Fighting the toe hold past the point of rotational pressure building on the ankle",
@@ -602,7 +603,7 @@
       },
       {
         "question": "What body alignment minimizes injury risk when caught in a toe hold from Honey Hole?",
-        "answer": "Keep your trapped foot aligned with your knee by turning your entire body in the same direction as the rotational pressure. Never allow your foot to face a different direction than your knee, as this misalignment concentrates stress on the ankle ligaments. If you cannot maintain alignment and feel increasing pressure, tap immediately rather than allowing your foot and knee to twist in opposite directions.",
+        "answer": "Keep your trapped foot aligned with your knee by turning your entire body in the same direction as the rotational pressure. Never allow your foot to face a different direction than your knee, as this misalignment concentrates stress on the ankle ligaments. Do this before the turn begins; once the foot turns, tap immediately rather than allowing your foot and knee to twist in opposite directions.",
         "safety_critical": true,
         "answer_line": "Keep foot aligned with knee",
         "distractors": {
@@ -640,12 +641,12 @@
       {
         "phase": "Escape Timing",
         "focus": "Explosive escape during the grip transition window",
-        "description": "Partner transitions from heel hook to toe hold at 50% speed. Practice explosive hip rotation escape during the 1-2 second window. Focus on committing fully to the rotation rather than waiting to assess. Reset after each attempt. 15 repetitions per side."
+        "description": "Partner transitions from heel hook to toe hold at 50% speed. Practice explosive hip rotation escape during the 1-2 second window. Focus on committing fully to the rotation rather than waiting to assess. Once the figure-four is closed, do not explode any more: tap when the foot turns. Reset after each attempt. 15 repetitions per side."
       },
       {
         "phase": "Grip Defense Integration",
         "focus": "Combining grip strips with positional escapes",
-        "description": "Partner establishes toe hold grip at 50% resistance. Practice two-on-one grip strips combined with hip rotation escapes. Learn to time the grip strip with the escape so both happen simultaneously. 3-minute rounds with resets."
+        "description": "Partner establishes toe hold grip at 50% resistance, without turning the foot. Practice two-on-one grip strips combined with hip rotation escapes. Learn to time the grip strip with the escape so both happen simultaneously. 3-minute rounds with resets."
       },
       {
         "phase": "Live Defensive Sparring",

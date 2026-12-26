@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Side Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defend twister side control with systematic escape strategies. Learn frame creation, hip movement, and submission defense techniques with skill-based success rates."
+description: "In Twister Side Control Bottom, stop the full twist of your spine first. Frame at shoulder and hip, then free your legs in small steps before you escape."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Defend twister side control with systematic escape strategies. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Side Control Bottom",
-  "description": "Defend twister side control with systematic escape strategies. Learn frame creation, hip movement, and submission defense techniques with skill-based success rates.",
+  "description": "In Twister Side Control Bottom, stop the full twist of your spine first. Frame at shoulder and hip, then free your legs in small steps before you escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

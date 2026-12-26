@@ -170,7 +170,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 - **Far Side Armbar from Mount**: From high mount, bait opponent to push with their far arm, catch it, then lean back and rotate your hips to apply the armbar without dismounting fully. (When to use: When mounted opponent tries to push you away or create frames with extended arms)
 - **Far Side Armbar from North-South**: From north-south position, control opponent's far arm and slide your body toward the trapped arm side, using your legs to control their body while establishing the armbar. (When to use: When transitioning through north-south or when opponent turns away from traditional side control attacks)
 - **Step-Over Far Side Armbar**: After isolating the arm, step your near leg completely over opponent's head to establish traditional armbar position with better control and leverage. (When to use: When you have excellent control and opponent is not defending hand position; provides maximum finishing power)
-- **Belly-Down Far Side Armbar**: Instead of sitting back, rotate to your belly while maintaining arm control, using your body weight to apply downward pressure on the shoulder while extending the elbow. (When to use: When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult)
+- **Belly-Down Far Side Armbar**: Instead of sitting back, rotate to your belly while maintaining arm control, with the arm bent during the turn. Extend the elbow slowly only once you both lie still. (When to use: When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult)
 
 
 </details>

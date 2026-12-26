@@ -98,7 +98,7 @@ description: "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread t
 
 The Kneebar entry from 50-50 Guard is a strategic offensive option for the top player when heel hook attacks are defended or unavailable. This transition exploits the inherent vulnerability of your opponent's knee joint when their leg is already entangled in the 50-50 configuration. Rather than fighting for heel exposure against a savvy defender, the kneebar entry redirects your attack to target hyperextension of the knee joint.
 
-From the top 50-50 position, you use hip movement and leg control to isolate the opponent's leg above the knee while rotating your body perpendicular to their leg line. The key mechanical principle involves trapping their foot against your shoulder or deep in your armpit while creating hip pressure against the back of their knee. This forces the knee into hyperextension when you bridge your hips upward and arch, landing you in Kneebar Control to hunt the finish.
+From the top 50-50 position, you use hip movement and leg control to isolate the opponent's leg above the knee while rotating your body perpendicular to their leg line. The key mechanical principle involves trapping their foot against your shoulder or deep in your armpit while creating hip pressure just above their kneecap. This forces the knee into hyperextension when you bridge your hips upward and arch, landing you in Kneebar Control to hunt the finish.
 
 This entry is particularly effective against opponents who focus entirely on heel defense by hiding their heel or rotating their knee inward. Their defensive posture actually facilitates the kneebar entry by presenting their leg in an extended position. The transition also serves as an excellent chain attack when heel hooks are stalled, creating offensive pressure that prevents opponents from establishing comfortable defensive positions.
 
@@ -171,13 +171,13 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - Control above the knee before attempting to finish - secure the thigh with your legs to prevent opponent from simply pulling their leg free during the transition
 
-- Hip positioning perpendicular to opponent's leg creates optimal breaking angle - your hips drive against the back of their knee while their foot is trapped
+- Hip positioning perpendicular to opponent's leg creates optimal breaking angle - your hips drive in just above their kneecap while their foot is trapped
 
 - Trap the foot securely in your armpit or against your shoulder before bridging - loose foot control allows escape and removes finishing pressure
 
 - Use your inside leg as a hook behind their hip or across their body to prevent them from following your movement and countering
 
-- Bridge through your hips, not your lower back - the power comes from hip extension driving into the back of their knee joint
+- Bridge through your hips, not your lower back - the power comes from hip extension driving in just above their kneecap
 
 - Maintain constant connection throughout the transition - any space allows opponent to retract their leg or turn into you
 
@@ -195,7 +195,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - **Position legs above knee**: Triangle your legs around opponent's thigh just above the knee joint, with your top leg hooking over...
 
-- **Bridge for finish**: Drive your hips upward and forward into the back of opponent's knee while pulling their foot toward ...
+- **Bridge for finish**: Drive your hips upward and forward into the front of opponent's leg, just above the kneecap, while p...
 
 
 ### Common Mistakes

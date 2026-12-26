@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against sweeps from saddle top position in BJJ. Recognition cues, base maintenance during submissions, and counter techniques to prevent reversals from leg entanglements."
+description: "Chasing the heel is when the Sweep from Saddle catches you. Keep your weight centered, one hand ready to post, and sink your hips when they frame."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against sweeps from saddle top position in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Saddle Defender",
-  "description": "Defend against sweeps from saddle top position in BJJ. Recognition cues, base maintenance during submissions, and counter techniques to prevent reversals from leg entanglements.",
+  "description": "Chasing the heel is when the Sweep from Saddle catches you. Keep your weight centered, one hand ready to post, and sink your hips when they frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

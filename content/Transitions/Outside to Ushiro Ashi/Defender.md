@@ -4,7 +4,7 @@
 
 ---
 title: "Outside to Ushiro Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Outside to Ushiro Ashi-Garami transition. Learn to recognize inversion follows, prevent Ushiro establishment, and escape leg entanglement effectively."
+description: "Outside to Ushiro Ashi follows you as you invert to escape. Finish your turn all the way to turtle, push on their hips with both hands and guard your heel."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the Outside to Ushiro Ashi-Garami transition. Learn to reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside to Ushiro Ashi Defender",
-  "description": "Defend the Outside to Ushiro Ashi-Garami transition. Learn to recognize inversion follows, prevent Ushiro establishment, and escape leg entanglement effectively.",
+  "description": "Outside to Ushiro Ashi follows you as you invert to escape. Finish your turn all the way to turtle, push on their hips with both hands and guard your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

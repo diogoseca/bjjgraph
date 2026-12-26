@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the snap down from dogfight to establish front headlock control. Complete attacking guide with collar tie mechanics, sprawl timing, and follow-up submission chains."
+description: "Their forward drive is what the Snap Down from Dogfight uses. Swap the whizzer for a collar tie, pull down, sprawl and pin your chest on their upper back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the snap down from dogfight to establish front headlock co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Dogfight Attacker",
-  "description": "Execute the snap down from dogfight to establish front headlock control. Complete attacking guide with collar tie mechanics, sprawl timing, and follow-up submission chains.",
+  "description": "Their forward drive is what the Snap Down from Dogfight uses. Swap the whizzer for a collar tie, pull down, sprawl and pin your chest on their upper back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

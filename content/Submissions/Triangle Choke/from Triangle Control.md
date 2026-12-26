@@ -182,11 +182,11 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 
 - **Secure head control**: Place both hands behind the opponent's head, cupping the crown or gripping the back of the neck. Pul...
 
-- **Elevate hips for downward pressure**: Bridge your hips upward off the mat, using your upper back and shoulders as a base point. This hip e...
+- **Elevate hips for downward pressure**: Lift your hips slowly off the mat, using your upper back and shoulders as a base point. This hip ele...
 
 - **Squeeze and sustain compression**: With angle, arm position, head control, and hip elevation all established, squeeze your knees togeth...
 
-- **Monitor and adjust**: Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase hea...
+- **Monitor and adjust**: Read the opponent's defensive reactions throughout the finish. If they begin posturing, hold the hea...
 
 
 ### Common Mistakes
@@ -224,7 +224,7 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 
 - Control the attacker's hips with your free hand to prevent them from achieving full hip elevation and the downward pressure vector that completes the finish
 
-- Tuck your chin toward your trapped shoulder to reduce the compression space around your neck and buy time for escape mechanics
+- Tuck your chin toward your trapped shoulder to reduce the compression space around your neck before the choke closes; once both sides are pressed, tap
 
 - Maintain controlled breathing and composure—panic accelerates oxygen consumption and leads to poor technical decisions under pressure
 
@@ -266,7 +266,7 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 **Head-and-Arm Squeeze Finish**: Pull the opponent's trapped arm deep across their own neck using a wrist grip, then clasp hands behind opponent's head. The trapped arm becomes a wedge that amplifies carotid compression without requiring maximal leg squeeze force. (When to use: When opponent's trapped arm is accessible and you want to increase choking pressure without fatiguing your legs)
 
 
-**Hip Elevation Finish**: Walk shoulders back on the mat to create distance, then drive hips upward toward the ceiling using a bridging motion. This creates a powerful downward pressure vector through the triangle, compressing the neck between the thigh and shin with bodyweight-assisted force. (When to use: When opponent is defending by tucking chin or when your leg squeeze alone is insufficient to complete the choke)
+**Hip Elevation Finish**: Walk shoulders back on the mat to create distance, then lift the hips slowly toward the ceiling. This creates a powerful downward pressure vector through the triangle, compressing the neck between the thigh and shin with bodyweight-assisted force. (When to use: When opponent is defending by tucking chin or when your leg squeeze alone is insufficient to complete the choke)
 
 
 **Perpendicular Angle Finish**: Pivot the entire body to achieve a near-90-degree angle relative to the opponent's centerline by walking on the shoulder blades and pulling on the shin behind the head. This extreme angle directs the choking leg's pressure directly into both carotid arteries simultaneously. (When to use: When opponent is large, strong-necked, or actively fighting the angle by trying to square up their shoulders)

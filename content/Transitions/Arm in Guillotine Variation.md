@@ -152,7 +152,7 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 
 - Recognize the trapped arm immediately and commit to arm-in finishing mechanics rather than fighting to remove the arm for a standard guillotine
 
-- Drive the blade of the wrist across the front of the throat while the opponent's own trapped shoulder compresses the opposite carotid artery
+- Take the wrist past the windpipe so that your forearm compresses one side of the neck while the opponent's own trapped shoulder compresses the other
 
 - Maintain heavy hip pressure and sprawled legs to prevent the opponent from creating space or closing guard during the finishing sequence
 
@@ -170,15 +170,15 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 
 - **Recognize Trapped Arm Configuration**: When the opponent's near-side arm becomes trapped inside your guillotine grip—typically from an unde...
 
-- **Adjust Choking Arm Depth and Angle**: Thread your choking arm deeper around the opponent's neck, ensuring the blade of your wrist (thumb s...
+- **Adjust Choking Arm Depth and Angle**: Thread your choking arm deeper around the opponent's neck, ensuring that your wrist passes their win...
 
 - **Secure Hand Connection**: Clasp your hands together using a gable grip or palm-to-palm configuration, locking the opponent's h...
 
 - **Establish Top Pressure and Hip Angle**: Sprawl your legs back and drive your hip weight forward and down onto the opponent's upper back. Wal...
 
-- **Drive Elbow Toward Ceiling**: Lift your choking-side elbow aggressively toward the ceiling while keeping the wrist curled inward a...
+- **Drive Elbow Toward Ceiling**: Lift your choking-side elbow slowly toward the ceiling while keeping the wrist curled inward under t...
 
-- **Apply Progressive Finishing Pressure**: Extend your hips forward while simultaneously arching your back and lifting your chest, generating f...
+- **Apply Progressive Finishing Pressure**: Extend your hips forward while simultaneously lifting your chest, generating full-body compression t...
 
 - **Follow and Maintain Through Defensive Movement**: As the opponent attempts to escape by bridging, turning, or creating space, follow their movement wi...
 
@@ -191,7 +191,7 @@ From a system perspective, the arm-in guillotine connects directly to the broade
   - Correction: Position your body correctly first—sprawled hips, chest elevated, elbow high. The choke should feel easy and structural. If you are squeezing hard, your body angle is wrong. Adjust position rather than increasing effort.
 
 - **Keeping the choking elbow low against the body instead of driving it toward the ceiling**
-  - Consequence: Forearm pressure sits across the opponent's face or chin rather than the throat, producing discomfort but no actual choking compression on the carotid arteries
+  - Consequence: Forearm pressure sits across the opponent's face or chin rather than the sides of the neck, producing discomfort but no actual choking compression on the carotid arteries
   - Correction: Actively drive the choking elbow upward while curling the wrist inward. The elbow elevation creates the scissoring action that compresses both sides of the neck. Think of pointing your elbow at the ceiling rather than keeping it pinned to your ribs.
 
 - **Allowing gaps between the choking arm and your own torso during the finishing sequence**
@@ -220,7 +220,7 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 
 - Address the choke grip before attempting to change levels or stand up, since standing into a locked arm-in guillotine dramatically increases finishing pressure
 
-- Consider the Von Flue counter-choke when the attacker pulls guard with the arm-in locked, driving your shoulder into their neck to reverse the choking pressure
+- When the attacker pulls guard with the arm-in locked, consider the Von Flue counter-choke only after you have passed their legs: from side control your shoulder in their neck reverses the choking pressure
 
 
 ### Recognition Cues
@@ -242,7 +242,7 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 
 - **Posture up explosively while driving your trapped-arm shoulder into the attacker's chest, using your free arm to post on the mat and your legs to generate upward driving force** - When: When the attacker has not yet pulled guard and is attempting to finish from standing or sprawled position. Works best when you still have a solid base with your feet underneath you.
 
-- **Apply Von Flue counter-choke by driving your free shoulder into the attacker's neck while stacking your weight forward and walking hips to the choking-arm side** - When: When the attacker has pulled closed guard with the arm-in guillotine and you are in their guard with the choke applied but not yet producing unconsciousness. Requires being in their closed guard.
+- **Pass the attacker's legs to the side away from the choking arm, then apply the Von Flue counter-choke by driving your free shoulder into their neck** - When: When the attacker has pulled guard with the arm-in guillotine, the choke is not yet tight and their legs are open or can be opened. Requires getting past the legs first.
 
 
 </section>
@@ -253,13 +253,13 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 ## Variations
 
 
-**High Elbow Arm-In Finish**: Modified finishing mechanic where the choking elbow is driven aggressively toward the ceiling while curling the wrist inward. This creates a scissoring action that emphasizes carotid artery compression over trachea pressure, producing a cleaner blood choke. The trapped arm's shoulder acts as a fulcrum point, amplifying the bilateral pressure on both sides of the neck simultaneously. (When to use: When the opponent has a strong chin tuck defense or thick neck muscles that resist standard forearm-across-throat pressure. Also preferred in training for safety since blood chokes produce cleaner submissions without the pain compliance of trachea compression.)
+**High Elbow Arm-In Finish**: Modified finishing mechanic where the choking elbow is brought slowly toward the ceiling while curling the wrist inward. This creates a scissoring action that emphasizes carotid artery compression over trachea pressure, producing a cleaner blood choke. The trapped arm's shoulder acts as a fulcrum point, amplifying the bilateral pressure on both sides of the neck simultaneously. (When to use: When the opponent has a strong chin tuck defense or thick neck muscles that resist standard forearm pressure. It is also the safer finish, because the pressure goes to the sides of the neck and not to the windpipe.)
 
 
-**Short Choke Arm-In**: Compact finishing variation used when the choking arm cannot achieve full depth around the opponent's neck. Instead of wrapping deep, the attacker uses the blade of the wrist against the front of the throat with a tight gable grip, relying on body positioning and hip pressure to generate compression. The shorter grip creates intense localized pressure rather than distributed compression. (When to use: Against larger opponents where full arm wrap is difficult, or when the arm-in configuration was secured quickly during a scramble without time to achieve optimal depth. Effective when combined with heavy chest-to-head pressure from top position.)
+**Short Choke Arm-In**: Compact finishing variation used when the choking arm cannot achieve full depth around the opponent's neck. The wrist still goes under the chin to the side of the neck, never against the front of the throat; a tight gable grip, body positioning and hip pressure close the rest. If the wrist reaches no further than the windpipe, go deeper or change to another attack. (When to use: Against larger opponents where full arm wrap is difficult, or when the arm-in configuration was secured quickly during a scramble without time to achieve optimal depth. Effective when combined with heavy chest-to-head pressure from top position.)
 
 
-**Marcelotine Arm-In**: This variation uses a palm-to-palm grip with the choking hand positioned so the blade of the wrist crosses the throat at a steep angle. The non-choking hand pulls the choking wrist while the attacker arches their back and extends their hips, creating immense structural pressure. The trapped arm serves as a wedge that prevents the opponent from rotating out. (When to use: When the attacker has established deep grip penetration and can commit to a dedicated finishing sequence. Works particularly well from top position when the attacker can sprawl their hips back for maximum body extension and leverage.)
+**Marcelotine Arm-In**: This variation uses a palm-to-palm grip with the choking hand positioned so the wrist passes under the chin at a steep angle to the far side of the neck. The non-choking hand pulls the choking wrist while the attacker keeps the chest tall and extends their hips slowly. The trapped arm serves as a wedge that prevents the opponent from rotating out. (When to use: When the attacker has established deep grip penetration and can commit to a dedicated finishing sequence. Works particularly well from top position when the attacker can sprawl their hips back for maximum body extension and leverage.)
 
 
 

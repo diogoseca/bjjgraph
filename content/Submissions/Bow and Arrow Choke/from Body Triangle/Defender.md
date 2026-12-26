@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Body Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the bow and arrow choke from body triangle. Recognition cues, grip stripping sequences, and escape timing to survive this dominant back attack."
+description: "Defending the Bow and Arrow Choke from Body Triangle starts at your collar. Keep a hand on it, tuck the chin and use both hands to strip their grip."
 ---
 
 
@@ -106,7 +106,7 @@ description: "Defend and escape the bow and arrow choke from body triangle. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Body Triangle Defender",
-  "description": "Defend and escape the bow and arrow choke from body triangle. Recognition cues, grip stripping sequences, and escape timing to survive this dominant back attack.",
+  "description": "Defending the Bow and Arrow Choke from Body Triangle starts at your collar. Keep a hand on it, tuck the chin and use both hands to strip their grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

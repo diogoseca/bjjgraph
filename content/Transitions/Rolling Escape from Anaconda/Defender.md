@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Escape from Anaconda Defender | BJJ Defense Guide | BJJ Graph"
-description: "Rolling Escape from Anaconda (defender): Contain the opponent's head and one arm while keeping a balanced base. Pass the choking arm beneath the neck and toward the far armpit, enclosing one shoulder."
+description: "In the Rolling Escape from Anaconda you hold the front headlock. Stay balanced, thread your arm under their neck toward the far armpit and never twist the neck."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Rolling Escape from Anaconda (defender): Contain the opponent's he
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Escape from Anaconda Defender",
-  "description": "Rolling Escape from Anaconda (defender): Contain the opponent's head and one arm while keeping a balanced base. Pass the choking arm beneath the neck and toward the far armpit, enclosing one shoulder.",
+  "description": "In the Rolling Escape from Anaconda you hold the front headlock. Stay balanced, thread your arm under their neck toward the far armpit and never twist the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

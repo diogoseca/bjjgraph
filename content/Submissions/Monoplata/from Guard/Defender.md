@@ -39,7 +39,7 @@ description: "Defending the Monoplata from Guard starts before their legs close.
     {
       "@type": "HowToStep",
       "name": "Roll forward over your trapped shoulder to relieve pressure and scramble",
-      "text": "As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip If successful: You escape the submission angle and can scramble to top position or at minimum reset to open guard top",
+      "text": "As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip, and only before their hips push; after that, tap If successful: You escape the submission angle and can scramble to top position or at minimum reset to open guard top",
       "position": 4
     }
   ],
@@ -229,7 +229,7 @@ Defending the Monoplata from Guard requires early recognition and immediate acti
 
 ### 4. Roll forward over your trapped shoulder to relieve pressure and scramble
 
-- **When to use**: As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip
+- **When to use**: As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip, and only before their hips push; after that, tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: You escape the submission angle and can scramble to top position or at minimum reset to open guard top
 - **Risk**: High risk - the roll can increase shoulder torque if the attacker follows and maintains the figure-four through the roll

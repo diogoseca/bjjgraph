@@ -67,7 +67,7 @@ description: "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending y
       "name": "Why is maintaining a bent knee the primary defensive principle against kneebar setup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A bent knee cannot be hyperextended because the joint is already in flexion, which is the opposite direction of the kneebar's finishing mechanic. The kneebar requires the knee to be relatively straight so that hip pressure against the back of the joint creates extension beyond its natural range. Maintaining flexion removes the mechanical possibility of the submission entirely."
+        "text": "A bent knee cannot be hyperextended because the joint is already in flexion, which is the opposite direction of the kneebar's finishing mechanic. The kneebar requires the knee to be relatively straight so that hip pressure on the front of the leg, just above the kneecap, can straighten it. Maintaining flexion removes the mechanical possibility of the submission entirely."
       }
     },
     {
@@ -160,7 +160,7 @@ Defending the Kneebar Setup from Outside Ashi-Garami requires understanding the 
 
 The primary defensive strategy centers on preventing leg extension and maintaining a bent knee. A fully flexed knee cannot be hyperextended, which nullifies the kneebar threat entirely. However, this bent-knee defense creates a secondary vulnerability: it exposes the heel for heel hook attacks. This dilemma defines the defensive challenge—you must protect the knee from extension without exposing the heel to rotation. Skilled defenders manage this by combining knee flexion with hip rotation control, preventing the attacker from capitalizing on either opening.
 
-Defensive success also depends on recognizing the transition early through tactile and visual cues. When the attacker releases their heel hook grip, begins rotating their body, or shifts their hand positioning from heel to ankle, these signals indicate an imminent kneebar attempt. Early recognition allows proactive defense—stepping over the entanglement, driving forward to break their body angle, or extracting the leg before the attacker consolidates control. Reactive defense after the kneebar is locked in requires more energy and carries greater injury risk.
+Defensive success also depends on recognizing the transition early through tactile and visual cues. When the attacker releases their heel hook grip, begins rotating their body, or shifts their hand positioning from heel to ankle, these signals indicate an imminent kneebar attempt. Early recognition allows proactive defense—stepping over the entanglement, driving forward to break their body angle, or extracting the leg before the attacker consolidates control. Reactive defense after the kneebar is locked in requires more energy and carries greater injury risk: work only while the knee is bent, and tap when the leg is pulled straight and will not bend again at once.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
@@ -177,10 +177,10 @@ Defensive success also depends on recognizing the transition early through tacti
 <p class="section-subtitle">How do you know when someone is attempting Kneebar Setup?</p>
 
 - Attacker releases their heel hook grip and begins shifting both hands toward your ankle and lower leg area
-- Attacker's body begins rotating from parallel to perpendicular relative to your trapped leg, with their hips moving under your knee
+- Attacker's body begins rotating from parallel to perpendicular relative to your trapped leg, with their hips moving onto the front of your knee
 - Attacker's legs tighten and re-triangle higher on your thigh above the knee, shifting from standard ashi control to kneebar isolation
 - You feel pulling force on your foot directing it toward the attacker's chest rather than rotational force on the heel
-- Attacker's upper body rises slightly as they reposition to drive hips into the back of your knee joint
+- Attacker's upper body rises slightly as they reposition to drive hips in just above your kneecap
 
 
 </section>

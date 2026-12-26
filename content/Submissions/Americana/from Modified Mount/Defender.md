@@ -61,7 +61,7 @@ description: "Against the Americana from Modified Mount, work on the grip and yo
       "name": "When should you tap to the Americana from Modified Mount, and what tap signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain to become severe - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. In training, there is zero benefit to enduring shoulder pressure beyond your comfortable range of motion."
+        "text": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. There is zero benefit to enduring shoulder pressure."
       }
     },
     {
@@ -262,7 +262,7 @@ Defending the Americana from Modified Mount requires early recognition and immed
 
 <p class="section-subtitle">How do you escape Americana from Modified Mount?</p>
 
-- Straighten the trapped arm forcefully to break the figure-four structure, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
+- Straighten the trapped arm forcefully before the figure-four closes, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
 - Bridge toward the posted leg side during grip establishment and hip escape aggressively to recover closed guard or half guard before the figure-four locks
 - Turn into the opponent by rotating your body toward the attacking side to close the rotation angle, preventing the wrist from traveling toward the hip
 

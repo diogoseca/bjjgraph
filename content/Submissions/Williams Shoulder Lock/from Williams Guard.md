@@ -273,7 +273,7 @@ At the competition level, the Williams Shoulder Lock from Williams Guard functio
 **Gable Grip Variation**: Replaces the figure-four with a palm-to-palm gable grip behind the tricep for superior grip retention in sweaty no-gi conditions while maintaining the same rotational mechanics. (When to use: When standard figure-four begins slipping due to sweat or opponent's grip fighting makes wrist-on-wrist connection unreliable)
 
 
-**Leg-Assisted Shoulder Torque**: Uses the inside leg to hook over the opponent's shoulder on the controlled arm side, adding leg drive to the rotational force and preventing the opponent from posturing to relieve pressure. (When to use: Against strong opponents who can resist hip-generated torque alone, or when you want to accelerate the finish while maintaining control)
+**Leg-Assisted Shoulder Torque**: Uses the inside leg to hook over the opponent's shoulder on the controlled arm side, adding leg drive to the rotational force and preventing the opponent from posturing to relieve pressure. (When to use: Against strong opponents who can resist hip-generated torque alone, while the arm still turns freely. It is no way to make the finish faster)
 
 
 

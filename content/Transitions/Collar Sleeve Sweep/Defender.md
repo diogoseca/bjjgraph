@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Collar Sleeve Sweep in BJJ. Recognition cues, defensive techniques, and counter-strategies for maintaining top position against collar sleeve sweep attempts."
+description: "The Collar Sleeve Sweep turns you by the collar, so peel that grip first with both hands. Stay low and wide, press forward or backstep out of the leg hook."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and counter the Collar Sleeve Sweep in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve Sweep Defender",
-  "description": "Defend and counter the Collar Sleeve Sweep in BJJ. Recognition cues, defensive techniques, and counter-strategies for maintaining top position against collar sleeve sweep attempts.",
+  "description": "The Collar Sleeve Sweep turns you by the collar, so peel that grip first with both hands. Stay low and wide, press forward or backstep out of the leg hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

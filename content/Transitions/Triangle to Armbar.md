@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar | BJJ Technique | BJJ Graph"
-description: "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back."
+description: "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and lean back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Triangle to Armbar is for when their arm posts to defend the choke
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar",
-  "description": "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back.",
+  "description": "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and lean back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -98,7 +98,7 @@ description: "Triangle to Armbar is for when their arm posts to defend the choke
 
 The Triangle to Armbar transition represents one of the most fundamental and high-percentage submission chains in Brazilian Jiu-Jitsu. When an opponent defends the triangle choke by maintaining proper posture or hand positioning, the armbar becomes immediately available because the defending arm is already isolated inside the triangle configuration. This transition capitalizes on the opponent's defensive response, creating a classic two-attack system where defending one submission opens the path to another.
 
-The technical execution requires precise angle adjustment, hip mobility, and control of the defending arm. Unlike standalone armbars, this variation benefits from the leg control already established during the triangle attempt, making escape significantly more difficult for the opponent. The practitioner pivots their hips perpendicular to the opponent's torso while maintaining the overhook on the trapped arm, then falls back into standard armbar finishing position with legs controlling the opponent's upper body.
+The technical execution requires precise angle adjustment, hip mobility, and control of the defending arm. Unlike standalone armbars, this variation benefits from the leg control already established during the triangle attempt, making escape significantly more difficult for the opponent. The practitioner pivots their hips perpendicular to the opponent's torso while maintaining the overhook on the trapped arm, then leans back, with the arm still bent, into standard armbar finishing position with legs controlling the opponent's upper body.
 
 The triangle-to-armbar system exemplifies the principle of submission chains, where multiple attacks flow seamlessly based on the opponent's reactions, maximizing offensive pressure while minimizing energy expenditure. When combined with the omoplata as a third option, this creates a triangular dilemma system where every defensive reaction the opponent makes exposes a different submission vulnerability. Understanding this connection is essential for developing a complete guard game at purple belt and above.
 
@@ -199,7 +199,7 @@ The triangle-to-armbar system exemplifies the principle of submission chains, wh
 
 - **Establish leg control across head and chest**: Position your top leg (the one across their face) with your hamstring pressing firmly against their ...
 
-- **Fall back and extend hips for the finish**: Drop your weight back toward the mat while simultaneously pinching your knees together and lifting y...
+- **Lean back, then straighten the arm slowly**: Lean back toward the mat with the arm still bent and your knees pinched together. Then bring both ha...
 
 
 ### Common Mistakes
@@ -276,7 +276,7 @@ The triangle-to-armbar system exemplifies the principle of submission chains, wh
 ## Variations
 
 
-**Belly-Down Armbar from Triangle**: Instead of falling back for the traditional armbar, rotate completely over the top of the trapped arm and secure belly-down armbar control. This variation eliminates the opponent's ability to stack and provides superior finishing leverage because your body weight pins their arm against the mat. (When to use: When the opponent has a strong base and is difficult to break down, or when they are actively stacking during the transition and back-fall finishing is not viable)
+**Belly-Down Armbar from Triangle**: Instead of falling back for the traditional armbar, rotate completely over the top of the trapped arm and secure belly-down armbar control. This variation eliminates the opponent's ability to stack and provides superior control. Turn with the arm still bent, then lower your hips slowly; never drop your weight onto the arm. (When to use: When the opponent has a strong base and is difficult to break down, or when they are actively stacking during the transition and back-fall finishing is not viable)
 
 
 **No-Gi Wrist Control Variation**: In no-gi, replace the overhook with a two-on-one wrist control grip during the isolation phase. Secure the opponent's wrist with both hands early and use a monkey grip to maintain control during the pivot. The lack of gi grips makes early wrist control more critical to prevent arm extraction. (When to use: When training or competing without the gi, where overhook control is less reliable due to sweat and absence of sleeve grips)

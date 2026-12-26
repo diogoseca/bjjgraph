@@ -17,8 +17,8 @@ import { edit, places } from "./artifacts/_minified_edit.mjs";
 const { test, assert } = depsPromised(import.meta.url, { ...SOURCE_DEPS, modules: ["esbuild"] });
 
 test("every row changes the app of today at exactly one place, and leaves it parsing", () => {
-  const { js, css } = appBundle(), said = [];
-  for (const row of controls) try { mutate(row, js, css); } catch (e) { said.push(e.message); }
+  const { js, css, late } = appBundle(), said = [];
+  for (const row of controls) try { mutate(row, row[6] ? late[row[6]] : js, css); } catch (e) { said.push(e.message); }
   assert.deepEqual(said, [], `${said.length} of ${controls.length} rows no longer change the app: mend each to today's code, or remove it with its reason in the header`);
   assert.ok(controls.length > 250, `the table was read (${controls.length} rows)`);
 });

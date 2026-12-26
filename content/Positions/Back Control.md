@@ -326,7 +326,7 @@ Back control variations include the standard hooks configuration, body triangle 
 
 - ❌ **Placing hooks too high near opponent's hips instead of deep inside their thighs**
   - Consequence: Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes
-  - ✅ Correction: Insert hooks deep with feet crossing inside opponent's thighs near groin area, toes pointing outward for maximum control and hook retention
+  - ✅ Correction: Insert hooks deep with both feet inside opponent's thighs near groin area, never crossed, toes pointing outward for maximum control and hook retention
 
 - ❌ **Breaking harness grip prematurely to attack neck before establishing dominant positional control**
   - Consequence: Opponent can use free arms to defend neck effectively, grab your attacking arm for control, or begin escape sequences unopposed

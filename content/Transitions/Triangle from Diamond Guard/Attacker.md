@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the triangle setup from Diamond Guard. Step-by-step guide to converting overhook and head control into a locked triangle with grip switching mechanics and hip angle creation."
+description: "The overhook stays put in the Triangle from Diamond Guard. Angle your hips to that side, swing the choking leg over and walk the lock high behind their neck."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the triangle setup from Diamond Guard. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Diamond Guard Attacker",
-  "description": "Execute the triangle setup from Diamond Guard. Step-by-step guide to converting overhook and head control into a locked triangle with grip switching mechanics and hip angle creation.",
+  "description": "The overhook stays put in the Triangle from Diamond Guard. Angle your hips to that side, swing the choking leg over and walk the lock high behind their neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

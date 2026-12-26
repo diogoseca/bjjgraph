@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guide to maintaining technical mount against bridge escape attempts. Covers weight distribution, base adjustment, back take transitions, and capitalizing on escape attempts in BJJ."
+description: "Against the Bridge from Technical Mount, plant the posted foot wide and keep your hips heavy near their shoulder. Ride it, and take the back if they turn."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Guide to maintaining technical mount against bridge escape attempt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Technical Mount Defender",
-  "description": "Guide to maintaining technical mount against bridge escape attempts. Covers weight distribution, base adjustment, back take transitions, and capitalizing on escape attempts in BJJ.",
+  "description": "Against the Bridge from Technical Mount, plant the posted foot wide and keep your hips heavy near their shoulder. Ride it, and take the back if they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

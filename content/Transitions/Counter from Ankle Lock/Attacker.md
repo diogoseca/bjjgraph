@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Ankle Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the ankle lock counter with expert technique. Step-by-step guide to boot defense, grip stripping, forward pressure passing, and achieving side control from straight ankle lock defense."
+description: "The Counter from Ankle Lock begins the moment you feel the grip. Set the boot defense, strip the grip with both hands, post your free leg and stack their hips."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Execute the ankle lock counter with expert technique. Step-by-step
     {
       "@type": "HowToStep",
       "name": "Establish boot defense immediately",
-      "text": "The instant you recognize ankle lock control, plantarflex your trapped foot by pointing your toes and curling them downward. Tuck the toes behind the attacker's armpit or under their forearm. This removes the dorsiflexion angle they need to finish the lock and buys critical time for the counter sequence. Do not waste energy on grip fighting before boot defense is secure.",
+      "text": "The instant you recognize ankle lock control, flex your trapped foot and pull your toes up toward your shin. Keep them there. The lock finishes by stretching the foot straight, so a flexed foot takes that angle away and buys critical time for the counter sequence. Do not waste energy on grip fighting before boot defense is secure.",
       "position": 1
     },
     {
@@ -77,7 +77,7 @@ description: "Execute the ankle lock counter with expert technique. Step-by-step
       "name": "Caught in a straight ankle lock, what must you do first, before any grip fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Establish boot defense by immediately plantarflexing your trapped foot, pointing your toes downward and tucking them behind or under the attacker's armpit. This removes the dorsiflexion angle needed for the submission finish and creates the structural foundation for all subsequent counter work. Grip fighting without boot defense leaves you vulnerable to the finish."
+        "text": "Establish boot defense by immediately flexing your trapped foot, pulling your toes up toward your shin. This keeps the lock from stretching the foot straight, which is how it finishes, and creates the structural foundation for all subsequent counter work. Grip fighting without boot defense leaves you vulnerable to the finish."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Execute the ankle lock counter with expert technique. Step-by-step
       "name": "Which grip should you prioritize stripping first with your two-on-one and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Target the heel grip first because it provides the majority of the attacker's finishing leverage. The hand cupping the heel controls the angle of dorsiflexion and prevents your foot from rotating free. Even if the attacker maintains their forearm against the Achilles, losing the heel grip dramatically reduces their ability to generate dangerous breaking pressure and makes the remaining control far easier to strip."
+        "text": "Target the heel grip first because it provides the majority of the attacker's finishing leverage. The hand cupping the heel controls how far the ankle is stretched and prevents your foot from rotating free. Even if the attacker maintains their forearm against the Achilles, losing the heel grip dramatically reduces their ability to generate dangerous breaking pressure and makes the remaining control far easier to strip."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Execute the ankle lock counter with expert technique. Step-by-step
       "name": "How do you maintain boot defense while simultaneously driving forward pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep active tension in the plantarflexed foot throughout the forward drive by consciously engaging the calf and pointing toes. The forward stacking movement does not require ankle extension if you drive from your posted free leg and hips rather than pushing off the trapped foot. Think of the trapped leg as passive cargo being carried by your hip drive rather than an active participant in the forward movement."
+        "text": "Keep the foot flexed throughout the forward drive by actively pulling your toes up toward your shin. The forward stacking movement does not require ankle extension if you drive from your posted free leg and hips rather than pushing off the trapped foot. Think of the trapped leg as passive cargo being carried by your hip drive rather than an active participant in the forward movement."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Execute the ankle lock counter with expert technique. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Ankle Lock Attacker",
-  "description": "Execute the ankle lock counter with expert technique. Step-by-step guide to boot defense, grip stripping, forward pressure passing, and achieving side control from straight ankle lock defense.",
+  "description": "The Counter from Ankle Lock begins the moment you feel the grip. Set the boot defense, strip the grip with both hands, post your free leg and stack their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -198,7 +198,7 @@ As the person caught in straight ankle lock control, executing this counter requ
 
 <p class="section-subtitle">What are the key principles for executing Counter from Ankle Lock?</p>
 
-- Boot defense is the non-negotiable first action: plantarflex your foot and hide toes before anything else to prevent the dorsiflexion break
+- Boot defense is the non-negotiable first action: flex your foot and pull your toes up toward your shin before anything else, so that the lock cannot stretch the ankle
 - Two-on-one grip fighting strips the attacker's heel control systematically, always targeting the thumb line of their finishing grip first
 - Forward pressure over the attacker's legs eliminates their arching power and breaking mechanics while compressing their guard
 - Speed of transition from defense to offense determines success: lingering in pure defense allows attacker recomposition
@@ -214,7 +214,7 @@ As the person caught in straight ankle lock control, executing this counter requ
 
 <p class="section-subtitle">What do you need before attempting Counter from Ankle Lock?</p>
 
-- Boot defense established with foot plantarflexed and toes tucked behind or under the attacker's armpit
+- Boot defense established with the foot flexed and the toes pulled up toward your shin
 - Two-on-one grip control initiated on the attacker's primary wrist or forearm controlling the heel
 - Free leg posted firmly on the mat with base under your hips for forward drive capability
 - Posture maintained with head up and shoulders square rather than curled defensively
@@ -229,7 +229,7 @@ As the person caught in straight ankle lock control, executing this counter requ
 
 <p class="section-subtitle">How do you execute Counter from Ankle Lock step by step?</p>
 
-1. **Establish boot defense immediately**: The instant you recognize ankle lock control, plantarflex your trapped foot by pointing your toes and curling them downward. Tuck the toes behind the attacker's armpit or under their forearm. This removes the dorsiflexion angle they need to finish the lock and buys critical time for the counter sequence. Do not waste energy on grip fighting before boot defense is secure.
+1. **Establish boot defense immediately**: The instant you recognize ankle lock control, flex your trapped foot and pull your toes up toward your shin. Keep them there. The lock finishes by stretching the foot straight, so a flexed foot takes that angle away and buys critical time for the counter sequence. Do not waste energy on grip fighting before boot defense is secure.
 2. **Initiate two-on-one grip fighting**: With boot defense established, bring both hands to the attacker's primary finishing grip, which is the hand cupping your heel. Attack the thumb line with both hands, peeling their grip finger by finger if necessary. The heel grip provides most of their finishing leverage, so stripping this grip first dramatically reduces submission danger even if they maintain forearm contact against the Achilles.
 3. **Post free leg and establish forward base**: While maintaining two-on-one grip fighting, post your free leg firmly on the mat with your foot flat and knee bent. Position this leg underneath your center of gravity to create a strong forward driving base. Your posted leg becomes the engine for the stacking pressure that follows. Keep your hips under your shoulders rather than sitting back away from the attacker.
 4. **Drive forward pressure to stack attacker's hips**: Using your posted leg, drive your weight forward and over the attacker's guard. Your chest should press toward their legs, compressing their guard structure and eliminating the space they need to arch back for the finish. This forward pressure simultaneously weakens their grip, reduces their breaking leverage, and begins the guard passing sequence. Maintain boot defense throughout the drive.
@@ -260,7 +260,7 @@ As the person caught in straight ankle lock control, executing this counter requ
 
 <p class="section-subtitle">How might your opponent counter Counter from Ankle Lock?</p>
 
-- **Attacker deepens grip and commits to finishing the ankle lock before boot defense is fully established** (Effectiveness: High) - Your Response: Prioritize boot defense completion over grip fighting. If toes are not yet tucked, abandon two-on-one grip work and focus entirely on foot positioning. A secure boot defense nullifies even deep grips, while grip fighting without boot defense leaves you vulnerable to the finish. → Leads to [[Positions/Side Control]]
+- **Attacker deepens grip and commits to finishing the ankle lock before boot defense is fully established** (Effectiveness: High) - Your Response: Prioritize boot defense completion over grip fighting. If your toes are not yet pulled up, abandon two-on-one grip work and focus entirely on foot positioning. A secure boot defense nullifies even deep grips, while grip fighting without boot defense leaves you vulnerable to the finish. → Leads to [[Positions/Side Control]]
 - **Attacker transitions to inside ashi-garami by threading their leg through as you drive forward, using your momentum to enter a more dominant entanglement** (Effectiveness: High) - Your Response: Monitor the attacker's inside leg position throughout your forward drive. If you feel them threading a leg behind your knee, immediately redirect your hip angle by stepping your free leg laterally rather than straight forward. Deny the inside leg position before it completes. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
 - **Attacker re-guards by inserting hooks or framing with legs to prevent the pass after grips are partially stripped** (Effectiveness: Medium) - Your Response: Maintain constant forward pressure without pausing after grip stripping. The transition from grip break to guard pass must be seamless. If they re-guard, treat it as a standard guard passing scenario from combat base rather than retreating to re-attempt the counter. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Attacker switches to outside ashi-garami or kneebar attack by rotating their hip position as you begin stacking forward** (Effectiveness: Medium) - Your Response: Keep your knee bent and pulled tight throughout the forward drive to deny kneebar angles. If the attacker begins rotating toward an outside position, accelerate your pass rather than pausing to re-defend, as completing the pass eliminates all leg attack threats simultaneously. → Leads to [[Positions/Straight Ankle Lock Control]]
@@ -276,8 +276,8 @@ As the person caught in straight ankle lock control, executing this counter requ
 
 ### 1. Attempting to pull the trapped foot free by yanking backward without establishing boot defense
 
-- **Consequence**: Pulling backward extends the ankle into the exact position the attacker needs to finish. The extension tightens their grip, increases dorsiflexion pressure, and often triggers the tap before any counter work begins.
-- **Correction**: Always establish boot defense as the first action by plantarflexing the foot and tucking toes. Fight the grip with your hands while keeping your foot structurally defended rather than trying to extract it through pulling force.
+- **Consequence**: Pulling backward extends the ankle into the exact position the attacker needs to finish. The extension tightens their grip, increases the pressure on the ankle, and often triggers the tap before any counter work begins.
+- **Correction**: Always establish boot defense as the first action by flexing the foot and pulling your toes up toward your shin. Fight the grip with your hands while keeping your foot structurally defended rather than trying to extract it through pulling force.
 
 ### 2. Leaning backward away from the attacker instead of driving forward pressure
 
@@ -315,7 +315,7 @@ As the person caught in straight ankle lock control, executing this counter requ
 <p class="section-subtitle">How do you train Counter from Ankle Lock (Attacker)?</p>
 
 **Phase 1: Boot Defense Mechanics** - Isolated foot positioning and defensive structure
-Partner establishes straight ankle lock control at 30% resistance. Practice plantarflexing the foot, tucking toes behind the armpit, and maintaining boot defense under gradually increasing submission pressure. Focus on the timing of when to establish boot defense relative to grip completion. Build muscle memory for the foot position that becomes automatic under stress.
+Partner establishes straight ankle lock control at 30% resistance. Practice flexing the foot, pulling your toes up toward your shin, and maintaining boot defense under gradually increasing submission pressure. Focus on the timing of when to establish boot defense relative to grip completion. Build muscle memory for the foot position that becomes automatic under stress.
 
 **Phase 2: Grips Integration** - Two-on-one grip stripping with maintained boot defense
 From established ankle lock control, practice two-on-one grip fighting while maintaining boot defense. Partner provides moderate resistance on grips. Focus on attacking the thumb line of the heel grip, sequencing hand placement for maximum stripping efficiency, and maintaining boot defense throughout. Build the coordination of simultaneous foot defense and hand offense.
@@ -338,7 +338,7 @@ Begin in straight ankle lock control with full resistance. Execute the counter a
 
 <p class="section-subtitle">What are the safety concerns for Counter from Ankle Lock?</p>
 
-The ankle joint is highly susceptible to ligament damage from forced dorsiflexion during ankle lock attempts. When drilling this counter, always begin at low resistance and establish clear tap communication with your training partner before starting. Never attempt explosive counters at full speed until the mechanics are well established at slow drilling pace. If boot defense fails and the submission is locked deep, tap immediately rather than forcing the counter. Partners applying the ankle lock during counter practice should release immediately upon feeling the tap and should apply pressure gradually to allow sufficient time for defensive positioning. Particular caution is needed during the forward stacking phase, as sudden weight shifts can unintentionally increase pressure on the trapped ankle.
+The ankle joint is highly susceptible to ligament damage from forced extension during ankle lock attempts. When drilling this counter, always begin at low resistance and establish clear tap communication with your training partner before starting. Never attempt explosive counters at full speed until the mechanics are well established at slow drilling pace. If boot defense fails and the submission is locked deep, tap immediately rather than forcing the counter. Partners applying the ankle lock during counter practice should release immediately upon feeling the tap and should apply pressure gradually to allow sufficient time for defensive positioning. Particular caution is needed during the forward stacking phase, as sudden weight shifts can unintentionally increase pressure on the trapped ankle.
 
 </section>
 

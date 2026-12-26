@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Leg Weave Attacker | BJJ Technique Guide | BJJ Graph"
-description: "This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the passer, then settles top half guard instead of assuming an additional guard pass."
+description: "Under an arm weave, the Sweep from Leg Weave is your reversal. Hold the sleeve so that hand cannot post, grip the far trouser leg, shift their base and follow."
 ---
 
 
@@ -124,7 +124,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Leg Weave Attacker",
-  "description": "This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the passer, then settles top half guard instead of assuming an additional guard pass.",
+  "description": "Under an arm weave, the Sweep from Leg Weave is your reversal. Hold the sleeve so that hand cannot post, grip the far trouser leg, shift their base and follow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

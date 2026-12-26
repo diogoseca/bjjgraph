@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine from Hindulotine Defender | BJJ Defense Guide | BJJ Graph"
-description: "Hindulotine from Hindulotine (defender): An elbow passing over the raised foot toward your shoulder signals the leg-in guillotine setup. Use an early inside frame before both hands close around the neck enclosure."
+description: "An elbow passing over the raised foot toward your shoulder warns of the Hindulotine. Put a frame inside before their hands close, and do not twist your head."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine from Hindulotine Defender",
-  "description": "Hindulotine from Hindulotine (defender): An elbow passing over the raised foot toward your shoulder signals the leg-in guillotine setup. Use an early inside frame before both hands close around the neck enclosure.",
+  "description": "An elbow passing over the raised foot toward your shoulder warns of the Hindulotine. Put a frame inside before their hands close, and do not twist your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

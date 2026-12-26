@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Pass from Quarter Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the complete guard pass from quarter guard bottom. Learn recognition cues, guard recovery techniques, sweep timing, and systematic defensive responses to prevent side control establishment."
+description: "Under the Complete Pass from Quarter, keep your underhook and put the free leg to work. Slip a knee shield in, hip escape, or sweep as their leg comes out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and counter the complete guard pass from quarter guard bott
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Pass from Quarter Defender",
-  "description": "Defend and counter the complete guard pass from quarter guard bottom. Learn recognition cues, guard recovery techniques, sweep timing, and systematic defensive responses to prevent side control establishment.",
+  "description": "Under the Complete Pass from Quarter, keep your underhook and put the free leg to work. Slip a knee shield in, hip escape, or sweep as their leg comes out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

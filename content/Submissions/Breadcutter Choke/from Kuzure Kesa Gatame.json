@@ -182,13 +182,13 @@
       {
         "step_number": 6,
         "action": "Drive through the neck to complete the choke",
-        "description": "Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade drives through the neck in a diagonal cutting motion. Maintain steady progressive pressure until the opponent taps. Never jerk or spike the finish. If the opponent goes limp, release immediately.",
+        "description": "Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade presses diagonally across the sides of the neck. Build the pressure steadily until both sides of the neck are closed, then hold it, add nothing and wait for the tap. Never jerk or spike the finish. If the opponent goes limp, release immediately.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 7,
         "action": "Manage the finish and release protocol",
-        "description": "Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, maintain control until the referee stops the match.",
+        "description": "Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, keep the position until the referee stops the match, but not the choke.",
         "timing": "Immediate upon tap"
       }
     ],
@@ -214,7 +214,7 @@
       {
         "counter": "Opponent tucks chin aggressively to block the forearm from reaching the carotid arteries",
         "effectiveness": "Low",
-        "your_response": "The chin tuck is uncomfortable but does not stop a properly set deep collar grip; increase sprawl pressure and the forearm will work past the chin, or use the free hand to redirect the chin",
+        "your_response": "The chin tuck is uncomfortable but does not stop a properly set deep collar grip; set the grip deeper or redirect the chin with the free hand, and never force the forearm past it",
         "targets_outcome": "Kuzure Kesa Gatame/Top"
       }
     ],
@@ -259,7 +259,7 @@
       {
         "phase": "Finishing Mechanics from Static Position",
         "focus": "Sprawl pressure and chest expansion",
-        "description": "With collar grip already set, practice the finishing sprawl against a stationary partner. Focus on driving legs back while expanding the chest, generating choking pressure through body positioning. Partner provides feedback on pressure location and intensity. Build to gradual taps."
+        "description": "With collar grip already set, practice the finishing sprawl against a stationary partner. Focus on driving legs back while expanding the chest, generating choking pressure through body positioning. Partner provides feedback on pressure location and taps as soon as both sides of the neck are pressed. Build to gradual taps."
       },
       {
         "phase": "Transition Integration with Arm Attacks",
@@ -275,7 +275,7 @@
     "flashcards": [
       {
         "question": "What does the breadcutter choke compress, and how does forearm position target it?",
-        "answer": "The Breadcutter Choke primarily attacks both carotid arteries by positioning the blade (radius bone edge) of the forearm diagonally across the lateral neck. The collar material behind the neck acts as a fulcrum while the forearm drives into the carotid arteries from the front. This bilateral compression restricts blood flow to the brain, producing unconsciousness within seconds when properly applied.",
+        "answer": "The Breadcutter Choke primarily attacks both carotid arteries by positioning the blade (radius bone edge) of the forearm diagonally across the lateral neck. The collar material behind the neck acts as a fulcrum while the forearm drives into the carotid arteries from the front. This bilateral compression restricts blood flow to the brain, so the opponent has only a few seconds to tap.",
         "safety_critical": false,
         "answer_line": "Forearm blade on both carotids",
         "distractors": {
@@ -290,9 +290,9 @@
       },
       {
         "question": "What physical indicators tell you the choke is properly set and approaching the finish?",
-        "answer": "The opponent's face begins to change color, typically reddening from venous congestion. Their defensive movements become less coordinated and more panicked. You feel a distinct decrease in resistance through the collar grip as their neck muscles fatigue. The forearm feels firmly seated against yielding tissue rather than bone, indicating proper carotid targeting rather than tracheal compression. The opponent may begin making involuntary sounds.",
+        "answer": "The opponent's face begins to change color, typically reddening from venous congestion. Their defensive movements become more panicked. The forearm feels firmly seated against yielding tissue rather than bone, indicating proper carotid targeting rather than tracheal compression. Hold there and wait for the tap. If they make involuntary sounds, their movements lose coordination or their resistance drops, let go at once: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Face reddens, resistance drops",
+        "answer_line": "Face reddens, forearm seated",
         "distractors": {
           "plausible": [
             "Blade feels hard against bone",
@@ -320,7 +320,7 @@
       },
       {
         "question": "At what point during the setup does the Breadcutter Choke become nearly impossible to defend?",
-        "answer": "Once the collar grip is set with four fingers past the neck midline and the forearm blade is rotated into contact with the carotid arteries, the choke is extremely difficult to defend. The opponent cannot strip a deep collar grip with one free hand while their other arm is trapped, and the sprawling finish generates force through body weight that no amount of neck muscular resistance can overcome. The critical defensive window closes when the grip passes the midline.",
+        "answer": "Once the collar grip is set with four fingers past the neck midline and the forearm blade is rotated into contact with the carotid arteries, the choke is extremely difficult to defend. The opponent cannot strip a deep collar grip with one free hand while their other arm is trapped, and the slow sprawl closes the choke whatever their neck does. The critical defensive window closes when the grip passes the midline.",
         "safety_critical": false,
         "answer_line": "Grip passes neck midline",
         "distractors": {
@@ -365,7 +365,7 @@
       },
       {
         "question": "What are the critical safety protocols when training the Breadcutter Choke?",
-        "answer": "Always apply the choke gradually over 3-5 seconds minimum in training, never jerking or spiking the collar grip. Ensure your partner has at least one hand free to tap at all times. Release immediately upon any tap signal including verbal, physical hand tap, foot tap, or body going limp. After release, remove all weight from the neck area and verify your partner is conscious and breathing normally. Never train this on partners with existing neck or vascular conditions.",
+        "answer": "Always apply the choke gradually over 3-5 seconds minimum, never jerking or spiking the collar grip. Ensure your partner has at least one hand free to tap at all times. Release immediately upon any tap signal including verbal, physical hand tap, foot tap, or body going limp. After release, remove all weight from the neck area and verify your partner is conscious and breathing normally. Never train this on partners with existing neck or vascular conditions.",
         "safety_critical": true,
         "answer_line": "Apply slowly, release on any tap",
         "distractors": {
@@ -410,16 +410,16 @@
       },
       {
         "question": "How does the finishing strategy differ when applying this choke in competition versus training?",
-        "answer": "In competition, you apply the choke with full body commitment and faster sprawl mechanics once the grip is set deep, since the opponent is fighting at maximum resistance and may attempt to endure discomfort. Maintain the choke until the referee intervenes. In training, apply slowly and progressively over several seconds, giving your partner ample opportunity to tap. Never use competition intensity in training. The grip setup should be identical in both contexts, but the finishing pressure ramp differs significantly.",
+        "answer": "In competition you may set the grip faster and commit your whole weight, but the squeeze is the same: build it steadily, hold once both sides of the neck are closed, and let go at the tap, at the word of the referee, or when they go limp. In training, apply slowly and progressively over several seconds, giving your partner ample opportunity to tap. The grip is the same in both.",
         "safety_critical": true,
-        "answer_line": "Faster finish, hold till referee",
+        "answer_line": "Set it faster, same steady squeeze",
         "distractors": {
           "plausible": [
             "Grip is looser in competition",
             "Skip the sprawl when competing"
           ],
           "trap": [
-            "Spike the choke fast in training"
+            "Spike the choke at the end"
           ]
         }
       }
@@ -455,7 +455,7 @@
       "Track the attacker's hip-side hand at all times, as its release from near-side control signals the collar hunt is beginning",
       "Bridge timing must coincide with the attacker's weight transition during the grip change, not during established heavy pressure",
       "Turning toward the attacker paradoxically reduces choke effectiveness by changing the angle of the forearm across the neck",
-      "Tap early in training when the grip is set and the sprawl begins rather than trying to endure arterial compression"
+      "Tap early, when the grip is set and the sprawl begins rather than trying to endure arterial compression"
     ],
     "recognition_cues": [
       "The attacker releases their near-side hand control (the hand closest to your hips) to reach across toward your far collar",
@@ -511,7 +511,7 @@
       {
         "error": "Panicking and bridging straight up when the forearm contacts the neck",
         "consequence": "An upward bridge against a sprawled attacker creates no positional change and wastes explosive energy that could be used for a properly angled escape",
-        "correction": "Bridge at an angle toward the attacker's posting leg to attack their base structure, or turn into the attacker to change the forearm angle across the neck"
+        "correction": "Bridge at an angle toward the attacker's posting leg to attack their base structure, or turn into the attacker to change the forearm angle across the neck. If both sides of your neck are already pressed, tap"
       },
       {
         "error": "Ignoring the collar threat to focus entirely on recovering the trapped arm",
@@ -537,7 +537,7 @@
       },
       {
         "question": "Breadcutter Choke from Kuzure Kesa Gatame: when should you tap?",
-        "answer": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. In training, tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible.",
+        "answer": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. Tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible.",
         "safety_critical": true,
         "answer_line": "Tap the moment sprawl begins",
         "distractors": {

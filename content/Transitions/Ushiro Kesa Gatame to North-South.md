@@ -63,7 +63,7 @@ description: "Ushiro Kesa Gatame to North-South walks your feet around their hea
 
 **Ushiro Kesa Gatame to North-South is a pin-advancement transition where the top player rotates from reverse scarf hold toward the opponent's head into north-south, maintaining unbroken chest pressure to open new submissions while disrupting escape timing.**
 
-The Ushiro Kesa Gatame to North-South transition is a fundamental pin advancement where the top player rotates from reverse scarf hold into north-south position while maintaining continuous chest pressure. This transition exploits the natural body alignment of reverse kesa-gatame, where the top player already faces toward the opponent's legs, requiring a controlled rotation toward the opponent's head to achieve the perpendicular chest-to-chest alignment that defines north-south. The rotation follows the arc of the opponent's torso, treating the chest as a wheel that rolls across their upper body without lifting.
+The Ushiro Kesa Gatame to North-South transition is a fundamental pin advancement where the top player rotates from reverse scarf hold into north-south position while maintaining continuous chest pressure. This transition exploits the natural body alignment of reverse kesa-gatame, where the top player already faces toward the opponent's legs, requiring a controlled rotation toward the opponent's head to achieve the in-line, chest-to-chest alignment that defines north-south. The rotation follows the arc of the opponent's torso, treating the chest as a wheel that rolls across their upper body without lifting.
 
 Strategically, this transition serves multiple purposes within the pinning hierarchy. It allows the top player to access north-south specific attacks like the north-south choke and kimura while disrupting the bottom player's escape timing. The rotation is particularly effective when the bottom player bridges toward their own head attempting to create space, as this movement aligns with the top player's transitional direction. Skilled practitioners use this transition reactively, capitalizing on the opponent's defensive momentum rather than forcing the rotation against resistance.
 
@@ -136,7 +136,7 @@ The critical technical challenge lies in maintaining pressure continuity during 
 
 - **Transfer arm control to north-south configuration**: As you pass the midpoint, begin transitioning your arm control from the reverse kesa far-arm clamp t...
 
-- **Complete rotation to north-south alignment**: Continue walking your feet until your body achieves the full perpendicular alignment characteristic ...
+- **Complete rotation to north-south alignment**: Continue walking your feet until your body achieves the full in-line alignment characteristic of nor...
 
 - **Settle weight and establish north-south pressure**: Immediately upon completing the rotation, drive your weight forward and downward into the opponent's...
 

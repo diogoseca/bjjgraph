@@ -187,7 +187,7 @@ Biomechanically, the belly down finish multiplies the attacker's leverage by con
 
 - Use hip movement rather than upper body torque to drive the belly down rotation for maximum control retention
 
-- Apply finishing pressure through hip elevation against the mat, not by pulling the arm - let gravity assist the hyperextension
+- Finish by pressing the hips into the mat, not by pulling the arm - let gravity assist the hyperextension
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -207,7 +207,7 @@ Biomechanically, the belly down finish multiplies the attacker's leverage by con
 
 - **Rotate belly down**: Commit to the belly down rotation by turning face-down toward the mat while keeping the arm pinned t...
 
-- **Finish with hip elevation**: With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, elevate y...
+- **Finish with hip pressure**: With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, press you...
 
 
 ### Common Mistakes

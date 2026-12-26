@@ -213,14 +213,14 @@
       {
         "step_number": 6,
         "action": "Adjust hip angle to maximize rotational force",
-        "description": "As you paint the hand toward the mat, shift your hips slightly toward the opponent's legs to increase the rotational vector on their shoulder. This subtle hip adjustment adds significant force to the paint motion without requiring additional arm strength. Your body weight should now be driving through both the shoulder pressure point at the jaw and the rotational force through the figure-four grip simultaneously.",
+        "description": "As you paint the hand toward the mat, shift your hips slightly toward the opponent's legs to increase the rotational vector on their shoulder. This subtle hip adjustment adds significant force to the paint motion without requiring additional arm strength. Your weight stays on their upper body and not on the lock, while your hips turn the figure-four slowly.",
         "timing": "Continuous during paint motion"
       },
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "Drive the opponent's hand to the mat in a controlled, progressive arc. The submission pressure comes from the external rotation of the humerus with the elbow pinned as fulcrum — once the hand passes below shoulder level, the rotator cuff is under significant strain. Apply pressure progressively and be ready for the tap at any point during the final arc. Do not jerk or spike — maintain slow consistent pressure and release immediately upon tap signal.",
-        "timing": "2-4 seconds to expected tap"
+        "description": "Bring the opponent's hand toward the mat in a controlled, progressive arc. The submission pressure comes from the external rotation of the humerus with the elbow pinned as fulcrum — once the hand passes below shoulder level, the rotator cuff is under significant strain. Apply pressure progressively and be ready for the tap at any point during the final arc. Do not jerk or spike. At the first firm resistance in the shoulder the arc is over, even with the hand still off the mat: hold it there and wait for the tap. When it comes, take the pressure off first, then open the figure-four.",
+        "timing": "2-4 seconds to firm resistance, then hold"
       }
     ],
     "common_counters": [
@@ -322,7 +322,7 @@
     "flashcards": [
       {
         "question": "What specific anatomical structures does the Americana from Shoulder of Justice attack?",
-        "answer": "The Americana attacks the glenohumeral joint through forced external rotation of the humerus with the elbow pinned as a fulcrum. The primary structures under stress are the rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), the shoulder capsule and labrum, and the AC joint. The figure-four grip creates a lever that forces the humerus into external rotation beyond its safe range of motion, stressing these structures progressively until the opponent taps or injury occurs.",
+        "answer": "The Americana attacks the glenohumeral joint through forced external rotation of the humerus with the elbow pinned as a fulcrum. The primary structures under stress are the rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), the shoulder capsule and labrum, and the AC joint. The figure-four grip is a long lever: it turns the humerus outward to the end of its range with little force, and past that end these structures tear.",
         "safety_critical": false,
         "answer_line": "Shoulder: forced external rotation",
         "distractors": {
@@ -337,7 +337,7 @@
       },
       {
         "question": "What physical and tactile indicators tell you the Americana is approaching the breaking point?",
-        "answer": "Key indicators include increasing resistance in the paint motion as the rotator cuff reaches its end range, visible tensing of the opponent's shoulder and neck muscles, involuntary sounds or changes in breathing pattern, the opponent's body beginning to arch or bridge reflexively, and a distinct feeling of the shoulder joint reaching its mechanical limit where further rotation requires significantly more force. At this point you should be especially attentive to tap signals and apply pressure very slowly.",
+        "answer": "Key indicators include increasing resistance in the paint motion as the rotator cuff reaches its end range, visible tensing of the opponent's shoulder and neck muscles, involuntary sounds or changes in breathing pattern, the opponent's body beginning to arch or bridge reflexively, and a distinct feeling of the shoulder joint reaching its mechanical limit where further rotation requires significantly more force. At this point stop adding pressure, hold, and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Rising resistance at end range",
         "distractors": {
@@ -382,7 +382,7 @@
       },
       {
         "question": "In Shoulder of Justice they bridge and roll during the paint — what prevents the escape?",
-        "answer": "Post your far knee wider to stabilize your base against the bridge force and drop your hips heavier onto their near hip line. Do not fight the bridge directly — ride it while maintaining your figure-four grip and elbow pin. As the opponent returns to the mat after the bridge exhausts, immediately resume the paint motion with added pressure. If they continue rolling, follow to north-south while keeping the figure-four locked, as the grip translates well to the north-south angle.",
+        "answer": "Post your far knee wider to stabilize your base against the bridge force and drop your hips heavier onto their near hip line. Do not fight the bridge directly — ride it while maintaining your figure-four grip and elbow pin. As the opponent returns to the mat after the bridge exhausts, resume the paint motion as slowly as before. If they continue rolling, follow to north-south with the figure-four closed but without turning the arm, as the grip translates well to the north-south angle.",
         "safety_critical": false,
         "answer_line": "Post wide, ride the bridge",
         "distractors": {
@@ -397,7 +397,7 @@
       },
       {
         "question": "They grip their belt to block the paint in Shoulder of Justice — how do you break that grip?",
-        "answer": "Three options in order of preference: First, slide your figure-four grip further down toward their fingers to attack the weakest part of their grip — finger strength fails faster than wrist strength. Second, use sharp hip bumps to jar their grip loose while maintaining your own figure-four. Third, if the grip persists for more than 3 seconds, abandon the americana and immediately switch to a kimura by reversing the rotational direction, as their grip on their own belt actually assists the kimura finish.",
+        "answer": "Three options in order of preference: First, slide your figure-four grip further down toward their fingers to attack the weakest part of their grip — finger strength fails faster than wrist strength. Second, walk their elbow slowly away from their body with your weight until the grip opens, without turning the arm; never jolt an arm that sits in the figure-four. Third, if the grip persists for more than 3 seconds, abandon the americana and immediately switch to a kimura by reversing the rotational direction, as their grip on their own belt actually assists the kimura finish.",
         "safety_critical": false,
         "answer_line": "Slide grip to attack fingers",
         "distractors": {
@@ -457,11 +457,11 @@
       },
       {
         "question": "How do you adjust the Americana finish approach for competition versus training?",
-        "answer": "In competition, you can apply the paint motion with full progressive speed and body weight commitment since the opponent is actively resisting and the stakes require efficiency. Establish the grip quickly during transitions before the opponent can set defensive grips. In training, use 10-20% pressure maximum, apply the finish over 3-5 seconds minimum, and prioritize your partner's safety over completion rate. In both contexts, never use sudden jerking force — the difference is speed of progressive application, not the use of explosive spikes.",
-        "answer_line": "Full speed live, slow in drilling",
+        "answer": "In competition, you take the grip more quickly and put your body weight behind it, since the opponent is actively resisting, but the paint motion stays slow and ends at the first firm resistance, where you hold. Establish the grip quickly during transitions before the opponent can set defensive grips. In training, use 10-20% pressure maximum, apply the finish over 3-5 seconds minimum, and prioritize your partner's safety over completion rate. In both contexts, never use sudden jerking force — the difference is the speed of the setup, not of the turn.",
+        "answer_line": "Quicker grip, the same slow turn",
         "distractors": {
           "plausible": [
-            "Same pressure in both contexts",
+            "Faster turn, the clock is running",
             "Slow in comp, fast in drilling"
           ],
           "trap": [
@@ -542,7 +542,7 @@
     "escape_paths": [
       "Bridge toward the trapped arm side during grip transition to create space for half guard recovery before the figure-four is fully secured",
       "Shrimp away from opponent when their hips lighten during the grip transition phase to recover half guard or full guard",
-      "Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition"
+      "Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition; if your grip opens and the hand moves on, tap"
     ],
     "favorable_outcomes": [
       {

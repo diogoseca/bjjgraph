@@ -65,7 +65,7 @@ description: "The Omoplata from Rubber Guard goes from Mission Control to New Yo
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Rubber Guard",
-  "description": "The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to rotate the trapped shoulder past its range, threatening either a tap or a follow-to-top sweep.",
+  "description": "The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to turn the trapped shoulder slowly to the end of its range, threatening either a tap or a follow-to-top sweep.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Omoplata from Rubber Guard goes from Mission Control to New Yo
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to rotate the trapped shoulder past its range, threatening either a tap or a follow-to-top sweep.**
+**The omoplata from Rubber Guard is a 10th Planet shoulder lock that exploits the built-in arm isolation and broken posture of Mission Control and New York to turn the trapped shoulder slowly to the end of its range, threatening either a tap or a follow-to-top sweep.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

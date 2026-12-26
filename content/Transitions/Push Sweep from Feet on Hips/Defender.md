@@ -4,7 +4,7 @@
 
 ---
 title: "Push Sweep from Feet on Hips Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the push sweep from feet on hips guard in BJJ. Recognition cues, base management, and counter techniques to maintain top position and create passing opportunities."
+description: "The Push Sweep from Feet on Hips needs your weight to lean forward. Stay low with hips back, control an ankle and keep one hand free to post behind you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the push sweep from feet on hips guard in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Sweep from Feet on Hips Defender",
-  "description": "Defend against the push sweep from feet on hips guard in BJJ. Recognition cues, base management, and counter techniques to maintain top position and create passing opportunities.",
+  "description": "The Push Sweep from Feet on Hips needs your weight to lean forward. Stay low with hips back, control an ankle and keep one hand free to post behind you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

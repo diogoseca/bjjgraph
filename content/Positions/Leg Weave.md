@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Weave | BJJ Position Guide | BJJ Graph"
-description: "Leg Weave is a passing control in which the top player threads an arm between the guard player's legs and controls the lower thigh or knee, bringing the knees together to clear the guard."
+description: "The Leg Weave is a passing control against a knee shield. The top player threads an arm between the legs to the thigh or knee and brings both knees together."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Leg Weave is a passing control in which the top player threads an 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Weave",
-  "description": "Leg Weave is a passing control in which the top player threads an arm between the guard player\u0027s legs and controls the lower thigh or knee, bringing the knees together to clear the guard.",
+  "description": "The Leg Weave is a passing control against a knee shield. The top player threads an arm between the legs to the thigh or knee and brings both knees together.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie from Front Headlock | BJJ Submission | BJJ Graph"
-description: "The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side."
+description: "The Peruvian Necktie from Front Headlock needs your forearm deep under the chin first. Pin the far arm, step a leg over their neck and sit to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Peruvian Necktie from Front Headlock needs your forearm deep a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie from Front Headlock",
-  "description": "The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side.",
+  "description": "The Peruvian Necktie from Front Headlock needs your forearm deep under the chin first. Pin the far arm, step a leg over their neck and sit to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -162,7 +162,7 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - The leg must land across the back of the neck at cervical spine level, not across the skull where it provides no choking leverage
 
-- Sit through at a 45-degree angle away from the trapped arm side to maximize the stretch across both carotid arteries
+- Sit through at a 45-degree angle away from the trapped arm side so that both sides of the neck close
 
 - Pull the head toward your hip while driving the leg downward — these opposing forces create the compression that finishes the choke
 
@@ -182,11 +182,11 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - **Step the near-side leg over the head**: Step your leg on the choking arm side over the back of the opponent's head and neck. Your calf and h...
 
-- **Sit through at a 45-degree angle**: Drop your hips to the mat on the choking arm side, sitting at approximately 45 degrees away from the...
+- **Sit through at a 45-degree angle**: Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the...
 
 - **Apply finishing compression**: Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest....
 
-- **Refine angle if needed**: If the choke is not immediately producing a tap, micro-adjust by walking your hips slightly further ...
+- **Refine angle if needed**: If they are still fighting, the choke is not closed yet: micro-adjust by walking your hips slightly ...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - **Sitting straight back instead of at a 45-degree angle**
   - Consequence: Reduces the stretch across the carotid arteries and allows the opponent to follow your movement, relieving pressure and potentially escaping
-  - Correction: Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — maximizing compression.
+  - Correction: Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — and both sides of the neck close.
 
 - **Failing to trap the opponent's far arm before locking the grip**
   - Consequence: The opponent can use the free arm to post, frame against your hip, or fight the grip, and one carotid remains uncompressed so the choke becomes a squeeze without finish

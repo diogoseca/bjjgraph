@@ -179,7 +179,7 @@ This submission chains naturally with other turtle attacks like the clock choke,
 
 - Control the opponent's head with your free hand to prevent them from pulling away or sitting out during setup
 
-- The rolling motion must maintain constant collar tension - any slack during the roll allows escape
+- Keep the grip deep and closed through the roll without pulling on the collar - the roll takes up the slack by itself
 
 - Use the opponent's own turtle base against them by attacking from the angle that most limits their defensive movement
 
@@ -201,7 +201,7 @@ This submission chains naturally with other turtle attacks like the clock choke,
 
 - **Secure head control with the free hand**: With the deep collar grip established, use your free hand to control the opponent's head by placing ...
 
-- **Position body angle for the rolling finish**: Shift your body to the side of your deep collar grip while maintaining head control and collar tensi...
+- **Position body angle for the rolling finish**: Shift your body to the side of your deep collar grip while maintaining head control and the deep gri...
 
 - **Execute the rolling motion to cinch the loop**: Commit fully to the forward roll by driving your head to the mat and rotating over your shoulder on ...
 
@@ -273,7 +273,7 @@ This submission chains naturally with other turtle attacks like the clock choke,
 
 - Sit out toward the opposite side of the attacker's roll direction as they commit their weight, threading your near leg through to turn and face them, recovering to half guard or closed guard before they can re-establish the choke from the new angle
 
-- Roll with the attacker's motion but continue rotating past the choke position, using your hands to strip the collar grip during the scramble as both bodies are in motion and grip tension is momentarily disrupted
+- Roll with the attacker's motion but continue rotating past the choke position, using your hands to strip the collar grip during the scramble while the collar is still loose; if it closes on both sides of your neck, tap
 
 - Drive forward into the attacker to collapse the rolling angle, then use the body contact to work into a front headlock defense or scramble back to feet before the collar grip can be converted into a different choke
 
@@ -286,13 +286,13 @@ This submission chains naturally with other turtle attacks like the clock choke,
 ## Variations
 
 
-**Front-Facing Rolling Loop Choke**: The classic version where the attacker positions directly in front of the turtled opponent, threads the cross-collar grip under the chin, controls the head, and rolls directly forward over the opponent's head and shoulders. This creates maximum rotational collar tension and is the highest-percentage finish but requires full commitment to the roll. (When to use: Use when you have clear collar access from the front of the turtle and the opponent's defensive shell is compromised. Best when transitioning from a snap-down or front headlock position where you already have head and collar proximity.)
+**Front-Facing Rolling Loop Choke**: The classic version where the attacker positions directly in front of the turtled opponent, threads the cross-collar grip under the chin, controls the head, and rolls directly forward over the opponent's head and shoulders. The roll takes up the collar by itself, so roll slowly and close the choke only when you both lie still. (When to use: Use when you have clear collar access from the front of the turtle and the opponent's defensive shell is compromised. Best when transitioning from a snap-down or front headlock position where you already have head and collar proximity.)
 
 
 **Side Sprawl Loop Choke**: The attacker positions to the side of the turtled opponent, establishes the cross-collar grip, then sprawls their hips away while pulling the opponent's head into the tightening collar loop. This variation does not require a full forward roll, making it less committal and easier to abandon if the grip slips. The sprawl creates collar tension through hip extension rather than rotation. (When to use: Effective when you want a lower-risk attempt with better fallback options. Use when the opponent's base is strong enough to resist a forward roll, or when you want to maintain the option of transitioning to clock choke or back take if the loop choke defense is successful.)
 
 
-**Snap-Down to Loop Choke**: From turtle top, the attacker snaps the opponent's head down forcefully to break their base structure, then immediately threads the cross-collar grip into the momentarily loosened collar. The snap-down creates both collar slack for grip insertion and forward weight disruption that enables the rolling finish. This is a chain technique that combines positional disruption with submission attack. (When to use: Use against opponents with tight defensive turtle posture who protect their collar effectively. The snap-down breaks their structure first, creating the collar access needed for the loop choke entry that a direct grip attempt cannot achieve.)
+**Snap-Down to Loop Choke**: From turtle top, the attacker snaps the opponent's head down to break their base structure, then immediately threads the cross-collar grip into the momentarily loosened collar. The snap-down creates both collar slack for grip insertion and forward weight disruption that enables the rolling finish. This is a chain technique that combines positional disruption with submission attack. (When to use: Use against opponents with tight defensive turtle posture who protect their collar effectively. The snap-down breaks their structure first, creating the collar access needed for the loop choke entry that a direct grip attempt cannot achieve.)
 
 
 **Clock Choke to Loop Choke Transition**: Begin by threatening a clock choke from the side of the turtle, forcing the opponent to defend by turning away from the choking arm. As they rotate to defend the clock choke, their far collar becomes accessible for the loop choke grip. Use the clock choke threat as a setup to feed the cross-collar grip, then convert to the rolling loop choke finish using their defensive rotation to help establish the loop. (When to use: Highly effective against opponents who are well-versed in defending the direct loop choke entry. The clock choke threat forces a defensive reaction that opens the collar for the loop choke, creating a two-attack dilemma from turtle top.)

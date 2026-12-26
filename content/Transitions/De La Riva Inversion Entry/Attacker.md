@@ -213,7 +213,7 @@ description: "De La Riva Inversion Entry follows a passer who pulls away: keep y
 </aside>
 <section id="overview" class="content-section">
 
-Inverting from De La Riva into Inverted Guard is the bottom player's answer to a passer who tries to disengage from the De La Riva hook. The attacker preserves the hook, drops their head beneath the opponent's hip, and rolls onto the shoulders so the hips elevate and the legs can keep chasing the passer's base. The goal is not to settle but to arrive in the inverted Inverted platform with a live leg connection from which kneebars, ankle locks, inside ashi, and elevation sweeps are immediately threatened.
+Inverting from De La Riva into Inverted Guard is the bottom player's answer to a passer who tries to disengage from the De La Riva hook. The attacker preserves the hook, drops their head beneath the opponent's hip, and rolls onto the shoulders so the hips elevate and the legs can keep chasing the passer's base. The goal is not to settle but to arrive in the inverted platform with a live leg connection from which kneebars, ankle locks, inside ashi, and elevation sweeps are immediately threatened.
 
 The defining mechanic is timing the inversion to the opponent's weight shift. When the passer back-steps or circles, their base momentarily lifts and rotates away; that is the window to commit the shoulders and granby-roll under. The De La Riva hook acts as the anchor that keeps you tethered to the leg throughout the roll, so you surface inverted but still attached rather than chasing empty space.
 

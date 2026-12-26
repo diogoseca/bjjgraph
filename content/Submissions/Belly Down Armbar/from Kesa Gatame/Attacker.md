@@ -57,7 +57,7 @@ description: "The Belly Down Armbar from Kesa Gatame turns scarf hold into a fac
     {
       "@type": "HowToStep",
       "name": "Monitor for tap and release",
-      "text": "Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. If you feel the arm straightening under control, slow your extension and give your partner time to submit. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint.",
+      "text": "Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. As the arm straightens, slow your extension; when it is straight or gives no more before that, hold there and wait for the tap. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "The Belly Down Armbar from Kesa Gatame turns scarf hold into a fac
       "name": "Your opponent clasps their hands together during the transition—what adjustment prevents escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive your hips forward into their clasped hands to create separation force on the grip. You can also wedge your knee between their forearms to pry the grip apart mechanically. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy."
+        "text": "Do not turn yet: wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy."
       }
     },
     {
@@ -297,7 +297,7 @@ Attacking with the belly down armbar from Kesa Gatame requires precise sequencin
 4. **Rotate to prone position**: Flatten your body to the mat by dropping your chest and hips down while maintaining the wrist pull against your sternum. Your body should now be face-down with the opponent's arm running between your thighs, their elbow positioned against your hip line. The rotation from sitting Kesa Gatame to prone position should be smooth and continuous without pausing in intermediate positions that allow defensive reactions. (Timing: 1-2 seconds to complete the rotation)
 5. **Establish thigh squeeze and arm alignment**: Clamp your knees and thighs tightly together to trap the opponent's arm in a vise between your legs. Verify that their thumb is pointing upward toward the ceiling, ensuring proper elbow alignment for the hyperextension. Pull their wrist firmly against your chest and ensure their elbow crease sits directly against your hip or lower abdomen for maximum mechanical advantage on the joint. (Timing: 1-2 seconds to verify alignment)
 6. **Finish with progressive hip extension**: Arch your hips down into the mat while simultaneously lifting the trapped wrist toward the ceiling using both hands. Apply pressure gradually and progressively, allowing adequate time for your training partner to recognize the submission and tap. The combination of hip extension driving the fulcrum into the elbow while the wrist is lifted creates overwhelming leverage that is extremely difficult to defend once properly established. (Timing: 3-5 seconds of progressive pressure)
-7. **Monitor for tap and release**: Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. If you feel the arm straightening under control, slow your extension and give your partner time to submit. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint. (Timing: Continuous monitoring throughout finish)
+7. **Monitor for tap and release**: Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. As the arm straightens, slow your extension; when it is straight or gives no more before that, hold there and wait for the tap. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint. (Timing: Continuous monitoring throughout finish)
 
 
 </section>
@@ -321,9 +321,9 @@ Attacking with the belly down armbar from Kesa Gatame requires precise sequencin
 
 <p class="section-subtitle">How might your opponent defend against Belly Down Armbar from Kesa Gatame?</p>
 
-- **Opponent clasps hands together in Gable grip or S-grip to prevent arm isolation during transition** (Effectiveness: High) - Your Response: Drive your hips into their clasped hands to create separation, or wedge your knee between their forearms to pry the grip apart. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation. → Leads to [[Positions/Side Control/Kesa Gatame]]
+- **Opponent clasps hands together in Gable grip or S-grip to prevent arm isolation during transition** (Effectiveness: High) - Your Response: Before you turn, wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation. → Leads to [[Positions/Side Control/Kesa Gatame]]
 - **Opponent turns into you and follows the rotation direction to prevent arm isolation between thighs** (Effectiveness: Medium) - Your Response: If they turn into you during the step-over, redirect to mount by completing the rotation and settling into mounted position. Their turning motion assists your mount transition, converting their defense into positional advancement for you. → Leads to [[Positions/Side Control/Kesa Gatame]]
-- **Opponent bridges explosively during the step-over phase to disrupt base and create space for arm extraction** (Effectiveness: Medium) - Your Response: Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or use their upward momentum to complete your rotation faster by timing the step-over with their bridge. → Leads to [[Positions/Closed Guard]]
+- **Opponent bridges explosively during the step-over phase to disrupt base and create space for arm extraction** (Effectiveness: Medium) - Your Response: Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or step over in time with their bridge and press the hips only once you lie still. → Leads to [[Positions/Closed Guard]]
 - **Opponent pulls elbow tight to body and rolls away toward turtle position to prevent isolation** (Effectiveness: Low) - Your Response: Follow them to turtle while maintaining wrist control. From the top turtle position, re-attack with the same belly-down armbar or transition to back take while keeping continuous arm control throughout the scramble. → Leads to [[Positions/Side Control/Kesa Gatame]]
 
 

@@ -125,7 +125,7 @@
       "Accept that this is a committed escape - partial bridges create worse positions than no bridge at all"
     ],
     "setup_requirements": [
-      "Trapped arm is bent at 90 degrees or greater with hand gripping own collar or lapel",
+      "Trapped arm is bent at a right angle or tighter with hand gripping own collar or lapel",
       "Both feet are planted flat on the mat with knees bent for maximum bridge power generation",
       "Free hand is controlling opponent's near leg or positioned for immediate post-bridge framing",
       "You have identified the direction of the opponent's posted leg as the target bridge direction",
@@ -415,7 +415,7 @@
   },
   "defender": {
     "name": "Bridge Escape from S Mount Defender",
-    "description": "Maintain S Mount control against bridge escapes in BJJ. Counter-techniques, weight distribution adjustment, and armbar transitions when opponent bridges explosively.",
+    "description": "On top against the Bridge Escape from S Mount, keep your hip tight to their shoulder and drop your weight. Use the bridge itself to extend the trapped arm.",
     "overview": "As the S Mount top player, defending against bridge escape attempts requires reading the bottom player's setup cues and adjusting your weight distribution and control mechanics to absorb or capitalize on their explosive movement. The bridge escape threatens to displace your hip-to-shoulder connection and create space for arm retraction, so your defensive strategy revolves around maintaining that critical connection point while being prepared to transition to armbar completion if the bridge exposes the trapped arm. Understanding the mechanics of the bridge escape from the top perspective transforms your opponent's escape attempt into a submission opportunity, making S Mount progressively more dangerous as the bottom player expends energy on failed escapes.",
     "key_principles": [
       "Maintain tight hip-to-shoulder connection as the primary defensive anchor against all bridge directions",

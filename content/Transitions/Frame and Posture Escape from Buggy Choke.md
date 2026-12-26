@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Posture Escape from Buggy Choke | BJJ Technique | BJJ Graph"
-description: "The caught top player uses inside frames to open the Buggy loop, clears the head and arm, and disengages into facing open guard after restoring safe head and torso alignment."
+description: "Frame and Posture Escape from Buggy Choke frees the top player from the arm and leg loop. Inside frames open it before the head and arm slip out to Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Posture Escape from Buggy Choke",
-  "description": "The caught top player uses inside frames to open the Buggy loop, clears the head and arm, and disengages into facing open guard after restoring safe head and torso alignment.",
+  "description": "Frame and Posture Escape from Buggy Choke frees the top player from the arm and leg loop. Inside frames open it before the head and arm slip out to Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -103,7 +103,7 @@ description: "The Electric Chair attacks the hip and groin from the lockdown. Un
 
 <section id="overview" class="content-section">
 
-The Electric Chair is a devastating submission from the 10th Planet lockdown half guard system that attacks the hip joint and groin through forced hyperabduction of the opponent's trapped leg. Originating from the Electric Chair sweeping position, this technique capitalizes on the mechanical advantage created by the lockdown leg configuration combined with deep underhook control to progressively split the opponent's legs beyond their natural range of motion, forcing a tap through intense pressure on the adductor muscles, hip flexors, and the hip joint capsule itself.
+The Electric Chair is a devastating submission from the 10th Planet lockdown half guard system that attacks the hip joint and groin through forced hyperabduction of the opponent's trapped leg. Originating from the Electric Chair sweeping position, this technique capitalizes on the mechanical advantage created by the lockdown leg configuration combined with deep underhook control to progressively split the opponent's legs to the end of their range, forcing a tap through intense pressure on the adductor muscles, hip flexors, and the hip joint capsule itself.
 
 The submission operates through a coordinated three-point control system: the lockdown traps and extends the opponent's leg, the underhook creates upper body leverage, and the free hand captures the opponent's far ankle to initiate the splitting action. This triangulation of control makes the Electric Chair exceptionally difficult to defend once fully established, as neutralizing any single control point still leaves two active forces working to complete the submission. The technique's effectiveness varies significantly based on the opponent's hip flexibility, making recognition of the breaking point a critical safety consideration.
 
@@ -185,7 +185,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - Use the underhook to create opposing upper body force that amplifies the splitting pressure on the hip and groin
 
-- Monitor opponent's resistance and flexibility to gauge appropriate pressure levels and recognize the breaking point
+- Feel for the first firm resistance in the hip and stop there; flexibility differs from person to person and from day to day
 
 - Chain the submission threat with Old School sweep setups to prevent single-dimensional defense
 
@@ -207,9 +207,9 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - **Apply Progressive Splitting Force**: Begin the submission by simultaneously extending the lockdown, pulling the ankle toward your hip, an...
 
-- **Intensify Pressure to Breaking Point**: Continue increasing the splitting pressure while monitoring the opponent's physical response and res...
+- **Hold the Split at Firm Resistance**: Widen the split slowly, and at firm resistance in their hip hold there and wait for the tap. Adjust ...
 
-- **Maintain Control Through Submission**: Keep all three control points active and maintain steady pressure until the opponent taps. Upon rece...
+- **Maintain Control Through Submission**: Keep all three control points active and keep the pressure as it is, without adding to it, until the...
 
 
 ### Common Mistakes
@@ -225,7 +225,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - **Applying explosive splitting force instead of progressive pressure**
   - Consequence: Risk of serious groin or hip injury to training partner, and opponent may absorb the initial burst and scramble free during recovery
-  - Correction: Apply pressure gradually over 3-5 seconds, increasing incrementally to allow safe defense while maintaining control
+  - Correction: Apply pressure gradually over 5-7 seconds, in competition too, stop at the first firm resistance, and hold there for the tap
 
 
 </section>
@@ -251,7 +251,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - Maintain upper body control through crossface or shoulder pressure to limit attacker's ability to adjust angle
 
-- Time escape attempts for when the attacker adjusts grips rather than when they are applying maximum splitting pressure
+- Escape while the attacker still adjusts grips; once the split stretches you, make one try, and tap if it does not stop
 
 
 ### Recognition Cues
@@ -275,7 +275,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - Break lockdown figure-four by separating attacker's ankles, then extract trapped leg through circular knee movement to recover half guard top
 
-- Bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position
+- Before the split stretches you, bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position
 
 - Drive weight forward aggressively to flatten attacker against the mat, then systematically work to extract trapped leg through hip pressure and circular motion
 

@@ -39,6 +39,7 @@
       "type": "string",
       "description": "Hub meta description for SEO (140-160 characters)",
       "minLength": 1,
+      "maxLength": 160,
       "examples": [
         "Turtle is a defensive position on knees and elbows, with the neck and arms tucked in. It protects against the pass, but the back is open to hooks and chokes."
       ]
@@ -242,7 +243,8 @@
         "description": {
           "type": "string",
           "description": "Meta description for SEO (140-160 characters)",
-          "minLength": 10
+          "minLength": 10,
+          "maxLength": 160
         },
         "tags": {
           "type": "array",
@@ -330,7 +332,8 @@
         "description": {
           "type": "string",
           "description": "Meta description for SEO (140-160 characters)",
-          "minLength": 10
+          "minLength": 10,
+          "maxLength": 160
         },
         "tags": {
           "type": "array",

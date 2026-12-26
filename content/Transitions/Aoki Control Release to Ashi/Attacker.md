@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Control Release to Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The Aoki holder removes finishing pressure and opens the foot grip while retaining the Ashi Garami leg connection, returning to control before choosing a new attack."
+description: "You begin the Aoki Control Release to Ashi by taking all pressure off the foot. Open your hands without dragging it and keep your legs in place."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Control Release to Ashi Attacker",
-  "description": "The Aoki holder removes finishing pressure and opens the foot grip while retaining the Ashi Garami leg connection, returning to control before choosing a new attack.",
+  "description": "You begin the Aoki Control Release to Ashi by taking all pressure off the foot. Open your hands without dragging it and keep your legs in place.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -101,7 +101,7 @@ description: "The Sweep from Reverse Half Guard relies on timing more than stren
       "name": "Your opponent posts their hand to stop the sweep—how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent posts a hand, switch to the underhook elevation variant or redirect the sweep angle to attack their new off-balance point. Their posted arm creates a fixed base on one side, making them vulnerable to being swept in the opposite direction. You can also use their posted arm as a lever by controlling the wrist and redirecting the sweep over that arm. The key is recognizing the post immediately and adapting rather than forcing the original sweep angle."
+        "text": "When the opponent posts a hand, switch to the underhook elevation variant or redirect the sweep angle to attack their new off-balance point. Their posted arm creates a fixed base on one side, making them vulnerable to being swept in the opposite direction. You can also take the hand off the mat by the wrist. Never sweep over the arm while it stands. The key is recognizing the post immediately and adapting rather than forcing the original sweep angle."
       }
     },
     {
@@ -299,7 +299,7 @@ Executing the Sweep from Reverse Half Guard requires precise timing and body coo
 
 <p class="section-subtitle">How might your opponent counter Sweep from Reverse Half Guard?</p>
 
-- **Opponent bases out with hand post to prevent the roll** (Effectiveness: High) - Your Response: Switch to underhook elevation variant or use their posted arm as leverage for a different sweep angle. Their posted hand creates a new off-balance point you can attack from the opposite direction. → Leads to [[Positions/Half Guard/Reverse Half Guard]]
+- **Opponent bases out with hand post to prevent the roll** (Effectiveness: High) - Your Response: Switch to underhook elevation variant or change to a sweep angle away from that hand. Their posted hand creates a new off-balance point you can attack from the opposite direction. → Leads to [[Positions/Half Guard/Reverse Half Guard]]
 - **Opponent sits back to remove forward pressure** (Effectiveness: High) - Your Response: Abandon the sweep attempt and transition to deep half guard entry or standard half guard recovery. Without forward pressure, the sweep lacks the necessary force vector. Use their withdrawal to create space for alternative positions. → Leads to [[Positions/Half Guard/Reverse Half Guard]]
 - **Opponent sprawls and drives crossface to flatten you** (Effectiveness: Medium) - Your Response: Use the crossface pressure to fuel a different sweep direction. Their sprawl commitment can be redirected if you time a secondary rotation. Alternatively, use the flattening to transition to an inversion entry or turtle recovery. → Leads to [[Positions/Side Control]]
 - **Opponent extracts trapped leg during sweep initiation** (Effectiveness: High) - Your Response: Immediately recover guard position by inserting butterfly hooks or recovering to closed guard before they can establish passing position. Leg extraction during the sweep is the most dangerous counter because it removes your primary control mechanism. → Leads to [[Positions/Side Control]]

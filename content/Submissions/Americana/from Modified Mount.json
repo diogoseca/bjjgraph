@@ -22,7 +22,7 @@
     "gi": 68,
     "nogi": 68
   },
-  "summary": "The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder until the opponent taps.",
+  "summary": "The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder to firm resistance, held there for the tap.",
   "overview": "The Americana from Modified Mount exploits the unique weight distribution and stability advantages of Modified Mount to execute one of grappling's most fundamental shoulder lock submissions. Unlike the standard mount Americana where both knees are down and the attacker must balance while applying the figure-four grip, Modified Mount provides a structural base through the posted leg that allows full commitment to the submission mechanics without fear of reversal during the finish. The across-body knee pins the opponent's torso, freeing both hands to establish the wrist pin and figure-four grip that define the Americana.\n\nFrom a strategic perspective, the Americana from Modified Mount functions as a natural complement to the armbar threat that the position creates. When opponents defend the armbar by keeping their arms tight and elbows close, the close-quarters positioning of Modified Mount makes wrist isolation for the Americana highly accessible. The posted leg serves dual purpose during the finish: maintaining base stability while providing a leverage anchor that enhances rotational pressure on the trapped shoulder. This variant punishes the exact defensive posture that successfully defends against armbars, creating a powerful dilemma where defending one submission opens vulnerability to the other.\n\nThe Americana from Modified Mount is a strong finishing option, with the position's inherent stability allowing methodical application of progressive rotational pressure. The key distinction from other Americana variants is the enhanced base security that the posted leg provides. The attacker can apply slow, deliberate pressure without rushing, knowing the posted leg prevents the explosive bridge-and-roll reversals that plague Americana attempts from standard mount.",
   "safety_considerations": {
     "injury_risks": [
@@ -212,8 +212,8 @@
       {
         "step_number": 7,
         "action": "Apply controlled rotational finish",
-        "description": "Continue the arc of the wrist toward the opponent's hip while keeping their elbow stationary on the mat, creating external rotation of the glenohumeral joint that attacks the rotator cuff and shoulder capsule. The pressure should build progressively over several seconds minimum. Lean slightly toward your posted leg to add body weight to the rotation. Stop immediately when you feel or hear the tap signal from your training partner.",
-        "timing": "3-5 seconds of progressive pressure until tap"
+        "description": "Continue the arc of the wrist toward the opponent's hip while keeping their elbow stationary on the mat, creating external rotation of the glenohumeral joint that attacks the rotator cuff and shoulder capsule. Let the pressure build slowly over several seconds, and at firm resistance hold there and wait for the tap. While you hold, keep your weight slightly toward your posted leg for balance, not on the arm. Stop immediately when you feel or hear the tap signal from your training partner.",
+        "timing": "3-5 seconds of slow pressure, then hold"
       }
     ],
     "common_counters": [
@@ -232,7 +232,7 @@
       {
         "counter": "Explosive bridge toward the lock side attempting to create space or reverse during the application phase",
         "effectiveness": "Medium",
-        "your_response": "Drive your posted foot firmly into the mat and widen your base laterally to absorb the bridge momentum. The posted leg is specifically designed to handle this type of explosive movement. Maintain figure-four pressure throughout the bridge, as the bridge actually increases shoulder pressure momentarily.",
+        "your_response": "Drive your posted foot firmly into the mat and widen your base laterally to absorb the bridge momentum. The posted leg is specifically designed to handle this type of explosive movement. Keep the figure-four closed but turn no further during the bridge: the bridge loads the shoulder by itself.",
         "targets_outcome": "Modified Mount/Top"
       },
       {
@@ -299,7 +299,7 @@
     "flashcards": [
       {
         "question": "Which joint does the Americana attack, and how does the rotational force damage it?",
-        "answer": "The Americana attacks the glenohumeral joint by forcing external rotation of the humerus while the elbow is pinned, concentrating torsional stress on the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule. The figure-four grip creates a lever system where the pinned elbow acts as the fulcrum and the wrist arc generates the rotational force. When the wrist travels toward the hip with the elbow locked, the shoulder joint is forced beyond its natural range of external rotation, attacking ligaments and tendons that stabilize the joint.",
+        "answer": "The Americana attacks the glenohumeral joint by forcing external rotation of the humerus while the elbow is pinned, concentrating torsional stress on the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule. The figure-four grip creates a lever system where the pinned elbow acts as the fulcrum and the wrist arc generates the rotational force. When the wrist travels toward the hip with the elbow locked, the shoulder joint turns outward to the end of its range; past it the ligaments and tendons that stabilize the joint tear.",
         "safety_critical": false,
         "answer_line": "Shoulder, forced external rotation",
         "distractors": {
@@ -389,7 +389,7 @@
       },
       {
         "question": "They grab their own belt with the trapped hand in Modified Mount — how do you break that grip?",
-        "answer": "Use the mechanical advantage of your figure-four structure against their single-hand grip. First, try peeling the grip by using two-on-one wrist leverage, pulling their hand away from the anchor point while your figure-four provides the structural frame. If the grip is strong, apply cross-face pressure with your head or shoulder to create enough discomfort that they must choose between defending the cross-face and maintaining the clothing grip. A third option is to maintain the figure-four position and wait, applying light progressive pressure - grip fatigue will eventually force them to release their anchor, at which point you immediately resume the wrist arc.",
+        "answer": "Use the mechanical advantage of your figure-four structure against their single-hand grip. First, try peeling the grip by using two-on-one wrist leverage, pulling their hand away from the anchor point while your figure-four provides the structural frame. If the grip is strong, apply cross-face pressure with your head or shoulder to create enough discomfort that they must choose between defending the cross-face and maintaining the clothing grip. A third option is to hold the figure-four still and wait until their grip tires. When it opens, stop, and then go on slowly with the wrist arc.",
         "safety_critical": false,
         "answer_line": "Cross-face, then peel grip",
         "distractors": {
@@ -404,7 +404,7 @@
       },
       {
         "question": "In competition, what finishing adjustments maximize the Americana success rate from Modified Mount?",
-        "answer": "In competition, tighten the figure-four grip by pulling your elbows closer together before beginning the arc, eliminating any slack that opponents exploit under adrenaline. Lean your body weight toward the posted leg during the finish to add gravitational force to the rotation. Keep your head low and pressed against their far-side shoulder to prevent them from turning into you. Apply the arc slightly faster than in training but still progressively - competition speed is about 2-3 seconds. If the opponent is grip-fighting effectively, fake the Americana entry to draw out defensive arm movement, then immediately switch to the armbar or collar choke that their defense exposes.",
+        "answer": "In competition, tighten the figure-four grip by pulling your elbows closer together before beginning the arc, eliminating any slack that opponents exploit under adrenaline. Lean your body weight toward the posted leg during the finish to add gravitational force to the rotation. Keep your head low and pressed against their far-side shoulder to prevent them from turning into you. The arc itself stays as slow as in training: stop at the first firm resistance, hold and wait for the tap. If the opponent is grip-fighting effectively, fake the Americana entry to draw out defensive arm movement, then immediately switch to the armbar or collar choke that their defense exposes.",
         "safety_critical": false,
         "answer_line": "Tighten grip, lean into post",
         "distractors": {
@@ -479,7 +479,7 @@
       }
     ],
     "escape_paths": [
-      "Straighten the trapped arm forcefully to break the figure-four structure, then immediately recover the elbow tight to your hip before the opponent can transition to armbar",
+      "Straighten the trapped arm forcefully before the figure-four closes, then immediately recover the elbow tight to your hip before the opponent can transition to armbar",
       "Bridge toward the posted leg side during grip establishment and hip escape aggressively to recover closed guard or half guard before the figure-four locks",
       "Turn into the opponent by rotating your body toward the attacking side to close the rotation angle, preventing the wrist from traveling toward the hip"
     ],
@@ -529,7 +529,7 @@
       },
       {
         "question": "When should you tap to the Americana from Modified Mount, and what tap signals should you use?",
-        "answer": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain to become severe - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. In training, there is zero benefit to enduring shoulder pressure beyond your comfortable range of motion.",
+        "answer": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. There is zero benefit to enduring shoulder pressure.",
         "safety_critical": true,
         "answer_line": "Tap early, verbal or foot signal",
         "distractors": {

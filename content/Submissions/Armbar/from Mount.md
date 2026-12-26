@@ -76,7 +76,7 @@ description: "The Armbar from Mount holds the pin while you isolate an arm. Take
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Armbar from Mount",
-  "description": "The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to extend the trapped elbow against your hips until they tap.",
+  "description": "The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to straighten the trapped arm against your hips and hold it there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Armbar from Mount holds the pin while you isolate an arm. Take
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to extend the trapped elbow against your hips until they tap.**
+**The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to straighten the trapped arm against your hips and hold it there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>
@@ -221,7 +221,7 @@ The armbar from mount serves as a gateway submission that opens pathways to mult
 
 - **Laying flat on back instead of keeping hips elevated**
   - Consequence: Reduces pressure on elbow joint and allows opponent to stack or escape more easily
-  - Correction: Keep your hips elevated off the mat throughout the finish. Your shoulder blades should touch the mat but your lower back should be arched. This creates maximum extension force through the hip thrust.
+  - Correction: Keep your hips elevated off the mat throughout the finish. Your shoulder blades should touch the mat but your lower back should be arched. Then the hips straighten the arm, slowly, and not your hands.
 
 
 </section>

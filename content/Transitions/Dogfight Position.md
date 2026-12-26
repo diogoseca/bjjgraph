@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Position | BJJ Technique | BJJ Graph"
-description: "The bottom player counters a leg-weave pass by establishing an underhook and far-leg connection, then rising into dogfight without assuming a completed sweep."
+description: "Dogfight Position is the bottom player's answer to a leg weave pass. An underhook and a hold on the far leg let them rise, but it is not yet a sweep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Position",
-  "description": "The bottom player counters a leg-weave pass by establishing an underhook and far-leg connection, then rising into dogfight without assuming a completed sweep.",
+  "description": "Dogfight Position is the bottom player\u0027s answer to a leg weave pass. An underhook and a hold on the far leg let them rise, but it is not yet a sweep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -184,7 +184,7 @@ The Kimura from Lasso Guard creates a powerful tactical dilemma. If the bottom p
 
 - **Rotate the arm behind their back**: Keep your elbows tight to your torso and begin rotating the opponent's wrist in an arc toward the ma...
 
-- **Apply controlled finishing pressure**: Continue the rotational pressure smoothly and progressively until you feel the shoulder reaching its...
+- **Apply controlled finishing pressure**: Continue the rotation smoothly and slowly to the first firm resistance in the shoulder: stop there, ...
 
 
 ### Common Mistakes
@@ -259,7 +259,7 @@ The Kimura from Lasso Guard creates a powerful tactical dilemma. If the bottom p
 ## Variations
 
 
-**Standing Kimura from Lasso Guard**: When the top player stands to address the lasso, the guard player's extended non-lasso arm becomes more vulnerable. The standing player drops their weight onto the exposed arm and locks the figure-four from a standing base, using gravity to assist the rotational finish. (When to use: When you stand to pass and notice the opponent's non-lasso arm extended and unprotected)
+**Standing Kimura from Lasso Guard**: When the top player stands to address the lasso, the guard player's extended non-lasso arm becomes more vulnerable. The standing player controls the exposed arm, locks the figure-four from a standing base, comes down without falling onto the arm, and only then turns slowly. (When to use: When you stand to pass and notice the opponent's non-lasso arm extended and unprotected)
 
 
 **Lasso Clear to Kimura Trap Transition**: Instead of finishing the Kimura immediately, use the figure-four grip to drive the opponent's arm down and clear the lasso entanglement, then transition to the Kimura Trap control position. From Kimura Trap, multiple finishing options become available including the standard Kimura finish, back take, and armbar. (When to use: When the opponent successfully defends the direct finish but you maintain the figure-four grip through the clearing sequence)

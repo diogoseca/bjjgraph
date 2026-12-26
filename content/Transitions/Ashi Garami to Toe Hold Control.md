@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Toe Hold Control | BJJ Technique | BJJ Graph"
-description: "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the straight ankle lock grip to a figure-four toe hold, isolating the foot for a rotational ankle finish."
+description: "Ashi Garami to Toe Hold Control answers a defended straight ankle lock. The attacker keeps the legs in place and wraps the foot in a figure four to turn it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Toe Hold Control",
-  "description": "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the straight ankle lock grip to a figure-four toe hold, isolating the foot for a rotational ankle finish.",
+  "description": "Ashi Garami to Toe Hold Control answers a defended straight ankle lock. The attacker keeps the legs in place and wraps the foot in a figure four to turn it.",
   "alternateName": ["Toe Hold Entry from Ashi Garami", "Ashi Garami Toe Hold Switch"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -91,7 +91,7 @@ description: "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the st
 
 The Ashi Garami to Toe Hold Control entry is the standard pathway by which a leg entanglement player converts a controlling ashi garami into a rotational ankle attack, releasing the straight-ankle-lock blade grip and replacing it with a figure-four grip wrapped around the trapped foot. From single-leg ashi garami the attacker already owns the most important control variables: the opponent's foot is past the hip line, the knee is pinned between the attacker's legs, and the attacker is reclined with their own feet hooking the opponent's hip and far leg. From this base the attacker simply changes the grip target from the Achilles and shin to the foot itself, threading one hand over the instep and clasping the other wrist to lock a figure-four that isolates the ankle joint.
 
-This transition matters because the toe hold attacks a different vector than the straight ankle lock. Where the straight ankle lock extends and plantar-flexes the foot, the toe hold rotates it, which means a defender who hides their heel and points their toe to kill the ankle lock often hands you the exact foot orientation a toe hold wants. Skilled leg lockers therefore treat the straight-ankle-lock-to-toe-hold switch as a reflexive answer to a foot that has rotated away from the standard ankle lock finish, chaining seamlessly between the two attacks without ever surrendering the ashi entanglement.
+This transition matters because the toe hold attacks a different vector than the straight ankle lock. Where the straight ankle lock extends and plantar-flexes the foot, the toe hold rotates it, which means a defender who rotates their heel inward to kill the ankle lock often hands you the exact foot orientation a toe hold wants. Skilled leg lockers therefore treat the straight-ankle-lock-to-toe-hold switch as a reflexive answer to a foot that has rotated away from the standard ankle lock finish, chaining seamlessly between the two attacks without ever surrendering the ashi entanglement.
 
 Because the entanglement itself is preserved through the grip switch, this is a low-risk, high-frequency entry rather than a positional gamble. The attacker's legs maintain knee-line control throughout, so a defended toe hold does not collapse the position; it simply returns the attacker to ashi garami to re-attack. The primary danger is grip-fighting losing the foot or the opponent rolling to dislodge the entanglement, both of which return the action to a neutral guard exchange rather than a reversal.
 
@@ -214,7 +214,7 @@ Because the entanglement itself is preserved through the grip switch, this is a 
 
 - Recognize the grip switch - the attacker releasing the ankle-lock blade grip to reach over your foot is the moment to react
 
-- Deny the foot by jamming your toes down and keeping the foot moving so the attacker cannot cup your toes and instep
+- Deny the foot by pulling your toes up toward your shin and keeping the foot moving so the attacker cannot cup your toes and instep
 
 - Grip-fight the hand threading over your instep before it can clasp into a figure-four
 
@@ -255,7 +255,7 @@ Because the entanglement itself is preserved through the grip switch, this is a 
 ## Variations
 
 
-**Reactive Switch off the Ankle Lock**: Rather than setting up the toe hold directly, you threaten the straight ankle lock first and switch to the toe hold the instant the defender points their toe and rotates their heel to defend. Their ankle-lock defense feeds the toe hold's required foot orientation, making the switch a reflexive answer rather than a forced entry. (When to use: Against defenders who reflexively point their toe to kill the straight ankle lock, turning their defense into your finish)
+**Reactive Switch off the Ankle Lock**: Rather than setting up the toe hold directly, you threaten the straight ankle lock first and switch to the toe hold the instant the defender rotates their heel inward to defend. Their ankle-lock defense feeds the toe hold's required foot orientation, making the switch a reflexive answer rather than a forced entry. (When to use: Against defenders who reflexively rotate their heel to kill the straight ankle lock, turning their defense into your finish)
 
 
 **Outside Ashi Toe Hold Entry**: From an outside ashi configuration the same grip switch establishes toe hold control, with the attacker's hips squared slightly differently to account for the outside knee line. The figure-four foot grip and progressive rotation are identical; only the leg configuration controlling the knee changes. (When to use: When the entanglement is set up as outside ashi rather than straight single-leg ashi garami)

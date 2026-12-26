@@ -280,7 +280,7 @@ Finishing from overhook control requires attention to body angle and hip positio
 ## Variations
 
 
-**Standing Overhook to Darce**: From standing clinch with overhook established, snap opponent downward while threading the choking arm beneath their chin as they drop. Finish by sprawling backward from standing or following them to the mat with the grip locked. (When to use: When opponent drops their head during clinch exchanges or after a successful snap down from standing overhook position)
+**Standing Overhook to Darce**: From standing clinch with overhook established, snap opponent downward while threading the choking arm beneath their chin as they drop. Follow them to the mat with the grip closed but not squeezed, and finish there by sprawling backward slowly. (When to use: When opponent drops their head during clinch exchanges or after a successful snap down from standing overhook position)
 
 
 **Turtle Top Overhook Darce**: From turtle top position with overhook control, drive forward pressure to flatten opponent's posture while threading the choking arm. The turtle position naturally exposes the neck and limits defensive mobility, making the Darce entry more direct. (When to use: When controlling an opponent in turtle with the overhook and they begin driving forward to recover base or stand up)

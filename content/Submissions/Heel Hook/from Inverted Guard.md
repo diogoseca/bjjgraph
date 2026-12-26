@@ -199,13 +199,13 @@ Strategically, this submission functions best within a broader inverted guard at
 
 - **Capture the heel with two-on-one grip**: Reach both hands to secure the opponent's heel, cupping it with your primary hand while your seconda...
 
-- **Hip switch to ashi garami**: Rotate your hips from the inverted inverted position into an inside ashi garami configuration, clamp...
+- **Hip switch to ashi garami**: Rotate your hips from the inverted position into an inside ashi garami configuration, clamping the o...
 
 - **Lock leg triangle and align the knee**: Close your legs in a figure-four or triangle configuration around the opponent's trapped leg and squ...
 
 - **Apply controlled rotational pressure**: Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not...
 
-- **Complete the finish or transition**: If the opponent does not tap, maintain steady pressure and micro-adjust your knee pinch and heel gri...
+- **Complete the finish or transition**: If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel ...
 
 
 ### Common Mistakes
@@ -241,7 +241,7 @@ Strategically, this submission functions best within a broader inverted guard at
 
 - Never attempt explosive extraction once the attacker has secured heel grip and locked their leg triangle
 
-- Match the direction of rotation rather than fighting against it when caught in the finishing position
+- Turn with the rotation, not against it, before the grip is locked; once the heel turns, tap
 
 - Tap early and decisively - knee ligament damage occurs before pain signals arrive and is often career-altering
 
@@ -269,7 +269,7 @@ Strategically, this submission functions best within a broader inverted guard at
 
 - Straighten the trapped leg and step backward to extract from the entanglement before heel grip is secured
 
-- Rotate your entire body in the direction of applied torque to neutralize the rotational differential on the knee
+- As soon as the grip closes and before the heel turns, rotate your entire body with the hold: one try. Once the heel turns, tap at once
 
 - Drive forward to flatten the opponent's inversion and close guard around their torso to eliminate attack angles
 

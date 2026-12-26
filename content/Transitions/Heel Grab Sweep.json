@@ -180,7 +180,7 @@
       {
         "counter": "Opponent posts their hand on the mat behind them to prevent falling backward from the sweep",
         "effectiveness": "Medium",
-        "your_response": "Redirect the sweep toward the direction of their posted hand, using their post as a pivot point, or attack the posted arm with a Kimura grip since their hand is planted and vulnerable",
+        "your_response": "Do not push them onto that hand: a straight arm behind the back can break. Keep the heel and the hook and turn the sweep slowly to the side without a hand, or come up on top while they sit half up",
         "targets_outcome": "Single Leg X-Guard/Bottom"
       }
     ],
@@ -326,12 +326,12 @@
       },
       {
         "question": "Your opponent posts their hand behind them as you execute the sweep - what adjustment do you make?",
-        "answer": "Redirect the sweep direction toward their posted hand rather than continuing to sweep them straight backward. Their posted arm becomes a fixed pivot point, and sweeping them toward that side overloads the post and forces them to either collapse on their arm or remove it. Alternatively, attack the posted arm directly with a Kimura grip entry since their hand is planted on the mat and their weight is committed, making the arm vulnerable to being isolated.",
-        "answer_line": "Sweep toward their posted hand",
+        "answer": "Do not push them onto that hand: a straight arm behind the back takes the whole fall, and that is how wrists and elbows break. Keep the heel and the X-hook and turn the sweep slowly to the side without a hand. If they stay half up, stop pulling and come up on top while they sit.",
+        "answer_line": "Sweep away from the posted arm",
         "distractors": {
           "plausible": [
             "Keep sweeping straight backward",
-            "Sweep away from the posted arm"
+            "Load the posted hand until it gives"
           ],
           "trap": [
             "Turn belly-down to disengage"

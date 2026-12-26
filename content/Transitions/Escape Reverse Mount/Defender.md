@@ -167,7 +167,7 @@ As the top player in reverse mount facing an escape attempt, your role shifts fr
 - Bottom player's hips begin moving laterally away from your base — early shrimping signals escape initiation
 - Bottom player's shoulders shift and rotate underneath you as they prepare to turn and face you
 - Upward pressure through bridge lifting your weight momentarily, especially at an angle rather than straight up
-- Bottom player's hands move from neck defense to hip framing or mat posting, indicating escape commitment
+- Bottom player's hands move from their chest to hip framing or mat posting, indicating escape commitment
 - Increased core tension and breathing changes from bottom player signaling imminent explosive movement
 
 

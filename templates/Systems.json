@@ -29,6 +29,7 @@
       "type": "string",
       "description": "Accurate description without keyword padding.",
       "minLength": 1,
+      "maxLength": 160,
       "examples": [
         "The Kimura Trap System covers dorsal and T kimuras, the grips that defend against them, and switches to other submissions or positions."
       ]

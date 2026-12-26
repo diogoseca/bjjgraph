@@ -483,8 +483,8 @@
       },
       {
         "question": "You have the kimura and they bridge and roll forward over the trapped shoulder — what do you do?",
-        "answer": "Do not fight the roll statically. Maintain your grip connection and follow their rolling momentum by stepping over their body as they rotate. Your goal is to arrive in mount or back control on the other side of the roll with the kimura grip still intact. Plant your far foot wide for base during the transition and keep your chest connected to their back or shoulder throughout. Attempting to block the roll with dead weight usually results in grip failure and positional loss.",
-        "answer_line": "Follow the roll, keep grip tight",
+        "answer": "Do not fight the roll statically. Keep the grip closed without turning the arm, and follow their rolling momentum by stepping over their body as they rotate. Your goal is to arrive in mount or back control on the other side of the roll with the kimura grip still intact. Plant your far foot wide for base during the transition and keep your chest connected to their back or shoulder throughout. Attempting to block the roll with dead weight usually results in grip failure and positional loss.",
+        "answer_line": "Follow the roll, arm not turned",
         "distractors": {
           "plausible": [
             "Release grip to avoid the roll",

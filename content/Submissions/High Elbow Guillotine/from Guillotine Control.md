@@ -174,7 +174,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 ### Execution Steps
 
 
-- **Verify choking arm depth**: Confirm your choking arm is threaded deep enough that the blade of your wrist crosses the front of t...
+- **Verify choking arm depth**: Confirm your choking arm is threaded deep enough that the blade of your wrist goes under the chin an...
 
 - **Transition to high elbow grip**: Release your standard clasp and re-grip by cupping your choking hand over the back of your opposite ...
 
@@ -182,11 +182,11 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 
 - **Elevate the choking elbow**: Drive your choking elbow toward the ceiling by rotating your shoulder forward and up. This motion ro...
 
-- **Extend hips and arch**: Push your hips forward and slightly arch your back to create separation between your chest and the o...
+- **Extend hips and arch**: Push your hips forward slowly and arch your back slightly, with the head still held against your che...
 
 - **Squeeze and contract**: With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your ...
 
-- **Micro-adjust angle if resisted**: If the opponent survives the initial squeeze, walk your hips slightly toward the choking side to inc...
+- **Micro-adjust angle if resisted**: If the opponent is still fighting after the first squeeze, the choke is not closed yet: walk your hi...
 
 
 ### Common Mistakes
@@ -194,7 +194,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 
 - **Elevating the elbow before securing sufficient depth around the neck**
   - Consequence: The forearm slides across the chin or jaw rather than compressing the carotid arteries, producing pain but no choking effect and burning grip endurance
-  - Correction: Verify the wrist blade is across the front of the throat before initiating the elbow climb. If depth is insufficient, re-swim the arm deeper first.
+  - Correction: Check that the wrist has gone past the windpipe to the side of the neck before initiating the elbow climb. If depth is insufficient, re-swim the arm deeper first.
 
 - **Squeezing with arms only while neglecting hip extension**
   - Consequence: Rapid forearm fatigue without sufficient compression to produce a finish. The opponent can outlast the squeeze and escape when grip strength fails.
@@ -267,7 +267,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 **Short choke high elbow from half guard top**: When the opponent has half guard and you are in guillotine control from top, thread the choking arm shallow and use elbow elevation combined with hip sprawl pressure to compress the neck against your own chest. Requires less depth than the full wrap. (When to use: When the opponent's half guard prevents full guard closure and you cannot achieve deep arm penetration)
 
 
-**Standing high elbow guillotine drop**: From standing guillotine control, elevate the elbow to the ceiling position and sit back to closed guard, using the fall and hip extension to generate finishing pressure. The momentum of the sit-back amplifies the choke tightening. (When to use: When you have the guillotine secured standing and the opponent is defending the standard finish by keeping their hips low and base wide)
+**Standing high elbow guillotine drop**: From standing guillotine control, elevate the elbow to the ceiling position and sit back to closed guard under control. Do not squeeze while you sit: their neck comes down with you and the choke tightens by itself. Finish slowly once you both lie still. (When to use: When you have the guillotine secured standing and the opponent is defending the standard finish by keeping their hips low and base wide)
 
 
 

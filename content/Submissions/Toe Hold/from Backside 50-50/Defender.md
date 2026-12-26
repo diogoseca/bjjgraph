@@ -39,7 +39,7 @@ description: "Defend the toe hold from Backside 50-50 in BJJ. Recognition cues, 
     {
       "@type": "HowToStep",
       "name": "Leg straightening - extend trapped leg forcefully to deny the rotational angle needed for the toe hold finish",
-      "text": "When the figure-four is partially locked but rotational pressure has not yet been applied If successful: Removes the knee bend angle required for toe hold rotation and may allow you to pull your foot free from the loosened grip",
+      "text": "Before the figure-four is locked; once it is, do not straighten against it If successful: Removes the knee bend angle required for toe hold rotation and may allow you to pull your foot free from the loosened grip",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend the toe hold from Backside 50-50 in BJJ. Recognition cues, 
       "name": "What is the safest way to tap to the toe hold from Backside 50-50 to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately and decisively the moment you feel rotational pressure on your ankle that you cannot defend. Use both a verbal tap (say 'tap' loudly) and a physical tap simultaneously since the attacker may not feel a hand tap through their grip focus. Do not wait to see if you can escape once rotation has begun - the ankle's tolerance for rotational force is extremely low and injuries compound in fractions of a second. Tapping early preserves your training longevity; tapping late risks months of recovery."
+        "text": "Tap immediately and decisively the moment you feel rotational pressure on your ankle. Use both a verbal tap (say 'tap' loudly) and a physical tap simultaneously since the attacker may not feel a hand tap through their grip focus. Do not wait to see if you can escape once rotation has begun - the ankle's tolerance for rotational force is extremely low and injuries compound in fractions of a second. Tapping early preserves your training longevity; tapping late risks months of recovery."
       }
     },
     {
@@ -269,7 +269,7 @@ Defending the toe hold from Backside 50-50 requires early recognition and immedi
 
 ### 4. Leg straightening - extend trapped leg forcefully to deny the rotational angle needed for the toe hold finish
 
-- **When to use**: When the figure-four is partially locked but rotational pressure has not yet been applied
+- **When to use**: Before the figure-four is locked; once it is, do not straighten against it
 - **Targets**: [[Positions/Ashi Garami/Backside 50-50]]
 - **If successful**: Removes the knee bend angle required for toe hold rotation and may allow you to pull your foot free from the loosened grip
 - **Risk**: Straightened leg is vulnerable to straight ankle lock and kneebar attacks that work better on extended legs
@@ -284,8 +284,8 @@ Defending the toe hold from Backside 50-50 requires early recognition and immedi
 
 <p class="section-subtitle">How do you escape Toe Hold from Backside 50-50?</p>
 
-- Extract foot by straightening leg and pushing attacker's grip with free hand while bridging to create space for leg withdrawal
-- Rotate hips explosively to face the attacker, transitioning from backside position to standard 50-50 Guard where toe hold leverage is significantly reduced
+- Before the figure-four is locked, extract the foot by straightening the leg and pushing attacker's grip with free hand while bridging to create space for leg withdrawal
+- Before the figure-four is locked, rotate hips explosively to face the attacker, transitioning from backside position to standard 50-50 Guard where toe hold leverage is significantly reduced
 - Strip the figure-four grip using both hands before rotation begins, then immediately recover boot defense position with foot hidden
 
 

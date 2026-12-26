@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Counter Rotation from Toe Hold escape. Recognition cues, grip retention strategies, and follow-up transitions when opponent attempts rotational escape."
+description: "When they spin with Counter Rotation from Toe Hold, turn with them and keep your figure four grip tight. You can also block the hip or let go for the saddle."
 ---
 
 
@@ -20,8 +20,8 @@ description: "Defend against the Counter Rotation from Toe Hold escape. Recognit
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Follow the rotation while maintaining toe hold grip, rotating your own body to match their movement and preserve angular torque on the ankle",
-      "text": "When you recognize the rotation early and your grip is strong enough to maintain through dynamic movement, keeping the submission threat intact If successful: You maintain toe hold control despite their rotation attempt, arriving in a similar control position from a slightly different angle",
+      "name": "Follow the rotation while maintaining toe hold grip, rotating your own body to match their movement and adding no pressure while they turn",
+      "text": "When you recognize the rotation early and your grip is strong enough to maintain through dynamic movement, so that you can go on slowly once both of you are still If successful: You maintain toe hold control despite their rotation attempt, arriving in a similar control position from a slightly different angle",
       "position": 1
     },
     {
@@ -77,7 +77,7 @@ description: "Defend against the Counter Rotation from Toe Hold escape. Recognit
       "name": "Why is following the rotation with your own body sometimes the best defensive response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Following the rotation preserves the angular relationship between your figure-four grip and their ankle, which is what creates the submission torque. If you remain stationary while they rotate, the angle changes and your grip loses effectiveness. By rotating with them, you maintain the same relative positioning even though both bodies have moved, keeping your toe hold threat alive from a new absolute angle on the mat."
+        "text": "Following the rotation preserves the angular relationship between your figure-four grip and their ankle, which is what creates the submission torque. If you remain stationary while they rotate, the angle changes and your grip loses effectiveness. By rotating with them, you maintain the same relative positioning even though both bodies have moved, keeping your toe hold from the new angle. Add no pressure while they turn: go on slowly, and only when both of you are still."
       }
     }
   ]
@@ -90,7 +90,7 @@ description: "Defend against the Counter Rotation from Toe Hold escape. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold Defender",
-  "description": "Defend against the Counter Rotation from Toe Hold escape. Recognition cues, grip retention strategies, and follow-up transitions when opponent attempts rotational escape.",
+  "description": "When they spin with Counter Rotation from Toe Hold, turn with them and keep your figure four grip tight. You can also block the hip or let go for the saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -175,7 +175,7 @@ As the defender in this scenario, you are the practitioner who has established T
 
 - Recognize the rotational initiation immediately through hip movement cues and prepare to either follow the rotation or transition to an alternative attack
 - Maintain figure-four grip integrity throughout dynamic movement by keeping elbows tight and wrists locked rather than relying on static hand positioning
-- Follow the rotation with your own body to maintain the angular relationship between your grip and their foot, preserving torque even as they move
+- Follow the rotation with your own body, so that your grip stays with their foot, and add no pressure while they turn
 - Use the opponent's rotation as a transition opportunity to saddle or inside ashi-garami rather than fighting to maintain the exact same toe hold position
 - Control the opponent's free leg to prevent them from establishing the hook needed for 50-50 entanglement during their rotation
 - Prioritize maintaining some form of leg entanglement over completely preserving the toe hold grip, as staying connected allows immediate re-attack
@@ -189,9 +189,9 @@ As the defender in this scenario, you are the practitioner who has established T
 
 <p class="section-subtitle">What can you do to defend against Counter Rotation from Toe Hold?</p>
 
-### 1. Follow the rotation while maintaining toe hold grip, rotating your own body to match their movement and preserve angular torque on the ankle
+### 1. Follow the rotation while maintaining toe hold grip, rotating your own body to match their movement and adding no pressure while they turn
 
-- **When to use**: When you recognize the rotation early and your grip is strong enough to maintain through dynamic movement, keeping the submission threat intact
+- **When to use**: When you recognize the rotation early and your grip is strong enough to maintain through dynamic movement, so that you can go on slowly once both of you are still
 - **Targets**: [[Positions/Toe Hold Control]]
 - **If successful**: You maintain toe hold control despite their rotation attempt, arriving in a similar control position from a slightly different angle
 - **Risk**: If you follow too slowly, the rotation neutralizes your torque and they establish 50-50 before you can re-apply pressure
@@ -222,7 +222,7 @@ As the defender in this scenario, you are the practitioner who has established T
 
 ### → [[Positions/Toe Hold Control]]
 
-Follow the rotation with your own body while maintaining tight figure-four grip, or block the rotation early with your free hand to prevent it from developing. Re-apply toe hold pressure once the rotation is stopped or you have matched their new angle.
+Follow the rotation with your own body while maintaining tight figure-four grip, or block the rotation early with your free hand to prevent it from developing. Go on with the toe hold slowly, and only once both of you are still.
 
 ### → [[Positions/Ashi Garami/Saddle]]
 
@@ -246,7 +246,7 @@ When the rotation is successfully neutralizing your toe hold, release the grip a
 ### 2. Tightening the toe hold explosively in response to the rotation attempt
 
 - **Consequence**: Explosive force application during dynamic movement creates unpredictable torque vectors that can cause serious ankle injury to your training partner, even if they are attempting to escape
-- **Correction**: Maintain steady progressive pressure rather than explosive cranking. If the rotation is neutralizing your submission, transition to saddle or follow the rotation rather than explosively increasing force through dangerous angles.
+- **Correction**: Add no pressure at all while they turn. If the rotation is neutralizing your submission, transition to saddle, or follow the rotation and go on slowly once both of you are still.
 
 ### 3. Ignoring the opponent's free leg hook attempt during their rotation
 

@@ -3,7 +3,7 @@
     "note": "THE QUESTION-LENGTH RATCHET (scripts/check_question_length.py, ci-validate): playable flashcard questions over 70 characters, counted per card in content/Positions, content/Submissions and content/Transitions. Any other count fails; move it only with `python3 scripts/check_question_length.py --accept --reason \"...\"`, never by hand.",
     "min_cards": "a floor on the cards READ, not on the corpus's size: a walk that reads a fraction of content/ must fail rather than pass with a low count. Set at about half the 21,719 playable cards of 1 Dec 2026."
   },
-  "over_target": 13662,
+  "over_target": 13655,
   "min_cards": 10000,
   "moves": [
     {
@@ -29,6 +29,18 @@
       "from": 13670,
       "to": 13662,
       "reason": "Eight long questions of the kneebar pages and of Sweep from Standing Guard are asked in fewer words, or left with a card that taught the finish as the escape"
+    },
+    {
+      "date": "2026-12-24",
+      "from": 13662,
+      "to": 13656,
+      "reason": "Five questions of over 70 characters are gone: two left the Reverse Mount deck with their cards, three were reworded shorter with their keys kept."
+    },
+    {
+      "date": "2026-12-25",
+      "from": 13656,
+      "to": 13655,
+      "reason": "Calf Slicer from Truck: the question that said the squeeze may be faster in competition is replaced by a shorter one, under its old key"
     }
   ]
 }

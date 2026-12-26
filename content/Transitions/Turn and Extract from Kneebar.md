@@ -170,7 +170,7 @@ Strategically, the turn and extract occupies a specific window in the kneebar de
 
 - Maintain tight hip connection to the opponent's knee to prevent rotation from collapsing the extension angle
 
-- Drive hips forward aggressively at the first sign of turning to increase extension pressure and counter the rotation
+- Follow with your hips, firmly and without a jerk, at the first sign of turning: a knee that turns under pressure is easily hurt
 
 - Control the opponent's free posting arm when possible to limit their base options for the escape
 
@@ -198,7 +198,7 @@ Strategically, the turn and extract occupies a specific window in the kneebar de
 ### Defensive Options
 
 
-- **Tighten grip and drive hips forward aggressively to maintain extension angle** - When: Immediately upon feeling the initial hip rotation or weight shift signaling the escape attempt
+- **Tighten grip and follow with your hips, firmly and without a jerk, to maintain extension angle** - When: Immediately upon feeling the initial hip rotation or weight shift signaling the escape attempt
 
 - **Thread legs to transition to saddle position during the rotation** - When: When opponent commits fully to the rotation and creates space between their legs for your legs to thread through
 

@@ -57,7 +57,7 @@ description: "Triangle to Omoplata follows their stack against your triangle. Ke
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Drive your hips forward while simultaneously leaning slightly away from the opponent. This combination creates rotational pressure on the shoulder capsule as the arm is forced into external rotation beyond its normal range. Use your leg across their back to prevent posture recovery and your grip on their hip to prevent the forward roll. Increase pressure gradually until the tap.",
+      "text": "Drive your hips forward while simultaneously leaning slightly away from the opponent. This combination creates rotational pressure on the shoulder capsule as the arm turns inward toward the end of its range. Use your leg across their back to prevent posture recovery and your grip on their hip to prevent the forward roll. Add pressure slowly; as soon as the shoulder resists, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -277,7 +277,7 @@ The Triangle to Omoplata transition exploits the opponent's defensive reactions 
 4. **Swing leg over opponent's back**: Take the leg that was positioned behind the opponent's head and swing it in a full arc over their back. The leg should land with your shin crossing their shoulder blades, creating immediate downward pressure that controls their posture. Commit fully to this motion—a partial swing leaves you in a compromised position between triangle and omoplata with neither attack viable.
 5. **Establish perpendicular hip alignment**: Position your hips perpendicular to the opponent's trapped shoulder, ensuring your leg creates maximum rotational leverage on the shoulder joint. Your other leg posts on the mat or hooks the opponent's far hip to establish base and prevent their forward roll escape. Grip their belt or far-side gi to control their torso and prevent them from sitting up or creating distance.
 6. **Consolidate omoplata control**: Sit up tall over the opponent's trapped shoulder, bringing your weight directly above the shoulder joint. Maintain shin pressure across their upper back while controlling their hip movement with your free hand on their belt or waistband. This transitional control must be established before applying finishing pressure—rushing the finish from a loose position invites the forward roll escape.
-7. **Apply finishing pressure**: Drive your hips forward while simultaneously leaning slightly away from the opponent. This combination creates rotational pressure on the shoulder capsule as the arm is forced into external rotation beyond its normal range. Use your leg across their back to prevent posture recovery and your grip on their hip to prevent the forward roll. Increase pressure gradually until the tap.
+7. **Apply finishing pressure**: Drive your hips forward while simultaneously leaning slightly away from the opponent. This combination creates rotational pressure on the shoulder capsule as the arm turns inward toward the end of its range. Use your leg across their back to prevent posture recovery and your grip on their hip to prevent the forward roll. Add pressure slowly; as soon as the shoulder resists, hold there and wait for the tap.
 
 
 </section>

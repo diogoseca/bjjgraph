@@ -56,8 +56,8 @@ description: "You threaten the Kimura from the Kimura Trap, feel them pull the e
     },
     {
       "@type": "HowToStep",
-      "name": "Increase pressure to completion",
-      "text": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. The opponent will reach their rotational limit and tap. If they resist, micro-adjust your chest position closer to their head to increase leverage. Never jerk or spike the pressure—maintain steady, progressive force throughout.",
+      "name": "Turn to firm resistance, then hold",
+      "text": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. At firm resistance in the shoulder, hold there and wait for the tap. If the arm still turns freely, move your chest a little closer to their head and turn slowly again. Never jerk or spike the pressure.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "You threaten the Kimura from the Kimura Trap, feel them pull the e
       "name": "What anatomical structure does the Americana from Kimura Trap primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana attacks the glenohumeral (shoulder) joint through external rotation, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, and subscapularis), the shoulder capsule, and the labrum. The lever created by pinning the elbow and driving the wrist forces the humeral head into an extreme externally rotated position that exceeds the joint's natural range of motion."
+        "text": "The Americana attacks the glenohumeral (shoulder) joint through external rotation, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, and subscapularis), the shoulder capsule, and the labrum. The lever created by pinning the elbow and driving the wrist turns the humeral head outward to the end of the joint's range, where you stop and hold."
       }
     },
     {
@@ -278,7 +278,7 @@ Executing the Americana from Kimura Trap requires reading your opponent's defens
 4. **Pin the elbow to the mat**: As you redirect the wrist, use the figure-four structure and your near shoulder to trap the opponent's elbow against your own chest. That elbow contact point becomes the fulcrum for the Americana lever. Without the elbow fixed, the submission has no point to generate rotational force against. (Timing: Simultaneous with wrist redirection)
 5. **Settle weight and establish finishing position**: Come up onto your near elbow and turn your chest into the opponent so the trapped elbow is clamped between your torso and their own body. Pull their base toward you with the entangled leg to increase the angle. Your legs and your turning torso supply the pressure that a top player would supply with weight. (Timing: 1-2 seconds to settle position)
 6. **Apply the paintbrush finish**: With the elbow pinned and your weight settled, drive the opponent's wrist in a slow arc along the mat away from their body. Imagine painting a line on the mat with their knuckles. This creates progressive external rotation of the shoulder joint. Keep the motion parallel to the mat rather than lifting upward. (Timing: 3-5 seconds of slow, controlled pressure)
-7. **Increase pressure to completion**: Progressively increase the arc of the wrist movement while maintaining the elbow pin. The opponent will reach their rotational limit and tap. If they resist, micro-adjust your chest position closer to their head to increase leverage. Never jerk or spike the pressure—maintain steady, progressive force throughout. (Timing: 1-3 seconds to tap, stop immediately on tap signal)
+7. **Turn to firm resistance, then hold**: Progressively increase the arc of the wrist movement while maintaining the elbow pin. At firm resistance in the shoulder, hold there and wait for the tap. If the arm still turns freely, move your chest a little closer to their head and turn slowly again. Never jerk or spike the pressure. (Timing: 1-3 seconds, then hold; let go at once at the tap)
 
 
 </section>
@@ -305,7 +305,7 @@ Executing the Americana from Kimura Trap requires reading your opponent's defens
 - **Straightening the arm to prevent the elbow pin and eliminate the Americana fulcrum** (Effectiveness: High) - Your Response: If the opponent straightens their arm, you lose the Americana angle but gain a direct path back to the Kimura by pulling their now-extended wrist behind their back. The straight arm also exposes armbar opportunities. Flow back to Kimura immediately. → Leads to [[Positions/Kimura Trap]]
 - **Bridging explosively and turning toward you to relieve shoulder pressure and create scramble opportunity** (Effectiveness: Medium) - Your Response: Ride the bridge by keeping your weight connected and your base wide. As they bridge, their elbow often lifts off the mat—re-pin it as they settle. If they commit to turning, follow to back control while maintaining the grip. Their bridge wastes energy while you conserve through patient pressure. → Leads to [[Positions/Kimura Trap]]
 - **Pulling trapped arm across their body to reguard and create distance for guard recovery** (Effectiveness: Medium) - Your Response: If they pull the arm across their centerline, they are moving it back into Kimura territory. Immediately redirect back to the Kimura finish. This cross-body arm position also exposes arm triangle and north-south choke opportunities. Follow their arm movement and attack the opening they create. → Leads to [[Positions/Closed Guard]]
-- **Gripping their own belt or pants with the trapped hand to create a fixed anchor point** (Effectiveness: Low) - Your Response: Grip anchoring delays the finish but does not escape the position. Maintain steady pressure and break the grip by turning your torso further and pulling their base with the entangled leg. Their grip will fatigue before your structure does. Alternatively, peel the grip by driving your free forearm across it. → Leads to [[Positions/Kimura Trap]]
+- **Gripping their own belt or pants with the trapped hand to create a fixed anchor point** (Effectiveness: Low) - Your Response: Grip anchoring delays the finish but does not escape the position. Hold the figure-four still, with your torso turned into them, and pull their base with the entangled leg. Stop the moment the grip opens. Their grip will fatigue before your structure does. Alternatively, peel the grip by driving your free forearm across it. → Leads to [[Positions/Kimura Trap]]
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata to Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the gogoplata to armbar chain attack from bottom position. Learn hip pivot mechanics, wrist control timing, and leg swing techniques for high-percentage armbar transitions from rubber guard."
+description: "Gogoplata to Armbar answers an arm stretched out to defend the choke. Own the wrist before your foot lets go, pivot to a right angle and pinch your knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the gogoplata to armbar chain attack from bottom position.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata to Armbar Attacker",
-  "description": "Execute the gogoplata to armbar chain attack from bottom position. Learn hip pivot mechanics, wrist control timing, and leg swing techniques for high-percentage armbar transitions from rubber guard.",
+  "description": "Gogoplata to Armbar answers an arm stretched out to defend the choke. Own the wrist before your foot lets go, pivot to a right angle and pinch your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

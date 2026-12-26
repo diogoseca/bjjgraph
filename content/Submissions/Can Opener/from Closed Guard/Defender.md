@@ -39,7 +39,7 @@ description: "Your neck is at stake in the Can Opener, so do not wait it out. De
     {
       "@type": "HowToStep",
       "name": "Hand fight to strip finger interlace and break the grip structure behind your head",
-      "text": "When opponent has hands behind your head but has not yet built significant compression pressure - act in the early setup window If successful: Destroys the structural foundation of the technique, forcing the attacker to restart their setup and giving you time to re-establish dominant grips",
+      "text": "When opponent has hands behind your head but has not pulled yet - act in the early setup window; once they pull, open your guard or tap If successful: Destroys the structural foundation of the technique, forcing the attacker to restart their setup and giving you time to re-establish dominant grips",
       "position": 4
     }
   ],
@@ -91,7 +91,7 @@ description: "Your neck is at stake in the Can Opener, so do not wait it out. De
       "name": "Can Opener underway: what does angling your hips do to the pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Can Opener generates maximum compression when the attacker can pull your head straight forward and down along the centerline of your spine. By hip escaping to create an angle, you shift the compression vector off your cervical midline, distributing the force across a wider area and reducing the concentrated flexion pressure on the vertebrae. The angled position also creates asymmetric resistance that makes it harder for the attacker to maintain their bilateral hand structure. Additionally, the hip escape creates space on one side that you can exploit to insert a frame or begin opening your guard to escape. This angle change buys time and reduces danger while you execute your primary escape."
+        "text": "The Can Opener generates maximum compression when the attacker can pull your head straight forward and down along the centerline of your spine. By hip escaping to create an angle, you shift the compression vector off your cervical midline, distributing the force across a wider area and reducing the concentrated flexion pressure on the vertebrae. The angled position also creates asymmetric resistance that makes it harder for the attacker to maintain their bilateral hand structure. Additionally, the hip escape creates space on one side that you can exploit to insert a frame or begin opening your guard to escape. Do it before they pull. Under the pull the angle buys no time: open your guard at once, and tap if the pressure does not leave your neck."
       }
     }
   ]
@@ -285,11 +285,11 @@ Defending the Can Opener is among the most safety-critical defensive skills in B
 - **When to use**: When neck compression has begun building and you cannot break the hand clasp or posture - prioritize safety over position
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Immediately relieves all cervical pressure by removing the mechanical trap that your own closed guard creates, allowing you to establish safe distance
-- **Risk**: You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard
+- **Risk**: You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard. If the pressure does not leave your neck at once, tap: never wait for pain
 
 ### 4. Hand fight to strip finger interlace and break the grip structure behind your head
 
-- **When to use**: When opponent has hands behind your head but has not yet built significant compression pressure - act in the early setup window
+- **When to use**: When opponent has hands behind your head but has not pulled yet - act in the early setup window; once they pull, open your guard or tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Destroys the structural foundation of the technique, forcing the attacker to restart their setup and giving you time to re-establish dominant grips
 - **Risk**: Moderate - reaching up to fight grips temporarily compromises your own guard structure and may open passing opportunities if unsuccessful
@@ -306,7 +306,7 @@ Defending the Can Opener is among the most safety-critical defensive skills in B
 
 - Open guard voluntarily and immediately frame against attacker's hips to push them away, creating distance that eliminates compression, then recover to butterfly guard or open guard with feet on hips
 - Break attacker's posture completely by pulling them forward with collar grips while driving heels into their lower back, collapsing the space needed for the technique and returning to standard closed guard offense
-- Hip escape to an angle while framing against the attacker's shoulder, changing the compression vector so that the straight-down force is redirected off-axis, then re-establish guard from the new angle
+- Before they pull, hip escape to an angle while framing against the attacker's shoulder, changing the compression vector so that the straight-down force is redirected off-axis, then re-establish guard from the new angle
 
 
 </section>
@@ -323,7 +323,7 @@ Prevent the setup entirely through proactive grip fighting and posture breaking,
 
 ### → [[Positions/Open Guard]]
 
-Open guard voluntarily before pressure becomes dangerous, frame against hips to create distance, and transition to butterfly guard or feet-on-hips open guard where you maintain defensive control and offensive options
+Open guard voluntarily as soon as the hands lock behind your head, frame against hips to create distance, and transition to butterfly guard or feet-on-hips open guard where you maintain defensive control and offensive options
 
 
 

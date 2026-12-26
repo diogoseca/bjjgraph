@@ -253,7 +253,7 @@ Advanced back control maintenance integrates threat cycling—the continuous rot
 ## Variations
 
 
-**Body Triangle Maintenance**: Transition from double hooks to body triangle by bringing top leg over opponent's hip and locking ankles in figure-four. Provides enhanced lower body control that is extremely difficult to remove while maintaining all upper body attacks. (When to use: When opponent's hook defense is strong or during long positional battles where hook fatigue becomes factor)
+**Body Triangle Maintenance**: Transition from double hooks to body triangle by bringing top leg over opponent's hip and locking its foot behind the other knee in a figure-four. Provides enhanced lower body control that is extremely difficult to remove while maintaining all upper body attacks. (When to use: When opponent's hook defense is strong or during long positional battles where hook fatigue becomes factor)
 
 
 **Gift Wrap Control Maintenance**: Capture opponent's near arm across their own throat and control their wrist behind their head. This eliminates their primary defensive tool while opening additional choking options and armbar setups. (When to use: When opponent successfully defends standard seatbelt attacks through persistent hand fighting)

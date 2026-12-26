@@ -141,12 +141,12 @@
       {
         "step_number": 4,
         "action": "Step near leg over",
-        "description": "Bring your near-side knee (the one closest to opponent's head) up and step it over opponent's body in a wide arc, clearing any defensive frames. Your knee should travel over their chest and land on the opposite side of their body, positioning for mount. Maintain heavy shoulder pressure throughout this movement to prevent them creating space or turning away."
+        "description": "Bring your near-side knee (the one closest to opponent's hips) up and step it over opponent's body in a wide arc, clearing any defensive frames. Your knee should travel over their belly and land on the opposite side of their body, positioning for mount. Maintain heavy shoulder pressure throughout this movement to prevent them creating space or turning away."
       },
       {
         "step_number": 5,
         "action": "Establish mount base",
-        "description": "As your first leg clears to the opposite side, immediately bring your second leg over, establishing mount position with both knees tight to opponent's sides. Your weight should be distributed forward with hips low and chest maintaining pressure on opponent's sternum. Knees should be pinched inward creating maximum control and preventing hip escape."
+        "description": "As your first leg clears to the opposite side, immediately bring your second knee in tight on the near side, establishing mount position with both knees tight to opponent's sides. Your weight should be distributed forward with hips low and chest maintaining pressure on opponent's sternum. Knees should be pinched inward creating maximum control and preventing hip escape."
       },
       {
         "step_number": 6,
@@ -174,7 +174,7 @@
         "targets_outcome": "Side Control/Top"
       },
       {
-        "counter": "Opponent catches half guard as you bring second leg over to complete mount",
+        "counter": "Opponent catches half guard as your leg crosses to complete mount",
         "effectiveness": "Medium",
         "your_response": "Immediately address the half guard by establishing an underhook on their lockdown leg, crossface pressure, and work to free your trapped leg using knee slice or backstep passes. Alternatively, accept top half guard and work your passing game from there.",
         "targets_outcome": "Half Guard/Top"
@@ -203,9 +203,9 @@
         "correction": "Step your leg in a wide arc going up and over opponent's potential frames. Think of stepping your knee toward their far shoulder rather than straight across their chest."
       },
       {
-        "error": "Bringing the second leg over too slowly, allowing opponent time to insert their knee shield",
+        "error": "Bringing the second knee in too slowly, allowing opponent time to insert their knee shield",
         "consequence": "Opponent catches half guard instead of you achieving full mount, significantly reducing your positional advantage and forcing you to pass from top half guard",
-        "correction": "Once your first leg clears to the opposite side, immediately bring your second leg over in one continuous motion. Do not pause or settle in a partial mount position."
+        "correction": "Once your first leg clears to the opposite side, immediately bring your second knee in tight in one continuous motion. Do not pause or settle in a partial mount position."
       },
       {
         "error": "Sitting too upright or too far back on opponent's stomach instead of hips during mount establishment",
@@ -313,7 +313,7 @@
       },
       {
         "question": "Mount Step-Over, your first leg is across: what do you do next?",
-        "answer": "Bringing the second leg over immediately denies opponent the split-second they need to hook your leg or insert a knee shield and capture half guard. In partial mount (one leg over, one still on the original side) their defensive priority shifts from preventing the first leg to preventing the second, and they will use that brief moment to recover some guard retention. Quick continuous motion of both legs gives them no time to react or establish half guard frames. Additionally, the partial mount compromises your base and weight distribution, so pausing there leaves you more vulnerable to being swept or losing the position entirely.",
+        "answer": "Bringing the second knee in tight immediately denies opponent the split-second they need to hook your leg or insert a knee shield and capture half guard. While your second knee is still open on the near side, their defensive priority shifts from stopping the first leg to getting a knee in on that side, and they will use that brief moment to recover some guard retention. Quick continuous motion of both legs gives them no time to react or establish half guard frames. Additionally, the partial mount compromises your base and weight distribution, so pausing there leaves you more vulnerable to being swept or losing the position entirely.",
         "distractors": {
           "plausible": [
             "Pause to check base first",
@@ -323,7 +323,7 @@
             "Rest in partial mount"
           ]
         },
-        "answer_line": "Second leg follows instantly",
+        "answer_line": "Second knee closes in at once",
         "id": "f11fb2d7"
       },
       {
@@ -501,7 +501,7 @@
       },
       {
         "outcome": "Half Guard/Top",
-        "how": "Insert your near-side knee between your bodies as the top player's first leg steps over, catching their second leg between yours before they can complete the mount. This requires timing the knee insertion during the brief window between first and second leg crossing. Even if you cannot prevent the first leg from clearing, trapping the second leg in half guard is a significant defensive success that returns you to a guard position."
+        "how": "Insert your near-side knee between your bodies as the top player's first leg steps over, catching their second leg between yours before they can complete the mount. This requires timing the knee insertion during the brief window between the first leg crossing and the second knee closing in. Even if you cannot prevent the first leg from clearing, trapping the second leg in half guard is a significant defensive success that returns you to a guard position."
       }
     ],
     "common_errors": [
@@ -554,7 +554,7 @@
         "distractors": {
           "plausible": [
             "Insert knee after they mount",
-            "Wait for both legs to cross"
+            "Wait until both knees are down"
           ],
           "trap": [
             "Push them away with hands"
@@ -587,7 +587,7 @@
             "Grab both legs and hold"
           ],
           "trap": [
-            "Let both legs pass, reset"
+            "Let them settle, then reset"
           ]
         },
         "id": "7c73748d"
@@ -650,12 +650,12 @@
     },
     {
       "variant_name": "Knee-on-Belly Step-Through to Mount",
-      "description": "From knee-on-belly position, use opponent's defensive reaction (turning away or pushing the knee) to step through to mount. Your knee-on-belly leg becomes the first leg over their body, and you bring your far leg over to complete mount. This creates a different angle and timing than traditional side control to mount transition.",
+      "description": "From knee-on-belly position, use opponent's defensive reaction (turning away or pushing the knee) to step through to mount. Your knee-on-belly leg becomes the first leg over their body, and your posted leg closes in on the near side to complete mount. This creates a different angle and timing than traditional side control to mount transition.",
       "when_to_use": "Excellent when opponent is defending side control well but you can achieve knee-on-belly. Also useful when opponent is particularly good at preventing traditional side-to-mount but reacts predictably to knee-on-belly pressure by turning into you."
     },
     {
       "variant_name": "Modified Mount (S-Mount) Entry",
-      "description": "Instead of bringing your second leg over to standard mount, bring it high up near opponent's head while keeping first leg low near their hip. This creates the modified or S-mount position with superior submission opportunities (armbar, triangle) and makes it harder for opponent to bridge or escape due to asymmetrical leg positioning.",
+      "description": "Instead of closing your second knee in for standard mount, bring it high up near opponent's head while keeping first leg low near their hip. This creates the modified or S-mount position with superior submission opportunities (armbar, triangle) and makes it harder for opponent to bridge or escape due to asymmetrical leg positioning.",
       "when_to_use": "Use when opponent immediately tries to frame and push against your chest as you achieve mount, or when you want to immediately threaten armbar submissions. Also effective against larger opponents where standard mount might be vulnerable to bridge-and-roll escapes."
     },
     {

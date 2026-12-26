@@ -1,4 +1,4 @@
-// "THE FILM", one of the introduction's three tellings (v1.427.0): app/intro-film.js, fetched only for its group. The first two steps play
+// "THE FILM", one of the introduction's three tellings (v1.430.0): app/intro-film.js, fetched only for its group. The first two steps play
 // by themselves between two dark bars, with captions; then the bars open and the controls are the player's; the needle swings in the
 // middle of the picture; the end has credits, with what the player really did. Everything the three share is intro.src.js, handed in as `T`.
 const WORDS = {

@@ -45,13 +45,13 @@ description: "Twister Control already twists their spine and holds a leg, which 
     {
       "@type": "HowToStep",
       "name": "Increase compression while maintaining control",
-      "text": "As you fold the lower leg further, increase the compression by driving your hips forward slightly and pulling the foot closer to the opponent's hip. Maintain the twister control structure with your other leg and body position throughout. The combination of the shin fulcrum pressure and the folding action creates intense compression that is very difficult to defend once the leg passes ninety degrees of flexion.",
+      "text": "As you fold the lower leg further, increase the compression by driving your hips forward slightly and pulling the foot closer to the opponent's hip. Maintain the twister control structure with your other leg and body position throughout. The combination of the shin fulcrum pressure and the folding action creates intense compression that is very difficult to defend once the leg passes ninety degrees of flexion. At the first firm resistance stop folding, hold there and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete submission or transition",
-      "text": "If the opponent does not tap, continue controlled compression until submission. If they begin successfully straightening their leg, immediately return to threatening the twister finish to reset the offensive dilemma. If position deteriorates significantly, transition to maintaining twister control rather than chasing a failing submission attempt that risks losing the entire position.",
+      "text": "If the opponent does not tap, hold the compression without adding to it. If they begin successfully straightening their leg, immediately return to threatening the twister finish to reset the offensive dilemma. If position deteriorates significantly, transition to maintaining twister control rather than chasing a failing submission attempt that risks losing the entire position.",
       "position": 6
     },
     {
@@ -93,7 +93,7 @@ description: "Twister Control already twists their spine and holds a leg, which 
       "name": "Twister control calf slicer: how do you adjust your shin if they start straightening the leg?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately deepen the shin behind the knee crease by pulling your heel toward your own hip while simultaneously increasing foot control to re-fold the lower leg. If the leg is nearly straight, consider abandoning the slicer and threatening the twister finish instead, as forcing a slicer on a straightening leg reduces effectiveness and risks losing position entirely. The twister threat often re-exposes the leg."
+        "text": "Immediately deepen the shin behind the knee crease by pulling your heel toward your own hip while holding the foot where it is, without folding it further. If the leg is nearly straight, consider abandoning the slicer and threatening the twister finish instead, as forcing a slicer on a straightening leg reduces effectiveness and risks losing position entirely. The twister threat often re-exposes the leg."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Twister Control already twists their spine and holds a leg, which 
       "name": "What indicators tell you the calf slicer is reaching the point of no return for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicators are the defender ceasing all escape attempts and becoming rigid, involuntary straightening of the toes on the affected foot from pain response, visible muscle distortion in the calf area where the shin creates the fulcrum, and the defender's breathing becoming sharp or erratic. Once the lower leg is fully folded past ninety degrees with the shin deeply seated, the defender has very limited options remaining."
+        "text": "The primary indicators are the defender ceasing all escape attempts and becoming rigid, involuntary straightening of the toes on the affected foot from pain response, visible muscle distortion in the calf area where the shin creates the fulcrum, and the defender's breathing becoming sharp or erratic. Once the lower leg is fully folded past ninety degrees with the shin deeply seated, the defender has hardly any way out: hold without adding, and let go at once at a word or a sound, because their hands may not be free to tap."
       }
     }
   ]
@@ -314,8 +314,8 @@ Attacking with the calf slicer from twister control leverages the position's inh
 2. **Thread shin behind knee crease**: From established twister control, slide your shin bone behind the opponent's knee crease on the controlled leg. Position the shin perpendicular to the opponent's calf muscle to create a solid fulcrum point. The bony surface of your shin must sit directly against the soft tissue of the calf where the gastrocnemius originates to generate effective compression. (Timing: 1-2 seconds for placement)
 3. **Secure foot control**: Grip the opponent's foot or ankle on the targeted leg using both hands or one hand with body pressure. This grip is essential for controlling the folding action and preventing the opponent from straightening their leg. Use a cupping grip around the toes or a firm clasp on the ankle depending on the available angle and your hand position from the twister configuration. (Timing: 1-2 seconds to establish grip)
 4. **Begin folding the lower leg**: With shin positioned and foot controlled, begin slowly folding the opponent's lower leg back toward their thigh. The folding action drives the calf muscle into your shin fulcrum, creating compression. Apply this pressure gradually over at least five seconds, monitoring your training partner's response continuously and maintaining the overall twister control framework with your body. (Timing: 5-7 seconds of gradual pressure)
-5. **Increase compression while maintaining control**: As you fold the lower leg further, increase the compression by driving your hips forward slightly and pulling the foot closer to the opponent's hip. Maintain the twister control structure with your other leg and body position throughout. The combination of the shin fulcrum pressure and the folding action creates intense compression that is very difficult to defend once the leg passes ninety degrees of flexion. (Timing: 3-5 seconds to full compression)
-6. **Complete submission or transition**: If the opponent does not tap, continue controlled compression until submission. If they begin successfully straightening their leg, immediately return to threatening the twister finish to reset the offensive dilemma. If position deteriorates significantly, transition to maintaining twister control rather than chasing a failing submission attempt that risks losing the entire position. (Timing: Continuous until tap or transition)
+5. **Increase compression while maintaining control**: As you fold the lower leg further, increase the compression by driving your hips forward slightly and pulling the foot closer to the opponent's hip. Maintain the twister control structure with your other leg and body position throughout. The combination of the shin fulcrum pressure and the folding action creates intense compression that is very difficult to defend once the leg passes ninety degrees of flexion. At the first firm resistance stop folding, hold there and wait for the tap. (Timing: 3-5 seconds, only to the first firm resistance)
+6. **Complete submission or transition**: If the opponent does not tap, hold the compression without adding to it. If they begin successfully straightening their leg, immediately return to threatening the twister finish to reset the offensive dilemma. If position deteriorates significantly, transition to maintaining twister control rather than chasing a failing submission attempt that risks losing the entire position. (Timing: Hold without adding pressure until the tap or a transition)
 7. **Execute controlled release**: Upon receiving any tap signal including verbal communication, immediately release foot grip and stop all compression pressure. Remove your shin from behind the knee crease slowly without any jerking movements. Carefully unwind the leg entanglement from the twister control position and allow your partner to extend their leg naturally. Verify normal sensation and mobility before continuing training. (Timing: 5-10 seconds for full controlled release)
 
 
@@ -340,9 +340,9 @@ Attacking with the calf slicer from twister control leverages the position's inh
 
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Twister Control?</p>
 
-- **Defender engages quadriceps to straighten leg and push heel away, preventing the folding compression before the fulcrum is effective** (Effectiveness: High) - Your Response: Immediately threaten twister finish to force defensive posture that re-exposes the leg, or reposition shin deeper behind the knee before they achieve full extension → Leads to [[Positions/Twister Control]]
+- **Defender engages quadriceps to straighten leg and push heel away, preventing the folding compression before the fulcrum is effective** (Effectiveness: High) - Your Response: Immediately threaten twister finish to force defensive posture that re-exposes the leg, or hold the foot where it is, without folding it further, and re-seat the shin; if the leg comes straight, let it go → Leads to [[Positions/Twister Control]]
 - **Defender creates hip escape movement to slide knee past shin fulcrum and begins extracting trapped leg from the twister entanglement** (Effectiveness: Medium) - Your Response: Follow their hip movement with matching hip adjustment to maintain shin position, increase upper body control pressure to restrict their hip mobility and prevent extraction → Leads to [[Positions/Half Guard]]
-- **Defender rolls toward the compression side to change the angle and reduce fulcrum effectiveness while creating a scramble** (Effectiveness: Medium) - Your Response: Follow the roll maintaining leg control throughout the movement and transition to back control or re-establish twister control from the new angle before they complete the escape → Leads to [[Positions/Twister Control]]
+- **Defender rolls toward the compression side to change the angle and reduce fulcrum effectiveness while creating a scramble** (Effectiveness: Medium) - Your Response: Follow the roll with the leg held still, without pressing while they turn, and transition to back control or re-establish twister control from the new angle before they complete the escape → Leads to [[Positions/Twister Control]]
 - **Defender uses free hand or opposite foot to strip your grip on their foot, removing the ability to fold the lower leg for compression** (Effectiveness: Low) - Your Response: Switch to a deeper grip on the ankle or use your body to trap the foot against your torso; the entangled twister position makes effective grip fighting very difficult for the defender → Leads to [[Positions/Twister Control]]
 
 
@@ -367,7 +367,7 @@ Attacking with the calf slicer from twister control leverages the position's inh
 ### 3. Applying the folding compression rapidly with sudden jerking or spiking movements
 
 - **Consequence**: Serious risk of calf muscle tear, Achilles tendon rupture, or knee ligament damage to training partner with minimal warning before injury
-- **Correction**: Always fold the leg gradually over five to seven seconds minimum, maintaining constant awareness of your partner's verbal and physical response
+- **Correction**: Always fold the leg gradually over five to seven seconds minimum, in competition too, stop at the first firm resistance, and hold there for the tap
 
 ### 4. Releasing upper body and spinal rotation control to focus entirely on executing the leg attack
 
@@ -393,16 +393,16 @@ Attacking with the calf slicer from twister control leverages the position's inh
 Practice threading the shin behind the knee crease and gripping the foot from static twister control. Partner remains completely passive. Focus entirely on finding the correct fulcrum position and understanding the folding mechanics without any resistance.
 
 **Controlled Application** - Pressure calibration and safety awareness
-Apply the calf slicer with gradual compression on a cooperative partner. Practice the five to seven second application speed consistently. Partner provides verbal feedback on pressure levels to develop sensitivity to the submission's intensity progression.
+Apply the calf slicer with gradual compression on a cooperative partner. Practice the five to seven second application speed consistently. Learn to feel the first firm resistance and to stop there; the partner taps as soon as the lock is closed.
 
 **Chain Drilling** - Twister to calf slicer offensive transitions
 Flow between threatening the twister finish and transitioning to the calf slicer when the partner defends the twister. Build the decision-making pattern of reading defensive reactions and choosing the appropriate attack. Partner defends but does not actively escape.
 
 **Live Application** - Full resistance integration and timing
-Attempt the calf slicer from twister control during positional sparring starting from established twister control. Partner provides full resistance and attempts all available escapes. Develop timing, pressure management, and ability to chain between attacks under realistic conditions.
+Attempt the calf slicer from twister control during positional sparring starting from established twister control. Partner provides full resistance and attempts all available escapes. Develop timing, pressure management, and ability to chain between attacks under realistic conditions. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 **Competition Simulation** - Finishing under fatigue and time pressure
-Simulate competition scenarios where you must secure twister control and finish the calf slicer within a time limit against a fully resisting opponent. Include fatigue management and tactical decision-making about when to commit to the slicer versus transitioning to other attacks.
+Simulate competition scenarios where you must secure twister control and set the calf slicer within a time limit against a fully resisting opponent. The limit is for the entry only: the fold itself always takes five to seven seconds and stops at the first firm resistance. Include fatigue management and tactical decision-making about when to commit to the slicer versus transitioning to other attacks.
 
 
 

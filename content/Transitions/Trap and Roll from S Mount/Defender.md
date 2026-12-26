@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Trap and Roll escape from S Mount. Recognize bridging attempts, maintain base control, and capitalize on escape failures to advance your submission attacks."
+description: "Keep your hips heavy on their shoulder and the Trap and Roll from S Mount has no room. Post your free hand if they bridge, or extend the arm toward an armbar."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Trap and Roll escape from S Mount. Recognize br
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from S Mount Defender",
-  "description": "Defend against the Trap and Roll escape from S Mount. Recognize bridging attempts, maintain base control, and capitalize on escape failures to advance your submission attacks.",
+  "description": "Keep your hips heavy on their shoulder and the Trap and Roll from S Mount has no room. Post your free hand if they bridge, or extend the arm toward an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

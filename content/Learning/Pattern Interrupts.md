@@ -1,6 +1,6 @@
 ---
 title: "Change the rhythm | BJJ Learning | BJJ Graph"
-description: "Use a measured pause, a direction change, or a different entry to test a familiar response. Keep your position sound and judge the change by what it actually opens."
+description: "Pattern Interrupts change the rhythm or order of a familiar entry to expose an opening. Surprise is only useful if the new position gives you something."
 tags: ["bjj", "strategy", "pattern-breaking", "tempo", "unpredictability", "grips", "angles", "adaptation"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "pattern-breaking", "tempo", "unpredictability", "grip
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Change the rhythm",
-  "description": "Use a measured pause, a direction change, or a different entry to test a familiar response. Keep your position sound and judge the change by what it actually opens.",
+  "description": "Pattern Interrupts change the rhythm or order of a familiar entry to expose an opening. Surprise is only useful if the new position gives you something.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Pattern-Interrupts",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

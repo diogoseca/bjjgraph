@@ -282,7 +282,7 @@ Strategically, the Estima Lock from Saddle occupies a critical role in modern le
 ## Variations
 
 
-**Heel Hook Bait to Estima Lock**: Aggressively attack the inside heel hook to force the opponent to hide their heel by rotating the knee inward. As the dorsal foot surface becomes exposed, release the heel grip and immediately capture the foot in your armpit. The genuine heel hook threat is essential—a token attempt will not generate the defensive commitment needed to expose the foot. (When to use: When the opponent has strong heel-hiding defense and consistently denies heel hook access from Saddle)
+**Heel Hook Bait to Estima Lock**: Take the inside heel hook grip, without turning the heel, to force the opponent to hide their heel by rotating the knee inward. As the dorsal foot surface becomes exposed, release the heel grip and immediately capture the foot in your armpit. The genuine heel hook threat is essential—a token attempt will not generate the defensive commitment needed to expose the foot. (When to use: When the opponent has strong heel-hiding defense and consistently denies heel hook access from Saddle)
 
 
 **Direct Estima Lock Entry**: Bypass the heel hook entirely and attack the Estima Lock as the primary submission when the opponent's foot orientation already presents the dorsal surface. Reach over the top of the foot with your near-side arm, seat the foot in your armpit, and close the elbow before the opponent recognizes the threat. This works best against opponents who preemptively hide the heel upon entering Saddle. (When to use: Against opponents who immediately hide heel upon Saddle entry, presenting the foot before you even threaten heel hook)

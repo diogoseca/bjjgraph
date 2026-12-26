@@ -33,7 +33,7 @@ description: "As they try Stand and Circle Away from your front headlock, sprawl
     {
       "@type": "HowToStep",
       "name": "Release headlock and take the back: as the opponent circles laterally and their hip angle opens, release head control and immediately secure a rear body lock or seat belt grip, transitioning to back control",
-      "text": "Late phase — when the opponent has achieved standing position and begun circling, and your front headlock grip is progressively weakening with each lateral step they take If successful: You convert a deteriorating front headlock into dominant back control with hooks or body triangle, a significant positional upgrade worth 4 points",
+      "text": "Late phase — when the opponent has achieved standing position and begun circling, and your front headlock grip is progressively weakening with each lateral step they take If successful: You convert a deteriorating front headlock into dominant back control with hooks or body triangle, a significant positional upgrade (worth 4 points with both hooks in)",
       "position": 3
     },
     {
@@ -223,7 +223,7 @@ The defensive framework against the Stand and Circle Away operates on a timeline
 
 - **When to use**: Late phase — when the opponent has achieved standing position and begun circling, and your front headlock grip is progressively weakening with each lateral step they take
 - **Targets**: [[Positions/Back Control]]
-- **If successful**: You convert a deteriorating front headlock into dominant back control with hooks or body triangle, a significant positional upgrade worth 4 points
+- **If successful**: You convert a deteriorating front headlock into dominant back control with hooks or body triangle, a significant positional upgrade (worth 4 points with both hooks in)
 - **Risk**: If the opponent recognizes the back take attempt early and turns to face you before you secure the seat belt, you end up in a neutral standing position with no control advantage
 
 ### 4. Match the circle and maintain head control: step with the opponent as they circle laterally, using footwork to preserve your grip geometry and prevent the angle deterioration that weakens your choking arm

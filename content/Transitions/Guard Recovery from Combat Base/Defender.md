@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from combat base as the top player in BJJ. Guide to maintaining passing position through pressure application, frame elimination, and knee advancement."
+description: "The Guard Recovery from Combat Base needs frames and a free hip. Swim past the frames, pin the near hip and slide your knee through their shin frame."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Prevent guard recovery from combat base as the top player in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Combat Base Defender",
-  "description": "Prevent guard recovery from combat base as the top player in BJJ. Guide to maintaining passing position through pressure application, frame elimination, and knee advancement.",
+  "description": "The Guard Recovery from Combat Base needs frames and a free hip. Swim past the frames, pin the near hip and slide your knee through their shin frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

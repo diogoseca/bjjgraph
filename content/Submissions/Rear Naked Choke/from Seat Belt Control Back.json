@@ -150,8 +150,8 @@
     },
     {
       "variation_name": "Palm-to-Palm Pressure Variation",
-      "description": "Both hands clasp directly in front of the opponent's throat in a palm-to-palm or S-grip without completing the full figure-four. Used as transitional pressure that forces the opponent to address the choking threat, often opening the pathway to establish the full figure-four.",
-      "when_to_use": "As an intermediate step when the opponent is actively defending but you have partial arm depth under the chin. Apply pressure to force a reaction, then upgrade to the full figure-four when their hands move to address the squeeze."
+      "description": "Both hands clasp beside the opponent's neck in a palm-to-palm or S-grip, with the elbow crook under the chin and nothing on the windpipe, without completing the full figure-four. It holds the place until the way to the full figure-four opens.",
+      "when_to_use": "As an intermediate step when the opponent is actively defending but you have partial arm depth under the chin. Hold it without squeezing, then upgrade to the full figure-four when their hands move to address the squeeze."
     }
   ],
   "attacker": {
@@ -190,7 +190,7 @@
       {
         "step_number": 3,
         "action": "Thread choking forearm under the chin",
-        "description": "Drive the forearm blade diagonally across the anterior neck, sliding under the chin from the choking side. Use a wedging motion with the bony edge of your forearm rather than trying to pull the chin up with your hand. Angle your wrist slightly so the radius bone leads the entry. If the chin is tight, use your free hand to create a frame against their forehead to tilt the head back slightly.",
+        "description": "Slide the forearm blade under the chin from the choking side, past the windpipe to the far side of the neck. Use a wedging motion with the bony edge of your forearm rather than trying to pull the chin up with your hand. Angle your wrist slightly so the radius bone leads the entry. If the chin is tight, use your free hand to create a frame against their forehead to tilt the head back slightly.",
         "timing": "1-3 seconds"
       },
       {
@@ -214,8 +214,8 @@
       {
         "step_number": 7,
         "action": "Apply progressive bilateral squeeze",
-        "description": "Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. If they do not tap, maintain pressure until they signal, then release immediately.",
-        "timing": "2-5 seconds to finish"
+        "description": "Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. When it has built up, hold it there without adding more. Release immediately when they tap, and just as fast when they go limp or quiet: someone who has passed out gives no signal.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -248,7 +248,7 @@
       {
         "error": "Squeezing the choke with arm muscles instead of chest expansion and elbow retraction",
         "consequence": "Rapid forearm and bicep fatigue within 10-15 seconds, resulting in failed finish and exhausted grips that compromise seat belt re-establishment and subsequent control",
-        "correction": "Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, allowing sustained squeeze for 30+ seconds without grip fatigue."
+        "correction": "Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, so a small, steady squeeze is enough and your grips stay fresh."
       },
       {
         "error": "Placing the forearm across the trachea instead of the carotid arteries",
@@ -331,7 +331,7 @@
       },
       {
         "question": "What tells you the RNC sits on the carotids rather than dangerously on the trachea?",
-        "answer": "A properly positioned choke sits in the soft tissue grooves on either side of the trachea — you should feel soft muscle tissue under the forearm blade rather than the hard midline cartilage ridge of the windpipe. The opponent will feel mounting head pressure and visual changes (tunnel vision) rather than pain or coughing. If you feel the hard tracheal ridge under your forearm, or if the opponent is coughing, gagging, or making strained breathing sounds rather than quietly fading, the choke is mispositioned and must be adjusted laterally immediately.",
+        "answer": "A properly positioned choke sits in the soft tissue grooves on either side of the trachea — you should feel soft muscle tissue under the forearm blade rather than the hard midline cartilage ridge of the windpipe. The opponent feels even pressure on both sides of the neck, without pain or coughing. If you feel the hard tracheal ridge under your forearm, or if the opponent is coughing, gagging, or making strained breathing sounds, the choke is mispositioned and must be adjusted laterally immediately. If they fade quietly, let go at once: they are passing out.",
         "safety_critical": true,
         "answer_line": "Soft tissue, not hard trachea",
         "distractors": {
@@ -391,7 +391,7 @@
       },
       {
         "question": "Your RNC grip is burning out mid-squeeze; what adjustment finishes without arm strength?",
-        "answer": "Shift the compression mechanics entirely to your torso. Arch your back to expand the ribcage, driving the chest forward into the opponent's back while pulling both elbows back toward your own hips using your latissimus dorsi and rhomboid muscles. Think of inflating your chest against their back rather than squeezing with the arms. If grip fatigue is severe, ensure the figure-four is locked tightly so the arm structure holds position passively while the torso generates all compression force. You can also use your hooks to extend the opponent's body slightly, stretching them out and reducing the neck circumference your arms need to compress.",
+        "answer": "If no tap came within a few seconds, let go first and check that they respond. Then shift the compression mechanics entirely to your torso. Arch your back to expand the ribcage, driving the chest forward into the opponent's back while pulling both elbows back toward your own hips using your latissimus dorsi and rhomboid muscles. Think of inflating your chest against their back rather than squeezing with the arms. If grip fatigue is severe, ensure the figure-four is locked tightly so the arm structure holds position passively while the torso generates all compression force. You can also use your hooks to extend the opponent's body slightly, stretching them out and reducing the neck circumference your arms need to compress.",
         "safety_critical": false,
         "answer_line": "Arch back, drive chest, pull elbows",
         "distractors": {
@@ -406,7 +406,7 @@
       },
       {
         "question": "What are the most dangerous RNC finishing errors, and how do you avoid them?",
-        "answer": "The most dangerous error is applying the choke to the trachea instead of the carotid arteries, which causes windpipe damage, intense pain, and potential long-term respiratory injury. Always verify the forearm sits in the lateral neck grooves, not on the midline. The second critical error is maintaining the choke after a tap or after the opponent goes unconscious — release must be immediate and complete upon any tap signal. The third error is explosive application — jerking or snapping the choke risks cervical spine injury. Always apply progressive pressure over 2-5 seconds minimum. In training, never apply competition-speed chokes.",
+        "answer": "The most dangerous error is applying the choke to the trachea instead of the carotid arteries, which causes windpipe damage, intense pain, and potential long-term respiratory injury. Always verify the forearm sits in the lateral neck grooves, not on the midline. The second critical error is maintaining the choke after a tap or after the opponent goes unconscious — release must be immediate and complete upon any tap signal. The third error is explosive application — jerking or snapping the choke risks cervical spine injury. Always apply progressive pressure over 2-5 seconds minimum, in training and in competition.",
         "safety_critical": true,
         "answer_line": "Crushing trachea instead of carotids",
         "distractors": {
@@ -436,7 +436,7 @@
       },
       {
         "question": "Under a minute left with seat belt back control, what maximizes your chance of finishing the RNC?",
-        "answer": "Accelerate the dilemma cycle by attacking the choke immediately without extended grip fighting sequences. Use the short choke variation to bypass the need for a full figure-four — a gable grip pressed against the side of the neck generates enough pressure to force a quick tap even without ideal arm depth. Increase hook pressure and body compression to make the opponent feel claustrophobic urgency. If the standard path is blocked, commit fully to the highest-percentage available option rather than cycling between multiple threats. Accept that a slightly imperfect choke position applied with decisive commitment finishes more often under time pressure than continuing to search for perfect positioning.",
+        "answer": "Accelerate the dilemma cycle by attacking the choke immediately without extended grip fighting sequences. Use the short choke variation to bypass the need for a full figure-four — a gable grip pressed against the side of the neck can press both sides even without the hand behind the head. Close it as slowly as ever; only the way there is shorter. If the standard path is blocked, commit fully to the highest-percentage available option rather than cycling between multiple threats. If the forearm lies on the windpipe, move it first, however little time is left.",
         "safety_critical": false,
         "answer_line": "Go straight to the short choke",
         "distractors": {
@@ -520,14 +520,14 @@
         "when_to_use": "When the attacker's hooks are shallow or one hook is cleared, and you have managed to weaken the seat belt grip through hand fighting. Do not attempt this with both hooks deep.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Converts back control into a guard position where the choke threat is eliminated and you can work to recover a neutral or advantageous position",
-        "risk": "If hooks remain deep, the turn stalls and you expose your neck at a worse angle. The attacker may transition to mount if they release hooks to follow your rotation."
+        "risk": "If hooks remain deep, the turn stalls and you expose your neck at a worse angle. The attacker may transition to mount if they release hooks to follow your rotation. If the figure-four locks, tap."
       },
       {
         "action": "Strip the bottom hook while maintaining neck defense — use your legs to clear the attacker's lower hook to create hip mobility for escape",
         "when_to_use": "When the attacker is focused on upper body choke mechanics and their bottom hook is relatively shallow. Clearing the bottom hook enables hip escape sequences.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Removes the lower body anchor that prevents hip rotation, enabling you to complete the turn and face the attacker for guard recovery",
-        "risk": "Moving your hands to fight hooks exposes the neck to the choking arm. Only address hooks when neck defense is momentarily secure."
+        "risk": "Moving your hands to fight hooks exposes the neck to the choking arm. Only address hooks when neck defense is momentarily secure. If the figure-four locks, tap."
       }
     ],
     "escape_paths": [
@@ -658,7 +658,7 @@
       {
         "phase": "Grips Under Pressure",
         "focus": "Breaking seat belt and choking grips systematically",
-        "description": "Partner applies progressive choke pressure from seat belt while you practice two-on-one wrist peel, seat belt grip breaking with hip movement, and strategic hand positioning. Develop the ability to maintain calm defensive grip work under increasing pressure without panicking or exhausting grip strength."
+        "description": "Partner brings the choking arm forward step by step from seat belt, without squeezing, while you practice two-on-one wrist peel, seat belt grip breaking with hip movement, and strategic hand positioning. Develop the ability to maintain calm defensive grip work without panicking or exhausting grip strength."
       },
       {
         "phase": "Complete Escape Sequences",
@@ -668,7 +668,7 @@
       {
         "phase": "Live Survival Rounds",
         "focus": "Full resistance back defense with tap awareness",
-        "description": "Defend against full-speed back attacks from an experienced training partner. Focus on surviving for defined time periods — start with 30 seconds and build to 2 minutes. Develop awareness of when to continue defending versus when to tap. Build composure under maximum pressure."
+        "description": "Defend against full-speed back attacks from an experienced training partner. Focus on keeping the forearm out from under your chin. When the figure-four locks, tap at once and start again: a tap costs nothing here. Build composure under maximum pressure."
       }
     ],
     "clips": [

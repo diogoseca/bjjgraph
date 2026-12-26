@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "from Twister Side Control Attacker",
-    "description": "Step-by-step guide to executing the calf slicer from twister side control, covering setup requirements, finishing mechanics, and responses to common defensive reactions.",
+    "description": "The Calf Slicer from Twister Side Control needs no big move, as the legs are tangled already. Set your shin behind their knee, not above it, then fold the foot.",
     "overview": "Executing the calf slicer from twister side control leverages the position's inherent leg entanglement to create a devastating compression attack without requiring a major positional transition. The key advantage is that twister side control already provides the structural foundation needed for the submission: the opponent's near leg is trapped, their mobility is restricted, and the attacker's lateral positioning creates natural access to thread the shin behind the knee. Success requires understanding how to transition from positional control to submission mechanics without sacrificing the leg hooks that make the attack viable. The attacker must balance maintaining twister side control's characteristic shoulder pressure while redirecting offensive focus to the lower body, creating a timing challenge that rewards patient, systematic execution over rushing the finish.",
     "key_principles": [
       "Maintain shoulder pressure throughout the transition to prevent the opponent from improving position while you set up the leg attack",
@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with incremental pressure",
-        "description": "Incrementally increase compression by continuing hip drive while pulling the foot closer to the buttocks. Monitor for tap signals continuously — verbal taps, hand taps, or any distress vocalization. The compression attacks both the calf muscle belly and stretches the Achilles tendon. In training, always apply pressure at a pace that gives your partner adequate time to tap safely.",
+        "description": "Incrementally increase compression by continuing hip drive while pulling the foot closer to the buttocks. Monitor for tap signals continuously — verbal taps, hand taps, or any distress vocalization. The compression attacks both the calf muscle belly and stretches the Achilles tendon. Go slowly, and at firm resistance hold there and wait for the tap.",
         "timing": "3-7 seconds of gradual pressure to finish"
       },
       {
@@ -370,13 +370,13 @@
       },
       {
         "question": "They roll toward you during the calf slicer compression—how do you keep the submission?",
-        "answer": "Post your outside hand and widen your base to absorb the rolling force without losing position. Their rolling motion toward you often actually deepens the leg entanglement and can improve your compression angle rather than disrupting it. Follow their movement by adjusting your hip position to maintain the shin-behind-knee fulcrum. If they roll far enough, you may end up in an even more dominant finishing position with gravity assisting the compression.",
+        "answer": "Post your outside hand and widen your base to absorb the rolling force without losing position. Their rolling motion toward you often actually deepens the leg entanglement and can improve your compression angle rather than disrupting it. Follow their movement by adjusting your hip position to maintain the shin-behind-knee fulcrum, but do not fold the leg any further while they roll. If they roll far enough, you may end up in an even more dominant finishing position with gravity assisting the compression: wait until you both lie still, then go on even more slowly.",
         "safety_critical": false,
         "answer_line": "Post hand, widen base, follow roll",
         "distractors": {
           "plausible": [
             "Release grip and reset position",
-            "Stop hip drive, wait it out"
+            "Drive the hips harder as they roll"
           ],
           "trap": [
             "Chase the roll by standing up"

@@ -182,7 +182,7 @@ Success with the Estima Lock Counter Roll depends on three factors: early recogn
 
 - Recognize the counter roll in its earliest stages and respond immediately—the technique becomes exponentially harder to stop once rotational momentum builds
 
-- Apply decisive finishing pressure during the grip consolidation window rather than allowing extended holding periods that invite escape planning
+- Begin the slow finish as soon as the grip is set rather than allowing extended holding periods that invite escape planning
 
 
 ### Recognition Cues
@@ -202,7 +202,7 @@ Success with the Estima Lock Counter Roll depends on three factors: early recogn
 ### Defensive Options
 
 
-- **Drive hips forward into the trapped leg and increase rotational finishing pressure to eliminate rolling space** - When: When you recognize free leg posting and upper body angling before the roll has initiated—preventive response during the setup phase
+- **Drive hips forward into the trapped leg to eliminate rolling space** - When: When you recognize free leg posting and upper body angling before the roll has initiated—preventive response during the setup phase
 
 - **Follow the roll direction and backstep into saddle position during the opponent's rotation** - When: When the roll has already begun and cannot be stopped through pressure alone—reactive transition during the rotation phase
 
@@ -235,7 +235,7 @@ Success with the Estima Lock Counter Roll depends on three factors: early recogn
 
 ## Position Integration
 
-The Estima Lock Counter Roll integrates into the broader leg lock defense system as a high-risk, high-reward escape option when conventional grip fighting and leg extraction methods prove insufficient. Within the defensive hierarchy from Estima Lock bottom, practitioners should first attempt counter-rotation and framing-based escapes, reserving the counter roll for situations where the lock is tightening and static defense is failing. This technique connects directly to the half guard top position, from which the practitioner can immediately transition to passing sequences. The counter roll also serves as a deterrent—opponents who are aware of this counter must dedicate attention to base maintenance rather than pure finishing pressure, creating space for other defensive options. Proficiency with the counter roll complements conventional Estima Lock defense by adding an unpredictable dynamic escape that forces the attacker to address multiple defensive vectors simultaneously rather than focusing exclusively on finishing the submission.
+The Estima Lock Counter Roll integrates into the broader leg lock defense system as a high-risk, high-reward escape option when conventional grip fighting and leg extraction methods prove insufficient. Within the defensive hierarchy from Estima Lock bottom, practitioners should first attempt counter-rotation and framing-based escapes, and use the counter roll early, while the grip is still being set. Once the lock is tight, the roll is no way out any more: tap. This technique connects directly to the half guard top position, from which the practitioner can immediately transition to passing sequences. The counter roll also serves as a deterrent—opponents who are aware of this counter must dedicate attention to base maintenance rather than pure finishing pressure, creating space for other defensive options. Proficiency with the counter roll complements conventional Estima Lock defense by adding an unpredictable dynamic escape that forces the attacker to address multiple defensive vectors simultaneously rather than focusing exclusively on finishing the submission.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Open Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the collar drag from open guard. Recognition cues, prevention strategies, posture recovery, and counter-attacking options for the top player facing collar drag attempts."
+description: "Strip the deep collar grip before the Collar Drag from Open Guard begins. When they sit up, sprawl your hips back and post your hands wide, or drive through."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and counter the collar drag from open guard. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Open Guard Defender",
-  "description": "Defend and counter the collar drag from open guard. Recognition cues, prevention strategies, posture recovery, and counter-attacking options for the top player facing collar drag attempts.",
+  "description": "Strip the deep collar grip before the Collar Drag from Open Guard begins. When they sit up, sprawl your hips back and post your hands wide, or drive through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

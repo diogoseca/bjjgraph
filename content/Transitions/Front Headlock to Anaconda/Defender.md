@@ -39,7 +39,7 @@ description: "Defending Front Headlock to Anaconda: clamp your near arm to your 
     {
       "@type": "HowToStep",
       "name": "Roll through in the same direction as the attacker's intended roll, using the momentum to scramble free or reverse position",
-      "text": "Last-resort option when the grip is already locked and the roll has begun. Rather than resisting the roll, accelerate through it to land in a scramble position where the grip loosens. If successful: The accelerated roll disrupts the attacker's planned finishing position and can create a scramble where you extract your head and arm from the loosened grip",
+      "text": "Last-resort option when the roll has begun and the loop is still loose on your neck; if the choke is closed, tap instead. Rather than resisting the roll, accelerate through it to land in a scramble position where the grip loosens. If successful: The accelerated roll disrupts the attacker's planned finishing position and can create a scramble where you extract your head and arm from the loosened grip",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defending Front Headlock to Anaconda: clamp your near arm to your 
       "name": "Their anaconda figure-four is locked but they haven't stepped over; what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the grip locked but before the roll, you still have viable defensive options. First, use your free hand to attack the grip connection point—peel at their fingers, push on the wrist, or wedge your hand between their hands to break the grip. Second, flatten your body and sprawl your legs back to deny the rolling platform the attacker needs for the step-over. Third, circle aggressively away from the choking arm side to widen the loop and reduce compression. Fourth, if you can get your chin tucked deeply toward your free shoulder, the choke pressure is reduced enough to buy time. Do not attempt to stand at this point, as it may tighten the locked grip. Your best chance is grip breaking combined with directional movement."
+        "text": "With the grip locked but before the roll, you still have viable defensive options. First, use your free hand to attack the grip connection point—peel at their fingers, push on the wrist, or wedge your hand between their hands to break the grip. Second, flatten your body and sprawl your legs back to deny the rolling platform the attacker needs for the step-over. Third, circle aggressively away from the choking arm side to widen the loop and reduce compression. Fourth, if you can get your chin tucked deeply toward your free shoulder, the choke pressure is reduced enough to buy time. Do not attempt to stand at this point, as it may tighten the locked grip. Your best chance is grip breaking combined with directional movement. If the choke closes on both sides of your neck, tap at once."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defending Front Headlock to Anaconda: clamp your near arm to your 
       "name": "Why is the anaconda roll-through defense a last resort compared to earlier defenses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The roll-through is a last resort because it accepts the attacker's locked grip and rolling momentum, gambling that the chaotic landing will create enough looseness to escape. The risk is substantial: if the attacker maintains a tight grip through the roll, you end up in anaconda control bottom with the choke already compressed from the rolling motion. Unlike earlier-phase defenses that prevent the position from forming, the roll-through fights from within a nearly completed submission. The success rate drops significantly compared to threading-phase defenses. It should only be attempted when the grip is locked, the step-over is happening, and you've failed to prevent the roll through other means."
+        "text": "The roll-through is a last resort because it accepts the attacker's locked grip and rolling momentum, gambling that the chaotic landing will create enough looseness to escape. The risk is substantial: if the attacker maintains a tight grip through the roll, you end up in anaconda control bottom with the choke already compressed from the rolling motion. Unlike earlier-phase defenses that prevent the position from forming, the roll-through fights from within a nearly completed submission. The success rate drops significantly compared to threading-phase defenses. It should only be attempted while the loop is still loose on your neck, the step-over is happening, and you've failed to prevent the roll through other means. If the choke is closed, do not roll: tap."
       }
     }
   ]
@@ -202,7 +202,7 @@ description: "Defending Front Headlock to Anaconda: clamp your near arm to your 
 
 Defending the Front Headlock to Anaconda transition requires understanding the attacker's sequential requirements and disrupting them before the choke loop closes. The defender is typically in turtle or a bent-over position when the front headlock holder begins threading their arm across the neck. The defensive window is narrow—once the figure-four grip is locked and the near arm is trapped, escape probability drops dramatically. Effective defense therefore focuses on early recognition and immediate disruption of the threading and arm-trapping phases rather than waiting to address a fully locked position.
 
-The defender's primary tools are hand fighting on the choking arm, near-arm protection, posture recovery, and directional movement. Keeping the near arm tight to the body denies the critical arm trap. Fighting the choking arm at the wrist or elbow prevents deep threading. Explosive standing or circling away changes the angle and removes the rolling platform the attacker needs. The defender must stay calm under the psychological pressure of having their head controlled and prioritize systematic defensive responses over panicked explosive movements that often accelerate the submission.
+The defender's primary tools are hand fighting on the choking arm, near-arm protection, posture recovery, and directional movement. Keeping the near arm tight to the body denies the critical arm trap. Fighting the choking arm at the wrist or elbow prevents deep threading. Explosive standing or circling away changes the angle and removes the rolling platform the attacker needs. The defender must stay calm under the psychological pressure of having their head controlled and prioritize systematic defensive responses over panicked explosive movements that often accelerate the submission. Once the choke is closed on both sides of the neck, tap at once.
 
 Strategically, the defender should recognize that the attacker must accomplish multiple steps in sequence—thread the arm, trap the near arm, lock the grip, and execute the roll. Disrupting any single link in this chain prevents the finish. The best defenders develop sensitivity to the attacker's weight shifts and arm movements, allowing them to identify which phase the attacker is entering and apply the appropriate counter before the next phase begins.
 
@@ -308,10 +308,10 @@ Strategically, the defender should recognize that the attacker must accomplish m
 
 ### 4. Roll through in the same direction as the attacker's intended roll, using the momentum to scramble free or reverse position
 
-- **When to use**: Last-resort option when the grip is already locked and the roll has begun. Rather than resisting the roll, accelerate through it to land in a scramble position where the grip loosens.
+- **When to use**: Last-resort option when the roll has begun and the loop is still loose on your neck; if the choke is closed, tap instead. Rather than resisting the roll, accelerate through it to land in a scramble position where the grip loosens.
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: The accelerated roll disrupts the attacker's planned finishing position and can create a scramble where you extract your head and arm from the loosened grip
-- **Risk**: If the attacker maintains tight grip through the roll, you may end up in a worse finishing position. This is a desperation option when other defenses have failed.
+- **Risk**: If the attacker maintains tight grip through the roll, you may end up in a worse finishing position: then tap at once.
 
 
 
@@ -386,7 +386,7 @@ Partner applies anaconda setup at 50% speed and pressure. Defender practices fig
 Partner varies between slow threading (stand-up opportunity) and quick grip lock (too late to stand). Defender must read the situation and choose appropriate defense: stand-up during threading, or grip fighting and circling once grip is locked. Partner increases speed progressively. Develops the critical skill of assessing which phase the attack has reached and selecting the correct defensive response. 8-10 repetitions per round with increasing resistance.
 
 **Week 9-12: Full Resistance Defense and Scramble Recovery** - Defending against committed anaconda attempts with full resistance
-Positional sparring starting from front headlock. Attacker uses full technique at 80-100% effort. Defender applies complete defensive system: recognition, near-arm protection, hand fighting, directional escape, or last-resort roll-through. Includes scramble recovery after partially successful defenses. 3-minute rounds, tracking defense success rate. Target: preventing the anaconda control position in at least 50% of attempts.
+Positional sparring starting from front headlock. Attacker uses full technique at 80-100% effort. Defender applies complete defensive system: recognition, near-arm protection, hand fighting, directional escape, last-resort roll-through, or the tap once the choke is closed. Includes scramble recovery after partially successful defenses. 3-minute rounds, tracking defense success rate. Target: preventing the anaconda control position in at least 50% of attempts.
 
 
 

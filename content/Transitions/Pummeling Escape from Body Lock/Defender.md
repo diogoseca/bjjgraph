@@ -4,7 +4,7 @@
 
 ---
 title: "Pummeling Escape from Body Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive guide for maintaining body lock control against pummeling escape attempts. Learn to recognize pummel entries, counter with grip adjustments, and transition to back control."
+description: "Keep your chest sealed to them when the Pummeling Escape from Body Lock begins. Squeeze your elbows in at the first try, or lock again lower on the torso."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Defensive guide for maintaining body lock control against pummelin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pummeling Escape from Body Lock Defender",
-  "description": "Defensive guide for maintaining body lock control against pummeling escape attempts. Learn to recognize pummel entries, counter with grip adjustments, and transition to back control.",
+  "description": "Keep your chest sealed to them when the Pummeling Escape from Body Lock begins. Squeeze your elbows in at the first try, or lock again lower on the torso.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

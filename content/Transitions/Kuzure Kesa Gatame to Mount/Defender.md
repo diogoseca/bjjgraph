@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Modified Kesa Gatame to Mount transition. Learn recognition cues, frame timing, and knee shield insertion to prevent mount establishment and recover guard."
+description: "Under Kuzure Kesa Gatame to Mount, watch for the leg swing. Frame on their hip, not the chest, and put your far knee between you to get back to half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Modified Kesa Gatame to Mount transition. Learn recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame to Mount Defender",
-  "description": "Defend the Modified Kesa Gatame to Mount transition. Learn recognition cues, frame timing, and knee shield insertion to prevent mount establishment and recover guard.",
+  "description": "Under Kuzure Kesa Gatame to Mount, watch for the leg swing. Frame on their hip, not the chest, and put your far knee between you to get back to half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

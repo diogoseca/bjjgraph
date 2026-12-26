@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition cues, escape timing, and defensive strategies for the top player caught in a Kimura grip transition from diamond guard."
+description: "Against the Kimura from Diamond Guard, pull your arm out as they let go of your head. If the grip locks, hold your belt or lapel and guard against the sweep."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
       "name": "Your opponent has secured the Kimura grip from diamond guard — what is your immediate priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your immediate priority is defending the sweep rather than fighting the grip or defending the submission. The Kimura from Diamond Guard functions primarily as a sweep mechanism — the attacker will hip bump to top position and finish from Kimura Trap Top where they have gravity and weight assisting the submission. Widen your base immediately, post your free hand, and lower your center of gravity by driving your hips toward the mat. A wide, low base prevents the hip bump from displacing you, which is more important than the arm position in the short term."
+        "text": "Your immediate priority is defending the sweep rather than fighting the grip or defending the submission. The Kimura from Diamond Guard functions primarily as a sweep mechanism — the attacker will hip bump to top position and finish from Kimura Trap Top where they have gravity and weight assisting the submission. Widen your base immediately, post your free hand, and lower your center of gravity by driving your hips toward the mat. A wide, low base prevents the hip bump from displacing you, which comes first as long as the arm is not being turned. When they turn it toward your back and you cannot stop it at once, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Diamond Guard Defender",
-  "description": "Defend against the Kimura from Diamond Guard in BJJ. Recognition cues, escape timing, and defensive strategies for the top player caught in a Kimura grip transition from diamond guard.",
+  "description": "Against the Kimura from Diamond Guard, pull your arm out as they let go of your head. If the grip locks, hold your belt or lapel and guard against the sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -178,7 +178,7 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
 
 <section id="overview" class="content-section">
 
-Defending the Kimura from Diamond Guard requires recognizing the transition window when the bottom player releases head control to reach for your wrist, and acting decisively before the figure-four grip is fully locked. This brief moment between head control release and Kimura grip establishment represents both your greatest vulnerability and your best escape opportunity. Once the figure-four is locked, the combined sweeping and submission threat becomes extremely difficult to counter from inside the diamond frame. Effective defense prioritizes immediate arm extraction during the transition window, followed by posture recovery and base establishment if the grip does lock. The defender must understand that the Kimura from diamond guard is primarily a sweep setup, so defending the arm rotation is less important than maintaining base and preventing the hip bump from completing.
+Defending the Kimura from Diamond Guard requires recognizing the transition window when the bottom player releases head control to reach for your wrist, and acting decisively before the figure-four grip is fully locked. This brief moment between head control release and Kimura grip establishment represents both your greatest vulnerability and your best escape opportunity. Once the figure-four is locked, the combined sweeping and submission threat becomes extremely difficult to counter from inside the diamond frame. Effective defense prioritizes immediate arm extraction during the transition window, followed by posture recovery and base establishment if the grip does lock. The defender must understand that the Kimura from diamond guard is primarily a sweep setup, so defending the arm rotation comes after maintaining base and preventing the hip bump from completing, but only as long as the arm is not being turned. When it turns toward your back and you cannot stop it at once, tap.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
@@ -229,7 +229,7 @@ Defending the Kimura from Diamond Guard requires recognizing the transition wind
 
 - React immediately to head control release — this is your primary escape window before the Kimura grip locks
 - Prioritize arm extraction over posture recovery during the initial transition moment
-- If the grip locks, defend the sweep rather than the submission — they will try to sweep first and finish from top
+- If the grip locks, defend the sweep rather than the submission — they will try to sweep first and finish from top; tap if they begin to turn the arm and you cannot stop it at once
 - Widen your base and lower your center of gravity the moment you feel the figure-four configuration forming
 - Use your free hand to post and maintain base rather than fighting the grip directly
 - Keep your trapped elbow pinched tight to your ribs to deny figure-four depth and reduce both sweep and submission leverage
@@ -262,7 +262,7 @@ Defending the Kimura from Diamond Guard requires recognizing the transition wind
 - **When to use**: When the Kimura figure-four is locked but the sweep has not yet been initiated — you have seconds to establish the defensive grip
 - **Targets**: [[Positions/Closed Guard/Diamond Guard]]
 - **If successful**: Your defensive grip prevents the arm from being rotated behind your back, stalling the Kimura threat and forcing the attacker to either break your grip or abandon the Kimura for another attack
-- **Risk**: Your grip-fighting hand is committed to defense and cannot post against the sweep, making you vulnerable to the hip bump if you do not also widen your base
+- **Risk**: Your grip-fighting hand is committed to defense and cannot post against the sweep, making you vulnerable to the hip bump if you do not also widen your base. If your grip opens and the arm begins to turn, tap
 
 ### 4. Widen base and post free hand to resist sweep
 

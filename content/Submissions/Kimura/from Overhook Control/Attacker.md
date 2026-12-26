@@ -45,7 +45,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
     {
       "@type": "HowToStep",
       "name": "Adjust hip position for torque generation",
-      "text": "Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight driving through the figure-four grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage.",
+      "text": "Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight on the shoulder and not on the grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
     {
       "@type": "HowToStep",
       "name": "Complete the finish with progressive pressure",
-      "text": "As you feel resistance increase, maintain steady progressive pressure rather than jerking or spiking. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. Continue the paint-brush arc until you feel the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
+      "text": "As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation with the figure-four closed but without turning the arm. At firm resistance in the joint, hold there and wait for the tap or verbal submission. Apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
       "name": "What anatomical structures does the Kimura from Overhook Control primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) by forcing internal rotation beyond their functional range. Secondary structures at risk include the shoulder capsule, glenoid labrum, and bicep tendon. The figure-four grip creates a lever that generates rotational torque against these small stabilizer muscles, which cannot resist the mechanical advantage of your entire body driving the rotation."
+        "text": "The Kimura primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) by internal rotation to the end of their range. Secondary structures at risk include the shoulder capsule, glenoid labrum, and bicep tendon. The figure-four grip creates a lever that generates rotational torque against these small stabilizer muscles, which cannot resist the mechanical advantage of your entire body driving the rotation."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
       "name": "Overhook control: they grab their own belt to block the figure-four—what completes the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wedge your fingers under their wrist and use your forearm as a fulcrum to peel their grip away from their belt. Apply downward pressure on their elbow with your chest while levering their wrist upward. If the grip is too strong to break, transition to a two-on-one arm drag and take the back instead, then attack the Kimura from back control where their defensive grips are less effective. Never stall fighting one grip—chain to another attack."
+        "text": "Wedge your fingers under their wrist and use your forearm as a fulcrum to peel their grip away from their belt. Keep their elbow against your chest while you lever the wrist off the belt, and stop the moment it comes off. If the grip is too strong to break, transition to a two-on-one arm drag and take the back instead, then attack the Kimura from back control where their defensive grips are less effective. Never stall fighting one grip—chain to another attack."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
       "name": "How does hip position create mechanical advantage when finishing the Kimura from overhook control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your hips must be close to their trapped shoulder and positioned perpendicular to their body to maximize rotational torque. If your hips are too far away, you lose leverage and must rely on arm strength. If your hips are parallel to theirs instead of perpendicular, the rotational angle is reduced. Sprawling your hips away from their body while keeping them close to the shoulder creates the ideal angle where your bodyweight and hip rotation drive the figure-four through the finishing arc."
+        "text": "Your hips must be close to their trapped shoulder and positioned perpendicular to their body to maximize rotational torque. If your hips are too far away, you lose leverage and must rely on arm strength. If your hips are parallel to theirs instead of perpendicular, the rotational angle is reduced. Sprawling your hips away from their body while keeping them close to the shoulder creates the ideal angle where slow hip rotation takes the figure-four through the finishing arc."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
       "name": "Overhook control Kimura: they rotate toward you mid-finish—how do you keep the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their rotation by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves."
+        "text": "Follow their rotation without turning the arm, by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves."
       }
     }
   ]
@@ -295,9 +295,9 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 2. **Position free hand near the wrist**: Slide your free hand along their trapped arm toward their wrist without telegraphing the Kimura attempt. Use your head pressure and overhook to keep them occupied while you establish pre-grip position. Your free hand should hover near their wrist or lightly grip their forearm as preparation for the rapid grip switch. (Timing: 1-2 seconds)
 3. **Execute the grip switch to figure-four**: In one fluid motion, release your overhook grip behind their back and immediately secure their wrist with that hand while your free hand was already positioned. Lock the figure-four by gripping your own wrist. Maintain armpit pressure on their shoulder throughout the switch by keeping your shoulder weight driving downward. This is the highest-risk moment where speed and precision matter most. (Timing: 0.5-1 second)
 4. **Lock figure-four and consolidate control**: Once the figure-four is established, squeeze your elbows together to eliminate any slack in the grip. Pull their wrist toward your chest to remove their arm's range of motion. Keep your head pressed firmly against their head or upper back. Verify that your grip is at or below their wrist joint for maximum rotational leverage before committing to the finish. (Timing: 1-2 seconds)
-5. **Adjust hip position for torque generation**: Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight driving through the figure-four grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage. (Timing: 1-2 seconds)
+5. **Adjust hip position for torque generation**: Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight on the shoulder and not on the grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage. (Timing: 1-2 seconds)
 6. **Apply rotational pressure toward their back**: Begin driving their wrist in a slow, controlled arc toward their lower back using your entire body, not just arm strength. The motion should paint their wrist from its current position across their back and then upward toward their opposite shoulder. Keep your elbows tight and use hip rotation to generate the primary force. This is a whole-body movement, not an arm-isolation finish. (Timing: 2-4 seconds)
-7. **Complete the finish with progressive pressure**: As you feel resistance increase, maintain steady progressive pressure rather than jerking or spiking. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. Continue the paint-brush arc until you feel the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs. (Timing: 2-5 seconds)
+7. **Complete the finish with progressive pressure**: As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation with the figure-four closed but without turning the arm. At firm resistance in the joint, hold there and wait for the tap or verbal submission. Apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs. (Timing: 2-5 seconds)
 
 
 </section>
@@ -322,9 +322,9 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 <p class="section-subtitle">How might your opponent defend against Kimura from Overhook Control?</p>
 
 - **Opponent pins their own wrist to their belt or hip to prevent figure-four establishment** (Effectiveness: High) - Your Response: Peel their grip by wedging your fingers under their wrist and levering it away from their body using your forearm as a fulcrum. Alternatively, transition to a two-on-one arm drag and take the back instead of forcing the Kimura grip. → Leads to [[Positions/Overhook Control]]
-- **Opponent straightens their arm and extends it to prevent the bend needed for figure-four** (Effectiveness: Medium) - Your Response: Use your bodyweight to collapse their extended arm by driving your shoulder into their elbow. Once the arm bends, immediately lock the figure-four. A fully extended arm is actually vulnerable to an Americana-style finish if you redirect the rotation. → Leads to [[Positions/Overhook Control]]
-- **Opponent pulls guard and uses closed guard to control your posture and prevent finishing mechanics** (Effectiveness: Medium) - Your Response: If they pull closed guard before you establish the figure-four, the Kimura attempt is largely neutralized from top. Disengage the submission attempt, posture up to break their guard, and work to pass. If the figure-four is already locked, posture up within their guard and stack them to finish. → Leads to [[Positions/Closed Guard]]
-- **Opponent rotates their body toward you to reduce the rotational angle on their shoulder** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Step over their body if needed to re-establish the correct finishing angle. Their rotation creates opportunities to take the back if they over-commit to the turn. → Leads to [[Positions/Overhook Control]]
+- **Opponent straightens their arm and extends it to prevent the bend needed for figure-four** (Effectiveness: Medium) - Your Response: Do not press on the elbow of a straight arm. Keep the overhook tight and your weight on their shoulder until the arm bends again, then lock the figure-four. If the arm stays straight, stay in overhook control or change to another attack. → Leads to [[Positions/Overhook Control]]
+- **Opponent pulls guard and uses closed guard to control your posture and prevent finishing mechanics** (Effectiveness: Medium) - Your Response: If they pull closed guard before you establish the figure-four, the Kimura attempt is largely neutralized from top. Disengage the submission attempt, posture up to break their guard, and work to pass. If the figure-four is already locked, posture up within their guard and finish slowly from there, without stacking them. → Leads to [[Positions/Closed Guard]]
+- **Opponent rotates their body toward you to reduce the rotational angle on their shoulder** (Effectiveness: Medium) - Your Response: Follow their rotation without turning the arm, by adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Step over their body if needed to re-establish the correct finishing angle. Their rotation creates opportunities to take the back if they over-commit to the turn. → Leads to [[Positions/Overhook Control]]
 
 
 </section>
@@ -348,7 +348,7 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 ### 3. Attempting to finish using only arm strength without engaging hips and body positioning
 
 - **Consequence**: Insufficient torque to complete the rotation against a resisting opponent. Forearms fatigue rapidly while opponent's larger shoulder muscles resist effectively. Finish rate drops significantly.
-- **Correction**: Position your hips close to their trapped shoulder and use hip rotation and bodyweight to drive the finishing pressure. Sprawl away or step over to create the mechanical angle. The finish is a whole-body movement, not an arm isolation exercise.
+- **Correction**: Position your hips close to their trapped shoulder and use slow hip rotation for the finishing pressure. Sprawl away or step over to create the mechanical angle. The finish is a whole-body movement, not an arm isolation exercise.
 
 ### 4. Pulling the arm straight upward instead of rotating it behind opponent's back first
 
@@ -360,10 +360,10 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 - **Consequence**: Opponent can posture up, create space, and rotate their body to relieve pressure on the shoulder. Head separation allows them to make the postural adjustments needed to escape or reduce the submission threat.
 - **Correction**: Maintain your forehead or temple pressed against their head or upper back throughout the entire finish. Head contact is a fifth point of control that prevents the postural changes they need to escape.
 
-### 6. Applying the submission with jerky or explosive movements during training
+### 6. Applying the submission with jerky or explosive movements
 
 - **Consequence**: Shoulder injuries including rotator cuff tears and labral damage that require months of recovery and potentially surgery. Destroys trust with training partners.
-- **Correction**: Apply smooth, progressive rotational pressure over 3-5 seconds minimum in training. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement.
+- **Correction**: Apply smooth, progressive rotational pressure over 3-5 seconds minimum. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement.
 
 
 

@@ -1,6 +1,6 @@
 {
   "name": "Progression to Zombie",
-  "description": "Progression to Zombie starts the contested hand-clearing pummel from Mission Control. Retain posture control and support the high knee while seeking inside space.",
+  "description": "Progression to Zombie is the contest for the top player's inside hand in Mission Control. Once the hand is cleared and the knee hugged, it becomes New York.",
   "tags": [
     "bjj",
     "transition",
@@ -64,7 +64,7 @@
   ],
   "attacker": {
     "name": "Progression to Zombie Attacker",
-    "description": "Progression to Zombie (attacker): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
+    "description": "For Progression to Zombie you free an arm to pummel while keeping their posture down. Work through the gap by the hand and keep your high knee supported.",
     "overview": "The bottom guard player begins in Mission Control, facing a top player whose posture is controlled and whose hand remains inside. Completed New York already contains the result of the Zombie pummel. Begin clearing the inside hand from Mission Control; this entry stops while the pummel is contested rather than assuming completed arm isolation.\n\nMaintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward. Guide the wrist and forearm through the available space without bending individual fingers.\n\nKeep the high knee supported while contesting the inside hand; arm coverage and a closed knee hug belong to the next New York step. Recognize the contested hand-clearing position as Zombie; completed arm isolation and the knee hug establish New York afterward. Keep a safe guard and look for another opening when the opponent maintains inside frames.\n\nMove through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.\n\nContinue to the New York arm wrap only after the inside hand has been cleared, keeping the knee supported throughout the pummel. Guard retention takes priority over the next submission if the partner regains posture or the knee begins to slip out of position.",
     "key_principles": [
       "Keep Mission Control: Maintain posture control while freeing the other arm for the pummel.",
@@ -355,7 +355,7 @@
   },
   "defender": {
     "name": "Progression to Zombie Defender",
-    "description": "Progression to Zombie (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+    "description": "Progression to Zombie starts with a hand working under yours. Keep a forearm between you, move the whole arm as one and get back inside before the knee hug.",
     "overview": "The bottom guard player begins in Mission Control, facing a top player whose posture is controlled and whose hand remains inside. Completed New York already contains the result of the Zombie pummel. The bottom player begins clearing the inside hand from Mission Control; this entry stops while the pummel is contested rather than assuming completed arm isolation.\n\nKeep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed. The free hand working under yours is the cue to recover inside position before the knee hug closes.\n\nRetract the elbow toward your ribs through available space, stopping if the shoulder is caught. Raise the chest after freeing the arm and reducing the high-leg control. Do not confuse an arm pummel with lockdown defense or apply twisting leg escapes to this upper-body exchange.\n\nMove through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.\n\nThe early escape keeps the elbow inside and denies the knee hug. Treat completed arm isolation as a submission setup once it closes, and open the connection safely instead of twisting the trapped shoulder.",
     "key_principles": [
       "Maintain inside frames: Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path.",

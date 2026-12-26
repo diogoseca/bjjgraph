@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Sleeve Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from double sleeve guard as the top player in BJJ. Guide to maintaining passing advantage through grip stripping, pressure advancement, and guard closure prevention."
+description: "Guard Recovery from Double Sleeve Guard begins as you strip the grips. Drive through the middle, or catch the ankles as they draw back and steer them aside."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Prevent guard recovery from double sleeve guard as the top player 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Sleeve Guard Defender",
-  "description": "Prevent guard recovery from double sleeve guard as the top player in BJJ. Guide to maintaining passing advantage through grip stripping, pressure advancement, and guard closure prevention.",
+  "description": "Guard Recovery from Double Sleeve Guard begins as you strip the grips. Drive through the middle, or catch the ankles as they draw back and steer them aside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

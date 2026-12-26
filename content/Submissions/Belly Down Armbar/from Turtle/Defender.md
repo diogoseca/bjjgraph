@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the belly down armbar from turtle position. Learn recognition cues for the step-over, arm protection techniques, prevention timing, and escape strategies."
+description: "Two hands on your wrist in Turtle warn of the Belly Down Armbar. Keep elbows to knees, and pull the arm back or turn toward it as they step over."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defend the belly down armbar from turtle position. Learn recogniti
     {
       "@type": "HowToStep",
       "name": "Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble",
-      "text": "When the belly-down position is already established and prevention is no longer possible — this is the last-resort escape If successful: You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
+      "text": "When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap If successful: You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
       "position": 3
     }
   ],
@@ -85,7 +85,7 @@ description: "Defend the belly down armbar from turtle position. Learn recogniti
       "name": "Why does stacking fail against the belly down armbar, and what should you do instead?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. The effective defensive movement is rotational, aimed at breaking the angle between their hips and your elbow, not linear forward pressure."
+        "text": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. This works only while your elbow is still bent. Once the arm is straight, do not turn or bridge against it: tap."
       }
     }
   ]
@@ -98,7 +98,7 @@ description: "Defend the belly down armbar from turtle position. Learn recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Turtle Defender",
-  "description": "Defend the belly down armbar from turtle position. Learn recognition cues for the step-over, arm protection techniques, prevention timing, and escape strategies.",
+  "description": "Two hands on your wrist in Turtle warn of the Belly Down Armbar. Keep elbows to knees, and pull the arm back or turn toward it as they step over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -274,7 +274,7 @@ Defending the belly down armbar from turtle requires maintaining the fundamental
 
 ### 3. Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble
 
-- **When to use**: When the belly-down position is already established and prevention is no longer possible — this is the last-resort escape
+- **When to use**: When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle
 - **Risk**: The turn can expose your arm to additional extension pressure if not executed with proper timing and commitment
@@ -308,7 +308,7 @@ Prevent arm isolation by maintaining tight elbows-to-knees turtle structure, or 
 
 ### → [[Positions/Closed Guard]]
 
-If caught in the belly-down position, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard
+If caught in the belly-down position with your elbow still bent, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard
 
 
 
@@ -357,7 +357,7 @@ Partner from turtle top attempts to isolate your arm through various methods: pr
 Partner isolates the arm and attempts the step-over at 40-60% speed. Defender practices the two primary disruption techniques: blocking the stepping leg with the free hand and explosive arm retraction during the transition window. Partner provides feedback on timing. Perform 10 repetitions of each disruption technique per side.
 
 **Phase 3: Established Position Escapes** - Escaping after belly-down position is already established
-Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Partner applies progressive finishing pressure at 30-70% to create urgency. Perform 8 escape attempts per side with increasing resistance.
+Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Work only while the elbow is bent. Partner adds light pressure and stops the moment the arm is straight; then tap. Perform 8 escape attempts per side.
 
 **Phase 4: Live Positional Sparring** - Integrating all defensive layers against full-resistance turtle attacks
 Three-minute positional rounds starting from turtle. Attacker can attempt any turtle top attack including belly-down armbar. Defender must apply appropriate defense based on the specific attack. Full resistance from both partners. Alternate roles each round to develop both perspectives.

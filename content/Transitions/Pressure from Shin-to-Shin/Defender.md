@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure from Shin-to-Shin Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the pressure pass from Shin-to-Shin Guard bottom. Learn recognition cues, counter-entry timing, and guard retention strategies to neutralize systematic pressure passing."
+description: "As the guard player facing Pressure from Shin-to-Shin, keep your shin active and your hips up. Use their push to get a butterfly hook or Single Leg X-Guard in."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the pressure pass from Shin-to-Shin Guard bottom. Learn rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure from Shin-to-Shin Defender",
-  "description": "Defend the pressure pass from Shin-to-Shin Guard bottom. Learn recognition cues, counter-entry timing, and guard retention strategies to neutralize systematic pressure passing.",
+  "description": "As the guard player facing Pressure from Shin-to-Shin, keep your shin active and your hips up. Use their push to get a butterfly hook or Single Leg X-Guard in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

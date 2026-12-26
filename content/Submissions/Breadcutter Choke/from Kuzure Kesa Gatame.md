@@ -245,7 +245,7 @@ Strategically, this choke functions as the apex of a multi-threat attack chain f
 
 - Turning toward the attacker paradoxically reduces choke effectiveness by changing the angle of the forearm across the neck
 
-- Tap early in training when the grip is set and the sprawl begins rather than trying to endure arterial compression
+- Tap early, when the grip is set and the sprawl begins rather than trying to endure arterial compression
 
 
 ### Recognition Cues

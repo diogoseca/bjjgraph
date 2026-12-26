@@ -41,8 +41,8 @@
     "gi": 78,
     "nogi": 78
   },
-  "summary": "Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to a head-to-head pin that opens kimuras, chokes, and armbars.",
-  "overview": "The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while rotating your body perpendicular to your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options.\n\nUnlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely by changing the angle of engagement. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Their defensive motion provides the momentum and timing window that makes the transition seamless rather than forced.\n\nUnderstanding when to transition versus when to maintain Side Control is critical for strategic positional flow. The decision should be reactive, not pre-planned. When the opponent gives you cues through their defensive movements, you capitalize by flowing to North-South. This reactive approach means you are always one step ahead, using their energy against them while maintaining constant pressure throughout the entire rotational path.",
+  "summary": "Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to an in-line pin that opens kimuras, chokes, and armbars.",
+  "overview": "The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while rotating your body in line with your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options.\n\nUnlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely by changing the angle of engagement. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Their defensive motion provides the momentum and timing window that makes the transition seamless rather than forced.\n\nUnderstanding when to transition versus when to maintain Side Control is critical for strategic positional flow. The decision should be reactive, not pre-planned. When the opponent gives you cues through their defensive movements, you capitalize by flowing to North-South. This reactive approach means you are always one step ahead, using their energy against them while maintaining constant pressure throughout the entire rotational path.",
   "related_content": [
     {
       "name": "Side Control",
@@ -102,7 +102,7 @@
   "attacker": {
     "name": "Side Control to North-South Attacker",
     "description": "To take Side Control to North-South, you first control their near arm, then circle your feet past their head and drop your weight on their chest.",
-    "overview": "The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while switching your position perpendicular to your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options. Unlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Understanding when to transition versus when to maintain Side Control is critical for strategic positional flow.",
+    "overview": "The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while switching your position in line with your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options. Unlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Understanding when to transition versus when to maintain Side Control is critical for strategic positional flow.",
     "key_principles": [
       "Maintain chest-to-chest pressure throughout the entire transition without creating any space",
       "Keep opponent's near arm controlled or trapped during movement to prevent frame insertion",
@@ -138,8 +138,8 @@
       },
       {
         "step_number": 4,
-        "action": "Complete rotation to perpendicular alignment",
-        "description": "Complete the circular walk until you are perpendicular to your opponent with your head near their hips and your hips near their head. Your chest should be directly over their chest, creating maximum crushing pressure from the new angle. Both your feet should be wide and stable for base."
+        "action": "Complete rotation to in-line alignment",
+        "description": "Complete the circular walk until you are in line with your opponent with your head near their hips and your hips near their head. Your chest should be directly over their chest, creating maximum crushing pressure from the new angle. Both your feet should be wide and stable for base."
       },
       {
         "step_number": 5,
@@ -270,7 +270,7 @@
       },
       {
         "question": "What is the correct path your feet should take during the transition?",
-        "answer": "Your feet should walk in a tight semicircular arc around opponent's head, moving from the Side Control position to perpendicular North-South alignment. The path should consist of small steps keeping your hips low and connected. Walking too wide creates space that allows escape; walking too tight may cause you to trip or lose balance. The arc should keep your body in constant contact with theirs.",
+        "answer": "Your feet should walk in a tight semicircular arc around opponent's head, moving from the Side Control position to in-line North-South alignment. The path should consist of small steps keeping your hips low and connected. Walking too wide creates space that allows escape; walking too tight may cause you to trip or lose balance. The arc should keep your body in constant contact with theirs.",
         "answer_line": "Tight arc around their head",
         "distractors": {
           "plausible": [
@@ -299,7 +299,7 @@
       },
       {
         "question": "North-South: which submissions get easier than from Side Control?",
-        "answer": "North-South position offers superior access to the kimura on the far arm by reaching under their body, the North-South choke by controlling the head with your arm and chest, and simultaneous arm attacks on both sides. The perpendicular angle eliminates many defensive frames that work in Side Control and allows you to isolate limbs more effectively because the opponent cannot use lateral hip escapes to create defensive angles.",
+        "answer": "North-South position offers superior access to the kimura on the far arm by reaching under their body, the North-South choke by controlling the head with your arm and chest, and simultaneous arm attacks on both sides. The in-line angle eliminates many defensive frames that work in Side Control and allows you to isolate limbs more effectively because the opponent cannot use lateral hip escapes to create defensive angles.",
         "answer_line": "Kimura and North-South choke",
         "distractors": {
           "plausible": [

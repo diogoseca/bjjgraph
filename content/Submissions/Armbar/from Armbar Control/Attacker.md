@@ -39,7 +39,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
     {
       "@type": "HowToStep",
       "name": "Initiate hip elevation",
-      "text": "Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward into the back of the opponent's elbow joint. The force vector is perpendicular to their forearm, creating direct hyperextension pressure across the joint's weakest plane.",
+      "text": "Raise your hips slowly, pressing your pubic bone upward into the back of the opponent's elbow joint, only until the arm is straight or gives no more; if it is straight already, do not lift. The force is perpendicular to their forearm, so past straight it hyperextends the joint at once.",
       "position": 4
     },
     {
@@ -51,7 +51,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
     {
       "@type": "HowToStep",
       "name": "Apply progressive pressure",
-      "text": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, allowing the opponent time to recognize the submission threat and tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.",
+      "text": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight or gives no more before that, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
       "name": "Armbar Control, they S-grip: what do you use first to break it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Attack the grip systematically: first, maintain hip bridge pressure to fatigue their grip over 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp."
+        "text": "Attack the grip systematically: first, keep your hips still under the elbow and let their grip tire for 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is a figure-four grip on their wrist: turn it slowly toward their thumb side to open the clasp. The moment the grip opens, stop: the arm must not shoot straight."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
       "name": "Armbar control, they start the hitchhiker escape: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately clamp your top leg (the one crossing their face) tighter against their neck to block the rotational escape. If they continue turning, you have two options: follow their rotation by transitioning to a belly-down armbar position while maintaining grip, or abandon the armbar and swing your chest-side leg over their head to enter triangle control, which their turning motion actually facilitates. Do not try to force the standard finish against an active hitchhiker escape."
+        "text": "Immediately clamp your top leg (the one crossing their face) tighter against the side of their head to block the rotational escape. If they continue turning, you have two options: follow their rotation to a belly-down armbar position, keeping the grip but letting the arm bend, or abandon the armbar and swing your chest-side leg over their head to enter triangle control, which their turning motion actually facilitates. Do not try to force the standard finish against an active hitchhiker escape."
       }
     },
     {
@@ -215,7 +215,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
 
 <section id="overview" class="content-section">
 
-The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to generate breaking pressure that exceeds the structural tolerance of the elbow's collateral ligaments. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.
+The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to straighten the arm slowly to its end, where the elbow's collateral ligaments begin to take the load. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.
 
 Strategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.
 
@@ -300,9 +300,9 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 1. **Verify control checkpoints**: Before initiating the finish, confirm hip-to-shoulder proximity, thumb-up arm orientation, leg control over head and chest, secure wrist grip below elbow, and pinched knees eliminating lateral space. If any checkpoint fails, correct it before proceeding.
 2. **Secure final wrist grip**: Position both hands on the opponent's wrist with your thumbs on the radial (thumb) side of their forearm. Pull their wrist tight against your sternum so the forearm blade presses firmly against your pubic bone, creating the fulcrum point for elbow hyperextension.
 3. **Tighten knee pinch**: Squeeze both knees together with adductor engagement, trapping the opponent's upper arm between your thighs. The top leg presses their face away while the bottom leg blocks chest rotation. This unified leg structure prevents any lateral arm movement during the finish.
-4. **Initiate hip elevation**: Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward into the back of the opponent's elbow joint. The force vector is perpendicular to their forearm, creating direct hyperextension pressure across the joint's weakest plane.
+4. **Initiate hip elevation**: Raise your hips slowly, pressing your pubic bone upward into the back of the opponent's elbow joint, only until the arm is straight or gives no more; if it is straight already, do not lift. The force is perpendicular to their forearm, so past straight it hyperextends the joint at once.
 5. **Pull wrist to chest**: Simultaneously pull both hands toward your sternum centerline while maintaining the hip bridge. This opposing force—hips up, hands down—creates a scissoring action across the elbow. Do not pull laterally or toward your shoulder; the vector must be straight to your midline.
-6. **Apply progressive pressure**: Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, allowing the opponent time to recognize the submission threat and tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.
+6. **Apply progressive pressure**: Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight or gives no more before that, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.
 7. **Complete or transition**: If the opponent taps, release immediately by lowering hips and releasing grip. If they successfully defend by extracting space or bending the arm deeply, maintain control and transition to triangle setup, omoplata, or re-establish tighter armbar control rather than forcing a deteriorating position.
 
 
@@ -329,9 +329,9 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 
 - **Hitchhiker escape: opponent rotates thumb toward their own head and slides elbow across your body while turning to turtle** (Effectiveness: High) - Your Response: Clamp the top leg tighter across their face to block rotation. If they begin turning, follow with your hips and transition to belly-down armbar or switch to triangle by swinging your leg over their head. → Leads to [[Positions/Closed Guard]]
 - **Stacking defense: opponent drives forward into you, folding your body and compromising your hip angle** (Effectiveness: High) - Your Response: Use your top leg as a frame against their neck to prevent forward drive. If stacking succeeds, immediately transition to triangle by swinging the chest leg over their head, as their forward posture facilitates this entry. → Leads to [[Positions/Closed Guard]]
-- **Grip fighting: opponent clasps hands together (palm-to-palm or S-grip) to prevent arm extension** (Effectiveness: Medium) - Your Response: Attack the grip with figure-four wrist control, peel fingers with one hand while maintaining hip pressure, or apply progressive hip bridge to exhaust their grip strength. Alternatively, switch to a bicep slicer by driving your wrist into their forearm crease. → Leads to [[Positions/Armbar Control]]
+- **Grip fighting: opponent clasps hands together (palm-to-palm or S-grip) to prevent arm extension** (Effectiveness: Medium) - Your Response: Attack the grip with figure-four wrist control, peel fingers with one hand, or wait with your hips still until their grip tires, and stop the moment it opens. Alternatively, switch to a bicep slicer by driving your wrist into their forearm crease. → Leads to [[Positions/Armbar Control]]
 - **Arm extraction: opponent pulls elbow tight to their ribcage and slides the arm back toward their body** (Effectiveness: Medium) - Your Response: Re-grip higher toward the elbow immediately and scoot hips closer to their shoulder. If significant arm length is lost, transition to omoplata by threading your leg over their bent arm and rotating to face their feet. → Leads to [[Positions/Armbar Control]]
-- **Bridge and roll: opponent bridges explosively toward the trapped arm side to roll through and land in top position** (Effectiveness: Low) - Your Response: Maintain knee pinch and follow the roll without releasing grip. You end up in belly-down armbar position which is often a stronger finishing configuration. Continue the submission from the new angle. → Leads to [[Positions/Closed Guard]]
+- **Bridge and roll: opponent bridges explosively toward the trapped arm side to roll through and land in top position** (Effectiveness: Low) - Your Response: Keep the grip and the knee pinch, follow the roll and let the arm bend while you both turn. You end up in belly-down armbar position. Straighten the arm slowly again only once you both lie still. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -370,7 +370,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 ### 6. Rushing the finish with an explosive jerk rather than progressive pressure
 
 - **Consequence**: Creates injury risk to the opponent's elbow, often triggers a panic defense that is harder to overcome than steady pressure, and may result in losing the grip entirely
-- **Correction**: Apply finishing pressure gradually over 2-3 seconds. Progressive loading fatigues the opponent's defensive grip and gives them time to tap safely while still being mechanically inescapable.
+- **Correction**: Apply finishing pressure gradually over 2-3 seconds. That gives them time to tap safely while still being mechanically inescapable. If they still hold a grip, open it first.
 
 
 

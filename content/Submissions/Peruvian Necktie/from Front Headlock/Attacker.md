@@ -45,19 +45,19 @@ description: "The Peruvian Necktie from Front Headlock locks a gable grip under 
     {
       "@type": "HowToStep",
       "name": "Sit through at a 45-degree angle",
-      "text": "Drop your hips to the mat on the choking arm side, sitting at approximately 45 degrees away from the opponent rather than straight back. As you sit, pull their head forcefully toward your near hip using the gable grip. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke.",
+      "text": "Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the opponent rather than straight back. Keep the gable grip closed as you sit, without pulling: their neck comes down with you, under your leg. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing compression",
-      "text": "Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest. Your forearm compresses one carotid artery while their own trapped shoulder and arm compress the other. The leg drives continuous downward force on their neck, preventing any posture recovery. Squeeze progressively — never jerk or spike the pressure.",
+      "text": "Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest. Your forearm compresses one carotid artery while their own trapped shoulder and arm compress the other. The leg keeps the head down, preventing any posture recovery. Squeeze progressively — never jerk or spike the pressure. Once both sides of the neck are closed, hold and add nothing.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Refine angle if needed",
-      "text": "If the choke is not immediately producing a tap, micro-adjust by walking your hips slightly further away from the opponent to increase the stretch across their neck. You can also reposition your calf higher or lower on their neck to find the optimal compression angle. Small adjustments of one to two inches can make the difference between discomfort and unconsciousness.",
+      "text": "If they are still fighting, the choke is not closed yet: micro-adjust by walking your hips slightly further away from the opponent to take out the last slack. You can also reposition your calf higher or lower on their neck to find the optimal compression angle. One or two inches are enough. Let go at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "The Peruvian Necktie from Front Headlock locks a gable grip under 
       "name": "Why sit through at 45 degrees rather than straight back to finish the Peruvian Necktie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sitting at a 45-degree angle away from the trapped arm side creates opposing force vectors that maximize carotid compression. Your grip pulls the opponent's head toward your hip in one direction while the leg pushes their neck in the opposite direction. Sitting straight back allows the opponent to follow your movement and relieves the stretch across their neck. The 45-degree angle also positions your forearm optimally across the carotid rather than against the trachea, producing a cleaner blood choke with less discomfort but faster unconsciousness."
+        "text": "Sitting at a 45-degree angle away from the trapped arm side creates opposing force vectors that maximize carotid compression. Your grip pulls the opponent's head toward your hip in one direction while the leg pushes their neck in the opposite direction. Sitting straight back allows the opponent to follow your movement and relieves the pressure on their neck. The 45-degree angle also positions your forearm optimally across the carotid rather than against the trachea, producing a cleaner blood choke with less discomfort but faster unconsciousness."
       }
     },
     {
@@ -242,7 +242,7 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 - Secure a deep forearm-across-throat grip before initiating the leg throw — shallow grips produce trachea pressure instead of carotid compression
 - Control the far arm throughout setup to prevent the opponent from posturing, framing, or pulling their head free
 - The leg must land across the back of the neck at cervical spine level, not across the skull where it provides no choking leverage
-- Sit through at a 45-degree angle away from the trapped arm side to maximize the stretch across both carotid arteries
+- Sit through at a 45-degree angle away from the trapped arm side so that both sides of the neck close
 - Pull the head toward your hip while driving the leg downward — these opposing forces create the compression that finishes the choke
 - Maintain gable grip tightness throughout the finish — any slack in the grip allows blood flow and gives the opponent recovery time
 
@@ -276,9 +276,9 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 2. **Lock the gable grip**: Release your far shoulder control and thread that hand under the opponent's chest or around their trapped arm to meet your choking hand. Lock a tight gable grip with palms facing each other and elbows squeezed tight. Pull the opponent's head snugly into your ribcage — there should be zero space between their head and your body. (Timing: 1-2 seconds)
 3. **Pin the far arm**: Adjust your grip position and body angle so the opponent's far arm is pinched between your torso and theirs, compressed against the far side of their neck. This trapped arm becomes the secondary compression point that seals the choke — without it trapped, the opponent can relieve pressure on one carotid and survive the choke indefinitely. (Timing: Simultaneous with grip lock)
 4. **Step the near-side leg over the head**: Step your leg on the choking arm side over the back of the opponent's head and neck. Your calf and hamstring should rest across the base of their skull and upper cervical spine. Keep your other foot posted wide on the mat for base. The leg placement must be across the neck, not the top of the skull — too high and you create a crank instead of a choke. (Timing: 1 second)
-5. **Sit through at a 45-degree angle**: Drop your hips to the mat on the choking arm side, sitting at approximately 45 degrees away from the opponent rather than straight back. As you sit, pull their head forcefully toward your near hip using the gable grip. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke. (Timing: 1 second)
-6. **Apply finishing compression**: Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest. Your forearm compresses one carotid artery while their own trapped shoulder and arm compress the other. The leg drives continuous downward force on their neck, preventing any posture recovery. Squeeze progressively — never jerk or spike the pressure. (Timing: 2-4 seconds progressive squeeze)
-7. **Refine angle if needed**: If the choke is not immediately producing a tap, micro-adjust by walking your hips slightly further away from the opponent to increase the stretch across their neck. You can also reposition your calf higher or lower on their neck to find the optimal compression angle. Small adjustments of one to two inches can make the difference between discomfort and unconsciousness. (Timing: 1-3 seconds adjustment)
+5. **Sit through at a 45-degree angle**: Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the opponent rather than straight back. Keep the gable grip closed as you sit, without pulling: their neck comes down with you, under your leg. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke. (Timing: 2-3 seconds, lowered and not dropped)
+6. **Apply finishing compression**: Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest. Your forearm compresses one carotid artery while their own trapped shoulder and arm compress the other. The leg keeps the head down, preventing any posture recovery. Squeeze progressively — never jerk or spike the pressure. Once both sides of the neck are closed, hold and add nothing. (Timing: 2-4 seconds progressive squeeze)
+7. **Refine angle if needed**: If they are still fighting, the choke is not closed yet: micro-adjust by walking your hips slightly further away from the opponent to take out the last slack. You can also reposition your calf higher or lower on their neck to find the optimal compression angle. One or two inches are enough. Let go at once at the tap, or if they go limp or quiet. (Timing: 1-3 seconds adjustment)
 
 
 </section>
@@ -305,7 +305,7 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 - **Posture up explosively before leg is thrown over the head** (Effectiveness: High) - Your Response: If they posture before the leg is over, immediately transition to a guillotine or snap their head back down and re-establish front headlock control. The posture attempt is only effective before the leg lands — once the leg is over, posturing tightens the choke. → Leads to [[Positions/Front Headlock]]
 - **Shoot hips back and sprawl to create distance before grip locks** (Effectiveness: Medium) - Your Response: Follow their hip movement by stepping forward to close distance. If they create significant space, abandon the necktie and chain to a darce or anaconda setup which benefit from the extended neck position their sprawl creates. → Leads to [[Positions/Front Headlock]]
 - **Strip the gable grip with both hands before the choke tightens** (Effectiveness: Medium) - Your Response: Switch from gable grip to S-grip or re-lock the gable grip from a different angle. If they commit both hands to grip fighting, their base is compromised — use this to flatten them or transition to a back take since they have no posting hands. → Leads to [[Positions/Front Headlock]]
-- **Forward roll through the choke to invert and recover guard** (Effectiveness: Low) - Your Response: Maintain heavy hip pressure and sprawl your hips back as they attempt to roll. The leg over their head acts as a hook that prevents clean forward rolls. If they do manage to roll partially, follow the roll and finish the choke from the new angle — the grip and leg position usually survive the roll. → Leads to [[Positions/Closed Guard]]
+- **Forward roll through the choke to invert and recover guard** (Effectiveness: Low) - Your Response: Maintain heavy hip pressure and sprawl your hips back as they attempt to roll. The leg over their head acts as a hook that prevents clean forward rolls. If they do manage to roll, ease the leg and the grip and go with them: their neck is between your leg and your arm. Close the choke slowly only when you both lie still. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -324,7 +324,7 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 ### 2. Sitting straight back instead of at a 45-degree angle
 
 - **Consequence**: Reduces the stretch across the carotid arteries and allows the opponent to follow your movement, relieving pressure and potentially escaping
-- **Correction**: Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — maximizing compression.
+- **Correction**: Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — and both sides of the neck close.
 
 ### 3. Failing to trap the opponent's far arm before locking the grip
 
@@ -344,7 +344,7 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 ### 6. Applying the choke with a jerking or spiking motion instead of progressive squeeze
 
 - **Consequence**: Risk of cervical spine injury to training partner, trachea damage, or neck muscle strain that can sideline them for weeks
-- **Correction**: Always apply pressure progressively over 2-4 seconds in training. Increase compression steadily and give your partner time to recognize the choke and tap before unconsciousness.
+- **Correction**: Always apply pressure progressively over 2-4 seconds. Increase compression steadily and give your partner time to recognize the choke and tap before unconsciousness.
 
 
 

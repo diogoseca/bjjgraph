@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Arm Crush from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, defensive options, arm recovery techniques, and escape strategies for surviving this compression lock."
+description: "A bent arm stops the Kesa Gatame Arm Crush. Grip your own lapel to hold the elbow to your body, and bridge toward them when they let go of your head."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, def
     {
       "@type": "HowToStep",
       "name": "Rotate forearm and wrist to slide elbow off the hip fulcrum",
-      "text": "When the arm is already extended and the attacker is positioning the elbow against their hip but has not yet applied full crushing pressure If successful: Elbow slides off the bone fulcrum, reducing the crush to ineffective soft-tissue pressure and allowing arm recovery",
+      "text": "When the arm is already extended and the attacker is positioning the elbow against their hip but does not press yet; if the elbow does not slide off at once, tap If successful: Elbow slides off the bone fulcrum, reducing the crush to ineffective soft-tissue pressure and allowing arm recovery",
       "position": 3
     },
     {
@@ -104,7 +104,7 @@ description: "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame Arm Crush from Kesa Gatame Defender",
-  "description": "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, defensive options, arm recovery techniques, and escape strategies for surviving this compression lock.",
+  "description": "A bent arm stops the Kesa Gatame Arm Crush. Grip your own lapel to hold the elbow to your body, and bridge toward them when they let go of your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -191,7 +191,7 @@ Defending the Kesa Gatame Arm Crush requires early recognition and immediate act
 - Recognize the transition from kesa gatame control to arm crush setup by feeling the grip changes on your wrist
 - Exploit the moment when the attacker releases head control to grab your wrist—this is the primary escape window
 - Use your free arm to fight grip control rather than pushing against the attacker's body, which wastes energy
-- Bridge explosively when the attacker adjusts their hip position to seat the elbow, before the fulcrum is established
+- Bridge explosively when the attacker adjusts their hip position to seat the elbow, before the fulcrum is established and while your arm is still bent
 - If the arm is caught extended, rotate the forearm immediately to move the elbow off the hip fulcrum before pressure builds
 
 
@@ -221,7 +221,7 @@ Defending the Kesa Gatame Arm Crush requires early recognition and immediate act
 
 ### 3. Rotate forearm and wrist to slide elbow off the hip fulcrum
 
-- **When to use**: When the arm is already extended and the attacker is positioning the elbow against their hip but has not yet applied full crushing pressure
+- **When to use**: When the arm is already extended and the attacker is positioning the elbow against their hip but does not press yet; if the elbow does not slide off at once, tap
 - **Targets**: [[Positions/Side Control/Kesa Gatame]]
 - **If successful**: Elbow slides off the bone fulcrum, reducing the crush to ineffective soft-tissue pressure and allowing arm recovery
 - **Risk**: The rotation window is narrow—once the attacker applies hip pressure with bone-on-bone contact, rotation is no longer possible
@@ -244,7 +244,7 @@ Defending the Kesa Gatame Arm Crush requires early recognition and immediate act
 <p class="section-subtitle">How do you escape Kesa Gatame Arm Crush from Kesa Gatame?</p>
 
 - Bridge explosively during the grip transition when attacker releases head control, then hip escape to recover half guard before they can re-establish control
-- Turn into the attacker by rotating your body toward them to close the angle on the elbow joint, then work to get to turtle position and escape from there
+- While your arm is still bent, turn into the attacker by rotating your body toward them to close the angle on the elbow joint, then work to get to turtle position and escape from there
 - Strip the wrist grip with your free hand and immediately retract the trapped arm to your body, returning to standard kesa gatame bottom defense
 
 

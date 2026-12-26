@@ -4,7 +4,7 @@
 
 ---
 title: "Posture from Chill Dog Defender | BJJ Defense Guide | BJJ Graph"
-description: "Posture from Chill Dog (defender): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee."
+description: "Against Posture from Chill Dog, hug the knee before you change the grip at the head. Turn onto your hip and keep leg and trapped arm connected throughout."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture from Chill Dog Defender",
-  "description": "Posture from Chill Dog (defender): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee.",
+  "description": "Against Posture from Chill Dog, hug the knee before you change the grip at the head. Turn onto your hip and keep leg and trapped arm connected throughout.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

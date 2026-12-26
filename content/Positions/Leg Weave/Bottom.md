@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Weave Bottom | BJJ Position Guide | BJJ Graph"
-description: "Leg Weave bottom perspective: The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together."
+description: "Leg Weave Bottom has the passer's arm connecting your legs. Keep your knee angle and upper-body frame, pummel the knee back inside and use an underhook."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Leg Weave bottom perspective: The passer's arm connecting your leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Weave Bottom",
-  "description": "Leg Weave bottom perspective: The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together.",
+  "description": "Leg Weave Bottom has the passer's arm connecting your legs. Keep your knee angle and upper-body frame, pummel the knee back inside and use an underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

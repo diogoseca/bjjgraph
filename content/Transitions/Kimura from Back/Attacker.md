@@ -57,7 +57,7 @@ description: "The Kimura from Back attacks the arm your Rear Triangle already tr
     {
       "@type": "HowToStep",
       "name": "Complete submission or transition",
-      "text": "Continue rotating until opponent taps, or if they defend by creating space, immediately transition back to triangle choke or armbar. The grip position allows seamless transitions between these three attacks.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If they defend by creating space, immediately transition back to triangle choke or armbar. The grip position allows seamless transitions between these three attacks.",
       "position": 7
     }
   ],
@@ -298,7 +298,7 @@ The technique exemplifies the principle of systematic attack chains from back co
 4. **Pin elbow to ribs**: Pull the opponent's elbow tight against their ribcage using the figure-four. This positioning maximizes your mechanical advantage by shortening the lever arm and preventing them from straightening their arm.
 5. **Maintain triangle structure**: Keep your triangle legs engaged around their neck and shoulder. The leg structure prevents them from rotating their torso to relieve shoulder pressure. Squeeze knees together to maintain compression.
 6. **Apply rotational pressure**: Rotate the opponent's wrist toward their spine while keeping their elbow pinned to their ribcage. Move slowly and steadily, painting their hand toward their back in a controlled arc rather than jerking.
-7. **Complete submission or transition**: Continue rotating until opponent taps, or if they defend by creating space, immediately transition back to triangle choke or armbar. The grip position allows seamless transitions between these three attacks.
+7. **Complete submission or transition**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If they defend by creating space, immediately transition back to triangle choke or armbar. The grip position allows seamless transitions between these three attacks.
 
 
 </section>

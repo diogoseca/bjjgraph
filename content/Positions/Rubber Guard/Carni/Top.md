@@ -4,7 +4,7 @@
 
 ---
 title: "Carni Top | BJJ Position Guide | BJJ Graph"
-description: "Carni top perspective: A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control."
+description: "Carni Top faces a shoulder trap even if a butterfly hook stays below. Keep your elbow close, deny the belly-down angle and free the arm before you pass."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Carni top perspective: A leg clearing the head with an overhook is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni Top",
-  "description": "Carni top perspective: A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control.",
+  "description": "Carni Top faces a shoulder trap even if a butterfly hook stays below. Keep your elbow close, deny the belly-down angle and free the arm before you pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

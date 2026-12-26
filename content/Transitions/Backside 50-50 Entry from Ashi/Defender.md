@@ -4,7 +4,7 @@
 
 ---
 title: "Backside 50-50 Entry from Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Backside 50-50 Entry from Inside Ashi Garami. Recognition cues, defensive timing, escape mechanics, and counter-strategies for leg entanglement defense."
+description: "When their inside leg leaves your hip, the Backside 50-50 Entry from Ashi has a gap. Turn to face them, block the circle with your arms or pull your leg out."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Backside 50-50 Entry from Inside Ashi Garami. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backside 50-50 Entry from Ashi Defender",
-  "description": "Defend against the Backside 50-50 Entry from Inside Ashi Garami. Recognition cues, defensive timing, escape mechanics, and counter-strategies for leg entanglement defense.",
+  "description": "When their inside leg leaves your hip, the Backside 50-50 Entry from Ashi has a gap. Turn to face them, block the circle with your arms or pull your leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

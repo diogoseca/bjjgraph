@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Honey Hole Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Sweep from Honey Hole to reverse dangerous leg entanglement into Side Control. Step-by-step bridging mechanics, timing windows, and sweep variations."
+description: "The Sweep from Honey Hole is a risky way out. Strip every grip off your heel first, and tap if one is set. Then bridge, swing your free leg and come up on top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Sweep from Honey Hole to reverse dangerous leg entangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Honey Hole Attacker",
-  "description": "Execute the Sweep from Honey Hole to reverse dangerous leg entanglement into Side Control. Step-by-step bridging mechanics, timing windows, and sweep variations.",
+  "description": "The Sweep from Honey Hole is a risky way out. Strip every grip off your heel first, and tap if one is set. Then bridge, swing your free leg and come up on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

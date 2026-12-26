@@ -177,7 +177,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 - **Elbow isolation** - Keep opponent's elbow tight to their body and away from mat to prevent posting
 
-- **Progressive rotation** - Apply shoulder rotation gradually in training, allowing partner time to recognize danger
+- **Progressive rotation** - Apply shoulder rotation gradually, allowing partner time to recognize danger
 
 - **Multiple threat integration** - Use Kimura as entry point for sweeps, back takes, and submission chains
 
@@ -201,7 +201,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 - **Create Shoulder Rotation Decision Point**: Begin applying slow, controlled rotation to their shoulder by pulling their wrist toward their back ...
 
-- **Finish or Transition Based on Defense**: If opponent remains stationary and doesn't tap: continue rotation until they tap (in training, stop ...
+- **Finish or Transition Based on Defense**: If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotatio...
 
 
 ### Common Mistakes
@@ -209,7 +209,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 - **Applying sudden or jerking rotation to the shoulder joint**
   - Consequence: High risk of causing rotator cuff tear, shoulder dislocation, or labral damage. This is the most dangerous error in Kimura execution
-  - Correction: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition, faster application is acceptable but never jerking motions
+  - Correction: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition too the turn stays slow and stops at the first firm resistance
 
 - **Losing hip connection while attempting the submission**
   - Consequence: Opponent can granby roll forward over their shoulder, escaping the submission and potentially reversing position
@@ -267,7 +267,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 - Circle your trapped arm in a large arc (up and over their grip) to break the figure-four configuration while driving your shoulder into their chest to prevent them from following your arm movement
 
-- If rotation has begun, turn your body in the same direction as the rotation (rolling with it) while explosively pulling your elbow to your hip - this can create enough slack to extract your arm before damage occurs
+- If rotation has begun, turn your body in the same direction as the rotation (rolling with it) while pulling your elbow to your hip - this can create enough slack to extract your arm; if you cannot stop the rotation at once, tap
 
 - Accept the position change by deliberately posturing up and extracting your leg from half guard, standing to break the angle and using your standing base to peel their grips systematically
 

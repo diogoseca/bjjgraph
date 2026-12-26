@@ -1,4 +1,4 @@
-// "THE LIGHT", one of the introduction's three tellings (v1.427.0): app/intro-light.js, fetched only for its group. Everything is dark but
+// "THE LIGHT", one of the introduction's three tellings (v1.430.0): app/intro-light.js, fetched only for its group. Everything is dark but
 // the one thing; a light travels from thing to thing, the words stand beside what is lit, and what is lit is what you press. Everything
 // the three share is intro.src.js, handed in as `T`.
 const WORDS = {

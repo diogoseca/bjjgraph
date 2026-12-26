@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Triangle Control Bottom is the attacker's side: ankles crossed behind the neck, knees squeezed. If the choke stalls, go to the armbar, the omoplata or the back."
+description: "Triangle Control Bottom is the attacker's side: a shin across the neck, its ankle behind your other knee. If the choke stalls, go to the armbar or omoplata."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Triangle Control Bottom is the attacker's side: ankles crossed beh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control Bottom",
-  "description": "Triangle Control Bottom is the attacker's side: ankles crossed behind the neck, knees squeezed. If the choke stalls, go to the armbar, the omoplata or the back.",
+  "description": "Triangle Control Bottom is the attacker's side: a shin across the neck, its ankle behind your other knee. If the choke stalls, go to the armbar or omoplata.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -261,7 +261,7 @@ As modern BJJ competition increasingly begins on the feet, Kosoto Gari has earne
 **Kosoto Gake (Hooking Variation)**: Instead of straight reap, your sweeping leg hooks behind opponent's heel and pulls forward while upper body pushes backward. Creates slightly different rotation angle. Often more effective against wider stances where traditional reap cannot reach heel effectively. (When to use: Against opponents with very wide base or when they defend traditional Kosoto Gari by stepping back)
 
 
-**Inside Grip Kosoto Gari**: Establish same-side collar grip (right hand to right collar) with deep underhook on opposite side. Creates superior upper body control and prevents opponent from framing. Reaping motion targets opposite leg from traditional version. Highly effective in gi. (When to use: When you secure dominant inside position in grip fighting, particularly effective in gi competition)
+**Inside Grip Kosoto Gari**: Establish same-side collar grip (right hand to left collar) with deep underhook on opposite side. Creates superior upper body control and prevents opponent from framing. Reaping motion targets opposite leg from traditional version. Highly effective in gi. (When to use: When you secure dominant inside position in grip fighting, particularly effective in gi competition)
 
 
 **Counter Kosoto Gari**: When opponent attempts forward throw, use their forward commitment to execute Kosoto Gari to their rear leg. Requires less setup since their weight is already forward - you simply redirect to rear corner. Very high percentage when timed correctly. (When to use: Reactive technique against aggressive opponents attempting forward throws like Seoi Nage or Uchi Mata)

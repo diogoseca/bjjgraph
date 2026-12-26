@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Strip from Buggy Choke Defender | BJJ Defense Guide | BJJ Graph"
-description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg."
+description: "In Grip Strip from Buggy Choke you hold the choke from below. Frame and turn partly to your side, catch head and arm in the loop and keep elbow near knee."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Strip from Buggy Choke Defender",
-  "description": "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg.",
+  "description": "In Grip Strip from Buggy Choke you hold the choke from below. Frame and turn partly to your side, catch head and arm in the loop and keep elbow near knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

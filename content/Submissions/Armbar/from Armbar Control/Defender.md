@@ -39,7 +39,7 @@ description: "Caught in Armbar Control, keep the arm bent and hold your own hand
     {
       "@type": "HowToStep",
       "name": "Bridge and roll toward the trapped arm side: explosively bridge toward the side of your trapped arm to roll the attacker over and potentially land in top position",
-      "text": "When the attacker's base is narrow or they have committed heavily to the hip bridge, creating an off-balance moment that a well-timed explosive bridge can exploit If successful: You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position",
+      "text": "When the attacker's base is narrow and your arm is still bent; once the arm is straight, do not roll: tap If successful: You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Caught in Armbar Control, keep the arm bent and hold your own hand
       "name": "Armbar, grip failing as they bridge: what is your emergency escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. If neither escape is available because your mobility is fully compromised, tap immediately."
+        "text": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. Both work only while your arm is still bent. Once it is straight, or if neither works at once, tap immediately."
       }
     },
     {
@@ -201,7 +201,7 @@ Defending the Armbar Finish is one of the most time-critical defensive situation
 
 The key defensive insight is that the armbar finish requires all five of the attacker's control checkpoints functioning simultaneously. Removing even one checkpoint—creating a hip gap, rotating the arm, clearing the leg from your face, breaking the wrist grip, or opening the knee pinch—degrades the finish enough to create an escape window. Effective defense layers multiple checkpoint disruptions rather than relying on a single explosive movement. The defender who bends the arm, clasps the hands, stacks the hips, and controls the face-side leg has addressed the entire finishing system.
 
-Strategically, the defender must recognize the difference between early-phase defense (attacker still tightening control) and late-phase defense (attacker actively bridging for the finish). Early defense permits grip fighting, positional adjustments, and systematic escape work. Late defense demands immediate action—either a committed hitchhiker escape, an explosive stack, or a tap. Attempting methodical defense against an actively loaded armbar is how elbows get injured. The defender's training must emphasize recognizing which phase they are in and selecting the appropriate defensive intensity.
+Strategically, the defender must recognize the difference between early-phase defense (attacker still tightening control) and late-phase defense (attacker actively bridging for the finish). Early defense permits grip fighting, positional adjustments, and systematic escape work. Late defense leaves one try, at once, and only while the arm is still bent. If the arm is straight, tap: fighting on in a loaded armbar is how elbows get injured. The defender's training must emphasize recognizing which phase they are in and selecting the appropriate defensive intensity.
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
@@ -301,7 +301,7 @@ Strategically, the defender must recognize the difference between early-phase de
 
 ### 4. Bridge and roll toward the trapped arm side: explosively bridge toward the side of your trapped arm to roll the attacker over and potentially land in top position
 
-- **When to use**: When the attacker's base is narrow or they have committed heavily to the hip bridge, creating an off-balance moment that a well-timed explosive bridge can exploit
+- **When to use**: When the attacker's base is narrow and your arm is still bent; once the arm is straight, do not roll: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position
 - **Risk**: The attacker may maintain grip through the roll and finish a belly-down armbar, which is often a stronger finishing position than the standard configuration
@@ -389,7 +389,7 @@ Partner establishes armbar control with zero finishing pressure. Practice the im
 Drill each escape in isolation with cooperative partner at 30-50% resistance. Practice hitchhiker escape (20 reps each side), stack defense (20 reps), grip defense to escape transition (20 reps), and bridge-and-roll (20 reps). Focus on mechanical precision: correct thumb rotation angle for hitchhiker, proper hip drive angle for stacking, timing of grip break to positional escape.
 
 **Week 5-6** - Escape selection under progressive pressure
-Partner applies armbar finish with gradually increasing pressure (50-75%). Defender must read the attacker's control quality and select the appropriate escape: hitchhiker when legs are loose, stack when hips are accessible, grip defense when extension is imminent. Partner varies their finishing approach each repetition. Medium resistance with realistic timing but controlled force on the elbow.
+Partner closes the armbar slowly and stops the moment the arm is straight; then tap. Defender must read the attacker's control quality and select the appropriate escape: hitchhiker when legs are loose, stack when hips are accessible, grip defense when extension is imminent. Partner varies their finishing approach each repetition. Medium resistance with realistic timing but controlled force on the elbow.
 
 **Week 7-8** - Positional sparring with full resistance
 Start from armbar control in live positional rounds. Attacker works to finish, defender works to escape. Full resistance and speed. Track escape success rate over 3-minute rounds. Emphasize recognizing the tap threshold—defender must tap honestly when escape is no longer viable. Debrief after each round to identify which defensive checkpoint failures allowed the finish and which escape selections were optimal.

@@ -27,7 +27,7 @@ description: "When a Heel Hook from Inside Sankaku comes, save the heel before y
     {
       "@type": "HowToStep",
       "name": "Hip escape extraction - pump hips backward explosively when attacker's hip connection loosens during grip transition",
-      "text": "When the attacker momentarily loses hip-to-hip connection while reaching for your heel or adjusting their grip placement If successful: Creates enough distance to begin extracting trapped leg and recovering to open guard or half guard",
+      "text": "When the attacker momentarily loses hip-to-hip connection while reaching for your heel and does not hold it yet If successful: Creates enough distance to begin extracting trapped leg and recovering to open guard or half guard",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "When a Heel Hook from Inside Sankaku comes, save the heel before y
     {
       "@type": "HowToStep",
       "name": "Granby roll escape - invert and roll through to clear the entanglement when knee line control is momentarily compromised",
-      "text": "When the attacker's knee line control slips during a transition or adjustment and you have space to initiate the rolling movement If successful: Clears the entanglement entirely and recovers to turtle or guard position with the immediate submission threat eliminated",
+      "text": "When the attacker's knee line control slips during a transition or adjustment and you have space to initiate the rolling movement, and only while no hand holds your heel If successful: Clears the entanglement entirely and recovers to turtle or guard position with the immediate submission threat eliminated",
       "position": 4
     }
   ],
@@ -263,7 +263,7 @@ Defending the heel hook from Inside Sankaku is among the most urgent defensive s
 
 ### 2. Hip escape extraction - pump hips backward explosively when attacker's hip connection loosens during grip transition
 
-- **When to use**: When the attacker momentarily loses hip-to-hip connection while reaching for your heel or adjusting their grip placement
+- **When to use**: When the attacker momentarily loses hip-to-hip connection while reaching for your heel and does not hold it yet
 - **Targets**: [[Positions/Inside Sankaku]]
 - **If successful**: Creates enough distance to begin extracting trapped leg and recovering to open guard or half guard
 - **Risk**: If timed poorly while attacker has partial grip, the extraction movement can accelerate the rotational force on your knee
@@ -277,7 +277,7 @@ Defending the heel hook from Inside Sankaku is among the most urgent defensive s
 
 ### 4. Granby roll escape - invert and roll through to clear the entanglement when knee line control is momentarily compromised
 
-- **When to use**: When the attacker's knee line control slips during a transition or adjustment and you have space to initiate the rolling movement
+- **When to use**: When the attacker's knee line control slips during a transition or adjustment and you have space to initiate the rolling movement, and only while no hand holds your heel
 - **Targets**: [[Positions/Inside Sankaku]]
 - **If successful**: Clears the entanglement entirely and recovers to turtle or guard position with the immediate submission threat eliminated
 - **Risk**: If the roll is incomplete or the attacker follows, you may expose your back or end up in a worse entanglement like Saddle
@@ -293,7 +293,7 @@ Defending the heel hook from Inside Sankaku is among the most urgent defensive s
 <p class="section-subtitle">How do you escape Heel Hook from Inside Sankaku?</p>
 
 - Hip escape backward to create distance then extract trapped leg to recover open guard or half guard
-- Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
+- Before the heel is held, Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
 - Counter leg entanglement transitioning to 50-50 Guard where positional advantage is neutralized
 
 

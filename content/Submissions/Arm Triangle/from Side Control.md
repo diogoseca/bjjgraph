@@ -201,7 +201,7 @@ At the highest levels of competition, the arm triangle from side control remains
   - Correction: Walk to the perpendicular angle and use your dropping hip and expanding chest to generate compression force. Your arms lock the configuration in place as a frame while your body weight and chest expansion create the actual choking pressure.
 
 - **Leaving space between your chest and the opponent's trapped shoulder during the squeeze**
-  - Consequence: The opponent can breathe through the choke, create incremental space to extract their arm, or work defensive frames with their free hand to prevent the finish
+  - Consequence: The choke does not close: the opponent can create incremental space to extract their arm, or work defensive frames with their free hand to prevent the finish
   - Correction: Drop your full weight directly onto the opponent's face and trapped shoulder. Your chest must be completely flush against their body with zero gap. Think about melting your weight through them rather than hovering above them.
 
 

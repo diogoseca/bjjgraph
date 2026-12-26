@@ -180,11 +180,11 @@ Finishing the choke requires precise shoulder placement deep into the pocket bet
 
 - **Initiate rotational slide toward north-south**: Begin rotating your body toward the opponent's head while keeping your chest connected to their uppe...
 
-- **Establish shoulder compression in carotid pocket**: As you reach north-south alignment, drop your choking-side shoulder deep into the pocket between the...
+- **Establish shoulder compression in carotid pocket**: As you reach north-south alignment, lower your choking-side shoulder slowly into the pocket between ...
 
 - **Control the far arm and secure position**: Use your free hand to control the opponent's far-side arm by gripping their wrist or bicep and pinni...
 
-- **Finish with hip sprawl and shoulder drive**: Sprawl your hips decisively away from the opponent's body while simultaneously squeezing your chokin...
+- **Finish with hip sprawl and shoulder drive**: Sprawl your hips slowly away from the opponent's body while simultaneously squeezing your choking ar...
 
 
 ### Common Mistakes
@@ -261,7 +261,7 @@ Finishing the choke requires precise shoulder placement deep into the pocket bet
 ## Variations
 
 
-**Standard shoulder drop entry**: Thread the choking arm under the opponent's neck directly from the Kuzure Kesa Gatame arm position, then slide to north-south alignment using a smooth rotational walk of the knees. The shoulder drops into the carotid pocket as you reach north-south. (When to use: When opponent is relatively still under chest pressure and their near arm is fully controlled)
+**Standard shoulder drop entry**: Thread the choking arm under the opponent's neck directly from the Kuzure Kesa Gatame arm position, then slide to north-south alignment using a smooth rotational walk of the knees. Lower the shoulder slowly onto the side of the neck as you reach north-south. (When to use: When opponent is relatively still under chest pressure and their near arm is fully controlled)
 
 
 **Arm wrap entry with head control**: Before threading the choking arm, wrap your far arm over the opponent's head to trap it against your chest. This adds an extra layer of control during the transition and prevents the opponent from turning their head to relieve pressure during the slide. (When to use: When opponent is actively trying to turn their face away or create head movement to disrupt your transition)

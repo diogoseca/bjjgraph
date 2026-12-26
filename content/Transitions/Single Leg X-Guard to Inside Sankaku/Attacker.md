@@ -45,7 +45,7 @@ description: "Single Leg X-Guard to Inside Sankaku asks you to lift them off the
     {
       "@type": "HowToStep",
       "name": "Cross and lock the figure-four",
-      "text": "Cross your outside leg under your inside leg, hooking your foot to lock the figure-four around the opponent's captured leg. Pinch your knees together to compress their knee joint and prevent rotational escape. At this point the legs form the triangle structure that defines Inside Sankaku, with the opponent's leg trapped between yours.",
+      "text": "Cross your outside leg over your inside leg, hooking your foot to lock the figure-four around the opponent's captured leg. Pinch your knees together to compress their knee joint and prevent rotational escape. At this point the legs form the triangle structure that defines Inside Sankaku, with the opponent's leg trapped between yours.",
       "position": 5
     },
     {
@@ -269,7 +269,7 @@ The entry must be drilled as a controlled positional sequence before any submiss
 2. **Elevate and break the opponent's base**: Extend your X-guard hook and inside leg to lift the opponent's hips, loading their weight onto the entangled leg and lightening their free foot. This elevation breaks their balance backward or to the side and removes their ability to step out of the entanglement. The off-balance is what buys you the time to spin underneath without being followed or stacked.
 3. **Initiate the spin underneath**: As the opponent's base breaks, turn your head and shoulders toward the captured leg and begin rotating your hips underneath it. Think of corkscrewing your body beneath their thigh rather than pulling the leg toward you. Keep one hand on their ankle so the foot travels with you and cannot rotate free as you change angle beneath the leg.
 4. **Pass the outside leg over the thigh**: With your spin underway, swing your outside leg up and over the opponent's thigh, placing the back of your knee across the top of their leg just above their knee. This is the leg that converts single leg X-guard into the figure-four. The over-the-thigh placement is what traps the limb and begins isolating the knee line for the entanglement.
-5. **Cross and lock the figure-four**: Cross your outside leg under your inside leg, hooking your foot to lock the figure-four around the opponent's captured leg. Pinch your knees together to compress their knee joint and prevent rotational escape. At this point the legs form the triangle structure that defines Inside Sankaku, with the opponent's leg trapped between yours.
+5. **Cross and lock the figure-four**: Cross your outside leg over your inside leg, hooking your foot to lock the figure-four around the opponent's captured leg. Pinch your knees together to compress their knee joint and prevent rotational escape. At this point the legs form the triangle structure that defines Inside Sankaku, with the opponent's leg trapped between yours.
 6. **Settle into Inside Sankaku and expose the heel**: Consolidate hip-to-hip connection, square your control over the knee line, and rotate the opponent's foot so the inside heel faces your centerline. You have now arrived in Inside Sankaku top. Pause here to confirm full positional control - hip connection, knee-line dominance, and heel exposure - before considering any finishing attack.
 
 

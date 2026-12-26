@@ -69,7 +69,7 @@ description: "Defend the belly down armbar finish from Mission Control. Recognit
       "name": "What defensive options are available at each phase of the belly down armbar sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During arm isolation phase: clasp hands together and fight grips, or drive posture to escape Mission Control entirely. During the leg swing phase: turn into the attacker and block the leg from clearing your head. During early belly down rotation: attempt to roll through before position is consolidated. Once fully belly down with wrist control: tap immediately. Each successive phase offers fewer and lower-percentage defensive options."
+        "text": "During arm isolation phase: clasp hands together and fight grips, or drive posture to escape Mission Control entirely. During the leg swing phase: turn into the attacker and block the leg from clearing your head. During early belly down rotation: roll through only while your elbow is still bent. Once fully belly down with wrist control: tap immediately. Each successive phase offers fewer and lower-percentage defensive options."
       }
     },
     {
@@ -272,7 +272,7 @@ Defending the belly down armbar from Mission Control requires recognizing the tr
 
 - Grip fighting and posture recovery during the arm isolation phase to break free of Mission Control entirely
 - Turning into the attacker and blocking the leg swing to prevent armbar establishment and force reset to Mission Control
-- Rolling through the armbar during the belly down rotation before it is fully consolidated to scramble to top position
+- While your elbow is still bent, rolling through the armbar during the belly down rotation to scramble to top position
 
 
 </section>

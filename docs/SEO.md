@@ -215,7 +215,7 @@ guard: a session replaced by a new one before the set lands, a session still ope
 drawer shut, the Path open), and a page closed before it lands send nothing. Pinned by `tests/practice_page.test.mjs` and
 `e2e/journeys/practice-order.spec.ts` (the touched case).
 
-### The introduction (v1.427.0)
+### The introduction (v1.430.0)
 
 A device nobody has played on is given one of four openings, once, by chance and in equal parts: `today` (the app as it is, no
 introduction), `light`, `film` or `map`. The group stands in the device's own key `bjj_onboarding` (`neural/src/intro-draw.src.js`).

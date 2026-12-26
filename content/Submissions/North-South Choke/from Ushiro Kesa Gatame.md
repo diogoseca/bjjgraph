@@ -105,7 +105,7 @@ description: "The North-South Choke from Ushiro Kesa Gatame begins facing their 
 
 The North-South Choke from Ushiro Kesa Gatame Hold is a high-percentage blood choke that exploits the unique reverse orientation of the scarf hold position to create a seamless transition into bilateral carotid compression. Beginning from reverse scarf hold, where the attacker already faces the opponent's legs with heavy chest pressure established, the attacker threads their choking arm beneath the opponent's neck and shifts their hips toward a north-south alignment. This transition leverages existing control and pressure to set up one of the tightest chokes available from top position.
 
-The mechanics of this choke create a particularly effective strangling angle. The attacker's bicep compresses one carotid artery while their chest and shoulder drop onto the opposite side of the neck, creating bilateral compression that produces rapid unconsciousness when locked correctly. The reverse scarf hold starting position offers a significant tactical advantage over entering the north-south choke from standard north-south, as the opponent's arm is already trapped and their defensive framing options are severely compromised before the choke is even initiated.
+The mechanics of this choke create a particularly effective strangling angle. The attacker's bicep compresses one carotid artery while their chest and shoulder are lowered onto the opposite side of the neck, creating bilateral compression that produces rapid unconsciousness when locked correctly. The reverse scarf hold starting position offers a significant tactical advantage over entering the north-south choke from standard north-south, as the opponent's arm is already trapped and their defensive framing options are severely compromised before the choke is even initiated.
 
 Strategically, this submission serves as the primary threat from reverse scarf hold, forcing the bottom player into a defensive dilemma: protect the neck and concede positional advancement, or maintain frames against the pin and risk the choke. This dilemma creation makes the reverse scarf hold significantly more dangerous when the top player has developed proficiency with the north-south choke finish, transforming an often-overlooked transitional pin into a lethal submission platform.
 
@@ -180,7 +180,7 @@ Strategically, this submission serves as the primary threat from reverse scarf h
 
 - Maintain continuous chest pressure throughout the entire transition from reverse scarf to north-south alignment to prevent defensive frame creation
 
-- The finish comes from shoulder drop and chest compression against the neck, not from arm squeezing - use structural pressure over muscular effort
+- The finish comes from lowering the shoulder slowly onto the side of the neck, not from arm squeezing or a dropped weight
 
 - Control the opponent's far arm throughout to prevent them from framing against your chest or creating space during the hip transition
 
@@ -202,11 +202,11 @@ Strategically, this submission serves as the primary threat from reverse scarf h
 
 - **Begin Hip Transition to North-South**: While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold ang...
 
-- **Drop Shoulder and Head to Lock Position**: As you reach north-south alignment, drop your shoulder on the choking-arm side directly into the opp...
+- **Lower Shoulder and Head to Lock Position**: As you reach north-south alignment, lower your shoulder on the choking-arm side slowly onto the side...
 
 - **Establish Grip Lock**: Connect your choking hand to your free hand using a palm-to-palm grip, gable grip, or by grabbing yo...
 
-- **Sprawl and Drive Hips Forward**: Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. This...
+- **Sprawl and Drive Hips Forward**: Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. Do i...
 
 - **Apply Bilateral Compression and Finish**: With the position locked, apply progressive pressure by continuing to drive your hips forward and sq...
 
@@ -224,7 +224,7 @@ Strategically, this submission serves as the primary threat from reverse scarf h
 
 - **Attempting to finish the choke by squeezing with arm strength rather than using shoulder and hip pressure**
   - Consequence: Arms fatigue rapidly, the choke lacks sufficient compression to cause arterial occlusion, and the attacker burns energy without achieving the finish. Arm squeezing also tends to lift the chest, reducing overall pressure.
-  - Correction: Focus on dropping your shoulder into the neck and driving your hips forward to create structural compression. The arms lock the position in place, but the finishing pressure comes from your body weight and skeletal alignment.
+  - Correction: Lower your shoulder slowly onto the side of the neck and move your hips forward. The arms lock the position in place; the slow sprawl closes the choke. Never drop your weight onto the neck.
 
 
 </section>

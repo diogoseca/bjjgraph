@@ -33,7 +33,7 @@ description: "Defend the belly down armbar from Williams Guard. Recognition cues
     {
       "@type": "HowToStep",
       "name": "Roll through the belly down rotation to create a scramble and extract the arm during transition",
-      "text": "When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense If successful: The roll disrupts the attacker's position and creates a scramble where arm extraction becomes possible during the chaotic transition",
+      "text": "When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense, while your elbow is still bent If successful: The roll disrupts the attacker's position and creates a scramble where arm extraction becomes possible during the chaotic transition",
       "position": 3
     }
   ],
@@ -77,7 +77,7 @@ description: "Defend the belly down armbar from Williams Guard. Recognition cues
       "name": "What defensive options are available when the belly down rotation is already in progress?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the rotation is in progress, your primary options are clasping your hands together in a prayer grip to prevent arm extension, and rolling through in the same direction as the attacker's rotation to create a scramble. The prayer grip buys time for arm extraction using circular movements toward your centerline. Rolling through disrupts the attacker's positioning during their most vulnerable moment—mid-rotation—and can create opportunities to free your arm during the resulting chaos."
+        "text": "When the rotation is in progress, your primary options are clasping your hands together in a prayer grip to prevent arm extension, and rolling through in the same direction as the attacker's rotation to create a scramble. The prayer grip buys time for arm extraction using circular movements toward your centerline. Rolling through disrupts the attacker's positioning during their most vulnerable moment—mid-rotation—and can create opportunities to free your arm during the resulting chaos. All of this holds only while your elbow is bent; once the arm is straight, tap."
       }
     },
     {
@@ -274,7 +274,7 @@ Defending the belly down armbar from Williams Guard requires early recognition a
 
 ### 3. Roll through the belly down rotation to create a scramble and extract the arm during transition
 
-- **When to use**: When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense
+- **When to use**: When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense, while your elbow is still bent
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: The roll disrupts the attacker's position and creates a scramble where arm extraction becomes possible during the chaotic transition
 - **Risk**: If the attacker maintains wrist control through the roll, you may end up in a worse position or a different armbar angle
@@ -291,7 +291,7 @@ Defending the belly down armbar from Williams Guard requires early recognition a
 
 - Posture up and stack forward to prevent the far leg from crossing your face, then extract your arm using circular motion toward your centerline while maintaining heavy pressure
 - Clasp hands in prayer grip to prevent extension, then rotate your trapped arm in small circles toward your own hip to create extraction angle while walking your base backward
-- Roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base
+- While your elbow is still bent, roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base
 
 
 </section>
@@ -357,7 +357,7 @@ Partner establishes Williams Guard and slowly works through the belly down armba
 Partner works for belly down armbar at 40-50% speed. Practice the posture-and-stack defense at the hip angle phase and the arm extraction defense at the leg swing phase. Focus on timing your defensive response to the earliest possible recognition cue. 5-minute rounds with resets after each successful or failed defense.
 
 **Phase 3: Escape Under Pressure** - Defending and escaping when the rotation is in progress or complete
-Partner completes the belly down rotation at moderate intensity. Practice prayer grip defense, circular arm extraction, and roll-through escape from the compromised position. Build comfort defending from disadvantage and learn when to tap versus when escape is still viable. 3-minute rounds with graduated resistance from 50% to 80%.
+Partner completes the belly down rotation at moderate intensity. Practice prayer grip defense, circular arm extraction, and roll-through escape from the compromised position. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap. 3-minute rounds.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense integration against varied attacks from Williams Guard
 Start in Williams Guard with full resistance. Partner attacks with belly down armbar, omoplata, triangle, and other options. Practice recognizing which attack is developing and applying the correct defensive response. Builds pattern recognition under pressure and integrates individual defensive techniques into a complete defensive system. 3-minute rounds.

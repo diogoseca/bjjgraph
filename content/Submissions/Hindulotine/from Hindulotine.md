@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine from Hindulotine | BJJ Submission | BJJ Graph"
-description: "Hindulotine from Hindu Control joins the hands after the arm loops over the raised foot. The bottom guard player closes a leg-in guillotine and releases on a tap."
+description: "Hindu Control is the setup and the Hindulotine is the choke. The bottom player joins the hands, lifts the elbows a little and closes space around the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Hindulotine from Hindu Control joins the hands after the arm loops
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine from Hindulotine",
-  "description": "Hindulotine from Hindu Control joins the hands after the arm loops over the raised foot. The bottom guard player closes a leg-in guillotine and releases on a tap.",
+  "description": "Hindu Control is the setup and the Hindulotine is the choke. The bottom player joins the hands, lifts the elbows a little and closes space around the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

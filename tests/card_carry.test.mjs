@@ -190,6 +190,7 @@ const LEFT = [
   "Straighten Leg Kneebar Defense|Attacker d4ee0c2f 6919f560",   // the leg-straightening stalls: what keeps you alive?
   "Straighten Leg Kneebar Defense|Attacker fe7be489 218d5329",   // which way to drive the extension?
   "Straighten Leg Kneebar Defense|Defender 37314b45 6abd802a",   // the leg is partly straightened and coming out: what now?
+  "Reverse Mount|Bottom 387f757e 7705092f",   // v1.426.0: they lean forward for a rear naked choke: nobody can who faces your feet
 ];
 
 test("2. a carry file is read only if it is the one asked for; the real files hold every pair the source keeps", () => {

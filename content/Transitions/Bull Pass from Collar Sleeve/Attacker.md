@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Collar Sleeve Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide covering grip breaks, leg redirection mechanics, and lateral passing technique for BJJ guard passing."
+description: "The Bull Pass from Collar Sleeve is about speed: drive your hips back to break the sleeve grip, grab the pants at once and commit to one side without a pause."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Collar Sleeve Attacker",
-  "description": "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide covering grip breaks, leg redirection mechanics, and lateral passing technique for BJJ guard passing.",
+  "description": "The Bull Pass from Collar Sleeve is about speed: drive your hips back to break the sleeve grip, grab the pants at once and commit to one side without a pause.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

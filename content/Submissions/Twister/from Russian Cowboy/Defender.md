@@ -39,7 +39,7 @@ description: "Defending the Twister from Russian Cowboy, grip your own leg to bl
     {
       "@type": "HowToStep",
       "name": "Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation",
-      "text": "When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish If successful: The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks",
+      "text": "When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish. Once they have your head or your far arm and your trunk begins to turn, tap If successful: The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defending the Twister from Russian Cowboy, grip your own leg to bl
       "name": "They locked the figure-four but have no head control — what is your best defensive sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the figure-four locked but head control absent, immediately tuck both arms tight to your body to deny access to your far wrist and shoulder. Simultaneously, work to break the figure-four by straightening your body explosively and pushing the hooking leg away with both hands. If the figure-four loosens, immediately extract your trapped leg and turn to face the attacker to recover half guard. If the figure-four holds despite your efforts, maintain arm tuck discipline and force the attacker to hand fight, buying time while you continue working leg extraction. The worst option is reaching away from your body, which exposes your far arm to the cross-body pull."
+        "text": "With the figure-four locked but head control absent, immediately tuck both arms tight to your body to deny access to your far wrist and shoulder. Simultaneously, work to break the figure-four by straightening your body and pushing the hooking leg away with both hands. If the figure-four loosens, immediately extract your trapped leg and turn to face the attacker to recover half guard. If the figure-four holds despite your efforts, keep your arms tucked and go on freeing the leg only while your trunk still turns freely. As soon as they have your head or your far arm as well, tap. The worst option is reaching away from your body, which exposes your far arm to the cross-body pull."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Twister from Russian Cowboy, grip your own leg to bl
       "name": "At what point in the Twister sequence should you prioritize tapping over continued escape attempts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately at the first sensation of thoracic tightness or spinal rotation once both the figure-four hip anchor and the head-shoulder controls are established. Spinal compression distributes across multiple vertebrae and can transition from uncomfortable to injurious with very little warning. If you feel your upper body being rotated against immobilized hips and your escape attempts are not breaking either control point, tap without hesitation. Continuing to resist a locked Twister risks herniated discs, vertebral fractures, and permanent neurological damage."
+        "text": "You should tap immediately at the first sensation of thoracic tightness or spinal rotation once both the figure-four hip anchor and the head-shoulder controls are established. Spinal compression distributes across multiple vertebrae and can transition from uncomfortable to injurious with very little warning. If you feel your upper body being rotated against immobilized hips, tap without hesitation and without one more try. Continuing to resist a locked Twister risks herniated discs, vertebral fractures, and permanent neurological damage."
       }
     },
     {
@@ -191,7 +191,7 @@ description: "Defending the Twister from Russian Cowboy, grip your own leg to bl
 
 Defending the Twister Finish from Russian Cowboy requires understanding that this submission creates catastrophic spinal pressure through opposed rotational forces, making early recognition and prevention far more important than late-stage escape attempts. The defender faces a multi-phase attack: first the conversion from single hook to figure-four leg lock, then the establishment of head and shoulder control, and finally the rotational compression of the thoracic spine. Each phase presents a distinct defensive window with different priorities and available responses, and the defender's chances of escape decrease dramatically as each phase completes.
 
-The primary defensive strategy centers on preventing the figure-four leg lock from completing, since this is the foundation of the entire submission. Without the hip anchor, no amount of upper body rotation creates meaningful spinal compression. The defender must aggressively grip their own leg, use hip movement to prevent the free leg from threading across their body, and maintain spinal alignment to deny the rotation angle. If the figure-four does lock in, the defensive focus shifts immediately to preventing head and shoulder control and creating enough hip mobility to extract the trapped leg before the rotational forces become dangerous.
+The primary defensive strategy centers on preventing the figure-four leg lock from completing, since this is the foundation of the entire submission. Without the hip anchor, no amount of upper body rotation creates meaningful spinal compression. The defender must aggressively grip their own leg, use hip movement to prevent the free leg from threading across their body, and maintain spinal alignment to deny the rotation angle. If the figure-four does lock in, the defensive focus shifts immediately to preventing head and shoulder control and creating enough hip mobility to extract the trapped leg before head and shoulder are held.
 
 Critically, the Twister is a submission where tapping early is not optional but mandatory for safety. Spinal compression distributes across multiple vertebrae and can reach injury threshold with little warning. Defenders must develop the discipline to tap at the first sensation of thoracic tightness or rotational pressure rather than attempting to fight through the submission. Training the defensive recognition and response sequence is essential for any practitioner whose training partners use the 10th Planet system or Twister-based attacks.
 
@@ -288,11 +288,11 @@ Critically, the Twister is a submission where tapping early is not optional but 
 - **When to use**: After the figure-four has been established but before the attacker secures head and shoulder control for the rotational finish
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: The figure-four loosens or breaks entirely, allowing you to extract your trapped leg and recover to half guard or scramble to turtle position
-- **Risk**: If extension fails to break the figure-four, you have straightened your leg into a position vulnerable to calf slicer attack and expended significant energy without improving position
+- **Risk**: If extension fails to break the figure-four, you have expended significant energy without improving position
 
 ### 4. Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation
 
-- **When to use**: When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish
+- **When to use**: When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish. Once they have your head or your far arm and your trunk begins to turn, tap
 - **Targets**: [[Positions/Russian Cowboy]]
 - **If successful**: The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks
 - **Risk**: Arm tucking alone does not address the hip anchor and the attacker can maintain the figure-four indefinitely while working to pry your arms open
@@ -308,7 +308,7 @@ Critically, the Twister is a submission where tapping early is not optional but 
 <p class="section-subtitle">How do you escape Twister from Russian Cowboy?</p>
 
 - Turn into the attacker before the figure-four completes to recover half guard or closed guard
-- Break the figure-four leg lock through explosive body extension and leg extraction to recover half guard or turtle
+- Before head and shoulder are held, break the figure-four leg lock by extending the body and pulling the leg out to recover half guard or turtle
 
 
 </section>
@@ -374,10 +374,10 @@ Partner establishes Russian Cowboy and slowly initiates the figure-four threadin
 Partner attempts the figure-four conversion at half speed with light resistance. Practice the turn-in escape: bridging into the attacker, rotating hips to face them, and recovering to half guard. Alternate between leg grip defense and turn-in escape based on which window presents itself. Partner provides feedback on timing and defensive effectiveness.
 
 **Week 5-8** - Late-stage defense and tap recognition with moderate resistance
-Partner establishes the figure-four and works toward head and shoulder control at moderate intensity. Practice arm-tuck defense, body extension to break the figure-four, and the critical skill of recognizing when to tap. Partner applies progressive rotational pressure over ten seconds minimum to develop the defender's sensitivity to spinal compression thresholds. Every repetition must end in either successful escape or a deliberate, timely tap.
+Partner establishes the figure-four and works toward head and shoulder control at moderate intensity. Practice arm-tuck defense, body extension to break the figure-four, and the critical skill of recognizing when to tap. Partner stops as soon as head and shoulder are held and does not turn. Every repetition ends in an escape before that or in a tap at that moment.
 
 **Week 9+** - Full-speed defensive integration in live rolling
-Incorporate Twister defense into live rolling scenarios starting from Russian Cowboy bottom. Partner attacks at full speed with genuine commitment to the finish. Practice the complete defensive decision tree: early prevention, mid-stage escape, and timely tap when caught. Develop automatic defensive reactions that fire on recognition cues without conscious thought. Review each repetition for defensive timing accuracy.
+Incorporate Twister defense into live rolling scenarios starting from Russian Cowboy bottom. Partner enters at full speed, but turns slowly every time and stops where your trunk first resists. Practice the complete defensive decision tree: early prevention, mid-stage escape, and the tap as soon as your head or far arm is held and your trunk begins to turn. Develop automatic defensive reactions that fire on recognition cues without conscious thought. Review each repetition for defensive timing accuracy.
 
 
 

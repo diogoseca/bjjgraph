@@ -237,7 +237,7 @@ Osoto Gari (Major Outer Reap) is a fundamental judo throw that has been successf
 <p class="section-subtitle">What are the key principles for executing Osoto Gari?</p>
 
 - Control opponent's upper body with strong collar and sleeve grips before attempting the throw
-- Drive opponent's weight onto their back leg by pulling them forward and slightly to the side
+- Drive opponent's weight onto their back leg by breaking their balance backward and slightly to the side
 - Reap the weighted leg with your entire leg, not just your foot, using a sweeping motion from hip to heel
 - Maintain chest-to-chest contact throughout the throw to control the landing and prevent counters
 - Drive your hips forward while pulling opponent's upper body backward to create maximum off-balancing force

@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Leg Weave Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Half Guard to Leg Weave (attacker): Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint."
+description: "In Half Guard to Leg Weave, shoulder and chest pressure close their knees after your arm goes through. Keep that arm from stretching out and clear every hook."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Half Guard to Leg Weave (attacker): Thread the arm through the ava
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Leg Weave Attacker",
-  "description": "Half Guard to Leg Weave (attacker): Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint.",
+  "description": "In Half Guard to Leg Weave, shoulder and chest pressure close their knees after your arm goes through. Keep that arm from stretching out and clear every hook.",
   "alternateName": ["Knee Weave Entry from Half Guard", "Leg Weave Pass Entry"],
   "isPartOf": {
     "@type": "WebSite",

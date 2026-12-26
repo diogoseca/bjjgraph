@@ -176,7 +176,7 @@ The most effective defensive approach treats inverted guard as a time-limited th
 
 <p class="section-subtitle">How do you know when someone is attempting X-Guard Elevation Sweep?</p>
 
-- Opponent's legs begin threading underneath your hips from the inverted inverted position, with inside foot seeking your far hip and outside leg hooking behind your near knee
+- Opponent's legs begin threading underneath your hips from the inverted position, with inside foot seeking your far hip and outside leg hooking behind your near knee
 - You feel upward pressure building under your hips as the opponent slides their body directly beneath your center of gravity and begins loading their hook platform
 - Opponent secures a controlling grip on your near-side ankle, wrist, or sleeve and begins pulling forward while simultaneously adjusting their hip position underneath you
 - Your weight shifts involuntarily forward or you feel your base narrowing as the opponent's hooks begin redirecting your stance alignment toward their optimal sweep angle

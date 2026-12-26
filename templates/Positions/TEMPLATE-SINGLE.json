@@ -37,7 +37,7 @@
       "type": "string",
       "description": "SEO meta description 140-160 characters",
       "minLength": 140,
-      "maxLength": 180,
+      "maxLength": 160,
       "examples": [
         "Standing is where a match begins, with both people on their feet. Grips, posture and balance decide who gets the takedown and who has to pull guard."
       ]

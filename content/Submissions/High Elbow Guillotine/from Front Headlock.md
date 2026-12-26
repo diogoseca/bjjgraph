@@ -185,7 +185,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 
 - Control opponent's near-side arm to prevent defensive framing that would open space under the choke
 
-- Time the elbow elevation with the squeeze—raise the elbow and tighten simultaneously for maximum effect
+- Raise the elbow first, then tighten slowly
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -205,7 +205,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 
 - **Apply progressive finishing squeeze**: Begin the finishing squeeze by pulling your choking elbow toward your opposite hip while simultaneou...
 
-- **Complete finish with full extension**: Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. ...
+- **Complete the finish slowly and hold**: Bring your hips forward slowly while maintaining the elevated elbow angle, without turning your trun...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 ### Escape Paths
 
 
-- Posture up forcefully and extract your head while opponent's grip fatigues from holding the elevated position
+- Posture up forcefully and extract your head before the elbow is fully raised and the grip is set
 
 - Drive Von Flue shoulder pressure to force the grip release and achieve top position
 

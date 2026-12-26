@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar | BJJ Position Guide | BJJ Graph"
-description: "Invisible Collar is a high rubber-guard clinch in which the bottom player keeps an arm isolated and closes the second leg high behind the opponent's head to reinforce posture control."
+description: "The Invisible Collar closes a second leg high behind the opponent's head in the Rubber Guard. One arm is already isolated, and the knee hug stays on."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Invisible Collar is a high rubber-guard clinch in which the bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar",
-  "description": "Invisible Collar is a high rubber-guard clinch in which the bottom player keeps an arm isolated and closes the second leg high behind the opponent\u0027s head to reinforce posture control.",
+  "description": "The Invisible Collar closes a second leg high behind the opponent\u0027s head in the Rubber Guard. One arm is already isolated, and the knee hug stays on.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -1,4 +1,4 @@
-// THE INTRODUCTION (v1.427.0): a newcomer sees the map, finds their place, answers one real question, plays one real move and sees the
+// THE INTRODUCTION (v1.430.0): a newcomer sees the map, finds their place, answers one real question, plays one real move and sees the
 // needle decide. This file is app/intro.js, fetched for a device nobody has played on, for one whose story was left in the middle, or on request
 // (`?onboarding=light|film|map`, Settings): on the front page by the app at its start (intro-ask.src.js, `ngIntroFirst`), on any other by
 // the reader (`installReader`, `ngIntro`). It holds what the three tellings share: when it may begin, the six steps, the camera, what is held back, Skip and giving everything back. Which telling a device gets, and what is

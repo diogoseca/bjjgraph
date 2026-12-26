@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Cowboy to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive guide against the Russian Cowboy to Back Control transition. Learn recognition cues, hook blocking techniques, and escape timing to prevent full back control establishment."
+description: "Russian Cowboy to Back Control needs a second hook. Post your far hand on the crossing knee or shin, pinch your thighs shut and guard your neck all the while."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defensive guide against the Russian Cowboy to Back Control transit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Cowboy to Back Control Defender",
-  "description": "Defensive guide against the Russian Cowboy to Back Control transition. Learn recognition cues, hook blocking techniques, and escape timing to prevent full back control establishment.",
+  "description": "Russian Cowboy to Back Control needs a second hook. Post your far hand on the crossing knee or shin, pinch your thighs shut and guard your neck all the while.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -173,7 +173,7 @@ Defending the Inside Ashi Entry requires early recognition and immediate action 
 <p class="section-subtitle">How do you know when someone is attempting Inside Ashi Entry?</p>
 
 - Opponent grips your ankle or calf with both hands and begins pulling your leg toward them while seated or lying in open guard
-- You feel their inside leg threading between your thighs with shin pressure moving across your near hip toward your far hip
+- You feel their inside leg threading between your thighs with shin pressure moving across your near hip
 - Opponent's outside leg swings upward and hooks behind your knee or thigh while their body angles away from you at 45-90 degrees
 - Your base becomes compromised as opponent pulls your leg forward and you feel your weight shifting onto the attacked leg
 - Opponent transitions from standard open guard grips (collar/sleeve) to two-on-one leg control with both hands on the same leg
@@ -188,7 +188,7 @@ Defending the Inside Ashi Entry requires early recognition and immediate action 
 <p class="section-subtitle">What are the key principles for defending Inside Ashi Entry?</p>
 
 - React to the initial grip on your ankle or knee immediately - early defense prevents the entanglement from forming
-- Control your own hip rotation to deny the inside leg wedge across your far hip
+- Control your own hip rotation to deny the inside leg wedge across your near hip
 - Never allow your heel to be controlled while your leg remains trapped between their legs
 - Maintain upright posture and forward pressure to prevent attacker from creating the off-angle needed for control
 - Address your own leg safety first before attempting to pass or advance position when legs become entangled

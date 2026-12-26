@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount to Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the S Mount to Mounted Triangle transition with precision. Master leg threading timing, arm control maintenance, and triangle lock mechanics to chain submissions from dominant mount position."
+description: "They bend the arm to save it, and S Mount to Mounted Triangle opens. Slide your calf under their neck, hook the ankle behind your other knee and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount to Mounted Triangle Attacker",
-  "description": "Execute the S Mount to Mounted Triangle transition with precision. Master leg threading timing, arm control maintenance, and triangle lock mechanics to chain submissions from dominant mount position.",
+  "description": "They bend the arm to save it, and S Mount to Mounted Triangle opens. Slide your calf under their neck, hook the ankle behind your other knee and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

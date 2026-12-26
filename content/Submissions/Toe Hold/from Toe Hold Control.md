@@ -201,7 +201,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 
 - **Begin Progressive Rotation**: Initiate the toe hold finish by slowly turning your wrists inward while simultaneously applying mild...
 
-- **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by dropping your chest weight onto ...
+- **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by letting your chest weight sink s...
 
 - **Monitor Defensive Reactions and Adjust**: Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the oppon...
 
@@ -267,7 +267,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 
 - Break figure-four grip with two-on-one wrist control, extract leg through angular movement circling the knee toward your chest, and immediately recover closed guard to prevent re-entry to leg entanglement
 
-- Counter-rotate body to neutralize the ankle torque angle, transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
+- Before the foot turns, turn your body with the hold, never against it, and transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
 
 - Use free leg to frame on opponent's hips and push to create distance, pull endangered leg free with controlled angular extraction, recover to open guard with defensive hooks in place
 
@@ -286,7 +286,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 **Gable Grip Toe Hold**: Alternative finish using a palm-to-palm gable grip around the opponent's foot instead of the figure-four configuration. Provides stronger initial grip strength and is faster to establish, though it offers slightly less rotational control than the figure-four. (When to use: When transitioning quickly from another leg lock attempt and the figure-four cannot be established before the opponent begins defensive movement)
 
 
-**Chest Compression Toe Hold**: Variation emphasizing downward chest pressure on the opponent's shin as the primary finishing mechanism rather than pure wrist rotation. The chest weight pins the lower leg while relatively minimal wrist rotation creates the breaking angle on the ankle. (When to use: Against opponents with strong grip-fighting ability who can resist pure rotational finishes, or when your wrist rotation angle is compromised)
+**Chest Compression Toe Hold**: Variation emphasizing downward chest pressure on the opponent's shin as the primary finishing mechanism rather than pure wrist rotation. The chest weight pins the lower leg while relatively minimal wrist rotation takes up the slack in the ankle and stops there. (When to use: Against opponents with strong grip-fighting ability who can resist pure rotational finishes, or when your wrist rotation angle is compromised)
 
 
 

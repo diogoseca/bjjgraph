@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder Walk Escape from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the shoulder walk escape from back control in BJJ. Learn to recognize the escape pattern, follow with hooks, and maintain dominant back position against this grinding escape."
+description: "Feel for shoulders driving in turn: that is the Shoulder Walk Escape from Back. Scoot your hips down with them to keep your hooks deep, or lock a body triangle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Counter the shoulder walk escape from back control in BJJ. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder Walk Escape from Back Defender",
-  "description": "Counter the shoulder walk escape from back control in BJJ. Learn to recognize the escape pattern, follow with hooks, and maintain dominant back position against this grinding escape.",
+  "description": "Feel for shoulders driving in turn: that is the Shoulder Walk Escape from Back. Scoot your hips down with them to keep your hooks deep, or lock a body triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -258,7 +258,7 @@ The finishing sequence involves locking the head-and-arm grip, walking to a perp
   - Correction: Walk to a perpendicular angle and use your dropping hip and expanding chest to generate pressure. Your arms lock the configuration in place while your body creates the compressive force.
 
 - **Leaving space between your chest and the opponent's trapped shoulder**
-  - Consequence: The opponent can breathe through the choke, relieve carotid pressure, and create incremental space to extract their arm or build defensive frames
+  - Consequence: The choke does not close: the opponent can relieve carotid pressure and create incremental space to extract their arm or build defensive frames
   - Correction: Drop your weight directly onto the opponent's face and trapped shoulder. Your chest must be flush against their body with zero gap. Think about melting your weight through them rather than hovering above.
 
 

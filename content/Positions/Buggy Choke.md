@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke | BJJ Position Guide | BJJ Graph"
-description: "Buggy Choke control is a bottom-side-control head-and-arm enclosure in which the bottom player connects an arm to the same-side leg and uses that loop to threaten a choke on the top player."
+description: "The Buggy Choke comes from under side control. The bottom player joins an arm to the same-side leg and closes that loop around the top player's head and arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Buggy Choke control is a bottom-side-control head-and-arm enclosur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke",
-  "description": "Buggy Choke control is a bottom-side-control head-and-arm enclosure in which the bottom player connects an arm to the same-side leg and uses that loop to threaten a choke on the top player.",
+  "description": "The Buggy Choke comes from under side control. The bottom player joins an arm to the same-side leg and closes that loop around the top player\u0027s head and arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

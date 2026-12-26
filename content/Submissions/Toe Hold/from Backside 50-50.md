@@ -267,9 +267,9 @@ In competition, the toe hold from Backside 50-50 serves as both a primary finish
 ### Escape Paths
 
 
-- Extract foot by straightening leg and pushing attacker's grip with free hand while bridging to create space for leg withdrawal
+- Before the figure-four is locked, extract the foot by straightening the leg and pushing attacker's grip with free hand while bridging to create space for leg withdrawal
 
-- Rotate hips explosively to face the attacker, transitioning from backside position to standard 50-50 Guard where toe hold leverage is significantly reduced
+- Before the figure-four is locked, rotate hips explosively to face the attacker, transitioning from backside position to standard 50-50 Guard where toe hold leverage is significantly reduced
 
 - Strip the figure-four grip using both hands before rotation begins, then immediately recover boot defense position with foot hidden
 

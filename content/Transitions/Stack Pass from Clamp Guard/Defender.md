@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Clamp Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Stack Pass from Clamp Guard in BJJ. Recognize the stack attempt early, maintain clamp integrity under pressure, and counter with triangles and guard retention."
+description: "Stack Pass from Clamp Guard folds your hips past your shoulders. Angle your hips away, frame on their shoulders, or swing a leg over the neck into a triangle."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend and counter the Stack Pass from Clamp Guard in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Clamp Guard Defender",
-  "description": "Defend and counter the Stack Pass from Clamp Guard in BJJ. Recognize the stack attempt early, maintain clamp integrity under pressure, and counter with triangles and guard retention.",
+  "description": "Stack Pass from Clamp Guard folds your hips past your shoulders. Angle your hips away, frame on their shoulders, or swing a leg over the neck into a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

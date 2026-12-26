@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Leg Extraction from Truck Attacker",
-    "description": "Execute the leg extraction from truck to recover turtle position. Step-by-step guide covering ankle manipulation, hip rotation, and circular extraction mechanics for escaping the truck leg entanglement.",
+    "description": "Leg Extraction from Truck works by turning the trapped leg, not pulling it. If they go for the calf slicer, straighten the leg at once, and tap if you cannot.",
     "overview": "As the person executing the leg extraction from truck, your objective is to free your trapped leg from the opponent's figure-four entanglement and immediately turtle up to escape the truck's submission threats. This technique targets the leg control directly rather than attempting to escape the position as a whole, making it effective when boot pressure has been addressed but the leg remains firmly trapped. The extraction requires patience, ankle flexibility, and precise circular movement to spiral the leg free without creating openings for calf slicer attacks or back control transitions.\n\nYour extraction mechanics must work against the opponent's hook configuration while avoiding the common trap of pulling straight back against the strongest axis of their control. Circular and rotational movements exploit gaps in the entanglement that linear force cannot access. Timing the extraction to coincide with the opponent's weight shifts during submission transitions dramatically increases success rate.",
     "key_principles": [
       "Protect the neck throughout the entire extraction process—the twister remains a threat until the leg is fully free and you have turtled up",
@@ -403,7 +403,7 @@
   },
   "defender": {
     "name": "Leg Extraction from Truck Defender",
-    "description": "Counter the leg extraction from truck as the top player. Maintain entanglement control through hook adjustments, calf slicer threats, and strategic transitions to back control.",
+    "description": "From Truck top, answer Leg Extraction from Truck early. Tighten your figure four when their ankle turns, push the boot and lay your chest weight on them.",
     "overview": "As the truck top player defending against the leg extraction attempt, your objective is to maintain the figure-four leg entanglement that forms the foundation of your truck control. The bottom player is directly targeting your most fundamental control mechanism, so recognizing extraction attempts early and tightening your hooks preemptively is essential. Your advantage lies in the structural strength of the figure-four configuration against linear pulling, but you must actively adjust to counter the circular and rotational movements that a technically proficient bottom player will employ.\n\nYour defensive strategy combines reactive hook tightening with proactive submission threats. When you feel the bottom player's ankle begin to rotate within your entanglement, immediately squeeze your hooks and consider attacking the calf slicer to punish the movement. If the entanglement is clearly loosening despite your adjustments, transition proactively to back control rather than losing position entirely.",
     "key_principles": [
       "Maintain constant awareness of the trapped leg's movement within your figure-four—any rotation or circling signals an extraction attempt",
@@ -429,10 +429,10 @@
       },
       {
         "action": "Attack calf slicer on the partially extracted leg to punish the movement",
-        "when_to_use": "When the bottom player's knee begins driving outward and the leg is partially extending during the extraction spiral",
+        "when_to_use": "When the bottom player's knee begins driving outward and the knee is still bent during the extraction spiral",
         "targets_outcome": "Truck/Bottom",
         "if_successful": "Bottom player must abandon extraction to defend the calf slicer, resetting to full defensive mode and burning energy on submission defense",
-        "risk": "Committing to the calf slicer requires extending the leg further, which may actually accelerate the extraction if the submission is not secured"
+        "risk": "Committing to the calf slicer makes them straighten the leg, which may actually accelerate the extraction if the submission is not secured"
       },
       {
         "action": "Increase boot pressure and flatten with chest weight to restrict hip rotation",
@@ -477,7 +477,7 @@
       },
       {
         "error": "Over-committing to the calf slicer and losing positional control",
-        "consequence": "The calf slicer attempt extends the bottom player's leg further, and if the submission fails, the changed leg position may actually complete the extraction",
+        "consequence": "The calf slicer attempt makes the bottom player straighten the leg, and if the submission fails, the changed leg position may actually complete the extraction",
         "correction": "Use the calf slicer as a threat to disrupt the escape sequence rather than fully committing to the finish. If the bottom player defends the slicer, return to full truck control. Only commit fully when the calf slicer is clearly locked."
       }
     ],
@@ -512,7 +512,7 @@
       },
       {
         "question": "Holding the truck, how do you use the calf slicer threat to stop extraction without losing control?",
-        "answer": "Apply calf slicer pressure as a disruptive threat rather than a full commitment. When you feel the knee driving outward during extraction, apply compression on the calf to force the bottom player to bend their knee sharply and abandon the outward drive. This resets their extraction progress without requiring you to shift your weight significantly or release upper body control. Only escalate to a full calf slicer commitment when the submission is clearly available.",
+        "answer": "Apply calf slicer pressure as a disruptive threat rather than a full commitment. When you feel the knee driving outward during extraction, apply compression on the calf to force the bottom player to abandon the outward drive. This resets their extraction progress without requiring you to shift your weight significantly or release upper body control. Only escalate to a full calf slicer commitment when the submission is clearly available.",
         "answer_line": "Apply threat, don't fully commit",
         "distractors": {
           "plausible": [

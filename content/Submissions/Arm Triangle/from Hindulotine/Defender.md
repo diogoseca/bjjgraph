@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Hindulotine Defender | BJJ Defense Guide | BJJ Graph"
-description: "Arm Triangle from Hindulotine (defender): Recover the arm before it crosses the neck and becomes enclosed. Maintain an early frame between the shoulder and head while the loop is still open."
+description: "The Arm Triangle from Hindulotine needs your arm across your own neck. Bring the elbow back inside, and frame between shoulder and head while the loop is open."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Arm Triangle from Hindulotine (defender): Recover the arm before i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Hindulotine Defender",
-  "description": "Arm Triangle from Hindulotine (defender): Recover the arm before it crosses the neck and becomes enclosed. Maintain an early frame between the shoulder and head while the loop is still open.",
+  "description": "The Arm Triangle from Hindulotine needs your arm across your own neck. Bring the elbow back inside, and frame between shoulder and head while the loop is open.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

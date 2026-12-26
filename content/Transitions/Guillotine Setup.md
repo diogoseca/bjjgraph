@@ -171,7 +171,7 @@ What makes this setup particularly valuable is its versatility across multiple c
 
 - Maintain head control throughout the transition to prevent opponent from posturing or escaping
 
-- Position your choking arm's wrist bone against opponent's trachea for focused pressure
+- Take your choking arm's wrist bone past opponent's windpipe to the far side of the neck, so that the pressure is on the sides
 
 - Control opponent's posture by keeping their head low and preventing them from standing upright
 
@@ -187,7 +187,7 @@ What makes this setup particularly valuable is its versatility across multiple c
 
 - **Secure front headlock position**: Establish dominant front headlock control with your arm wrapped around opponent's head, controlling ...
 
-- **Thread choking arm deep**: Release your controlling arm and immediately thread it deep under the opponent's chin, driving your ...
+- **Thread choking arm deep**: Release your controlling arm and immediately thread it deep under the opponent's chin, until your wr...
 
 - **Establish choking grip**: Once your choking arm is deep, bring your opposite hand to meet it. For maximum leverage, use a palm...
 
@@ -205,7 +205,7 @@ What makes this setup particularly valuable is its versatility across multiple c
 
 - **Threading the choking arm too shallow under the chin**
   - Consequence: Opponent easily tucks chin and creates defensive space, making the choke ineffective and easily escapable
-  - Correction: Drive your shoulder forward as you thread the arm, aiming to get your wrist bone—not your forearm—across their throat. Think about reaching for their far shoulder as you penetrate.
+  - Correction: Drive your shoulder forward as you thread the arm, aiming to get your wrist bone past their windpipe to the far side of the neck. Think about reaching for their far shoulder as you penetrate.
 
 - **Staying square to opponent instead of stepping to angle**
   - Consequence: Opponent can drive straight into you, stack you, or simply posture up to escape, as you have minimal leverage from a squared-up position
@@ -274,16 +274,16 @@ What makes this setup particularly valuable is its versatility across multiple c
 ## Variations
 
 
-**High Elbow Guillotine Setup**: Instead of keeping the elbow tight to the ribs, the choking arm's elbow is raised higher, with the forearm driving at an upward angle against the throat. This variation is particularly effective when the opponent has successfully tucked their chin. (When to use: Use when opponent tucks chin defensively or when you have long arms that create gaps with traditional positioning. Also highly effective in no-gi situations where clothing cannot be used for additional leverage.)
+**High Elbow Guillotine Setup**: Instead of keeping the elbow tight to the ribs, the choking arm's elbow is raised higher, with the forearm at an upward angle under the chin, against the side of the neck. This variation is particularly effective when the opponent has successfully tucked their chin. (When to use: Use when opponent tucks chin defensively or when you have long arms that create gaps with traditional positioning. Also highly effective in no-gi situations where clothing cannot be used for additional leverage.)
 
 
 **Arm-In Guillotine Setup**: The opponent's near arm is trapped inside your guillotine grip rather than being left outside. Your choking arm goes over their shoulder and under their chin, capturing their arm in the process. This creates a different choking mechanism that is harder to defend once established. (When to use: Excellent when opponent drives into you with their arm extended, during scrambles where you catch them mid-movement, or when transitioning from failed takedown defense. Particularly powerful from guard positions.)
 
 
-**Standing Guillotine Setup**: The entire setup is completed while both practitioners remain standing, with the finish executed by dropping weight downward and arching the back while maintaining vertical posture. No guard pull is involved. (When to use: Use in MMA contexts, submission-only competition where guard pulls may be penalized or strategically disadvantageous, or when your opponent is particularly dangerous from top positions and you want to avoid pulling them into your guard.)
+**Standing Guillotine Setup**: The entire setup is completed while both practitioners remain standing, with the finish executed by bringing the hips in, standing tall and closing the choke slowly. No guard pull is involved. (When to use: Use in MMA contexts, submission-only competition where guard pulls may be penalized or strategically disadvantageous, or when your opponent is particularly dangerous from top positions and you want to avoid pulling them into your guard.)
 
 
-**Jump Guard Guillotine Setup**: After establishing the basic guillotine grip, instead of pulling guard normally, you jump and wrap your legs high on the opponent's back at shoulder blade level, creating additional breaking pressure on their posture while securing the choke. (When to use: Most effective when opponent is bent over significantly and you have an exceptionally deep grip. Common in submission-only formats where aggressive attacks are rewarded. Requires good timing and explosive jumping ability.)
+**Jump Guard Guillotine Setup**: Only with a partner who stands firmly and expects it: keep the choke open and your free hand on their back, so that your legs around their waist carry you and nothing hangs on the neck. Then climb your legs to shoulder blade level and close the choke slowly. (When to use: Rarely: sitting down to guard gives the same finish without the jump. Never onto somebody who is bent over with the neck held deep, or who is lighter than you. The IBJJF does not allow jumping to closed guard on a standing opponent for white belts, nor for anybody in the divisions up to 15 years old.)
 
 
 

@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Escape Body Lock Attacker",
-    "description": "Execute the Escape Body Lock technique in BJJ. Step-by-step guide to breaking grip control, generating hip escape force, and recovering from body lock bottom position.",
+    "description": "For Escape Body Lock, feel how their hands are joined around you and pull at the weaker side with both of yours. Switch your hips and reach clinch or turtle.",
     "overview": "As the attacker executing the Escape Body Lock, your objective is to break your opponent's locked grip around your torso, disrupt their chest-to-back connection, and recover to a viable position before they can execute a takedown, throw, or back take. This escape demands coordinated grip fighting, explosive hip mechanics, and the ability to chain multiple escape attempts without pausing. The body lock bottom is an inherently time-sensitive position where every second increases the probability of your opponent successfully advancing, making urgency and decisiveness the defining qualities of a successful escape. Your escape should target the biomechanical weaknesses of their grip while using whole-body mechanics rather than arm strength alone.",
     "key_principles": [
       "Attack the grip before it fully sets - prevention requires far less energy than escape",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Escape Body Lock Defender",
-    "description": "Defend against the Escape Body Lock. Recognition cues, counter-strategies, and techniques to maintain body lock control and advance position when opponent attempts escape.",
+    "description": "Holding on against Escape Body Lock, press your hips in and your chest to their back. Lock again if the grip slips, or set hooks as they switch their hips.",
     "overview": "As the defender against the Escape Body Lock, your objective is to maintain your dominant body lock control and either prevent the escape entirely or capitalize on the escape attempt to advance to an even more dominant position such as back control. You hold the positional advantage and your goal is to convert the transitional body lock into a permanent positional advancement before the bottom player can break free. Recognizing escape attempts early, maintaining constant forward pressure, and having predetermined counters for each escape pattern are the keys to neutralizing your opponent's defensive efforts. Every escape attempt your opponent makes creates movement that you can exploit if you read it correctly and react faster than they can complete their technique.",
     "key_principles": [
       "Maintain constant forward hip pressure to prevent opponent from establishing base for escape",

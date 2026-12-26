@@ -51,7 +51,7 @@ description: "The Rear Naked Choke from Gift Wrap is a timing problem: let go to
     {
       "@type": "HowToStep",
       "name": "Finish the Choke",
-      "text": "Expand your chest and pull your elbows together while driving the back of their head forward with your supporting hand. Arch your back slightly to increase pressure. The squeeze comes from chest expansion and shoulder retraction, not from bicep curling. Apply pressure progressively in training—never jerk or spike the choke. Monitor your partner for tap signals continuously.",
+      "text": "Expand your chest and pull your elbows together while driving the back of their head forward with your supporting hand. Arch your back slightly to increase pressure. The squeeze comes from chest expansion and shoulder retraction, not from bicep curling. Apply pressure progressively—never jerk or spike the choke. Once the choking arm is tight on both sides, stop pushing the head forward and hold. Monitor your partner for tap signals continuously, and when one comes, or when they go limp or quiet, take your hand from behind the head and open the choking arm at once.",
       "position": 6
     }
   ],
@@ -272,7 +272,7 @@ Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical 
 3. **Seat the Choking Arm**: Once your hand clears the chin line, slide your forearm across the throat so that the radial bone of your forearm sits directly against one carotid artery and your bicep compresses the other side. The crook of your elbow should align with the center of the opponent's throat. Do not squeeze yet—focus entirely on arm placement. (Timing: 1-2 seconds for precise placement)
 4. **Release and Redirect Trap Hand**: Release the Gift Wrap arm trap and immediately bring your trapping hand behind the opponent's head. Place your palm on the back of their skull or on your own bicep of the choking arm. This must happen quickly because the defender's trapped arm is now free—speed here prevents them from re-establishing two-handed defense before the choke locks. (Timing: Under 1 second—fastest transition in the sequence)
 5. **Lock the Figure-Four**: Connect your hands in the rear naked choke configuration: choking arm's hand grabs your own opposite bicep, while your supporting hand presses behind the opponent's head. Drive your supporting hand forward against the back of their skull, which forces their head into the choking arm and compresses both carotid arteries simultaneously. (Timing: 1 second to establish the lock)
-6. **Finish the Choke**: Expand your chest and pull your elbows together while driving the back of their head forward with your supporting hand. Arch your back slightly to increase pressure. The squeeze comes from chest expansion and shoulder retraction, not from bicep curling. Apply pressure progressively in training—never jerk or spike the choke. Monitor your partner for tap signals continuously. (Timing: 2-4 seconds of progressive pressure application)
+6. **Finish the Choke**: Expand your chest and pull your elbows together while driving the back of their head forward with your supporting hand. Arch your back slightly to increase pressure. The squeeze comes from chest expansion and shoulder retraction, not from bicep curling. Apply pressure progressively—never jerk or spike the choke. Once the choking arm is tight on both sides, stop pushing the head forward and hold. Monitor your partner for tap signals continuously, and when one comes, or when they go limp or quiet, take your hand from behind the head and open the choking arm at once. (Timing: 2-4 seconds of progressive pressure application)
 
 
 </section>
@@ -298,7 +298,7 @@ Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical 
 
 - **Defender tucks chin hard and blocks forearm entry with free hand** (Effectiveness: High) - Your Response: Switch to attacking over the chin rather than under it—the chin tuck still allows a choke if your forearm rides over the jaw. Alternatively, use your free hand to peel their defending hand away before re-attempting the under-chin entry. → Leads to [[Positions/Gift Wrap]]
 - **Defender explosively recovers trapped arm during the grip transition** (Effectiveness: Medium) - Your Response: If the choking arm is already under the chin, proceed with the choke regardless—the arm recovery is too late. If the choking arm is not yet seated, immediately re-establish the Gift Wrap before the defender gets two hands to the neck. → Leads to [[Positions/Gift Wrap]]
-- **Defender turns into the attacker and recovers guard during grip change** (Effectiveness: Medium) - Your Response: Follow the turn and transition to technical mount while maintaining whatever neck control you have. The Gift Wrap to mount pathway is a legitimate plan B if the choke fails. → Leads to [[Positions/Closed Guard]]
+- **Defender turns into the attacker and recovers guard during grip change** (Effectiveness: Medium) - Your Response: Follow the turn and transition to technical mount keeping whatever neck control you have, without squeezing while they turn. The Gift Wrap to mount pathway is a legitimate plan B if the choke fails. → Leads to [[Positions/Closed Guard]]
 - **Defender strips hooks during the choking arm transition** (Effectiveness: Low) - Your Response: If one hook is lost, use the remaining hook and your body weight to maintain back position. Prioritize finishing the choke lock over re-establishing the lost hook—once the figure-four is locked, hooks become less critical. → Leads to [[Positions/Closed Guard]]
 
 
@@ -322,7 +322,7 @@ Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical 
 
 ### 3. Squeezing the choke with bicep strength instead of chest and back mechanics
 
-- **Consequence**: Arms fatigue rapidly, choke lacks sufficient pressure to produce unconsciousness, and opponent has time to escape
+- **Consequence**: Arms fatigue rapidly, choke stays loose, and opponent has time to escape
 - **Correction**: Expand your chest, retract your shoulder blades, and pull elbows together using your lats and back muscles. The arms create the structure but the torso generates the force
 
 ### 4. Losing hook control by focusing entirely on the upper body choke mechanics

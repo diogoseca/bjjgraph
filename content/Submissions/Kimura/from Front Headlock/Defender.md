@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods."
+description: "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
       "name": "The front headlock Kimura figure-four is already locked on you — what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is locked, your primary defense is clasping your hands together using a gable grip or grabbing your own thigh to prevent rotation. Simultaneously, turn your body toward the opponent to reduce the effective lever arm on your shoulder. You can also try driving forward and sitting through to reverse position, though this carries risk if timed poorly. If none of these options work and rotation begins, roll toward the Kimura side to temporarily relieve pressure while working to extract the arm. Tap immediately if these layered defenses fail."
+        "text": "Once the figure-four is locked, your primary defense is clasping your hands together using a gable grip or grabbing your own thigh to prevent rotation. Simultaneously, turn your body toward the opponent to reduce the effective lever arm on your shoulder. You can also try driving forward and sitting through to reverse position, though this carries risk if timed poorly. If rotation begins, roll toward the Kimura side at once: one try, and if your arm still turns, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock Defender",
-  "description": "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods.",
+  "description": "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -286,7 +286,7 @@ Defending the Kimura from front headlock requires recognizing the moment your op
 
 - Straighten the attacked arm and circle away from the grip side to disengage the figure-four, then recover guard or stand
 - Drive forward and sit through while opponent holds the Kimura grip, reversing position to end in their closed guard on top
-- Roll toward the Kimura side to relieve rotational pressure while working to extract the trapped arm and recover turtle or guard
+- Before the arm is being turned, roll toward the Kimura side while working to extract the trapped arm and recover turtle or guard; once it turns, tap
 
 
 </section>
@@ -348,7 +348,7 @@ Partner alternates between maintaining front headlock head control and transitio
 Partner attempts to isolate your near arm for the Kimura while you practice keeping elbows tucked, hands clasped, and arms protected close to your body. Work at progressively increasing resistance levels to build reliable defensive reflexes.
 
 **Phase 3: Escape from Locked Figure-Four** - Defensive grip fighting and positional escape
-Start with partner having the figure-four fully locked. Practice clasping defense, turning in, and driving elbow to hip. Progress to combining grip defense with positional escapes like sitting through or standing up. Include tap timing awareness to build safe training habits.
+Start with partner having the figure-four fully locked. Practice clasping defense, turning in, and driving elbow to hip. Progress to combining grip defense with positional escapes like sitting through or standing up. Include tap timing awareness to build safe training habits. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 4: Live Defensive Integration** - Full defensive decision-making under pressure
 Start from front headlock with partner free to attack any submission including the Kimura. Practice the full defensive hierarchy: when to defend neck, when to protect arms, and when to commit to positional escape. Build comfort and composure under realistic pressure.

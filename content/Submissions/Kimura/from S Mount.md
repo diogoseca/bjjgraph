@@ -76,7 +76,7 @@ description: "The Kimura from S Mount catches the near arm when they bend it aga
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from S Mount",
-  "description": "The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back to crank the shoulder past its safe range.",
+  "description": "The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back until the shoulder gives no more.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Kimura from S Mount catches the near arm when they bend it aga
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back to crank the shoulder past its safe range.**
+**The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back until the shoulder gives no more.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -103,7 +103,7 @@ description: "The Kimura from S Mount catches the near arm when they bend it aga
 
 <section id="overview" class="content-section">
 
-The Kimura from S Mount exploits one of the most dominant positions in Brazilian Jiu-Jitsu to attack the shoulder joint through rotational force. When the top practitioner establishes S Mount with perpendicular body alignment, the opponent's near arm is isolated between the legs. The natural defensive response of keeping the arm bent to defend the armbar creates an ideal Kimura opportunity. Rather than fighting to extend the arm for an armbar finish, the attacker secures a figure-four grip on the wrist and uses the mechanical advantage of the S Mount angle to rotate the shoulder past its safe range of motion.
+The Kimura from S Mount exploits one of the most dominant positions in Brazilian Jiu-Jitsu to attack the shoulder joint through rotational force. When the top practitioner establishes S Mount with perpendicular body alignment, the opponent's near arm is isolated between the legs. The natural defensive response of keeping the arm bent to defend the armbar creates an ideal Kimura opportunity. Rather than fighting to extend the arm for an armbar finish, the attacker secures a figure-four grip on the wrist and uses the mechanical advantage of the S Mount angle to turn the shoulder slowly to the end of its range.
 
 What makes this variation particularly effective is the control infrastructure already in place from S Mount. The leg over the head and the leg across the torso prevent escape while the hip-to-shoulder connection eliminates defensive space. The Kimura attack from this position benefits from gravity, bodyweight pressure, and structural leg control simultaneously. The opponent's mobility is severely compromised, making standard Kimura defenses like straightening the arm or rolling through nearly impossible to execute successfully.
 
@@ -185,7 +185,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 
 - Treat the Kimura and armbar as a linked pair - threaten one to open the other based on defensive response
 
-- Control the pace of rotation progressively in training, never jerking or spiking the shoulder joint
+- Control the pace of rotation progressively, never jerking or spiking the shoulder joint
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -205,7 +205,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 
 - **Apply Rotational Pressure**: Move their hand in a controlled paint-brush arc toward their lower back, generating force through hi...
 
-- **Complete the Finish**: Maintain constant hip pressure on their shoulder while continuing the rotation past the point of com...
+- **Complete the Finish**: Maintain constant hip pressure on their shoulder while turning slowly on to the first firm resistanc...
 
 
 ### Common Mistakes
@@ -245,7 +245,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 
 - Hip escape toward opponent's legs to create distance and disrupt the perpendicular S Mount angle
 
-- Tap immediately if the figure-four is locked and rotation has begun past your comfortable range of motion
+- Tap immediately if the figure-four is locked and the rotation begins
 
 
 ### Recognition Cues
@@ -267,7 +267,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 
 - Hip escape toward opponent's legs during grip transition to recover closed guard position
 
-- Bridge and turn to disrupt S Mount angle, then extract trapped arm and recover to half guard or mount bottom
+- Before the rotation begins, bridge and turn to disrupt the S Mount angle, then extract trapped arm and recover to half guard or mount bottom
 
 - Pull trapped arm back aggressively during opponent's grip change and immediately frame to create distance
 
@@ -286,7 +286,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 **Kimura to Armbar Chain**: Using the Kimura grip threat to force opponent to straighten their arm, then immediately transitioning to armbar finish as they extend (When to use: When opponent has strong rotational defense and begins extending arm to relieve Kimura pressure)
 
 
-**Belly-Down Kimura Transition**: Stepping over to belly-down position while maintaining figure-four grip to finish with gravity-assisted rotation when standard S Mount finish stalls (When to use: When opponent is strong enough to resist rotation from standard S Mount angle and you need additional leverage)
+**Belly-Down Kimura Transition**: Stepping over to belly-down position while maintaining figure-four grip and turning slowly from there when the standard S Mount finish stalls, with your weight on your knees and not on the arm (When to use: When opponent is strong enough to resist rotation from standard S Mount angle and you need additional leverage)
 
 
 

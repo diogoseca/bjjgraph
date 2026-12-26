@@ -217,7 +217,7 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Pressure",
-        "description": "Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. Monitor constantly for tap signals - calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission.",
+        "description": "Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. At firm resistance, hold there and wait for the tap: calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission.",
         "timing": "5-7 seconds minimum"
       },
       {
@@ -243,7 +243,7 @@
       {
         "counter": "Tucking their heel tight to their hamstring defensively",
         "effectiveness": "Low",
-        "your_response": "This actually helps your submission. If they tuck their own heel, they're doing part of your work. Simply maintain your shin wedge and add hip pressure - their defensive tuck often accelerates the tap as it increases compression.",
+        "your_response": "This actually helps your submission. If they tuck their own heel, they're doing part of your work. Keep your shin wedge and add nothing while they tuck - their own fold already increases the compression.",
         "targets_outcome": "game-over"
       },
       {
@@ -255,7 +255,7 @@
       {
         "counter": "Flexing calf muscle and resisting compression",
         "effectiveness": "Low",
-        "your_response": "Maintain steady pressure without increasing intensity. Flexing the calf muscle actually increases fatigue and makes the muscle more susceptible to compression. Wait 3-5 seconds for muscle fatigue, then progressively increase pressure. Do not spike the submission in response to muscular resistance.",
+        "your_response": "Hold where you are and add nothing: the flexed calf is the first firm resistance. When the muscle tires it gives all at once, and more pressure would land on the calf and the knee. If no tap comes, change to another attack.",
         "targets_outcome": "game-over"
       }
     ],
@@ -268,7 +268,7 @@
       {
         "error": "Jerking or spiking the heel pull instead of progressive application",
         "consequence": "Can cause immediate muscle rupture before opponent can tap; creates training injuries and breaks trust with partners",
-        "correction": "Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression. Monitor your training partner's face and breathing for distress signals."
+        "correction": "Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression until the first firm resistance. Hold there and wait for the tap; a sound of distress is a tap."
       },
       {
         "error": "Losing upper body control while focusing on the leg attack",
@@ -320,7 +320,7 @@
       {
         "phase": "Phase 5: Competition Simulation",
         "focus": "Entry-to-finish sequences under full resistance",
-        "description": "Begin from neutral positions (standing, open guard, turtle). Work the complete chain: establish truck position from various entries, identify calf slicer opportunity, execute with full chain awareness. Partner provides competition-level resistance. Develop the ability to recognize when truck position presents itself organically during rolling and capitalize with the calf slicer or its transitions. Track finish rates and identify which defensive reactions you struggle to counter."
+        "description": "Begin from neutral positions (standing, open guard, turtle). Work the complete chain: establish truck position from various entries, identify calf slicer opportunity, execute with full chain awareness. Partner provides competition-level resistance. Develop the ability to recognize when truck position presents itself organically during rolling and capitalize with the calf slicer or its transitions. Track finish rates and identify which defensive reactions you struggle to counter. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -341,7 +341,7 @@
       },
       {
         "question": "What are the three main calf slicer injury risks, and why is progressive application critical?",
-        "answer": "The three primary risks are calf muscle tear, posterior knee ligament (PCL) damage, and compartment syndrome from extreme compression. Specifically: (1) tear or rupture of the gastrocnemius/soleus from excessive compression force, (2) posterior knee ligament damage, particularly to the PCL, from hyperflexion under load, and (3) compartment syndrome from extreme muscle compression causing swelling within the fascial compartment. Progressive application over 5-7 seconds is critical because muscle and nerve tissue need time to signal distress to the brain; sudden, explosive application can cause tissue damage before pain signals register, meaning the opponent taps after injury has already occurred rather than before. Slow application allows the pain response to build proportionally with the mechanical stress, ensuring the tap occurs before the tissue failure threshold is reached.",
+        "answer": "The three primary risks are calf muscle tear, posterior knee ligament (PCL) damage, and compartment syndrome from extreme compression. Specifically: (1) tear or rupture of the gastrocnemius/soleus from excessive compression force, (2) posterior knee ligament damage, particularly to the PCL, from hyperflexion under load, and (3) compartment syndrome from extreme muscle compression causing swelling within the fascial compartment. Progressive application over 5-7 seconds is critical because the tissue can be damaged before pain signals register: a tap that waits for pain comes too late. Slow application gives your partner time to tap as soon as the slicer is locked, and gives you time to stop.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -416,7 +416,7 @@
       },
       {
         "question": "Truck calf slicer: as they straighten the leg, which cues say abandon versus keep pressure?",
-        "answer": "Shin position is the critical indicator: if your shin slides off the calf muscle belly, abandon the finish and transition immediately. Abandon when their leg is gaining extension rapidly despite your hip pressure, you feel your shin sliding off the calf muscle belly toward the achilles, or maintaining the position requires sacrificing upper body control. Continue with pressure when their leg extension is slow and labored (indicating fatigue), your shin remains positioned across the calf muscle belly, and you can increase hip drive to counter their extension. If the shin is sliding off target, the submission is lost regardless of how much force you apply — the moment you recognize it moving off the muscle belly, transition to Twister or Banana Split rather than chasing a mechanically compromised finish.",
+        "answer": "Shin position is the critical indicator: if your shin slides off the calf muscle belly, abandon the finish and transition immediately. Abandon when their leg is gaining extension rapidly despite your hip pressure, you feel your shin sliding off the calf muscle belly toward the achilles, or maintaining the position requires sacrificing upper body control. Keep the lock, without adding pressure, when their leg extension is slow, your shin remains positioned across the calf muscle belly, and your hips can hold the fold where it is. If the shin is sliding off target, the submission is lost regardless of how much force you apply — the moment you recognize it moving off the muscle belly, transition to Twister or Banana Split rather than chasing a mechanically compromised finish.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -430,19 +430,20 @@
         "answer_line": "Shin slips off calf, bail out"
       },
       {
-        "question": "Why must calf slicer application always stay slower in training than in competition?",
-        "answer": "Training application must always keep the 5-7 second progressive window; only actual competition justifies full-speed application. In competition, the calf slicer can be applied at full speed once the position is secured, with the understanding that the opponent accepts competition-level risk. The difference exists because: (1) training partners didn't sign up for competition-level injury risk during regular practice, (2) repeated high-speed applications create cumulative muscle damage even without acute injury, (3) a reputation as a safe training partner is essential for long-term development, and (4) learning precise mechanics requires slow application anyway. Even in competition-simulation rounds, maintain training speed — training should always prioritize partner safety over submission completion rates.",
+        "question": "What may be faster in competition than in training with a calf slicer?",
+        "answer": "Only the entry may be quicker. The squeeze itself is no faster in competition: it takes at least 5-7 seconds there too, and stops at the first firm resistance. In training everything stays slow, the entry too, because: (1) training partners didn't sign up for competition-level injury risk during regular practice, (2) repeated high-speed applications create cumulative muscle damage even without acute injury, (3) a reputation as a safe training partner is essential for long-term development, and (4) learning precise mechanics requires slow application anyway. Even in competition-simulation rounds, maintain training speed — training should always prioritize partner safety over submission completion rates.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
-            "Partners expect comp-level risk",
-            "Drill pace should mirror matches"
+            "The squeeze, once the lock is on",
+            "The last bit, after they resist"
           ],
           "trap": [
-            "Snap it on to test toughness"
+            "All of it, a match is a match"
           ]
         },
-        "answer_line": "Training keeps the 5-7s ramp"
+        "answer_line": "Only the entry, never the squeeze",
+        "id": "f771c78d"
       },
       {
         "question": "How do you recognize compartment syndrome after a calf slicer, and what is the correct response?",
@@ -553,7 +554,7 @@
       },
       {
         "action": "Clear the boot (attacker's foot on your hip) to destabilize truck control",
-        "when_to_use": "When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly",
+        "when_to_use": "When you have at least one hand free and the shin wedge is not yet locked in - this is a preventive defense that removes the positional foundation rather than fighting the submission directly",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
         "risk": "Reaching for the boot with your hand temporarily reduces your ability to defend upper body attacks and may expose your neck if attacker transitions to choke"
@@ -567,8 +568,8 @@
       }
     ],
     "escape_paths": [
-      "Straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
-      "Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck",
+      "Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
+      "Before the shin wedge is locked in, roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck",
       "Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard"
     ],
     "favorable_outcomes": [
@@ -578,7 +579,7 @@
       },
       {
         "outcome": "Half Guard/Bottom",
-        "how": "Successfully roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established"
+        "how": "Before the shin wedge is locked in, roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established"
       }
     ],
     "common_errors": [
@@ -671,7 +672,7 @@
       },
       {
         "question": "Calf slicer partly set from truck: what defensive sequence gives the best chance of escape?",
-        "answer": "The optimal defensive sequence is: (1) Immediately begin extending your trapped leg with controlled force to prevent full compression from being established, (2) Simultaneously tuck your chin and protect your far arm against your body to prevent the Twister transition that leg extension enables, (3) Use your free hand to fight the attacker's heel grip - if you can strip their grip on your heel, the compression mechanism is broken even if the shin wedge remains, (4) Work to clear the boot pressure on your hip with whatever hand becomes available, (5) Once boot is cleared and leg is extended, use the improved hip mobility to rotate back to neutral alignment, and (6) Extract your leg from the remaining entanglement and recover to half guard or turtle. This sequence addresses threats in order of urgency: immediate submission, secondary submission transition, positional control, and finally position recovery.",
+        "answer": "The optimal defensive sequence is: (1) Immediately begin extending your trapped leg with controlled force to prevent full compression from being established, (2) Simultaneously tuck your chin and protect your far arm against your body to prevent the Twister transition that leg extension enables, (3) Use your free hand to fight the attacker's heel grip - if you can strip their grip on your heel, the compression mechanism is broken even if the shin wedge remains, (4) Work to clear the boot pressure on your hip with whatever hand becomes available, (5) Once boot is cleared and leg is extended, use the improved hip mobility to rotate back to neutral alignment, and (6) Extract your leg from the remaining entanglement and recover to half guard or turtle. If the leg does not start to straighten at the first try, or your heel is pinned to your hamstring, stop there and tap. This sequence addresses threats in order of urgency: immediate submission, secondary submission transition, positional control, and finally position recovery.",
         "safety_critical": false,
         "answer_line": "Extend, guard neck, strip grip",
         "distractors": {
@@ -699,7 +700,7 @@
       {
         "phase": "Phase 3: Escape Sequencing Under Pressure",
         "focus": "Complete escape paths from partial and full calf slicer",
-        "description": "Partner applies the calf slicer at 50-70% resistance from various stages (early setup, partial compression, near-full lock). Defender practices the full escape sequence: address submission, protect against Twister, clear boot, recover position. Develop decision-making about when to straighten versus when to roll versus when to tap. Partner alternates between holding the slicer and transitioning to Twister to train the dilemma defense."
+        "description": "Partner sets the calf slicer at various stages (early setup, shin wedged, near-full lock) and holds it there without pressing; from the near-full lock you tap. Defender practices the full escape sequence: address submission, protect against Twister, clear boot, recover position. Develop decision-making about when to straighten versus when to roll versus when to tap. Partner alternates between holding the slicer and transitioning to Twister to train the dilemma defense."
       },
       {
         "phase": "Phase 4: Live Positional Defense",
@@ -712,7 +713,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Double Calf Slicer from Truck",
-      "description": "Advanced variation where you trap both of opponent's legs in a figure-four configuration and apply calf compression to both legs simultaneously. Your bottom leg's shin goes behind both calves while you pull both heels toward their hamstrings. Extremely high compression and very difficult to defend, but requires exceptional flexibility and control.",
+      "description": "Advanced variation where you trap both of opponent's legs in a figure-four configuration and apply calf compression to both legs simultaneously. Your bottom leg's shin goes behind both calves while you pull both heels toward their hamstrings. With both legs caught they cannot kick free and the compression is extremely high, so press even more slowly, stop at the first firm resistance, and hold there for the tap. It requires exceptional flexibility and control.",
       "when_to_use": "Against extremely flexible opponents who can defend single calf slicers by straightening one leg. Also effective in no-gi when opponent is slippery and standard truck control is difficult to maintain."
     },
     {

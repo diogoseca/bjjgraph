@@ -45,13 +45,13 @@ description: "From bottom Half Guard, your Kimura can finish, sweep or take the 
     {
       "@type": "HowToStep",
       "name": "Create Shoulder Rotation Decision Point",
-      "text": "Begin applying slow, controlled rotation to their shoulder by pulling their wrist toward their back while keeping their elbow stationary near their ribs. In training, this rotation should be extremely progressive (3-5 seconds). The opponent faces a trilemma: defend the Kimura (exposing their back), base out with their free hand (opening sweep), or roll with the pressure (entering the submission sequence). Monitor their reactions carefully.",
+      "text": "Begin applying slow, controlled rotation to their shoulder by pulling their wrist toward their back while keeping their elbow stationary near their ribs. This rotation should be extremely progressive (3-5 seconds). The opponent faces a trilemma: defend the Kimura (exposing their back), base out with their free hand (opening sweep), or roll with the pressure (entering the submission sequence). Monitor their reactions carefully.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Finish or Transition Based on Defense",
-      "text": "If opponent remains stationary and doesn't tap: continue rotation until they tap (in training, stop at 70-80% rotation). If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control or continuing submission in the scramble.",
+      "text": "If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control. Do not turn the arm while you both roll.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "From bottom Half Guard, your Kimura can finish, sweep or take the 
       "name": "Kimura: how long should shoulder rotation take in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. Competition speed is faster but should never involve jerking motions."
+        "text": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. In competition too the turn stays this slow."
       }
     },
     {
@@ -255,7 +255,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 - **Control before submission** - Establish figure-four grip and positional control before applying rotational pressure
 - **Hip connection** - Maintain hip-to-hip connection to prevent opponent from rolling forward and escaping
 - **Elbow isolation** - Keep opponent's elbow tight to their body and away from mat to prevent posting
-- **Progressive rotation** - Apply shoulder rotation gradually in training, allowing partner time to recognize danger
+- **Progressive rotation** - Apply shoulder rotation gradually, allowing partner time to recognize danger
 - **Multiple threat integration** - Use Kimura as entry point for sweeps, back takes, and submission chains
 - **Grip hierarchy** - Prioritize figure-four completion over positional advancement until grip is secure
 - **Weight distribution** - Shift weight to prevent opponent's hip escape while maintaining submission control
@@ -292,8 +292,8 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 2. **Create Space and Swim Figure-Four**: Create a small frame with your underhook side elbow against their hip while pulling their wrist across your centerline. This generates the space needed to swim your underhook hand through and grab your own wrist, completing the figure-four grip. The opponent's arm should form roughly a 90-degree angle at the elbow. Ensure their elbow stays tight to their body (not posting on mat) which maintains vulnerability. (Timing: 2-3 seconds)
 3. **Secure Figure-Four and Hip Connection**: Lock in the figure-four grip configuration with your palm-to-palm or wrist-to-wrist connection. Simultaneously close distance and reconnect your chest to their chest, eliminating space they could use to roll forward. Your half guard legs should be actively controlling their trapped leg. This hip-to-hip connection is critical - without it, they can granby roll forward and escape before you can apply pressure. (Timing: 1-2 seconds)
 4. **Walk Shoulders to Perpendicular Angle**: Using small hip movements and shoulder walking, begin to angle your body perpendicular to your opponent (creating an 'L' shape with your bodies). This changes the angle of attack on their shoulder joint and prepares multiple finishing options. Keep their elbow isolated close to their ribs throughout this movement. If they resist by driving into you, this creates the back take opportunity; if they pull away, it opens the sweep. (Timing: 2-3 seconds)
-5. **Create Shoulder Rotation Decision Point**: Begin applying slow, controlled rotation to their shoulder by pulling their wrist toward their back while keeping their elbow stationary near their ribs. In training, this rotation should be extremely progressive (3-5 seconds). The opponent faces a trilemma: defend the Kimura (exposing their back), base out with their free hand (opening sweep), or roll with the pressure (entering the submission sequence). Monitor their reactions carefully. (Timing: 3-5 seconds progressive application)
-6. **Finish or Transition Based on Defense**: If opponent remains stationary and doesn't tap: continue rotation until they tap (in training, stop at 70-80% rotation). If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control or continuing submission in the scramble. (Timing: Variable based on opponent response)
+5. **Create Shoulder Rotation Decision Point**: Begin applying slow, controlled rotation to their shoulder by pulling their wrist toward their back while keeping their elbow stationary near their ribs. This rotation should be extremely progressive (3-5 seconds). The opponent faces a trilemma: defend the Kimura (exposing their back), base out with their free hand (opening sweep), or roll with the pressure (entering the submission sequence). Monitor their reactions carefully. (Timing: 3-5 seconds progressive application)
+6. **Finish or Transition Based on Defense**: If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control. Do not turn the arm while you both roll. (Timing: Variable based on opponent response)
 
 
 </section>
@@ -318,7 +318,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 <p class="section-subtitle">How might your opponent defend against Kimura from Half Guard?</p>
 
 - **Opponent grabs their own belt or gi pants to prevent figure-four completion** (Effectiveness: High) - Your Response: Control their wrist first with both hands, break the defensive grip by extending their arm away from their body, then quickly swim your figure-four through before they can re-grip → Leads to [[Positions/Half Guard]]
-- **Opponent rolls forward over their trapped shoulder to escape rotational pressure** (Effectiveness: Medium) - Your Response: Maintain figure-four grip throughout their roll, release half guard, and follow them to their back. You'll arrive in turtle or back control with Kimura grip still intact. This often leads to the back take or armbar transition → Leads to [[game-over]]
+- **Opponent rolls forward over their trapped shoulder to escape rotational pressure** (Effectiveness: Medium) - Your Response: Keep the figure-four grip closed through their roll without turning the arm, release half guard, and follow them to their back. You'll arrive in turtle or back control with Kimura grip still intact. This often leads to the back take or armbar transition → Leads to [[game-over]]
 - **Opponent posts free hand on mat and drives weight through it to prevent rotation** (Effectiveness: Low) - Your Response: Use their posted hand as a pivot point to execute the Kimura sweep. Hip escape to create angle, use your legs to elevate their trapped side, and sweep them over their posted arm to achieve top position while maintaining the Kimura grip → Leads to [[game-over]]
 - **Opponent pulls their elbow tight to their body and hunches forward to minimize rotation range** (Effectiveness: Medium) - Your Response: This defensive posture often exposes their back. Transition to the back take by releasing your half guard, getting your bottom hook in, and securing seat belt control. Alternatively, use the Kimura grip to off-balance them and set up alternative submissions → Leads to [[game-over]]
 - **Opponent explosively withdraws their arm before figure-four is secured** (Effectiveness: High) - Your Response: If they successfully pull their arm free early, transition immediately to alternative attacks like the guillotine (if their head is low) or re-establish half guard control and restart the sequence. Prevention is better: secure wrist control early and don't commit to figure-four until proper setup → Leads to [[Positions/Closed Guard]]
@@ -335,7 +335,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 ### 1. Applying sudden or jerking rotation to the shoulder joint
 
 - **Consequence**: High risk of causing rotator cuff tear, shoulder dislocation, or labral damage. This is the most dangerous error in Kimura execution
-- **Correction**: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition, faster application is acceptable but never jerking motions
+- **Correction**: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition too the turn stays slow and stops at the first firm resistance
 
 ### 2. Losing hip connection while attempting the submission
 
@@ -359,7 +359,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 ### 6. Forcing the submission when opponent is defending correctly
 
-- **Consequence**: Wastes energy, creates stalemate, and ignores available transition opportunities. In training, risks injury if you force too hard
+- **Consequence**: Wastes energy, creates stalemate, and ignores available transition opportunities. Risks injury if you force too hard
 - **Correction**: The Kimura from half guard is a branching system. If submission is defended, flow to the sweep, back take, or armbar based on their specific defense. Don't fixate on one finish
 
 

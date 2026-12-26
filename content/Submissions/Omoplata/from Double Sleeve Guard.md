@@ -65,7 +65,7 @@ description: "The Omoplata from Double Sleeve Guard lets you choose which arm to
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Double Sleeve Guard",
-  "description": "The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply external rotation for a finish or sweep.",
+  "description": "The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply internal rotation for a finish or sweep.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Omoplata from Double Sleeve Guard lets you choose which arm to
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply external rotation for a finish or sweep.**
+**The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply internal rotation for a finish or sweep.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

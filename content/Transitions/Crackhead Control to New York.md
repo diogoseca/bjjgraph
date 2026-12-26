@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to New York | BJJ Technique | BJJ Graph"
-description: "Reaching New York from Crackhead Control requires preserving Mission Control, clearing an opposing hand to the mat with a Zombie pummel and closing the knee hug."
+description: "Crackhead Control to New York isolates one arm. From the bottom, a Zombie pummel clears the opponent's hand to the mat and a knee hug keeps it there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Reaching New York from Crackhead Control requires preserving Missi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to New York",
-  "description": "Reaching New York from Crackhead Control requires preserving Mission Control, clearing an opposing hand to the mat with a Zombie pummel and closing the knee hug.",
+  "description": "Crackhead Control to New York isolates one arm. From the bottom, a Zombie pummel clears the opponent\u0027s hand to the mat and a knee hug keeps it there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -168,7 +168,7 @@
         "targets_outcome": "Standing Position/Top"
       },
       {
-        "counter": "Whizzer control - opponent secures overhook on your far arm and drives downward pressure to prevent you from standing",
+        "counter": "Whizzer control - opponent secures overhook on your near arm and drives downward pressure to prevent you from standing",
         "effectiveness": "Medium",
         "your_response": "Use the whizzer against them by transitioning to outside position, switching to far side trip or dump, or converting to guard pull if standing finish is prevented",
         "targets_outcome": "Standing Position/Top"
@@ -473,8 +473,8 @@
         "risk": "If you sprawl too late after opponent has already captured the leg tightly, the sprawl wastes energy without freeing your leg and may actually help them by adding weight to their shoulder"
       },
       {
-        "action": "Whizzer defense with hip turn - secure a deep overhook on opponent's far arm while simultaneously turning your hips away from them and pushing their head down with your free hand",
-        "when_to_use": "When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their far arm is accessible.",
+        "action": "Whizzer defense with hip turn - secure a deep overhook on opponent's near arm while simultaneously turning your hips away from them and pushing their head down with your free hand",
+        "when_to_use": "When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their near arm is accessible.",
         "targets_outcome": "Standing Position/Top",
         "if_successful": "You prevent the takedown completion and can use the whizzer to circle behind for a back take, transition to a front headlock, or create enough separation to extract your leg and reset to standing",
         "risk": "Over-relying on the whizzer without hip movement allows the attacker to power through using their legs. The whizzer alone is not sufficient - it must be combined with hip rotation and weight distribution"

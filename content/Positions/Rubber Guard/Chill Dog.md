@@ -4,7 +4,7 @@
 
 ---
 title: "Chill Dog | BJJ Position Guide | BJJ Graph"
-description: "Chill Dog is a rubber-guard control reached after New York by clearing the head-side grip around the neck while keeping the trapped arm isolated and the controlling knee hugged close."
+description: "Chill Dog follows New York in Rubber Guard. The bottom player moves an arm around the opponent's head, keeps one of theirs trapped and hugs the raised knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Chill Dog is a rubber-guard control reached after New York by clea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chill Dog",
-  "description": "Chill Dog is a rubber-guard control reached after New York by clearing the head-side grip around the neck while keeping the trapped arm isolated and the controlling knee hugged close.",
+  "description": "Chill Dog follows New York in Rubber Guard. The bottom player moves an arm around the opponent\u0027s head, keeps one of theirs trapped and hugs the raised knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

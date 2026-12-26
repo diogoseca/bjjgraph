@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Leg Weave Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Backstep from Leg Weave uses the passer's woven arm and upper-body control to change the passing angle, clear the legs, and consolidate side control from above."
+description: "Control their upper body first in the Backstep from Leg Weave. Check that your free knee can turn, step behind for a new angle and remove the last barrier."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Leg Weave Attacker",
-  "description": "Backstep from Leg Weave uses the passer's woven arm and upper-body control to change the passing angle, clear the legs, and consolidate side control from above.",
+  "description": "Control their upper body first in the Backstep from Leg Weave. Check that your free knee can turn, step behind for a new angle and remove the last barrier.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -21,7 +21,7 @@ description: "The Collar Drag pulls their collar or neck across their centerline
     {
       "@type": "HowToStep",
       "name": "Establish collar and sleeve grips",
-      "text": "Secure a deep collar grip with your right hand (thumb inside collar, four fingers outside), reaching across to their left collar. Simultaneously grip their right sleeve at the wrist or triceps with your left hand. In no-gi, replace collar grip with cupping the back of their neck or head.",
+      "text": "Secure a deep collar grip with your right hand (thumb inside collar, four fingers outside), reaching across to their right collar. Simultaneously grip their right sleeve at the wrist or triceps with your left hand. In no-gi, replace collar grip with cupping the back of their neck or head.",
       "position": 1
     },
     {
@@ -33,7 +33,7 @@ description: "The Collar Drag pulls their collar or neck across their centerline
     {
       "@type": "HowToStep",
       "name": "Explosive collar pull across centerline",
-      "text": "Violently pull the collar grip across their body toward your left hip while simultaneously pushing or pulling their right arm in the opposite direction. The collar should move in a diagonal arc across their chest, rotating their upper body. Use your hips and core, not just your arms, to generate force.",
+      "text": "Violently pull the collar grip across their body toward your right hip while simultaneously pushing or pulling their right arm in the opposite direction. The collar should move in a diagonal arc across their chest, rotating their upper body. Use your hips and core, not just your arms, to generate force.",
       "position": 3
     },
     {
@@ -45,7 +45,7 @@ description: "The Collar Drag pulls their collar or neck across their centerline
     {
       "@type": "HowToStep",
       "name": "Clear the arm and circle to back",
-      "text": "Continue pulling the collar while releasing or redirecting their controlled arm downward and away. This clears the arm out of your path to their back. Circle your feet clockwise (if dragging to your left) while maintaining collar control, moving your chest toward their back. Your left hand can transition to gripping their far shoulder or lat.",
+      "text": "Continue pulling the collar while releasing or redirecting their controlled arm downward and away. This clears the arm out of your path to their back. Circle your feet clockwise (when you step to your left) while maintaining collar control, moving your chest toward their back. Your left hand can transition to gripping their far shoulder or lat.",
       "position": 5
     },
     {
@@ -265,11 +265,11 @@ The Collar Drag from the attacker's perspective is about converting grip advanta
 
 <p class="section-subtitle">How do you execute Collar Drag step by step?</p>
 
-1. **Establish collar and sleeve grips**: Secure a deep collar grip with your right hand (thumb inside collar, four fingers outside), reaching across to their left collar. Simultaneously grip their right sleeve at the wrist or triceps with your left hand. In no-gi, replace collar grip with cupping the back of their neck or head.
+1. **Establish collar and sleeve grips**: Secure a deep collar grip with your right hand (thumb inside collar, four fingers outside), reaching across to their right collar. Simultaneously grip their right sleeve at the wrist or triceps with your left hand. In no-gi, replace collar grip with cupping the back of their neck or head.
 2. **Create tension and load the grips**: Pull both grips slightly toward you to create tension in their upper body. This loading phase disguises your actual intention and causes them to pull back, which you will use to amplify your drag. Keep your elbows bent at approximately 90 degrees to maximize pulling power.
-3. **Explosive collar pull across centerline**: Violently pull the collar grip across their body toward your left hip while simultaneously pushing or pulling their right arm in the opposite direction. The collar should move in a diagonal arc across their chest, rotating their upper body. Use your hips and core, not just your arms, to generate force.
+3. **Explosive collar pull across centerline**: Violently pull the collar grip across their body toward your right hip while simultaneously pushing or pulling their right arm in the opposite direction. The collar should move in a diagonal arc across their chest, rotating their upper body. Use your hips and core, not just your arms, to generate force.
 4. **Step offline at 45-degree angle**: As you pull the collar, step your left foot outside and past their right foot at a 45-degree angle, moving your hips offline from their centerline. This footwork is critical—it gets your body off the line of their potential counter-attacks and positions you for the back take. Your right foot follows to maintain balanced stance.
-5. **Clear the arm and circle to back**: Continue pulling the collar while releasing or redirecting their controlled arm downward and away. This clears the arm out of your path to their back. Circle your feet clockwise (if dragging to your left) while maintaining collar control, moving your chest toward their back. Your left hand can transition to gripping their far shoulder or lat.
+5. **Clear the arm and circle to back**: Continue pulling the collar while releasing or redirecting their controlled arm downward and away. This clears the arm out of your path to their back. Circle your feet clockwise (when you step to your left) while maintaining collar control, moving your chest toward their back. Your left hand can transition to gripping their far shoulder or lat.
 6. **Secure back control or complete takedown**: As you achieve back angle, secure seat belt grip (one arm over shoulder, one under armpit) or establish standing back control with both arms wrapped around their torso. If they turn to face you, transition immediately to single leg finish or bodylock. If they drop to combat base or turtle, follow to mat and establish back control.
 
 
@@ -316,7 +316,7 @@ The Collar Drag from the attacker's perspective is about converting grip advanta
 ### 2. Failing to step offline at proper 45-degree angle, instead pulling straight back
 
 - **Consequence**: Opponent maintains ability to face you and counter; you end up in neutral position or worse, exposing yourself to their takedown attempts
-- **Correction**: Drill footwork separately: as you pull collar to your left, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward.
+- **Correction**: Drill footwork separately: as you pull collar to your right, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward.
 
 ### 3. Releasing grips too early before securing back position or follow-up control
 

@@ -39,7 +39,7 @@ description: "Defend against the Kimura from overhook control. Recognition cues,
     {
       "@type": "HowToStep",
       "name": "Turn your entire body toward the attacker to reduce the rotational angle on your shoulder",
-      "text": "When the figure-four is already established and rotational pressure has begun—this is a last-resort defense before tapping If successful: Reduces the rotational angle enough to buy time for grip fighting or creates a back-exposure opportunity where the attacker must choose between Kimura and back take",
+      "text": "When the figure-four is already established but the arm is not being turned yet. It is one try: once the turn begins, tap If successful: Reduces the rotational angle enough to buy time for grip fighting or creates a back-exposure opportunity where the attacker must choose between Kimura and back take",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the Kimura from overhook control. Recognition cues,
       "name": "What defensive options are available at each stage of the Kimura from Overhook Control attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the grip switch: strip the overhook armpit seal and free your arm entirely. During the grip switch: exploit the momentary control loss to retract your arm and pull guard. After figure-four establishment: pin your wrist to your hip, straighten your arm, or turn your body toward the attacker. Once rotational pressure begins: body rotation is your only option, and if pressure cannot be stopped through positioning, tap immediately. Each successive stage offers fewer and less effective defensive options."
+        "text": "Before the grip switch: strip the overhook armpit seal and free your arm entirely. During the grip switch: exploit the momentary control loss to retract your arm and pull guard. After figure-four establishment: pin your wrist to your hip, straighten your arm, or turn your body toward the attacker. Once rotational pressure begins: tap immediately. Each successive stage offers fewer and less effective defensive options."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the Kimura from overhook control. Recognition cues,
       "name": "What is the danger of attempting to power out of the Kimura once the figure-four is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Powering out of a locked figure-four accelerates shoulder damage because you are fighting against a lever system that multiplies the attacker's force. Your arm muscles cannot overcome the mechanical advantage of their figure-four grip combined with hip rotation and bodyweight. The struggle itself applies uncontrolled forces to your rotator cuff, shoulder capsule, and labrum. Instead of powering out, use body positioning to reduce the angle, or tap immediately if the pressure is increasing and positional adjustment is not working."
+        "text": "Powering out of a locked figure-four accelerates shoulder damage because you are fighting against a lever system that multiplies the attacker's force. Your arm muscles cannot overcome the mechanical advantage of their figure-four grip combined with hip rotation and bodyweight. The struggle itself applies uncontrolled forces to your rotator cuff, shoulder capsule, and labrum. Instead of powering out, use body positioning to reduce the angle before the arm is turned, and tap immediately once the pressure begins."
       }
     }
   ]
@@ -287,7 +287,7 @@ Defending against the Kimura from Overhook Control demands early recognition of 
 
 ### 4. Turn your entire body toward the attacker to reduce the rotational angle on your shoulder
 
-- **When to use**: When the figure-four is already established and rotational pressure has begun—this is a last-resort defense before tapping
+- **When to use**: When the figure-four is already established but the arm is not being turned yet. It is one try: once the turn begins, tap
 - **Targets**: [[Positions/Overhook Control]]
 - **If successful**: Reduces the rotational angle enough to buy time for grip fighting or creates a back-exposure opportunity where the attacker must choose between Kimura and back take
 - **Risk**: Turning toward the attacker exposes your back and may give them a back take if they release the Kimura to pursue positional advancement
@@ -369,8 +369,8 @@ Partner establishes overhook and slowly walks through the Kimura entry at 10% sp
 **Phase 2: Grip Denial Drilling** - Preventing figure-four establishment during the grip switch
 Partner attempts the grip switch at increasing speeds while you practice elbow pinning, wrist rotation, and arm retraction. Start at 30% resistance and increase to 70%. Focus on timing your defensive response to the exact moment of the grip switch rather than defending preemptively or reactively.
 
-**Phase 3: Escape From Locked Position** - Escaping or surviving when the figure-four is already established
-Partner starts with the figure-four locked. Practice body rotation, guard pulling, and wrist extraction techniques against progressive resistance. Include tap timing drills where you practice recognizing when escape is no longer possible and tapping before pressure becomes dangerous.
+**Phase 3: Escape From Locked Position** - Escaping when the figure-four is already established, and tapping in time
+Partner starts with the figure-four locked and turns nothing. Practice body rotation, guard pulling, and wrist extraction techniques against progressive resistance. Include tap timing drills where you practice recognizing when escape is no longer possible and tapping before pressure becomes dangerous.
 
 **Phase 4: Live Defense Integration** - Defending the complete sequence in positional sparring
 Start positional rounds in overhook control bottom. Defend the full attack sequence including chains to Darce, Anaconda, and back takes. Practice making defensive decisions in real time against fully resisting partners. Track which defensive responses work most consistently and refine your primary defense.

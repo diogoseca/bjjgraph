@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Leg Knot Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Reversal from Leg Knot as the bottom player. Systematic sweep technique using leg entanglement dynamics to achieve mount from a compromised bottom position."
+description: "Your caught leg is the pivot in the Reversal from Leg Knot. Hide your heel and strip their grip first, plant your free foot, then turn and drive into Mount."
 ---
 
 
@@ -107,7 +107,7 @@ description: "Execute the Reversal from Leg Knot as the bottom player. Systemati
       "name": "Your opponent posts their hand to prevent the sweep mid-attempt - how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Redirect your sweeping direction toward the posting arm side to load their arm with your body weight, or immediately switch to a secondary sweep angle that bypasses the post. Alternatively, use the momentum of your hip rotation to transition to guard recovery or counter-entanglement rather than fighting a stalled sweep that wastes energy and timing."
+        "text": "Do not roll on over the hand: a straight arm that takes your weight and theirs can break. Switch to a sweep angle toward the side without a hand, or take the wrist off the mat first. Alternatively, use the momentum of your hip rotation to transition to guard recovery or counter-entanglement rather than fighting a stalled sweep that wastes energy and timing."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Execute the Reversal from Leg Knot as the bottom player. Systemati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Leg Knot Attacker",
-  "description": "Execute the Reversal from Leg Knot as the bottom player. Systematic sweep technique using leg entanglement dynamics to achieve mount from a compromised bottom position.",
+  "description": "Your caught leg is the pivot in the Reversal from Leg Knot. Hide your heel and strip their grip first, plant your free foot, then turn and drive into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -266,7 +266,7 @@ Executing the Reversal from Leg Knot requires precise timing, mechanical underst
 
 <p class="section-subtitle">How might your opponent counter Reversal from Leg Knot?</p>
 
-- **Opponent posts free hand on mat to resist rotational sweep force** (Effectiveness: High) - Your Response: Redirect sweeping direction toward the posting arm side to load their arm with your body weight, or switch to secondary sweep angle that bypasses the post entirely. → Leads to [[Positions/Leg Knot]]
+- **Opponent posts free hand on mat to resist rotational sweep force** (Effectiveness: High) - Your Response: Do not load that arm with your body weight: a straight arm can break. Switch to a sweep angle toward the side without a hand, or take the wrist off the mat first. → Leads to [[Positions/Leg Knot]]
 - **Opponent tightens leg entanglement and drops weight to neutralize hip rotation** (Effectiveness: Medium) - Your Response: Abandon the reversal and immediately transition to counter-entanglement options such as 50-50 Guard entry or reverse entanglement to Outside Ashi-Garami. → Leads to [[Positions/Leg Knot]]
 - **Opponent advances to Saddle configuration using the reversal movement's leg loosening** (Effectiveness: High) - Your Response: Immediately address the new positional threat by protecting heel and fighting the knee line crossing before opponent consolidates the Saddle. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Opponent releases leg control and establishes upper body crossface to flatten you** (Effectiveness: Medium) - Your Response: Use the freed leg to establish guard recovery frames since the opponent has voluntarily released the entanglement to prevent the sweep. → Leads to [[Positions/Leg Knot]]

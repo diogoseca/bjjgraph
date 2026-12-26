@@ -4,7 +4,7 @@
 
 ---
 title: "Carni Shoulder Lock | BJJ Submission | BJJ Graph"
-description: "Carni is a leg-assisted shoulder lock in which the bottom player retains the upper arm, controls the wrist, and adjusts the hip angle without forcing the knee or shoulder."
+description: "The Carni Shoulder Lock uses the legs from the bottom. A leg clamp holds the upper arm close, the hands keep the wrist, and a small turn loads the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni Shoulder Lock",
-  "description": "Carni is a leg-assisted shoulder lock in which the bottom player retains the upper arm, controls the wrist, and adjusts the hip angle without forcing the knee or shoulder.",
+  "description": "The Carni Shoulder Lock uses the legs from the bottom. A leg clamp holds the upper arm close, the hands keep the wrist, and a small turn loads the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

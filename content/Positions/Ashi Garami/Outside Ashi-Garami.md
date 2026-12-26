@@ -215,7 +215,7 @@ Outside Ashi-Garami exists as both an offensive attacking position (bottom persp
 
 - ❌ **Attempting to finish outside heel hook without proper hip angle or leg configuration**
   - Consequence: Submission lacks leverage and power, risks opponent escaping or countering, can injure opponent accidentally with improper mechanics
-  - ✅ Correction: Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate smoothly rather than explosively, tap early in training
+  - ✅ Correction: Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate slowly and only until the slack is gone, let go at once at the tap
 
 - ❌ **Ignoring opponent's free leg and allowing them to establish base**
   - Consequence: Opponent can post with free leg to stand or create angles for escape, reduces control effectiveness, allows opponent to pressure forward

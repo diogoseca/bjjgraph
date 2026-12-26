@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the leg extraction from truck to recover turtle position. Step-by-step guide covering ankle manipulation, hip rotation, and circular extraction mechanics for escaping the truck leg entanglement."
+description: "Leg Extraction from Truck works by turning the trapped leg, not pulling it. If they go for the calf slicer, straighten the leg at once, and tap if you cannot."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the leg extraction from truck to recover turtle position. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Truck Attacker",
-  "description": "Execute the leg extraction from truck to recover turtle position. Step-by-step guide covering ankle manipulation, hip rotation, and circular extraction mechanics for escaping the truck leg entanglement.",
+  "description": "Leg Extraction from Truck works by turning the trapped leg, not pulling it. If they go for the calf slicer, straighten the leg at once, and tap if you cannot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -116,7 +116,7 @@ description: "The Cross Collar Choke from Knee on Belly takes one collar grip, t
 
 The cross collar choke from knee on belly exploits the unique pressure dynamics of this dominant position to create collar grip opportunities unavailable from other starting points. The diaphragm compression from the knee forces the bottom player into immediate defensive reactions—pushing the knee, turning away, or reaching for frames—each of which opens the collar for grip insertion. This creates a feedback loop where the more the bottom player fights the positional pressure, the more vulnerable their neck becomes to the choke.
 
-Unlike the cross collar choke from mount or closed guard, the knee on belly variant benefits from a distinct gravitational advantage during the finish. As both collar grips are secured and the choking pressure begins, dropping weight from knee on belly into a low side control position dramatically increases the strangling force while simultaneously removing the opponent's primary escape route. The transition from high positional pressure to a low finishing position is what makes this variant particularly effective at intermediate and advanced levels.
+Unlike the cross collar choke from mount or closed guard, the knee on belly variant benefits from a distinct gravitational advantage during the finish. As both collar grips are secured and the choking pressure begins, settling slowly from knee on belly into a low side control position takes out the last slack while simultaneously removing the opponent's primary escape route. The transition from high positional pressure to a low finishing position is what makes this variant particularly effective at intermediate and advanced levels.
 
 The key strategic consideration is grip sequencing. The first grip must be deep and established during a moment of distraction—typically when the opponent reacts to the initial knee pressure. The second grip must be inserted rapidly before the opponent recognizes the threat. Training this submission develops sensitivity to defensive reactions under pressure and the ability to chain positional control into submission finishes.
 
@@ -220,7 +220,7 @@ The key strategic consideration is grip sequencing. The first grip must be deep 
 
 - **Insert Second Collar Grip**: As the opponent's hands commit to fighting the knee, immediately release your posting collar grip an...
 
-- **Drop Weight to Low Finishing Position**: With both grips secured, take your knee off the opponent's belly and slide it to the mat beside thei...
+- **Lower Yourself to Low Finishing Position**: With both grips secured, take your knee off the opponent's belly and slide it to the mat beside thei...
 
 - **Apply Progressive Choking Pressure**: Pull both elbows toward your own hips while expanding your chest outward. Your forearms should creat...
 
@@ -307,7 +307,7 @@ The key strategic consideration is grip sequencing. The first grip must be deep 
 **Guard Pass to Immediate Choke**: Establish the first collar grip during the guard pass sequence before settling into KOB. As you clear the legs and transition through side control to knee on belly, the first grip is already in place. Only the second grip needs to be inserted from KOB, cutting the attack time in half. (When to use: When you anticipate establishing KOB after a guard pass and want to minimize the opponent's defensive preparation time)
 
 
-**Drop-and-Finish Variation**: Set both collar grips from KOB with rapid sequencing, then immediately drop your full weight into low side control to finish. This explosive variation sacrifices the slow pressure build for speed and surprise, catching opponents who expect more time to mount their defense. (When to use: Against experienced defenders who are quick to strip grips—speed compensates for the shorter pressure window)
+**Drop-and-Finish Variation**: Set both collar grips from KOB with rapid sequencing, then drop into low side control to finish. Only the grips are fast here, catching opponents who expect more time to mount their defense: land without pulling on the collar, then build the choke as slowly as always. (When to use: Against experienced defenders who are quick to strip grips—speed compensates for the shorter pressure window)
 
 
 

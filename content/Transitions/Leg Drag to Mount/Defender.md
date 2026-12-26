@@ -211,7 +211,7 @@ From a strategic perspective, your best defense against the leg drag to mount ac
 - **When to use**: The moment you feel the opponent release leg control or begin lifting their far leg to step over—timing is critical, act on the first cue
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You recover half guard with knee shield established, completely nullifying the mount attempt and returning to a playable guard position
-- **Risk**: If timed too late, the passer's near knee is already across your belly and your knee shield gets trapped underneath, worsening your position
+- **Risk**: If timed too late, the passer's far leg is already across your belly and your knee shield gets trapped underneath, worsening your position
 
 ### 2. Frame on the passer's shoulder and hip with both arms while hip escaping away to create distance and prevent them from completing the step-over
 

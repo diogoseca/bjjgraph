@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Matrix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Sweep from Matrix in BJJ. Learn recognition cues, base adjustment techniques, grip fighting priorities, and counter-offensive strategies for the top Matrix position."
+description: "Hips rising and a pull on your belt announce the Sweep from Matrix. Drop your hips, spread your knees, strip those grips and sprawl forward to flatten them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and counter the Sweep from Matrix in BJJ. Learn recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Matrix Defender",
-  "description": "Defend and counter the Sweep from Matrix in BJJ. Learn recognition cues, base adjustment techniques, grip fighting priorities, and counter-offensive strategies for the top Matrix position.",
+  "description": "Hips rising and a pull on your belt announce the Sweep from Matrix. Drop your hips, spread your knees, strip those grips and sprawl forward to flatten them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -114,7 +114,8 @@ const BANNED_ON_BOOT = [
   /\/settings-ui\.js(\?|$)/,
   /\/mastery-gold\.js(\?|$)/,
   /\/belt-art\.js(\?|$)/,   // v1.401.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
-  /\/intro(-\w+)?\.js(\?|$)/,   // v1.427.0: the introduction, for a newcomer alone: measured by itself, in the last test of this file
+  /\/intro(-\w+)?\.js(\?|$)/,   // v1.430.0: the introduction, for a newcomer alone: measured by itself, in the last test of this file
+  /\/edge-line\.js(\?|$)/,   // v1.427.0: the marks for the linked dots out of sight, with it
 ]
 
 test("@curated a first-time visitor reaches a playable hand inside the payload budget", async ({
@@ -383,7 +384,7 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
 })
 
 /**
- * A NEWCOMER'S INTRODUCTION IS ON TOP OF THAT BILL, and only on theirs (v1.427.0). Its place is the first thing that lands, so its two files
+ * A NEWCOMER'S INTRODUCTION IS ON TOP OF THAT BILL, and only on theirs (v1.430.0). Its place is the first thing that lands, so its two files
  * come before the first hand: the core and the one telling this visitor is given, never another. The visit above has none (a browser under
  * remote control is given none unless it asks), so its figure is everybody else's. What a newcomer fetches besides is counted here, by name.
  */

@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer | BJJ Submission Family | BJJ Graph"
-description: "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. The calf and Achilles are crushed against that wedge until they tap."
+description: "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. That wedge can tear the calf before it hurts, so fold the leg slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Calf Slicer puts your shin behind their knee and folds the low
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Calf Slicer",
-  "description": "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. The calf and Achilles are crushed against that wedge until they tap.",
+  "description": "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. That wedge can tear the calf before it hurts, so fold the leg slowly.",
   "alternateName": ["Calf Crusher", "Calf Cutter"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

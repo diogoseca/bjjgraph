@@ -26,8 +26,8 @@ description: "Stopping a Single Leg Entry begins with stance, distance and grip 
     },
     {
       "@type": "HowToStep",
-      "name": "Whizzer defense with hip turn - secure a deep overhook on opponent's far arm while simultaneously turning your hips away from them and pushing their head down with your free hand",
-      "text": "When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their far arm is accessible. If successful: You prevent the takedown completion and can use the whizzer to circle behind for a back take, transition to a front headlock, or create enough separation to extract your leg and reset to standing",
+      "name": "Whizzer defense with hip turn - secure a deep overhook on opponent's near arm while simultaneously turning your hips away from them and pushing their head down with your free hand",
+      "text": "When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their near arm is accessible. If successful: You prevent the takedown completion and can use the whizzer to circle behind for a back take, transition to a front headlock, or create enough separation to extract your leg and reset to standing",
       "position": 2
     },
     {
@@ -255,9 +255,9 @@ From a strategic perspective, consistent single leg defense relies on making the
 - **If successful**: You stuff the takedown and establish front headlock control, creating opportunities for snap downs, go-behinds, guillotines, or darce chokes from a dominant upper body position
 - **Risk**: If you sprawl too late after opponent has already captured the leg tightly, the sprawl wastes energy without freeing your leg and may actually help them by adding weight to their shoulder
 
-### 2. Whizzer defense with hip turn - secure a deep overhook on opponent's far arm while simultaneously turning your hips away from them and pushing their head down with your free hand
+### 2. Whizzer defense with hip turn - secure a deep overhook on opponent's near arm while simultaneously turning your hips away from them and pushing their head down with your free hand
 
-- **When to use**: When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their far arm is accessible.
+- **When to use**: When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their near arm is accessible.
 - **Targets**: [[Positions/Standing Position]]
 - **If successful**: You prevent the takedown completion and can use the whizzer to circle behind for a back take, transition to a front headlock, or create enough separation to extract your leg and reset to standing
 - **Risk**: Over-relying on the whizzer without hip movement allows the attacker to power through using their legs. The whizzer alone is not sufficient - it must be combined with hip rotation and weight distribution

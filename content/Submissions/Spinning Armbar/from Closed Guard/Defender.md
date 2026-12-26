@@ -327,9 +327,9 @@ Defensive strategy follows a time-based hierarchy: prevent the initial arm isola
 
 <p class="section-subtitle">How do you escape Spinning Armbar from Closed Guard?</p>
 
-- Stack and drive forward to compress the attacker's hips flat to the mat, eliminating the hip elevation needed for extension, then walk your body around toward their head to extract the arm
+- While your arm is still bent, stack and drive forward to compress the attacker's hips flat to the mat, eliminating the hip elevation needed for extension, then walk your body around toward their head to extract the arm
 - Clasp your hands together in a defensive grip (gable grip or S-grip) to prevent arm extension, then use the connected grip to create time while you posture up and drive into the attacker to collapse their leg control
-- Hitchhiker escape by rotating your thumb toward the mat and turning your body to face the attacker, sliding your elbow free as you spin toward them and immediately establishing top pressure
+- While your elbow is still bent, hitchhiker escape by rotating your thumb toward the mat and turning your body to face the attacker, sliding your elbow free as you spin toward them and immediately establishing top pressure
 - Step over the attacker's head with your far leg, using the leg-over motion to create the angle needed to extract your arm while transitioning to side control
 
 
@@ -372,17 +372,17 @@ Follow the attacker's rotation and drive forward aggressively, using their commi
 ### 3. Trying to pull your arm straight back against the attacker's two-handed grip using raw strength
 
 - **Consequence**: Two hands gripping your arm with rotational momentum are nearly impossible to overcome with straight pulling force, resulting in wasted energy and a faster path to the submission
-- **Correction**: Instead of pulling straight back, rotate your arm by turning your elbow outward and your thumb toward the mat (hitchhiker principle). Combine arm rotation with full-body posture recovery to break free using angles rather than force.
+- **Correction**: Instead of pulling straight back, rotate your arm by turning your elbow outward and your thumb toward the mat (hitchhiker principle). Combine arm rotation with full-body posture recovery to break free using angles rather than force. Only while your arm is still bent; once it is straight, tap.
 
 ### 4. Turning away from the attacker after they land in armbar position, exposing your back
 
 - **Consequence**: Turning away gives the attacker additional leverage for the armbar finish and may also expose back take opportunities if they release the armbar
-- **Correction**: Always turn into the attacker when escaping a landed spinning armbar. Drive your shoulder toward their chest and walk around toward their head. Turning into them compresses their space and creates the angles you need for arm extraction.
+- **Correction**: Always turn into the attacker when escaping a landed spinning armbar, and only while your arm is still bent; once it is straight, tap. Drive your shoulder toward their chest and walk around toward their head. Turning into them compresses their space and creates the angles you need for arm extraction.
 
 ### 5. Panicking and attempting explosive jerky movements to free the arm during the spin
 
 - **Consequence**: Uncontrolled movements during the spinning phase can cause self-inflicted elbow injury as your arm jerks against the attacker's grip at awkward angles, and wastes the energy needed for systematic defense
-- **Correction**: Stay calm and focus on keeping your arm bent and connected to your body. Use controlled, purposeful movements - follow the rotation, stack forward, or posture up. Save explosive movement for a single committed escape attempt once you have identified your defensive option.
+- **Correction**: Stay calm and focus on keeping your arm bent and connected to your body. Use controlled, purposeful movements - follow the rotation, stack forward, or posture up. Make one committed escape attempt while the arm is still bent; once it is straight, tap.
 
 
 
@@ -398,13 +398,13 @@ Follow the attacker's rotation and drive forward aggressively, using their commi
 Partner slowly demonstrates the spinning armbar setup sequence while you practice identifying the grip patterns, posture breaks, and rotation initiation cues. Call out each recognition cue as you feel it. Then practice the immediate arm retraction and posture recovery response at slow speed. Perform 20-30 repetitions focusing purely on recognition and the earliest possible defensive response.
 
 **Phase 2: Defensive Technique Isolation** - Practicing each defensive option in isolation against cooperative partners
-Drill each defensive option separately: arm retraction and posture recovery, following the rotation, stacking defense after landing, and hitchhiker escape. Partner performs the spinning armbar at 30-40% speed while you practice one specific defense per round. 10-15 repetitions of each defense with focus on proper mechanics and timing.
+Drill each defensive option separately: arm retraction and posture recovery, following the rotation, stacking defense after landing, and hitchhiker escape. Partner performs the spinning armbar at 30-40% speed while you practice one specific defense per round. 10-15 repetitions of each defense with focus on proper mechanics and timing. Partner stops the moment the arm is straight; then tap.
 
 **Phase 3: Defensive Decision-Making Under Pressure** - Selecting the correct defense based on timing and the stage of the spinning armbar attack
-Partner performs the spinning armbar at 50-70% speed from various positions. Defender must read the situation and select the appropriate defense based on which phase of the attack they are in. Practice transitioning between defensive options when the first choice fails. Build the ability to chain defensive responses rather than committing to a single defense.
+Partner performs the spinning armbar at 50-70% speed from various positions. Defender must read the situation and select the appropriate defense based on which phase of the attack they are in. Practice transitioning between defensive options when the first choice fails. Build the ability to chain defensive responses rather than committing to a single defense. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defensive Sparring** - Defending spinning armbars during live rolling with full resistance
-Positional sparring starting from positions where spinning armbars are common (closed guard, mount attacks). Attacker works spinning armbars at full speed while defender applies trained defensive responses. Track which defenses succeed most frequently and which attack setups are hardest to defend. Refine recognition timing and defensive selection based on live results.
+Positional sparring starting from positions where spinning armbars are common (closed guard, mount attacks). Attacker spins at full speed but extends slowly and stops when the arm is straight, while defender applies trained defensive responses. Track which defenses succeed most frequently and which attack setups are hardest to defend. Refine recognition timing and defensive selection based on live results.
 
 
 

@@ -67,7 +67,7 @@ description: "When Spider Guard to Omoplata threatens your shoulder, pull the el
       "name": "Why not rip your arm out of a fully locked omoplata with strength?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata uses the opponent's entire leg and bodyweight to control your single arm, creating an extreme leverage disadvantage. Attempting to muscle the arm free not only exhausts your energy rapidly but often drives your shoulder deeper into the external rotation angle, accelerating the submission. The correct approach is to first neutralize their positional control by clearing hip hooks and belt grips, then use technique-based escapes like the forward roll or posture-up extraction to create the space needed for arm recovery."
+        "text": "The omoplata uses the opponent's entire leg and bodyweight to control your single arm, creating an extreme leverage disadvantage. Attempting to muscle the arm free not only exhausts your energy rapidly but often drives your shoulder deeper into the internal rotation angle, accelerating the submission. The correct approach is to first neutralize their positional control by clearing hip hooks and belt grips, then use technique-based escapes like the forward roll or posture-up extraction to create the space needed for arm recovery."
       }
     },
     {

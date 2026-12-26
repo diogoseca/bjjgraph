@@ -78,7 +78,7 @@ description: "Back Control Top keeps your chest tight to their back, feet inside
       "name": "What happens if you placing hooks too high near opponent's hips instead of deep inside their thighs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes The correct approach is: Insert hooks deep with feet crossing inside opponent's thighs near groin area, toes pointing outward for maximum control and hook retention"
+        "text": "Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes The correct approach is: Insert hooks deep with both feet inside opponent's thighs near groin area, never crossed, toes pointing outward for maximum control and hook retention"
       }
     },
     {
@@ -314,7 +314,7 @@ The attacking methodology from back control follows a layered approach. First, e
 ### 2. Placing hooks too high near opponent's hips instead of deep inside their thighs
 
 - ❌ **Consequence**: Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes
-- ✅ **Correction**: Insert hooks deep with feet crossing inside opponent's thighs near groin area, toes pointing outward for maximum control and hook retention
+- ✅ **Correction**: Insert hooks deep with both feet inside opponent's thighs near groin area, never crossed, toes pointing outward for maximum control and hook retention
 
 ### 3. Breaking harness grip prematurely to attack neck before establishing dominant positional control
 

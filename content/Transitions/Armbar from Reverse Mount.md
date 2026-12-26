@@ -174,7 +174,7 @@ The armbar from reverse mount integrates naturally into the reverse mount offens
 
 - **Swing far leg over opponent's upper body**: With the arm secured and angle established, swing your far leg over the opponent's chest, shoulder, ...
 
-- **Fall back while maintaining arm control**: With the leg over, lean back toward the opponent's head while pulling the controlled arm tight to yo...
+- **Fall back while maintaining arm control**: With the leg over, lean back square to the opponent's torso while pulling the controlled arm tight t...
 
 - **Pinch knees and center the arm**: Squeeze your knees tightly together around the opponent's upper arm, with their arm centered along y...
 
@@ -232,7 +232,7 @@ The armbar from reverse mount integrates naturally into the reverse mount offens
 
 - Attacker's hips begin to rotate or pivot on your chest, creating a grinding or sliding sensation as they change orientation
 
-- Sudden pulling force on your arm away from your body combined with the attacker leaning backward toward your head
+- Sudden pulling force on your arm away from your body combined with the attacker leaning backward away from your torso
 
 
 ### Defensive Options

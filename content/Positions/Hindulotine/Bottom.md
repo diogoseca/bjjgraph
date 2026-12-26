@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine Bottom | BJJ Position Guide | BJJ Graph"
-description: "Hindulotine bottom perspective: Hug the knee and turn onto the hip to create room for the arm path. Bring the elbow above the raised foot and the hand around the shoulder rather than forcing it straight through a closed gap."
+description: "In Hindulotine Bottom you hug your knee and turn onto the hip to make room. Bring your elbow above the raised foot and your hand around their shoulder."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Hindulotine bottom perspective: Hug the knee and turn onto the hip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine Bottom",
-  "description": "Hindulotine bottom perspective: Hug the knee and turn onto the hip to create room for the arm path. Bring the elbow above the raised foot and the hand around the shoulder rather than forcing it straight through a closed gap.",
+  "description": "In Hindulotine Bottom you hug your knee and turn onto the hip to make room. Bring your elbow above the raised foot and your hand around their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

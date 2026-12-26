@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Shoulder of Justice to Mount transition in BJJ. Learn recognition cues, frame insertion timing, and guard recovery techniques to prevent mount."
+description: "When Shoulder of Justice to Mount begins, the far leg has to lift. Slip your near knee between you as it crosses, or hip escape toward their legs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Shoulder of Justice to Mount transition in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice to Mount Defender",
-  "description": "Defend against the Shoulder of Justice to Mount transition in BJJ. Learn recognition cues, frame insertion timing, and guard recovery techniques to prevent mount.",
+  "description": "When Shoulder of Justice to Mount begins, the far leg has to lift. Slip your near knee between you as it crosses, or hip escape toward their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

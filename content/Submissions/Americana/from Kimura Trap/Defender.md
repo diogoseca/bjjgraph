@@ -333,7 +333,7 @@ Pull your trapped arm across your body to drag the attacker forward while simult
 ### 3. Waiting too long to tap when the shoulder rotation approaches its limit
 
 - **Consequence**: The shoulder joint can suffer serious injury including rotator cuff tears, labral damage, or dislocation before maximum pain is felt, especially during the fast Kimura-to-Americana redirect
-- **Correction**: Tap as soon as you feel meaningful rotational pressure on the shoulder that you cannot escape. In training, tap early and reset rather than risking a career-altering shoulder injury. There is no ego benefit worth a torn rotator cuff.
+- **Correction**: Tap as soon as the shoulder begins to turn and you cannot get out at once. In training, tap early and reset rather than risking a career-altering shoulder injury. There is no ego benefit worth a torn rotator cuff.
 
 ### 4. Bridging away from the attacker instead of into them during the escape attempt
 
@@ -357,10 +357,10 @@ Partner alternates between Kimura and Americana pressure directions at 20% inten
 Partner sets up Americana from Kimura Trap at 40% resistance. Defender practices each escape in isolation: arm straightening with immediate shrimp, bridge-and-turn with guard recovery, and cross-body arm pull to closed guard. 20 repetitions of each escape per side before combining them into reactive drilling.
 
 **Phase 3: Reactive Defense with Progressive Resistance** - Choosing the correct defense based on attack timing and position
-Partner applies the Kimura-to-Americana sequence at 60-80% resistance. Defender must read the attack stage and select the appropriate defense: straighten arm early, bridge mid-stage, or tap late. Partner varies timing and intensity. Track escape success rate and aim for 50%+ before advancing to live sparring.
+Partner applies the Kimura-to-Americana sequence at 60-80% resistance. Defender must read the attack stage and select the appropriate defense: straighten arm early, bridge mid-stage, and tap at once when the elbow is pinned and the arm turns. Partner varies timing and intensity. Track escape success rate and aim for 50%+ before advancing to live sparring.
 
 **Phase 4: Positional Sparring from Kimura Trap** - Defending the full Kimura Trap submission system under live conditions
-Full resistance positional sparring starting from Kimura Trap Top vs Bottom. Defender must survive both Kimura and Americana threats while working to escape or recover guard. 3-minute rounds with role switching. Track which submission catches you and adjust defensive priorities accordingly.
+Full resistance positional sparring starting from Kimura Trap Top vs Bottom. Defender works against both Kimura and Americana threats to escape or recover guard, and taps as soon as a turn cannot be stopped. 3-minute rounds with role switching. Track which submission catches you and adjust defensive priorities accordingly.
 
 
 

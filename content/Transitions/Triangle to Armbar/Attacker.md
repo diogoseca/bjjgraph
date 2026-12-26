@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face and extend as you fall back."
+description: "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face, lean back, extend slowly."
 ---
 
 
@@ -56,8 +56,8 @@ description: "Triangle to Armbar turns a defended choke into an arm attack. Take
     },
     {
       "@type": "HowToStep",
-      "name": "Fall back and extend hips for the finish",
-      "text": "Drop your weight back toward the mat while simultaneously pinching your knees together and lifting your hips upward into the opponent's elbow joint. Pull both hands toward your chest centerline while the leg across their face drives downward, preventing them from rolling forward. The hip elevation combined with the wrist pull creates the hyperextension force that generates the tap.",
+      "name": "Lean back, then straighten the arm slowly",
+      "text": "Lean back toward the mat with the arm still bent and your knees pinched together. Then bring both hands toward your chest centerline and lift your hips slowly, until the arm is straight or gives no more, while the leg across their face drives downward, preventing them from rolling forward. Hold there, wait for the tap and let go at once.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Triangle to Armbar turns a defended choke into an arm attack. Take
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar Attacker",
-  "description": "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face and extend as you fall back.",
+  "description": "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face, lean back, extend slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -296,7 +296,7 @@ The Triangle to Armbar transition represents one of the most fundamental and hig
 4. **Pivot hips perpendicular to opponent**: Swing your hips out to the side opposite the trapped arm, rotating your body until you are perpendicular to your opponent's torso. Use your free hand on the mat or their body for leverage during the pivot. Your leg that was across the back of their neck repositions across their face, while your other leg slides under their armpit to control the torso.
 5. **Secure arm across your centerline**: Pull the controlled arm tightly across your hips and centerline, transitioning from overhook to two-handed wrist or forearm control. Ensure the opponent's thumb points upward and their elbow is positioned above your hip line. Pinch your knees together around their shoulder to eliminate slack and prevent any arm retraction before you commit to the finish.
 6. **Establish leg control across head and chest**: Position your top leg (the one across their face) with your hamstring pressing firmly against their cheek, driving their head away. Your bottom leg hooks across their chest or under their far armpit. Both legs work together to prevent the opponent from sitting up, turning into the position, or stacking forward. Squeeze knees together for maximum control.
-7. **Fall back and extend hips for the finish**: Drop your weight back toward the mat while simultaneously pinching your knees together and lifting your hips upward into the opponent's elbow joint. Pull both hands toward your chest centerline while the leg across their face drives downward, preventing them from rolling forward. The hip elevation combined with the wrist pull creates the hyperextension force that generates the tap.
+7. **Lean back, then straighten the arm slowly**: Lean back toward the mat with the arm still bent and your knees pinched together. Then bring both hands toward your chest centerline and lift your hips slowly, until the arm is straight or gives no more, while the leg across their face drives downward, preventing them from rolling forward. Hold there, wait for the tap and let go at once.
 
 
 </section>
@@ -321,10 +321,10 @@ The Triangle to Armbar transition represents one of the most fundamental and hig
 <p class="section-subtitle">How might your opponent counter Triangle to Armbar?</p>
 
 - **Opponent stacks forward aggressively during the pivot** (Effectiveness: Medium) - Your Response: Use the forward momentum to transition to omoplata instead by releasing the far leg and swinging it over their back, or maintain triangle control and reset the angle before attempting the armbar again → Leads to [[Positions/Triangle Control]]
-- **Opponent pulls their arm back and attempts to posture up explosively** (Effectiveness: High) - Your Response: Tighten triangle squeeze immediately and break posture down with head control grips, then wait for their next defensive attempt before re-initiating the transition with better arm isolation → Leads to [[Positions/Triangle Control]]
-- **Opponent rolls through the armbar attempting to escape or reverse** (Effectiveness: Low) - Your Response: Maintain grip on the arm and follow the roll, either finishing the belly-down armbar in the new position or transitioning to back control as they expose their back during the roll → Leads to [[Positions/Armbar Control]]
+- **Opponent pulls their arm back and attempts to posture up explosively** (Effectiveness: High) - Your Response: Close your triangle again immediately and break posture down with head control grips, then wait for their next defensive attempt before re-initiating the transition with better arm isolation → Leads to [[Positions/Triangle Control]]
+- **Opponent rolls through the armbar attempting to escape or reverse** (Effectiveness: Low) - Your Response: Follow the roll holding the arm without straightening it, either finishing the belly-down armbar slowly once both of you are still or transitioning to back control as they expose their back during the roll → Leads to [[Positions/Armbar Control]]
 - **Opponent keeps elbow tight to their body preventing arm isolation** (Effectiveness: Medium) - Your Response: Return to triangle choke pressure to force a response, use gift wrap control on the near arm, or attack the opposite arm with a wrist lock or kimura grip if it becomes available → Leads to [[Positions/Triangle Control]]
-- **Opponent stands up to create distance and break the triangle configuration** (Effectiveness: High) - Your Response: Maintain triangle lock, hang your weight to break posture back down, or transition to mounted triangle if they elevate significantly, using gravity and body weight as your primary tools → Leads to [[Positions/Closed Guard]]
+- **Opponent stands up to create distance and break the triangle configuration** (Effectiveness: High) - Your Response: Underhook a leg so that they cannot lift you and break posture back down, or open the triangle and return to closed guard if they lift you off the mat → Leads to [[Positions/Closed Guard]]
 
 
 </section>

@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training. Never spike or jerk. Compression produces pain faster than most practitioners expect.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training. Never spike or jerk. Compression can tear the calf before pain gives a warning.",
     "tap_signals": [
       "Verbal tap strongly encouraged due to leg entanglement limiting hand mobility",
       "Physical hand tap on partner, their leg, or the mat",
@@ -159,7 +159,7 @@
       "Control the ankle with both hands to prevent the opponent from straightening or retracting their leg out of the compression",
       "Generate compression by extending hips forward while pulling the foot toward your chest, creating opposing forces against the shin fulcrum",
       "Chain the calf slicer with heel hook attempts to create genuine dilemmas where defending one attack exposes the other",
-      "Apply pressure gradually in training — the calf slicer produces pain faster than most opponents expect"
+      "Apply pressure gradually in training — the slicer can tear the calf before pain gives a warning"
     ],
     "setup_requirements": [
       "Established inside sankaku position with proper figure-four leg configuration around opponent's trapped leg",
@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply Controlled Finishing Pressure",
-        "description": "Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. Monitor your partner's response and release immediately upon any tap signal.",
+        "description": "Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. At firm resistance, hold there and wait for the tap, and release immediately when it comes.",
         "timing": "5-7 seconds minimum application in training — never spike or jerk the pressure"
       }
     ],
@@ -273,7 +273,7 @@
       {
         "phase": "Phase 2 — Transition Chain Drilling",
         "focus": "Heel hook to calf slicer flow",
-        "description": "Start by attacking the inside heel hook. When your partner defends by straightening or hiding their heel, transition to the calf slicer. Then reverse — start the calf slicer, and when they defend, transition back to heel hook. Build the automatic reaction to defensive patterns."
+        "description": "Start by attacking the inside heel hook. When your partner defends by bending the knee to hide their heel, transition to the calf slicer. Then reverse — start the calf slicer, and when they defend, transition back to heel hook. Build the automatic reaction to defensive patterns."
       },
       {
         "phase": "Phase 3 — Positional Sparring",
@@ -334,7 +334,7 @@
       },
       {
         "question": "How fast should you apply the calf slicer in training, and what happens if you go too fast?",
-        "answer": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer produces intense pain very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage.",
+        "answer": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer can do damage very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage.",
         "safety_critical": true,
         "answer_line": "Apply slow, 5-7 seconds steady",
         "distractors": {
@@ -349,7 +349,7 @@
       },
       {
         "question": "Your opponent rolls toward you to relieve calf slicer pressure — what submission becomes available?",
-        "answer": "When the opponent rolls toward you to change the compression angle, their heel typically rotates toward your centerline, directly exposing the inside heel hook. Follow their roll while maintaining hip connection and transition your hands from the ankle grip to a heel hook configuration. This creates the core dilemma of the position — escaping the calf slicer by rolling feeds the inside heel hook, and defending the heel hook by straightening feeds the calf slicer.",
+        "answer": "When the opponent rolls toward you to change the compression angle, their heel typically rotates toward your centerline, directly exposing the inside heel hook. Follow their roll while maintaining hip connection and transition your hands from the ankle grip to a heel hook configuration. This creates the core dilemma of the position — escaping the calf slicer by rolling feeds the inside heel hook, and defending the heel hook by keeping the knee bent feeds the calf slicer.",
         "safety_critical": false,
         "answer_line": "Roll exposes inside heel hook",
         "distractors": {

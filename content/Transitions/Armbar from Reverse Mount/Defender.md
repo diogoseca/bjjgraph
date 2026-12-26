@@ -216,7 +216,7 @@ Defending the armbar from reverse mount demands rapid recognition and immediate 
 - Attacker's weight shifts dramatically to one side, with noticeably more pressure on one side of your chest than the other
 - You feel the attacker's leg begin to lift off the mat on one side, reducing the knee pressure against your ribs on that side
 - Attacker's hips begin to rotate or pivot on your chest, creating a grinding or sliding sensation as they change orientation
-- Sudden pulling force on your arm away from your body combined with the attacker leaning backward toward your head
+- Sudden pulling force on your arm away from your body combined with the attacker leaning backward away from your torso
 
 
 </section>

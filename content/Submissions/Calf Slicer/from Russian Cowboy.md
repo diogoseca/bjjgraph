@@ -219,7 +219,7 @@ Strategically, the calf slicer serves as a powerful secondary attack from Russia
 
 - **Jerking or spiking the finish instead of applying gradual pressure**
   - Consequence: Risk of serious injury to training partner including calf tears, Achilles damage, or knee ligament injuries. Also makes the technique less controlled and easier to escape.
-  - Correction: Always extend hips slowly and steadily over 3-5 seconds. Think of it as a squeeze rather than a pop. In training, apply at no more than 50% speed.
+  - Correction: Always extend hips slowly and steadily over at least 5-7 seconds, in competition too. Think of it as a squeeze rather than a pop, and stop when the calf is fully compressed: hold there and wait for the tap.
 
 
 </section>
@@ -284,7 +284,7 @@ Strategically, the calf slicer serves as a powerful secondary attack from Russia
 **Truck Transition Entry**: Initiate the truck entry, and when opponent defends by preventing full leg lace, redirect to the calf slicer using the partial entanglement already achieved during the truck attempt. (When to use: When opponent successfully blocks the full truck entry but leaves their leg partially controlled)
 
 
-**Flattening Calf Slicer**: Drive opponent flat to the mat from Russian Cowboy, then use your body weight and the mat as additional compression surfaces while threading the shin behind their knee. (When to use: Against opponents who flatten out to relieve hook pressure, inadvertently exposing the calf slicer angle)
+**Flattening Calf Slicer**: Drive opponent flat to the mat from Russian Cowboy, then use your body weight and the mat as additional compression surfaces while threading the shin behind their knee. All your weight is behind it, so press slowly and stop at the first firm resistance. (When to use: Against opponents who flatten out to relieve hook pressure, inadvertently exposing the calf slicer angle)
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Clear from Demi Guard | BJJ Technique | BJJ Graph"
-description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Lapel Clear from Demi Guard takes the foot off the lapel and frees the top player's knee. It leads back to a plain Open Guard, not to a finished pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Clear from Demi Guard",
-  "description": "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Lapel Clear from Demi Guard takes the foot off the lapel and frees the top player\u0027s knee. It leads back to a plain Open Guard, not to a finished pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

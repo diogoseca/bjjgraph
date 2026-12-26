@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle to Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Rear Triangle to Armbar transition with precision. Step-by-step mechanics for converting triangle control into armbar submission through hip rotation and arm isolation."
+description: "Rear Triangle to Armbar begins when they tuck the chin against your choke. Take the wrist with both hands, pull the arm across your chest and pivot your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Rear Triangle to Armbar transition with precision. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle to Armbar Attacker",
-  "description": "Execute the Rear Triangle to Armbar transition with precision. Step-by-step mechanics for converting triangle control into armbar submission through hip rotation and arm isolation.",
+  "description": "Rear Triangle to Armbar begins when they tuck the chin against your choke. Take the wrist with both hands, pull the arm across your chest and pivot your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

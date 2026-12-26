@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide covering frame setup, shrimping sequence, knee insertion, and half guard recovery from this challenging pin."
+description: "Under Ushiro Kesa Gatame, keep your trapped arm bent and your chin tucked. The escape gains room by small shrimps away from them and slightly toward their legs."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Ushiro Kesa Gatame Attacker",
-  "description": "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide covering frame setup, shrimping sequence, knee insertion, and half guard recovery from this challenging pin.",
+  "description": "Under Ushiro Kesa Gatame, keep your trapped arm bent and your chin tucked. The escape gains room by small shrimps away from them and slightly toward their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

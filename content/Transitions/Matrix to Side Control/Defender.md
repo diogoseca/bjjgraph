@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Matrix to Side Control transition in BJJ. Recognition cues, defensive frames, guard recovery tactics, and counter-strategies for preventing side control consolidation after a failed Matrix back take."
+description: "After a blocked Matrix roll, Matrix to Side Control is what they try next. Keep at least one grip, frame on their shoulders or hips and get a knee shield in."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend against the Matrix to Side Control transition in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Side Control Defender",
-  "description": "Defend against the Matrix to Side Control transition in BJJ. Recognition cues, defensive frames, guard recovery tactics, and counter-strategies for preventing side control consolidation after a failed Matrix back take.",
+  "description": "After a blocked Matrix roll, Matrix to Side Control is what they try next. Keep at least one grip, frame on their shoulders or hips and get a knee shield in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

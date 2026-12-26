@@ -45,13 +45,13 @@ description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over t
     {
       "@type": "HowToStep",
       "name": "Begin controlled rotational pressure",
-      "text": "Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly in training, pausing frequently to allow the opponent time to tap. The ankle reaches its structural limit well before maximum pain is felt.",
+      "text": "Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly, and only until the slack is gone: then hold there and wait for the tap. The ankle reaches its structural limit well before maximum pain is felt.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with hip reinforcement",
-      "text": "As the opponent's ankle approaches its breaking threshold, reinforce the rotational pressure by extending your hips slightly forward while maintaining the torso rotation. This dual-vector force creates inescapable pressure on the ankle complex. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap.",
+      "text": "Your hips are only for slack that is still left: extend them slightly forward while keeping the torso as it is. As soon as the ankle resists (if it already does, do not extend at all), add nothing, hold there and wait for the tap. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over t
       "name": "Why must the toe hold be applied slowly, and how do pain signals make it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold generates structural damage to ankle ligaments before the defender experiences significant pain. The ankle's ligaments can be stretched or torn while the defender still feels only moderate discomfort. This disconnect between damage and pain means training partners may not tap in time if pressure is applied quickly. Application must take 5-7 seconds minimum with frequent pauses, giving the partner time to assess their joint integrity and tap before injury occurs."
+        "text": "The toe hold generates structural damage to ankle ligaments before the defender experiences significant pain. The ankle's ligaments can be stretched or torn while the defender still feels only moderate discomfort. This disconnect between damage and pain means training partners may not tap in time if pressure is applied quickly. Application must take 5-7 seconds minimum and end at the first firm resistance, where you hold, so that the partner can tap before injury occurs."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over t
       "name": "They forcefully straighten the leg against your cross ashi toe hold: how do you adapt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Leg straightening to defend the toe hold actually creates an opportunity for a higher-percentage heel hook or straight ankle lock. The extended knee provides optimal leverage for heel hook rotation and eliminates the defensive knee flexion that makes heel hooks difficult. Rather than fighting to maintain the toe hold against a straightened leg, transition your grip from the foot to the heel and attack with a heel hook. This toe-hold-to-heel-hook chain is one of the most effective combinations from cross ashi-garami."
+        "text": "Leg straightening to defend the toe hold actually creates an opportunity for a higher-percentage heel hook or straight ankle lock. The extended knee provides optimal leverage for heel hook rotation and eliminates the defensive knee flexion that makes heel hooks difficult. Rather than fighting to maintain the toe hold against a straightened leg, transition your grip from the foot to the heel and attack with a heel hook. A straight knee has hardly any slack: turn slower still, and stop at the first resistance. This toe-hold-to-heel-hook chain is one of the most effective combinations from cross ashi-garami."
       }
     }
   ]
@@ -198,7 +198,7 @@ description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over t
 
 <section id="overview" class="content-section">
 
-Attacking with the toe hold from cross ashi-garami requires integrating your leg entanglement control with precise hand mechanics on the foot. The crossed-leg configuration pins the opponent's hip in place, allowing you to focus entirely on establishing and finishing the toe hold grip without worrying about positional escape. Your legs do the controlling while your hands do the finishing. The key distinction from toe holds in other positions is the level of hip immobilization that cross ashi provides, which means the rotational force transfers directly to the ankle rather than being absorbed by hip movement. This makes the cross ashi toe hold both more effective and more dangerous, demanding careful application speed in training.
+Attacking with the toe hold from cross ashi-garami requires integrating your leg entanglement control with precise hand mechanics on the foot. The crossed-leg configuration pins the opponent's hip in place, allowing you to focus entirely on establishing and finishing the toe hold grip without worrying about positional escape. Your legs do the controlling while your hands do the finishing. The key distinction from toe holds in other positions is the level of hip immobilization that cross ashi provides, which means the rotational force transfers directly to the ankle rather than being absorbed by hip movement. This makes the cross ashi toe hold both more effective and more dangerous, demanding careful application speed.
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
@@ -269,8 +269,8 @@ Attacking with the toe hold from cross ashi-garami requires integrating your leg
 2. **Release heel grip and redirect to foot**: Transition your grip from the heel position to the opponent's foot. Your bottom hand (closest to the mat) slides under the sole of the opponent's foot, cupping the forefoot with your palm across the ball of the foot. Keep your elbow tight to your body during the transition to maintain connection and prevent the foot from being pulled away. (Timing: 1-2 seconds)
 3. **Establish figure-four grip**: Your top hand reaches over the opponent's toes and grips your own bottom wrist, creating a figure-four configuration identical to a kimura grip. The opponent's foot is now trapped between your forearms with the sole pressed against your chest or shoulder. Ensure the grip locks across multiple toes and the ball of the foot, never individual toes. (Timing: 1-2 seconds)
 4. **Seat the foot against your body**: Pull the opponent's foot snugly against your chest or shoulder to eliminate any slack in the grip. The ball of the foot should press firmly into your torso, creating a fixed fulcrum point. This connection point is essential because it converts your torso rotation directly into rotational force on the ankle joint without energy loss. (Timing: 1 second)
-5. **Begin controlled rotational pressure**: Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly in training, pausing frequently to allow the opponent time to tap. The ankle reaches its structural limit well before maximum pain is felt. (Timing: 3-5 seconds minimum)
-6. **Complete the finish with hip reinforcement**: As the opponent's ankle approaches its breaking threshold, reinforce the rotational pressure by extending your hips slightly forward while maintaining the torso rotation. This dual-vector force creates inescapable pressure on the ankle complex. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap. (Timing: 1-2 seconds)
+5. **Begin controlled rotational pressure**: Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly, and only until the slack is gone: then hold there and wait for the tap. The ankle reaches its structural limit well before maximum pain is felt. (Timing: 3-5 seconds minimum)
+6. **Complete the finish with hip reinforcement**: Your hips are only for slack that is still left: extend them slightly forward while keeping the torso as it is. As soon as the ankle resists (if it already does, do not extend at all), add nothing, hold there and wait for the tap. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap. (Timing: 1-2 seconds, slowly, then hold)
 
 
 </section>
@@ -296,7 +296,7 @@ Attacking with the toe hold from cross ashi-garami requires integrating your leg
 
 - **Boot defense - opponent flexes their foot and curls toes to prevent grip establishment on the forefoot** (Effectiveness: High) - Your Response: Wait patiently for the foot to relax or use your elbow to pry under the sole. Alternatively, transition to heel hook since the flexed foot position often exposes the heel. Avoid forcing the grip against active resistance. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
 - **Leg straightening - opponent extends the knee forcefully to change the angle and prevent the curling motion needed for the toe hold finish** (Effectiveness: Medium) - Your Response: Use the leg extension to transition to a heel hook or straight ankle lock, as the straightened leg provides optimal leverage for these submissions. The extension actually helps you by eliminating the defensive knee flexion. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Grip stripping - opponent uses both hands to peel your figure-four grip apart at the wrist connection before rotation begins** (Effectiveness: Medium) - Your Response: Maintain constant rotational pressure so that releasing the grip to strip requires abandoning their leg defense. Re-establish the grip immediately or switch to heel hook when their hands leave their defensive leg position. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
+- **Grip stripping - opponent uses both hands to peel your figure-four grip apart at the wrist connection before rotation begins** (Effectiveness: Medium) - Your Response: Hold the foot where it is, without turning it further, so that releasing the grip to strip requires abandoning their leg defense. Re-establish the grip immediately or switch to heel hook when their hands leave their defensive leg position. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
 - **Sit-up and scramble - opponent posts up explosively, strips the leg entanglement, and works to pass or recover guard** (Effectiveness: Low) - Your Response: Drive your inside hook deeper and pull the foot tighter against your chest. The cross ashi configuration should prevent successful sit-ups if your leg control is maintained. If they do create space, follow with your hips to maintain connection. → Leads to [[Positions/Closed Guard]]
 
 
@@ -326,7 +326,7 @@ Attacking with the toe hold from cross ashi-garami requires integrating your leg
 ### 4. Applying rotational pressure too quickly in training without allowing time for the partner to tap
 
 - **Consequence**: Ankle ligament damage or Lisfranc joint injury that can require surgical intervention and months of recovery, potentially ending a training partner's career
-- **Correction**: Apply pressure over 5-7 seconds minimum, pausing at each increment of resistance. Toe holds damage structure before generating pain, so the partner needs time to recognize and signal the tap
+- **Correction**: Apply pressure over 5-7 seconds minimum, stop at the first firm resistance and wait there for the tap. Toe holds damage structure before generating pain, so the partner needs time to recognize and signal the tap
 
 ### 5. Keeping the foot away from your body with extended arms during the finish
 
@@ -352,7 +352,7 @@ Attacking with the toe hold from cross ashi-garami requires integrating your leg
 Practice the toe hold grip on a compliant partner from established cross ashi. Focus exclusively on hand placement, figure-four lock, and seating the foot against your chest. No finishing pressure. Drill 30 grip entries per session until the grip feels automatic and consistent.
 
 **Phase 2: Controlled Application** - Torso rotation mechanics and pressure calibration
-With the grip established, practice slow rotational pressure using your torso rather than your arms. Partner provides verbal feedback on pressure location and intensity. Learn to feel the ankle reaching its structural limit. Apply and release repeatedly without finishing.
+With the grip established, practice slow rotational pressure using your torso rather than your arms. Partner provides verbal feedback on pressure location and intensity. Learn to feel where the slack ends: stop there every time, and your partner taps there. Apply and release repeatedly without finishing.
 
 **Phase 3: Integration with Position** - Maintaining leg control while executing the submission
 Combine position maintenance with submission execution against moderate resistance. Partner attempts basic defenses (boot defense, grip strips, sit-ups) while you maintain cross ashi control and work the toe hold. Focus on not sacrificing leg control during grip transitions.

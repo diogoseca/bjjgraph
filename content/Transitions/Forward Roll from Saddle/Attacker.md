@@ -21,7 +21,7 @@ description: "A Forward Roll from Saddle needs a post: plant a hand on the caugh
     {
       "@type": "HowToStep",
       "name": "Assess the Entanglement",
-      "text": "Identify which leg is trapped, evaluate the opponent's grip configuration and hip pressure direction, and determine the optimal shoulder to roll over. If the opponent has a locked heel hook with rotation already applied, tap immediately rather than attempting the roll—this escape only works before the finish is secured.",
+      "text": "Identify which leg is trapped, evaluate the opponent's grip configuration and hip pressure direction, and determine the optimal shoulder to roll over. If the opponent already holds your heel, do not roll: tap—this escape only works before the heel is caught.",
       "position": 1
     },
     {
@@ -45,7 +45,7 @@ description: "A Forward Roll from Saddle needs a post: plant a hand on the caugh
     {
       "@type": "HowToStep",
       "name": "Load the Roll",
-      "text": "Shift your weight forward toward the posting hand while tucking your chin tightly to your chest. Your hips should begin elevating as your shoulders lower, creating the rotational arc that will power the shoulder roll. Maintain heel protection with your other hand until the moment of full commitment to the rolling motion.",
+      "text": "Shift your weight forward toward the posting hand while tucking your chin tightly to your chest. Your hips should begin elevating as your shoulders lower, creating the rotational arc that will power the shoulder roll. Keep your other hand on the heel through the whole roll, until the foot is out.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "A Forward Roll from Saddle needs a post: plant a hand on the caugh
     {
       "@type": "HowToStep",
       "name": "Extract the Trapped Leg",
-      "text": "As the roll passes through the apex, actively pull your heel toward your buttock while pointing your toes hard. The combination of rotational momentum and active leg retraction breaks the trapped leg free from the entanglement. If the foot catches on residual grip contact, use your hands to strip the remaining connection as you complete the rotation.",
+      "text": "As the roll passes through the apex, actively pull your heel toward your buttock while pointing your toes hard. The combination of rotational momentum and active leg retraction breaks the trapped leg free from the entanglement. If the foot catches on their legs, use your hands to push them off as you complete the rotation. If a hand closes on the heel, stop and tap.",
       "position": 7
     },
     {
@@ -83,7 +83,7 @@ description: "A Forward Roll from Saddle needs a post: plant a hand on the caugh
       "name": "What is the optimal timing window for initiating the forward roll from saddle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal window occurs when the opponent shifts weight to adjust grips or transitions from positional control to submission finishing mechanics. During grip changes, their hip pressure momentarily lightens, creating the space needed for the roll. When they reach for the heel with both hands, their ability to prevent forward motion is temporarily compromised because their upper body is committed to the grip rather than maintaining pressure on your body."
+        "text": "The optimal window occurs when the opponent shifts weight to adjust grips or transitions from positional control to submission finishing mechanics. During grip changes, their hip pressure momentarily lightens, creating the space needed for the roll. Go while their hands move and your own hand still covers the heel. If they already reach for the heel with both hands, protect it first: a grip that closes in the middle of the roll turns the knee."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "A Forward Roll from Saddle needs a post: plant a hand on the caugh
       "name": "What conditions must exist before you can safely attempt the forward roll escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent must not have a secured figure-four finishing grip on your heel with rotation already applied. You need at least one hand free to post for the rolling motion, and your free leg must be able to push against the opponent's hip. There should be enough space at the shoulder to initiate forward rotation. Most critically, you must have protected your heel before initiating any movement—rolling with an exposed heel compounds the submission danger."
+        "text": "No hand of the opponent may hold your heel. You need at least one hand free to post for the rolling motion, and your free leg must be able to push against the opponent's hip. There should be enough space at the shoulder to initiate forward rotation. Most critically, you must have protected your heel before initiating any movement—rolling with an exposed heel compounds the submission danger."
       }
     },
     {
@@ -115,7 +115,7 @@ description: "A Forward Roll from Saddle needs a post: plant a hand on the caugh
       "name": "What grip management is required before and during the forward roll execution?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the roll, use one hand to protect your heel by controlling your own shin or ankle, and place the other hand on the mat as the posting pivot. During the roll itself, release heel protection to use both arms for momentum and base during the rotation. As you complete the roll, point your toes hard to reduce the cross-section of your foot passing through the entanglement. Post-roll, immediately establish defensive turtle grips with forearms framing against any opponent contact points."
+        "text": "Before the roll, use one hand to protect your heel by controlling your own shin or ankle, and place the other hand on the mat as the posting pivot. During the roll itself, that hand stays on the heel until the foot is out; only then use both arms for base. As you complete the roll, point your toes hard to reduce the cross-section of your foot passing through the entanglement. Post-roll, immediately establish defensive turtle grips with forearms framing against any opponent contact points."
       }
     },
     {
@@ -205,12 +205,12 @@ Executing the forward roll from saddle requires the trapped practitioner to conv
 <p class="section-subtitle">What are the key principles for executing Forward Roll from Saddle?</p>
 
 - Timing over force—wait for the opponent's weight shift before committing to the roll
-- Protect the heel before, during, and until the moment of committed roll execution
+- Protect the heel before and during the roll, until the foot is out
 - Roll diagonally over the trapped-side shoulder, not straight forward, to create the spiral extraction path
 - Full commitment once initiated—hesitation mid-roll creates a worse position than not rolling at all
 - Point toes during extraction to minimize the cross-section of the foot passing through the entanglement
 - The roll is a means to an end—immediately establish turtle defense and begin guard recovery
-- Reserve this escape for when incremental methods have failed or opponent is advancing toward a finish
+- Reserve this escape for when incremental methods have stalled and the heel is still protected
 
 
 </section>
@@ -221,7 +221,7 @@ Executing the forward roll from saddle requires the trapped practitioner to conv
 
 <p class="section-subtitle">What do you need before attempting Forward Roll from Saddle?</p>
 
-- Opponent has not locked a figure-four finishing grip with rotational pressure on the heel
+- No hand of the opponent holds your heel
 - At least one hand is free and can be placed on the mat as a posting pivot point
 - Free leg can frame against the opponent's hip to create space for the rolling motion
 - Sufficient space exists at the trapped-side shoulder to initiate forward rotation
@@ -236,13 +236,13 @@ Executing the forward roll from saddle requires the trapped practitioner to conv
 
 <p class="section-subtitle">How do you execute Forward Roll from Saddle step by step?</p>
 
-1. **Assess the Entanglement**: Identify which leg is trapped, evaluate the opponent's grip configuration and hip pressure direction, and determine the optimal shoulder to roll over. If the opponent has a locked heel hook with rotation already applied, tap immediately rather than attempting the roll—this escape only works before the finish is secured.
+1. **Assess the Entanglement**: Identify which leg is trapped, evaluate the opponent's grip configuration and hip pressure direction, and determine the optimal shoulder to roll over. If the opponent already holds your heel, do not roll: tap—this escape only works before the heel is caught.
 2. **Protect the Heel**: Before initiating any escape motion, secure your heel by rotating the knee inward toward your centerline and using your near hand to grab your own shin or ankle. This prevents the opponent from opportunistically applying a heel hook as you begin repositioning for the roll and buys time to set up the escape.
 3. **Establish the Post**: Plant your free hand on the mat on the trapped-leg side of your body, positioning it approximately shoulder-width forward. This posting hand serves as the pivot point for the forward roll and must be placed securely before committing to the escape motion to prevent collapsing mid-roll.
 4. **Create Space with Free Leg**: Push your free foot against the opponent's near hip to create separation between your bodies. This frame generates the space needed to load the rolling motion and momentarily disrupts their hip pressure alignment, opening the window for the escape while preventing them from following your initial movement.
-5. **Load the Roll**: Shift your weight forward toward the posting hand while tucking your chin tightly to your chest. Your hips should begin elevating as your shoulders lower, creating the rotational arc that will power the shoulder roll. Maintain heel protection with your other hand until the moment of full commitment to the rolling motion.
+5. **Load the Roll**: Shift your weight forward toward the posting hand while tucking your chin tightly to your chest. Your hips should begin elevating as your shoulders lower, creating the rotational arc that will power the shoulder roll. Keep your other hand on the heel through the whole roll, until the foot is out.
 6. **Execute the Forward Roll**: Drive explosively forward over the trapped-side shoulder in one committed motion. The hips must travel up and over in a diagonal arc, generating rotational momentum that spirals the trapped leg against the direction of the opponent's figure-four configuration. The roll should feel like driving your hips over your shoulder, not simply tumbling forward.
-7. **Extract the Trapped Leg**: As the roll passes through the apex, actively pull your heel toward your buttock while pointing your toes hard. The combination of rotational momentum and active leg retraction breaks the trapped leg free from the entanglement. If the foot catches on residual grip contact, use your hands to strip the remaining connection as you complete the rotation.
+7. **Extract the Trapped Leg**: As the roll passes through the apex, actively pull your heel toward your buttock while pointing your toes hard. The combination of rotational momentum and active leg retraction breaks the trapped leg free from the entanglement. If the foot catches on their legs, use your hands to push them off as you complete the rotation. If a hand closes on the heel, stop and tap.
 8. **Establish Defensive Base**: Upon completing the roll, immediately set a tight turtle position with hands under shoulders, knees under hips, elbows glued to knees, and chin tucked to chest. Do not pause after the escape—begin immediate guard recovery through a sit-through, granby roll, or technical standup before the opponent can establish back control from behind you.
 
 
@@ -269,7 +269,7 @@ Executing the forward roll from saddle requires the trapped practitioner to conv
 
 - **Opponent tightens hip pressure and blocks the posting hand to prevent roll initiation** (Effectiveness: High) - Your Response: Abort the roll attempt and return to incremental escapes such as boot scoot or systematic grip fighting. Do not force the roll against heavy hip pressure—this wastes energy and can tighten the entanglement further. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Opponent follows the roll and immediately establishes seatbelt control for back take** (Effectiveness: High) - Your Response: Establish tight turtle immediately and begin aggressive hand fighting on the choking arm. Chain directly into guard recovery—sit-through or granby roll—before hooks can be inserted. Speed of transition from roll to recovery is critical. → Leads to [[Positions/Back Control]]
-- **Opponent grabs the heel during the roll to maintain leg control through the rotation** (Effectiveness: Medium) - Your Response: Accelerate the roll speed and point toes aggressively to reduce foot cross-section. Use free hand to strip the heel grip during the rotation. If they maintain heel control through the full roll, you may end up in a modified ashi garami rather than clean turtle. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Opponent grabs the heel during the roll to maintain leg control through the rotation** (Effectiveness: Medium) - Your Response: If the hand only touches the heel, point your toes, strip it with your free hand and finish the roll. If the grip closes, stop rolling and tap: your own body would turn the knee. If they keep only the leg, you may end up in a modified ashi garami rather than clean turtle. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Opponent releases the entanglement preemptively and scrambles to top position** (Effectiveness: Medium) - Your Response: Convert the rolling momentum into a scramble rather than settling into turtle. Use the forward motion to come up to a single leg or transition directly to guard recovery, as the opponent has voluntarily abandoned the leg attack. → Leads to [[Positions/Back Control]]
 
 
@@ -309,7 +309,7 @@ Executing the forward roll from saddle requires the trapped practitioner to conv
 ### 6. Not protecting the heel before initiating the roll motion
 
 - **Consequence**: The opponent applies a heel hook during the setup phase of the roll, catching you in a submission before the escape can be executed
-- **Correction**: Always establish heel protection first by rotating the knee inward and controlling your own ankle with your near hand. Only release this protection at the moment of committed roll execution.
+- **Correction**: Always establish heel protection first by rotating the knee inward and controlling your own ankle with your near hand. Keep this protection until the foot is out.
 
 
 

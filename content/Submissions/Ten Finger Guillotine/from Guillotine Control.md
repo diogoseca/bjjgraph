@@ -175,7 +175,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 ### Key Principles
 
 
-- Establish maximum choking arm depth before transitioning to ten finger grip—the forearm blade must cross the centerline of the throat
+- Establish maximum choking arm depth before transitioning to ten finger grip—the wrist must come past the windpipe to the far side of the neck
 
 - Keep elbows pinned to your ribcage throughout the finish to eliminate any gap between your arm and the opponent's neck
 
@@ -213,7 +213,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 
 - **Transitioning to ten finger grip before establishing sufficient choking arm depth**
   - Consequence: The interlocked fingers lock in a shallow position across the chin or face rather than the throat, producing discomfort but no actual choke, and the rigid grip makes readjustment difficult
-  - Correction: Always verify forearm blade position across the centerline of the throat before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
+  - Correction: Always check that the wrist is past the windpipe before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
 
 - **Releasing hip pressure or guard control during the grip transition phase**
   - Consequence: Opponent uses the momentary lapse to posture up, extract their head, or advance position to side control while the attacker is focused on hand configuration
@@ -237,7 +237,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 
 - Defend the grip transition before the fingers interlace—this is the highest-percentage window for escape
 
-- Maintain posture at all costs by driving the chin up and creating upward shoulder pressure through the attacker's grip
+- Maintain posture at all costs by lifting the head with the chin tucked and creating upward shoulder pressure through the attacker's grip
 
 - Use two-handed grip fighting to prevent the non-choking hand from reaching the choking hand during transition
 
@@ -282,7 +282,7 @@ Strategically, this submission chains naturally with the broader guillotine cont
 ## Variations
 
 
-**Standing Ten Finger from Guillotine Control**: Applied while both practitioners are standing with the attacker having already secured guillotine control. The standing variation uses gravity and hip positioning to amplify choking pressure, with the attacker stepping back and dropping their weight to increase compression on the neck. (When to use: When you have guillotine control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
+**Standing Ten Finger from Guillotine Control**: Applied while both practitioners are standing with the attacker having already secured guillotine control. The standing variation is closed slowly with the arms while the attacker stands on a steady base. Do not drop your weight or let theirs hang from the neck. (When to use: When you have guillotine control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
 
 
 **Closed Guard Ten Finger Finish**: Executed after pulling guard from guillotine control or when the opponent drives into closed guard. The legs create a fulcrum on the opponent's back, amplifying the squeezing pressure of the interlocked fingers. Hip elevation and back arch generate additional compression without requiring raw grip strength. (When to use: When opponent drives you to your back from guillotine control or you pull guard to maximize finishing leverage)

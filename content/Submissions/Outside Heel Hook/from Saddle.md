@@ -166,7 +166,7 @@ The combination of inside and outside heel hook threats from the Saddle creates 
 
 - Establish the heel cup grip before connecting the figure-four to avoid telegraphing your rotational direction
 
-- Apply rotational force progressively and slowly in training, allowing your partner time to tap before ligament damage occurs
+- Apply rotational force progressively and slowly, allowing your partner time to tap before ligament damage occurs
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -182,11 +182,11 @@ The combination of inside and outside heel hook threats from the Saddle creates 
 
 - **Establish Figure-Four Lock**: Thread your top arm under the opponent's Achilles tendon and connect to your own wrist or bicep in a...
 
-- **Apply Hip Extension**: Drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel toward...
+- **Apply Hip Extension**: Slowly drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel...
 
 - **Execute Lateral Heel Rotation**: With the figure-four locked and extension established, rotate the heel outward using a slow, control...
 
-- **Complete Finish or Release**: Maintain constant hip pressure and controlled rotation until the opponent taps verbally, physically,...
+- **Complete Finish or Release**: Hold the hip pressure and the rotation where they are, without adding to them, until the opponent ta...
 
 
 ### Common Mistakes
@@ -248,9 +248,9 @@ The combination of inside and outside heel hook threats from the Saddle creates 
 
 - Strip attacker's heel cup grip, clear their hip pressure with free leg frame, then extract trapped leg through systematic hip escape to recover closed guard or half guard
 
-- Counter-rotate your body to relieve rotational stress, fight grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard
+- Before the heel turns, turn your body with the rotation and fight the grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard
 
-- Tap immediately and reset when the outside heel hook mechanics are fully engaged and rotational force is loading the knee beyond your ability to defend
+- Tap immediately and reset when the outside heel hook grip is locked and rotational force begins to load the knee
 
 
 </section>

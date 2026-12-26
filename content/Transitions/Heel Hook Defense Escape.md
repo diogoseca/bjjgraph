@@ -87,7 +87,7 @@ description: "The Heel Hook Defense Escape hides your heel first. Fight their gr
 
 The Heel Hook Defense Escape is one of the most critical survival techniques in modern no-gi Brazilian Jiu-Jitsu. When caught in the Honey Hole position with an opponent threatening an inside heel hook, the window for successful escape is extremely narrow, typically measured in seconds before the submission becomes inescapable. This transition encompasses the complete defensive sequence from initial recognition through grip fighting, rotational mechanics, leg extraction, and guard recovery.
 
-The escape relies fundamentally on rotational mechanics rather than linear pulling. The Honey Hole's inside leg triangle creates a mechanical trap that prevents direct leg withdrawal, requiring the defender to rotate their entire body in the direction of the heel hook pressure to relieve torque on the knee while simultaneously stripping the opponent's grip and creating space for leg extraction. The timing must be immediate and the commitment total, as half-measures fail and burn precious energy while the opponent tightens control.
+The escape relies fundamentally on rotational mechanics rather than linear pulling. The Honey Hole's inside leg triangle creates a mechanical trap that prevents direct leg withdrawal, requiring the defender to rotate their entire body in the direction the grip wants to turn the heel, before it turns, while simultaneously stripping the opponent's grip and creating space for leg extraction. The timing must be immediate and the commitment total, as half-measures fail and burn precious energy while the opponent tightens control.
 
 Strategically, this escape ranks among the highest-priority defensive skills for any practitioner training in leg lock systems. The asymmetric danger of Honey Hole means that defensive competence must match or exceed offensive understanding, as a single failed defense can result in catastrophic knee injury. Training this escape requires progressive resistance drilling with absolute commitment to tapping when escape fails, building realistic timing and recognition while preserving long-term training capability.
 
@@ -154,7 +154,7 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 
 - Protect the heel before anything else — boot defense by curling toes buys critical time for the escape sequence
 
-- Rotate INTO the heel hook direction to relieve knee torque during escape rather than fighting against the rotation
+- Rotate INTO the heel hook direction before the heel turns, rather than against it
 
 - Commit fully to the escape attempt — half-measures fail and waste the narrow window of opportunity
 
@@ -162,7 +162,7 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 
 - Chain grip fighting with rotational movement as one continuous action rather than treating them as separate phases
 
-- Tap immediately when escape has failed and heel hook pressure begins reaching the knee — preservation over pride
+- Tap immediately once the heel begins to turn — preservation over pride
 
 
 ### Execution Steps
@@ -174,7 +174,7 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 
 - **Post free foot on opponent's hip for framing**: Plant your free foot firmly on your opponent's near-side hip or inner thigh to create a pushing fram...
 
-- **Initiate explosive hip rotation into heel hook direction**: Drive your hips explosively in the direction that your heel is being twisted, rotating into the heel...
+- **Initiate explosive hip rotation into heel hook direction**: Before the heel turns, drive your hips explosively in the direction the grip would twist it, rotatin...
 
 - **Drive rotation through while pulling knee to chest**: Continue the rotational momentum by pushing hard off your posted free foot while simultaneously pull...
 
@@ -198,7 +198,7 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 
 - **Rotating away from the heel hook direction instead of into it**
   - Consequence: Rotating against the heel hook direction increases rotational torque on the knee, accelerating ligament damage and making the heel hook tighter rather than relieving pressure
-  - Correction: Always rotate in the same direction the heel hook is twisting your foot — this counterintuitive movement relieves knee pressure and creates the extraction angle needed for escape
+  - Correction: Always rotate in the direction the grip wants to twist your foot, before it does — this counterintuitive movement relieves knee pressure and creates the extraction angle needed for escape
 
 
 </section>
@@ -220,7 +220,7 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 
 - Transition to alternative submissions like kneebar when the primary heel hook access is denied by their defense
 
-- Apply progressive heel hook pressure to force a tap before escape momentum can build beyond your control
+- Take up the slack slowly once the grip is set, and never turn the heel faster because they begin to escape
 
 - Control your opponent's free leg to eliminate their primary posting and framing tool that drives escape rotation
 
@@ -242,7 +242,7 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 ### Defensive Options
 
 
-- **Tighten triangle and immediately re-grip heel with cup configuration** - When: At the first sign of escape attempt — when opponent begins rotating or grip fighting before they build momentum
+- **Tighten triangle and immediately re-grip heel with cup configuration** - When: At the first sign of an escape attempt, when the opponent fights your grip or posts the foot. Once the body turns, hold with your legs and leave the heel alone
 
 - **Follow opponent's rotation by driving your hips forward and adjusting triangle angle** - When: When opponent has initiated rotation and is building momentum — match their movement to maintain relative position
 
@@ -257,13 +257,13 @@ Strategically, this escape ranks among the highest-priority defensive skills for
 ## Variations
 
 
-**Rotational Boot Scoot Escape**: The primary escape method where you rotate your entire body in the direction of the heel hook pressure while boot scooting your hips away from the opponent. The rotation relieves knee torque while the hip movement creates extraction space. This is the highest-percentage escape from fully established Honey Hole. (When to use: When opponent has the triangle locked but you still have hip mobility and have not been fully flattened. Best executed in the first 2-3 seconds of position establishment.)
+**Rotational Boot Scoot Escape**: The primary escape method where you rotate your entire body in the direction the grip wants to turn the heel, before it turns, while boot scooting your hips away from the opponent. The rotation relieves knee torque while the hip movement creates extraction space. This is the highest-percentage escape from fully established Honey Hole. (When to use: When opponent has the triangle locked but you still have hip mobility and have not been fully flattened. Best executed in the first 2-3 seconds of position establishment.)
 
 
-**Inversion Escape**: Rolling inverted toward your opponent's legs to scramble the entanglement angle and create space for leg extraction. The inversion changes the geometric relationship between your leg and their triangle, potentially opening space that rotational escape cannot. Requires significant flexibility and body awareness. (When to use: When rotational escape is blocked because opponent is following your rotation with their hips. The inversion creates a perpendicular angle change that is harder to follow. Also useful for more flexible practitioners.)
+**Inversion Escape**: Rolling inverted toward your opponent's legs to scramble the entanglement angle and create space for leg extraction. The inversion changes the geometric relationship between your leg and their triangle, potentially opening space that rotational escape cannot. Requires significant flexibility and body awareness. (When to use: When rotational escape is blocked because opponent is following your rotation with their hips, and no hand holds the heel. The inversion creates a perpendicular angle change that is harder to follow. Also useful for more flexible practitioners.)
 
 
-**Standing Extraction**: Posting the free foot on the mat and driving upward to standing position while fighting grips. The elevation change creates downward gravity assistance on the trapped leg and changes the opponent's control dynamics. Requires significant explosive power and is higher risk if opponent maintains heel grip during standup. (When to use: When opponent's triangle has loosened slightly during a transition or when they are focused on gripping the heel rather than maintaining hip pressure. Best used as a secondary option when rotational escape creates partial space.)
+**Standing Extraction**: Posting the free foot on the mat and driving upward to standing position while fighting grips. The elevation change creates downward gravity assistance on the trapped leg and changes the opponent's control dynamics. Requires significant explosive power and is higher risk if opponent maintains heel grip during standup. (When to use: When opponent's triangle has loosened slightly during a transition and no hand holds the heel. Best used as a secondary option when rotational escape creates partial space.)
 
 
 

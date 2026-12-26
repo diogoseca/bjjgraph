@@ -65,7 +65,7 @@ description: "From Guillotine Control, the Guillotine Choke finishes a neck you 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Guillotine Control",
-  "description": "The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to compress the carotid arteries until the opponent taps.",
+  "description": "The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to close the carotid arteries slowly and hold for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "From Guillotine Control, the Guillotine Choke finishes a neck you 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to compress the carotid arteries until the opponent taps.**
+**The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to close the carotid arteries slowly and hold for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -92,7 +92,7 @@ description: "From Guillotine Control, the Guillotine Choke finishes a neck you 
 
 <section id="overview" class="content-section">
 
-The guillotine choke from guillotine control represents the finishing phase of one of Brazilian Jiu-Jitsu's most versatile and high-percentage submissions. Unlike guillotine attempts initiated during scrambles where grip depth and positioning are uncertain, executing the finish from an already-established guillotine control position allows the attacker to focus entirely on tightening mechanics and pressure application. The choking arm is already wrapped around the opponent's neck with hands clasped, posture is already broken, and the only remaining task is systematic compression of the carotid arteries or trachea until the opponent submits.
+The guillotine choke from guillotine control represents the finishing phase of one of Brazilian Jiu-Jitsu's most versatile and high-percentage submissions. Unlike guillotine attempts initiated during scrambles where grip depth and positioning are uncertain, executing the finish from an already-established guillotine control position allows the attacker to focus entirely on tightening mechanics and pressure application. The choking arm is already wrapped around the opponent's neck with hands clasped, posture is already broken, and the only remaining task is a slow, steady compression of the carotid arteries, held for the tap.
 
 The finish from established control creates a particularly dangerous scenario because the defender has already conceded the most critical defensive windows. The attacker's forearm blade sits across the front of the neck, and the closed-loop grip prevents any quick release of pressure. From top position, gravity and hip weight amplify the choke, while from bottom position, guard mechanics and hip angle generate the necessary compression. The ability to transition between standard, high-elbow, and arm-in finishing configurations based on defensive reactions makes this position extremely difficult to survive once fully established.
 
@@ -176,7 +176,7 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 ### Execution Steps
 
 
-- **Verify and optimize grip depth**: Confirm that the blade of your forearm sits directly across the front of the opponent's throat, not ...
+- **Verify and optimize grip depth**: Confirm that the blade of your forearm goes under the chin, not against the chin or jaw. The wrist b...
 
 - **Seal the choking loop**: Clasp your hands together in your chosen grip configuration—palm-to-palm for maximum compression, ga...
 
@@ -184,7 +184,7 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 
 - **Break remaining posture and control direction**: Pull the opponent's head down toward your hip pocket on the choking side while using your shoulder a...
 
-- **Apply finishing torque**: Curl your choking wrist upward into the throat while simultaneously pulling your elbow back toward y...
+- **Apply finishing torque**: Curl your choking wrist upward into the side of the neck while simultaneously pulling your elbow bac...
 
 - **Angle adjustment for maximum compression**: Rotate your body slightly toward the choking side to optimize the angle of forearm pressure against ...
 
@@ -196,15 +196,15 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 
 - **Squeezing with maximum grip strength immediately rather than applying progressive pressure**
   - Consequence: Rapid forearm fatigue within 15-20 seconds, grip failure, and loss of finishing ability for the remainder of the exchange
-  - Correction: Apply pressure gradually using body positioning and angle adjustments rather than raw grip strength. Let skeletal alignment and body weight do the compression work while the grip simply maintains position.
+  - Correction: Apply pressure gradually using body positioning and angle adjustments rather than raw grip strength. Let skeletal alignment do the compression work while the grip simply maintains position.
 
 - **Allowing space between the choking arm and your torso during the finish**
   - Consequence: Choking pressure dissipates entirely because the opponent can breathe through the gap, and hand fighting defense becomes much more effective
   - Correction: Pin elbows to ribs using lat engagement and keep the forearm pulled tight against your sternum. The connection between arm and body is what creates the compression chamber.
 
-- **Gripping too shallow with forearm across the chin or jaw rather than the throat**
+- **Gripping too shallow with forearm across the chin or jaw rather than under the chin**
   - Consequence: No blood flow restriction occurs, opponent experiences discomfort but not submission threat, and stalling results in wasted energy
-  - Correction: Verify forearm blade placement crosses the front of the throat before committing to the finish. If shallow, use a quick circular re-entry to walk the arm deeper around the neck.
+  - Correction: Check that the forearm is under the chin and the wrist bone past the windpipe at the side of the neck before committing to the finish. If shallow, use a quick circular re-entry to walk the arm deeper around the neck.
 
 
 </section>
@@ -275,10 +275,10 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 **Arm-In Guillotine Finish**: When the defender's arm becomes trapped inside the choking loop, adjust grip to a Marcelotine configuration where the trapped arm amplifies pressure against the neck. Squeeze the trapped arm against the neck using your chest and adjust the angle to compress both sides of the neck around the trapped limb. (When to use: When the defender's arm is caught inside during entry or when they attempt to swim the arm through as a defense)
 
 
-**Standing Guillotine Finish**: From standing guillotine control, drive hips forward while arching backward to create maximum extension on the opponent's neck. Use a sprawl base to prevent takedown defense while the opponent's weight hangs from the choke. The standing variation uses gravity as the primary compression mechanism. (When to use: When you catch the guillotine during a takedown sprawl and the opponent remains standing or on their knees)
+**Standing Guillotine Finish**: From standing guillotine control, bring your hips forward and close the choke slowly with your arms. Use a sprawl base to prevent takedown defense, and keep the opponent's feet or knees on the mat: their weight must never hang from the neck. If they sink, go down with them. (When to use: When you catch the guillotine during a takedown sprawl and the opponent remains standing or on their knees)
 
 
-**Power Guillotine from Closed Guard**: From bottom closed guard, lock a high closed guard with legs positioned above the opponent's hips, then angle your body toward the choking side while curling the wrist upward into the throat. The guard compression prevents posturing while your hip angle creates the finishing torque. (When to use: When you have established guillotine control from bottom position with closed guard secured around the opponent)
+**Power Guillotine from Closed Guard**: From bottom closed guard, lock a high closed guard with legs positioned above the opponent's hips, then angle your body toward the choking side while curling the wrist upward into the side of the neck. The guard compression prevents posturing while your hip angle creates the finishing torque. (When to use: When you have established guillotine control from bottom position with closed guard secured around the opponent)
 
 
 

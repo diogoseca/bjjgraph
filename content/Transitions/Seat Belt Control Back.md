@@ -211,7 +211,7 @@ The seat belt grip configuration (one arm over the shoulder, one under the armpi
 ## Variations
 
 
-**Body Triangle Entry Variation**: Instead of inserting hooks, immediately establish body triangle as your hips slide behind opponent. Cross your top leg over their waist and lock ankles in figure-four configuration for stronger control against larger or more athletic opponents. (When to use: When opponent has dangerous hip escape skills or when you prefer body triangle control for sustained pressure and submission hunting)
+**Body Triangle Entry Variation**: Instead of inserting hooks, immediately establish body triangle as your hips slide behind opponent. Cross your top leg over their waist and lock its foot behind your other knee in a figure-four configuration for stronger control against larger or more athletic opponents. (When to use: When opponent has dangerous hip escape skills or when you prefer body triangle control for sustained pressure and submission hunting)
 
 
 **Choke-First Transition**: Begin establishing rear naked choke grip during the transition rather than standard seat belt. Over-arm immediately becomes choking arm reaching across the neck while under-arm secures behind the head, threatening the finish before back control is even fully established. (When to use: When opponent's neck is exposed and vulnerable during the turn, allowing simultaneous position and submission establishment)

@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X to Estima Lock | BJJ Technique | BJJ Graph"
-description: "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foot, invert your figure-four grip, and isolate the ankle for the inverted footlock with full technical breakdown."
+description: "Single Leg X to Estima Lock enters the inverted footlock. The bottom player grips heel and forefoot in a figure four and turns the heel above the toes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X to Estima Lock",
-  "description": "Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foot, invert your figure-four grip, and isolate the ankle for the inverted footlock with full technical breakdown.",
+  "description": "Single Leg X to Estima Lock enters the inverted footlock. The bottom player grips heel and forefoot in a figure four and turns the heel above the toes.",
   "alternateName": ["SLX to Estima Lock", "Single Leg X Estima Entry"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

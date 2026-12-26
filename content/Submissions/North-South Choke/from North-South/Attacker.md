@@ -39,7 +39,7 @@ description: "The North-South Choke from North-South hides its setup under chest
     {
       "@type": "HowToStep",
       "name": "Drive Shoulder Pressure",
-      "text": "Simultaneously drive your shoulder on the choking side directly into the near-side carotid artery, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape.",
+      "text": "At the same time lower your shoulder on the choking side slowly onto the near side of the neck, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape.",
       "position": 4
     },
     {
@@ -51,13 +51,13 @@ description: "The North-South Choke from North-South hides its setup under chest
     {
       "@type": "HowToStep",
       "name": "Drop Hips and Rotate",
-      "text": "Drop your hips toward the mat on the side away from the opponent while rotating your upper body to face away from them. This rotation tightens the choking arm against the far carotid while your shoulder drives deeper into the near carotid. The hip drop removes space and eliminates any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength.",
+      "text": "Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Squeeze",
-      "text": "Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Hold the position steady once maximum compression is achieved and wait for the tap.",
+      "text": "Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Once both sides of the neck are closed, turn and drop no further: hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -204,7 +204,7 @@ description: "The North-South Choke from North-South hides its setup under chest
 
 <section id="overview" class="content-section">
 
-Attacking with the North-South Choke from the standard North-South position leverages the crushing chest pressure already established in this pin to mask the choke setup. Your opponent is already dealing with restricted breathing and limited arm mobility before you begin threading the choking arm, making early detection and defense significantly harder than choke entries from less dominant positions. The key mechanical principle is using your entire body as the choking mechanism through coordinated shoulder drive, arm placement, and hip rotation rather than squeezing with arm strength alone. Success requires patience in establishing control first, precise arm threading under the neck, and a decisive hip drop with body rotation to complete the bilateral carotid compression.
+Attacking with the North-South Choke from the standard North-South position leverages the crushing chest pressure already established in this pin to mask the choke setup. Your opponent is already dealing with restricted breathing and limited arm mobility before you begin threading the choking arm, making early detection and defense significantly harder than choke entries from less dominant positions. The key mechanical principle is using your entire body as the choking mechanism through coordinated shoulder drive, arm placement, and hip rotation rather than squeezing with arm strength alone. Success requires patience in establishing control first, precise arm threading under the neck, and a slow lowering of the hips with body rotation to complete the bilateral carotid compression.
 
 **From Position**: [[Positions/North-South]] (Top)
 
@@ -241,7 +241,7 @@ Attacking with the North-South Choke from the standard North-South position leve
 
 - Establish heavy North-South chest pressure and arm control before initiating the choke setup
 - Thread the choking arm deep under the opponent's neck with palm facing upward to maximize contact surface on the far-side carotid
-- Drive your shoulder into the near-side carotid artery as the primary compression point
+- Lower your shoulder slowly onto the near side of the neck; it closes one side, your arm the other
 - Use hip drop and body rotation away from the opponent to tighten the choke rather than squeezing with arm strength
 - Control the opponent's near-side arm throughout the setup to prevent framing and early escape
 - Maintain chest-to-chest connection during the transition to prevent space creation
@@ -276,10 +276,10 @@ Attacking with the North-South Choke from the standard North-South position leve
 1. **Establish North-South Control**: Secure heavy chest-to-chest pressure in standard North-South with your weight distributed forward over the opponent's upper chest and shoulders. Control their near arm with an underhook or direct grip, preventing them from creating frames. Your hips should be low with a wide base to prevent any bridging attempts. (Timing: 5-10 seconds to consolidate position)
 2. **Slide to Choking Side**: Walk your body slightly toward the side you intend to choke from, shifting your chest pressure to angle across their upper body. Maintain continuous contact throughout this transition so your opponent cannot detect the positional change or create space. Your head should be positioned beside their hip on the choking side. (Timing: 2-3 seconds)
 3. **Thread the Choking Arm**: Feed your near arm underneath the opponent's neck with your palm facing upward, reaching across to the far side. The arm should slide deep under the neck so your bicep and forearm make solid contact with the far-side carotid artery. Keep your elbow tight and your wrist straight to maximize the choking surface area against the neck. (Timing: 2-4 seconds)
-4. **Drive Shoulder Pressure**: Simultaneously drive your shoulder on the choking side directly into the near-side carotid artery, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape. (Timing: 1-2 seconds)
+4. **Drive Shoulder Pressure**: At the same time lower your shoulder on the choking side slowly onto the near side of the neck, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape. (Timing: 1-2 seconds)
 5. **Secure the Grip**: Lock your choking hand by grabbing your own wrist, clasping a gable grip, or gripping your own bicep on the free arm. The grip should be tight and positioned so that pulling your arms together drives the forearm deeper into the far-side carotid. Your free hand can post on the mat for base or control the opponent's far arm. (Timing: 1-2 seconds)
-6. **Drop Hips and Rotate**: Drop your hips toward the mat on the side away from the opponent while rotating your upper body to face away from them. This rotation tightens the choking arm against the far carotid while your shoulder drives deeper into the near carotid. The hip drop removes space and eliminates any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength. (Timing: 2-3 seconds)
-7. **Apply Progressive Squeeze**: Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Hold the position steady once maximum compression is achieved and wait for the tap. (Timing: 3-5 seconds to tap)
+6. **Drop Hips and Rotate**: Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength. (Timing: 2-3 seconds)
+7. **Apply Progressive Squeeze**: Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Once both sides of the neck are closed, turn and drop no further: hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>

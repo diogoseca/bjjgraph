@@ -4,7 +4,7 @@
 
 ---
 title: "Carni Release to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The Carni holder releases wrist and shoulder pressure, opens the leg-assisted arm clamp, and restores a facing guard with inside frames and comfortable knee alignment."
+description: "In Carni Release to Guard, first take the load off their wrist and shoulder. Open your leg clamp by moving the hip, and keep a forearm between you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni Release to Guard Attacker",
-  "description": "The Carni holder releases wrist and shoulder pressure, opens the leg-assisted arm clamp, and restores a facing guard with inside frames and comfortable knee alignment.",
+  "description": "In Carni Release to Guard, first take the load off their wrist and shoulder. Open your leg clamp by moving the hip, and keep a forearm between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

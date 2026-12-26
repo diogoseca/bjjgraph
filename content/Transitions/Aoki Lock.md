@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock | BJJ Technique | BJJ Graph"
-description: "Entering Aoki Lock Control from Ashi Garami captures an available outward-turned foot while retaining the hip connection. Rehearse the transition without finishing rotation."
+description: "The Aoki Lock is a rotational foot lock that can also stress the knee. From Ashi Garami, the turned-out foot is trapped against the upper body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Entering Aoki Lock Control from Ashi Garami captures an available 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock",
-  "description": "Entering Aoki Lock Control from Ashi Garami captures an available outward-turned foot while retaining the hip connection. Rehearse the transition without finishing rotation.",
+  "description": "The Aoki Lock is a rotational foot lock that can also stress the knee. From Ashi Garami, the turned-out foot is trapped against the upper body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

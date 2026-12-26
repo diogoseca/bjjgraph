@@ -45,19 +45,19 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
     {
       "@type": "HowToStep",
       "name": "Consolidate seated position",
-      "text": "Sit up fully with your weight heavy on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle.",
+      "text": "Sit up fully without dropping your weight on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation and extension beyond its natural range. Apply pressure slowly and progressively over four to six seconds, allowing time for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat.",
+      "text": "Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation. Apply pressure slowly over four to six seconds, and at firm resistance hold there and wait for the tap. The pressure comes from leaning your upper body forward slowly.",
       "position": 6
     },
     {
       "@type": "HowToStep",
-      "name": "Adjust angle if opponent resists",
-      "text": "If the initial pressure angle does not produce a tap, walk your hips further toward the opponent's head to increase the rotation angle on the shoulder. You can also pinch your knees tighter together and lift the trapped elbow with your thigh to amplify the shoulder torque. Maintain hip control throughout any adjustment.",
+      "name": "Adjust the angle if the arm still turns freely",
+      "text": "If the shoulder gives no resistance yet, the angle is wrong: walk your hips slowly further toward the opponent's head until you feel it, then hold there. Pinch your knees tighter together so that the arm stays trapped. If there is resistance and no tap, add nothing. Maintain hip control throughout any adjustment.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "name": "What anatomical structure does the omoplata from inverted guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons through forced internal rotation and extension beyond the joint's natural range. The primary stress falls on the supraspinatus, infraspinatus, and subscapularis tendons, with secondary pressure on the AC joint and shoulder capsule. The lever created by your legs against the opponent's upper arm forces the humeral head into a compromised position within the glenoid fossa."
+        "text": "The omoplata attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons through forced internal rotation and extension to the end of the joint's range. The primary stress falls on the supraspinatus, infraspinatus, and subscapularis tendons, with secondary pressure on the AC joint and shoulder capsule. The lever created by your legs against the opponent's upper arm forces the humeral head into a compromised position within the glenoid fossa."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "name": "What is the point of no escape for the opponent during the omoplata from inverted guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when you have achieved perpendicular positioning with hip control established and your hips scooted tight against the opponent's shoulder. Once the hip control grip prevents their forward roll and your body weight is loaded onto the trapped arm with no space between your hips and their shoulder, the only remaining option is to tap. Before this point, they can still roll forward, posture, or strip grips to escape."
+        "text": "The point of no escape occurs when you have achieved perpendicular positioning with hip control established and your hips scooted tight against the opponent's shoulder. Once the hip control grip prevents their forward roll and there is no space between your hips and their shoulder, the only remaining option is to tap. Before this point, they can still roll forward, posture, or strip grips to escape."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "name": "What are the key safety considerations when applying the omoplata from inverted guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply finishing pressure slowly over 4-6 seconds minimum with progressive loading. Never jerk or spike the shoulder rotation. Always maintain awareness of tap signals including verbal taps, physical taps on your body or the mat, and any distress sounds. If the opponent attempts to roll forward, release immediately as continuing pressure during a roll creates severe shoulder injury risk. In training, never apply competition-level speed or intensity on the finish."
+        "text": "Apply finishing pressure slowly over 4-6 seconds minimum with progressive loading. Never jerk or spike the shoulder rotation. Always maintain awareness of tap signals including verbal taps, physical taps on your body or the mat, and any distress sounds. If the opponent attempts to roll forward, release immediately as continuing pressure during a roll creates severe shoulder injury risk. In competition too the finish stays this slow."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "name": "What grip adjustment should you make if the standard finish angle is not producing a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Walk your hips further toward the opponent's head to increase the rotational angle on the shoulder joint. Additionally, pinch your knees tighter together and use your top thigh to lift the opponent's trapped elbow upward, amplifying the lever effect. You can also shift your lean angle from directly forward to slightly diagonal toward the opponent's head, which changes the torque vector on the shoulder. Ensure hip control remains solid throughout any adjustment."
+        "text": "Only if the shoulder gives no resistance yet: walk your hips slowly further toward the opponent's head to increase the rotational angle on the shoulder joint. Additionally, pinch your knees tighter together and use your top thigh to lift the opponent's trapped elbow upward, amplifying the lever effect. You can also shift your lean angle from directly forward to slightly diagonal toward the opponent's head, which changes the torque vector on the shoulder. Ensure hip control remains solid throughout any adjustment. If the shoulder resists and no tap comes, add nothing: hold and wait."
       }
     }
   ]
@@ -295,9 +295,9 @@ Attacking the omoplata from inverted guard requires threading your leg over the 
 2. **Thread far leg over shoulder**: Swing your far leg up and over the opponent's shoulder, hooking your hamstring across the back of their neck and shoulder blade. Your calf should drape over their far shoulder while your thigh presses against the near side of their neck. Keep the leg heavy and deep. (Timing: 1-2 seconds)
 3. **Initiate rotation to perpendicular**: Using the momentum from your inverted position, rotate your body away from the opponent to achieve a perpendicular angle. Your hips drive the rotation while your leg clamp on their shoulder maintains arm isolation. Release your supporting hand from the mat as you rotate to seated. (Timing: 1-2 seconds)
 4. **Establish hip control**: As you arrive perpendicular, immediately reach your near arm across the opponent's lower back and grip their far hip or belt. This hip control is critical because it prevents the primary escape of rolling forward over the trapped shoulder. Without this grip, the finish rate drops dramatically. (Timing: Immediate upon reaching perpendicular)
-5. **Consolidate seated position**: Sit up fully with your weight heavy on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle. (Timing: 2-3 seconds)
-6. **Apply finishing pressure**: Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation and extension beyond its natural range. Apply pressure slowly and progressively over four to six seconds, allowing time for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat. (Timing: 3-5 seconds, slow and controlled)
-7. **Adjust angle if opponent resists**: If the initial pressure angle does not produce a tap, walk your hips further toward the opponent's head to increase the rotation angle on the shoulder. You can also pinch your knees tighter together and lift the trapped elbow with your thigh to amplify the shoulder torque. Maintain hip control throughout any adjustment. (Timing: 2-4 seconds per adjustment)
+5. **Consolidate seated position**: Sit up fully without dropping your weight on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle. (Timing: 2-3 seconds)
+6. **Apply finishing pressure**: Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation. Apply pressure slowly over four to six seconds, and at firm resistance hold there and wait for the tap. The pressure comes from leaning your upper body forward slowly. (Timing: 3-5 seconds, slow and controlled)
+7. **Adjust the angle if the arm still turns freely**: If the shoulder gives no resistance yet, the angle is wrong: walk your hips slowly further toward the opponent's head until you feel it, then hold there. Pinch your knees tighter together so that the arm stays trapped. If there is resistance and no tap, add nothing. Maintain hip control throughout any adjustment. (Timing: 2-4 seconds per adjustment)
 
 
 </section>
@@ -322,7 +322,7 @@ Attacking the omoplata from inverted guard requires threading your leg over the 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Inverted Guard?</p>
 
 - **Opponent postures up and stacks during leg thread** (Effectiveness: High) - Your Response: Accelerate the rotation and pull the wrist tight to your chest, using the stacking momentum to assist your swing to perpendicular. If they posture before you thread the leg, abandon and re-establish inverted guard. → Leads to [[Positions/Inverted Guard]]
-- **Opponent rolls forward over trapped shoulder before hip control** (Effectiveness: Medium) - Your Response: Maintain wrist control and follow the roll, transitioning to a mounted omoplata or riding the roll to top position for a sweep. The forward roll only succeeds when hip control is absent, so prioritize that grip. → Leads to [[Positions/Inverted Guard]]
+- **Opponent rolls forward over trapped shoulder before hip control** (Effectiveness: Medium) - Your Response: Take the pressure off the shoulder at once, keep the wrist and follow the roll, transitioning to a mounted omoplata or riding the roll to top position for a sweep. The forward roll only succeeds when hip control is absent, so prioritize that grip. → Leads to [[Positions/Inverted Guard]]
 - **Opponent strips wrist control and retracts arm** (Effectiveness: High) - Your Response: Switch to a triangle or armbar entry using the same leg positioning, or recover inverted guard and look for the next opportunity. Chain the omoplata threat with other attacks so arm retraction opens different submissions. → Leads to [[Positions/Inverted Guard]]
 - **Opponent drives forward aggressively to stack and pass** (Effectiveness: Medium) - Your Response: Use the forward drive momentum to accelerate your rotation. If they flatten you before you can rotate, switch to a sweep attempt using the trapped arm as a lever, or recover guard through a granby roll. → Leads to [[Positions/Side Control]]
 

@@ -76,7 +76,7 @@ description: "The Americana from Mount turns the shoulder through a bent arm. Co
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana from Mount",
-  "description": "Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip forces the arm into external rotation until they tap.",
+  "description": "Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip slowly rotates the arm outward to firm resistance and holds it there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Americana from Mount turns the shoulder through a bent arm. Co
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip forces the arm into external rotation until they tap.**
+**Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip slowly rotates the arm outward to firm resistance and holds it there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -205,7 +205,7 @@ The Americana from Mount serves as a cornerstone technique in any top game arsen
 
 - **Create Base and Alignment**: Adjust your body position so that your chest is over their shoulder and your weight is distributed t...
 
-- **Apply Rotational Pressure**: Keeping their shoulder pinned, slowly rotate their wrist toward their head (external rotation of the...
+- **Apply Rotational Pressure**: Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the s...
 
 
 ### Common Mistakes

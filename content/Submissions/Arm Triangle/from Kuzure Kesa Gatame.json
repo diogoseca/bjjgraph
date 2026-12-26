@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "from Kuzure Kesa Gatame Attacker",
-    "description": "Step-by-step guide to finishing the arm triangle from Kuzure Kesa Gatame. Learn arm repositioning, grip transitions, finishing angles, and how to exploit the modified scarf hold's built-in arm isolation.",
+    "description": "Kuzure Kesa Gatame has one arm caught between your armpit and chest, ready for the Arm Triangle. Keep hip pressure on as you move it, then walk to the side.",
     "overview": "Attacking the arm triangle from Kuzure Kesa Gatame leverages the position's built-in arm isolation to create a high-percentage blood choke. The modified scarf hold already traps one of the opponent's arms between your armpit and chest, and your task is to reposition this arm against their own neck while threading your choking arm behind their head. The key advantage is that the opponent's defensive options are already compromised by the hip pressure and arm control inherent to Kuzure Kesa Gatame, making the setup transition smoother than from other positions. The finish requires walking to a perpendicular angle and applying progressive chest-to-chest compression rather than arm squeezing, using your body weight and skeletal structure to generate the choking pressure that compresses both carotid arteries simultaneously.",
     "key_principles": [
       "Use the existing arm isolation of Kuzure Kesa Gatame as the foundation rather than fighting to create a new arm trap",
@@ -208,8 +208,8 @@
       {
         "step_number": 7,
         "action": "Apply progressive chest compression",
-        "description": "Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. Wait for the tap signal before releasing.",
-        "timing": "3-8 seconds to finish"
+        "description": "Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. After that hold what you have, without squeezing further, and wait for the tap. Release at once when it comes, and do not wait for it if they go limp or quiet.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -222,7 +222,7 @@
       {
         "counter": "Opponent bridges explosively toward the choking arm side during the transition",
         "effectiveness": "Medium",
-        "your_response": "Post your far-side hand and widen your base on the bridge side. If the head-and-arm grip is already established, maintain it and ride the bridge. If not, return to Kuzure Kesa Gatame control and reset. Use their post-bridge fatigue as the next opportunity window.",
+        "your_response": "Post your far-side hand and widen your base on the bridge side. If the head-and-arm grip is already established, keep it without squeezing and ride the bridge. If not, return to Kuzure Kesa Gatame control and reset. Use their post-bridge fatigue as the next opportunity window.",
         "targets_outcome": "Kuzure Kesa Gatame/Top"
       },
       {
@@ -375,9 +375,9 @@
       },
       {
         "question": "What shows the Kuzure Kesa arm triangle is locked and they're near the point of no return?",
-        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand, cannot bridge effectively, and cannot turn their head away from the choking pressure, they have passed the point where escape becomes extremely unlikely.",
+        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand, cannot bridge effectively, and cannot turn their head away from the choking pressure, they have passed the point where escape becomes extremely unlikely.",
         "safety_critical": false,
-        "answer_line": "No space, color change, weak defense",
+        "answer_line": "No space, color change, no frame",
         "distractors": {
           "plausible": [
             "Their breathing gets loud",
@@ -596,7 +596,7 @@
       },
       {
         "question": "Head-and-arm locked from Kuzure Kesa Gatame, angle not yet walked — what escapes remain?",
-        "answer": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish the choke. Alternatively, bridge powerfully toward the trapped-arm side and pull them into your closed guard to disrupt the angle.",
+        "answer": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish the choke. Alternatively, bridge powerfully toward the trapped-arm side and pull them into your closed guard to disrupt the angle. If both sides of your neck are already pressed, tap instead.",
         "safety_critical": false,
         "answer_line": "Turn in, frame hips, get to knees",
         "distractors": {
@@ -639,7 +639,7 @@
       {
         "phase": "Phase 3: Escape from locked position",
         "focus": "Turning into the attacker and disrupting the finishing angle when the arm triangle is already locked",
-        "description": "Start with the arm triangle locked but not finished. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to your knees. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds."
+        "description": "Start with the arm triangle grip closed but not squeezed. Partner walks to the angle without squeezing the neck, and you tap as soon as both sides are pressed. Practice turning into the attacker, framing against their hips, and working to recover guard or get to your knees. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds."
       },
       {
         "phase": "Phase 4: Live defensive sparring",

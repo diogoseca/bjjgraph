@@ -51,13 +51,13 @@ description: "From Honey Hole, the Estima Lock is your answer to heel hook defen
     {
       "@type": "HowToStep",
       "name": "Apply controlled dorsiflexion pressure",
-      "text": "Slowly drive your forearm downward against the ankle while pulling the captured foot toward your chest. The pressure forces the foot into extreme dorsiflexion, attacking the ankle ligaments and tarsometatarsal joint. Apply pressure over five to seven seconds minimum, allowing your partner clear opportunity to tap.",
+      "text": "Slowly drive your forearm downward against the ankle while pulling the captured foot toward your chest. The pressure forces the foot into extreme dorsiflexion, attacking the ankle ligaments and tarsometatarsal joint. Apply pressure over five to seven seconds minimum, only until the ankle gives firm resistance, then hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Finish with hip extension",
-      "text": "Once the lock configuration is set and the opponent cannot retract their foot, extend your hips slightly forward while maintaining the dorsiflexion pressure. This adds a secondary lever that increases the breaking force without requiring additional arm strength. The combined forearm fulcrum and hip drive creates the finishing pressure that forces the tap.",
+      "text": "Once the lock configuration is set and the opponent cannot retract their foot, you can take up slack that is still left by extending your hips slightly forward. This adds a second lever without additional arm strength, so a small movement is enough. As soon as the ankle gives firm resistance (if it already does, do not extend at all), hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "From Honey Hole, the Estima Lock is your answer to heel hook defen
       "name": "What anatomical structures does the Estima Lock from Honey Hole primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Estima Lock attacks the ankle joint and foot through forced dorsiflexion. The primary targets are the deltoid ligament complex on the medial ankle, the talofibular ligaments laterally, and the tarsometatarsal (Lisfranc) joint ligaments. The forearm fulcrum against the front of the ankle creates bending force that stresses these structures beyond their normal range of motion."
+        "text": "The Estima Lock attacks the ankle joint and foot through forced dorsiflexion. The primary targets are the deltoid ligament complex on the medial ankle, the talofibular ligaments laterally, and the tarsometatarsal (Lisfranc) joint ligaments. The forearm fulcrum against the front of the ankle bends the foot to the end of its range; past that, these structures tear."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "From Honey Hole, the Estima Lock is your answer to heel hook defen
       "name": "They pull their knee to their chest mid-Estima Lock — how do you keep the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive your hips forward to close the space they are creating while tightening the inside leg triangle around their thigh. Use your outside leg to push their hip back down, preventing the knee retraction. If your forearm is already positioned across the ankle, their knee pull can actually increase dorsiflexion pressure in your favor. If they succeed in creating significant slack, immediately switch back to heel hook attack as the extraction movement likely re-exposes the heel."
+        "text": "Drive your hips forward to close the space they are creating while tightening the inside leg triangle around their thigh. Use your outside leg to push their hip back down, preventing the knee retraction. If your forearm is already positioned across the ankle, their knee pull already bends the ankle further: hold still and add nothing while they pull. If they succeed in creating significant slack, immediately switch back to heel hook attack as the extraction movement likely re-exposes the heel."
       }
     },
     {
@@ -278,8 +278,8 @@ Attacking with the Estima Lock from Honey Hole requires recognizing when heel ho
 3. **Release heel hook grips and capture foot**: Smoothly release your heel hook hand position and immediately reach over the top of opponent's foot with your nearside arm. Thread your forearm across the dorsal surface of the foot, wrapping underneath to cup the ball of the foot and toes. Speed matters here — minimize the window between grip release and foot capture. (Timing: 1-2 seconds transition)
 4. **Establish forearm fulcrum position**: Position your radius bone directly against the front of the ankle joint where the foot meets the shin. This is the primary fulcrum point that creates dorsiflexion leverage. Your forearm should rest across the ankle crease, not on the toes or midfoot where leverage is weaker and the grip can slip. (Timing: 1 second adjustment)
 5. **Lock the grip configuration**: Clasp your hands together using a gable grip or secure your wrist with your free hand to create a unified structure around the foot. Pull your elbows tight against your torso to eliminate any slack in the configuration. The opponent should not be able to pull their foot free once this lock is established. (Timing: 1-2 seconds to secure)
-6. **Apply controlled dorsiflexion pressure**: Slowly drive your forearm downward against the ankle while pulling the captured foot toward your chest. The pressure forces the foot into extreme dorsiflexion, attacking the ankle ligaments and tarsometatarsal joint. Apply pressure over five to seven seconds minimum, allowing your partner clear opportunity to tap. (Timing: 5-7 seconds minimum application)
-7. **Finish with hip extension**: Once the lock configuration is set and the opponent cannot retract their foot, extend your hips slightly forward while maintaining the dorsiflexion pressure. This adds a secondary lever that increases the breaking force without requiring additional arm strength. The combined forearm fulcrum and hip drive creates the finishing pressure that forces the tap. (Timing: 2-3 seconds to finish)
+6. **Apply controlled dorsiflexion pressure**: Slowly drive your forearm downward against the ankle while pulling the captured foot toward your chest. The pressure forces the foot into extreme dorsiflexion, attacking the ankle ligaments and tarsometatarsal joint. Apply pressure over five to seven seconds minimum, only until the ankle gives firm resistance, then hold there and wait for the tap. (Timing: 5-7 seconds minimum application)
+7. **Finish with hip extension**: Once the lock configuration is set and the opponent cannot retract their foot, you can take up slack that is still left by extending your hips slightly forward. This adds a second lever without additional arm strength, so a small movement is enough. As soon as the ankle gives firm resistance (if it already does, do not extend at all), hold there and wait for the tap. (Timing: 2-3 seconds, then hold)
 
 
 </section>
@@ -304,7 +304,7 @@ Attacking with the Estima Lock from Honey Hole requires recognizing when heel ho
 <p class="section-subtitle">How might your opponent defend against Estima Lock from Honey Hole?</p>
 
 - **Foot retraction before grip is secured — opponent pulls foot free during grip transition window** (Effectiveness: High) - Your Response: Minimize transition time between heel hook release and foot capture. If foot retracts, immediately return to heel hook attack since heel is now re-exposed → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Active toe curling and plantar flexion to resist dorsiflexion and prevent forearm placement** (Effectiveness: Medium) - Your Response: Use your body weight through the forearm rather than arm strength alone to overcome resistance. Reposition forearm slightly higher on the ankle where plantar flexion provides less protection → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Active toe curling and plantar flexion to resist dorsiflexion and prevent forearm placement** (Effectiveness: Medium) - Your Response: Do not press through the resistance: when the toes give way, the whole weight lands on the ankle. Reposition the forearm slightly higher on the ankle where plantar flexion provides less protection, and go on slowly from there → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Two-handed grip fighting to strip forearm off the foot before lock is secured** (Effectiveness: High) - Your Response: Maintain leg triangle pressure to limit opponent's reach. If both hands are fighting your grip, their heel is unprotected — transition back to heel hook immediately → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Explosive hip rotation and leg extraction while grips are transitioning** (Effectiveness: Medium) - Your Response: Follow rotation with your hips and tighten inside leg triangle. If they fully extract, retain whatever grip you have and transition to a guard passing sequence → Leads to [[Positions/Closed Guard]]
 

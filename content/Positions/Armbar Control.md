@@ -226,7 +226,7 @@ From the bottom, survival depends on understanding the same five-point control s
 
 - ❌ **Straightening the attacked arm in attempt to pull out**
   - Consequence: Creates optimal finishing angle for opponent and dramatically increases submission success rate
-  - ✅ Correction: Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion
+  - ✅ Correction: Keep elbow bent at a right angle or tighter, pull wrist toward shoulder with free hand to maintain flexion
 
 - ❌ **Trusting a thumb turned to the ceiling to protect the elbow**
   - Consequence: With the thumb up the elbow lies in the line of the attacker's hips, where it is most vulnerable to hyperextension
@@ -271,7 +271,7 @@ From the bottom, survival depends on understanding the same five-point control s
 
 - Maintain proper arm orientation with opponent's thumb pointing upward (when possible), creating the most vulnerable position for the elbow joint and reducing defensive gripping options
 
-- Elevate hips explosively during the finish while simultaneously pulling hands toward your chest, combining these vectors to generate the hyperextension force across the elbow joint
+- Elevate hips slowly during the finish while pulling hands toward your chest, combining these vectors to generate the hyperextension force across the elbow joint
 
 - Stay perpendicular to the opponent's body throughout the sequence, avoiding the common error of turning parallel which reduces leverage and opens escape opportunities
 

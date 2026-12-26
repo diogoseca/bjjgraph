@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Modified Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Mount to Modified Mount transition in BJJ. Learn recognition cues, knee-shield timing, and how to exploit the posted leg before the armbar loads."
+description: "In Mount to Modified Mount their hips climb high, then one leg posts wide. Keep your near elbow on your ribs and put a knee shield in the gap by that leg."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Modified Mount Defender",
-  "description": "Defend against the Mount to Modified Mount transition in BJJ. Learn recognition cues, knee-shield timing, and how to exploit the posted leg before the armbar loads.",
+  "description": "In Mount to Modified Mount their hips climb high, then one leg posts wide. Keep your near elbow on your ribs and put a knee shield in the gap by that leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

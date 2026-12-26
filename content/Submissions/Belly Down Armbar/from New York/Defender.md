@@ -33,7 +33,7 @@ description: "Defend the belly down armbar from New York rubber guard. Recognize
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape by rotating toward trapped arm",
-      "text": "When the belly down rotation is partially complete but the attacker has not yet established firm wrist control with both hands If successful: Rotate your body in the direction of the trapped arm's thumb, spinning free of the leg clamp and recovering to closed guard or scrambling to top position",
+      "text": "When the belly down rotation is partially complete but the attacker has not yet established firm wrist control with both hands, and your elbow is still bent If successful: Rotate your body in the direction of the trapped arm's thumb, spinning free of the leg clamp and recovering to closed guard or scrambling to top position",
       "position": 3
     },
     {
@@ -281,7 +281,7 @@ Defending the belly down armbar from New York requires early recognition of the 
 
 ### 3. Hitchhiker escape by rotating toward trapped arm
 
-- **When to use**: When the belly down rotation is partially complete but the attacker has not yet established firm wrist control with both hands
+- **When to use**: When the belly down rotation is partially complete but the attacker has not yet established firm wrist control with both hands, and your elbow is still bent
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Rotate your body in the direction of the trapped arm's thumb, spinning free of the leg clamp and recovering to closed guard or scrambling to top position
 - **Risk**: The belly down position limits hitchhiker effectiveness compared to standard armbar defense - if the attacker follows your rotation, the escape fails and you remain trapped

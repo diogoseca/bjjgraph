@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Zombie Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Sweep from Zombie Guard (attacker): Maintain posture control while freeing the other arm for the pummel. Determine which arm can prevent the intended reversal; do not assume an isolated arm removes every post."
+description: "In the Sweep from Zombie Guard, hold their posture while your other arm pummels. Find which arm can still post, then test their balance with a small hip move."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Sweep from Zombie Guard (attacker): Maintain posture control while
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Zombie Guard Attacker",
-  "description": "Sweep from Zombie Guard (attacker): Maintain posture control while freeing the other arm for the pummel. Determine which arm can prevent the intended reversal; do not assume an isolated arm removes every post.",
+  "description": "In the Sweep from Zombie Guard, hold their posture while your other arm pummels. Find which arm can still post, then test their balance with a small hip move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

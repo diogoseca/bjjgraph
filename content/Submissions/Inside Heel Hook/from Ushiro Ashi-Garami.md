@@ -92,7 +92,7 @@ description: "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinn
 
 <section id="overview" class="content-section">
 
-The inside heel hook from ushiro ashi-garami exploits the reversed leg entanglement created when an opponent inverts to escape standard ashi-garami positions. This variant requires specific grip adjustments and finishing mechanics that differ substantially from standard inside heel hook applications due to the opponent's inverted hip orientation and the altered geometry of the entanglement. The reversed figure-four configuration changes optimal hand placement on the heel, the direction of rotational force, and the hip positioning needed to generate breaking pressure on the medial knee ligaments.
+The inside heel hook from ushiro ashi-garami exploits the reversed leg entanglement created when an opponent inverts to escape standard ashi-garami positions. This variant requires specific grip adjustments and finishing mechanics that differ substantially from standard inside heel hook applications due to the opponent's inverted hip orientation and the altered geometry of the entanglement. The reversed figure-four configuration changes optimal hand placement on the heel, the direction of rotational force, and the hip positioning needed to take up the slack slowly.
 
 The ushiro configuration provides a unique attacking angle where the opponent's heel becomes accessible from a different direction than standard entanglements. The attacker must cup the heel from the reversed angle, reposition their hips to generate proper rotational force toward the opponent's buttock line, and account for the opponent's ability to continue rotating as a defensive measure. Timing is critical because the opponent's inversion often creates a brief window of heel exposure during their transition, and missing this window allows the escape to complete.
 
@@ -202,7 +202,7 @@ Strategically, this submission serves as a high-percentage finishing option that
 
 - **Applying explosive rotational force rather than slow controlled pressure**
   - Consequence: Causes serious knee ligament injury before the opponent can tap, potentially ending their training career and creating legal liability
-  - Correction: Always apply rotational pressure over 5-7 seconds minimum in training. Use hip extension rather than arm torque to generate force gradually
+  - Correction: Always apply rotational pressure over 5-7 seconds minimum, in competition too, and stop when the slack is gone. Use hip extension rather than arm torque to generate force gradually
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Mounted Crucifix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the bridge escape from mounted crucifix in BJJ. Step-by-step guide covering explosive bridging mechanics, arm extraction sequences, and half guard recovery techniques."
+description: "In the Bridge Escape from Mounted Crucifix their legs trap your arms, so your hips do the work. Bridge as they lean in and pull the arm out at the peak."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the bridge escape from mounted crucifix in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Mounted Crucifix Attacker",
-  "description": "Execute the bridge escape from mounted crucifix in BJJ. Step-by-step guide covering explosive bridging mechanics, arm extraction sequences, and half guard recovery techniques.",
+  "description": "In the Bridge Escape from Mounted Crucifix their legs trap your arms, so your hips do the work. Bridge as they lean in and pull the arm out at the peak.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

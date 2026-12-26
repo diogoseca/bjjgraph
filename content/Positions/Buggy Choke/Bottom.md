@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke Bottom | BJJ Position Guide | BJJ Graph"
-description: "Buggy Choke bottom perspective: Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg."
+description: "From Buggy Choke Bottom, frame and turn partly onto your side before you reach for your leg. Enclose their head and one arm, and keep your elbow near the knee."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Buggy Choke bottom perspective: Use safe shoulder and hip frames t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke Bottom",
-  "description": "Buggy Choke bottom perspective: Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg.",
+  "description": "From Buggy Choke Bottom, frame and turn partly onto your side before you reach for your leg. Enclose their head and one arm, and keep your elbow near the knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -331,10 +331,10 @@ Partner establishes omoplata position and slowly reaches for wrist control. Defe
 Partner establishes omoplata and reaches for wrist while defender times posture recovery during the transition window. Practice explosive posture up combined with hand clasping defense. Partner increases resistance to 50% over multiple sessions. Emphasis on recognizing the brief moment when hip control weakens during the attacker's grip transition.
 
 **Phase 3: Late-Stage Defense and Safe Tapping** - Arm extraction mechanics and knowing when to tap
-Partner establishes full tarikoplata with wrist control at slow speed. Defender practices circling arm inward for extraction while maintaining base with free hand. Critically, practice recognizing the point of no return where both vectors are coordinated and drilling immediate tap response. Partner applies pressure very slowly to allow defender to feel the threshold between escapable and locked positions.
+Partner establishes full tarikoplata with wrist control at slow speed. Partner turns nothing yet; defender practices circling arm inward for extraction while maintaining base with free hand. Critically, practice recognizing the point of no return where both vectors are coordinated and drilling immediate tap response. Then the partner turns the wrist very slowly and stops at the first firm resistance; tap as soon as hips and wrist press together.
 
 **Phase 4: Live Defense Integration** - Applying defensive protocols against live tarikoplata attempts
-Specific sparring rounds starting from closed guard or rubber guard where attacker pursues tarikoplata. Defender applies full defensive protocol: early recognition, wrist denial, posture recovery, and timely tapping when caught. Progressive resistance from 60% to full competition speed. Debrief after each round identifying which defensive window was available and whether the defender acted within it.
+Specific sparring rounds starting from closed guard or rubber guard where attacker pursues tarikoplata. Defender applies full defensive protocol: early recognition, wrist denial, posture recovery, and timely tapping when caught. Progressive resistance from 60% to full competition speed. Debrief after each round identifying which defensive window was available and whether the defender acted within it. The attacker closes and turns slowly in every round, at any level of resistance.
 
 
 

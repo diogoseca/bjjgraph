@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from Spider Guard as the top player in BJJ. Guide to maintaining passing momentum through distance creation, grip fighting, and combat base establishment when the bottom player attempts closed guard."
+description: "Guard Recovery from Spider Guard pulls you in by the collar. Strip that grip, stand up for distance, or drive a knee down the middle as their legs draw back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent guard recovery from Spider Guard as the top player in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Spider Guard Defender",
-  "description": "Prevent guard recovery from Spider Guard as the top player in BJJ. Guide to maintaining passing momentum through distance creation, grip fighting, and combat base establishment when the bottom player attempts closed guard.",
+  "description": "Guard Recovery from Spider Guard pulls you in by the collar. Strip that grip, stand up for distance, or drive a knee down the middle as their legs draw back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

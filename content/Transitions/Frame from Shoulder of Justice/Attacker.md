@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Shoulder of Justice Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Frame from Shoulder of Justice as the bottom player. Step-by-step guide to creating skeletal frames that disrupt jaw pressure and degrade the position to standard side control."
+description: "The Frame from Shoulder of Justice is a step, not a full escape. Keep the near arm close, wedge that forearm into their shoulder and add a small hip escape."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Frame from Shoulder of Justice as the bottom player. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Shoulder of Justice Attacker",
-  "description": "Execute the Frame from Shoulder of Justice as the bottom player. Step-by-step guide to creating skeletal frames that disrupt jaw pressure and degrade the position to standard side control.",
+  "description": "The Frame from Shoulder of Justice is a step, not a full escape. Keep the near arm close, wedge that forearm into their shoulder and add a small hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Crackhead Control bottom perspective: Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle."
+description: "For Crackhead Control Bottom, set the first high leg with its hand support, then add the second. Keep your knees close and track both of their elbows."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Crackhead Control bottom perspective: Establish the first high leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control Bottom",
-  "description": "Crackhead Control bottom perspective: Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
+  "description": "For Crackhead Control Bottom, set the first high leg with its hand support, then add the second. Keep your knees close and track both of their elbows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

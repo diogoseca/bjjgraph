@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Matrix Position Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the Matrix escape and capitalize on your opponent's stalled rotation. Guide to maintaining pressure, following transitions, and converting defensive wins into back control."
+description: "You have blocked the roll, and Escape Matrix Position is their retreat. Press your hips into their back, crossface to stop the turn or hook in as they turtle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent the Matrix escape and capitalize on your opponent's stalle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Matrix Position Defender",
-  "description": "Prevent the Matrix escape and capitalize on your opponent's stalled rotation. Guide to maintaining pressure, following transitions, and converting defensive wins into back control.",
+  "description": "You have blocked the roll, and Escape Matrix Position is their retreat. Press your hips into their back, crossface to stop the turn or hook in as they turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

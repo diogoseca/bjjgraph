@@ -1,6 +1,28 @@
 import "dotenv/config"
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
+import { QuartzTransformerPlugin } from "./quartz/plugins/types"
+
+// A PAGE'S OWN DESCRIPTION GOES OUT AS WRITTEN. Quartz's Description plugin puts a frontmatter
+// description through the rule it needs for text taken from the body: " ..." after a first
+// sentence of 150 characters or more, whether or not anything follows, no sentence after the one
+// that crosses 150, a full stop at the end, no scheme on a link. This step runs after the
+// plugin's own and puts the page's words back; a page without a description keeps the body's rule.
+// It stands here because description.ts is frozen (scripts/check_frozen_surfaces.py), and under
+// the plugin's own name because the parse observer records one stage per transformer.
+// Gated by tests/quartz_description_contract.test.mjs.
+const DescriptionAsWritten: QuartzTransformerPlugin = () => {
+  const quartz = Plugin.Description()
+  return {
+    ...quartz,
+    htmlPlugins: (ctx) => [
+      ...(quartz.htmlPlugins?.(ctx) ?? []),
+      () => (_tree, file) => {
+        file.data.description = file.data.frontmatter?.description ?? file.data.description
+      },
+    ],
+  }
+}
 
 /**
  * Quartz 4.0 Configuration
@@ -138,7 +160,7 @@ const config: QuartzConfig = {
       Plugin.TableOfContents(),
       Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
       Plugin.SchemaExtractor(),
-      Plugin.Description(),
+      DescriptionAsWritten(),
     ],
     filters: [Plugin.RemoveDrafts()],
     emitters: [

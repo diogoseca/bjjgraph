@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control Entry | BJJ Technique | BJJ Graph"
-description: "Crackhead Control Entry reinforces the Mission Control clinch by raising the second leg behind the opponent's head while the bottom player keeps the high-leg connection."
+description: "Crackhead Control Entry adds a second leg to Mission Control. The bottom player lifts it behind the opponent's head while the first high leg stays in place."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Crackhead Control Entry reinforces the Mission Control clinch by r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control Entry",
-  "description": "Crackhead Control Entry reinforces the Mission Control clinch by raising the second leg behind the opponent\u0027s head while the bottom player keeps the high-leg connection.",
+  "description": "Crackhead Control Entry adds a second leg to Mission Control. The bottom player lifts it behind the opponent\u0027s head while the first high leg stays in place.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Jailbreak Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Knee Slide from Jailbreak pass in BJJ. Step-by-step guide covering crossface control, knee positioning, hip pressure mechanics, and passing completion to side control."
+description: "The Knee Slide from Jailbreak needs a heavy crossface from start to end. Once your knee is past the thigh, push their far leg away and swing your own leg free."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Knee Slide from Jailbreak pass in BJJ. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Jailbreak Attacker",
-  "description": "Execute the Knee Slide from Jailbreak pass in BJJ. Step-by-step guide covering crossface control, knee positioning, hip pressure mechanics, and passing completion to side control.",
+  "description": "The Knee Slide from Jailbreak needs a heavy crossface from start to end. Once your knee is past the thigh, push their far leg away and swing your own leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

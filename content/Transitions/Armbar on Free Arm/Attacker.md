@@ -45,13 +45,13 @@ description: "The Armbar on Free Arm plays neck against arm. Put your calf over 
     {
       "@type": "HowToStep",
       "name": "Control elbow alignment",
-      "text": "Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line. Their arm should be straight with the elbow joint aligned against your pubic bone area for maximum leverage.",
+      "text": "Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line. Their arm should be almost straight, with the elbow joint aligned against your pubic bone area for maximum leverage.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure",
-      "text": "Bridge your hips upward into the elbow joint while pulling their wrist toward your chest and squeezing your knees. The combination of hip elevation, wrist pull, and knee squeeze creates the hyperextension pressure.",
+      "name": "Straighten the arm slowly",
+      "text": "Bridge your hips slowly upward into the elbow joint while pulling their wrist toward your chest and squeezing your knees. The combination of hip elevation, wrist pull, and knee squeeze straightens the arm. Stop when it is straight, or when it gives no more before that: hold, wait for the tap, and let go at once.",
       "position": 6
     }
   ],
@@ -233,8 +233,8 @@ From a strategic perspective, the Armbar on Free Arm creates a powerful dilemma 
 2. **Thread leg over head**: Swing your top leg over opponent's face and head, placing your calf across their face or neck. Your foot should hook past their far shoulder to prevent them from posturing or turning into you.
 3. **Hip pivot**: Rotate your hips from behind the opponent to a perpendicular angle, keeping the arm pinned to your chest throughout the rotation. Your bottom hip should drive toward their shoulder as you pivot.
 4. **Secure armbar position**: Clamp your knees together tightly around their upper arm, trapping the arm between your thighs with their thumb pointing toward the ceiling. Maintain the Gift Wrap control on the opposite arm throughout.
-5. **Control elbow alignment**: Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line. Their arm should be straight with the elbow joint aligned against your pubic bone area for maximum leverage.
-6. **Apply breaking pressure**: Bridge your hips upward into the elbow joint while pulling their wrist toward your chest and squeezing your knees. The combination of hip elevation, wrist pull, and knee squeeze creates the hyperextension pressure.
+5. **Control elbow alignment**: Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line. Their arm should be almost straight, with the elbow joint aligned against your pubic bone area for maximum leverage.
+6. **Straighten the arm slowly**: Bridge your hips slowly upward into the elbow joint while pulling their wrist toward your chest and squeezing your knees. The combination of hip elevation, wrist pull, and knee squeeze straightens the arm. Stop when it is straight, or when it gives no more before that: hold, wait for the tap, and let go at once.
 
 
 </section>
@@ -336,7 +336,7 @@ Apply technique in positional sparring starting from Gift Wrap. Chain with choke
 
 <p class="section-subtitle">What are the safety concerns for Armbar on Free Arm?</p>
 
-The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Avoid explosive bridging during practice - save full-speed application for competition only. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.
+The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Never bridge explosively into the finish: in competition too, extend steadily and never with a jerk. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.
 
 </section>
 

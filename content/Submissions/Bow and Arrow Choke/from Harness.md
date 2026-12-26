@@ -205,7 +205,7 @@ Strategically, this submission capitalizes on common defensive reactions to back
 
 - **Fall to the choking-arm side and begin body extension**: With collar grip secured and leg hooked, fall to the choking-arm side at approximately a 45-degree a...
 
-- **Complete the extension and apply progressive finishing pressure**: Once on your side, maximize the extension by arching your back slightly and continuing to pull the c...
+- **Complete the extension and apply progressive finishing pressure**: Once on your side, extend slowly by arching your back slightly and continuing to pull the collar tow...
 
 - **Adjust angle if initial pressure is insufficient**: If the opponent is defending by tucking their chin or pulling at the collar grip, make micro-adjustm...
 
@@ -290,7 +290,7 @@ Strategically, this submission capitalizes on common defensive reactions to back
 **Roll-Through Bow and Arrow**: Instead of falling to the side, the attacker rolls over the choking-arm shoulder while maintaining the collar grip and leg hook. This rolling variation generates momentum that helps break through defensive frames and creates the extension angle more dynamically. The roll lands the attacker on their back with the opponent stretched perpendicular across their body. (When to use: When opponent is resisting the standard side-fall by bracing with their arms or when the attacker needs to generate additional breaking pressure against a strong defensive posture.)
 
 
-**Near-Side Lapel Feed**: Rather than reaching directly for the far lapel, the attacker pulls the near-side lapel across the opponent's throat and feeds it to the choking hand. This variation is useful when the far lapel is tucked or difficult to access, and it changes the choking angle to apply pressure more across the front of the throat. (When to use: When the far-side lapel is tightly defended or tucked into the belt, making the standard cross-collar grip inaccessible.)
+**Near-Side Lapel Feed**: Rather than reaching directly for the far lapel, the attacker pulls the near-side lapel across the opponent's throat and feeds it to the choking hand. This variation is useful when the far lapel is tucked or difficult to access, and it changes the choking angle; keep the lapel at the sides of the neck and off the windpipe. (When to use: When the far-side lapel is tightly defended or tucked into the belt, making the standard cross-collar grip inaccessible.)
 
 
 

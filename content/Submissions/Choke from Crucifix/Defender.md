@@ -27,7 +27,7 @@ description: "Without your arms, the Choke from Crucifix is fought with chin and
     {
       "@type": "HowToStep",
       "name": "Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity",
-      "text": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift. If successful: Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
+      "text": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms, before the choke is sealed. Once it is sealed, tap. Time the explosive hip movement to the moment of their weight shift. If successful: Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
       "position": 2
     },
     {
@@ -77,7 +77,7 @@ description: "Without your arms, the Choke from Crucifix is fought with chin and
       "name": "You feel the crucifix choke dimming your vision - what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you feel the choke taking effect - indicated by dimming vision, tunnel vision, warmth spreading through your face, or lightheadedness - you must tap immediately. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. In training, there is zero shame in tapping to a properly applied choke from crucifix."
+        "text": "Tap immediately: dimming vision, tunnel vision, warmth spreading through your face or lightheadedness mean that you are already late. The time to tap is earlier, when the choke is closed and you cannot open it. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. There is zero shame in tapping to a properly applied choke from crucifix."
       }
     },
     {
@@ -248,7 +248,7 @@ Energy management is paramount because the crucifix is inherently exhausting for
 - Prioritize freeing at least one arm from the leg traps - arm freedom is prerequisite to effective choke defense
 - Time defensive movements to exploit attacker's weight shifts during choke insertion attempts
 - Use hip movement and angle changes rather than direct arm pulling to create extraction opportunities
-- Maintain controlled breathing and avoid panic - energy conservation determines survival duration
+- Stay calm and save your energy for one good escape - once the choke is closed, tap with a foot or say it: your hands are trapped
 - Accept incremental position improvements rather than gambling on single explosive escape attempts
 - Recognize that prevention is the best defense - fight the crucifix entry before it consolidates
 
@@ -272,7 +272,7 @@ Energy management is paramount because the crucifix is inherently exhausting for
 
 ### 2. Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity
 
-- **When to use**: When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift.
+- **When to use**: When attacker commits both hands to the choke and reduces leg pressure on your trapped arms, before the choke is sealed. Once it is sealed, tap. Time the explosive hip movement to the moment of their weight shift.
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting
 - **Risk**: If poorly timed, can actually help attacker flatten you further and expose your neck more. Requires precise timing with attacker's weight commitment.
@@ -359,13 +359,13 @@ Successfully extract one or both arms during the attacker's choke attempt throug
 From established crucifix bottom, partner slowly initiates choke attempts while you focus exclusively on recognizing the setup cues and implementing immediate chin tuck and shoulder elevation. No escape attempts. Build the automatic defensive reflex of neck protection upon crucifix choke recognition. Partner varies between RNC grip, short choke, and arm-in attempts to develop recognition across all variations.
 
 **Phase 2: Arm Extraction Under Choke Pressure** - Hip movement mechanics for freeing trapped arms during choke attempts
-Partner applies moderate choke pressure while you work arm extraction through hip rotation, angle changes, and timing to the attacker's weight shifts. Partner provides enough pressure to require proper technique but allows extraction when mechanics are correct. Focus on identifying the window when leg pressure decreases during choke insertion and exploiting that moment for arm freedom.
+Partner lays the choking arm in place without squeezing while you work arm extraction through hip rotation, angle changes, and timing to the attacker's weight shifts. Partner holds the legs tight enough to require proper technique but allows extraction when mechanics are correct. Agree on a word or a foot tap before you start. Focus on identifying the window when leg pressure decreases during choke insertion and exploiting that moment for arm freedom.
 
 **Phase 3: Complete Defensive Sequences** - Chaining neck defense, arm extraction, and positional escape
 Full defensive flow from choke recognition through escape. Partner attacks with increasing intensity. Practice the complete hierarchy: defend neck, extract arm, fight choke grip, escape position. Include forward roll escapes when appropriate. Build ability to chain multiple defensive attempts when first efforts fail, maintaining composure through sequential defensive actions.
 
 **Phase 4: Live Defensive Sparring** - Realistic defense against full-speed crucifix choke attempts
-Positional sparring starting from crucifix bottom with partner attacking at competition intensity. Defend and escape or survive for timed rounds. Develop the ability to remain calm and execute technical defense under realistic pressure. Track success rates across rounds and identify which defensive responses work best against specific choke variations and attacker body types.
+Positional sparring starting from crucifix bottom with partner attacking at full speed but closing the choke slowly. Defend and escape in timed rounds, and tap with a foot or a word as soon as the choke is closed. Develop the ability to remain calm and execute technical defense under realistic pressure. Track success rates across rounds and identify which defensive responses work best against specific choke variations and attacker body types.
 
 
 

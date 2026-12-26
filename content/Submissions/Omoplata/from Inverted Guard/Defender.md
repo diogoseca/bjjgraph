@@ -306,12 +306,12 @@ Stack the inverted player aggressively during their rotation, driving your weigh
 ### 2. Attempting the forward roll escape after the attacker has established hip control
 
 - **Consequence**: Roll is blocked by the hip grip, wasting energy and leaving you in a worse position with the submission fully locked
-- **Correction**: Only attempt the forward roll in the window before hip control is established. If hip control is already secured, focus on posturing and creating space instead.
+- **Correction**: Only attempt the forward roll in the window before hip control is established. If hip control is already secured, focus on posturing and creating space instead. Once your shoulder is under pressure and it does not go at once, tap.
 
 ### 3. Panicking and pulling the trapped arm outward instead of turning into the attacker
 
 - **Consequence**: Outward pulling increases the rotational torque on the shoulder and accelerates the submission
-- **Correction**: Turn your body toward the attacker and drive your shoulder forward to reduce the angle. Pulling away makes the omoplata tighter, not looser.
+- **Correction**: Turn your body toward the attacker and drive your shoulder forward to reduce the angle. Pulling away makes the omoplata tighter, not looser. If the pressure does not go at once, tap.
 
 ### 4. Dropping to knees when feeling the leg thread instead of maintaining base and posture
 
@@ -335,7 +335,7 @@ Partner slowly executes the omoplata entry sequence from inverted guard while yo
 Partner attempts omoplata entries at increasing speeds while you practice the early defense of arm retraction and posture recovery. Focus on the timing window between wrist control and leg thread. Develop the reflex to retract immediately upon feeling wrist control from an inverted opponent.
 
 **Phase 3 - Escape drilling with resistance** - Forward roll and stack escapes against progressive resistance
-Drill the forward roll escape and stack pass defense from progressively later stages of the omoplata entry. Partner increases resistance and adds hip control. Learn to assess which escape is available based on the stage and commit fully to the chosen defense.
+Drill the forward roll escape and stack pass defense from progressively later stages of the omoplata entry. Partner increases resistance and adds hip control. Learn to assess which escape is available based on the stage and commit fully to the chosen defense. Once hip control is on and your shoulder is under pressure, do not roll: tap.
 
 **Phase 4 - Live positional sparring** - Full defense against live omoplata attacks from inverted guard
 Positional sparring rounds starting with opponent in inverted guard. Defend all attacks including omoplata, berimbolo, and triangles. Develop real-time decision making about which threats to prioritize and which defensive responses match the current attack.

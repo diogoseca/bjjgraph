@@ -4,7 +4,7 @@
 
 ---
 title: "John Wayne Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "John Wayne Sweep (attacker): Contain one opposing leg while keeping your own knee free to act as a lever. Use an underhook and control the whizzer or posting arm without leaving the elbow exposed to a front-headlock attack."
+description: "For the John Wayne Sweep, win the underhook and control the arm they post with. Set a shallow foot over the ankle, bring your knee to the hip and rotate."
 ---
 
 
@@ -124,7 +124,7 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "John Wayne Sweep Attacker",
-  "description": "John Wayne Sweep (attacker): Contain one opposing leg while keeping your own knee free to act as a lever. Use an underhook and control the whizzer or posting arm without leaving the elbow exposed to a front-headlock attack.",
+  "description": "For the John Wayne Sweep, win the underhook and control the arm they post with. Set a shallow foot over the ankle, bring your knee to the hip and rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

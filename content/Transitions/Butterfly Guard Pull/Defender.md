@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard Pull Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Butterfly Guard Pull in BJJ. Recognize pull initiation cues, maintain standing position, and counter with sprawls, immediate passing, and hook denial."
+description: "Against the Butterfly Guard Pull, sprawl and drive your hips in before hooks get under your thighs. If they do sit, drive a knee between their legs and pass."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Butterfly Guard Pull in BJJ. Recognize pull initiation 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard Pull Defender",
-  "description": "Defend the Butterfly Guard Pull in BJJ. Recognize pull initiation cues, maintain standing position, and counter with sprawls, immediate passing, and hook denial.",
+  "description": "Against the Butterfly Guard Pull, sprawl and drive your hips in before hooks get under your thighs. If they do sit, drive a knee between their legs and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

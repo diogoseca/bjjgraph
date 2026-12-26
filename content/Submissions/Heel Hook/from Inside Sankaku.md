@@ -210,7 +210,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 
 - **Clamp foot in armpit and begin rotation**: Tuck the opponent's foot deep into your armpit on the side of your blade hand, clamping it firmly be...
 
-- **Complete the finish with controlled pressure**: Continue steady rotational pressure through your torso while maintaining hip drive and entanglement ...
+- **Complete the finish with controlled pressure**: Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs...
 
 
 ### Common Mistakes
@@ -274,7 +274,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 
 - Hip escape backward to create distance then extract trapped leg to recover open guard or half guard
 
-- Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
+- Before the heel is held, Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
 
 - Counter leg entanglement transitioning to 50-50 Guard where positional advantage is neutralized
 
@@ -290,7 +290,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 **Standard Blade Grip Heel Hook**: The primary finishing method using the wrist blade positioned against the Achilles tendon with a two-on-one reinforced grip. The foot is clamped in the armpit with elbows tight to the body, and slow rotational pressure is applied by turning the entire torso. (When to use: When heel is fully exposed and you have established all four control layers with unobstructed access to the Achilles tendon.)
 
 
-**Twisting Body Heel Hook**: A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. Particularly effective against flexible opponents who can absorb standard pressure. (When to use: When the standard grip pressure is insufficient due to opponent's flexibility or when you need additional leverage against a strong defensive boot.)
+**Twisting Body Heel Hook**: A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. The whole body is behind the turn, so turn even more slowly, stop as soon as the slack is gone, and hold there. (When to use: When your arms alone cannot take up the slack. If the heel already resists, turn no further: hold and wait for the tap.)
 
 
 **Heel Hook to Toe Hold Chain**: A transitional setup where the initial heel hook threat forces the opponent to hide their heel, exposing the foot for a toe hold attack. The attacker switches grip from heel to forefoot and applies the toe hold as the opponent defends the primary threat. (When to use: When the opponent successfully hides their heel against their hip and you cannot expose it through positional pressure alone.)

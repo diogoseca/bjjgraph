@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Technical Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Armbar from Technical Mount with precision. Step-by-step attacking guide covering arm isolation, swing-over mechanics, hip positioning, grip sequences, and finishing pressure for this high-percentage BJJ submission."
+description: "In Technical Mount the Armbar starts with both hands on wrist and elbow. Move your hips close to the shoulder, swing a leg over the face and clamp your knees."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
     {
       "@type": "HowToStep",
       "name": "Squeeze knees and clamp the arm",
-      "text": "Clamp both knees tightly together to prevent any arm extraction attempt. The opponent's arm should be sandwiched between your thighs with the elbow crease facing your hips. Any gap between your knees creates an escape route the defender will exploit immediately. Pull the wrist tight to your chest below your chin, securing the arm's position for the finishing pressure application.",
+      "text": "Clamp both knees tightly together to prevent any arm extraction attempt. The opponent's arm should be sandwiched between your thighs with the back of the elbow against your hips. Any gap between your knees creates an escape route the defender will exploit immediately. Pull the wrist tight to your chest below your chin, securing the arm's position for the finishing pressure application.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Elevate hips for controlled finishing pressure",
-      "text": "With the arm fully controlled between your legs and the wrist anchored to your chest, lift your hips toward the ceiling in a slow, progressive bridge. The breaking pressure comes entirely from hip elevation against the back of the elbow — this generates far more force than arm pulling alone. Apply pressure gradually and steadily, giving your training partner adequate time to recognize the submission and tap before damage occurs.",
+      "text": "With the arm fully controlled between your legs and the wrist anchored to your chest, lift your hips toward the ceiling in a slow, progressive bridge. The breaking pressure comes entirely from hip elevation against the back of the elbow — this generates far more force than arm pulling alone. Apply pressure gradually and steadily, giving your training partner adequate time to recognize the submission. Stop lifting when the arm is straight (if it already is, do not lift at all), or earlier if the elbow gives no more, stay at that height and wait for the tap. Then lower your hips before you let the wrist go.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
       "name": "What does the armbar from technical mount attack, and what forces produce the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The armbar targets the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow (the olecranon process of the ulna) while the wrist is anchored to the chest, creating a lever that forces the joint beyond its natural range of extension. The primary structures at risk are the ulnar collateral ligament, the radial collateral ligament, and the annular ligament. Secondary stress affects the shoulder girdle when the defender resists by internally rotating the arm. The breaking mechanism is a first-class lever where the hip fulcrum generates force against a single joint."
+        "text": "The armbar targets the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow (the olecranon process of the ulna) while the wrist is anchored to the chest, creating a lever that straightens the arm; past straight the joint is hyperextended. The primary structures at risk are the ulnar collateral ligament, the radial collateral ligament, and the annular ligament. Secondary stress affects the shoulder girdle when the defender resists by internally rotating the arm. The breaking mechanism is a first-class lever where the hip fulcrum generates force against a single joint."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
       "name": "From technical mount, what indicates the armbar is at the breaking point and you must slow down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist, the defender's body beginning to lift off the mat as they follow the pressure, any audible popping or clicking from the elbow joint, sudden loss of resistance indicating potential ligament failure, and the defender's verbal or physical expressions of pain. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, you must apply pressure slowly enough to recognize these signs and allow adequate tap time before injury occurs."
+        "text": "Key indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist and the defender's body beginning to lift off the mat as they follow the pressure. A popping or clicking sound, a sudden loss of resistance or an expression of pain comes too late: the ligament may already be damaged. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, stop adding pressure at the first sign, hold, and wait for the tap."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
       "name": "After the technical mount swing-over, what indicators confirm the armbar is now inescapable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The armbar becomes mechanically inescapable when the arm is fully extended across your hips with the thumb pointing toward the ceiling, both your knees are pinched tightly together around the upper arm controlling rotation, your hips are positioned directly beneath the elbow joint as the fulcrum, and your leg over the opponent's head prevents them from sitting up or stacking. Once your hips begin driving upward from this configuration, the mechanical advantage is overwhelming — no amount of bicep strength can overcome the leverage of the entire hip structure against a single joint. Specific indicators include the arm becoming rigid and trembling with resistance, the opponent's body beginning to lift as they follow the pressure, and any further hip elevation forcing the joint past its natural range."
+        "text": "The armbar becomes mechanically inescapable when the arm is fully extended across your hips with the thumb pointing toward the ceiling, both your knees are pinched tightly together around the upper arm controlling rotation, your hips are positioned directly beneath the elbow joint as the fulcrum, and your leg over the opponent's head prevents them from sitting up or stacking. From this configuration the mechanical advantage is overwhelming — no amount of bicep strength can overcome the leverage of the entire hip structure against a single joint. Specific indicators include the arm becoming rigid and trembling with resistance, the opponent's body beginning to lift as they follow the pressure, and an elbow with no give left. Lift no further then: hold and wait for the tap."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Technical Mount Attacker",
-  "description": "Execute the Armbar from Technical Mount with precision. Step-by-step attacking guide covering arm isolation, swing-over mechanics, hip positioning, grip sequences, and finishing pressure for this high-percentage BJJ submission.",
+  "description": "In Technical Mount the Armbar starts with both hands on wrist and elbow. Move your hips close to the shoulder, swing a leg over the face and clamp your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -316,8 +316,8 @@ Attacking the Armbar from Technical Mount is among the most mechanically efficie
 3. **Pin the opponent's head with the posted leg**: Bring your posted leg tight against the side of the opponent's head, pressing your shin firmly against their cheek and temple. This pin prevents them from sitting up, turning into you, or creating the posture needed to initiate escape sequences. The leg acts as a structural barrier that controls their upper body positioning throughout the entire submission entry. (Timing: Concurrent with hip adjustment)
 4. **Swing the inside leg over the opponent's face**: In one committed motion, swing your inside leg (the hooking leg) over the opponent's face while maintaining absolute wrist and elbow control. Your heel should clear their nose and land tightly against the far side of their face, trapping their head between both your legs. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up and follow. (Timing: 1-2 seconds for committed swing)
 5. **Sit back with controlled descent**: Lower your back toward the mat while keeping your hips pressed tightly against the back of the opponent's elbow. The sit-back should be gradual and controlled — avoid throwing yourself backward as this creates space allowing arm extraction. Your chest should face the ceiling with the opponent's thumb pointing upward and their elbow joint positioned directly against your hip line as the fulcrum point. (Timing: 2-3 seconds for controlled descent)
-6. **Squeeze knees and clamp the arm**: Clamp both knees tightly together to prevent any arm extraction attempt. The opponent's arm should be sandwiched between your thighs with the elbow crease facing your hips. Any gap between your knees creates an escape route the defender will exploit immediately. Pull the wrist tight to your chest below your chin, securing the arm's position for the finishing pressure application. (Timing: 1-2 seconds for knee clamp)
-7. **Elevate hips for controlled finishing pressure**: With the arm fully controlled between your legs and the wrist anchored to your chest, lift your hips toward the ceiling in a slow, progressive bridge. The breaking pressure comes entirely from hip elevation against the back of the elbow — this generates far more force than arm pulling alone. Apply pressure gradually and steadily, giving your training partner adequate time to recognize the submission and tap before damage occurs. (Timing: 2-4 seconds, slow and progressive)
+6. **Squeeze knees and clamp the arm**: Clamp both knees tightly together to prevent any arm extraction attempt. The opponent's arm should be sandwiched between your thighs with the back of the elbow against your hips. Any gap between your knees creates an escape route the defender will exploit immediately. Pull the wrist tight to your chest below your chin, securing the arm's position for the finishing pressure application. (Timing: 1-2 seconds for knee clamp)
+7. **Elevate hips for controlled finishing pressure**: With the arm fully controlled between your legs and the wrist anchored to your chest, lift your hips toward the ceiling in a slow, progressive bridge. The breaking pressure comes entirely from hip elevation against the back of the elbow — this generates far more force than arm pulling alone. Apply pressure gradually and steadily, giving your training partner adequate time to recognize the submission. Stop lifting when the arm is straight (if it already is, do not lift at all), or earlier if the elbow gives no more, stay at that height and wait for the tap. Then lower your hips before you let the wrist go. (Timing: 2-4 seconds, slow and progressive, then hold)
 
 
 </section>
@@ -341,8 +341,8 @@ Attacking the Armbar from Technical Mount is among the most mechanically efficie
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Technical Mount?</p>
 
-- **Opponent clasps hands together in gable grip or grips own collar to prevent arm extension** (Effectiveness: High) - Your Response: Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their neck. → Leads to [[Positions/Mount/Technical Mount]]
-- **Opponent bridges explosively and follows your swing-over momentum to stack you** (Effectiveness: Medium) - Your Response: Ride the bridge by staying heavy on your legs and maintaining hip proximity to their shoulder. Use their upward momentum to accelerate your sit-back. If stacking continues, angle your body away and hook your near leg behind their head to prevent posturing. In worst case, abandon the armbar and recover mount position. → Leads to [[Positions/Closed Guard]]
+- **Opponent clasps hands together in gable grip or grips own collar to prevent arm extension** (Effectiveness: High) - Your Response: Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. The moment the grip opens, stop: the arm must not shoot straight. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their neck. → Leads to [[Positions/Mount/Technical Mount]]
+- **Opponent bridges explosively and follows your swing-over momentum to stack you** (Effectiveness: Medium) - Your Response: Ride the bridge by staying heavy on your legs and maintaining hip proximity to their shoulder. Do not sit back while they are bridging; when they come down, go on as slowly as before. If stacking continues, angle your body away and hook your near leg behind their head to prevent posturing. In worst case, abandon the armbar and recover mount position. → Leads to [[Positions/Closed Guard]]
 - **Opponent turns away to expose their back instead of defending the arm extension** (Effectiveness: Medium) - Your Response: Immediately abandon the armbar and transition to back control. Maintain wrist control as they turn, establish seat belt grip by threading your arm under their armpit, and convert your posted leg into your first hook. The back take is a higher-value outcome than forcing a stalled armbar. → Leads to [[Positions/Mount/Technical Mount]]
 - **Opponent posts free hand against your hip to block the swing-over transition** (Effectiveness: Medium) - Your Response: Attack the posting arm with a gift wrap by swimming your hand under their framing arm and grabbing their far shoulder or collar. The gift wrap simultaneously neutralizes their defense and creates an even better armbar entry. Alternatively, pin their posting hand to their chest with your knee pressure before continuing the swing-over. → Leads to [[Positions/Mount/Technical Mount]]
 
@@ -373,7 +373,7 @@ Attacking the Armbar from Technical Mount is among the most mechanically efficie
 ### 4. Applying extension force by pulling with arms rather than elevating hips upward
 
 - **Consequence**: Inefficient finish that relies on upper body strength, tires the attacker rapidly, and gives the opponent time to establish defensive grips or create escape angles
-- **Correction**: Drive hips upward into the elbow joint while controlling the wrist at chest level — the hip bridge generates far more force than arm pulling and makes the finish mechanically inevitable
+- **Correction**: Raise your hips slowly under the elbow while controlling the wrist at chest level — the hip bridge generates far more force than arm pulling, so a small lift is enough
 
 ### 5. Sitting back too explosively or throwing yourself backward during the descent
 
@@ -413,7 +413,7 @@ Partner provides specific counters — hand clasping, bridging, stacking, turnin
 Start from Technical Mount and flow between armbar, back take, gift wrap, and mounted triangle based on defender reactions. Each defense should open a different offensive pathway. Practice reading and reacting in real time, developing the decision tree that maximizes finishing probability.
 
 **Phase 5: Live Application** - Executing against full resistance
-Positional sparring starting from Technical Mount with arm isolated against progressively increasing resistance. Attacker works to finish the armbar; defender works to escape or survive. Track success rate across rounds and identify which phase of the attack needs improvement.
+Positional sparring starting from Technical Mount with arm isolated against progressively increasing resistance. Attacker works to finish the armbar; defender works to escape, and taps when the arm is straight. Track success rate across rounds and identify which phase of the attack needs improvement.
 
 
 

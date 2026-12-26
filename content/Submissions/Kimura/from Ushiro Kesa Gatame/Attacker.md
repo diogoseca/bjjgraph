@@ -45,13 +45,13 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
     {
       "@type": "HowToStep",
       "name": "Apply progressive rotational pressure",
-      "text": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder joint approaches its anatomical limit of internal rotation gradually—maintain steady pressure and monitor for the tap signal.",
+      "text": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder comes to its end gradually: at the first firm resistance stop turning, hold there and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish and release on tap",
-      "text": "Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securely against your hip. The combined internal rotation and fixed elbow position creates the breaking mechanism against the rotator cuff complex. Hold steady finishing pressure until the tap is received, then immediately stop rotation and release the grip following proper release protocol.",
+      "text": "If the arm still turns freely, bring the opponent's forearm a little further behind their back, slowly, with the elbow pinned securely against your hip, and stop where the shoulder first resists firmly. The combined internal rotation and fixed elbow position loads the rotator cuff complex, so little force is needed. Hold there without adding to it until the tap is received, then immediately take the pressure off and release the grip following proper release protocol.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
       "name": "What anatomical structures does the Kimura from Ushiro Kesa Gatame primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. Internal rotation past the anatomical limit creates shearing force on the rotator cuff tendons and compressive force on the labrum. Secondary stress affects the bicep tendon at the shoulder attachment point."
+        "text": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. At the end of internal rotation the rotator cuff tendons and the labrum take the whole load. Secondary stress affects the bicep tendon at the shoulder attachment point."
       }
     },
     {
@@ -79,7 +79,7 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
       "name": "Rotating the arm in this Kimura, what sensation signals the shoulder's limit, and what then?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As you rotate the forearm toward the mat you will feel the opponent's elbow and shoulder hit a hard stop where the joint stops yielding and the arm refuses to rotate any further—this is the anatomical limit of internal rotation, and tissue damage begins immediately past it. At that instant apply no additional force: hold steady pressure, watch and feel for the tap, and release the moment it comes. Crossing that limit explosively is what causes rotator cuff tears and dislocations."
+        "text": "As you rotate the forearm toward the mat you will feel the opponent's elbow and shoulder resist firmly, and soon after the arm refuses to rotate any further—that hard stop is the anatomical limit of internal rotation, and tissue damage begins immediately past it. At the first firm resistance apply no additional force: hold steady pressure, watch and feel for the tap, and release the moment it comes. Crossing that limit explosively is what causes rotator cuff tears and dislocations."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
       "name": "Your opponent straightens their arm to prevent the figure-four—what adjustment do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightened arm opens the Americana attack in the opposite rotational direction. Press their wrist toward the mat while maintaining elbow control, converting directly to an Americana. This creates a two-directional dilemma where the opponent must choose between defending the Kimura by straightening or the Americana by bending. Cycling between both attacks keeps them perpetually defensive and unable to address the positional pin."
+        "text": "A straightened arm opens the Americana attack in the opposite rotational direction. Press their wrist slowly toward the mat while maintaining elbow control, only to the first firm resistance: that is the Americana. This creates a two-directional dilemma where the opponent must choose between defending the Kimura by straightening or the Americana by bending. Cycling between both attacks keeps them perpetually defensive and unable to address the positional pin."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
       "name": "What is the proper speed for applying rotational pressure in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply rotation over 3-5 seconds minimum using slow progressive pressure that gives your training partner time to recognize the danger and tap. Never jerk or spike the rotation. The shoulder joint's anatomical limit approaches gradually, and sudden force can cause rotator cuff tears or shoulder dislocation before the partner can respond. Shoulder injuries from sudden Kimura application can require surgery and months of recovery."
+        "text": "Apply rotation over 3-5 seconds minimum, slowly and only to the first firm resistance, with pressure that gives your training partner time to recognize the danger and tap. Never jerk or spike the rotation. The shoulder joint's anatomical limit approaches gradually, and sudden force can cause rotator cuff tears or shoulder dislocation before the partner can respond. Shoulder injuries from sudden Kimura application can require surgery and months of recovery."
       }
     }
   ]
@@ -270,8 +270,8 @@ Attacking the Kimura from Ushiro Kesa Gatame leverages your dominant chest press
 2. **Thread figure-four grip under tricep**: Slide your far hand underneath the opponent's tricep from the outside, reaching through to grip your own wrist in a figure-four configuration. Keep your elbows squeezed tight against your ribs during the threading motion to prevent the opponent from inserting their free hand between your arms and their trapped limb. (Timing: 2-3 seconds)
 3. **Pin elbow to near-side hip**: Drive the opponent's elbow down firmly against your near-side hip, establishing the critical fulcrum point for the shoulder lock. Their forearm should angle upward with their hand pointing toward the ceiling. This elbow-hip connection is the mechanical foundation—without it, rotational force dissipates through the entire arm rather than isolating the shoulder. (Timing: 1-2 seconds)
 4. **Adjust body angle for optimal leverage**: Rotate your torso slightly toward the opponent's head to optimize the leverage angle on their shoulder joint. This adjustment ensures the rotational force travels directly through the shoulder's weakest plane of internal rotation resistance. Your chest remains connected to their upper torso throughout, preventing bridging or space creation. (Timing: 1 second)
-5. **Apply progressive rotational pressure**: Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder joint approaches its anatomical limit of internal rotation gradually—maintain steady pressure and monitor for the tap signal. (Timing: 3-5 seconds in training)
-6. **Complete the finish and release on tap**: Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securely against your hip. The combined internal rotation and fixed elbow position creates the breaking mechanism against the rotator cuff complex. Hold steady finishing pressure until the tap is received, then immediately stop rotation and release the grip following proper release protocol. (Timing: Immediate release on tap)
+5. **Apply progressive rotational pressure**: Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder comes to its end gradually: at the first firm resistance stop turning, hold there and wait for the tap. (Timing: 3-5 seconds)
+6. **Complete the finish and release on tap**: If the arm still turns freely, bring the opponent's forearm a little further behind their back, slowly, with the elbow pinned securely against your hip, and stop where the shoulder first resists firmly. The combined internal rotation and fixed elbow position loads the rotator cuff complex, so little force is needed. Hold there without adding to it until the tap is received, then immediately take the pressure off and release the grip following proper release protocol. (Timing: Immediate release on tap)
 
 
 </section>
@@ -296,9 +296,9 @@ Attacking the Kimura from Ushiro Kesa Gatame leverages your dominant chest press
 <p class="section-subtitle">How might your opponent defend against Kimura from Ushiro Kesa Gatame?</p>
 
 - **Grip fighting to strip wrist control before figure-four is established** (Effectiveness: High) - Your Response: Maintain chest pressure while re-securing the wrist. If they free the arm completely, resettle your armpit clamp and wait for the next opening. Do not chase the grip at the expense of positional control. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
-- **Straightening the trapped arm to deny the figure-four configuration** (Effectiveness: Medium) - Your Response: Switch immediately to an Americana attack by pressing the straightened arm toward the mat. The straight arm actually improves your Americana leverage. This creates the two-directional dilemma that makes the position so dangerous. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
+- **Straightening the trapped arm to deny the figure-four configuration** (Effectiveness: Medium) - Your Response: Switch to an Americana attack: press the straightened arm slowly toward the mat, only to the first firm resistance, because a straight arm loads elbow and shoulder at once. The straight arm actually improves your Americana leverage. This creates the two-directional dilemma that makes the position so dangerous. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
 - **Explosive bridge and hip escape to recover closed guard during grip transition** (Effectiveness: Medium) - Your Response: Widen your base immediately and drive hips lower. If they create significant space, abandon the submission and prioritize maintaining top position. You can re-attack once you resettle the pin. → Leads to [[Positions/Closed Guard]]
-- **Grabbing own thigh or shorts to anchor the arm against rotation** (Effectiveness: Low) - Your Response: Peel their grip by driving their elbow toward their head while lifting their wrist, changing the angle of force. Alternatively, use a stepover to north-south position to break the anchor grip with your body weight and repositional pressure. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
+- **Grabbing own thigh or shorts to anchor the arm against rotation** (Effectiveness: Low) - Your Response: Peel their grip open with your fingers while the figure-four stays still. Alternatively, step over to north-south position and open the anchor grip from there; stop the moment it opens. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
 
 
 </section>

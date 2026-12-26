@@ -210,7 +210,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish or transition",
-        "description": "Continue controlled rotation until you feel the tap or until their shoulder reaches the mechanical limit. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended.",
+        "description": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap: never go to the mechanical limit of the shoulder. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended.",
         "timing": "Variable - maintain patience and control throughout"
       }
     ],
@@ -230,7 +230,7 @@
       {
         "counter": "Defender bridges explosively and attempts to roll through the Kimura to reverse position",
         "effectiveness": "Low",
-        "your_response": "The leg entanglement makes a full roll-through nearly impossible. Post your free leg wide to absorb the bridge force and maintain the figure-four grip. Their bridge actually tightens the Kimura if you maintain your position. Wait for the bridge to exhaust their energy, then reapply rotational pressure.",
+        "your_response": "The leg entanglement makes a full roll-through nearly impossible. Post your free leg wide to absorb the bridge force and hold the figure-four grip without turning the arm: their bridge tightens the Kimura by itself. Go on slowly once they lie flat again.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -259,7 +259,7 @@
       {
         "error": "Applying rotational force too quickly or jerking the arm",
         "consequence": "Risk of serious shoulder injury to training partner, and in competition, rushed application often results in losing the grip before the submission is complete",
-        "correction": "Apply rotation smoothly over 3-5 seconds minimum in training. The positional control means there is no need to rush. Controlled application is both safer and more mechanically effective than explosive force"
+        "correction": "Apply rotation smoothly over 3-5 seconds minimum. The positional control means there is no need to rush. Controlled application is both safer and more mechanically effective than explosive force"
       },
       {
         "error": "Setting a loose figure-four grip with space between forearm and opponent's elbow",
@@ -302,7 +302,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Twister Side Control primarily attack?",
-        "answer": "The Kimura primarily attacks the shoulder joint through forced internal rotation beyond its normal range. Specific structures at risk include the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. Secondary stress is placed on the bicep tendon and the acromioclavicular joint. The lateral angle from Twister Side Control concentrates force on the posterior capsule and infraspinatus more than traditional Kimura applications.",
+        "answer": "The Kimura primarily attacks the shoulder joint through internal rotation to the end of its range. Specific structures at risk include the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. Secondary stress is placed on the bicep tendon and the acromioclavicular joint. The lateral angle from Twister Side Control concentrates force on the posterior capsule and infraspinatus more than traditional Kimura applications.",
         "safety_critical": true,
         "answer_line": "Shoulder via internal rotation",
         "distractors": {
@@ -332,9 +332,9 @@
       },
       {
         "question": "They grab their own shorts against your Kimura from twister side control. What are your options?",
-        "answer": "You have several options when the defender grips their shorts or leg. First, attempt to pry their grip open one finger at a time while maintaining figure-four pressure. Second, use a pulsing motion with your figure-four to fatigue their grip over time. Third, transition to a straight armbar by extending their arm and swinging your leg over their head while keeping wrist control. Fourth, maintain the Kimura position and threaten other submissions to force them to release the grip defensively. The leg entanglement keeps them pinned during any of these transitions.",
+        "answer": "You have several options when the defender grips their shorts or leg. First, attempt to pry their grip open one finger at a time with the figure-four still. Second, hold the figure-four still and let their grip tire; never pulse, because the arm flies through when the hand comes off. Third, transition to a straight armbar by extending their arm and swinging your leg over their head while keeping wrist control. Fourth, maintain the Kimura position and threaten other submissions to force them to release the grip defensively. The leg entanglement keeps them pinned during any of these transitions.",
         "safety_critical": false,
-        "answer_line": "Pry grip, pulse, or switch armbar",
+        "answer_line": "Peel grip, lock still, or armbar",
         "distractors": {
           "plausible": [
             "Give up the submission attempt",
@@ -397,11 +397,11 @@
         "answer_line": "Stop, return arm, then release",
         "distractors": {
           "plausible": [
-            "Release the grip immediately first",
+            "Ask if it hurts, then ease the turn",
             "Have partner release themselves"
           ],
           "trap": [
-            "Let go fast, arm springs back"
+            "Press once more to confirm the tap"
           ]
         }
       },
@@ -536,7 +536,7 @@
       },
       {
         "question": "What is the safest way to tap when caught in the Kimura from Twister Side Control?",
-        "answer": "Tap as soon as you feel rotational pressure you cannot defend, before pain becomes severe. Use your free hand to tap rapidly on the attacker's body, the mat, or your own body. If your free hand is trapped, use verbal tapping by clearly saying 'tap' multiple times, or tap with your feet on the mat. Do not try to tough it out or wait for pain, as the lateral angle generates significant torque quickly and shoulder injuries can occur with minimal warning. The leg entanglement means you cannot roll to relieve pressure, so tap early.",
+        "answer": "Tap as soon as you feel rotational pressure you cannot defend, before any pain. Use your free hand to tap rapidly on the attacker's body, the mat, or your own body. If your free hand is trapped, use verbal tapping by clearly saying 'tap' multiple times, or tap with your feet on the mat. Do not try to tough it out or wait for pain, as the lateral angle generates significant torque quickly and shoulder injuries can occur with minimal warning. The leg entanglement means you cannot roll to relieve pressure, so tap early.",
         "safety_critical": true,
         "answer_line": "Tap early, don't tough it out",
         "distractors": {
@@ -609,7 +609,7 @@
       {
         "phase": "Phase 3: Emergency Defense Drilling",
         "focus": "Defending from a locked figure-four position",
-        "description": "Partner establishes a full figure-four grip from Twister Side Control. Practice gripping your own shorts or thigh as an anchor, then systematically working to straighten the arm and break the figure-four. Build the muscle memory for late-stage defense including knowing when to tap rather than risk injury."
+        "description": "Partner establishes a full figure-four grip from Twister Side Control. Practice gripping your own shorts or thigh as an anchor, then systematically working to straighten the arm and break the figure-four. Build the muscle memory for late-stage defense including knowing when to tap rather than risk injury. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 4: Full Resistance Positional Sparring",

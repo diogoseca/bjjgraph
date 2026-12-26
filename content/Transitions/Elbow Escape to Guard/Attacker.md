@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedge your near elbow between neck and forearm, shrimp diagonally away and slide a knee in."
+description: "Elbow Escape to Guard gets you out from under side control: frame, turn onto your side, slide the hips away and bring the near knee up to your elbow."
 ---
 
 
@@ -20,38 +20,38 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Tuck chin defensively",
-      "text": "Immediately tuck your chin tightly toward your chest to protect your neck from the choke tightening further and create space for your elbow to work.",
+      "name": "Chin down, elbows in",
+      "text": "Tuck your chin and bring both elbows close to your ribs: neck and arms are safe first. Breathe, and set both feet on the mat close to your hips.",
       "position": 1
     },
     {
       "@type": "HowToStep",
-      "name": "Insert elbow wedge",
-      "text": "Drive your near-side elbow forcefully between your neck and the opponent's choking forearm, using the point of your elbow as a structural barrier that prevents collar tightening.",
+      "name": "Set your frames",
+      "text": "Under side control the near forearm goes against their hip, with the elbow close to your body, and the far forearm against the side of their neck or their shoulder. Under mount the elbow goes against the inside of their knee, under knee on belly the near forearm against that knee. Keep both arms bent.",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Create elbow frame",
-      "text": "Rotate your forearm so your hand reaches toward your far shoulder, creating a reinforced frame structure that uses skeletal leverage rather than muscular strength to maintain the wedge.",
+      "name": "Bridge a little and turn in",
+      "text": "Push up from both feet, only a hand's width, so that their weight gets light. As you come down, turn onto your side, toward them. Do not stay up: a high bridge lets them step over into mount.",
       "position": 3
     },
     {
       "@type": "HowToStep",
-      "name": "Hip escape away",
-      "text": "Execute a strong shrimping motion with your hips moving diagonally away from the opponent's pressure, creating space between your body and their chest while maintaining the protective elbow frame.",
+      "name": "Slide the hips away",
+      "text": "Push off with the far foot and slide your hips away from them, on a diagonal and not straight back. Your frames stay where they are, so the gap opens between their hip and yours.",
       "position": 4
     },
     {
       "@type": "HowToStep",
-      "name": "Insert near-side knee",
-      "text": "As space opens from the hip escape, immediately insert your near-side knee into the gap, positioning it between your body and the opponent's torso as a primary guard frame.",
+      "name": "Bring the knee to the elbow",
+      "text": "While the hips still move, bring the near knee into the gap until it touches your elbow, with the shin across their hip or belly. Aim the knee up toward their shoulder and not low along the belt, where they could flatten it with the hip.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Establish open guard",
-      "text": "Complete the guard recovery by inserting your second leg, establishing feet on opponent's hips or butterfly hooks, and transitioning your hands from defensive frames to controlling grips on sleeves or collar.",
+      "name": "Second leg in, take your guard",
+      "text": "Slide the hips away once more if you need space, and bring the other leg in front. Take what you get: half guard if you hold one of their legs, open guard with both feet on the hips or as hooks, closed guard if you can close your legs. Then change the frames for grips.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
       "name": "What is the primary goal of Elbow Escape to Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary goal is to recover open guard position from the defensive buggy choke bottom situation. By using your elbow as a structural wedge against the choking arm while hip escaping, you create the space necessary to insert your legs and establish a playable guard position where you can threaten sweeps and submissions rather than defending submissions."
+        "text": "To get back to a guard from under a pin. The elbow makes a gap, your hips slide away, and the knee follows the elbow in between you and them. Which guard it becomes depends on the space you win: half guard, open guard or closed guard. Turning onto your knees is a way out too, but it is another escape."
       }
     },
     {
@@ -79,15 +79,15 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
       "name": "What position do you start Elbow Escape to Guard from?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Elbow Escape to Guard starts from the bottom of a Buggy Choke, as the opponent threads an arm under your armpit from turtle top. Specifically, the opponent is establishing or has established the choking grip configuration. The escape must be initiated before the choke fully consolidates for the highest success probability."
+        "text": "Elbow Escape to Guard starts at the bottom of side control: you are on your back, and they lie across your chest. The same movement works under mount, knee on belly and north-south, because elbow and knee do the same work there. The earlier you begin, before they have settled, the easier it is."
       }
     },
     {
       "@type": "Question",
-      "name": "Elbow Escape: what key structure makes your wedge work?",
+      "name": "Elbow Escape: what makes your frames hold under their weight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The elbow wedge works because your skeletal structure—the point of your elbow—forms a mechanical barrier the choking forearm cannot compress through. You are relying on bone alignment rather than muscular strength, placing a hard obstacle between your neck and the opponent's forearm. Reinforcing by grabbing your own collar or reaching to your far shoulder creates an even stronger structural frame."
+        "text": "Bone, not muscle. A bent forearm with the elbow close to your ribs carries their weight by itself, like a post. You do not push them away: the frame only keeps them where they are while your own hips move. A straight arm tires quickly, and it is what they need for an armlock."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
       "name": "Elbow Escape, they add chest pressure as you start: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent increases pressure, prioritize maintaining the elbow wedge structure to prevent choke completion while waiting for them to adjust their position. Their increased pressure often means reduced mobility. Use smaller hip escape movements rather than large ones, and consider transitioning to back control acceptance if the choke threat becomes too severe. The elbow wedge buys time even if immediate guard recovery isn't possible."
+        "text": "Keep the frame and do not push against the weight. Somebody who presses down hard cannot move well at the same time, so slide your hips away in small steps instead of one big one, and win a little each time. Keep your chin down and breathe. When they shift their weight again, that is the moment for the knee."
       }
     },
     {
@@ -103,15 +103,15 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
       "name": "Why must the hip escape move diagonally rather than straight backward?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Escaping the hips diagonally creates significantly more space because it moves you off the opponent's centerline, where they cannot simply follow you. A straight backward escape lets the opponent maintain the same angle and connection. The diagonal angle also naturally positions your knee for insertion and sets up proper open guard structure facing the opponent."
+        "text": "If the hips go straight back, they follow with one step, and the gap stays as small as before. On a diagonal your hips leave their line while your shoulders stay near, so the space opens between their hip and yours. That is exactly where the near knee goes in."
       }
     },
     {
       "@type": "Question",
-      "name": "Elbow Escape, they drop the choke for your back: how do you counter?",
+      "name": "Elbow Escape, they go for your back as you turn: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the opponent abandons the choke to take your back, immediately lower your near-side hip to the mat and turn into them rather than continuing to turtle. The elbow that was wedging can now frame on their hip or thigh to address the hook insertion. The key is recognizing this transition early and not continuing the guard recovery motion when the back take is imminent."
+        "text": "Turn back in, toward them, at once. They can only reach your back when you turn away or leave space between elbow and knee. Put the lower hip on the mat, bring elbow and knee together, and frame on their hip or thigh. Then go on with the escape, facing them."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape to Guard Attacker",
-  "description": "Elbow Escape to Guard frees you from a choke: tuck your chin, wedge your near elbow between neck and forearm, shrimp diagonally away and slide a knee in.",
+  "description": "Elbow Escape to Guard gets you out from under side control: frame, turn onto your side, slide the hips away and bring the near knee up to your elbow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -198,11 +198,11 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
 
 <section id="overview" class="content-section">
 
-The Elbow Escape to Guard represents a fundamental defensive technique for recovering guard position when caught in the Buggy Choke from bottom. This escape exploits the mechanical limitations of the buggy choke grip structure by creating separation through strategic elbow positioning and hip movement. Unlike more explosive escapes that rely on power, this technique emphasizes precise body mechanics and proper timing to methodically dismantle the opponent's control.
+The Elbow Escape to Guard, also called the elbow-knee escape, brings you from under a pin back to a guard. It is taught from the bottom of side control, and the same three movements work under mount, knee on belly and north-south: the elbow makes a gap, the hips slide away from it, and the knee follows the elbow in. When elbow and knee touch between you and them, the pin is broken.
 
-The escape works by using your near-side elbow as a wedge against the opponent's choking arm while simultaneously shrimping away to create the space necessary for leg insertion. The key insight is that the buggy choke requires the attacker to maintain perpendicular pressure and collar depth—any disruption to this alignment weakens the choke significantly. By driving your elbow into the gap between your neck and their forearm, you create a structural barrier that prevents the choke from tightening while you work to recover guard.
+Strength does not open the gap. Nobody lifts a settled weight with the arms. Your forearms only hold the weight where it is, a small bridge makes it light for a moment, and then your own hips move, not theirs. That is why you turn onto your side first: flat on your back the hips do not slide. One hip escape is rarely enough, and two or three small ones in a row are normal.
 
-This technique is particularly valuable because it maintains a defensive posture throughout the escape sequence, minimizing risk of transitioning to worse positions like back control or crucifix. The escape naturally flows into open guard rather than requiring you to fight through multiple transitional positions. For practitioners facing skilled buggy choke attacks, developing proficiency in this escape is essential for building a complete turtle defense system that doesn't rely solely on preventing the initial grip establishment.
+Which guard you get depends on the space you have won. If you hold one of their legs between yours, it is half guard. If both feet get in front, on the hips or as hooks, it is open guard, and if you can close your legs around them, closed guard. The danger lies in the turn itself: whoever leaves space between elbow and knee gives the top player the way into mount, and whoever turns away instead of in gives them the back.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
@@ -236,12 +236,12 @@ This technique is particularly valuable because it maintains a defensive posture
 
 <p class="section-subtitle">What are the key principles for executing Elbow Escape to Guard?</p>
 
-- Use your elbow as a structural wedge between your neck and opponent's choking forearm to create immediate pressure relief
-- Hip escape diagonally away from the choking pressure to create space for leg insertion and guard recovery
-- Maintain constant connection with opponent during escape to prevent them from transitioning to back control or other dominant positions
-- Time the escape during grip adjustment phases when opponent's control structure is momentarily weakened
-- Keep chin tucked and shoulders defensive throughout to protect neck while working the escape mechanics
-- Connect upper and lower body movement—elbow wedge and hip escape must work simultaneously for maximum effectiveness
+- Elbow and knee belong together: the elbow opens the gap at their hip or knee, and your knee follows it in
+- Frame with bent forearms, with bone and not with muscle. The frame holds their weight where it is, and your hips move away from it
+- Turn onto your side, toward them, before you slide the hips: flat on your back they do not move
+- Go when they shift their weight, change a grip or reach for a submission
+- Keep your chin down and your elbows close to your ribs the whole time: a stretched arm is what an armbar or a kimura needs
+- Small hip escapes in a row beat one big one, and the knee comes in with the movement, not after it
 
 
 </section>
@@ -252,10 +252,10 @@ This technique is particularly valuable because it maintains a defensive posture
 
 <p class="section-subtitle">What do you need before attempting Elbow Escape to Guard?</p>
 
-- Opponent has established buggy choke control with threading arm under your armpit reaching toward far collar
-- You recognize the choke attempt early enough that significant choking pressure has not yet been fully applied
-- Your near-side arm retains sufficient mobility to create the elbow wedge position against their forearm
-- You maintain enough base in turtle to execute hip escape movement without being completely flattened
+- You are on your back or your side, and their chest, hips or knee hold you down
+- They have not settled yet, or their weight is just moving: early is far easier than late
+- Your near elbow is inside, close to your ribs, or you can work it in
+- Your feet stand close to your hips, so that a small bridge and a push are possible
 
 
 </section>
@@ -266,12 +266,12 @@ This technique is particularly valuable because it maintains a defensive posture
 
 <p class="section-subtitle">How do you execute Elbow Escape to Guard step by step?</p>
 
-1. **Tuck chin defensively**: Immediately tuck your chin tightly toward your chest to protect your neck from the choke tightening further and create space for your elbow to work.
-2. **Insert elbow wedge**: Drive your near-side elbow forcefully between your neck and the opponent's choking forearm, using the point of your elbow as a structural barrier that prevents collar tightening.
-3. **Create elbow frame**: Rotate your forearm so your hand reaches toward your far shoulder, creating a reinforced frame structure that uses skeletal leverage rather than muscular strength to maintain the wedge.
-4. **Hip escape away**: Execute a strong shrimping motion with your hips moving diagonally away from the opponent's pressure, creating space between your body and their chest while maintaining the protective elbow frame.
-5. **Insert near-side knee**: As space opens from the hip escape, immediately insert your near-side knee into the gap, positioning it between your body and the opponent's torso as a primary guard frame.
-6. **Establish open guard**: Complete the guard recovery by inserting your second leg, establishing feet on opponent's hips or butterfly hooks, and transitioning your hands from defensive frames to controlling grips on sleeves or collar.
+1. **Chin down, elbows in**: Tuck your chin and bring both elbows close to your ribs: neck and arms are safe first. Breathe, and set both feet on the mat close to your hips.
+2. **Set your frames**: Under side control the near forearm goes against their hip, with the elbow close to your body, and the far forearm against the side of their neck or their shoulder. Under mount the elbow goes against the inside of their knee, under knee on belly the near forearm against that knee. Keep both arms bent.
+3. **Bridge a little and turn in**: Push up from both feet, only a hand's width, so that their weight gets light. As you come down, turn onto your side, toward them. Do not stay up: a high bridge lets them step over into mount.
+4. **Slide the hips away**: Push off with the far foot and slide your hips away from them, on a diagonal and not straight back. Your frames stay where they are, so the gap opens between their hip and yours.
+5. **Bring the knee to the elbow**: While the hips still move, bring the near knee into the gap until it touches your elbow, with the shin across their hip or belly. Aim the knee up toward their shoulder and not low along the belt, where they could flatten it with the hip.
+6. **Second leg in, take your guard**: Slide the hips away once more if you need space, and bring the other leg in front. Take what you get: half guard if you hold one of their legs, open guard with both feet on the hips or as hooks, closed guard if you can close your legs. Then change the frames for grips.
 
 
 </section>
@@ -297,10 +297,10 @@ This technique is particularly valuable because it maintains a defensive posture
 
 <p class="section-subtitle">How might your opponent counter Elbow Escape to Guard?</p>
 
-- **Opponent tightens grip and increases chest pressure before elbow can wedge** (Effectiveness: High) - Your Response: Attempt elbow wedge earlier in the sequence or transition to sitting to guard escape if pressure is too consolidated → Leads to [[Positions/Buggy Choke]]
-- **Opponent follows your hip escape and maintains connection to prevent space creation** (Effectiveness: Medium) - Your Response: Use the motion to transition toward back control acceptance, which is more defensible than continued buggy choke → Leads to [[Positions/Buggy Choke]]
-- **Opponent releases choke attempt and transitions to taking back or passes to side control as you hip escape** (Effectiveness: Medium) - Your Response: Recognize the transition and immediately address hooks or frames to prevent side control consolidation → Leads to [[Positions/Side Control]]
-- **Opponent strips elbow wedge by driving forearm deeper under armpit** (Effectiveness: Low) - Your Response: Reinforce wedge by grabbing your own collar or lapel and using gi grip to strengthen the barrier structure → Leads to [[Positions/Buggy Choke]]
+- **Opponent drops their chest and brings a forearm across your face before the elbow is in** (Effectiveness: High) - Your Response: You are still under side control. Do not push against the weight. Keep your chin down and your elbows in, and set the frame when they next shift or change a grip. → Leads to [[Positions/Side Control]]
+- **Opponent follows your hips and steps over into mount as you turn** (Effectiveness: Medium) - Your Response: Keep your near elbow and knee together, so that there is no way over, and start the second hip escape at once. If they are over already, the same escape goes on under mount: elbow inside their knee, hips away. → Leads to [[Positions/Mount]]
+- **Opponent drives their hip down onto your knee before it is in** (Effectiveness: Medium) - Your Response: Do not force the knee through, or you end up flat under side control. Keep the frame, slide the hips away once more, and bring the knee in higher. If they sprawl far back, turn onto your knees instead, facing them. → Leads to [[Positions/Side Control]]
+- **Opponent lifts or pins the arm that frames** (Effectiveness: Low) - Your Response: You are back under side control. Bring the elbow back to your ribs before anything else, because a lifted arm is what they need for a kimura or an armbar. Then set the frame again. → Leads to [[Positions/Side Control]]
 
 
 </section>
@@ -311,30 +311,30 @@ This technique is particularly valuable because it maintains a defensive posture
 
 <p class="section-subtitle">What mistakes should you avoid when executing Elbow Escape to Guard?</p>
 
-### 1. Attempting escape without first protecting the neck with chin tuck
+### 1. Moving the hips before the frames stand
 
-- **Consequence**: Choke tightens during escape attempt, potentially leading to tap or loss of consciousness
-- **Correction**: Always establish chin tuck as first defensive action before attempting any escape mechanics
+- **Consequence**: Their chest follows your hips, and no gap opens
+- **Correction**: Elbow and forearm first, then the small bridge and the turn, and only then the hips
 
-### 2. Using muscular strength to push against choke rather than elbow wedge structure
+### 2. Pushing them away with straight arms
 
-- **Consequence**: Rapid fatigue, ineffective escape, and potential arm vulnerability to kimura attacks
-- **Correction**: Focus on skeletal alignment with elbow point creating mechanical barrier, not arm pushing
+- **Consequence**: You tire, they stay where they are, and a straight arm invites an armbar or a kimura
+- **Correction**: Keep the arms bent. The forearm is a post, and your own hips do the moving
 
-### 3. Hip escaping directly backward rather than diagonally away from pressure
+### 3. Sliding straight back, or staying flat on your back
 
-- **Consequence**: Insufficient space creation, opponent easily follows and maintains control position
-- **Correction**: Shrimp at 45-degree angle away from opponent's pressure direction to maximize space creation
+- **Consequence**: There is hardly any space, and they follow with one step
+- **Correction**: Turn onto your side toward them and slide on a diagonal: hips away, shoulders near
 
-### 4. Pausing between elbow wedge and hip escape, allowing opponent to adjust
+### 4. Stopping after the first hip escape
 
-- **Consequence**: Opponent recognizes escape pattern and counters by increasing pressure or transitioning
-- **Correction**: Execute elbow wedge and hip escape as one connected movement without hesitation
+- **Consequence**: They close the gap, and everything begins again
+- **Correction**: Plan two or three small ones in a row, and keep the frame in between
 
-### 5. Failing to insert knee immediately when space opens
+### 5. Bringing the knee in too late
 
-- **Consequence**: Opponent collapses space and re-establishes control before guard can be recovered
-- **Correction**: Treat knee insertion as part of the hip escape motion—the leg moves as the hips move
+- **Consequence**: The gap is closed again before the leg is there
+- **Correction**: The knee moves together with the hips, until it touches the elbow
 
 
 
@@ -347,16 +347,16 @@ This technique is particularly valuable because it maintains a defensive posture
 <p class="section-subtitle">How do you train Elbow Escape to Guard (Attacker)?</p>
 
 **Week 1-2** - Fundamentals
-Practice elbow wedge positioning and chin tuck mechanics with cooperative partner. Focus on feeling the correct structural alignment where the elbow creates a genuine barrier. Drill hip escape motion from turtle position without time pressure. Develop muscle memory for the connected movement sequence.
+Without a partner first: small bridge, turn onto the side, hips away, knee to elbow, along the mat and on both sides. Then under a partner in side control who only lies there. Say the order aloud: frame, turn, hips, knee.
 
 **Week 3-4** - Timing
-Partner applies buggy choke at 30-50% pressure while you practice recognizing the timing window for escape. Focus on identifying when opponent's grip is still developing versus fully locked. Practice transitioning smoothly from elbow wedge through guard recovery without pauses.
+Partner holds side control with half their weight and now and then shifts it or changes a grip. You wait with your frames set and go only in that moment. Finish in a guard each time.
 
 **Week 5-6** - Combinations
-Integrate the escape with other buggy choke defense options. If elbow escape fails, transition to back control acceptance. If successful, immediately attack from open guard. Practice chaining defensive and offensive sequences together. Increase partner resistance to 60-70%.
+Partner answers in one of three ways: follows your hips, steps toward mount, or drops the hip onto your knee. You answer with the second hip escape, with elbow and knee together, or by turning onto your knees. Then the same from mount and from knee on belly. Increase the resistance slowly.
 
 **Week 7+** - Live application
-Apply technique against fully resisting partners who will counter and transition. Practice recognizing when this escape is appropriate versus when other options are better. Develop ability to make split-second decisions based on opponent's grip depth and pressure. Include in regular sparring rotations.
+Start the rounds pinned, with full resistance and in turns: side control, mount, knee on belly, north-south. The bottom player wins with any guard, the top player by holding the pin or by a submission. Tap early to chokes and armlocks, and start again.
 
 
 
@@ -370,7 +370,7 @@ Apply technique against fully resisting partners who will counter and transition
 
 <p class="section-subtitle">What are the safety concerns for Elbow Escape to Guard?</p>
 
-This escape technique is relatively low-risk when executed properly, but practitioners should be aware of several safety considerations. First, never continue attempting the escape if the choke is fully locked and you feel significant pressure on your carotid arteries—tap and reset rather than risk loss of consciousness. The elbow wedge should relieve pressure; if it doesn't, the choke may be too deep for this escape. Second, be cautious not to hyperextend your own neck while tucking your chin, especially if opponent is applying strong downward pressure. Third, when training this technique, partners applying the buggy choke should apply pressure gradually and release immediately on tap signals. The choke can come on fast once grips are secured. Finally, practitioners with neck injuries should approach this escape cautiously and may need to prioritize other defensive options that put less stress on cervical structures.
+This escape is gentle when the hips do the work. Keep your arms bent: a stretched arm under somebody's weight is what an armbar, an americana or a kimura needs. Do not bridge onto your neck: the push comes from the feet, and the shoulders carry you. If a choke or an armlock is already on and tight, do not try to escape through it. Tap, and start again. The partner on top keeps their weight on the chest and not on the throat, sets a knee on the belly down slowly, and lets go at once at a tap. With a sore neck or sore ribs, work under little weight and leave the bridge out.
 
 </section>
 

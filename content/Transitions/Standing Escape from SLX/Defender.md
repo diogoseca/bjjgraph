@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from SLX Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Standing Escape from SLX by maintaining hooks, timing sweeps, and transitioning to deeper entanglements when the top player attempts to disengage."
+description: "When the Standing Escape from SLX clears a hook, put it back at once. Hold a sleeve or collar, scoot your hips after them and sweep as their weight shifts."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Standing Escape from SLX by maintaining hooks, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from SLX Defender",
-  "description": "Defend against the Standing Escape from SLX by maintaining hooks, timing sweeps, and transitioning to deeper entanglements when the top player attempts to disengage.",
+  "description": "When the Standing Escape from SLX clears a hook, put it back at once. Hold a sleeve or collar, scoot your hips after them and sweep as their weight shifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

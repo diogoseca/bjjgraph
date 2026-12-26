@@ -178,7 +178,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 
 - **Secure far arm control**: From side control or mount, identify the opponent's far arm (furthest from you). Grip the wrist firm...
 
-- **Break opponent's defensive structure**: Drive your weight forward and down to extend the opponent's arm fully. If they're framing against yo...
+- **Break opponent's defensive structure**: Move your weight forward and draw the opponent's arm out slowly, without dropping your weight on it....
 
 - **Trap the arm to your body**: Once the arm is extended, clamp it tightly to your chest by squeezing your elbow to your ribs. The o...
 
@@ -254,7 +254,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 
 - Clasp hands and turn into attacker to collapse the perpendicular angle, then work back to side control bottom and recover guard
 
-- Hitchhiker escape by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
+- Hitchhiker escape while the elbow is still bent, by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
 
 - Bridge and roll over the trapped arm side during the attacker's transition phase to reverse into their guard
 
@@ -281,7 +281,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 **Step-Over Far Side Armbar**: After isolating the arm, step your near leg completely over opponent's head to establish traditional armbar position with better control and leverage. (When to use: When you have excellent control and opponent is not defending hand position; provides maximum finishing power)
 
 
-**Belly-Down Far Side Armbar**: Instead of sitting back, rotate to your belly while maintaining arm control, using your body weight to apply downward pressure on the shoulder while extending the elbow. (When to use: When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult)
+**Belly-Down Far Side Armbar**: Instead of sitting back, rotate to your belly while maintaining arm control, with the arm bent during the turn. Extend the elbow slowly only once you both lie still. (When to use: When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult)
 
 
 

@@ -51,7 +51,7 @@ description: "In Twister Side Control, the Darce Choke slides your near arm palm
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing pressure",
-      "text": "Squeeze your elbows together while driving your chest forward and down into the trapped shoulder. The pressure should come primarily from chest compression and elbow contraction rather than arm strength alone. Apply pressure progressively over 3-5 seconds, monitoring for tap signals throughout the entire finishing sequence.",
+      "text": "Squeeze your elbows together while driving your chest forward and down into the trapped shoulder. The pressure should come primarily from chest compression and elbow contraction rather than arm strength alone. Apply pressure progressively over 3-5 seconds, monitoring for tap signals throughout the entire finishing sequence. Once there is no space left at the trapped shoulder, let your chest rest there instead of driving on. Open your elbows at once when they tap, go limp or go quiet.",
       "position": 6
     }
   ],
@@ -271,7 +271,7 @@ Attacking the Darce Choke from Twister Side Control leverages existing positiona
 3. **Thread the choking arm**: Slide your near-side arm under the bottom player's chin with your palm facing up, driving it through the neck-to-armpit channel toward your own far-side hand. Keep your elbow tight to their jawline to prevent them from tucking the chin and blocking the thread. (Timing: 1-2 seconds)
 4. **Lock the figure-four grip**: Connect your threading hand to your far-side bicep, then place the far hand behind the bottom player's head or on your own chest to complete the figure-four lock. The grip should be snug with no slack between your forearm and their neck. Maintain leg hook control throughout this grip connection. (Timing: 1-2 seconds)
 5. **Adjust angle and eliminate space**: Walk your hips further toward the head to create a perpendicular angle to the opponent's body. This tightens the choke geometry and removes any remaining slack in the grip. Your chest should now be pressing directly into the trapped shoulder, compressing the carotid arteries from both sides. (Timing: 1-2 seconds)
-6. **Apply progressive finishing pressure**: Squeeze your elbows together while driving your chest forward and down into the trapped shoulder. The pressure should come primarily from chest compression and elbow contraction rather than arm strength alone. Apply pressure progressively over 3-5 seconds, monitoring for tap signals throughout the entire finishing sequence. (Timing: 3-5 seconds)
+6. **Apply progressive finishing pressure**: Squeeze your elbows together while driving your chest forward and down into the trapped shoulder. The pressure should come primarily from chest compression and elbow contraction rather than arm strength alone. Apply pressure progressively over 3-5 seconds, monitoring for tap signals throughout the entire finishing sequence. Once there is no space left at the trapped shoulder, let your chest rest there instead of driving on. Open your elbows at once when they tap, go limp or go quiet. (Timing: 3-5 seconds)
 
 
 </section>
@@ -296,9 +296,9 @@ Attacking the Darce Choke from Twister Side Control leverages existing positiona
 <p class="section-subtitle">How might your opponent defend against Darce Choke from Twister Side Control?</p>
 
 - **Chin tuck and hand fighting to block arm threading** (Effectiveness: High) - Your Response: Use your free hand to control the wrist of the blocking hand and peel it away from the neck, or switch to shoulder pressure to force the chin up before re-attempting the thread → Leads to [[Positions/Twister Control/Twister Side Control]]
-- **Turning away to expose back and relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Abandon the Darce and immediately pursue back control or re-engage the Twister submission, as the turn-away deepens the spinal rotation needed for the twister finish → Leads to [[Positions/Twister Control/Twister Side Control]]
+- **Turning away to expose back and relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Abandon the Darce and go to back control or back to Twister Side Control. The turn-away twists their spine by itself: add nothing to it → Leads to [[Positions/Twister Control/Twister Side Control]]
 - **Hip escape and leg extraction during grip connection** (Effectiveness: Medium) - Your Response: Tighten the leg hook immediately and increase hip pressure before continuing the Darce setup, or transition to sprawl pressure if legs are partially free while maintaining the arm position → Leads to [[Positions/Half Guard]]
-- **Posting the far arm and bridging to create space inside the choke** (Effectiveness: Low) - Your Response: Drive your weight into the bridge to flatten them back down, using the bridging motion to actually tighten the grip by following their shoulder as it rises and falls → Leads to [[Positions/Twister Control/Twister Side Control]]
+- **Posting the far arm and bridging to create space inside the choke** (Effectiveness: Low) - Your Response: Ride the bridge with your weight until they settle back down, with the grip closed but not squeezed. Go on slowly once they lie still → Leads to [[Positions/Twister Control/Twister Side Control]]
 
 
 </section>

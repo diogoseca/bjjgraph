@@ -91,7 +91,7 @@ description: "Defending the Arm Triangle Setup, keep your near elbow on your rib
       "name": "North-South arm triangle: which phase is weakest to your bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The attacker's base is most vulnerable during the hip walk phase when they are transitioning from perpendicular North-South alignment toward a lateral side control angle. During this movement their weight distribution shifts progressively to one side, their knees are in motion rather than planted, and they cannot post effectively because both hands are committed to the grip. A well-timed bridge during mid-walk catches them between positions where they have neither North-South stability nor side control stability."
+        "text": "The attacker's base is most vulnerable during the hip walk phase when they are transitioning from in-line North-South alignment toward a lateral side control angle. During this movement their weight distribution shifts progressively to one side, their knees are in motion rather than planted, and they cannot post effectively because both hands are committed to the grip. A well-timed bridge during mid-walk catches them between positions where they have neither North-South stability nor side control stability."
       }
     }
   ]
@@ -178,7 +178,7 @@ Advanced defenders recognize that the arm triangle setup from North-South create
 
 - The attacker's near-side arm begins underhooking your elbow or bicep and driving your arm toward your own neck while maintaining heavy chest pressure from North-South
 - You feel the attacker's choking-side arm sliding under your neck from the far side, threading past your jawline with their bicep contacting the side of your neck
-- The attacker begins walking their hips laterally toward one side while maintaining the head-and-arm grip, transitioning from perpendicular North-South toward a side control angle
+- The attacker begins walking their hips laterally toward one side while maintaining the head-and-arm grip, transitioning from in-line North-South toward a side control angle
 - Increased shoulder pressure driving into the side of your jaw and neck combined with a sensation of your own arm being pinned against your neck by the attacker's chest
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break from Z-Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the lockdown break from Z-Lock Half Guard bottom. Recognition cues, re-grip timing, sweep counters, and strategies to maintain Z-Lock control against systematic extraction attempts."
+description: "As the bottom player, meet the Lockdown Break from Z-Lock with active hooks. Pull your heels together to lock the ankle again, or sweep as they shift weight."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the lockdown break from Z-Lock Half Guard bottom. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break from Z-Lock Defender",
-  "description": "Defend against the lockdown break from Z-Lock Half Guard bottom. Recognition cues, re-grip timing, sweep counters, and strategies to maintain Z-Lock control against systematic extraction attempts.",
+  "description": "As the bottom player, meet the Lockdown Break from Z-Lock with active hooks. Pull your heels together to lock the ankle again, or sweep as they shift weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

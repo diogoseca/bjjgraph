@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve to De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the collar sleeve to De La Riva guard transition. Step-by-step guide covering hook insertion timing, grip conversion sequences, and maintaining control during the switch."
+description: "Use Collar Sleeve to De La Riva when they stand up. Hook their lead leg from the outside with your sleeve side leg, then trade the sleeve grip for the ankle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the collar sleeve to De La Riva guard transition. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve to De La Riva Attacker",
-  "description": "Execute the collar sleeve to De La Riva guard transition. Step-by-step guide covering hook insertion timing, grip conversion sequences, and maintaining control during the switch.",
+  "description": "Use Collar Sleeve to De La Riva when they stand up. Hook their lead leg from the outside with your sleeve side leg, then trade the sleeve grip for the ankle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

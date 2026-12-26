@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from High Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Trap and Roll escape from High Mount Bottom. Step-by-step guide covering arm trapping, bridge timing, and completion mechanics for this essential mount escape."
+description: "The order matters in the Trap and Roll from High Mount. Grip the posted arm with both hands, hook the foot on that side, plant your other foot and bridge fully."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Trap and Roll escape from High Mount Bottom. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from High Mount Attacker",
-  "description": "Execute the Trap and Roll escape from High Mount Bottom. Step-by-step guide covering arm trapping, bridge timing, and completion mechanics for this essential mount escape.",
+  "description": "The order matters in the Trap and Roll from High Mount. Grip the posted arm with both hands, hook the foot on that side, plant your other foot and bridge fully.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

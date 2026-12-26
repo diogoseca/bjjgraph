@@ -33,7 +33,7 @@ description: "The Rolling Kneebar uses your raised hips. Turn them toward the tr
     {
       "@type": "HowToStep",
       "name": "Initiate roll",
-      "text": "Push off with your hands and shoulder, rolling underneath the opponent toward their trapped leg. Drive your hips through the roll rather than just spinning on your back - the hip drive creates the momentum needed to carry their leg with you.",
+      "text": "Push off with your hands and shoulder, rolling underneath the opponent toward their trapped leg. Drive your hips through the roll rather than just spinning on your back - the hip drive creates the momentum needed to carry their leg with you. The roll carries the leg; it does not straighten it.",
       "position": 3
     },
     {
@@ -51,7 +51,7 @@ description: "The Rolling Kneebar uses your raised hips. Turn them toward the tr
     {
       "@type": "HowToStep",
       "name": "Secure finishing position",
-      "text": "Pull their foot tight to your chest, pinch your knees together to prevent rotation, and bridge your hips forward to apply hyperextension pressure to the knee. Keep their toes pointed toward ceiling for optimal breaking angle.",
+      "text": "Pull their foot tight to your chest, pinch your knees together to prevent rotation, and bring your hips forward slowly, until the leg is straight or gives no more. Hold there, wait for the tap and let go at once.",
       "position": 6
     }
   ],
@@ -68,10 +68,10 @@ description: "The Rolling Kneebar uses your raised hips. Turn them toward the tr
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical advantage of the Rolling Kneebar Entry from Inverted Guard Guard?",
+      "name": "What is the primary mechanical advantage of the Rolling Kneebar Entry from Inverted Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary mechanical advantage is using rotational momentum from the inverted inverted position to carry the opponent's leg into a belly-down kneebar control. The roll generates force that the opponent cannot easily resist because they must simultaneously deal with both the rotational pull on their leg and the sudden positional shift beneath them."
+        "text": "The primary mechanical advantage is using rotational momentum from the inverted position to carry the opponent's leg into a belly-down kneebar control. The roll carries the leg and must not straighten it; the pressure on the knee begins slowly after it. The opponent cannot easily resist the roll because they must simultaneously deal with both the rotational pull on their leg and the sudden positional shift beneath them."
       }
     },
     {
@@ -176,7 +176,7 @@ description: "The Rolling Kneebar uses your raised hips. Turn them toward the tr
 
 <section id="overview" class="content-section">
 
-The Rolling Kneebar Entry from Inverted Guard Guard uses rotational momentum to capture and hyperextend the opponent's knee. The inverted positioning inherent to inverted guard converts the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry. The attack uses the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base, threading legs into a figure-four configuration around the trapped leg during the roll.
+The Rolling Kneebar Entry from Inverted Guard uses rotational momentum to capture the opponent's leg for a kneebar. The inverted positioning inherent to inverted guard converts the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry. The attack uses the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base, threading legs into a figure-four configuration around the trapped leg during the roll.
 
 Strategically, the Rolling Kneebar excels when opponents back step away from inverted guard or freeze against leg engagement. Their retreating motion facilitates the roll by creating space and directional momentum. Against opponents who drive forward aggressively, the roll becomes harder to execute and X-Guard sweeps become preferable. Mastery requires understanding the precise moment when hip elevation, leg grip, and opponent positioning align to create the ideal rolling window.
 
@@ -197,7 +197,7 @@ Strategically, the Rolling Kneebar excels when opponents back step away from inv
 - Maintain leg contact throughout the entire rolling motion to prevent escape
 - Use hip elevation from inverted as launching point for rotational momentum
 - Roll through the opponent rather than around them for maximum control
-- Trap the leg high on your hips to create proper breaking mechanics
+- Trap the leg high on your hips to keep your hips just above the knee
 - Time the roll when opponent steps back or freezes against your guard
 - Keep elbows tight to body during roll to prevent arm entanglement
 - Complete the roll before attempting to finish - position before submission
@@ -229,10 +229,10 @@ Strategically, the Rolling Kneebar excels when opponents back step away from inv
 
 1. **Secure leg control**: From inverted guard, ensure your inside leg hooks firmly behind opponent's knee while your outside leg controls their hip or far leg. This dual contact prevents them from stepping away during the roll.
 2. **Load hips toward target**: Shift your hip angle to face the trapped leg directly, loading your weight onto the shoulder on the rolling side. Your body should form a diagonal line pointing at their knee.
-3. **Initiate roll**: Push off with your hands and shoulder, rolling underneath the opponent toward their trapped leg. Drive your hips through the roll rather than just spinning on your back - the hip drive creates the momentum needed to carry their leg with you.
+3. **Initiate roll**: Push off with your hands and shoulder, rolling underneath the opponent toward their trapped leg. Drive your hips through the roll rather than just spinning on your back - the hip drive creates the momentum needed to carry their leg with you. The roll carries the leg; it does not straighten it.
 4. **Thread legs during rotation**: As you roll, thread your legs into figure-four configuration around their trapped leg. Your outside leg crosses over their thigh while your inside leg maintains the knee hook, creating a triangle lock around their leg.
 5. **Complete rotation to belly-down**: Continue rolling until you achieve belly-down position perpendicular to opponent. Your hips should now be positioned directly over their knee joint with their foot trapped between your arm and body.
-6. **Secure finishing position**: Pull their foot tight to your chest, pinch your knees together to prevent rotation, and bridge your hips forward to apply hyperextension pressure to the knee. Keep their toes pointed toward ceiling for optimal breaking angle.
+6. **Secure finishing position**: Pull their foot tight to your chest, pinch your knees together to prevent rotation, and bring your hips forward slowly, until the leg is straight or gives no more. Hold there, wait for the tap and let go at once.
 
 
 </section>

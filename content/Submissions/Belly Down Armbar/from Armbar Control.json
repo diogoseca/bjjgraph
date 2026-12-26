@@ -21,8 +21,8 @@
     "gi": 50,
     "nogi": 50
   },
-  "summary": "The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, driving bodyweight and gravity through the elbow to defeat the clasped-hand and stacking defenses that stop the standard supine finish.",
-  "overview": "The belly down armbar finish from armbar control is a high-percentage submission completion technique where the attacker transitions from the standard supine armbar position to a prone finishing position. This rotation fundamentally changes the finishing mechanics by channeling the attacker's entire body weight downward through the controlled arm while gravity assists the extension, creating substantially more pressure than the standard hip-bridge finish.\n\nWhen the defender successfully resists the conventional armbar through clasped hands, stacking, or the hitchhiker escape, the belly-down transition exploits a critical defensive gap. Most armbar defenses are designed for the supine position and become ineffective once the attacker achieves prone orientation. The defender's clasped hands, which provide substantial resistance against upward hip extension, offer minimal protection against the downward crushing pressure of the belly-down position.\n\nFrom armbar control specifically, this finish is particularly accessible because the attacker already has established grip control, hip proximity, and leg positioning. The transition requires only rotational movement rather than a complete positional change. Competition grapplers frequently chain the standard armbar attempt with the belly-down transition, creating a two-phase attack that forces the defender to address fundamentally different finishing vectors in rapid succession.",
+  "summary": "The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, for when clasped hands or stacking stop the standard supine finish.",
+  "overview": "The belly down armbar finish from armbar control is a high-percentage submission completion technique where the attacker transitions from the standard supine armbar position to a prone finishing position. This rotation fundamentally changes the finishing mechanics because the hips now press on the elbow from above. That gives much more pressure than the standard hip-bridge finish, so it has to go even more slowly.\n\nWhen the defender successfully resists the conventional armbar through clasped hands, stacking, or the hitchhiker escape, the belly-down transition exploits a critical defensive gap. Most armbar defenses are designed for the supine position and become ineffective once the attacker achieves prone orientation. The defender's clasped hands, which hold well against upward hip extension, hold less well in the belly-down position. Open them slowly, and stop the moment they come apart.\n\nFrom armbar control specifically, this finish is particularly accessible because the attacker already has established grip control, hip proximity, and leg positioning. The transition requires only rotational movement rather than a complete positional change. Competition grapplers frequently chain the standard armbar attempt with the belly-down transition, creating a two-phase attack that forces the defender to address fundamentally different finishing vectors in rapid succession.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -134,19 +134,19 @@
     },
     {
       "variation_name": "Follow-the-roll belly-down",
-      "description": "When the opponent attempts to escape by rolling toward the trapped arm side, follow their momentum and continue the rotation until you achieve the belly-down position on the opposite side. The opponent's own escape attempt provides the rotational energy for the transition.",
+      "description": "When the opponent attempts to escape by rolling toward the trapped arm side, follow their momentum, holding the arm without pulling it straight, and continue the rotation until you achieve the belly-down position on the opposite side. The opponent's own escape attempt provides the rotational energy for the transition.",
       "when_to_use": "When the opponent initiates a roll or bridge toward the controlled arm to escape the standard armbar"
     }
   ],
   "attacker": {
     "name": "Belly Down Armbar from Armbar Control Attacker",
     "description": "When the armbar stalls, the Belly Down Armbar rolls you prone over the arm. Keep both hands on the wrist and put the elbow against your hip crease.",
-    "overview": "Attacking with the belly down armbar finish from armbar control requires recognizing when standard finishing attempts are being successfully defended and transitioning smoothly to the prone position. The key to this technique is maintaining constant arm isolation throughout the rotational transition while positioning your body weight directly over the controlled elbow joint. The belly-down position transforms the finishing mechanics from a hip-bridge extension to a gravity-assisted compression, creating substantially more pressure with less energy expenditure. Mastery of this transition gives you a reliable answer to the most common armbar defenses and dramatically increases your overall armbar finishing rate from control positions.",
+    "overview": "Attacking with the belly down armbar finish from armbar control requires recognizing when standard finishing attempts are being successfully defended and transitioning smoothly to the prone position. The key to this technique is maintaining constant arm isolation throughout the rotational transition while your knees and feet carry your weight, not the elbow. The belly-down position creates substantially more pressure than a hip bridge with less effort, so arch slowly and stop when the arm is straight or gives no more. Mastery of this transition gives you a reliable answer to the most common armbar defenses and dramatically increases your overall armbar finishing rate from control positions.",
     "key_principles": [
       "Maintain constant two-on-one wrist control throughout the entire rotational transition to prevent arm retraction during the vulnerable transition window",
       "Commit fully to the rotation once initiated - hesitation mid-transition creates space for the defender to extract the arm or recover guard",
       "Position the elbow joint directly against your hip crease in the prone position to create the optimal fulcrum for extension pressure",
-      "Use gravity and body weight as the primary finishing force rather than arm strength - the prone position makes this natural",
+      "Finish with the slow arch of your back, not with arm strength and not with your weight on the elbow",
       "Keep knees pinched tightly together around the controlled arm to eliminate lateral escape angles and maintain arm isolation",
       "Apply extension progressively and slowly - the mechanical advantage in belly-down is enormous and can cause injury faster than expected"
     ],
@@ -172,8 +172,8 @@
       {
         "step_number": 3,
         "action": "Post far foot and initiate rotation",
-        "description": "Plant your far foot firmly on the mat and begin swinging your near leg over the opponent's face and body in an arc. Simultaneously pull the controlled wrist tight to your chest while driving off your posted foot. Maintain constant tension on the arm throughout this movement to prevent retraction.",
-        "timing": "Explosive initiation, 1 second to begin the swing"
+        "description": "Plant your far foot firmly on the mat and begin swinging your near leg over the opponent's face and body in an arc. Simultaneously pull the controlled wrist tight to your chest while driving off your posted foot. Hold the arm firmly throughout this movement to prevent retraction, without pulling it straight.",
+        "timing": "Quick start, 1 second to begin the swing"
       },
       {
         "step_number": 4,
@@ -184,19 +184,19 @@
       {
         "step_number": 5,
         "action": "Establish belly-down control points",
-        "description": "Once prone, immediately pinch your knees together around the opponent's upper arm, press your hips heavily into the mat, and tuck the controlled wrist tight against your sternum. Your body weight should drive directly downward through the arm, eliminating all space between your body and their limb.",
+        "description": "Once prone, immediately pinch your knees together around the opponent's upper arm, lower your hips to the mat, and tuck the controlled wrist tight against your sternum. Leave no space between your body and their limb, but carry your weight on your knees and feet, not on the arm.",
         "timing": "Immediate stabilization upon reaching prone position"
       },
       {
         "step_number": 6,
         "action": "Apply gradual extension for the finish",
-        "description": "Arch your lower back gently while curling their wrist toward your chest, creating a slow lever action across the elbow joint. Apply pressure progressively and monitor for tap signals throughout. The mechanical advantage in this position is enormous, so minimal force generates significant joint stress.",
+        "description": "Arch your lower back gently while curling their wrist toward your chest, creating a slow lever action across the elbow joint. Apply pressure progressively and monitor for tap signals throughout. The mechanical advantage in this position is enormous, so minimal force generates significant joint stress. At the first firm resistance in the elbow, straight arm or not, stop the arch, keep still and wait for the tap. When it comes, come down out of the arch at once and let the wrist sink with it, then open your knees.",
         "timing": "Slow progressive application over 3-5 seconds, never jerking or spiking"
       },
       {
         "step_number": 7,
         "action": "Monitor for tap and maintain control",
-        "description": "Stay alert for all tap signals including verbal, hand tap, and foot tap while maintaining your control position. Keep knees squeezed and hips heavy. If the opponent attempts to bridge or roll, follow their movement while maintaining arm isolation rather than fighting their momentum.",
+        "description": "Stay alert for all tap signals including verbal, hand tap, and foot tap while maintaining your control position. Keep your knees squeezed and your hips still. If the opponent attempts to bridge or roll, come out of the arch and follow their movement with the arm held, rather than fighting their momentum.",
         "timing": "Continuous awareness throughout the entire finishing sequence"
       }
     ],
@@ -204,13 +204,13 @@
       {
         "counter": "Opponent clasps hands together during the rotation to prevent arm isolation",
         "effectiveness": "High",
-        "your_response": "Wedge your forearm between their clasped hands as a lever, or switch to attacking the top hand grip by peeling fingers. You can also complete the rotation and use the belly-down body weight to break the grip from prone.",
+        "your_response": "Wedge your forearm between their clasped hands as a lever, or switch to attacking the top hand grip by peeling fingers. You can also complete the rotation first and peel the grip from prone with your hips still; stop the moment it opens.",
         "targets_outcome": "Armbar Control/Top"
       },
       {
         "counter": "Opponent turns into you and attempts to sit up during the transition",
         "effectiveness": "Medium",
-        "your_response": "Accelerate the rotation to complete the prone position before they can fully sit up. If they achieve a partial sit-up, use your leg across their face to push them back down while completing the transition.",
+        "your_response": "Complete the rotation to the prone position before they can fully sit up, without pressing on the elbow. If they achieve a partial sit-up, use your leg across their face to push them back down while completing the transition.",
         "targets_outcome": "Armbar Control/Top"
       },
       {
@@ -235,7 +235,7 @@
       {
         "error": "Rotating too slowly and allowing the opponent to follow and recover guard",
         "consequence": "The opponent tracks your rotation, hip escapes underneath, and recovers to closed guard, negating the armbar control position entirely",
-        "correction": "Commit to the rotation with decisive speed once initiated. The transition should be one fluid explosive movement, not a cautious incremental rotation that gives the defender time to react."
+        "correction": "Commit to the rotation with decisive speed once initiated. The transition should be one fluid, decisive movement, not a cautious incremental rotation that gives the defender time to react."
       },
       {
         "error": "Landing with hips too far from the opponent's shoulder in the prone position",
@@ -255,7 +255,7 @@
       {
         "error": "Keeping legs straight and flat on the mat instead of curling heels toward the hips",
         "consequence": "Reduced control over the opponent's arm and body, allowing them to bridge and create space or roll out of the submission attempt",
-        "correction": "Curl your heels toward your glutes to create active downward pressure through your thighs and knees. This leg position maximizes the clamping force around the arm and keeps your weight concentrated over the elbow joint."
+        "correction": "Curl your heels toward your glutes to keep your knees closed around the arm. This leg position maximizes the clamping force around the arm, while your knees carry your weight and not the elbow joint."
       }
     ],
     "training_progressions": [
@@ -304,12 +304,12 @@
       },
       {
         "question": "Belly Down Armbar, they clasp hands as you rotate: how do you beat it?",
-        "answer": "Complete the rotation to prone position even with their hands clasped, because the belly-down body weight creates far more grip-breaking force than the supine position. Once prone, wedge your forearm between their clasped hands and lever them apart, or attack the top hand by peeling individual fingers. The gravity-assisted pressure of the prone position makes hand clasping a temporary delay rather than a permanent defense.",
+        "answer": "Complete the rotation to prone position without pulling on the arm, and carry your weight on your knees and feet. Once prone, keep your hips still, wedge your forearm between their clasped hands and lever them apart slowly, or attack the top hand by peeling individual fingers. In the prone position hand clasping is a temporary delay rather than a permanent defense. The moment the hands come apart, stop, so that the arm does not shoot straight under your weight; then arch slowly.",
         "safety_critical": false,
         "answer_line": "Finish rotation, pry hands apart",
         "distractors": {
           "plausible": [
-            "Pause rotation to break grip",
+            "Pull on the arm during the turn",
             "Sit back and wait for fatigue"
           ],
           "trap": [
@@ -352,7 +352,7 @@
       },
       {
         "question": "Belly Down Armbar: what is the most common finishing error?",
-        "answer": "The most common error is landing with hips too far from the opponent's shoulder after the rotation. This displaces the fulcrum point from the elbow joint and forces the attacker to rely on arm strength rather than body weight for the finish. The correction is to actively scoot hips toward the shoulder during and after the rotation, ensuring the elbow sits directly in the hip crease with zero gap.",
+        "answer": "The most common error is landing with hips too far from the opponent's shoulder after the rotation. This displaces the fulcrum point from the elbow joint and forces the attacker to rely on arm strength rather than the arch of the back for the finish. The correction is to actively scoot hips toward the shoulder during and after the rotation, ensuring the elbow sits directly in the hip crease with zero gap.",
         "safety_critical": false,
         "answer_line": "Hips too far from their shoulder",
         "distractors": {
@@ -368,16 +368,16 @@
       },
       {
         "question": "Belly Down Armbar, they bridge hard as you rotate: what do you do?",
-        "answer": "Absorb the bridge momentum by following the opponent's hip movement rather than fighting against it. Tighten your wrist grip and use their upward energy to assist your rotation. As they bridge, their arm extends slightly which actually helps your finishing position. Once they return to the mat, immediately pinch knees and establish the prone control. Their bridge energy is wasted against the rotational transition.",
+        "answer": "Absorb the bridge momentum by following the opponent's hip movement rather than fighting against it. Tighten your wrist grip and use their upward energy to assist your rotation. As they bridge, their arm extends slightly: do not pull on it while you both move. Once they return to the mat, immediately pinch knees and establish the prone control. Their bridge energy is wasted against the rotational transition.",
         "safety_critical": false,
         "answer_line": "Follow the bridge, keep grip tight",
         "distractors": {
           "plausible": [
-            "Stop rotating until bridge ends",
+            "Pull the arm straight as they bridge",
             "Drive down to stop the bridge"
           ],
           "trap": [
-            "Release grip to reset position"
+            "Let yourself fall onto the arm"
           ]
         },
         "id": "01d7cf92"
@@ -400,9 +400,9 @@
       },
       {
         "question": "Belly Down Armbar, they tap: in what order do you release?",
-        "answer": "Release extension pressure immediately by lowering the wrist away from your chest, then release the knee squeeze around the arm, then disengage completely from the prone position. Do not wait for a second tap or verbal confirmation. Check your partner's elbow mobility and ask about any discomfort before continuing training. If there is any doubt about whether a tap occurred, release immediately since the position can be safely re-established.",
+        "answer": "Release extension pressure immediately: come down out of the arch and let the wrist sink with it, then release the knee squeeze around the arm, then disengage completely from the prone position. Do not wait for a second tap or verbal confirmation. Check your partner's elbow mobility and ask about any discomfort before continuing training. If there is any doubt about whether a tap occurred, release immediately since the position can be safely re-established.",
         "safety_critical": true,
-        "answer_line": "Free the wrist, then the knees",
+        "answer_line": "Out of the arch, then the knees",
         "distractors": {
           "plausible": [
             "Let the knees go before the wrist",
@@ -432,7 +432,7 @@
       },
       {
         "question": "Belly Down Armbar finish: what tells you the elbow is near breaking?",
-        "answer": "Key indicators include the arm reaching full extension against resistance, visible straightening of the elbow joint, the defender's body tensing or arching involuntarily, any vocalization or facial expression of distress, and feeling the arm become rigid against your hip pressure. When you feel the arm lock out against your extension pressure with no remaining flexion, the joint is at its structural limit. Ease pressure slightly and wait for the tap rather than continuing to apply force past this point.",
+        "answer": "Key indicators include the arm reaching full extension against resistance, visible straightening of the elbow joint, the defender's body tensing or arching involuntarily, any vocalization or facial expression of distress, and feeling the arm become rigid against your hip pressure. When you feel the arm lock out against your extension pressure with no remaining flexion, the joint is at its structural limit. Ease pressure slightly and wait for the tap rather than continuing to apply force past this point. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm locks out, no give left",
         "distractors": {

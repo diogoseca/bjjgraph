@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Navigate leg drag control from bottom position. Master defensive techniques, escape pathways, and guard recovery strategies to prevent back takes and submissions from this compromised position."
+description: "Leg Drag Control Bottom leaves your leg pulled across your body and your hips pinned. Frame at shoulder and hip, free the leg and do not turn fully away."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Navigate leg drag control from bottom position. Master defensive t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Control Bottom",
-  "description": "Navigate leg drag control from bottom position. Master defensive techniques, escape pathways, and guard recovery strategies to prevent back takes and submissions from this compromised position.",
+  "description": "Leg Drag Control Bottom leaves your leg pulled across your body and your hips pinned. Frame at shoulder and hip, free the leg and do not turn fully away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

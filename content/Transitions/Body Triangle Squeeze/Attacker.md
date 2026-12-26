@@ -336,7 +336,7 @@ From the attacker's perspective, the Body Triangle Squeeze transforms a dominant
 ### 5. Maintaining constant maximum squeeze without pulsing or strategic pressure variation
 
 - **Consequence**: Your legs fatigue rapidly from sustained maximum effort, and opponent adapts to the constant pressure level, finding a breathing rhythm that allows them to survive indefinitely
-- **Correction**: Use pulsing pressure with rhythmic variation between maximum and moderate squeeze levels. This prevents leg fatigue, prevents opponent adaptation, and creates unpredictable pressure spikes.
+- **Correction**: Use pulsing pressure with rhythmic variation between maximum and moderate squeeze levels. This prevents leg fatigue and prevents opponent adaptation. Build every pulse up again gradually, without a sudden spike.
 
 ### 6. Positioning hips elevated on opponent's back instead of on the mat beside them
 

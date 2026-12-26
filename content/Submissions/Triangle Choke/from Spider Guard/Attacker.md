@@ -51,13 +51,13 @@ description: "The Triangle Choke from Spider Guard is a gi choke. After the lock
     {
       "@type": "HowToStep",
       "name": "Squeeze and lift hips",
-      "text": "With everything locked in position, squeeze your knees together forcefully while simultaneously lifting your hips off the ground. Pull down on their head and trapped arm while lifting. This creates the compression on the carotid arteries that produces the choke. Apply pressure progressively over 3-5 seconds in training, monitoring for tap.",
+      "text": "With everything locked in position, squeeze your knees together slowly while simultaneously lifting your hips off the ground. Pull down on their head and trapped arm while lifting. This creates the compression on the carotid arteries that produces the choke. Apply pressure progressively over 3-5 seconds, and once both sides of the neck are closed squeeze no harder.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain and finish",
-      "text": "Continue squeezing knees, lifting hips, and pulling head down until opponent taps. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Never release pressure until you feel the tap. In training, release immediately upon tap following the safety protocol.",
+      "text": "Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Let go at the tap, and at once if they go limp: they can pass out before they tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Triangle Choke from Spider Guard is a gi choke. After the lock
       "name": "How long should you take applying triangle choke pressure in training, and why does it matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A minimum of 3-5 seconds of progressive pressure application is critical for safety. This allows your training partner time to recognize the submission, make a decision to tap or defend, and signal the tap before losing consciousness. Applying chokes too quickly in training can cause unconsciousness before the partner has time to tap, creating serious injury risk and an unsafe training environment. Competition speed is never appropriate in training for blood chokes."
+        "text": "A minimum of 3-5 seconds of progressive pressure application is critical for safety. This allows your training partner time to recognize the submission, make a decision to tap or defend, and signal the tap before losing consciousness. Applying chokes too quickly can cause unconsciousness before the partner has time to tap, creating serious injury risk and an unsafe training environment. In competition a blood choke closes no faster."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "The Triangle Choke from Spider Guard is a gi choke. After the lock
       "name": "Your training partner stands up while caught in your triangle: what do you do and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If your partner stands up while you have them in a triangle, you must immediately release the submission or transition to a safer position like an armbar on the trapped arm. Standing while caught in a triangle indicates your partner is in panic mode and may slam you, creating serious injury risk to your head, neck, and spine. In training, this is a sign that safety has been compromised—release immediately and discuss proper training protocols. Never hold onto the triangle if your partner stands, as the risk of being slammed far outweighs the benefit of getting the tap. In competition, you can transition to armbar or sweep, but in training, safety is paramount."
+        "text": "If your partner stands up while you have them in a triangle, you must immediately release the submission or transition to a safer position like an armbar on the trapped arm. Standing while caught in a triangle indicates your partner is in panic mode and may slam you, creating serious injury risk to your head, neck, and spine. This is a sign that safety has been compromised—release immediately, and talk about it afterwards. Never hold onto the triangle if your partner stands, as the risk of being slammed far outweighs the benefit of getting the tap. In competition too, let go of the neck before you are lifted."
       }
     }
   ]
@@ -299,8 +299,8 @@ The Triangle from Spider Guard is a high-percentage finishing sequence that capi
 3. **Lock the triangle**: Bring your other leg up and lock it over the ankle of the leg across their back. Create a figure-four lock by flexing your foot and squeezing your knees together. At this point, one of opponent's arms should be trapped inside the triangle across their own neck, and their head should be controlled. Ensure the lock is behind their head, not on top of it. (Timing: 1-2 seconds to secure the lock)
 4. **Adjust angle and pull down head**: Grip the back of opponent's head or their trapped arm and pull it down toward your chest. Simultaneously adjust your angle by pivoting your hips further (you should be almost perpendicular to opponent). The more angle you create, the tighter the choke. Your bottom leg should be cutting across the back of their neck at a diagonal. (Timing: Continuous adjustment, 2-3 seconds)
 5. **Lock arm across body**: Grab opponent's trapped arm (the one inside the triangle) and pull it across their body toward your opposite hip. This prevents them from creating a defensive frame and increases pressure on their carotid arteries. You can hug the arm to your chest or grip their wrist and pull it tight. (Timing: 1 second to secure arm control)
-6. **Squeeze and lift hips**: With everything locked in position, squeeze your knees together forcefully while simultaneously lifting your hips off the ground. Pull down on their head and trapped arm while lifting. This creates the compression on the carotid arteries that produces the choke. Apply pressure progressively over 3-5 seconds in training, monitoring for tap. (Timing: Progressive pressure over 3-5 seconds)
-7. **Maintain and finish**: Continue squeezing knees, lifting hips, and pulling head down until opponent taps. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Never release pressure until you feel the tap. In training, release immediately upon tap following the safety protocol. (Timing: Hold until tap, typically 2-5 seconds of maximum pressure)
+6. **Squeeze and lift hips**: With everything locked in position, squeeze your knees together slowly while simultaneously lifting your hips off the ground. Pull down on their head and trapped arm while lifting. This creates the compression on the carotid arteries that produces the choke. Apply pressure progressively over 3-5 seconds, and once both sides of the neck are closed squeeze no harder. (Timing: Progressive pressure over 3-5 seconds)
+7. **Maintain and finish**: Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Let go at the tap, and at once if they go limp: they can pass out before they tap. (Timing: Typically 2-5 seconds of steady pressure to the tap; if limp, let go)
 
 
 </section>
@@ -328,7 +328,7 @@ The Triangle from Spider Guard is a high-percentage finishing sequence that capi
 - **Pulling trapped arm out of triangle space** (Effectiveness: High) - Your Response: Immediately hug their arm across your body with both hands and pull it toward your opposite hip. Lock your legs tighter and adjust angle to prevent them from creating the space needed to extract their arm. → Leads to [[Positions/Spider Guard]]
 - **Stacking forward to put weight on your shoulders** (Effectiveness: Medium) - Your Response: Bring your knees to your chest and use your leg strength to pull opponent's posture back down. If stack is successful, transition to omoplata or sweep. Never fight a lost position—better to transition than get passed. → Leads to [[Positions/Side Control]]
 - **Creating defensive frame with free hand on hip** (Effectiveness: Low) - Your Response: Ignore the frame and focus on angle and head control. A proper triangle with good angle cannot be defended with a hip frame. Ensure your hips are angled and you're pulling their head down—the frame becomes irrelevant. → Leads to [[Positions/Spider Guard]]
-- **Standing up to slam or stack more violently** (Effectiveness: High) - Your Response: In competition, this is dangerous. Immediately transition to armbar on the trapped arm or release and re-guard. In training, if partner stands, release immediately—this indicates they are in panic mode and safety is compromised. → Leads to [[Positions/Side Control]]
+- **Standing up to slam or stack more violently** (Effectiveness: High) - Your Response: Open the legs and re-guard as soon as they stand: if you fall or are dropped, you land on your neck. In training this also shows that they are in panic; stop and talk about it. → Leads to [[Positions/Side Control]]
 
 
 </section>
@@ -357,12 +357,12 @@ The Triangle from Spider Guard is a high-percentage finishing sequence that capi
 ### 4. Locking ankles too loose or too far from body
 
 - **Consequence**: Opponent creates space and escapes; no finishing pressure
-- **Correction**: Lock your figure-four tight with your ankle in the crook of your other knee, and bring your knees together with maximum squeeze. The tighter the lock, the less space for escape.
+- **Correction**: Lock your figure-four tight with your ankle in the crook of your other knee, and bring your knees together slowly. The tighter the lock, the less space for escape.
 
-### 5. Applying choke too quickly without proper position (competition speed in training)
+### 5. Applying choke too quickly without proper position
 
 - **Consequence**: Risk of injuring training partner; creates unsafe training environment
-- **Correction**: Always apply progressive pressure over 3-5 seconds minimum in training. Get perfect position first, then slowly increase pressure. Your partner's safety is more important than getting the tap.
+- **Correction**: Always apply progressive pressure over 3-5 seconds minimum, in training and in competition. Get perfect position first, then slowly increase pressure. Your partner's safety is more important than getting the tap.
 
 ### 6. Holding choke after partner taps or goes unconscious
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rodeo Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Rear Naked Choke from Rodeo Ride. Recognition cues, hand fighting techniques, escape sequences, and survival strategies from turtle bottom position in BJJ."
+description: "The Rear Naked Choke from Rodeo reaches your turtle with little warning. Bring both hands to your throat, peel the wrist away and stand up or Granby roll."
 ---
 
 
@@ -83,7 +83,7 @@ description: "Defend against the Rear Naked Choke from Rodeo Ride. Recognition c
       "name": "Defending in Rodeo Ride: how do you respond when the RNC grip is partly locked but not tight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately engage two-on-one grip control on the choking arm, pulling it away from your neck while turning your head toward the crook of the opponent's elbow to create space and prevent the squeeze from being effective. Simultaneously, work to create an angle change by moving your hips—since the opponent lacks hooks, you have the mobility to shift your body position. If you can prevent the figure-four from being completed, the choke cannot generate maximum pressure, giving you time to strip the grip entirely or transition to an escape."
+        "text": "Immediately engage two-on-one grip control on the choking arm, pulling it away from your neck while turning your head toward the crook of the opponent's elbow to create space and prevent the squeeze from being effective. Simultaneously, work to create an angle change by moving your hips—since the opponent lacks hooks, you have the mobility to shift your body position. If you can prevent the figure-four from being completed, the choke cannot generate maximum pressure, giving you time to strip the grip entirely or transition to an escape. If it closes behind your head and you cannot open it at once, tap; do not wait until you feel dizzy."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the Rear Naked Choke from Rodeo Ride. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rodeo Defender",
-  "description": "Defend against the Rear Naked Choke from Rodeo Ride. Recognition cues, hand fighting techniques, escape sequences, and survival strategies from turtle bottom position in BJJ.",
+  "description": "The Rear Naked Choke from Rodeo reaches your turtle with little warning. Bring both hands to your throat, peel the wrist away and stand up or Granby roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -217,7 +217,7 @@ Defending the Rear Naked Choke from Rodeo Ride requires immediate recognition of
 - **When to use**: When the opponent commits weight forward for the choke and their posted leg base is compromised, or before the figure-four grip is established
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Break free from Rodeo Ride control entirely, transition to standing position or force opponent to chase from standing back control
-- **Risk**: If the choke is partially locked, standing can tighten the grip through gravity—only attempt when the choke grip is not yet consolidated
+- **Risk**: If the choke is partially locked, standing can tighten the grip through gravity—only attempt when the choke grip is not yet consolidated; if both sides of your neck are pressed, tap
 
 ### 3. Granby roll escape: invert toward the free side using shoulder roll mechanics to face the opponent and recover guard position
 
@@ -307,7 +307,7 @@ Partner establishes Rodeo Ride and slowly initiates RNC attempts. Practice recog
 Practice each escape pathway in isolation with cooperative resistance: two-on-one strip to turtle, explosive stand, granby roll to guard, and turn-in escape. Focus on proper body mechanics and sequencing for each escape. Partner provides 25-50% resistance to allow technical execution while developing timing.
 
 **Phase 3: Live Defense Rounds** - Defending under realistic pressure and resistance
-Specific sparring rounds starting from Rodeo Ride where the attacker works to finish the RNC and the defender works all available defensive tools. Full resistance from both sides. Track survival rate and escape success rate to measure improvement and identify defensive weaknesses.
+Specific sparring rounds starting from Rodeo Ride where the attacker works to finish the RNC and the defender works all available defensive tools. Full resistance from both sides. Track your escape success rate to measure improvement and identify defensive weaknesses.
 
 **Phase 4: Competition Pressure Simulation** - Defending under fatigue and match conditions
 Simulate competition scenarios where you arrive at Rodeo Ride bottom after extended sparring, replicating the fatigue and decision-making pressure of real matches. Practice making correct defensive choices when tired and under psychological pressure. Develop the composure to follow the defensive hierarchy even when exhausted.

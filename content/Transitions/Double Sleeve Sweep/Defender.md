@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Double Sleeve Sweep in BJJ. Recognition cues, counter-strategies, and grip breaking techniques to neutralize this bilateral sleeve guard sweep."
+description: "Against the Double Sleeve Sweep, stay upright and keep their feet off your hips. Turn your wrist toward their thumb to free a sleeve, or post a hand wide."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Double Sleeve Sweep in BJJ. Recognition cues, c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Sweep Defender",
-  "description": "Defend against the Double Sleeve Sweep in BJJ. Recognition cues, counter-strategies, and grip breaking techniques to neutralize this bilateral sleeve guard sweep.",
+  "description": "Against the Double Sleeve Sweep, stay upright and keep their feet off your hips. Turn your wrist toward their thumb to free a sleeve, or post a hand wide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

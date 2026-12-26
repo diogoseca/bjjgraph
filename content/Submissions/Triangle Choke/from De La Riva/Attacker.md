@@ -51,7 +51,7 @@ description: "The Triangle Choke from De La Riva starts with a collar grip pulli
     {
       "@type": "HowToStep",
       "name": "Finish with leg extension and hip pressure",
-      "text": "Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly.",
+      "text": "Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly. Once both sides of the neck are closed, hold and add nothing; if they go limp, let go at once.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "The Triangle Choke from De La Riva starts with a collar grip pulli
       "name": "Why must pressure be applied progressively over 3-5 seconds rather than explosively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Progressive pressure application ensures training partner safety by giving them time to recognize the submission and tap before injury occurs. Explosive application risks neck injury from sudden compression, makes it difficult for partner to tap in time, and creates dangerous training culture. In training, partner safety always supersedes submission completion."
+        "text": "Progressive pressure application ensures training partner safety by giving them time to recognize the submission and tap before injury occurs. Explosive application risks neck injury from sudden compression, makes it difficult for partner to tap in time, and creates dangerous training culture. The safety of your partner always comes before the finish."
       }
     },
     {
@@ -292,7 +292,7 @@ The Triangle from De La Riva is a sophisticated blood choke that capitalizes on 
 3. **Pivot on De La Riva hook and swim leg over shoulder**: Maintain the De La Riva hook as a pivot point while releasing the hip control with your opposite leg. Swing this free leg high and over the opponent's shoulder on the side of your collar grip. The De La Riva hook prevents them from backing away during this transition. Aim to place your shin across the back of their neck. (Timing: Quick transition - 0.5-1 second window as opponent is off-balanced)
 4. **Lock triangle configuration**: Release De La Riva hook and bring that leg across your opposite ankle to create the triangle lock. Ensure your knee is positioned behind opponent's head, not on top of their shoulder. The trapped arm should be across their own neck, not outside your legs. Lock your legs in figure-four configuration with flexed feet for maximum security. (Timing: Immediate lock as shin clears shoulder - 1 second)
 5. **Control posture and create finishing angle**: Grip behind opponent's head with both hands and pull them down while simultaneously rotating your hips perpendicular to their body. This angle is critical - your spine should form roughly 90-degree angle with theirs. Pull their trapped arm across their neck to tighten the choke. Your knees should point away from opponent's body. (Timing: 2-3 seconds to establish optimal angle)
-6. **Finish with leg extension and hip pressure**: Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly. (Timing: 3-5 seconds progressive tightening)
+6. **Finish with leg extension and hip pressure**: Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly. Once both sides of the neck are closed, hold and add nothing; if they go limp, let go at once. (Timing: 3-5 seconds progressive tightening)
 
 
 </section>

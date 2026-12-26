@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Strip from Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the heel strip defense when attacking from Ashi Garami. Grip retention strategies, positional advancement during strip attempts, and re-attack sequences for leg lock offense."
+description: "When Heel Strip from Ashi Garami targets your wrist, let go early and take the heel again from another angle. Or use your legs to move on to the Saddle."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Counter the heel strip defense when attacking from Ashi Garami. Gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Strip from Ashi Garami Defender",
-  "description": "Counter the heel strip defense when attacking from Ashi Garami. Grip retention strategies, positional advancement during strip attempts, and re-attack sequences for leg lock offense.",
+  "description": "When Heel Strip from Ashi Garami targets your wrist, let go early and take the heel again from another angle. Or use your legs to move on to the Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

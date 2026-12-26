@@ -44,7 +44,7 @@ description: "Reverse Mount seats you on the opponent's torso, facing their feet
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Reverse Mount",
-  "description": "Reverse Mount is a transitional dominant top position—scored as mount (4 points) under IBJJF—where you sit on the opponent's torso facing their feet, trading head control and visibility for fast conversions to standard mount or back control.",
+  "description": "Reverse Mount is a transitional dominant top position—worth no points under IBJJF until you turn to face their head—where you sit on the opponent's torso facing their feet, trading head control and visibility for fast conversions to standard mount or back control.",
   "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
@@ -65,17 +65,17 @@ description: "Reverse Mount seats you on the opponent's torso, facing their feet
 
 <section id="overview" class="content-section">
 
-**Reverse Mount is a transitional dominant top position—scored as mount (4 points) under IBJJF—where you sit on the opponent's torso facing their feet, trading head control and visibility for fast conversions to standard mount or back control.**
+**Reverse Mount is a transitional dominant top position—worth no points under IBJJF until you turn to face their head—where you sit on the opponent's torso facing their feet, trading head control and visibility for fast conversions to standard mount or back control.**
 
-Most practitioners stumble into reverse mount by accident—during a scramble, a stalled back-take, or the moment an opponent spins away beneath a standard mount—rather than seeking it deliberately. Though it scores the same 4 points as standard mount under IBJJF rules, the backward orientation produces fundamentally different control dynamics and sustainability characteristics.
+Most practitioners stumble into reverse mount by accident—during a scramble, a stalled back-take, or the moment an opponent spins away beneath a standard mount—rather than seeking it deliberately. Under IBJJF rules it scores nothing, because a mount must face the opponent's head, and the backward orientation produces fundamentally different control dynamics and sustainability characteristics.
 
 The defining characteristic of reverse mount is the inverted positioning: the top practitioner's back faces the opponent's head while sitting on their chest or abdomen. This creates unique challenges - no head control, inability to see opponent's face for reaction cues, and different weight distribution requirements. However, it also creates opportunities for specific submissions and serves as an excellent transitional platform to standard mount or back control.
 
-For the bottom practitioner, reverse mount represents a highly defensive situation where traditional mount escape frames cannot be effectively established. The defender cannot see the attacker's upper body movements, making defense more challenging and requiring heightened proprioceptive awareness. The exposed back creates immediate submission threats, particularly rear naked chokes if the top player transitions to back control.
+For the bottom player, reverse mount is a defensive place: flat on the back, under a player whose back blocks the view. The frames of standard mount find little to push against, so the escape comes from the hips: an angle, a turn and a trapped leg. The arms are the first thing to guard, because a straight one is what the armbar needs. The back opens only when the bottom player turns, and then the top player can put the hooks in and take back control.
 
 The position's main strategic value is as a stepping stone rather than a destination. It typically occurs during scrambles, failed back take attempts, or when opponents turn away during standard mount control. Experienced practitioners recognize reverse mount immediately and flow smoothly to standard mount (simply turning to face forward) or back control (inserting hooks from the reverse position). Attempting to hold reverse mount for extended periods typically results in increased escape success for the opponent.
 
-The position's moderate risk level reflects its transitional nature - dominant enough to score points and create submissions, but vulnerable enough to require quick decision-making about which superior position to convert to. Understanding both perspectives - the control mechanisms from top and the escape hierarchy from bottom - is essential for complete positional mastery.
+The position's moderate risk level reflects its transitional nature - dominant enough to pin and to create submissions, but vulnerable enough to require quick decision-making about which superior position to convert to. Understanding both perspectives - the control mechanisms from top and the escape hierarchy from bottom - is essential for complete positional mastery.
 
 </section>
 
@@ -90,7 +90,7 @@ The position's moderate risk level reflects its transitional nature - dominant e
 
 - Top player must decide quickly: standard mount or back control within 5 seconds
 
-- Bottom player must protect neck first, then create movement to turn and establish frames
+- Bottom player keeps the elbows tight first, then makes an angle with the hips, turns and traps a leg
 
 - Weight distribution through hips onto chest is critical despite backward orientation
 
@@ -98,7 +98,7 @@ The position's moderate risk level reflects its transitional nature - dominant e
 
 - Position occurs naturally during scrambles - pattern recognition enables smooth transitions
 
-- Bottom escape priority: prevent back control, then turn to face opponent or re-guard
+- Bottom escape priority: half guard with a trapped leg, otherwise turtle with the angled bridge; turning away without a leg gives up the back
 
 
 </section>
@@ -133,19 +133,19 @@ The position's moderate risk level reflects its transitional nature - dominant e
 ### Key Principles
 
 
-- Immediately protect neck with chin tucked and hands defending collar/throat area to prevent rear naked choke
+- Keep your elbows tight to your ribs and your hands close to your chest: a straight arm is what their armbar needs
 
-- Prevent opponent from establishing hooks or seat belt control by keeping elbows tight and hips heavy
+- Move your hips out to one side before you bridge; a bridge straight up only drops them back in the middle
 
-- Create movement through hip escapes and shoulder rolls to turn into opponent and establish frames
+- Go when their weight moves: when they reach for an arm, move a hand, or begin to turn round
 
-- Never allow opponent to flatten you completely - maintain some angle and keep trying to turn
+- Have a knee ready: when they turn round, drive it into the gap and you have half guard
 
-- Prioritize survival and escape over attempting sweeps or submissions from this inferior position
+- Trap one of their legs while you turn, not after
 
-- Use explosive bridge and turn movements to create space and opportunities to re-guard or escape to less dangerous positions
+- Never turn away and stop there: with your back open and no leg trapped, they put the hooks in
 
-- Keep one shoulder off the mat when possible to maintain escape options and prevent complete flattening
+- Go by feel: you cannot see their hands, and they cannot see yours
 
 
 ### Available Transitions
@@ -169,29 +169,29 @@ The position's moderate risk level reflects its transitional nature - dominant e
 ### Common Mistakes
 
 
-- ❌ **Staying flat on stomach without attempting to turn or create angle**
-  - Consequence: Allows opponent to easily flatten defender completely, establish hooks, and transition to back control or apply rear naked choke
-  - ✅ Correction: Constantly work to turn shoulders, create angles, and prevent complete flattening by keeping one shoulder off mat and hips mobile
+- ❌ **Pushing at their hips or back with straight arms**
+  - Consequence: They reach behind them, take the wrist and fall into the armbar
+  - ✅ Correction: Keep your elbows tight to your ribs and let your hips and feet do the moving. If you use your arms at all, use the forearm as a frame, with the elbow bent and close to your body
 
-- ❌ **Extending arms away from body in panic response**
-  - Consequence: Exposes arms to kimura attacks, arm triangles, and other submissions while eliminating defensive frames needed for escape
-  - ✅ Correction: Keep elbows tight to ribs, hands protecting neck, using compact defensive posture until escape opportunity presents itself
+- ❌ **Lying still and waiting for them to move on**
+  - Consequence: They turn round into mount or drop to side control without any trouble, and both hold you better than reverse mount does
+  - ✅ Correction: Keep making small hip escapes to one side, and save the big bridge for the moment when their weight moves
 
-- ❌ **Failing to protect neck immediately when position is established**
-  - Consequence: Allows opponent easy access to rear naked choke or other collar chokes, potentially ending match quickly
-  - ✅ Correction: First action must be chin tuck with hands protecting collar/neck area, prioritizing choke defense above all other concerns
+- ❌ **Bridging straight up**
+  - Consequence: They ride the bridge and land in the same place, and you have spent your strength for nothing
+  - ✅ Correction: Move your hips to one side first, then bridge at an angle in that direction, so that they come down beside your center and not back on it
 
-- ❌ **Attempting to roll or bridge without creating necessary angles first**
-  - Consequence: Wastes energy on ineffective escape attempts while opponent maintains control and advances position
-  - ✅ Correction: Use hip movement to create angles first, then time explosive bridge or roll when opponent's weight is off-balance or shifted
+- ❌ **Turning away from them without trapping a leg**
+  - Consequence: Your back is open, and they put the hooks in and take back control
+  - ✅ Correction: Turn to face them and drive your inside knee across their thigh in the same motion. If you do end up on your knees, do not rest there: start the next escape at once
 
-- ❌ **Giving up and accepting the position without continuous escape attempts**
-  - Consequence: Allows opponent to methodically advance to back control or secure submissions with minimal resistance
-  - ✅ Correction: Maintain constant movement and defensive posture, looking for any opportunity to improve position even when situation appears dire
+- ❌ **Waiting until they have finished turning round**
+  - Consequence: The gap closes, and you are under standard mount, where they face you and can control your head and arms
+  - ✅ Correction: Act in the middle of their turn, when they balance on the narrowest base: drive a knee into the gap, or bridge
 
-- ❌ **Trying to turn into opponent too quickly without establishing frames**
-  - Consequence: Turns directly into mount bottom or gives up arms for kimura/armbar without improving defensive situation
-  - ✅ Correction: Create space with hip escapes first, establish frames on hips or knees, then turn strategically when opponent's weight allows
+- ❌ **Stopping halfway through your own turn**
+  - Consequence: They settle their weight again, and now you are half on your side with part of your back open
+  - ✅ Correction: Once you have started, go on. If you meet resistance, keep turning and change the angle of your knee until one of their legs is trapped
 
 
 </section>

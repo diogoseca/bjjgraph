@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Elbow Escape from Mount by maintaining pressure, following hip movement, and converting escape attempts into submissions and positional advances."
+description: "Against the Elbow Escape from Mount, slide your knees along when their hips shift and keep your weight centered. Climb to high mount or attack the framing arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Mount Defender",
-  "description": "Defend against the Elbow Escape from Mount by maintaining pressure, following hip movement, and converting escape attempts into submissions and positional advances.",
+  "description": "Against the Elbow Escape from Mount, slide your knees along when their hips shift and keep your weight centered. Climb to high mount or attack the framing arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

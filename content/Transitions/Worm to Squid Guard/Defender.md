@@ -4,7 +4,7 @@
 
 ---
 title: "Worm to Squid Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Worm to Squid Guard transition as the top player. Recognition cues, counter timing, lapel stripping techniques, and strategies to exploit the reconfiguration window."
+description: "Slack in the lapel gives Worm to Squid Guard away. Strip it then with both hands, pinch your knees to block the hook, or press forward and flatten them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Worm to Squid Guard transition as the top playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm to Squid Guard Defender",
-  "description": "Defend against the Worm to Squid Guard transition as the top player. Recognition cues, counter timing, lapel stripping techniques, and strategies to exploit the reconfiguration window.",
+  "description": "Slack in the lapel gives Worm to Squid Guard away. Strip it then with both hands, pinch your knees to block the hook, or press forward and flatten them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

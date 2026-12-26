@@ -61,7 +61,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
       "name": "Cross Collar Choke from Mount, in training: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip either grip. Blood chokes can cause unconsciousness in 4-8 seconds, leaving almost no margin for last-second escapes once the choke is fully locked. In training, tapping early preserves your safety and allows you to reset and practice the earlier defensive windows where prevention is most effective."
+        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip either grip. Blood chokes can cause unconsciousness in 4-8 seconds, leaving almost no margin for last-second escapes once the choke is fully locked. Tapping early preserves your safety and allows you to reset and practice the earlier defensive windows where prevention is most effective."
       }
     },
     {

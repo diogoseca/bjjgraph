@@ -27,7 +27,7 @@ description: "The Loop Choke from Closed Guard needs their posture broken first.
     {
       "@type": "HowToStep",
       "name": "Insert deep cross-collar grip",
-      "text": "With the opponent's posture broken, reach your right hand across to their left collar (or vice versa) and feed four fingers deep inside the collar, sliding past the trachea toward the back of their neck. Use your free hand to pull the collar open and create insertion space. The thumb should press against the side of their neck once the grip is established. Depth is critical here: a shallow grip creates an ineffective air choke, while a deep grip enables a fast blood choke.",
+      "text": "With the opponent's posture broken, reach your right hand across to their right collar (or vice versa) and feed four fingers deep inside the collar, sliding past the trachea toward the back of their neck. Use your free hand to pull the collar open and create insertion space. The thumb should press against the side of their neck once the grip is established. Depth is critical here: a shallow grip creates an ineffective air choke, while a deep grip enables a fast blood choke.",
       "position": 2
     },
     {
@@ -57,7 +57,7 @@ description: "The Loop Choke from Closed Guard needs their posture broken first.
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing pressure",
-      "text": "Gradually increase choking pressure by pulling your collar-grip hand toward your own hip while driving your head-control hand in the opposite direction, creating opposing vectors that tighten the loop. Lower your shoulder on the collar-grip side to add body weight to the choke. Monitor your partner closely for tap signals throughout. A properly applied loop choke creates rapid bilateral carotid compression and should produce a tap within 3-5 seconds of full application. If no tap occurs within 6 seconds, the grip is likely too shallow and you should reset rather than force it.",
+      "text": "Gradually increase choking pressure by pulling your collar-grip hand toward your own hip while driving your head-control hand in the opposite direction, creating opposing vectors that tighten the loop. Lower your shoulder on the collar-grip side to add body weight to the choke. Once the loop is closed on both sides of the neck, hold it and add nothing. Let go of the collar at once at the tap, or if they go limp or quiet. If they are still fighting after about 6 seconds, the grip is too shallow: open it and reset rather than force it.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Loop Choke from Closed Guard needs their posture broken first.
       "name": "Loop Choke in training: how long do you take to apply full pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training. The choke should tighten gradually through progressive rotation and grip tightening, allowing your partner to feel the compression building and tap at any point before full pressure is reached."
+        "text": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application gives your training partner adequate time to recognize the choke and tap safely. In competition the loop closes no faster. The choke should tighten gradually through progressive rotation and grip tightening, allowing your partner to feel the compression building and tap at any point before full pressure is reached."
       }
     },
     {
@@ -311,12 +311,12 @@ The Loop Choke from Closed Guard is a deceptive and highly effective blood choke
 <p class="section-subtitle">How do you execute Loop Choke from Closed Guard step by step?</p>
 
 1. **Break opponent's posture from closed guard**: From closed guard, use your legs to pull the opponent's hips forward while simultaneously pulling their head and shoulders down with collar or sleeve grips. Drive your heels into their lower back and squeeze your knees together to restrict their ability to posture. The goal is to collapse the distance between your chest and theirs, creating the space needed to insert the deep collar grip while limiting their ability to defend. (Timing: 2-4 seconds)
-2. **Insert deep cross-collar grip**: With the opponent's posture broken, reach your right hand across to their left collar (or vice versa) and feed four fingers deep inside the collar, sliding past the trachea toward the back of their neck. Use your free hand to pull the collar open and create insertion space. The thumb should press against the side of their neck once the grip is established. Depth is critical here: a shallow grip creates an ineffective air choke, while a deep grip enables a fast blood choke. (Timing: 2-3 seconds)
+2. **Insert deep cross-collar grip**: With the opponent's posture broken, reach your right hand across to their right collar (or vice versa) and feed four fingers deep inside the collar, sliding past the trachea toward the back of their neck. Use your free hand to pull the collar open and create insertion space. The thumb should press against the side of their neck once the grip is established. Depth is critical here: a shallow grip creates an ineffective air choke, while a deep grip enables a fast blood choke. (Timing: 2-3 seconds)
 3. **Secure head control with the free hand**: While maintaining the deep collar grip, use your free hand to grab behind the opponent's head, cupping the back of their skull or gripping the opposite collar behind their neck. This head control serves two purposes: it prevents them from posturing up to strip the collar grip, and it provides the second point of control needed to direct their head during the turning phase. Keep your elbow tight to prevent them from swimming their arm inside. (Timing: 1-2 seconds)
 4. **Open guard and hip escape to create angle**: Unlock your ankles and open your guard while simultaneously hip escaping toward the side of your deep collar grip. If your right hand has the collar grip, hip escape to your right. This lateral movement creates the angle needed for the turning motion and begins to load the collar around the opponent's neck. Keep your legs active, using your shin and knee on the near side to maintain connection and prevent them from simply backing away. (Timing: 1-2 seconds)
 5. **Execute turning motion to create the choking loop**: Drive off your posted foot and turn your body toward the opponent, threading your head under their armpit on the collar-grip side. As you rotate, the collar wraps around their neck in a loop configuration. Your deep collar grip acts as the anchor point while the turning motion pulls the slack out of the collar, creating bilateral compression on the carotid arteries. Your head control hand guides their head down and toward the mat as you turn underneath them. (Timing: 1-2 seconds)
 6. **Consolidate the loop configuration**: Complete the turn so that your chest faces the mat or the opponent's side body. The collar should now form a closed loop around their neck with your deep grip providing the tension. Pull your collar-grip elbow tight to your ribs to eliminate any slack in the loop. Your head control maintains downward pressure on their head, preventing them from lifting and creating space to escape. At this stage, the choke is structurally locked and the finishing pressure can begin. (Timing: 1-2 seconds)
-7. **Apply progressive finishing pressure**: Gradually increase choking pressure by pulling your collar-grip hand toward your own hip while driving your head-control hand in the opposite direction, creating opposing vectors that tighten the loop. Lower your shoulder on the collar-grip side to add body weight to the choke. Monitor your partner closely for tap signals throughout. A properly applied loop choke creates rapid bilateral carotid compression and should produce a tap within 3-5 seconds of full application. If no tap occurs within 6 seconds, the grip is likely too shallow and you should reset rather than force it. (Timing: 3-5 seconds)
+7. **Apply progressive finishing pressure**: Gradually increase choking pressure by pulling your collar-grip hand toward your own hip while driving your head-control hand in the opposite direction, creating opposing vectors that tighten the loop. Lower your shoulder on the collar-grip side to add body weight to the choke. Once the loop is closed on both sides of the neck, hold it and add nothing. Let go of the collar at once at the tap, or if they go limp or quiet. If they are still fighting after about 6 seconds, the grip is too shallow: open it and reset rather than force it. (Timing: 3-5 seconds)
 
 
 </section>
@@ -377,7 +377,7 @@ The Loop Choke from Closed Guard is a deceptive and highly effective blood choke
 ### 5. Applying sudden, explosive pressure to force a quick tap rather than progressive tightening
 
 - **Consequence**: Risk of injuring training partner's neck or trachea through sudden torque, creating a dangerous training environment and potential for cervical injury
-- **Correction**: Always apply choking pressure progressively over 3-5 seconds minimum in training. Competition speed is never appropriate for practice. Your training partner should have time to recognize the choke and tap safely before full pressure is applied.
+- **Correction**: Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. Your training partner should have time to recognize the choke and tap safely before full pressure is applied.
 
 ### 6. Continuing to apply choking pressure after partner taps or shows distress signals
 

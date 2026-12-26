@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Reverse X to Back Take Defender",
-    "description": "Your own backstep can trigger the Reverse X to Back Take. Drop your hips and sit back, post a hand and turn to face them, or smash them before they spin.",
+    "description": "Your own backstep can trigger the Reverse X to Back Take. Drop your hips low and stay heavy, post a hand and turn to face them, or smash them before they spin.",
     "overview": "Defending the Reverse X to Back Take requires the top player to recognize the attack early and respond with precise timing before the guard player completes their inversion. The most dangerous moment occurs when you begin to backstep or widen your base in response to sweep threats from Reverse X-Guard, as this backward weight shift is exactly what the guard player needs to initiate the back take. Successful defense depends on understanding that the technique exploits your own defensive reactions, so the counter is not simply to avoid moving but to move in ways that deny the inversion while still addressing the sweep threat.\n\nThe defender's primary strategy centers on denying the space required for the inversion by maintaining forward pressure and hip position. Rather than retreating from sweep threats, the top player should address the guard player's hooks and grips directly through controlled pressure passing or systematic hook removal. When the back take is already in motion, the defender must immediately focus on preventing chest-to-back connection and seatbelt establishment, as these two control points determine whether the back take succeeds or fails. Early intervention during the inversion phase is far more effective than attempting to escape fully established back control.",
     "key_principles": [
       "Recognize that your own backstep or base widening triggers the back take - avoid reflexive retreat from sweep pressure",
@@ -402,11 +402,11 @@
     ],
     "defensive_options": [
       {
-        "action": "Drop hips and sit back immediately to deny inversion space",
+        "action": "Drop hips low and stay heavy immediately to deny inversion space",
         "when_to_use": "At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline",
         "targets_outcome": "Reverse X-Guard/Bottom",
         "if_successful": "Guard player is unable to complete the inversion and remains in Reverse X-Guard bottom, allowing you to re-establish passing posture",
-        "risk": "Sitting back too aggressively can compromise your own base and make you vulnerable to the original elevation sweep"
+        "risk": "Dropping too aggressively can compromise your own base and make you vulnerable to the original elevation sweep"
       },
       {
         "action": "Post near hand firmly on the mat and turn aggressively to face the guard player",

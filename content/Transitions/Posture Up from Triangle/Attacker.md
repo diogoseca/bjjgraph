@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Posture Up from Triangle escape in BJJ. Step-by-step guide to recovering posture through hip drive, connected grips, and systematic spine extension against triangle control."
+description: "Posture Up from Triangle lifts you with your hips, not your neck. Square your shoulders to their hips and stack them, and tap if the pressure does not ease."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Posture Up from Triangle escape in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Triangle Attacker",
-  "description": "Execute the Posture Up from Triangle escape in BJJ. Step-by-step guide to recovering posture through hip drive, connected grips, and systematic spine extension against triangle control.",
+  "description": "Posture Up from Triangle lifts you with your hips, not your neck. Square your shoulders to their hips and stack them, and tap if the pressure does not ease.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

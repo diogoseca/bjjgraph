@@ -4,7 +4,7 @@
 
 ---
 title: "Dead Orchard Control Top | BJJ Position Guide | BJJ Graph"
-description: "Dead Orchard Control top perspective: Treat a high leg triangle containing both your arms as an arm-lock threat even when the neck is not being choked. Keep the arms compact and avoid offering a straight arm while trying to force posture."
+description: "Dead Orchard Control Top has both your arms inside a high leg triangle. Keep them compact, offer no straight arm and open their legs before freeing a shoulder."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Dead Orchard Control top perspective: Treat a high leg triangle co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dead Orchard Control Top",
-  "description": "Dead Orchard Control top perspective: Treat a high leg triangle containing both your arms as an arm-lock threat even when the neck is not being choked. Keep the arms compact and avoid offering a straight arm while trying to force posture.",
+  "description": "Dead Orchard Control Top has both your arms inside a high leg triangle. Keep them compact, offer no straight arm and open their legs before freeing a shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

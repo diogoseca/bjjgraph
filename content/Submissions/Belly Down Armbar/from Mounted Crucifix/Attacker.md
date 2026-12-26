@@ -45,19 +45,19 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
     {
       "@type": "HowToStep",
       "name": "Secure the finishing grip",
-      "text": "With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the break.",
+      "text": "With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the finish.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply progressive extension",
-      "text": "Lift your hips slowly upward while keeping the wrist pinned to your body. The rising hip motion drives the elbow past its natural extension range against your pelvic fulcrum. Apply pressure gradually and progressively—the mechanical advantage is enormous in this position. Listen and feel for the tap, maintaining control throughout the extension.",
+      "text": "Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. This hip pressure straightens the elbow over your pelvic fulcrum. Apply pressure gradually—the mechanical advantage is enormous in this position. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there, and listen and feel for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Finish or transition",
-      "text": "If the opponent taps, release immediately by lowering your hips and releasing the wrist. If they begin to escape by rolling toward you, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack.",
+      "text": "If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, take the pressure off, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "What anatomical structure does the belly down armbar from mounted crucifix primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary target is the elbow joint, specifically hyperextending it past its natural range of motion. The ulnar collateral ligament and the joint capsule bear the greatest stress. The belly down angle directs force through the posterior aspect of the elbow joint, with the attacker's pelvic bone serving as the fulcrum against the olecranon process. Secondary stress occurs on the biceps tendon as it resists the forced extension."
+        "text": "The primary target is the elbow joint, straightening it to the end of its range of motion. The ulnar collateral ligament and the joint capsule bear the greatest stress. The belly down angle directs force through the posterior aspect of the elbow joint, with the attacker's pelvic bone serving as the fulcrum against the olecranon process. Secondary stress occurs on the biceps tendon as it resists the forced extension."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "Why does the belly down position generate more finishing pressure than a standard supine armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down position recruits the entire posterior chain—glutes, hamstrings, and spinal erectors—through hip extension, which are among the strongest muscle groups in the body. In a supine armbar, you lift the hips against gravity with less mechanical advantage. Belly down, gravity assists the position and the hip bridge motion directly translates to elbow hyperextension. The opponent's arm is also pinned against the mat, eliminating their ability to rotate or create escape angles that are available in the supine position."
+        "text": "The belly down position recruits the entire posterior chain—glutes, hamstrings, and spinal erectors—through hip extension, which are among the strongest muscle groups in the body. In a supine armbar, you lift the hips against gravity with less mechanical advantage. Belly down, gravity assists the position and pressing the hips down directly translates to elbow hyperextension. The opponent's arm is also pinned against the mat, eliminating their ability to rotate or create escape angles that are available in the supine position."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "What are the critical safety considerations when applying extension in the belly down position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip elevation. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. In training, apply at roughly 25% of the speed you could use."
+        "text": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip pressure. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. Apply it at a quarter of the speed you could use, or slower."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "How should you release the belly down armbar after your partner taps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First lower your hips immediately to remove the extension pressure from the elbow joint. Then release the wrist grip, allowing the arm to return to its natural position. Finally, release knee squeeze and disengage from the position entirely. Check your partner's arm mobility and ask about pain before resuming training. The release sequence prioritizes removing pressure from the most dangerous vector first—the hip extension—before releasing the grip and position."
+        "text": "First lower the wrist immediately and take your hips off the arm to remove the extension pressure from the elbow joint. Then release the wrist grip, allowing the arm to return to its natural position. Finally, release knee squeeze and disengage from the position entirely. Check your partner's arm mobility and ask about pain before resuming training. The release sequence prioritizes removing pressure from the most dangerous vector first—the hip extension—before releasing the grip and position."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "What grip break beats clasped hands in the belly down armbar from mounted crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips upward. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails."
+        "text": "From belly down, open the grip by peeling toward the pinky-finger side of their clasped hands, the weakest axis of their clasp, with your hips still. Alternatively, hold the position without pressing and wait—their grip will tire before you do. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails: the moment the hands come apart, stop pressing."
       }
     }
   ]
@@ -262,8 +262,8 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 - Use hip pressure past the shoulder line to create the rotation axis rather than muscling the turn
 - Pinch knees tightly around the upper arm to prevent the defender from bending the elbow during transition
 - Keep the wrist secured at your chest with both hands as you rotate to prevent grip breaks
-- Apply extension by lifting your hips rather than pulling the arm—hip drive generates far more force with less effort
-- Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm
+- Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort
+- Control the opponent's shoulder rotation with your knees closed around the upper arm, not with your weight on the arm
 
 
 </section>
@@ -295,9 +295,9 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 2. **Slide hips past the shoulder**: Shift your hips laterally toward the opponent's head on the side of the target arm. Your pelvis should clear their shoulder line so the crook of their elbow sits directly against your hip bone. Maintain tight knee squeeze around their upper arm throughout this slide to prevent elbow retraction. (Timing: 1-2 seconds)
 3. **Initiate the prone rotation**: Begin rotating your torso toward the mat on the far side of the trapped arm. Lead with your chest turning face-down while keeping the opponent's wrist locked to your sternum. Your legs unwind from the crucifix position as you rotate, but your knees maintain continuous squeeze on the upper arm throughout the turn. (Timing: 1-2 seconds)
 4. **Establish belly down position**: Complete the rotation so your chest faces the mat with the opponent's arm trapped between your thighs, their palm facing upward. Your hips should be directly over or slightly past their elbow joint. Spread your legs wide for base, driving your toes into the mat to anchor your position and prevent being rolled. (Timing: 1 second)
-5. **Secure the finishing grip**: With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the break. (Timing: 1-2 seconds)
-6. **Apply progressive extension**: Lift your hips slowly upward while keeping the wrist pinned to your body. The rising hip motion drives the elbow past its natural extension range against your pelvic fulcrum. Apply pressure gradually and progressively—the mechanical advantage is enormous in this position. Listen and feel for the tap, maintaining control throughout the extension. (Timing: 2-4 seconds, slow and controlled)
-7. **Finish or transition**: If the opponent taps, release immediately by lowering your hips and releasing the wrist. If they begin to escape by rolling toward you, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack. (Timing: Immediate on tap)
+5. **Secure the finishing grip**: With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the finish. (Timing: 1-2 seconds)
+6. **Apply progressive extension**: Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. This hip pressure straightens the elbow over your pelvic fulcrum. Apply pressure gradually—the mechanical advantage is enormous in this position. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there, and listen and feel for the tap. (Timing: 2-4 seconds, slow and controlled)
+7. **Finish or transition**: If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, take the pressure off, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack. (Timing: Immediate on tap)
 
 
 </section>
@@ -322,9 +322,9 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 <p class="section-subtitle">How might your opponent defend against Belly Down Armbar from Mounted Crucifix?</p>
 
 - **Elbow retraction during rotation** (Effectiveness: High) - Your Response: Squeeze knees tighter around the upper arm before initiating the rotation. If the elbow bends significantly, abort the belly down attempt and return to mounted crucifix to re-isolate before trying again. → Leads to [[Positions/Mount/Mounted Crucifix]]
-- **Bridging to create space during hip slide** (Effectiveness: Medium) - Your Response: Drop your weight and ride the bridge. Use the momentum of their bridge to accelerate your rotation—their hip extension actually helps you clear the shoulder line faster. Time the rotation to coincide with their bridge. → Leads to [[Positions/Mount/Mounted Crucifix]]
-- **Rolling toward the attacker to invert the position** (Effectiveness: Medium) - Your Response: If they roll into you as you go belly down, follow the roll and transition to a standard supine armbar. Their roll actually helps seat the arm deeper into your hip crease for the finish. → Leads to [[game-over]]
-- **Grip fighting the wrist to prevent extension** (Effectiveness: Low) - Your Response: From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or simply lift hips through the grip—the mechanical advantage overwhelms wrist grips. → Leads to [[Positions/Closed Guard]]
+- **Bridging to create space during hip slide** (Effectiveness: Medium) - Your Response: Drop your weight and ride the bridge. Go on with your rotation in time with their bridge—their hip extension helps you clear the shoulder line—and press the hips only once you lie still. → Leads to [[Positions/Mount/Mounted Crucifix]]
+- **Rolling toward the attacker to invert the position** (Effectiveness: Medium) - Your Response: If they roll into you as you go belly down, follow the roll and transition to a standard supine armbar. Do not press while they roll: the roll loads the elbow by itself. Finish slowly once you both lie still. → Leads to [[game-over]]
+- **Grip fighting the wrist to prevent extension** (Effectiveness: Low) - Your Response: From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or keep a slow, steady pressure until it opens, and stop the moment it does. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -350,10 +350,10 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 - **Consequence**: The soft tissue of the thigh absorbs the hyperextension pressure, dramatically reducing finishing power and allowing the opponent time to escape
 - **Correction**: Adjust hip position so the sharp edge of your pelvic bone or lower abdomen sits directly against the elbow joint as the fulcrum
 
-### 4. Pulling the arm to extend rather than lifting the hips
+### 4. Pulling the arm to extend rather than pressing the hips down
 
 - **Consequence**: Arm pulling uses smaller muscle groups and telegraphs the finish, giving the opponent time to defend. Also risks losing wrist grip under load
-- **Correction**: Keep the wrist pinned to your body and drive extension by lifting your hips upward. Hip drive generates vastly more force than arm pulling
+- **Correction**: Keep the wrist pinned to your body and drive extension by pressing your hips down. Hip drive generates vastly more force than arm pulling
 
 ### 5. Keeping legs narrow after establishing belly down position
 
@@ -382,7 +382,7 @@ Partner allows you to establish the belly down position without resistance. Prac
 From established mounted crucifix, practice the full rotation sequence with a cooperative partner. Focus on maintaining continuous arm control through the entire rotation. The partner provides zero resistance but does not assist. 15 repetitions per side, emphasizing smooth continuous motion.
 
 **Phase 3: Finishing Mechanics** - Progressive extension with hip drive
-With the belly down position established, practice the hip-lift extension at controlled speed. Partner taps at the first sign of pressure. Focus on slow, progressive hip elevation and immediate release on tap. Build the habit of controlled application before adding any resistance.
+With the belly down position established, practice the hip-press extension at controlled speed. Partner taps at the first sign of pressure. Focus on slow, progressive hip pressure and immediate release on tap. Build the habit of controlled application before adding any resistance.
 
 **Phase 4: Light Resistance Rounds** - Executing against defensive reactions
 Partner provides 50% resistance, attempting basic defenses like elbow retraction and bridging. Execute the full sequence from crucifix to finish against these defenses. Identify which counters cause the most difficulty and develop responses. 5-minute positional rounds.

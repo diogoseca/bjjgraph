@@ -116,7 +116,7 @@ const ratingRule = stripExports("rating.src.js");
 // belt-avatar.src.js (v1.401.0): what the player's belted avatar wears, for the sidebar's foot and the map's corner. Pure like
 // the two above; the unit suite imports it. Its drawing and the slab's pace are the deferred belt-art.js below (v1.401.0).
 const beltAvatar = stripExports("belt-avatar.src.js");
-// intro-ask.src.js (v1.427.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
+// intro-ask.src.js (v1.430.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
 const introAsk = stripExports("intro-ask.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
@@ -474,8 +474,13 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
 });
+// The marks for the linked dots out of sight (EDGE1, v1.428.0): fetched with the belt's drawing (`_ensureBeltArt`), never on boot.
+await build({
+  entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
+});
 
-// THE INTRODUCTION (v1.427.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
+// THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
 // newcomer's device (intro-ask.src.js), and one file per telling, of which a device fetches its own group's. No static import between them: the story's
 // file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
 for (const name of ["intro", "intro-light", "intro-film", "intro-map"]) await build({

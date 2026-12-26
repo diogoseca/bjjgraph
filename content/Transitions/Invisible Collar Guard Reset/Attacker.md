@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Guard Reset Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack."
+description: "In an Invisible Collar Guard Reset, take all pressure off the neck, then open your legs from the hips. Keep inside frames, and close your ankles if they reach."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Guard Reset Attacker",
-  "description": "The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack.",
+  "description": "In an Invisible Collar Guard Reset, take all pressure off the neck, then open your legs from the hips. Keep inside frames, and close your ankles if they reach.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

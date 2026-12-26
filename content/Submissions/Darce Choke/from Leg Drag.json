@@ -221,13 +221,13 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. The choke should produce bilateral carotid compression within seconds.",
-        "timing": "3-6 seconds to produce tap"
+        "description": "With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. Once both sides of the neck are closed, hold there and add nothing.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Monitor opponent response and adjust angle",
-        "description": "Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If the choke is not producing effect after 8-10 seconds of sustained pressure, consider repositioning rather than forcing an ineffective angle.",
+        "description": "Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If no tap comes within a few seconds and they still fight, reposition rather than forcing an ineffective angle. If they go limp or quiet, let go at once.",
         "timing": "Ongoing until submission or decision to reposition"
       }
     ],
@@ -253,7 +253,7 @@
       {
         "counter": "Opponent rolls through the choke attempt using momentum to create scramble",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by maintaining the grip and adjusting your hip position to the new angle. Often the roll actually tightens the choke if you maintain the figure-four. Stay heavy on top and do not let them complete the roll to a position where they can face you.",
+        "your_response": "Follow the roll with the grip closed but without squeezing, and adjust your hip position to the new angle: the roll tightens the choke by itself. Go on slowly once you both lie still. Stay heavy on top and do not let them complete the roll to a position where they can face you.",
         "targets_outcome": "Half Guard/Top"
       },
       {
@@ -314,7 +314,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics",
         "focus": "Body positioning and hip pressure for submission completion",
-        "description": "From a locked Darce grip, practice the transition from leg drag base to sprawl finishing position. Focus on walking hips toward the head, maintaining chest connection, and generating pressure through body structure rather than arm strength. Partner provides moderate resistance."
+        "description": "From a locked Darce grip, practice the transition from leg drag base to sprawl finishing position. Focus on walking hips toward the head, maintaining chest connection, and generating pressure through body structure rather than arm strength. Close slowly; partner gives moderate resistance and taps as soon as both sides of the neck are pressed."
       },
       {
         "phase": "Phase 4: Counter Integration",
@@ -345,9 +345,9 @@
       },
       {
         "question": "What signs show your Darce has reached the point where they must tap or go out?",
-        "answer": "Key indicators include the opponent's defensive movements becoming weaker or more frantic, their face changing color, their grip strength on your arms weakening noticeably, and any gurgling or unusual breathing sounds. The opponent may also stop actively defending and become still. At this point, maintain awareness for a tap signal but also be prepared for unconsciousness without a tap. The transition from active defense to passive acceptance happens rapidly with blood chokes, so constant vigilance is essential.",
+        "answer": "Key indicators: no space is left on either side of the neck, their trapped arm cannot be pulled out, and their face changes color. Hold there, add nothing and wait for the tap. If their movements or their grip on your arms weaken, they gurgle or breathe strangely, or they become still, let go at once, without waiting for a tap: they are passing out. With blood chokes this happens rapidly, so constant vigilance is essential.",
         "safety_critical": true,
-        "answer_line": "Weak grip, color change, sounds",
+        "answer_line": "No space, arm stuck, color change",
         "distractors": {
           "plausible": [
             "Strong push against your elbow",
@@ -450,9 +450,9 @@
       },
       {
         "question": "What distinguishes a competition-effective Darce finish from a training-appropriate application?",
-        "answer": "In competition, the Darce can be applied with maximum speed and pressure from the moment the grip locks, as the stakes justify aggressive finishing. The attacker sprawls explosively and drives maximum hip pressure immediately. In training, the application must be progressive—lock the grip, then gradually increase pressure to give the partner time to recognize the position and tap before unconsciousness occurs. The finishing mechanics are identical, but the speed of pressure application differs significantly. Training partners should also establish clear tap signals before drilling, especially in no-gi where hands may be trapped.",
+        "answer": "In competition, you may thread the arm and lock the grip faster and sprawl sooner. The squeeze is the same as in training: lock the grip, then build the pressure gradually, so that the other has time to recognize the position and tap; once both sides of the neck are closed, hold, add nothing, and let go at the tap, at the word of the referee, or when they go limp. With a partner, enter slowly too. Training partners should also establish clear tap signals before drilling, especially in no-gi where hands may be trapped.",
         "safety_critical": true,
-        "answer_line": "Same mechanics, slower in training",
+        "answer_line": "Faster entry, the same slow squeeze",
         "distractors": {
           "plausible": [
             "Competition uses a different grip",
@@ -519,13 +519,13 @@
   },
   "defender": {
     "name": "Darce Choke from Leg Drag Defender",
-    "description": "Defend and escape the Darce choke from leg drag position. Recognition cues, prevention strategies, and escape techniques for surviving this dangerous arm-triangle attack.",
-    "overview": "Defending the Darce choke from leg drag requires understanding that your defensive reaction to the leg drag itself is what creates the submission opportunity. When you turn toward the passer to prevent the back take or recover guard, you inadvertently expose the neck-armpit channel that the Darce exploits. Effective defense starts with awareness of this trap and making calculated decisions about when and how to turn during leg drag escape attempts. The hierarchy of defense is clear: prevention before the arm threads is far easier than escaping after the grip locks. Once the figure-four is secured and hips are sprawled, escape becomes extremely difficult and energy-intensive. Your defensive strategy must prioritize keeping the chin tucked, maintaining frames against the threading arm, and controlling the distance between your shoulder and your neck to close the choking channel. If the choke locks, your best options involve creating space through body positioning and extracting the trapped arm, but these become progressively harder as the attacker adjusts their angle and increases pressure.",
+    "description": "When you turn in against a leg drag, the Darce Choke from Leg Drag opens at your neck and armpit. Tuck your chin, shrug the shoulder and frame on theirs.",
+    "overview": "Defending the Darce choke from leg drag requires understanding that your defensive reaction to the leg drag itself is what creates the submission opportunity. When you turn toward the passer to prevent the back take or recover guard, you inadvertently expose the neck-armpit channel that the Darce exploits. Effective defense starts with awareness of this trap and making calculated decisions about when and how to turn during leg drag escape attempts. The hierarchy of defense is clear: prevention before the arm threads is far easier than escaping after the grip locks. Once the figure-four is secured and hips are sprawled, escape becomes extremely difficult and energy-intensive. Your defensive strategy must prioritize keeping the chin tucked, maintaining frames against the threading arm, and controlling the distance between your shoulder and your neck to close the choking channel. If the choke locks, make one try at once, creating space through body positioning and extracting the trapped arm. If the pressure on both sides of your neck does not ease, tap.",
     "key_principles": [
       "Prevention is paramount—defend the arm thread before it reaches through the far armpit, not after the grip locks",
       "Keep your chin tucked and shoulder shrugged to close the neck-armpit channel whenever you turn toward the passer",
       "Maintain active frames against the opponent's threading shoulder to prevent them from driving the arm deep",
-      "If the choke begins to lock, immediately address the trapped arm—extracting it converts the Darce into a loose headlock",
+      "While the choke is still open, address the trapped arm—extracting it converts the Darce into a loose headlock; once both sides of your neck are pressed, tap",
       "Turn into the opponent rather than away once you feel the threading arm, as turning away opens the channel further",
       "Manage your breathing and remain calm—panicking accelerates oxygen consumption and reduces the time you have to escape"
     ],
@@ -560,7 +560,7 @@
       },
       {
         "action": "Extract the trapped arm from inside the choke to convert it to a loose headlock",
-        "when_to_use": "When the grip is partially or fully locked but you still have some mobility in your trapped arm. Pull your elbow toward your hip to slide the arm free.",
+        "when_to_use": "Before the choke is sealed, while your trapped arm still moves. Pull your elbow toward your hip to slide the arm free.",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Removes the counter-pressure element that makes the Darce effective, reducing it to a weak headlock that you can escape",
         "risk": "Medium—the extraction attempt is energy-intensive and may be impossible if the grip is fully locked with hip pressure applied"
@@ -590,7 +590,7 @@
       {
         "error": "Panicking and attempting to power out of a fully locked Darce instead of using technique",
         "consequence": "Rapid energy expenditure accelerates oxygen consumption and reduces the time before unconsciousness. The choke becomes tighter as you fatigue.",
-        "correction": "Stay calm, control your breathing, and focus on the specific technical escape—extract the trapped arm or create angle through body positioning. One calculated escape attempt is worth more than five desperate ones."
+        "correction": "Stay calm, control your breathing, and focus on the specific technical escape—extract the trapped arm or create angle through body positioning. Make one calculated escape attempt; if it does not open the choke at once, tap."
       },
       {
         "error": "Reaching with the far arm to push the opponent away instead of protecting the near-side neck",
@@ -605,7 +605,7 @@
       {
         "error": "Flattening out on your back when the choke pressure increases",
         "consequence": "Flat positioning gives the opponent optimal angle for bilateral carotid compression and removes your ability to create defensive angles",
-        "correction": "Stay on your side or turn into the opponent. Maintaining an angle reduces the effectiveness of the choke and preserves your ability to frame and create space for escape."
+        "correction": "Stay on your side or turn into the opponent. Maintaining an angle reduces the effectiveness of the choke and preserves your ability to frame and create space for escape. Once both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -641,7 +641,7 @@
       },
       {
         "question": "At what point should you prioritize tapping rather than continuing to defend the Darce?",
-        "answer": "You should tap immediately when you feel bilateral carotid compression that you cannot relieve through any available technical escape. Signs that the choke is locked are pressure building in your face and a trapped arm you cannot move; tunnel vision means you are already late. Blood chokes produce unconsciousness within 4-8 seconds of full compression—there is no safe window to tough it out. Tapping early preserves your consciousness and prevents potential injury. In training, tap when you recognize the choke is locked rather than testing your tolerance, as unconsciousness can occur suddenly without warning.",
+        "answer": "You should tap immediately when you feel bilateral carotid compression that you cannot relieve through any available technical escape. Signs that the choke is locked are pressure building in your face and a trapped arm you cannot move; tunnel vision means you are already late. Blood chokes produce unconsciousness within 4-8 seconds of full compression—there is no safe window to tough it out. Tapping early preserves your consciousness and prevents potential injury. Tap when you recognize the choke is locked rather than testing your tolerance, as unconsciousness can occur suddenly without warning.",
         "safety_critical": true,
         "answer_line": "Tap once compression won't release",
         "distractors": {
@@ -656,7 +656,7 @@
       },
       {
         "question": "The Darce is partly locked but their hips haven't sprawled — what escape remains?",
-        "answer": "Before the hip sprawl, you still have space to work. Your best option is to explosively posture upward while simultaneously pulling your trapped arm toward your hip to extract it from inside the choke. The opponent's grip is at its weakest before they add hip pressure. You can also try driving forward into the opponent to stack your weight on them, which compresses their arms and reduces their ability to squeeze. The key is acting immediately—once the hips sprawl, the mechanical advantage shifts decisively to the attacker and these escapes become nearly impossible.",
+        "answer": "Before the hip sprawl, you still have space to work. Your best option is to explosively posture upward while simultaneously pulling your trapped arm toward your hip to extract it from inside the choke. The opponent's grip is at its weakest before they add hip pressure. You can also try driving forward into the opponent to stack your weight on them, which compresses their arms and reduces their ability to squeeze. The key is acting immediately—once the hips sprawl, the mechanical advantage shifts decisively to the attacker and these escapes come too late: then tap.",
         "safety_critical": false,
         "answer_line": "Posture up, rip arm to hip",
         "distractors": {
@@ -684,7 +684,7 @@
       {
         "phase": "Phase 3: Escape Under Pressure",
         "focus": "Technical escapes when the grip is partially or fully locked",
-        "description": "Partner locks the Darce grip at various stages of completion (partial thread, full thread without hips, full lock with hips). Defender practices arm extraction, posture, and rolling escapes from each stage. Progressive resistance to build timing and technique under realistic pressure."
+        "description": "Partner stops at various stages (partial thread, full thread without hips, grip closed with hips) and does not squeeze at any of them. Defender practices arm extraction, posture, and rolling escapes from each stage. Progressive resistance to build timing and technique under realistic pressure."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",

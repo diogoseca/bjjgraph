@@ -39,13 +39,13 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
     {
       "@type": "HowToStep",
       "name": "Pull the chin toward your chest",
-      "text": "With the grip secured, begin to pull their chin in toward your chest using your choking arm. At the same time, your opposite hand should push their head down and forward. This creates a scissoring action where you're simultaneously pulling their chin up and back while pushing their head down. The combination creates intense pressure on the carotid arteries and compresses the windpipe.",
+      "text": "With the grip secured, begin to pull their chin in toward your chest using your choking arm. At the same time, your opposite hand should hold the back of their head so that it cannot slip out. Close both arms on the two sides of the neck, without bending or turning the head. Keep the forearm off the windpipe: if they cough or gag, loosen it and go deeper.",
       "position": 4
     },
     {
       "@type": "HowToStep",
-      "name": "Drive shoulder pressure into the neck",
-      "text": "As you pull the chin, simultaneously drive your shoulder (on the choking arm side) forward and down into the side of their neck. This shoulder pressure is crucial as it closes the space and increases the choking pressure on the near-side carotid artery. Your shoulder should feel like it's trying to touch your own choking forearm, creating a vice-like compression around their neck.",
+      "name": "Close the side of the neck with your shoulder",
+      "text": "As you hold the chin in, bring your shoulder (on the choking arm side) slowly against the side of their neck, without a drop or a jerk. This shoulder pressure is crucial as it closes the space and increases the choking pressure on the near-side carotid artery. Your shoulder and your forearm press the two sides of the neck, and the head stays straight.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
     {
       "@type": "HowToStep",
       "name": "Finish with chest expansion",
-      "text": "For the final finishing pressure, expand your chest and pull your elbows tight to your body. This tightens the entire figure-four configuration and maximizes the pressure on both carotid arteries. Maintain the shoulder drive and chin pull while expanding your chest. Apply pressure slowly and progressively, giving your training partner ample time to tap. In competition, maintain until referee stoppage.",
+      "text": "For the final finishing pressure, expand your chest and pull your elbows tight to your body. This tightens the entire figure-four configuration and closes both sides of the neck. Keep the shoulder and the chin where they are while expanding your chest. Apply pressure slowly and progressively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
       "name": "How long should applying finishing pressure in the chin strap guillotine take in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should take a minimum of 3-5 seconds to apply finishing pressure during training, always progressing slowly and progressively. This allows your training partner ample time to recognize the danger and tap safely. Never apply sudden or explosive pressure to any neck submission in training. The speed should be slow enough that your partner can tap at any point before feeling serious discomfort. In drilling, you should apply even less pressure - only enough for your partner to feel the position and mechanics."
+        "text": "You should take a minimum of 3-5 seconds to apply finishing pressure, always progressing slowly and progressively. This allows your training partner ample time to recognize the danger and tap safely. Never apply sudden or explosive pressure to any neck submission. The speed should be slow enough that your partner can tap at any point before feeling serious discomfort. In drilling, you should apply even less pressure - only enough for your partner to feel the position and mechanics."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
       "name": "What are the two primary mechanical actions that create pressure in the chin strap guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The two primary mechanical actions are: (1) Pulling the opponent's chin toward your chest using your choking arm in a figure-four configuration, and (2) Simultaneously driving your shoulder forward and down into the side of their neck. These two actions work together to create a scissoring compression that attacks both carotid arteries. The chin pull creates pressure on the far-side carotid while the shoulder drive compresses the near-side carotid. If you only pull the chin without the shoulder drive, the choke will be far less effective. Both actions must happen together to create maximum pressure."
+        "text": "The two primary mechanical actions are: (1) Holding the opponent's chin at your chest with your choking arm in a figure-four configuration, and (2) bringing your shoulder slowly against the side of their neck. These two actions work together to create a scissoring compression that attacks both carotid arteries. The forearm presses the far-side carotid while the shoulder presses the near-side carotid. If you only hold the chin without the shoulder, the choke will be far less effective. Do both together, slowly, until both sides are closed."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
       "name": "Where should your opponent's head be to create the chin strap angle from the front headlock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should position the opponent's head clearly to one side of your body rather than centered in front of you. This lateral positioning is crucial because it creates the proper angle for your choking arm to thread deeply under their chin and reach across toward their far ear. If their head is centered, you won't be able to get the deep penetration needed for the chin strap - you'll end up with a weak traditional guillotine position instead. The side positioning also allows your shoulder to drive into the side of their neck effectively, creating the necessary pressure on the near-side carotid artery."
+        "text": "You should position the opponent's head clearly to one side of your body rather than centered in front of you. This lateral positioning is crucial because it creates the proper angle for your choking arm to thread deeply under their chin and reach across toward their far ear. If their head is centered, you won't be able to get the deep penetration needed for the chin strap - you'll end up with a weak traditional guillotine position instead. The side positioning also lets your shoulder lie against the side of their neck and close the near-side carotid artery slowly."
       }
     },
     {
@@ -204,7 +204,7 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
 
 <section id="overview" class="content-section">
 
-The Chin Strap Guillotine is a sophisticated variation of the traditional guillotine choke that involves wrapping the arm around the opponent's head from a front headlock position, with the choking arm passing under the chin and connecting to the bicep of the opposite arm. Unlike the standard guillotine where you secure a guillotine grip, the chin strap variation creates a unique angle of attack by cupping the opponent's chin and pulling it toward your chest while simultaneously driving your shoulder into their neck. This technique is particularly effective when the opponent has good posture defense against traditional guillotines or when they're attempting to pass your guard with their head positioned to one side. The chin strap creates tremendous pressure on both the carotid arteries and the windpipe, making it a high-percentage finishing option from various front headlock scenarios. The submission works exceptionally well in no-gi situations where collar grips are unavailable, and it can be applied from standing positions, turtle attacks, or guard pull situations where you've secured front headlock control.
+The Chin Strap Guillotine is a sophisticated variation of the traditional guillotine choke that involves wrapping the arm around the opponent's head from a front headlock position, with the choking arm passing under the chin and connecting to the bicep of the opposite arm. Unlike the standard guillotine where you secure a guillotine grip, the chin strap variation creates a unique angle of attack by cupping the opponent's chin and holding it at your chest while your shoulder comes slowly against the side of their neck. This technique is particularly effective when the opponent has good posture defense against traditional guillotines or when they're attempting to pass your guard with their head positioned to one side. The chin strap puts its pressure on the two sides of the neck and stays off the windpipe, making it a high-percentage finishing option from various front headlock scenarios. The submission works exceptionally well in no-gi situations where collar grips are unavailable, and it can be applied from standing positions, turtle attacks, or guard pull situations where you've secured front headlock control.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
@@ -240,9 +240,9 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 <p class="section-subtitle">What are the key principles for executing Chin Strap Guillotine from Front Headlock?</p>
 
 - Secure front headlock control with opponent's head positioned to one side of your body before attempting the chin strap thread
-- Thread the choking arm under the chin with palm facing up toward opponent's far ear, ensuring wrist blade crosses the front of the throat
+- Thread the choking arm under the chin with palm facing up toward opponent's far ear, until the wrist is past the windpipe
 - Connect the choking hand to the bicep of the opposite arm creating a figure-four configuration with opposite hand behind opponent's head
-- Pull the chin toward your chest while simultaneously driving your shoulder into opponent's neck for bilateral carotid compression
+- Hold the chin at your chest and bring your shoulder slowly against the side of opponent's neck, so that both sides are pressed
 - Maintain hip pressure and prevent opponent from turning away or posturing out using sprawl weight or guard closure
 - Use your legs to control opponent's hips and prevent escape attempts throughout the finishing sequence
 - Apply pressure progressively by tightening the arm configuration and expanding your chest for the final finish
@@ -260,7 +260,7 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 - Position opponent's head to one side of your body rather than centered to create the proper threading angle
 - Prevent opponent from establishing strong defensive posture or frames by maintaining heavy shoulder pressure
 - Control opponent's near arm to prevent them from defending their neck or creating space
-- Create the proper angle where your choking arm can thread under the chin with wrist blade across the throat
+- Create the proper angle where your choking arm can thread under the chin until the wrist is past the windpipe
 - Secure your weight over opponent's shoulders to prevent them from standing or escaping the front headlock
 - Establish hip control with your legs to restrict opponent's movement and rotation options
 
@@ -278,10 +278,10 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 1. **Establish front headlock control**: From standing, turtle attack, or guard pull scenario, secure a dominant front headlock position with your arm wrapped around opponent's neck. Position their head to one side of your body and maintain heavy shoulder pressure on their upper back. Control their near arm by overhooking or pinning it to prevent defensive frames. Your hips should be low and your weight should be distributed over their shoulders. (Timing: Initial control phase)
 2. **Thread the choking arm under the chin**: With your choking arm (the arm wrapped around their head), begin to slide your hand underneath their chin. Your palm should be facing upward as you thread deeper, aiming to reach across toward their far ear. Use your opposite hand to help guide and clear space if needed. The key is to get your wrist and forearm positioned directly under their chin rather than around the side of their neck. (Timing: 2-3 seconds transition)
 3. **Establish the chin strap grip**: Once your choking hand is threaded under the chin, reach across with that hand and grab the bicep of your opposite arm. Your opposite hand should come up and place its palm on the back of their head. This creates the classic figure-four configuration. Ensure your choking forearm is making direct contact with the underside of their chin and your wrist is positioned deep under their jaw. (Timing: 1-2 seconds to secure grip)
-4. **Pull the chin toward your chest**: With the grip secured, begin to pull their chin in toward your chest using your choking arm. At the same time, your opposite hand should push their head down and forward. This creates a scissoring action where you're simultaneously pulling their chin up and back while pushing their head down. The combination creates intense pressure on the carotid arteries and compresses the windpipe. (Timing: Progressive tightening over 3-4 seconds)
-5. **Drive shoulder pressure into the neck**: As you pull the chin, simultaneously drive your shoulder (on the choking arm side) forward and down into the side of their neck. This shoulder pressure is crucial as it closes the space and increases the choking pressure on the near-side carotid artery. Your shoulder should feel like it's trying to touch your own choking forearm, creating a vice-like compression around their neck. (Timing: Simultaneous with chin pull)
+4. **Pull the chin toward your chest**: With the grip secured, begin to pull their chin in toward your chest using your choking arm. At the same time, your opposite hand should hold the back of their head so that it cannot slip out. Close both arms on the two sides of the neck, without bending or turning the head. Keep the forearm off the windpipe: if they cough or gag, loosen it and go deeper. (Timing: Progressive tightening over 3-4 seconds)
+5. **Close the side of the neck with your shoulder**: As you hold the chin in, bring your shoulder (on the choking arm side) slowly against the side of their neck, without a drop or a jerk. This shoulder pressure is crucial as it closes the space and increases the choking pressure on the near-side carotid artery. Your shoulder and your forearm press the two sides of the neck, and the head stays straight. (Timing: Simultaneous with chin pull)
 6. **Control hips and prevent escape**: While maintaining the upper body control and choke, use your legs to control opponent's hips. If in guard, close your guard or establish hooks. If from standing or turtle, sprawl your hips back or wrap one leg around their near leg. This hip control prevents them from turning away, rolling out, or standing up to escape. Keep your hips heavy and maintain constant pressure. (Timing: Maintained throughout submission)
-7. **Finish with chest expansion**: For the final finishing pressure, expand your chest and pull your elbows tight to your body. This tightens the entire figure-four configuration and maximizes the pressure on both carotid arteries. Maintain the shoulder drive and chin pull while expanding your chest. Apply pressure slowly and progressively, giving your training partner ample time to tap. In competition, maintain until referee stoppage. (Timing: 3-5 seconds progressive pressure)
+7. **Finish with chest expansion**: For the final finishing pressure, expand your chest and pull your elbows tight to your body. This tightens the entire figure-four configuration and closes both sides of the neck. Keep the shoulder and the chin where they are while expanding your chest. Apply pressure slowly and progressively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. (Timing: 3-5 seconds progressive pressure)
 
 
 </section>
@@ -307,8 +307,8 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 
 - **Opponent creates a frame with their arms and pushes against your chest to create space** (Effectiveness: Medium) - Your Response: Pin their near arm with your non-choking hand or trap it with your body weight. If they establish a frame, use your body weight to collapse it by driving forward and down. Transition to a different angle if necessary. → Leads to [[Positions/Front Headlock]]
 - **Opponent tucks their chin tightly to prevent you from threading under it** (Effectiveness: High) - Your Response: Use your non-choking hand to create space by pushing their forehead back or peeling their chin up. Alternatively, transition to a traditional guillotine or darce choke if the chin strap angle is blocked. Be patient and wait for them to move before attempting to thread. → Leads to [[Positions/Front Headlock]]
-- **Opponent attempts to turn toward you and roll through to escape the front headlock** (Effectiveness: Medium) - Your Response: Maintain heavy hip pressure and sprawl your legs back to prevent the roll. If they commit to turning in, follow them and maintain the chin strap configuration as you transition to a mounted or side position. Use your legs to hook and control their hips during the roll. → Leads to [[Positions/Closed Guard]]
-- **Opponent stands up and lifts you off the ground (if starting from guard)** (Effectiveness: Low) - Your Response: Maintain the chin strap grip and use your legs to pull them back down. If they succeed in standing, immediately transition your leg positioning to maintain control - wrap one leg around their leg or establish a body triangle. The choke remains effective even if they're standing. → Leads to [[Positions/Front Headlock]]
+- **Opponent attempts to turn toward you and roll through to escape the front headlock** (Effectiveness: Medium) - Your Response: Maintain heavy hip pressure and sprawl your legs back to prevent the roll. If they commit to turning in, follow them with the chin strap closed but not squeezed as you transition to a mounted or side position. Use your legs to hook and control their hips during the roll. → Leads to [[Positions/Closed Guard]]
+- **Opponent stands up and lifts you off the ground (if starting from guard)** (Effectiveness: Low) - Your Response: Use your legs, not the neck, to bring them back down. If they succeed in standing, wrap one leg around their leg or establish a body triangle, and let go of the chin strap before your weight hangs on their neck. → Leads to [[Positions/Front Headlock]]
 - **Opponent grabs your choking arm and tries to strip the grip before you secure it** (Effectiveness: High) - Your Response: Establish the grip quickly and hide your choking hand deep under their chin where they can't reach it. Use your body weight and shoulder pressure to pin their defending arm. If they're too defensive, fake the chin strap and transition to other front headlock attacks like darce or anaconda. → Leads to [[Positions/Front Headlock]]
 
 
@@ -323,11 +323,11 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 ### 1. Attempting to finish the choke with the chin on top of your forearm rather than under it
 
 - **Consequence**: This creates a painful but ineffective neck crank rather than a proper blood choke. Opponent can endure much longer and may not tap.
-- **Correction**: Ensure your forearm is positioned under the chin with your wrist deep beneath their jaw. Your arm should be cutting across the front of their throat, not pushing their chin back. Take time in the setup to get the proper depth.
+- **Correction**: Ensure your forearm is positioned under the chin with your wrist deep beneath their jaw. Your forearm should pass the windpipe and lie against the side of the neck, not push their chin back. Take time in the setup to get the proper depth.
 
 ### 2. Applying the choke with sudden jerking or spiking motion
 
-- **Consequence**: Can cause severe neck injury, cervical spine damage, or whiplash. This is extremely dangerous and unacceptable in training.
+- **Consequence**: Can cause severe neck injury, cervical spine damage, or whiplash. This is extremely dangerous and unacceptable.
 - **Correction**: Apply all pressure slowly and progressively over 3-5 seconds minimum. There should never be any sudden movements or jerking. Communicate with your partner and respect the tap immediately.
 
 ### 3. Failing to secure the proper grip before attempting to finish
@@ -343,12 +343,12 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 ### 5. Positioning opponent's head too centered rather than to one side
 
 - **Consequence**: Makes it nearly impossible to thread your arm under the chin effectively. You end up with a weak guillotine position instead of the proper chin strap.
-- **Correction**: From initial front headlock control, position their head clearly to one side of your body. This creates the proper angle for your choking arm to thread under the chin and for your shoulder to drive into the neck.
+- **Correction**: From initial front headlock control, position their head clearly to one side of your body. This creates the proper angle for your choking arm to thread under the chin and for your shoulder to lie against the side of the neck.
 
-### 6. Forgetting to drive shoulder pressure while focusing only on the chin pull
+### 6. Forgetting the shoulder while holding only the chin
 
 - **Consequence**: The choke takes much longer to finish and may not be effective at all. You're missing half of the submission mechanism.
-- **Correction**: Remember the chin strap is a two-part attack: pulling the chin toward your chest AND driving your shoulder into their neck. These actions must happen simultaneously to create the proper scissoring pressure.
+- **Correction**: Remember the chin strap is a two-part attack: holding the chin at your chest AND bringing your shoulder slowly against the side of their neck. Do both together, slowly, until both sides are pressed.
 
 ### 7. Continuing to apply pressure after partner taps or shows distress
 
@@ -368,11 +368,11 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 **Phase 1: Grip Mechanics** - Figure-four configuration and chin threading
 Drill the chin strap grip in isolation with a compliant partner from established front headlock. Focus on threading the choking arm under the chin with palm up, connecting to the opposite bicep, and placing the free hand behind the head. Perform 20-30 repetitions per side without applying any finishing pressure. Partner provides feedback on grip depth and forearm placement.
 
-**Phase 2: Finishing Mechanics** - Coordinated chin pull and shoulder drive pressure
-With the grip established, practice the two-part finishing action: pulling the chin toward your chest while driving the shoulder into the neck. Apply at 20-30% pressure maximum. Partner taps early to confirm proper positioning. Focus on the scissoring compression feeling on both carotids simultaneously. Drill from multiple starting positions - standing, turtle, guard.
+**Phase 2: Finishing Mechanics** - Chin hold and slow shoulder pressure together
+With the grip established, practice the two-part finishing action: holding the chin at your chest while the shoulder comes slowly against the side of the neck. Apply at 20-30% pressure maximum. Partner taps early to confirm proper positioning. Focus on the scissoring compression feeling on both carotids simultaneously. Drill from multiple starting positions - standing, turtle, guard.
 
 **Phase 3: Positional Integration** - Combining hip control with upper body submission mechanics
-Add lower body control to the equation. Practice the full sequence from front headlock to chin strap with leg control variations - closed guard, sprawl, single leg wrap. Partner provides moderate resistance by attempting to turn away or stand. Focus on maintaining hip control throughout the finishing sequence without losing grip depth.
+Add lower body control to the equation. Practice the full sequence from front headlock to chin strap with leg control variations - closed guard, sprawl, single leg wrap. Partner provides moderate resistance by attempting to turn away or stand; while they move, keep the grip closed but do not squeeze. Focus on maintaining hip control throughout the finishing sequence without losing grip depth.
 
 **Phase 4: Live Application and Chaining** - Integrating chin strap into live rolling with transition awareness
 Positional sparring starting from front headlock with partner defending at progressive resistance levels. Practice recognizing when chin strap is available versus when to chain to darce, anaconda, or traditional guillotine. Develop the timing to transition between attacks based on defensive reactions. Include standing entries, turtle attacks, and scramble situations.

@@ -107,7 +107,7 @@ description: "The Elevator Sweep is done sitting up: overhook one arm, put your 
       "name": "Elevator Sweep starts, they post their far hand: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can trap the posting arm by adjusting your hook on that side to pin their wrist or elbow against the mat, then continue the elevator sweep since their post is now neutralized. The key is recognizing the post early and reacting before they establish a strong base with it."
+        "text": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can take that hand off the mat by the sleeve or wrist and hug the arm, then continue the elevator sweep since the post is gone. Never sweep over an arm that is pinned to the mat or stands straight. The key is recognizing the post early and reacting before they establish a strong base with it."
       }
     },
     {
@@ -312,7 +312,7 @@ Strategically, the elevator sweep serves as a cornerstone technique in the butte
 
 <p class="section-subtitle">How might your opponent counter Elevator Sweep?</p>
 
-- **Opponent posts far arm to the mat to block the sweep** (Effectiveness: Medium) - Your Response: Switch to arm drag on the posting arm, transitioning to back take or alternative sweep direction. Alternatively, trap the posting arm with your leg and continue the elevator sweep. → Leads to [[Positions/Butterfly Guard]]
+- **Opponent posts far arm to the mat to block the sweep** (Effectiveness: Medium) - Your Response: Switch to arm drag on the posting arm, transitioning to back take or alternative sweep direction. Alternatively, take that hand off the mat by the sleeve or wrist, hug the arm, and continue the elevator sweep. → Leads to [[Positions/Butterfly Guard]]
 - **Opponent sprawls and bases back heavily, removing forward pressure** (Effectiveness: High) - Your Response: Immediately transition to shin-to-shin guard or single leg X guard as they sit back. You can also follow them backward into deep half guard or attempt a forward roll sweep if they overcommit backward. → Leads to [[Positions/Butterfly Guard]]
 - **Opponent whizzers your overhook, preventing the sweep rotation** (Effectiveness: Medium) - Your Response: Use the whizzer against them by switching to a shoulder lock attack or rolling under for an electric chair position. The whizzer actually limits their mobility and creates submission opportunities. → Leads to [[Positions/Butterfly Guard]]
 - **Opponent drives crossface on non-overhook side to flatten your posture** (Effectiveness: High) - Your Response: Accept the crossface but secure deep underhook on opposite side. Adjust angle more dramatically and sweep to the underhook side instead. The crossface actually loads their weight forward, making the sweep easier if you adapt the angle. → Leads to [[Positions/Butterfly Guard]]

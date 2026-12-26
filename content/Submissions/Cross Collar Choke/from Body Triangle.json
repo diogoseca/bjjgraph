@@ -143,7 +143,7 @@
       {
         "step_number": 1,
         "action": "Secure body triangle and establish upper body control",
-        "description": "Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Pulse the triangle squeeze to create breathing urgency.",
+        "description": "Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Keep the triangle closed: it holds them, and the collar does the choking.",
         "timing": "Maintain for 5-10 seconds to establish control rhythm"
       },
       {
@@ -173,8 +173,8 @@
       {
         "step_number": 6,
         "action": "Execute the finish",
-        "description": "Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action drives your wrists and forearms into both carotid arteries. Increase body triangle squeeze to prevent any escape attempt during the finish.",
-        "timing": "3-5 seconds for progressive application in training"
+        "description": "Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action presses your wrists and forearms on both carotid arteries. Keep the body triangle closed, without squeezing harder. Once both sides of the neck are closed, hold and wait for the tap; let go of the collar at once when it comes, or if they go limp or quiet.",
+        "timing": "3-5 seconds for progressive application"
       }
     ],
     "common_counters": [
@@ -253,7 +253,7 @@
       },
       {
         "phase": "Phase 4: Live Submission Chains",
-        "focus": "Competition-speed attack cycling from body triangle",
+        "focus": "Attack cycling from body triangle, with a slow squeeze",
         "description": "Full resistance sparring from established body triangle. Chain cross collar choke with RNC and bow and arrow attempts based on defensive reactions. Focus on reading opponent responses and selecting the highest-percentage attack in real time."
       }
     ],
@@ -365,7 +365,7 @@
       },
       {
         "question": "Why is full-speed application of this collar choke dangerous in training, and what speed is right?",
-        "answer": "Blood chokes can cause unconsciousness in as little as 3-4 seconds when properly applied to both carotid arteries. At full competition speed, a training partner may not have adequate time to recognize the choke is locked and signal a tap before losing consciousness. The proper training application speed is 3-5 seconds minimum, with progressive pressure that gives the partner clear opportunity to tap.",
+        "answer": "Blood chokes can cause unconsciousness in as little as 3-4 seconds when properly applied to both carotid arteries. At full speed, the other person may not have adequate time to recognize the choke is locked and signal a tap before losing consciousness. The right speed is 3-5 seconds minimum, in competition too, with progressive pressure that gives the partner clear opportunity to tap.",
         "safety_critical": true,
         "answer_line": "Slow, progressive over 3-5s",
         "distractors": {
@@ -618,7 +618,7 @@
       {
         "phase": "Phase 4: Live Defense Rounds",
         "focus": "Full resistance defensive rounds from body triangle",
-        "description": "Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full intensity. Practice surviving the attack chain, making intelligent defensive choices, and finding escape opportunities under realistic conditions."
+        "description": "Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full speed up to the grip, closing every choke slowly. Practice defending the attack chain, tapping as soon as both sides of your neck are pressed, making intelligent defensive choices, and finding escape opportunities under realistic conditions."
       }
     ],
     "clips": [

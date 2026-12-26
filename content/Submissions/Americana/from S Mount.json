@@ -1,6 +1,6 @@
 {
   "name": "Americana from S Mount",
-  "summary": "The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat, torquing the shoulder joint until they tap.",
+  "summary": "The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat to firm resistance in the shoulder, held there for the tap.",
   "description": "In S Mount, the Americana starts by sliding your near hand under their elbow. Pin that elbow, paint the wrist toward the mat and drive your hips forward.",
   "tags": [
     "bjj",
@@ -182,33 +182,33 @@
       {
         "step_number": 5,
         "action": "Drive hips forward to amplify shoulder pressure",
-        "description": "As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. This amplifies the rotational force exponentially because the shoulder is now being compressed and rotated simultaneously. The opponent will feel sharp pressure in the rotator cuff area. Maintain steady, progressive force without any jerking motion.",
-        "timing": "1-2 seconds of increasing hip pressure"
+        "description": "As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. The shoulder is now compressed and turned at the same time, so the force grows quickly: press only a little, without any jerk. If the shoulder already resists here, stop and hold instead of going on to the next step.",
+        "timing": "3-5 seconds, slowly, stopping at the first firm resistance"
       },
       {
         "step_number": 6,
         "action": "Complete the finish with controlled pressure",
-        "description": "Continue the arc until the opponent taps, maintaining constant hip pressure and controlled rotational force. Watch for all tap signals including verbal taps, hand taps, foot taps, and distress vocalizations. The moment any tap signal is detected, immediately stop all rotation and begin the release protocol. Never rush past the tap or apply additional force after the signal.",
-        "timing": "1-3 seconds to completion or tap recognition"
+        "description": "Continue the arc slowly until you feel firm resistance in the joint, then hold there and wait for the tap, with constant hip pressure. Watch for all tap signals including verbal taps, hand taps, foot taps, and distress vocalizations. The moment any tap signal is detected, immediately stop all rotation and begin the release protocol. Never rush past the tap or apply additional force after the signal.",
+        "timing": "Slowly to the first resistance, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent grabs own collar or belt to prevent wrist rotation",
         "effectiveness": "High",
-        "your_response": "Maintain the figure-four grip and use pulsing hip drives to fatigue their defensive grip. Alternatively, peel fingers one at a time from their grip anchor. If the grip holds, transition to armbar by working to extend their elbow since the defensive grip often straightens the arm.",
+        "your_response": "Keep the figure-four grip still, without turning it, and peel fingers one at a time from their grip anchor. If the grip holds, transition to armbar by working to extend their elbow since the defensive grip often straightens the arm.",
         "targets_outcome": "S Mount/Top"
       },
       {
         "counter": "Opponent bridges explosively to disrupt hip-to-shoulder connection",
         "effectiveness": "Medium",
-        "your_response": "Drop your hips lower and widen your posted foot for base. Ride the bridge without releasing the keylock grip. As they land, immediately resume rotation while their energy is depleted from the failed bridge attempt.",
+        "your_response": "Drop your hips lower and widen your posted foot for base. Ride the bridge with the keylock grip closed but without turning it. Go on slowly only when you both lie still.",
         "targets_outcome": "S Mount/Top"
       },
       {
         "counter": "Opponent hip escapes toward your legs to create space and recover guard",
         "effectiveness": "Medium",
-        "your_response": "Follow their hip movement by scooting with them to maintain hip-to-shoulder pressure. If significant space opens, either complete the Americana quickly or abandon it and re-establish mount control before they recover full guard.",
+        "your_response": "Follow their hip movement by scooting with them to maintain hip-to-shoulder pressure. If significant space opens, abandon the Americana and re-establish mount control before they recover full guard.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -290,13 +290,13 @@
       },
       {
         "question": "They go rigid as you rotate the Americana — what does this indicate and how do you respond?",
-        "answer": "Rigidity and stillness typically indicate the opponent has reached their pain threshold and the joint is approaching its mechanical limit. They may be trying to endure rather than tap. At this point, slow your application speed and hold steady pressure rather than increasing force. Watch for verbal distress or involuntary facial grimacing as additional indicators the tap is imminent. In training, verbally ask if they want to tap rather than pushing further.",
+        "answer": "Rigidity and stillness typically indicate that the joint is approaching its mechanical limit. They may be trying to endure rather than tap. At this point, stop adding pressure and hold what you have. An involuntary grimace means the tap is imminent. A sound of distress is a tap: let go at once. In training, verbally ask if they want to tap rather than pushing further.",
         "safety_critical": true,
-        "answer_line": "Slow down, hold steady pressure",
+        "answer_line": "Stop adding, hold, ask them",
         "distractors": {
           "plausible": [
             "Keep increasing pressure steadily",
-            "Release grip to check in"
+            "Turn a little further to test it"
           ],
           "trap": [
             "Crank harder for quick tap"
@@ -350,9 +350,9 @@
       },
       {
         "question": "They grab their own belt to defend your Americana from S Mount — how do you break it?",
-        "answer": "Maintain your figure-four grip and shift your hip pressure forward to increase the pin on their shoulder. Use small pulsing hip drives to fatigue their defensive grip while you work the wrist free. Alternatively, slide your wrist-controlling hand to their fingers and peel the grip one finger at a time starting with the pinky. If the belt grip holds, consider transitioning to the armbar by working to extend their arm, since the defensive grip often straightens the elbow into armbar position.",
+        "answer": "Keep your figure-four grip still, without turning it, so that nothing jumps when their hand comes off. Slide your wrist-controlling hand to their fingers and peel the grip one finger at a time starting with the pinky. If the belt grip holds, consider transitioning to the armbar by working to extend their arm, since the defensive grip often straightens the elbow into armbar position.",
         "safety_critical": false,
-        "answer_line": "Pulse hips, peel the grip free",
+        "answer_line": "Hold the lock still, peel fingers",
         "distractors": {
           "plausible": [
             "Yank the wrist straight back",
@@ -450,7 +450,7 @@
       },
       {
         "action": "Bridge and roll toward the trapped arm side to disrupt attacker's base and relieve rotational pressure",
-        "when_to_use": "When the attacker is committed to the Americana finish and their base is narrow - the perpendicular S Mount position has less lateral stability",
+        "when_to_use": "Before the rotation begins, when the attacker's base is narrow - the perpendicular S Mount position has less lateral stability",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Disrupts the S Mount position entirely, potentially sweeping the attacker or recovering to closed guard as they lose the perpendicular angle",
         "risk": "A poorly timed bridge without arm protection can accelerate the submission - must maintain collar grip throughout the bridging motion"
@@ -471,7 +471,7 @@
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Time a bridge toward the trapped arm side when the attacker commits their weight forward for the Americana finish. The perpendicular S Mount position has reduced lateral stability compared to standard mount, making the bridge more effective. As the attacker loses the perpendicular angle, recover guard by closing your legs around their waist."
+        "how": "Time a bridge toward the trapped arm side while the attacker is still closing the figure-four, before the arm turns. The perpendicular S Mount position has reduced lateral stability compared to standard mount, making the bridge more effective. As the attacker loses the perpendicular angle, recover guard by closing your legs around their waist."
       },
       {
         "outcome": "S Mount/Top",

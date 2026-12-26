@@ -4,7 +4,7 @@
 
 ---
 title: "Achilles Lock from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extending your hips compresses it until they tap."
+description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extend your hips slowly to press the bone into it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge ac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Achilles Lock from Inside Ashi-Garami",
-  "description": "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extending your hips compresses it until they tap.",
+  "description": "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extend your hips slowly to press the bone into it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

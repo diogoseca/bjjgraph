@@ -204,7 +204,7 @@ At purple belt and above, the hip escape from truck functions as part of an inte
 
 - **Transition to back control by inserting hooks during hip escape movement** - When: When the bottom player has created enough distance through hip escapes that the truck entanglement is loosening and leg extraction appears imminent. Proactively transition rather than losing position entirely.
 
-- **Attack calf slicer on trapped leg during extraction attempt** - When: When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by extending their trapped leg while they are focused on escape mechanics.
+- **Attack calf slicer on trapped leg during extraction attempt** - When: When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by folding their trapped leg while they are focused on escape mechanics.
 
 
 </section>

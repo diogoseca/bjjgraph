@@ -57,7 +57,7 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Finishing Pressure",
-      "text": "Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. Maintain position to hold the submission if the opponent does not tap immediately.",
+      "text": "Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. At firm resistance, hold there and add nothing while you wait for the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
       "name": "What is the primary anatomical structure attacked by the Kimura from Kimura Trap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary target is the glenohumeral shoulder joint, attacked through forced internal rotation of the humerus, driving the bent forearm and wrist behind the opponent's back. The figure-four grip generates rotational torque that exceeds the shoulder's natural range of motion, threatening dislocation of the humeral head from the glenoid fossa. Secondary stress is applied to the elbow's medial collateral ligament when the arm is bent during rotation."
+        "text": "The primary target is the glenohumeral shoulder joint, attacked through forced internal rotation of the humerus, driving the bent forearm and wrist behind the opponent's back. The figure-four grip turns the shoulder to the end of its range of motion; past that point the humeral head can come out of its socket. Secondary stress is applied to the elbow's medial collateral ligament when the arm is bent during rotation."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
       "name": "What signs show their shoulder is nearing its limit during the Kimura finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primary indicators include involuntary facial grimacing, verbal distress signals, the opponent's body beginning to rotate involuntarily toward the direction of pressure, and visible strain in the shoulder musculature. The trapped arm begins to move more freely as soft tissue resistance decreases near the structural limit. You must release before reaching actual failure—the tap should come well before the breaking point, and you must apply pressure slowly enough to allow it."
+        "text": "Primary indicators include involuntary facial grimacing, verbal distress signals, the opponent's body beginning to rotate involuntarily toward the direction of pressure, and visible strain in the shoulder musculature. Do not wait for these signs: turn slowly, stop at the first firm resistance, hold and wait for the tap. A sound of distress is a tap, and an arm that suddenly moves more freely is close to tearing: at either, let go at once."
       }
     },
     {
@@ -278,7 +278,7 @@ Executing the Kimura from Kimura Trap means finishing a shoulder lock from under
 4. **Break Defensive Grips**: If the opponent has clasped their hands together or grabbed their own clothing to prevent arm rotation, use systematic grip-breaking techniques. Insert your knee between their clasped hands, use your free hand to peel their top hand, or apply a stepover with your leg to create separation. Never attempt to power through a strong defensive grip without breaking it first. (Timing: 3-10 seconds depending on grip strength and defensive commitment)
 5. **Initiate Arm Rotation**: Begin driving the opponent's trapped wrist away from their body and toward the mat behind their back in a smooth arc motion. Use your hip rotation and body weight to generate the force rather than pulling with your arms alone. Keep your elbows squeezed tight and let the figure-four structure transfer your body's rotational energy into the shoulder lock. (Timing: Slow and progressive over 3-5 seconds—never explosive or jerking)
 6. **Paint Hand Behind Back**: Continue the arc motion driving the opponent's hand behind their back and below their waistline. The arc should follow a path that takes the hand outward from their body, then backward and downward behind their back. Keep your legs pulling their base and your near elbow posted so they cannot follow the rotation by turning into you or by flattening you back down. (Timing: 3-5 seconds of controlled progressive rotation)
-7. **Apply Progressive Finishing Pressure**: Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. Maintain position to hold the submission if the opponent does not tap immediately. (Timing: 2-4 seconds of progressive pressure increase until tap)
+7. **Apply Progressive Finishing Pressure**: Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. At firm resistance, hold there and add nothing while you wait for the tap. (Timing: 2-4 seconds of slow pressure, then hold)
 
 
 </section>
@@ -302,9 +302,9 @@ Executing the Kimura from Kimura Trap means finishing a shoulder lock from under
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Kimura Trap?</p>
 
-- **Opponent clasps hands together using gable grip or S-grip to prevent arm rotation** (Effectiveness: High) - Your Response: Use systematic grip breaks: insert knee between their hands, peel top hand with your free hand, or apply stepover pressure. If grip persists, walk angle further toward their head to increase baseline shoulder pressure even without rotation. → Leads to [[Positions/Kimura Trap]]
+- **Opponent clasps hands together using gable grip or S-grip to prevent arm rotation** (Effectiveness: High) - Your Response: Use systematic grip breaks: insert knee between their hands, peel top hand with your free hand, or apply stepover pressure. If grip persists, walk angle further toward their head to make the clasp harder to hold. Stop the moment the hands come apart. → Leads to [[Positions/Kimura Trap]]
 - **Opponent straightens trapped arm and attempts to extract from figure-four grip** (Effectiveness: Medium) - Your Response: Maintain wrist control and immediately switch to armbar by swinging your leg over their face while keeping the wrist trapped. Their straightened arm actually facilitates the armbar transition. If armbar is not available, re-bend the arm and re-establish figure-four depth. → Leads to [[Positions/Half Guard]]
-- **Opponent bridges and rolls toward the Kimura side to relieve shoulder pressure and create scramble** (Effectiveness: Medium) - Your Response: Follow their roll by maintaining the Kimura grip and transitioning to back control as they expose their back. Use their rolling momentum to swing your top leg over and establish hooks. The grip ensures offensive threat throughout the transition. → Leads to [[Positions/Kimura Trap]]
+- **Opponent bridges and rolls toward the Kimura side to relieve shoulder pressure and create scramble** (Effectiveness: Medium) - Your Response: Follow their roll by maintaining the Kimura grip, without turning the arm, and transitioning to back control as they expose their back. Use their rolling momentum to swing your top leg over and establish hooks. The grip ensures offensive threat throughout the transition. → Leads to [[Positions/Kimura Trap]]
 - **Opponent tucks elbow extremely tight to their ribcage preventing any finishing angle development** (Effectiveness: High) - Your Response: Walk feet further toward their head to create an even sharper angle that gradually pries the elbow away from the body. Alternatively, transition to north-south position where the different leverage angle often opens the elbow. Use the Kimura threat to advance position to mount if the finish stalls. → Leads to [[Positions/Kimura Trap]]
 
 

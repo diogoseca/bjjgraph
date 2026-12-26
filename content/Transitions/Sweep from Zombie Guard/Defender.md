@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Zombie Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Sweep from Zombie Guard (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "A hand working under yours is your cue against the Sweep from Zombie Guard. Get back inside before the knee hug closes, and keep a forearm between you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Sweep from Zombie Guard (defender): Keep a useful forearm between 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Zombie Guard Defender",
-  "description": "Sweep from Zombie Guard (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "A hand working under yours is your cue against the Sweep from Zombie Guard. Get back inside before the knee hug closes, and keep a forearm between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

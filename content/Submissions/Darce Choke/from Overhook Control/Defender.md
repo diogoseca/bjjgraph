@@ -75,7 +75,7 @@ description: "Defend the Darce Choke from Overhook Control with recognition cues
       "name": "What defensive options are available against the Darce Choke from Overhook Control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defensive options depend on the attack phase. Before the arm threads: posture up and create distance to deny neck access. During the arm thread: hand fight to prevent the figure-four connection and keep chin tucked. After partial lock: turn into the attacker toward your trapped arm side to reduce compression angle. After full lock: pull guard to deny the sprawl extension, or attempt to extract your head by pushing off the mat. The earlier you respond, the higher your escape probability."
+        "text": "The primary defensive options depend on the attack phase. Before the arm threads: posture up and create distance to deny neck access. During the arm thread: hand fight to prevent the figure-four connection and keep chin tucked. After partial lock: turn into the attacker toward your trapped arm side to reduce compression angle. As the lock closes: one try to pull guard before they sprawl. Once both sides of your neck are pressed: tap. The earlier you respond, the higher your escape probability."
       }
     },
     {
@@ -291,7 +291,7 @@ Defending the Darce Choke from Overhook Control demands early recognition of the
 - **When to use**: When attacker has established the grip but has not yet sprawled hips away - pulling guard removes the extension force needed to finish
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Attacker cannot generate the hip sprawl extension needed to finish, creating a stalling position where you can work to break the grip
-- **Risk**: If attacker adjusts to finish from inside guard, you have limited additional defensive options
+- **Risk**: If attacker adjusts to finish from inside guard, you have no further defense: if both sides of your neck are pressed, tap
 
 
 
@@ -374,7 +374,7 @@ Partner initiates Darce transition at moderate speed. Defender practices posturi
 Partner establishes partial Darce grip at progressive resistance levels. Defender practices turning into the attacker, hand fighting the grip, and guard pulling to deny the finish. Learn to distinguish between escapable and fully locked positions. Develop judgment about when to defend versus when to tap.
 
 **Phase 4: Live Defensive Sparring** - Full resistance defense from overhook positions
-Positional sparring starting from overhook control with partner actively pursuing the Darce. Defender uses full repertoire of prevention, early escape, and late escape techniques. Focus on chaining defensive responses when initial defense fails. Build confidence in survival under realistic attacking pressure.
+Positional sparring starting from overhook control with partner actively pursuing the Darce. Defender uses full repertoire of prevention, early escape, and late escape techniques. Focus on chaining defensive responses when initial defense fails. Tap as soon as both sides of your neck are pressed.
 
 
 

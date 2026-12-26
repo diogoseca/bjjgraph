@@ -198,13 +198,13 @@
         "step_number": 5,
         "action": "Extend hips and apply compression",
         "description": "While maintaining lockdown control and underhook, extend your hips forward and slightly upward. This hip extension drives your knee deeper into opponent's groin while the lockdown prevents their leg from escaping. The compression comes from the combination of your knee pressure and their inability to move away due to the lockdown. Keep your chest connected to them via the underhook.",
-        "timing": "Progressive pressure application over 3-4 seconds minimum"
+        "timing": "Progressive pressure application over 4-6 seconds minimum"
       },
       {
         "step_number": 6,
         "action": "Adjust and finish with controlled pressure",
-        "description": "Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips more and pulling with your underhook. The submission creates intense muscular compression that becomes increasingly painful. Watch for the tap and release immediately when it occurs. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure.",
-        "timing": "Hold pressure until tap, typically within 2-5 seconds of full application"
+        "description": "Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips and pulling with your underhook. The compression has no hard end you can feel, so stop early: as soon as the muscle is firmly pressed, add nothing, hold and wait for the tap. Release immediately when it comes. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure.",
+        "timing": "Stop early and hold; the tap typically comes within 2-5 seconds"
       }
     ],
     "common_counters": [
@@ -217,7 +217,7 @@
       {
         "counter": "Opponent sprawls their hips back to create distance from knee pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their hips with your knee by extending your attacking leg further. Use lockdown to prevent full hip escape. If they create too much distance, switch to Old School sweep or other lockdown attacks.",
+        "your_response": "Follow their hips with your knee, slowly and without a thrust. Use lockdown to prevent full hip escape. If they create too much distance, switch to Old School sweep or other lockdown attacks.",
         "targets_outcome": "Lockdown/Top"
       },
       {
@@ -253,12 +253,12 @@
       {
         "error": "Placing knee on opponent's thigh or hip bone instead of groin muscle",
         "consequence": "No pain compliance achieved, wasted energy, opponent is not threatened by submission",
-        "correction": "Position knee specifically on the soft tissue of groin where inner thigh meets hip. You should feel muscular tissue, not bone. Adjust position based on opponent's reaction - sensitive area will cause immediate discomfort."
+        "correction": "Position knee specifically on the soft tissue of groin where inner thigh meets hip. You should feel muscular tissue, not bone. Adjust the position before you press, not by how much it hurts them."
       },
       {
         "error": "Applying pressure too quickly without allowing tap time",
         "consequence": "RISK OF MUSCLE TEAR OR GROIN STRAIN - muscular injuries can be severe and long-lasting",
-        "correction": "Apply pressure progressively over 4-6 seconds minimum. Watch opponent's face for signs of distress and listen for verbal tap. This is a pain compliance submission, not a joint lock, so speed is never necessary."
+        "correction": "Apply pressure progressively over 4-6 seconds minimum. Watch opponent's face for signs of distress and listen for verbal tap. Stop at the first firm resistance and hold there for the tap. This is a compression, not a joint lock, so speed is never necessary."
       },
       {
         "error": "Losing underhook control during submission attempt",
@@ -290,12 +290,12 @@
       {
         "phase": "Phase 3: Controlled Pressure and Safety Protocol",
         "focus": "Progressive pressure, tap recognition, and immediate release protocol",
-        "description": "Apply submission with controlled progressive pressure over 4-6 seconds. Partner communicates verbally about pressure level and taps at approximately 50% intensity. Immediately practice full release protocol upon every tap. Drill the entire sequence from lockdown entry through release at least 20 repetitions per side. Emphasis on making the release as instinctive as the application."
+        "description": "Apply submission with controlled progressive pressure over 4-6 seconds. Partner taps as soon as the knee presses, before it hurts. Immediately practice full release protocol upon every tap. Drill the entire sequence from lockdown entry through release at least 20 repetitions per side. Emphasis on making the release as instinctive as the application."
       },
       {
         "phase": "Phase 4: Dilemma Integration and Live Application",
         "focus": "Combining Crotch Ripper with Electric Chair sweep in live positional sparring",
-        "description": "Practice the full attack system against progressive resistance. When partner defends Crotch Ripper by grabbing attacking leg, transition to Electric Chair sweep. When partner defends Electric Chair by basing out, return to Crotch Ripper. Positional sparring starts from lockdown bottom with partner at 60-70% resistance, increasing over sessions. Track successful taps versus successful defenses to calibrate timing and pressure."
+        "description": "Practice the full attack system against progressive resistance. When partner defends Crotch Ripper by grabbing attacking leg, transition to Electric Chair sweep. When partner defends Electric Chair by basing out, return to Crotch Ripper. Positional sparring starts from lockdown bottom with partner at 60-70% resistance, increasing over sessions. Track successful taps versus successful defenses to calibrate timing and pressure. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -307,7 +307,7 @@
         "distractors": {
           "plausible": [
             "2-3 seconds is enough",
-            "Apply until they resist"
+            "As fast as they can take it"
           ],
           "trap": [
             "Snap it on hard and fast"
@@ -316,7 +316,7 @@
       },
       {
         "question": "What does the Crotch Ripper target, and why does that differ from a joint lock?",
-        "answer": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means the submission relies on pain compliance from muscle tissue being compressed, which can be damaged without obvious warning signs beyond increasing pain.",
+        "answer": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means nothing stops you mechanically, and the muscle can be damaged without an obvious warning: apply it slowly, stop adding pressure early, hold, and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Adductors and hip flexors, no stop",
         "distractors": {
@@ -406,7 +406,7 @@
       },
       {
         "question": "They push your attacking knee away during the finish—what grip adjustment do you make?",
-        "answer": "When opponent pushes on your attacking knee, do not fight their grip directly. Instead, use their push to circle your knee around their hand and reposition from a different angle while maintaining hip extension pressure. Simultaneously pull harder with your underhook to keep them connected to your body. You can also hook your attacking foot behind their far hip to anchor your leg position. The underhook is your primary anchor - as long as it remains strong, you can continuously reposition your knee despite their grip fighting.",
+        "answer": "When opponent pushes on your attacking knee, do not fight their grip directly. Instead, use their push to circle your knee around their hand and reposition from a different angle. Take the hip pressure off while you circle: pressed on, the knee slips and lands with your whole force. Press again slowly. Simultaneously pull harder with your underhook to keep them connected to your body. You can also hook your attacking foot behind their far hip to anchor your leg position. The underhook is your primary anchor - as long as it remains strong, you can continuously reposition your knee despite their grip fighting.",
         "safety_critical": false,
         "answer_line": "Circle knee around, pull underhook",
         "distractors": {
@@ -451,7 +451,7 @@
       },
       {
         "question": "Why is the Crotch Ripper riskier to train than joint locks, and what precautions are essential?",
-        "answer": "Compression submissions like the Crotch Ripper are more dangerous because muscles lack the clear mechanical stopping point that joints have. With an armbar, the elbow joint reaches maximum extension before catastrophic failure. With muscular compression, tissue can be damaged at any point along a continuous spectrum of pressure - there is no built-in warning before injury. Essential precautions include: always applying pressure progressively over 4-6 seconds, never using competition intensity in training, tapping early rather than late when receiving the technique, and avoiding this submission on partners with existing groin or hip injuries.",
+        "answer": "Compression submissions like the Crotch Ripper are more dangerous because muscles lack the clear mechanical stopping point that joints have. With an armbar you can at least feel the arm come straight, though that leaves no safe margin either. With muscular compression, tissue can be damaged at any point along a continuous spectrum of pressure - there is no built-in warning before injury. Essential precautions include: always applying pressure progressively over 4-6 seconds, never pressing faster in competition than in training, tapping early rather than late when receiving the technique, and avoiding this submission on partners with existing groin or hip injuries.",
         "safety_critical": true,
         "answer_line": "No stop point, go slow, tap early",
         "distractors": {
@@ -534,14 +534,14 @@
       },
       {
         "action": "Control the attacking knee by grabbing it with your free hand and pushing it away from your groin",
-        "when_to_use": "When the attacker's knee is already approaching or on your groin but hip extension has not fully engaged - this buys time but does not solve the underlying angle problem",
+        "when_to_use": "When the attacker's knee is already approaching or on your groin but they have not extended their hips yet - it does not solve the underlying angle problem, so go on at once; if the knee presses and stays, tap",
         "targets_outcome": "Lockdown/Top",
         "if_successful": "Removes the direct compression point and forces attacker to fight for knee repositioning, creating a window to flatten them or work underhook strip.",
         "risk": "Gripping the attacking leg gives the attacker a handle for Electric Chair transition - they may use your grip to load your weight for the sweep"
       },
       {
         "action": "Break the lockdown through systematic leg extraction using circular knee motion and hip pressure",
-        "when_to_use": "When you cannot prevent the angle and the submission is being established - breaking the lockdown removes the foundation of the entire attack system",
+        "when_to_use": "When you cannot prevent the angle, before the knee presses - breaking the lockdown removes the foundation of the entire attack system. Once the knee presses and one push does not take it off, tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Complete escape from the lockdown system, returning to standard half guard top where you can begin passing without lockdown-specific threats.",
         "risk": "Lockdown extraction requires significant energy and focus, potentially leaving you vulnerable to other attacks if extraction fails midway"
@@ -550,7 +550,7 @@
     "escape_paths": [
       "Strip the underhook and drive forward with crossface to flatten attacker, then work systematic lockdown extraction using circular knee motion combined with hip pressure to free trapped leg",
       "Push attacking knee away while simultaneously sprawling hips back to create distance from the compression point, then transition to lockdown top defense and methodical leg extraction",
-      "If attacker commits deeply to the side angle, use their commitment against them by stepping over with your free leg to begin a backstep pass, though this requires releasing lockdown pressure simultaneously"
+      "Before the knee presses, if attacker commits deeply to the side angle, use their commitment against them by stepping over with your free leg to begin a backstep pass, though this requires releasing lockdown pressure simultaneously"
     ],
     "favorable_outcomes": [
       {
@@ -576,7 +576,7 @@
       {
         "error": "Waiting too long to tap when caught in the compression",
         "consequence": "Unlike joint locks where you feel increasing mechanical tension before failure, compression submissions can damage muscle tissue at any point on the pressure spectrum. Waiting creates risk of groin strain or adductor tear requiring weeks of recovery.",
-        "correction": "Tap early when you feel significant groin compression and your escape attempts are not progressing. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now."
+        "correction": "Tap early: as soon as you feel the groin compression and cannot take it off at once. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now."
       },
       {
         "error": "Grabbing the attacking leg with both hands to push it away",
@@ -602,7 +602,7 @@
       },
       {
         "question": "Why should you tap early to a Crotch Ripper rather than fighting through the pressure?",
-        "answer": "Compression submissions lack the clear mechanical stopping point that joint locks provide. With an armbar, you feel progressive resistance as the elbow approaches maximum extension, giving clear warning before catastrophic failure. With the Crotch Ripper, muscle tissue can sustain damage at any point along the pressure spectrum without a distinct warning sensation. The groin and adductor muscles are particularly vulnerable to strains and tears that require 2-6 weeks of recovery. Tapping early and re-drilling the defense is always preferable to risking an injury that sidelines your training.",
+        "answer": "Compression submissions lack the clear mechanical stopping point that joint locks provide. With an armbar you can at least feel the arm come straight, though that leaves no safe margin either. With the Crotch Ripper, muscle tissue can sustain damage at any point along the pressure spectrum without a distinct warning sensation. The groin and adductor muscles are particularly vulnerable to strains and tears that require 2-6 weeks of recovery. Tapping early and re-drilling the defense is always preferable to risking an injury that sidelines your training.",
         "safety_critical": true,
         "answer_line": "No warning before muscle tears",
         "distractors": {

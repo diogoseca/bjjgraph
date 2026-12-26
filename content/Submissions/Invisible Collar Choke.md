@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Choke | BJJ Submission | BJJ Graph"
-description: "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking."
+description: "The Invisible Collar Choke is a blood choke by the bottom player. High legs close around the shoulder line and pressure builds without cranking the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Choke",
-  "description": "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking.",
+  "description": "The Invisible Collar Choke is a blood choke by the bottom player. High legs close around the shoulder line and pressure builds without cranking the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

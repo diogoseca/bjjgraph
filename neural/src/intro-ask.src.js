@@ -1,4 +1,4 @@
-// WHO THE INTRODUCTION IS FETCHED FOR (v1.427.0): the one part of it that is in the first download (build.mjs joins this file to the
+// WHO THE INTRODUCTION IS FETCHED FOR (v1.430.0): the one part of it that is in the first download (build.mjs joins this file to the
 // app's own). The app asks it at its start, on the front page, before the graph is fetched. The answer yes fetches app/intro.js beside
 // the graph, and the opening does not choose its first place before that file has said whether a story begins there (`_introHold`):
 // a newcomer sees the story's own place first, and no other hand before it. On any other page the reader asks (`installReader`).

@@ -4,7 +4,7 @@
 
 ---
 title: "Chill Dog Bottom | BJJ Position Guide | BJJ Graph"
-description: "Chill Dog bottom perspective: Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee."
+description: "From New York, Chill Dog Bottom keeps their hand on the mat and hugs your knee. Move your arm around their head, then set a forearm near the shoulder line."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Chill Dog bottom perspective: Keep the opposing hand on the mat an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chill Dog Bottom",
-  "description": "Chill Dog bottom perspective: Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee.",
+  "description": "From New York, Chill Dog Bottom keeps their hand on the mat and hugs your knee. Move your arm around their head, then set a forearm near the shoulder line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

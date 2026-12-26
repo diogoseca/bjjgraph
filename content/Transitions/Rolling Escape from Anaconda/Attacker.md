@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Escape from Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Rolling Escape from Anaconda (attacker): An arm passing beneath the neck toward the armpit signals the Anaconda enclosure. Preserve space between the shoulder and neck before the attacker closes the arm loop."
+description: "The Rolling Escape from Anaconda is not a blind roll. Hand fight before the loop closes, keep your head aligned and recover Turtle only once your neck is free."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Rolling Escape from Anaconda (attacker): An arm passing beneath th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Escape from Anaconda Attacker",
-  "description": "Rolling Escape from Anaconda (attacker): An arm passing beneath the neck toward the armpit signals the Anaconda enclosure. Preserve space between the shoulder and neck before the attacker closes the arm loop.",
+  "description": "The Rolling Escape from Anaconda is not a blind roll. Hand fight before the loop closes, keep your head aligned and recover Turtle only once your neck is free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

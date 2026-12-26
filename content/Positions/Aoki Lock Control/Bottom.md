@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Aoki Lock Control bottom perspective: Recognize the foot orientation without twisting it into position against resistance. Hold the instep and heel region securely beside the upper body rather than relying on calf compression."
+description: "Aoki Lock Control Bottom encloses their turned-out foot beside your upper body. Manage distance with your legs at the hip and watch your own exposed feet."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Aoki Lock Control bottom perspective: Recognize the foot orientati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock Control Bottom",
-  "description": "Aoki Lock Control bottom perspective: Recognize the foot orientation without twisting it into position against resistance. Hold the instep and heel region securely beside the upper body rather than relying on calf compression.",
+  "description": "Aoki Lock Control Bottom encloses their turned-out foot beside your upper body. Manage distance with your legs at the hip and watch your own exposed feet.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

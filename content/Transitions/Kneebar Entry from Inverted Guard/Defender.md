@@ -284,7 +284,7 @@ When you read the entry attempt early enough, drive forward with a sprawl to fla
 
 ### 5. Allowing your leg to straighten while they have heel control established
 
-- **Consequence**: A straight leg with heel control is a finished kneebar - once your leg extends with their hips against the back of your knee and their hands on your heel, the submission is effectively complete
+- **Consequence**: A straight leg with heel control is a finished kneebar - once your leg extends with their hips just above your kneecap and their hands on your heel, the submission is effectively complete
 - **Correction**: Fight to maintain a deeply bent knee at all costs when they have heel control. Even partial heel grip combined with a straight leg creates dangerous extension pressure. Your bent knee is your last line of defense.
 
 

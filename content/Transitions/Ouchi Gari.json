@@ -173,7 +173,7 @@
       {
         "counter": "Opponent bases out with their free leg and posts hand to prevent fall",
         "effectiveness": "Medium",
-        "your_response": "Transition to a different attack on the posted leg (such as a single leg) or continue driving through the original technique with increased forward pressure. You can also release and immediately re-attack with a combination.",
+        "your_response": "Transition to a different attack on the posted leg (such as a single leg), or take the sleeve of that arm so that the hand comes off the mat. Never drive on over it. You can also release and immediately re-attack with a combination.",
         "targets_outcome": "Standing Position/Top"
       },
       {
@@ -359,15 +359,15 @@
       },
       {
         "question": "They post a hand on the mat as your Ouchi Gari takes effect: how do you adjust?",
-        "answer": "When the opponent posts their hand, they are attempting to create a tripod base to prevent the full throw. You should immediately increase your forward driving pressure through your grips while maintaining the reaping action on their leg. The posted hand means their weight is now distributed across three points instead of two, but the reaping leg is still compromised. Drive your chest weight over their posted arm to collapse it, or transition to attacking the posted arm side by switching to a single leg pickup on the leg nearest the posting hand. The post also exposes them to a potential wrist or arm attack if you can isolate it while maintaining forward pressure.",
-        "answer_line": "Drive chest over posted arm",
+        "answer": "When the opponent posts their hand, they are attempting to create a tripod base to prevent the full throw. Do not drive on: their whole fall, and your weight with it, would come down on a straight arm, and that is how wrists and elbows break. Keep your grips and the hooked leg, stop the push, and take the sleeve or wrist of that arm so that the hand comes off the mat. Then let them sit down and follow slowly, or pick up the hooked leg for a single leg.",
+        "answer_line": "Stop the drive, take the sleeve",
         "distractors": {
           "plausible": [
-            "Ease pressure, reset stance",
+            "Drive on until the arm gives way",
             "Pull straight back harder"
           ],
           "trap": [
-            "Release reap to grab the arm"
+            "Let go of everything as they fall"
           ]
         }
       },

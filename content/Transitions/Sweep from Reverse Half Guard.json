@@ -179,7 +179,7 @@
       {
         "counter": "Opponent bases out with hand post to prevent the roll",
         "effectiveness": "High",
-        "your_response": "Switch to underhook elevation variant or use their posted arm as leverage for a different sweep angle. Their posted hand creates a new off-balance point you can attack from the opposite direction.",
+        "your_response": "Switch to underhook elevation variant or change to a sweep angle away from that hand. Their posted hand creates a new off-balance point you can attack from the opposite direction.",
         "targets_outcome": "Reverse Half Guard/Bottom"
       },
       {
@@ -305,11 +305,11 @@
       },
       {
         "question": "Your opponent posts their hand to stop the sweep—how do you adjust?",
-        "answer": "When the opponent posts a hand, switch to the underhook elevation variant or redirect the sweep angle to attack their new off-balance point. Their posted arm creates a fixed base on one side, making them vulnerable to being swept in the opposite direction. You can also use their posted arm as a lever by controlling the wrist and redirecting the sweep over that arm. The key is recognizing the post immediately and adapting rather than forcing the original sweep angle.",
+        "answer": "When the opponent posts a hand, switch to the underhook elevation variant or redirect the sweep angle to attack their new off-balance point. Their posted arm creates a fixed base on one side, making them vulnerable to being swept in the opposite direction. You can also take the hand off the mat by the wrist. Never sweep over the arm while it stands. The key is recognizing the post immediately and adapting rather than forcing the original sweep angle.",
         "answer_line": "Attack opposite the posted arm",
         "distractors": {
           "plausible": [
-            "Grab their wrist and pull down",
+            "Load your weight onto that arm",
             "Switch grips and reset the sweep"
           ],
           "trap": [

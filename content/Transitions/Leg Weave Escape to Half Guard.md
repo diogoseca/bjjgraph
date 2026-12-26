@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Weave Escape to Half Guard | BJJ Technique | BJJ Graph"
-description: "Leg Weave Escape to Half Guard uses inside frames and hip movement to release the passer's woven-arm pressure and recover a knee shield while staying underneath."
+description: "Leg Weave Escape to Half Guard gets the knee shield back after a passer has threaded an arm between the legs. The bottom player frames and parts the knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Weave Escape to Half Guard",
-  "description": "Leg Weave Escape to Half Guard uses inside frames and hip movement to release the passer\u0027s woven-arm pressure and recover a knee shield while staying underneath.",
+  "description": "Leg Weave Escape to Half Guard gets the knee shield back after a passer has threaded an arm between the legs. The bottom player frames and parts the knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

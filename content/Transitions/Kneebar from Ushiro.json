@@ -465,7 +465,7 @@
       {
         "error": "Pointing the knee toward the ceiling during defense",
         "consequence": "Ceiling-facing kneecap provides the optimal angle for hyperextension, maximizing the attacker's leverage against your joint",
-        "correction": "Rotate your knee inward toward the attacker so the kneecap faces sideways, converting hyperextension force into rotational force that the joint can better withstand"
+        "correction": "Turn your knee inward toward the attacker early, while it is still bent, so the kneecap faces sideways. Once the leg is stretched, do not twist it: tap"
       },
       {
         "error": "Panicking and explosively straightening the leg to try to kick free",
@@ -504,8 +504,8 @@
       },
       {
         "question": "Your opponent has your ankle locked tight and is bridging - what is your emergency response?",
-        "answer": "When the attacker has a locked grip and is bridging, rotate your knee inward as hard as possible to convert hyperextension into rotational force the joint can withstand. Simultaneously push their top hip with your free leg to reduce bridging leverage. If pressure becomes dangerous, tap immediately rather than risking ligament damage. There is no shame in tapping to a well-executed kneebar.",
-        "answer_line": "Rotate knee in, tap if needed",
+        "answer": "When the attacker has a locked grip and is bridging, tap at once. Twisting a knee that is already stretched adds a second force to the joint and makes the injury worse. Bending the knee, turning it inward and pushing their top hip with your free leg belong to the moment before the bridge. There is no shame in tapping to a well-executed kneebar.",
+        "answer_line": "Tap now, do not twist out",
         "distractors": {
           "plausible": [
             "Bridge hard to roll out",

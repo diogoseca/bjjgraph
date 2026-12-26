@@ -243,7 +243,7 @@ The technique carries significant injury risk due to simultaneous compression of
 
 - Maintain grip fighting on your own foot to prevent the attacker from securing the ankle control needed to finish
 
-- Tap early when the compression is locked in and escape attempts have failed, as calf and Achilles injuries have rapid onset and long recovery times
+- Tap as soon as the lock is closed and you cannot loosen it at once, as calf and Achilles injuries have rapid onset and long recovery times
 
 
 ### Recognition Cues
@@ -267,7 +267,7 @@ The technique carries significant injury risk due to simultaneous compression of
 
 - Use two-on-one grip fighting to strip foot control, then push off the attacker's hips and extract the trapped leg entirely from the entanglement
 
-- Roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs
+- Before the lock closes, roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs
 
 
 </section>

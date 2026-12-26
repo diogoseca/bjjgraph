@@ -65,7 +65,7 @@ description: "Leg Extraction from Cross Ashi starts by straightening your trappe
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Cross Ashi",
-  "description": "Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by clearing the opponent's outside leg cross to collapse the wedge, stripping the heel grip, then withdrawing the trapped leg to recover open guard.",
+  "description": "Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by stripping the heel grip, clearing the opponent's outside leg cross to collapse the wedge, then withdrawing the trapped leg to recover open guard.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -83,7 +83,7 @@ description: "Leg Extraction from Cross Ashi starts by straightening your trappe
 
 <section id="overview" class="content-section">
 
-**Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by clearing the opponent's outside leg cross to collapse the wedge, stripping the heel grip, then withdrawing the trapped leg to recover open guard.**
+**Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by stripping the heel grip, clearing the opponent's outside leg cross to collapse the wedge, then withdrawing the trapped leg to recover open guard.**
 
 Leg Extraction from Cross Ashi-Garami is a systematic defensive escape designed to free the trapped leg from the opponent's crossed leg entanglement and recover to open guard. Unlike escaping standard ashi garami where the opponent's legs run parallel, cross ashi features the top player's legs crossing over each other around the trapped limb, creating a figure-four-like structure that demands a specific clearing sequence targeting the outside cross first. The crossed configuration generates a wedge effect that prevents simple linear withdrawal, making the extraction mechanically distinct from other leg entanglement escapes.
 

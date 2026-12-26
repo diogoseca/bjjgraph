@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Hindulotine Attacker | BJJ Submission Guide | BJJ Graph"
-description: "High Elbow Guillotine from Hindulotine (attacker): Control the lowered head with a stable base before seeking the finishing grip. Place the choking forearm beside the neck without pulling the head into extension."
+description: "The High Elbow Guillotine from Hindulotine asks you to control the lowered head first. Set the neck arm, join hands, then lift the support elbow high."
 ---
 
 
@@ -45,13 +45,13 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
     {
       "@type": "HowToStep",
       "name": "Close the enclosure",
-      "text": "Adjust body position and elbow connection gradually rather than cranking the neck upward.",
+      "text": "Adjust body position and elbow connection gradually rather than cranking the neck upward. When both sides of the neck are closed, keep the elbow at that height and wait.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Release the grip",
-      "text": "Open the hands and remove all neck pressure on the first stop signal.",
+      "text": "Open the hands and remove all neck pressure at the first stop signal, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Hindulotine Attacker",
-  "description": "High Elbow Guillotine from Hindulotine (attacker): Control the lowered head with a stable base before seeking the finishing grip. Place the choking forearm beside the neck without pulling the head into extension.",
+  "description": "The High Elbow Guillotine from Hindulotine asks you to control the lowered head first. Set the neck arm, join hands, then lift the support elbow high.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -313,8 +313,8 @@ Raise the elbow through available space, never by wrenching the shoulder or neck
 2. **Seat the neck-wrapping arm**: Place the choking forearm beside the neck without pulling the head into extension.
 3. **Connect the support hand**: Close the hand connection while leaving space during the learning drill.
 4. **Raise the support elbow**: Bring the supporting elbow over the shoulder through a comfortable arm path.
-5. **Close the enclosure**: Adjust body position and elbow connection gradually rather than cranking the neck upward.
-6. **Release the grip**: Open the hands and remove all neck pressure on the first stop signal.
+5. **Close the enclosure**: Adjust body position and elbow connection gradually rather than cranking the neck upward. When both sides of the neck are closed, keep the elbow at that height and wait.
+6. **Release the grip**: Open the hands and remove all neck pressure at the first stop signal, or if they go limp or quiet.
 
 
 </section>

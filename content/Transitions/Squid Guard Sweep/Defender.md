@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Squid Guard Sweep effectively. Learn recognition cues, counter techniques, and defensive positioning to neutralize lapel-based sweeps and maintain top position."
+description: "The Squid Guard Sweep works through the lapel around your leg. Unwrap it with both hands, stay upright with a hand free to post, or backstep out of the hook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Squid Guard Sweep effectively. Learn recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Sweep Defender",
-  "description": "Defend against the Squid Guard Sweep effectively. Learn recognition cues, counter techniques, and defensive positioning to neutralize lapel-based sweeps and maintain top position.",
+  "description": "The Squid Guard Sweep works through the lapel around your leg. Unwrap it with both hands, stay upright with a hand free to post, or backstep out of the hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

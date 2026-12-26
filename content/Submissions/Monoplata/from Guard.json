@@ -212,7 +212,7 @@
       {
         "step_number": 6,
         "action": "Apply the finish with rotational pressure",
-        "description": "Slowly squeeze your figure-four legs together while simultaneously extending your hips slightly away from the opponent. This creates a powerful rotational force on their shoulder joint. The pressure should come from the combination of your leg squeeze and the leverage created by your body position. Apply pressure EXTREMELY slowly over 5-7 seconds, giving your partner ample time to tap. The submission attacks the shoulder through external rotation and compression of the joint capsule.",
+        "description": "Slowly squeeze your figure-four legs together while simultaneously extending your hips slightly away from the opponent. This creates a powerful rotational force on their shoulder joint. The pressure should come from the combination of your leg squeeze and the leverage created by your body position. Apply pressure EXTREMELY slowly over 5-7 seconds, and at firm resistance hold there and wait for the tap. The submission attacks the shoulder through external rotation and compression of the joint capsule.",
         "timing": "5-7 seconds minimum for full pressure application"
       }
     ],
@@ -226,7 +226,7 @@
       {
         "counter": "Rolling forward to relieve shoulder pressure",
         "effectiveness": "Medium",
-        "your_response": "Use your free leg to block their far hip and prevent the roll. If they commit fully to the roll, follow them over and maintain the lock, or transition to a mounted position with arm control.",
+        "your_response": "Use your free leg to block their far hip and prevent the roll. If they commit fully to the roll, follow them over with the lock closed but without pushing your hips, or transition to a mounted position with arm control.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -304,13 +304,13 @@
       {
         "phase": "Phase 4: Specific Training and Live Application",
         "focus": "Live application from guard with full resistance",
-        "description": "Begin from closed guard or open guard with full resistance. Integrate the monoplata into your regular guard attack chains alongside triangles, armbars, and omoplatas. Apply finishing pressure progressively (never exceeding 70% in training) with emphasis on recognizing when all control points are established before committing to the finish. Track success rate and identify which entries work best against different body types and defensive styles."
+        "description": "Begin from closed guard or open guard with full resistance. Integrate the monoplata into your regular guard attack chains alongside triangles, armbars, and omoplatas. Apply finishing pressure progressively, never further than the first firm resistance, with emphasis on recognizing when all control points are established before committing to the finish. Track success rate and identify which entries work best against different body types and defensive styles."
       }
     ],
     "flashcards": [
       {
         "question": "What is the minimum time to apply finishing pressure on the monoplata in training?",
-        "answer": "You should take a minimum of 5-7 seconds to apply finishing pressure in training. This extremely slow application allows your partner ample time to recognize the danger and tap, preventing serious shoulder injuries. Competition pace should never be used in training for shoulder locks due to the high injury risk.",
+        "answer": "You should take a minimum of 5-7 seconds to apply finishing pressure. This extremely slow application allows your partner ample time to recognize the danger and tap, preventing serious shoulder injuries. A fast finish should never be used for shoulder locks, in competition either, due to the high injury risk.",
         "safety_critical": true,
         "answer_line": "Minimum 5-7 seconds, slow",
         "distractors": {
@@ -370,7 +370,7 @@
       },
       {
         "question": "What should you do if your opponent begins to roll forward to escape the monoplata?",
-        "answer": "You should use your free leg to block their far hip and prevent the roll. If they have already committed fully to rolling forward, you can choose to follow them over while maintaining your figure-four lock, or release the submission and transition to a more advantageous position. Never try to hold them in place purely through the shoulder lock as this can cause injury. The key is using your free leg as a blocking tool before they build momentum for the roll.",
+        "answer": "You should use your free leg to block their far hip and prevent the roll. If they have already committed fully to rolling forward, you can choose to follow them over with your figure-four closed but without pushing your hips, or release the submission and transition to a more advantageous position. Never try to hold them in place purely through the shoulder lock as this can cause injury. The key is using your free leg as a blocking tool before they build momentum for the roll.",
         "safety_critical": false,
         "answer_line": "Block far hip with free leg",
         "distractors": {
@@ -445,7 +445,7 @@
       },
       {
         "question": "How do you adjust the finish when facing an opponent with exceptional shoulder flexibility?",
-        "answer": "Against flexible opponents, the standard finish may not generate enough pressure. Adjust by: (1) increasing the perpendicular angle slightly past 90 degrees to create more rotation, (2) driving your hips further away from their body to extend the lever arm, (3) using both hands to push their shoulder toward their head while squeezing, (4) considering the inverted monoplata variation which attacks from a different angle, or (5) transitioning to a combination attack where the monoplata sets up a triangle or back take rather than forcing the tap.",
+        "answer": "Do not press harder. A flexible shoulder reaches its first resistance later, so go there slowly and hold, as with everybody else. If the arm still turns freely, adjust slowly by: (1) increasing the perpendicular angle slightly past 90 degrees to create more rotation, (2) driving your hips further away from their body to extend the lever arm, (3) using both hands to push their shoulder toward their head while squeezing, (4) considering the inverted monoplata variation which attacks from a different angle, or (5) transitioning to a combination attack where the monoplata sets up a triangle or back take rather than forcing the tap.",
         "safety_critical": false,
         "answer_line": "Increase angle, extend hips",
         "distractors": {
@@ -562,7 +562,7 @@
       },
       {
         "action": "Roll forward over your trapped shoulder to relieve pressure and scramble",
-        "when_to_use": "As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip",
+        "when_to_use": "As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip, and only before their hips push; after that, tap",
         "targets_outcome": "Side Control/Bottom",
         "if_successful": "You escape the submission angle and can scramble to top position or at minimum reset to open guard top",
         "risk": "High risk - the roll can increase shoulder torque if the attacker follows and maintains the figure-four through the roll"

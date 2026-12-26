@@ -152,7 +152,7 @@ As one of the first throws taught in traditional judo, Osoto Gari has crossed in
 
 - Control opponent's upper body with strong collar and sleeve grips before attempting the throw
 
-- Drive opponent's weight onto their back leg by pulling them forward and slightly to the side
+- Drive opponent's weight onto their back leg by breaking their balance backward and slightly to the side
 
 - Reap the weighted leg with your entire leg, not just your foot, using a sweeping motion from hip to heel
 

@@ -266,9 +266,9 @@ The technique has become a staple in modern BJJ competition, with the Anaconda-t
 
 - Move your hips away from your opponent's chest to reduce the driving pressure that tightens the figure-four grip
 
-- Never remain static under Anaconda control - constant defensive movement prevents your opponent from settling into the finishing position
+- Never remain static under Anaconda control - constant defensive movement prevents your opponent from settling into the finishing position; once the choke is closed, stop and tap
 
-- If the figure-four is locked and the roll is initiated, focus on surviving the transition and attacking the grip during the positional chaos of the roll
+- If the figure-four is locked and the roll begins, go with it and do not fight the grip on the way; as soon as both sides of your neck are pressed, tap
 
 
 ### Recognition Cues
@@ -294,7 +294,7 @@ The technique has become a staple in modern BJJ competition, with the Anaconda-t
 
 - Hand fight the choking wrist with your free hand to create neck space, then drive forward to posture up and disengage from front headlock
 
-- If rolled to the finishing position, bridge explosively toward opponent while attacking their grip with both hands, then scramble to top position or guard
+- If rolled to the finishing position, bridge toward opponent once while attacking their grip with both hands, then scramble to top position or guard; if the choke stays closed, tap
 
 
 </section>

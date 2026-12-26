@@ -69,7 +69,7 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
       "name": "Kesa Gatame, Kimura figure-four set: what do you do to stop rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: straighten arm forcefully or turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe."
+        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe."
       }
     },
     {
@@ -326,7 +326,7 @@ Partner initiates Kimura setup from Kesa Gatame at slow speed. Defender practice
 Partner releases head control for the grip change. Defender practices bridging into opponent during this window and recovering guard. Start cooperative with 15 reps, then add progressive resistance. Focus on timing the bridge to the exact moment of head release.
 
 **Phase 3: Full Defense Flow Under Resistance** - Chaining defensive responses against full-speed Kimura attacks from Kesa Gatame
-Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early.
+Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early. The partner closes and turns slowly in every round.
 
 
 

@@ -67,7 +67,7 @@ description: "Defending the Loop Choke from Half Guard means guarding your colla
       "name": "Loop Choke from Half Guard: when do you tap instead of keep escaping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission."
+        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. Always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission."
       }
     },
     {

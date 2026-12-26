@@ -132,7 +132,7 @@
   ],
   "attacker": {
     "name": "Calf Slicer from Saddle Attacker",
-    "description": "Step-by-step guide to finishing the calf slicer from saddle position including setup, grip mechanics, common counters, and training progressions for advanced grapplers.",
+    "description": "For the Calf Slicer from Saddle, check your shin behind their knee and move both hands from heel to foot. Fold the leg, then lock a figure four on the foot.",
     "overview": "Attacking with the calf slicer from saddle requires understanding how the saddle's perpendicular alignment creates a natural fulcrum point behind the opponent's knee. Your shin, already threaded through the leg entanglement, becomes the compression surface while your hands control the opponent's foot to fold their lower leg. The key tactical advantage is that this attack emerges directly from heel hook defense—when opponents rotate their knee inward to hide the heel, they expose the calf slicer configuration. Mastering the transition between heel hook threat and calf slicer attack transforms your saddle into a multi-layered submission system where every defensive action by your opponent opens a new finishing pathway.",
     "key_principles": [
       "Use the saddle's existing leg entanglement as your compression fulcrum rather than fighting to create a new wedge point",
@@ -183,7 +183,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive finishing compression",
-        "description": "With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly in training and listen for the tap signal. Release immediately upon any tap.",
+        "description": "With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly, and at firm resistance hold there and wait for the tap. Release immediately upon any tap.",
         "timing": "3-5 seconds minimum, apply slowly"
       }
     ],
@@ -191,7 +191,7 @@
       {
         "counter": "Straightening the trapped leg to remove compression angle",
         "effectiveness": "High",
-        "your_response": "Increase hip pressure forward and pull the foot more aggressively toward your chest before they achieve full extension. If they create partial extension, transition back to heel hook attack on the now-exposed heel.",
+        "your_response": "Increase hip pressure forward and pull the foot more firmly toward your chest before they achieve full extension. If they create partial extension, transition back to heel hook attack on the now-exposed heel.",
         "targets_outcome": "Saddle/Top"
       },
       {
@@ -325,7 +325,7 @@
       },
       {
         "question": "Saddle calf slicer: they start straightening the trapped leg—what adjustment stops the escape?",
-        "answer": "Drive your hips forward aggressively into their thigh to counter their extension force. Simultaneously pull their foot harder toward your chest. If they achieve partial extension, you have two options: increase hip drive to re-bend the leg, or abandon the calf slicer and immediately transition to a heel hook attack since their straightening motion re-exposes the heel. Never fight a losing battle against leg extension when the heel hook is available.",
+        "answer": "Drive your hips forward steadily into their thigh to counter their extension force. Simultaneously pull their foot harder toward your chest. If they achieve partial extension, you have two options: increase hip drive to re-bend the leg, or abandon the calf slicer and immediately transition to a heel hook attack since their straightening motion re-exposes the heel. Never fight a losing battle against leg extension when the heel hook is available.",
         "safety_critical": false,
         "answer_line": "Drive hips, or switch to heel hook",
         "distractors": {

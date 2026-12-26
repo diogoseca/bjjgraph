@@ -21,7 +21,7 @@ description: "A High Elbow Guillotine from Front Headlock starts by pulling guar
     {
       "@type": "HowToStep",
       "name": "Confirm grip and pull guard from front headlock",
-      "text": "From front headlock top, verify your guillotine grip is locked with the blade of your forearm under opponent's chin. Pull guard by sitting back and wrapping your legs around their torso, transitioning into Hindulotine. Your hips should angle at approximately 45-90 degrees to their spine as you settle, creating the rotational base needed for the high elbow finish.",
+      "text": "From front headlock top, verify your guillotine grip is locked with the blade of your forearm under opponent's chin. Pull guard by sitting back and wrapping your legs around their torso, transitioning into Hindulotine. Do not squeeze while you sit: their neck comes down with you. Your hips should angle at approximately 45-90 degrees to their spine as you settle, creating the rotational base needed for the high elbow finish.",
       "position": 1
     },
     {
@@ -39,7 +39,7 @@ description: "A High Elbow Guillotine from Front Headlock starts by pulling guar
     {
       "@type": "HowToStep",
       "name": "Rotate hips to feed the angle",
-      "text": "Simultaneously rotate your hips further toward your choking side to create additional space for elbow elevation. This hip rotation naturally feeds the elbow higher while increasing the rotational torque on the opponent's neck. The hip and elbow work as a unified system—one cannot achieve full finishing position without the other.",
+      "text": "Simultaneously rotate your hips further toward your choking side to create additional space for elbow elevation. This hip rotation naturally feeds the elbow higher. Turn slowly and stay with their body: the neck is pressed at the sides, not twisted. The hip and elbow work as a unified system—one cannot achieve full finishing position without the other.",
       "position": 4
     },
     {
@@ -56,8 +56,8 @@ description: "A High Elbow Guillotine from Front Headlock starts by pulling guar
     },
     {
       "@type": "HowToStep",
-      "name": "Complete finish with full extension",
-      "text": "Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. The steep angle forces compression directly on both carotid arteries simultaneously, producing rapid blood flow restriction. If the opponent has not tapped within 5 seconds of full pressure, hold position and make micro-adjustments to the elbow height and hip angle rather than increasing force explosively.",
+      "name": "Complete the finish slowly and hold",
+      "text": "Bring your hips forward slowly while maintaining the elevated elbow angle, without turning your trunk against their neck. Once both sides of the neck are closed, hold and add nothing. If they are still fighting after about 5 seconds, the choke is not closed: correct the elbow height and the hip angle rather than increasing force. Let go at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "A High Elbow Guillotine from Front Headlock starts by pulling guar
       "name": "They posture up during your elbow elevation — what adjustment prevents the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tighten your legs immediately to pull their hips back toward you, breaking their posture base. Simultaneously, accelerate the elbow elevation because the high elbow position actually becomes tighter as the opponent extends upward—their posture attempt drives their neck into the elevated forearm blade. Pull your elbow toward your opposite hip while your legs pull their hips forward, creating opposing forces that prevent the posture recovery."
+        "text": "Tighten your legs immediately to pull their hips back toward you, breaking their posture base. Simultaneously, keep your elbow where it is: the high elbow position becomes tighter by itself as the opponent extends upward, because their posture attempt drives their neck into the elevated forearm blade. Do not speed up or squeeze harder while they rise. When their posture is broken again, raise the elbow on slowly."
       }
     }
   ]
@@ -263,7 +263,7 @@ Executing the High Elbow Guillotine from Front Headlock requires precise coordin
 - Drive finishing pressure through core rotation and hip extension, not by squeezing with the arms
 - Maintain constant chest-to-back connection with your opponent to prevent the space creation that relieves choking pressure
 - Control opponent's near-side arm to prevent defensive framing that would open space under the choke
-- Time the elbow elevation with the squeeze—raise the elbow and tighten simultaneously for maximum effect
+- Raise the elbow first, then tighten slowly
 
 
 </section>
@@ -291,13 +291,13 @@ Executing the High Elbow Guillotine from Front Headlock requires precise coordin
 
 <p class="section-subtitle">How do you execute High Elbow Guillotine from Front Headlock step by step?</p>
 
-1. **Confirm grip and pull guard from front headlock**: From front headlock top, verify your guillotine grip is locked with the blade of your forearm under opponent's chin. Pull guard by sitting back and wrapping your legs around their torso, transitioning into Hindulotine. Your hips should angle at approximately 45-90 degrees to their spine as you settle, creating the rotational base needed for the high elbow finish. (Timing: 1-2 seconds)
+1. **Confirm grip and pull guard from front headlock**: From front headlock top, verify your guillotine grip is locked with the blade of your forearm under opponent's chin. Pull guard by sitting back and wrapping your legs around their torso, transitioning into Hindulotine. Do not squeeze while you sit: their neck comes down with you. Your hips should angle at approximately 45-90 degrees to their spine as you settle, creating the rotational base needed for the high elbow finish. (Timing: 1-2 seconds)
 2. **Reinforce grip for elbow elevation**: Use your free hand to reinforce the choking grip by cupping your choking hand's fist or grabbing your own wrist. This reinforcement prevents the grip from sliding or loosening as you begin raising the elbow. The grip must be solid before you change the angle—any slack here will be exploited by your opponent. (Timing: 1 second)
 3. **Elevate choking elbow above shoulder line**: Begin walking your choking elbow upward past your opponent's shoulder line. The elbow should travel in an arc toward the ceiling rather than pulling laterally. As the elbow rises, the forearm blade naturally wedges deeper under the chin at a steeper angle, creating the characteristic high elbow compression that distinguishes this variation. (Timing: 1-2 seconds)
-4. **Rotate hips to feed the angle**: Simultaneously rotate your hips further toward your choking side to create additional space for elbow elevation. This hip rotation naturally feeds the elbow higher while increasing the rotational torque on the opponent's neck. The hip and elbow work as a unified system—one cannot achieve full finishing position without the other. (Timing: Simultaneous with step 3)
+4. **Rotate hips to feed the angle**: Simultaneously rotate your hips further toward your choking side to create additional space for elbow elevation. This hip rotation naturally feeds the elbow higher. Turn slowly and stay with their body: the neck is pressed at the sides, not twisted. The hip and elbow work as a unified system—one cannot achieve full finishing position without the other. (Timing: Simultaneous with step 3)
 5. **Lock legs and prevent escape**: Tighten your closed guard or reposition your butterfly hooks to prevent your opponent from posturing up or circling away from the choke. Your legs must absorb and redirect their escape attempts while your upper body focuses entirely on the finishing mechanics. Pull their hips toward you with your legs as you extend your own hips forward. (Timing: Continuous)
 6. **Apply progressive finishing squeeze**: Begin the finishing squeeze by pulling your choking elbow toward your opposite hip while simultaneously extending your hips forward into your opponent's neck. This creates a scissoring action between the elevated elbow and your hip pressure. The compound force compresses both carotid arteries. Apply pressure progressively over 3-5 seconds, monitoring constantly for tap signals. (Timing: 3-5 seconds)
-7. **Complete finish with full extension**: Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. The steep angle forces compression directly on both carotid arteries simultaneously, producing rapid blood flow restriction. If the opponent has not tapped within 5 seconds of full pressure, hold position and make micro-adjustments to the elbow height and hip angle rather than increasing force explosively. (Timing: 2-5 seconds to tap)
+7. **Complete the finish slowly and hold**: Bring your hips forward slowly while maintaining the elevated elbow angle, without turning your trunk against their neck. Once both sides of the neck are closed, hold and add nothing. If they are still fighting after about 5 seconds, the choke is not closed: correct the elbow height and the hip angle rather than increasing force. Let go at once at the tap, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -321,9 +321,9 @@ Executing the High Elbow Guillotine from Front Headlock requires precise coordin
 
 <p class="section-subtitle">How might your opponent defend against High Elbow Guillotine from Front Headlock?</p>
 
-- **Posture recovery and head extraction—opponent drives their head upward and back to create space and pull their chin free** (Effectiveness: High) - Your Response: Tighten your legs immediately and pull opponent's posture back down while raising your hips to follow their upward movement. If they begin to posture, the high elbow makes the choke tighter as they extend—squeeze harder during their posture attempt rather than chasing with your body. → Leads to [[Positions/Front Headlock]]
-- **Von Flue shoulder pressure—opponent drives their shoulder into your neck to create a counter-choke while you hold the guillotine from bottom** (Effectiveness: Medium) - Your Response: Angle your hips further away from the shoulder pressure side and maintain closed guard to prevent them from settling their weight. The Hindulotine hip angle naturally reduces Von Flue effectiveness because your neck is not flat on the mat. If pressure intensifies, sweep to mount while maintaining the grip. → Leads to [[Positions/Closed Guard]]
-- **Guard pass to side control—opponent works to pass your guard laterally to relieve the choking angle and achieve top position** (Effectiveness: Medium) - Your Response: Maintain closed guard or active butterfly hooks to prevent the pass. If they commit significant energy to passing, use their lateral movement to sweep them with the guillotine still locked, finishing from mount. Their passing energy becomes your sweep energy. → Leads to [[Positions/Closed Guard]]
+- **Posture recovery and head extraction—opponent drives their head upward and back to create space and pull their chin free** (Effectiveness: High) - Your Response: Tighten your legs immediately and pull opponent's posture back down while raising your hips to follow their upward movement. If they begin to posture, the high elbow makes the choke tighter as they extend—so hold it as it is during their posture attempt and squeeze no harder. → Leads to [[Positions/Front Headlock]]
+- **Von Flue shoulder pressure—opponent drives their shoulder into your neck to create a counter-choke while you hold the guillotine from bottom** (Effectiveness: Medium) - Your Response: Angle your hips further away from the shoulder pressure side and maintain closed guard to prevent them from settling their weight. The Hindulotine hip angle naturally reduces Von Flue effectiveness because your neck is not flat on the mat. If pressure intensifies, sweep to mount with the grip closed but not squeezed, or let go. → Leads to [[Positions/Closed Guard]]
+- **Guard pass to side control—opponent works to pass your guard laterally to relieve the choking angle and achieve top position** (Effectiveness: Medium) - Your Response: Maintain closed guard or active butterfly hooks to prevent the pass. If they commit significant energy to passing, use their lateral movement to sweep them, without squeezing on the way, and finish slowly from mount. Their passing energy becomes your sweep energy. → Leads to [[Positions/Closed Guard]]
 - **Arm frame against the choking arm—opponent wedges their forearm between your choking arm and their neck to create space** (Effectiveness: Medium) - Your Response: The high elbow position makes this frame less effective than against a standard guillotine because the steep angle pins the frame against the neck. If they establish the frame, consider transitioning to a darce choke by threading your choking arm across and under their framing arm. → Leads to [[Positions/Front Headlock]]
 
 

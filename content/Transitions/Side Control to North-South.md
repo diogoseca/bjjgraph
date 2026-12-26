@@ -65,7 +65,7 @@ description: "Side Control to North-South walks your feet around their head whil
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Side Control to North-South",
-  "description": "Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to a head-to-head pin that opens kimuras, chokes, and armbars.",
+  "description": "Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to an in-line pin that opens kimuras, chokes, and armbars.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -83,9 +83,9 @@ description: "Side Control to North-South walks your feet around their head whil
 
 <section id="overview" class="content-section">
 
-**Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to a head-to-head pin that opens kimuras, chokes, and armbars.**
+**Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to an in-line pin that opens kimuras, chokes, and armbars.**
 
-The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while rotating your body perpendicular to your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options.
+The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while rotating your body in line with your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options.
 
 Unlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely by changing the angle of engagement. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Their defensive motion provides the momentum and timing window that makes the transition seamless rather than forced.
 
@@ -174,7 +174,7 @@ Understanding when to transition versus when to maintain Side Control is critica
 
 - **Slide head and chest across opponent's torso**: As your feet walk around, slide your head and chest across opponent's torso toward their far hip. Ma...
 
-- **Complete rotation to perpendicular alignment**: Complete the circular walk until you are perpendicular to your opponent with your head near their hi...
+- **Complete rotation to in-line alignment**: Complete the circular walk until you are in line with your opponent with your head near their hips a...
 
 - **Secure arm control in North-South**: Immediately secure control of one or both arms in North-South position. Common grips include double ...
 

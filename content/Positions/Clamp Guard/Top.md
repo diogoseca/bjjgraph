@@ -4,7 +4,7 @@
 
 ---
 title: "Clamp Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Escape Clamp Guard in BJJ. Complete guide for the trapped passer to defend the clamp, extract the arm, posture up, and stack-pass to side control. Effective no-gi."
+description: "Clamp Guard Top has your arm trapped between their legs, a shin across your bicep. Keep your spine straight, win back the wrist and circle the elbow free."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Escape Clamp Guard in BJJ. Complete guide for the trapped passer t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clamp Guard Top",
-  "description": "Escape Clamp Guard in BJJ. Complete guide for the trapped passer to defend the clamp, extract the arm, posture up, and stack-pass to side control. Effective no-gi.",
+  "description": "Clamp Guard Top has your arm trapped between their legs, a shin across your bicep. Keep your spine straight, win back the wrist and circle the elbow free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

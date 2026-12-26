@@ -1,4 +1,4 @@
-// Mutants of the introduction's draw and events (v1.427.0): each is applied to a copy of neural/src/intro-draw.src.js and
+// Mutants of the introduction's draw and events (v1.430.0): each is applied to a copy of neural/src/intro-draw.src.js and
 // tests/intro_draw.test.mjs is run on it. A mutant is killed only if the test it NAMES is red; the copy unchanged must be green.
 //   node tests/artifacts/intro_draw_mutants.mjs [words of a name]     (two at a time; nothing in the tree is touched)
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";

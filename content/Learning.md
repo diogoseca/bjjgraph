@@ -213,7 +213,7 @@ Level up your BJJ with strategy, training methods, and competition tactics. Lear
 
 ### [[Learning/Asymmetric Warfare|Choose the exchange]]
 
-Choose BJJ exchanges that suit the skills you can actually reach and use. Test your read of a partner, plan an entry, and change course when the matchup demands it.
+Asymmetric Warfare means choosing exchanges that fit your practiced skills. Change the distance, the side you pass toward or the guard connection you offer.
 
 ### [[Learning/BJJ For Beginners Roadmap|Your first useful steps in BJJ]]
 
@@ -237,7 +237,7 @@ Connect BJJ study to live practice by naming a positional cue, choosing a respon
 
 ### [[Learning/Defend With Purpose|Give your defense a next step]]
 
-Turn frames and grip fights into progress toward an escape. Learn to choose a reachable next position, protect it, and recognize when stopping is the right response.
+To Defend With Purpose is to answer the immediate threat and keep a next step in reach. Free an elbow, turn onto a side or stop a hand reaching your neck.
 
 ### [[Learning/Double Down on Strengths|Build around a reliable game]]
 
@@ -249,7 +249,7 @@ Use purposeful grips, frames, and weight shifts in BJJ to reduce repeated effort
 
 ### [[Learning/Funneling|Narrow their options]]
 
-Use grips and position to limit a partner’s useful choices without assuming a forced reaction. Practice one clear route and keep control when a different answer appears.
+Funneling uses grips, angle and body position to make some of an opponent's choices difficult. Keep a useful response ready for the choices that remain.
 
 ### [[Learning/Investing in Loss|Make a bad round useful]]
 
@@ -257,27 +257,27 @@ Turn a difficult BJJ round into useful practice by finding an earlier decision, 
 
 ### [[Learning/Layers of Guard|Keep a barrier between you]]
 
-Understand how feet, knees, and arm frames protect your guard at different distances, then practice replacing a lost barrier before the passer controls your torso.
+The Layers of Guard are the barriers between a passer and your torso: feet and shins, knees and arm frames. When a foot is cleared, use what still works.
 
 ### [[Learning/Mask Your Intentions|Hide the next attack]]
 
-Build attacks that share grips and starting movements so your next choice is harder to read. Use credible threats, controlled changes, and a clear positional fallback.
+Mask Your Intentions by starting an attack with grips and movements that also support another option. Notice the signal you give before a favorite move.
 
 ### [[Learning/Path of Least Resistance|Work around the defense]]
 
-Choose a new angle or target when a BJJ attack meets a strong barrier. Learn what to keep, what to change, and when rebuilding control is better than switching moves.
+The Path of Least Resistance looks for a better angle or target when a defense blocks one route. Move around a stiff frame, remove it or restore balance.
 
 ### [[Learning/Pattern Interrupts|Change the rhythm]]
 
-Use a measured pause, a direction change, or a different entry to test a familiar response. Keep your position sound and judge the change by what it actually opens.
+Pattern Interrupts change the rhythm or order of a familiar entry to expose an opening. Surprise is only useful if the new position gives you something.
 
 ### [[Learning/Phases of Guard|Know what your guard needs]]
 
-Work out when to build connections, attack, or recover your guard. Use concrete cues and positional rounds to change priorities before a pass settles into a pin.
+The Phases of Guard are making connections, attacking with them and recovering them when a pass threatens. Use them to choose your next job in a round.
 
 ### [[Learning/Phases of Passing|Finish the pass you started]]
 
-Break down a guard pass into clearing connections, moving beyond the legs, and settling control. Find where your passes fail and practice that part of the exchange.
+The Phases of Passing are clearing connections, getting beyond the legs and settling control that survives the first escape. They help diagnose a stalled pass.
 
 ### [[Learning/Position Over Submission|Keep control while you attack]]
 
@@ -301,11 +301,11 @@ Static vs Dynamic Control is about holding top position. You practice settling a
 
 ### [[Learning/Technique Chaining|Connect your attacks]]
 
-Build short BJJ combinations around real defensive cues and shared controls. Practice the handoff between actions, including how to stop when the next move is unavailable.
+Technique Chaining links an attack to a follow-up through a defensive cue and shared controls. Practice the handoff: which grip stays and which one changes.
 
 ### [[Learning/Timing Windows|Recognize the opening]]
 
-Find usable moments during a grip change, weight shift, or transition. Practice recognizing when an opening begins and ends without relying on speed or a lucky guess.
+Timing Windows are temporary changes in balance, contact or position that make an action available. A knee lifts, or a hand leaves its post, and it opens.
 
 ### [[Learning/Training Intensity|Choose the right pace]]
 

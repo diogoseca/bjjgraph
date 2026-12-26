@@ -199,7 +199,7 @@ The heel hook from ushiro ashi-garami attacks the knee joint through rotational 
 
 - **Applying explosive or jerking rotational force rather than slow progressive pressure**
   - Consequence: Extreme risk of catastrophic knee injury to training partner as ligaments fail without adequate pain warning, and loss of control over the finishing sequence
-  - Correction: Apply rotation progressively over 2-4 seconds through controlled body rotation, pausing frequently to allow the opponent time to recognize danger and tap
+  - Correction: Turn slowly, over at least 5-7 seconds, with your whole body. Stop as soon as the slack is gone, hold there and wait for the tap
 
 - **Lifting hips away from the opponent's trapped leg to reach for heel grips at distance**
   - Consequence: Creates space that allows the opponent to complete their inversion escape or counter-entangle, losing the position entirely during the grip attempt
@@ -267,7 +267,7 @@ The heel hook from ushiro ashi-garami attacks the knee joint through rotational 
 **Standard Heel Hook from Established Ushiro**: The primary variation where the attacker has already established stable ushiro ashi-garami control and methodically works to expose the heel, secure the finishing grip, and apply controlled rotational force. Emphasis on positional stability before submission attempt. (When to use: When you have followed your opponent's inversion and established stable ushiro control with both legs locked in the reversed figure-four configuration.)
 
 
-**Catch Heel Hook During Inversion Transition**: An opportunistic variation where the attacker catches the heel hook during the opponent's inversion escape attempt, capitalizing on the momentary heel exposure that occurs as the defender rotates through the ushiro configuration. Requires excellent timing and grip speed. (When to use: When the opponent begins inverting from outside ashi-garami and their heel becomes temporarily exposed during the rotational transition before they can establish defensive hand positioning.)
+**Catch Heel Hook During Inversion Transition**: An opportunistic variation where the attacker catches the heel hook during the opponent's inversion escape attempt, capitalizing on the momentary heel exposure that occurs as the defender rotates through the ushiro configuration. Take only the grip while they turn, and turn the heel slowly once they lie still: their own turn already loads the knee. (When to use: When the opponent begins inverting from outside ashi-garami and their heel becomes temporarily exposed during the rotational transition before they can establish defensive hand positioning.)
 
 
 **Compact Body Lock Heel Hook**: A high-control variation where the attacker pulls their entire upper body tight against the opponent's trapped leg, using a body lock configuration around the lower leg to isolate the heel before applying rotation. Sacrifices some rotational range for superior control against strong grip fighters. (When to use: Against opponents with strong grip fighting who consistently strip standard heel hook grips, or when the reversed orientation makes maintaining distance-based control difficult.)

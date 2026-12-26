@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Buggy Choke Attacker | BJJ Submission Guide | BJJ Graph"
-description: "The bottom player finishes from the established Buggy arm-and-leg loop beneath side control, using controlled choke pressure and releasing immediately at any signal."
+description: "For the Buggy Choke under side control, check that your loop holds their head and one arm. Keep the raised leg supported by your hip angle, then squeeze."
 ---
 
 
@@ -39,7 +39,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
     {
       "@type": "HowToStep",
       "name": "Apply controlled pressure",
-      "text": "Take up the choke pressure gradually with a cooperative partner and qualified supervision.",
+      "text": "Take up the choke pressure gradually with a cooperative partner and qualified supervision. When the loop is closed on both sides of the neck, keep the leg and the arms as they are and wait for the signal; if they go limp or quiet, open the loop without one.",
       "position": 4
     },
     {
@@ -124,7 +124,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Buggy Choke Attacker",
-  "description": "The bottom player finishes from the established Buggy arm-and-leg loop beneath side control, using controlled choke pressure and releasing immediately at any signal.",
+  "description": "For the Buggy Choke under side control, check that your loop holds their head and one arm. Keep the raised leg supported by your hip angle, then squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -274,7 +274,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 1. **Identify the holder**: Begin underneath side control with your same-side arm and leg forming the Buggy loop around the opponent's head and one arm.
 2. **Check the enclosure**: Confirm the head-and-one-arm enclosure before adding pressure; side-control contact alone is not the choke.
 3. **Support the leg**: Keep the raised leg supported by a comfortable hip angle rather than pulling the foot against a fixed knee.
-4. **Apply controlled pressure**: Take up the choke pressure gradually with a cooperative partner and qualified supervision.
+4. **Apply controlled pressure**: Take up the choke pressure gradually with a cooperative partner and qualified supervision. When the loop is closed on both sides of the neck, keep the leg and the arms as they are and wait for the signal; if they go limp or quiet, open the loop without one.
 5. **Recognize interruption**: An interrupted finish may leave the Buggy loop intact; complete loop loss returns you to Side Control/Bottom.
 6. **Release at a signal**: Release immediately at a hand tap, foot tap, verbal signal or distress, then free the head and arm without forcing the knee.
 

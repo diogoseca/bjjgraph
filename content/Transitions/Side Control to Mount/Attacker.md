@@ -39,13 +39,13 @@ description: "Side Control to Mount depends on timing. Hold their near arm, move
     {
       "@type": "HowToStep",
       "name": "Step near leg over",
-      "text": "Bring your near-side knee (the one closest to opponent's head) up and step it over opponent's body in a wide arc, clearing any defensive frames. Your knee should travel over their chest and land on the opposite side of their body, positioning for mount. Maintain heavy shoulder pressure throughout this movement to prevent them creating space or turning away.",
+      "text": "Bring your near-side knee (the one closest to opponent's hips) up and step it over opponent's body in a wide arc, clearing any defensive frames. Your knee should travel over their belly and land on the opposite side of their body, positioning for mount. Maintain heavy shoulder pressure throughout this movement to prevent them creating space or turning away.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Establish mount base",
-      "text": "As your first leg clears to the opposite side, immediately bring your second leg over, establishing mount position with both knees tight to opponent's sides. Your weight should be distributed forward with hips low and chest maintaining pressure on opponent's sternum. Knees should be pinched inward creating maximum control and preventing hip escape.",
+      "text": "As your first leg clears to the opposite side, immediately bring your second knee in tight on the near side, establishing mount position with both knees tight to opponent's sides. Your weight should be distributed forward with hips low and chest maintaining pressure on opponent's sternum. Knees should be pinched inward creating maximum control and preventing hip escape.",
       "position": 5
     },
     {
@@ -103,7 +103,7 @@ description: "Side Control to Mount depends on timing. Hold their near arm, move
       "name": "Mount Step-Over, your first leg is across: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bringing the second leg over immediately denies opponent the split-second they need to hook your leg or insert a knee shield and capture half guard. In partial mount (one leg over, one still on the original side) their defensive priority shifts from preventing the first leg to preventing the second, and they will use that brief moment to recover some guard retention. Quick continuous motion of both legs gives them no time to react or establish half guard frames. Additionally, the partial mount compromises your base and weight distribution, so pausing there leaves you more vulnerable to being swept or losing the position entirely."
+        "text": "Bringing the second knee in tight immediately denies opponent the split-second they need to hook your leg or insert a knee shield and capture half guard. While your second knee is still open on the near side, their defensive priority shifts from stopping the first leg to getting a knee in on that side, and they will use that brief moment to recover some guard retention. Quick continuous motion of both legs gives them no time to react or establish half guard frames. Additionally, the partial mount compromises your base and weight distribution, so pausing there leaves you more vulnerable to being swept or losing the position entirely."
       }
     },
     {
@@ -268,8 +268,8 @@ As the top player, your objective is to convert a stable side control pin into m
 1. **Establish dominant side control**: Begin from a tight side control position with heavy chest pressure on opponent's sternum, crossface controlling the head, and near-side underhook securing the arm. Your hips should be tight to opponent's side with knees providing mobile base. Ensure opponent cannot create frames or space before initiating the transition.
 2. **Isolate near-side arm**: Secure opponent's near-side arm by either maintaining the underhook deep, trapping it with your knee, or using a grip on their wrist or gi material. This arm must be neutralized as it's the primary defensive frame that can block your leg from stepping over. Your crossface should maintain constant pressure on opponent's far cheek, turning their head away.
 3. **Create angle and posting base**: Shift your hips slightly toward opponent's head while maintaining chest pressure, creating a 30-45 degree angle. Post your far-side hand on the mat near opponent's far hip or on their belt/gi for base and control. This posting hand will support your weight during the leg step-over and help control opponent's hip from escaping.
-4. **Step near leg over**: Bring your near-side knee (the one closest to opponent's head) up and step it over opponent's body in a wide arc, clearing any defensive frames. Your knee should travel over their chest and land on the opposite side of their body, positioning for mount. Maintain heavy shoulder pressure throughout this movement to prevent them creating space or turning away.
-5. **Establish mount base**: As your first leg clears to the opposite side, immediately bring your second leg over, establishing mount position with both knees tight to opponent's sides. Your weight should be distributed forward with hips low and chest maintaining pressure on opponent's sternum. Knees should be pinched inward creating maximum control and preventing hip escape.
+4. **Step near leg over**: Bring your near-side knee (the one closest to opponent's hips) up and step it over opponent's body in a wide arc, clearing any defensive frames. Your knee should travel over their belly and land on the opposite side of their body, positioning for mount. Maintain heavy shoulder pressure throughout this movement to prevent them creating space or turning away.
+5. **Establish mount base**: As your first leg clears to the opposite side, immediately bring your second knee in tight on the near side, establishing mount position with both knees tight to opponent's sides. Your weight should be distributed forward with hips low and chest maintaining pressure on opponent's sternum. Knees should be pinched inward creating maximum control and preventing hip escape.
 6. **Consolidate mount control**: Sit back slightly to distribute your weight across opponent's hips and lower chest, making it difficult for them to bridge or hip escape. Establish grips on opponent's collar, underhooks, or control their arms to prevent frames. Your posture should be upright but weight-forward, with knees tight and feet positioned to base against hip escape attempts. Assess opponent's defensive reactions and prepare for submission attacks or positional maintenance.
 
 
@@ -297,7 +297,7 @@ As the top player, your objective is to convert a stable side control pin into m
 - **Opponent turns away from you (turning to turtle) as you attempt to step over** (Effectiveness: Medium) - Your Response: Follow their turn and take the back instead of forcing mount. This is often a better outcome than mount. Alternatively, use gift wrap control to prevent the turn and force them back flat before completing mount transition. → Leads to [[Positions/Side Control]]
 - **Opponent bridges explosively just as you step your leg over, creating space** (Effectiveness: High) - Your Response: Base out wide with your stepping leg and maintain crossface pressure to ride out the bridge. Wait for them to come back down flat, then complete the mount transition. Never fight directly against a strong bridge - use timing instead. → Leads to [[Positions/Side Control]]
 - **Opponent uses far-side underhook and near-side frame to create distance and prevent step-over** (Effectiveness: High) - Your Response: Address the underhook first by swimming your arm through or switching to north-south control. Then return to side control with better arm isolation before attempting mount transition again. Do not force the transition against strong frames. → Leads to [[Positions/Side Control]]
-- **Opponent catches half guard as you bring second leg over to complete mount** (Effectiveness: Medium) - Your Response: Immediately address the half guard by establishing an underhook on their lockdown leg, crossface pressure, and work to free your trapped leg using knee slice or backstep passes. Alternatively, accept top half guard and work your passing game from there. → Leads to [[Positions/Half Guard]]
+- **Opponent catches half guard as your leg crosses to complete mount** (Effectiveness: Medium) - Your Response: Immediately address the half guard by establishing an underhook on their lockdown leg, crossface pressure, and work to free your trapped leg using knee slice or backstep passes. Alternatively, accept top half guard and work your passing game from there. → Leads to [[Positions/Half Guard]]
 - **Opponent shrimps their hips away explosively creating distance as you transition** (Effectiveness: Low) - Your Response: Follow their hips with your step-over movement, maintaining connection. If they create too much distance, abandon mount transition and re-establish side control or move to knee-on-belly position instead. → Leads to [[Positions/Side Control]]
 
 
@@ -324,10 +324,10 @@ As the top player, your objective is to convert a stable side control pin into m
 - **Consequence**: Your leg gets caught on opponent's frames or arm, preventing completion of the transition and leaving you in an awkward vulnerable position straddling their side
 - **Correction**: Step your leg in a wide arc going up and over opponent's potential frames. Think of stepping your knee toward their far shoulder rather than straight across their chest.
 
-### 4. Bringing the second leg over too slowly, allowing opponent time to insert their knee shield
+### 4. Bringing the second knee in too slowly, allowing opponent time to insert their knee shield
 
 - **Consequence**: Opponent catches half guard instead of you achieving full mount, significantly reducing your positional advantage and forcing you to pass from top half guard
-- **Correction**: Once your first leg clears to the opposite side, immediately bring your second leg over in one continuous motion. Do not pause or settle in a partial mount position.
+- **Correction**: Once your first leg clears to the opposite side, immediately bring your second knee in tight in one continuous motion. Do not pause or settle in a partial mount position.
 
 ### 5. Sitting too upright or too far back on opponent's stomach instead of hips during mount establishment
 

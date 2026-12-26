@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard to Demi Guard | BJJ Technique | BJJ Graph"
-description: "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Worm Guard to Demi Guard answers a passer who drives forward. With the collar held, the lapel runs behind their knee and a foot presses on its tail."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard to Demi Guard",
-  "description": "Worm Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Worm Guard to Demi Guard answers a passer who drives forward. With the collar held, the lapel runs behind their knee and a foot presses on its tail.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

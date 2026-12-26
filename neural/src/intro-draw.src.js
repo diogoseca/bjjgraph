@@ -1,4 +1,4 @@
-// THE INTRODUCTION'S DRAW AND ITS EVENTS (v1.427.0): which of four openings a newcomer's device meets, and what is counted of it.
+// THE INTRODUCTION'S DRAW AND ITS EVENTS (v1.430.0): which of four openings a newcomer's device meets, and what is counted of it.
 // Bundled into the introduction's own later file (app/intro.js), never into the first download. The story itself is not here: it
 // calls `draw`, `owed`, `begin`, `stand`, `pass`, `leave` and `done`; this module keeps the device's one key and sends the events.
 //

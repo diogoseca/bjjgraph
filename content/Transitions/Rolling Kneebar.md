@@ -65,7 +65,7 @@ description: "The Rolling Kneebar starts in Inverted Guard. You hook behind thei
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Rolling Kneebar",
-  "description": "The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing and hyperextending the knee in a belly-down finishing position.",
+  "description": "The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing the leg for a slow belly-down kneebar finish.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -83,11 +83,11 @@ description: "The Rolling Kneebar starts in Inverted Guard. You hook behind thei
 
 <section id="overview" class="content-section">
 
-**The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing and hyperextending the knee in a belly-down finishing position.**
+**The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing the leg for a slow belly-down kneebar finish.**
 
-Within the modern leg-lock game, the Rolling Kneebar is the most aggressive committed entry available from the inverted inverted platform, trading positional safety for a high-momentum attack that becomes difficult to defend once launched. This technique leverages the inverted positioning inherent to inverted guard, converting the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry.
+Within the modern leg-lock game, the Rolling Kneebar is the most aggressive committed entry available from the inverted platform, trading positional safety for a high-momentum attack that becomes difficult to defend once launched. This technique leverages the inverted positioning inherent to inverted guard, converting the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry.
 
-The attack works by using the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base. As you roll, your legs trap the opponent's leg while your hips rotate to create the breaking angle across their knee joint. The momentum of the roll makes this attack difficult to defend once initiated properly, as the opponent must deal with both the rotational force and the sudden positional change.
+The attack works by using the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base. As you roll, your legs trap the opponent's leg while your hips rotate to their place just above the knee. The roll only brings you there: put no pressure on the knee until it is over. The momentum of the roll makes this attack difficult to defend once initiated properly, as the opponent must deal with both the rotational force and the sudden positional change.
 
 Strategically, the Rolling Kneebar excels when opponents attempt to back step away from inverted guard. Their retreating motion actually facilitates the roll by creating space and providing directional momentum. The technique also works when opponents freeze against your leg engagement, as their static positioning gives you time to set the roll. However, against opponents who drive forward aggressively, the roll becomes harder to execute and other attacks like X-Guard sweeps become preferable.
 
@@ -158,7 +158,7 @@ This submission requires significant timing and body coordination, as the roll m
 
 - Roll through the opponent rather than around them for maximum control
 
-- Trap the leg high on your hips to create proper breaking mechanics
+- Trap the leg high on your hips to keep your hips just above the knee
 
 - Time the roll when opponent steps back or freezes against your guard
 
@@ -180,7 +180,7 @@ This submission requires significant timing and body coordination, as the roll m
 
 - **Complete rotation to belly-down**: Continue rolling until you achieve belly-down position perpendicular to opponent. Your hips should n...
 
-- **Secure finishing position**: Pull their foot tight to your chest, pinch your knees together to prevent rotation, and bridge your ...
+- **Secure finishing position**: Pull their foot tight to your chest, pinch your knees together to prevent rotation, and bring your h...
 
 
 ### Common Mistakes
@@ -244,7 +244,7 @@ This submission requires significant timing and body coordination, as the roll m
 
 - **Post hand and sprawl immediately upon detecting lateral hip shift** - When: Early stage - when you detect the roll initiation before the attacker's rotation begins, this is the highest-percentage defense
 
-- **Step over the rolling body with your free leg while pulling the trapped leg backward** - When: Mid-stage - when the roll has begun but not yet completed, stepping over allows you to clear the entanglement before the figure-four locks
+- **Step over the rolling body with your free leg while bending the trapped knee and circling the leg out** - When: Mid-stage - when the roll has begun but not yet completed, stepping over allows you to clear the entanglement before the figure-four locks
 
 - **Drive forward aggressively to flatten the inversion before roll develops** - When: Pre-emptive - when you recognize the inverted player is setting up for the roll but has not yet committed, forward pressure collapses their inversion
 

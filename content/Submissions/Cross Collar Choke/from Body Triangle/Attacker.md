@@ -21,7 +21,7 @@ description: "The Cross Collar Choke from Body Triangle lets your legs hold them
     {
       "@type": "HowToStep",
       "name": "Secure body triangle and establish upper body control",
-      "text": "Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Pulse the triangle squeeze to create breathing urgency.",
+      "text": "Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Keep the triangle closed: it holds them, and the collar does the choking.",
       "position": 1
     },
     {
@@ -51,7 +51,7 @@ description: "The Cross Collar Choke from Body Triangle lets your legs hold them
     {
       "@type": "HowToStep",
       "name": "Execute the finish",
-      "text": "Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action drives your wrists and forearms into both carotid arteries. Increase body triangle squeeze to prevent any escape attempt during the finish.",
+      "text": "Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action presses your wrists and forearms on both carotid arteries. Keep the body triangle closed, without squeezing harder. Once both sides of the neck are closed, hold and wait for the tap; let go of the collar at once when it comes, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -266,12 +266,12 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 
 <p class="section-subtitle">How do you execute Cross Collar Choke from Body Triangle step by step?</p>
 
-1. **Secure body triangle and establish upper body control**: Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Pulse the triangle squeeze to create breathing urgency. (Timing: Maintain for 5-10 seconds to establish control rhythm)
+1. **Secure body triangle and establish upper body control**: Lock your body triangle tight around the opponent's lower ribcage with the foot deep behind your knee. Establish a seatbelt grip or over-under control with your upper body. Keep the triangle closed: it holds them, and the collar does the choking. (Timing: Maintain for 5-10 seconds to establish control rhythm)
 2. **Feed the first deep collar grip**: With your choking-side hand, reach over the opponent's shoulder and feed four fingers deep inside the cross-side collar, gripping the fabric near the back of the neck. Pull the collar tight against their neck to eliminate slack. (Timing: 2-4 seconds for grip insertion)
 3. **Consolidate first grip and set angle**: Once the first grip is deep, pull your elbow down toward your hip to take up slack in the collar. Adjust your hip angle slightly to position yourself for the second hand entry. Use the body triangle squeeze to distract the defender. (Timing: 1-3 seconds for adjustment)
 4. **Work the second collar grip**: Bring your other hand over or under the opponent's opposite shoulder and feed four fingers inside the collar on the other side. This creates the crossed configuration with both hands gripping opposite collars, forming an X across the throat. (Timing: 3-6 seconds depending on opponent's hand fighting)
 5. **Set the choking angle**: With both grips secured, position your wrists against the sides of the opponent's neck targeting the carotid arteries. Ensure the pressure is directed to the sides of the neck rather than the front of the throat. Tighten both grips by twisting your fists. (Timing: 1-2 seconds for final positioning)
-6. **Execute the finish**: Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action drives your wrists and forearms into both carotid arteries. Increase body triangle squeeze to prevent any escape attempt during the finish. (Timing: 3-5 seconds for progressive application in training)
+6. **Execute the finish**: Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action presses your wrists and forearms on both carotid arteries. Keep the body triangle closed, without squeezing harder. Once both sides of the neck are closed, hold and wait for the tap; let go of the collar at once when it comes, or if they go limp or quiet. (Timing: 3-5 seconds for progressive application)
 
 
 </section>
@@ -358,7 +358,7 @@ With both grips established on a compliant partner, practice the finishing motio
 **Phase 3: Grips Integration** - Working past active hand defense
 Partner actively defends collar grips with two-on-one defense and chin tucks. Practice overcoming grip defense while maintaining body triangle control. Introduce RNC switching when collar access is denied.
 
-**Phase 4: Live Submission Chains** - Competition-speed attack cycling from body triangle
+**Phase 4: Live Submission Chains** - Attack cycling from body triangle, with a slow squeeze
 Full resistance sparring from established body triangle. Chain cross collar choke with RNC and bow and arrow attempts based on defensive reactions. Focus on reading opponent responses and selecting the highest-percentage attack in real time.
 
 

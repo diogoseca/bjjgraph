@@ -1,6 +1,6 @@
 {
   "name": "Butterfly Guard to Williams Guard",
-  "description": "Enter Williams Guard from Butterfly Guard in no-gi BJJ. Trap the opponent's arm with a deep overhook and figure-four shoulder lock to open sweeps and submissions.",
+  "description": "Butterfly Guard to Williams Guard is a no-gi entry from a seated guard. A deep overhook on one arm becomes a figure four that locks the opponent's shoulder.",
   "tags": [
     "bjj",
     "transition",
@@ -345,7 +345,7 @@
   },
   "defender": {
     "name": "Butterfly Guard to Williams Guard Defender",
-    "description": "Defend the entry into Williams Guard from Butterfly Guard. Recognition cues, arm-retraction and underhook defenses, and how to pass or stay neutral against the shoulder-lock setup.",
+    "description": "Butterfly Guard to Williams Guard needs your arm. If they overhook it deep, pull your elbow back to your hip, or underhook with the free arm and drive forward.",
     "overview": "As the defender you are the top or engaging player against a seated butterfly guard, and your job is to keep your arm out of the figure-four before the shoulder lock ever sets. The danger window opens the instant the bottom player secures a deep overhook on one of your arms and starts collapsing your elbow toward their chest. Recognize that pre-frame early: a tight overhook combined with the bottom player angling their hips off is the unmistakable signal that a Williams Guard entry is underway, not a routine butterfly exchange.\n\nYour highest-percentage defense is prevention. Keep your posture, fight the overhook before it deepens, and never feed a straight arm across the bottom player's centerline when you reach to grip or post. If the overhook is already deep, retract the arm along the path of least resistance — straightening and pulling the elbow back toward your own hip before the figure-four closes. When the lock is partially set, a strong free-arm underhook and forward pressure can stall the isolation and let you flatten the butterfly hooks. The worst mistakes are posting a lazy arm that invites the overhook and squaring up into the bottom player's hips, both of which deliver exactly the committed limb the entry needs.",
     "key_principles": [
       "Treat a deep overhook plus the bottom player angling off as the primary warning that a shoulder-lock entry is starting",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return from Standing Rear Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the mat return from standing rear clinch. Recognition cues, base defense, grip fighting strategies, and landing control techniques to prevent opponent establishing ground back control."
+description: "Against the Mat Return from Standing Rear Clinch, stand wide with your hips forward. Fight their grip two hands on one, and turn to face them if you fall."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the mat return from standing rear clinch. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return from Standing Rear Clinch Defender",
-  "description": "Defend against the mat return from standing rear clinch. Recognition cues, base defense, grip fighting strategies, and landing control techniques to prevent opponent establishing ground back control.",
+  "description": "Against the Mat Return from Standing Rear Clinch, stand wide with your hips forward. Fight their grip two hands on one, and turn to face them if you fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

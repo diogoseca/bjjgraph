@@ -26,8 +26,8 @@ description: "Stopping the Sweep from Cross Ashi-Garami, you hold the legs on to
     },
     {
       "@type": "HowToStep",
-      "name": "Attack heel hook aggressively using the opponent's bridging motion to enhance rotational finishing mechanics",
-      "text": "When the opponent commits to the sweep and their hip bridge creates leg extension that exposes the heel for finishing If successful: The heel hook threat forces the opponent to abandon the sweep and address the submission, or the submission finishes directly",
+      "name": "Threaten the heel hook while the opponent is still setting up the sweep, before their hips move",
+      "text": "When the opponent reaches for upper body control or plants the foot and your base is still stable; once they bridge and turn, do not tighten the grip If successful: The heel hook threat forces the opponent to abandon the sweep and address the submission",
       "position": 2
     },
     {
@@ -75,7 +75,7 @@ description: "Stopping the Sweep from Cross Ashi-Garami, you hold the legs on to
       "name": "They plant their free foot and start sitting up in cross ashi-garami—your immediate response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately strip any upper body grip the opponent has established, as this is the critical connection enabling the sweep. Push their free-side shoulder or chest back down to the mat to prevent the sit-up from completing. If the sit-up motion has too much momentum to stop, post your near hand on the mat in the sweep direction to maintain base while accelerating your heel hook attack with the remaining grip. The combination of base maintenance and submission threat forces the opponent to choose between completing the sweep and defending the heel hook."
+        "text": "Immediately strip any upper body grip the opponent has established, as this is the critical connection enabling the sweep. Push their free-side shoulder or chest back down to the mat to prevent the sit-up from completing. If the sit-up motion has too much momentum to stop, post your near hand on the mat in the sweep direction to maintain base. Add no pressure to the heel with the other hand while they turn, and let go of it if their body turns against the grip. With your base safe, the heel hook threat is there again as soon as they are still."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Stopping the Sweep from Cross Ashi-Garami, you hold the legs on to
       "name": "In cross ashi-garami, when do you post for base versus attack the heel hook during their sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Post for base when the sweep has already generated significant momentum and your balance is genuinely compromised—losing the position entirely is worse than temporarily reducing submission pressure. Attack the heel hook when you detect the sweep setup early (opponent reaching for upper body control, planting foot) and your base is still stable enough that the submission threat will force them to abandon the sweep before it develops. The earlier you recognize the sweep attempt, the more likely you can punish it with a submission rather than needing to defend reactively."
+        "text": "Post for base when the sweep has already generated significant momentum and your balance is genuinely compromised—losing the position entirely is worse than temporarily reducing submission pressure. Attack the heel hook when you detect the sweep setup early (opponent reaching for upper body control, planting foot) and your base is still stable enough that the submission threat will force them to abandon the sweep before it develops. Once their hips move, add no pressure to the heel in either case. The earlier you recognize the sweep attempt, the more likely you can punish it with a submission rather than needing to defend reactively."
       }
     }
   ]
@@ -190,7 +190,7 @@ As the defender against the Sweep from Cross Ashi-Garami, you are the top player
 - Monitor the opponent's free hand constantly—any attempt to establish upper body control (underhook, collar tie, sleeve grip) signals a sweep setup in progress
 - Maintain awareness of your base width and weight distribution, avoiding leaning too far forward or committing all weight to one direction
 - Keep at least one hand available to post if needed, rather than committing both hands fully to heel or ankle grips at all times
-- Punish sweep attempts with immediate submission acceleration—the opponent's bridging motion often exposes the heel for finishing
+- Use the heel hook threat only before the sweep moves—once the opponent bridges and turns, add no pressure to the heel and look after your base
 - If the sweep begins to succeed, prioritize transitioning to Saddle rather than fighting a losing battle to maintain cross ashi
 - Use your leg positioning to maintain structural integrity—the cross configuration should prevent the opponent from generating effective rotational force when properly maintained
 
@@ -210,12 +210,12 @@ As the defender against the Sweep from Cross Ashi-Garami, you are the top player
 - **If successful**: The sweep is stopped and you maintain cross ashi top position with the opponent still trapped in the leg entanglement
 - **Risk**: Posting requires releasing one hand from heel control, temporarily reducing submission threat and potentially allowing the opponent to fight grips or extract their leg
 
-### 2. Attack heel hook aggressively using the opponent's bridging motion to enhance rotational finishing mechanics
+### 2. Threaten the heel hook while the opponent is still setting up the sweep, before their hips move
 
-- **When to use**: When the opponent commits to the sweep and their hip bridge creates leg extension that exposes the heel for finishing
+- **When to use**: When the opponent reaches for upper body control or plants the foot and your base is still stable; once they bridge and turn, do not tighten the grip
 - **Targets**: [[Positions/Ashi Garami/Saddle]]
-- **If successful**: The heel hook threat forces the opponent to abandon the sweep and address the submission, or the submission finishes directly
-- **Risk**: If the heel hook attempt fails, the commitment to finishing may compromise your base further and accelerate the sweep
+- **If successful**: The heel hook threat forces the opponent to abandon the sweep and address the submission
+- **Risk**: If you still hold the heel when they bridge, their own turn loads the knee, and your base is gone
 
 ### 3. Thread legs into Saddle configuration during the opponent's upward motion, capitalizing on the hip elevation to advance the entanglement
 
@@ -295,11 +295,11 @@ Partner establishes cross ashi bottom position and alternates between passive de
 **Phase 2: Base Under Pressure** - Maintaining cross ashi control while the opponent actively attempts sweeps
 Partner attempts sweep from cross ashi bottom at 50-70% intensity. Practice posting to maintain base, stripping upper body grips, and pushing the opponent's shoulder back to the mat. Focus on maintaining leg entanglement control throughout the defensive sequence. Reset and repeat for 20 sweep attempts, tracking how many you successfully defend while retaining the position.
 
-**Phase 3: Counter-Attack Integration** - Punishing sweep attempts with immediate submission acceleration or Saddle transitions
-Partner attempts sweeps at increasing intensity. Practice the decision between posting for base and attacking the heel hook based on timing and momentum. Include Saddle transitions when the sweep cannot be directly stopped. Develop the judgment to choose the appropriate counter-response based on the severity of the sweep threat and your remaining base stability.
+**Phase 3: Counter-Attack Integration** - Answering sweep attempts with base, an early heel hook threat or Saddle transitions
+Partner attempts sweeps at increasing intensity. Practice the decision between posting for base and attacking the heel hook based on timing and momentum: the heel only before the sweep moves, base as soon as it does. Include Saddle transitions when the sweep cannot be directly stopped. Develop the judgment to choose the appropriate counter-response based on the severity of the sweep threat and your remaining base stability.
 
 **Phase 4: Live Positional Sparring** - Full-resistance defense against sweep attempts from cross ashi top
-Begin rounds in cross ashi top position with the partner's primary objective being the sweep. Roll at full intensity with realistic submission threats in both directions. Track the ratio of sweeps defended to sweeps completed and identify which sweep variants give you the most difficulty. Adjust your base positioning and grip strategy based on observed patterns.
+Begin rounds in cross ashi top position with the partner's primary objective being the sweep. Spar with full resistance for the sweep and keep every submission slow in both directions. Track the ratio of sweeps defended to sweeps completed and identify which sweep variants give you the most difficulty. Adjust your base positioning and grip strategy based on observed patterns.
 
 
 

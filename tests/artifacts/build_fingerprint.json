@@ -3,24 +3,24 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "bda65abfce64a0831b061c96412fd9b19b5bec5b",
+   "git_head": "197a2fa897c02bcf7b54e99be140336aa09cc4df",
    "inputs": {
-    "tree": "4d78264d63dee424ba4c19ab491e39efb6210388"
+    "tree": "03e62101d2c78d27a450de8fdec65f38e48b8bc0"
    },
-   "package_version": "1.425.3",
+   "package_version": "1.428.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-texts-2563813b5/pr-texts-2563813b5",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-texts5-c5cda1b54/pr-texts5-c5cda1b54",
   "content_provenance": {
-   "capture_git_head": "2563813b519dac65508b1f2b130c01bea858397f",
-   "capture_id": "52b2c7706131485080f71bf42eec42ae",
+   "capture_git_head": "c5cda1b54da1b6f5caed5d1976db9e01b0af88e7",
+   "capture_id": "d73578abfe7a491c8938ffed9e3363f4",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
    "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "4c121467268cdf326fa3c9af41bd23308e6472a3",
+   "content_tree": "eb839bbed889ca42e5842c55beed0f04f58316c4",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,20 +45,21 @@
    },
    "output_identity": {
     "files": 16345,
-    "sha256": "e71f6339c659a1be0e9eaabd04f349d897f55ebf0cb725965fd20b83ce76b1a7"
+    "sha256": "fd411da58c976dceb8acb35b4dca9330c0fc13ac9e222d2af61fb1057c5d8e46"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-texts/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-texts-2563813b5/pr-texts-2563813b5"
+    "/home/user/bjj-orchestrator/qz/cap-texts5/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-texts5-c5cda1b54/pr-texts5-c5cda1b54"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
+  "counts_set_by_hand": "v1.428.0: census.files, census.static_files, by_class.js and by_dir.static are NOT from the capture named here. They are what GitHub Actions run 51784031420 (job \"Build tested site\", commit 87d134cc9cfe3083f873820bf222ff7263748d17) printed as measured on its own build, each one more than the capture had: the one new file is static/neural/app/edge-line.js, whose row is in app_assets. Everything else is the capture's, output_identity too. The next capture (--update) replaces this line with its own.",
   "format": 5
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 15,
+  "count": 16,
   "files": {
    "static/neural/app/belt-art.js": {
     "bytes": 8401,
@@ -68,28 +69,32 @@
     "bytes": 18168,
     "sha256": "1e32cfd87fcea9c9e2955da520df48a6a58c8db95f1d4b06153e600edd5d0066"
    },
+   "static/neural/app/edge-line.js": {
+    "bytes": 6279,
+    "sha256": "db98a60d762bc1af6165c422a9116c2ed90bf8a1e54c73e01d7185651f49515c"
+   },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "ca89c7c64694a62335b5bb1d1223f5e6ef93da9bbd0c54dd398779d672317556"
+    "sha256": "8bf401b5c881ff13e514759d2d7df48bd745f9899316efa9e95f04b7704e47a4"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "ddf4228f77b1aaca14c8f4ca5f95144ed1888e00c100b97931b674017f7e4e5a",
+    "sha256": "2b68169ac135382ea2c738b1e8edba5e0ff472392aee2f50086e1da2feead221",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "398c640ee9a8bc02c54efa932e4ebe6e016b5f7c37ed78a9236a7ed5b55f58a5",
+    "sha256": "24cefa8e08840403c6896382db2cdfd1d6593f63e6248662886e7901b3216e51",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "6ad52c52123ad180be8baead62ca2503b695e4f7271495ec473d7380f542c61d",
+    "sha256": "c712211b880e75eeec454aaa2ccbc9d43c8b23390308bdb0a416d7e63b440e66",
     "version_token": "normalised"
    },
-   "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
-    "bytes": 72202,
-    "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
+   "static/neural/app/game-worker-core-fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e.js": {
+    "bytes": 72245,
+    "sha256": "fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e"
    },
    "static/neural/app/gameplan.js": {
     "bytes": 80134,
@@ -104,13 +109,13 @@
     "sha256": "05b1a047d3861e3a67507cdb2ef09ab9c88b69d8f03365432b238d9a874f3c67"
    },
    "static/neural/app/neural.js": {
-    "bytes": 832476,
-    "sha256": "7cacf95fcdcc00ce868745c9d307788922b6d881e2347ceb4c654c01a5c673f8",
+    "bytes": 836698,
+    "sha256": "d99982cf449a7e4972394328112858c596c0847a62c275f0b3b2ff117f670658",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 55116,
-    "sha256": "c66650efb205300381238523ca9192ce0ee357ea2671c36772a8d59429ddb0b1"
+    "bytes": 55290,
+    "sha256": "a960d39a19b9ba78ba016062885509561172879930689f7b0021e80046c67b4c"
    },
    "static/neural/app/reading.css": {
     "bytes": 13428,
@@ -152,7 +157,7 @@
   "css": 5,
   "gzip": 1,
   "html": 6121,
-  "js": 16,
+  "js": 17,
   "json_opaque": 4990,
   "json_semantic": 5,
   "text_opaque": 4604,
@@ -169,13 +174,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5090,
+  "static": 5091,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15780,
+  "files": 15781,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -191,10 +196,10 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5090
+  "static_files": 5091
  },
  "distinct_values": {
-  "name=description": 4509,
+  "name=description": 4542,
   "property=og:title": 4621
  },
  "jsonld_types": {

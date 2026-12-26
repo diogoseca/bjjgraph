@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Worm Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the collar drag from worm guard in BJJ. Recognition cues, prevention strategies, and recovery options when your opponent attempts to drag you into front headlock."
+description: "Your leg is already caught when the Collar Drag from Worm Guard starts. Keep your head up, deny the deep collar grip and strip the lapel so you can step back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the collar drag from worm guard in BJJ. Recognition cues, p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Worm Guard Defender",
-  "description": "Defend the collar drag from worm guard in BJJ. Recognition cues, prevention strategies, and recovery options when your opponent attempts to drag you into front headlock.",
+  "description": "Your leg is already caught when the Collar Drag from Worm Guard starts. Keep your head up, deny the deep collar grip and strip the lapel so you can step back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

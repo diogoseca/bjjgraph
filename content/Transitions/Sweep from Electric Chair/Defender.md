@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Electric Chair Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Sweep from Electric Chair in BJJ. Recognition cues, defensive frameworks, and counter strategies for stopping lockdown sweeps effectively."
+description: "The Sweep from Electric Chair puts a split and a roll on you at once. Press your chest in, post the far hand, whizzer the underhook and work your leg free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Electric Chair Defender",
-  "description": "Defend and counter the Sweep from Electric Chair in BJJ. Recognition cues, defensive frameworks, and counter strategies for stopping lockdown sweeps effectively.",
+  "description": "The Sweep from Electric Chair puts a split and a roll on you at once. Press your chest in, post the far hand, whizzer the underhook and work your leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

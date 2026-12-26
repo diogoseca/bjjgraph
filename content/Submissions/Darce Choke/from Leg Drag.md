@@ -280,7 +280,7 @@ This submission represents a high-percentage finishing option within the leg dra
 
 - Maintain active frames against the opponent's threading shoulder to prevent them from driving the arm deep
 
-- If the choke begins to lock, immediately address the trapped arm—extracting it converts the Darce into a loose headlock
+- While the choke is still open, address the trapped arm—extracting it converts the Darce into a loose headlock; once both sides of your neck are pressed, tap
 
 - Turn into the opponent rather than away once you feel the threading arm, as turning away opens the channel further
 

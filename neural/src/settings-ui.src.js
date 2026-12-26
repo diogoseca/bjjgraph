@@ -636,7 +636,7 @@ renderSettings() {
         [["Quiet", "0.25"], ["Normal", "0.5"], ["Loud", "0.8"]], "soundVolume", "0.5", null, true);
       vol.setAttribute("class", vol.getAttribute("class") + " stack");
       sec.appendChild(vol);
-      // THE INTRODUCTION ONCE MORE (v1.427.0), for a device that has met it: its own telling, shown on request, so nothing of it is
+      // THE INTRODUCTION ONCE MORE (v1.430.0), for a device that has met it: its own telling, shown on request, so nothing of it is
       // stored or counted (`IntroDevice`'s `look`). It is played on the real board, hence the new roll.
       // The reader lays both on the app (`_introAgain`, reader.src.js), and comes with the first page: until then there is no row.
       const met = this._introAgain?.met();

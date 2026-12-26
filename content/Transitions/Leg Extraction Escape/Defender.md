@@ -83,7 +83,7 @@ description: "Against the Leg Extraction Escape, you keep your hips high and pul
       "name": "How does the triangle transition work when the opponent partially escapes your gogoplata control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As the opponent moves their head laterally and the shin slides off the throat, immediately bring your opposite leg over their shoulder and lock your ankles in a figure-four triangle configuration. The foot that was behind their head assists in securing the triangle lock. Their broken posture from the gogoplata attempt means they enter the triangle already compromised, making this a high-percentage counter-transition."
+        "text": "As the opponent moves their head laterally and the shin slides off the throat, immediately bring your opposite leg over their shoulder and close a triangle, one ankle behind the other knee. The foot that was behind their head assists in securing the triangle lock. Their broken posture from the gogoplata attempt means they enter the triangle already compromised, making this a high-percentage counter-transition."
       }
     },
     {

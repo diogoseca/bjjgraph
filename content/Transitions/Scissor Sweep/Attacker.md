@@ -27,25 +27,25 @@ description: "The Scissor Sweep turns you sideways under them. Pull them forward
     {
       "@type": "HowToStep",
       "name": "Open guard and create angle",
-      "text": "Release your closed guard by uncrossing your ankles. Simultaneously, use your grips to angle your body approximately 45-90 degrees to your opponent. Your shoulders should rotate toward the side where you have the collar grip. This angle is critical for creating the leverage needed for the scissor motion.",
+      "text": "Release your closed guard by uncrossing your ankles. Simultaneously, use your grips to angle your body approximately 45-90 degrees to your opponent. Your shoulders should rotate toward the side where you have the sleeve grip. This angle is critical for creating the leverage needed for the scissor motion.",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Position scissor legs",
-      "text": "Place your bottom leg (the leg on the collar grip side) across opponent's lower abdomen or belt line with your shin making contact. Your top leg (sleeve grip side) bends at the knee and places the back of your knee/calf behind opponent's same-side shoulder or across their back. Your feet should be flexed, creating tension in both legs.",
+      "text": "Place your top leg (the leg on the collar grip side) across opponent's lower abdomen or belt line with your shin making contact. Your bottom leg (sleeve grip side) lies on the mat with the calf against the outside of their near knee. Your feet should be flexed, creating tension in both legs.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Pull opponent forward with grips",
-      "text": "Using your collar and sleeve grips, pull the opponent's upper body strongly toward the mat on your collar grip side. This breaks their base by shifting their center of gravity forward and to the side. The sleeve grip prevents them from posting with that arm, while the collar grip controls their upper body rotation.",
+      "text": "Using your collar and sleeve grips, pull the opponent's upper body strongly toward the mat on your sleeve grip side. This breaks their base by shifting their center of gravity forward and to the side. The sleeve grip prevents them from posting with that arm, while the collar grip controls their upper body rotation.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Execute scissor motion",
-      "text": "Simultaneously extend your bottom leg straight, pushing into opponent's abdomen to drive them backward, while pulling your top leg sharply toward your chest. This scissoring motion creates opposing forces that sweep the opponent backward and to the side. Your hips should come off the mat slightly to generate maximum power.",
+      "text": "Simultaneously drive your top shin across opponent's abdomen, while sweeping your bottom leg sharply back against their near knee. This scissoring motion creates opposing forces that sweep the opponent backward and to the side. Your hips should come off the mat slightly to generate maximum power.",
       "position": 5
     },
     {
@@ -92,10 +92,10 @@ description: "The Scissor Sweep turns you sideways under them. Pull them forward
     },
     {
       "@type": "Question",
-      "name": "Scissor Sweep: where should your bottom, pushing leg sit?",
+      "name": "Scissor Sweep: where should your top, pushing leg sit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The bottom leg should be positioned across the opponent's lower abdomen or belt line, with your shin making firm contact. This placement provides optimal leverage - too high (near the chest) loses sweeping power and allows the opponent to step over easily, while too low (near the hips) reduces the mechanical advantage of the scissor motion."
+        "text": "The top leg should be positioned across the opponent's lower abdomen or belt line, with your shin making firm contact. This placement provides optimal leverage - too high (near the chest) loses sweeping power and allows the opponent to step over easily, while too low (near the hips) reduces the mechanical advantage of the scissor motion."
       }
     },
     {
@@ -289,10 +289,10 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 <p class="section-subtitle">How do you execute Scissor Sweep step by step?</p>
 
 1. **Establish grips and break posture**: From closed guard, secure a strong grip on opponent's same-side sleeve with your same-side hand. With your opposite hand, grip deep into their collar. Use both grips simultaneously to break their posture forward, pulling them down and disrupting their base. Their head should be pulled down toward your chest, preventing them from establishing strong posture.
-2. **Open guard and create angle**: Release your closed guard by uncrossing your ankles. Simultaneously, use your grips to angle your body approximately 45-90 degrees to your opponent. Your shoulders should rotate toward the side where you have the collar grip. This angle is critical for creating the leverage needed for the scissor motion.
-3. **Position scissor legs**: Place your bottom leg (the leg on the collar grip side) across opponent's lower abdomen or belt line with your shin making contact. Your top leg (sleeve grip side) bends at the knee and places the back of your knee/calf behind opponent's same-side shoulder or across their back. Your feet should be flexed, creating tension in both legs.
-4. **Pull opponent forward with grips**: Using your collar and sleeve grips, pull the opponent's upper body strongly toward the mat on your collar grip side. This breaks their base by shifting their center of gravity forward and to the side. The sleeve grip prevents them from posting with that arm, while the collar grip controls their upper body rotation.
-5. **Execute scissor motion**: Simultaneously extend your bottom leg straight, pushing into opponent's abdomen to drive them backward, while pulling your top leg sharply toward your chest. This scissoring motion creates opposing forces that sweep the opponent backward and to the side. Your hips should come off the mat slightly to generate maximum power.
+2. **Open guard and create angle**: Release your closed guard by uncrossing your ankles. Simultaneously, use your grips to angle your body approximately 45-90 degrees to your opponent. Your shoulders should rotate toward the side where you have the sleeve grip. This angle is critical for creating the leverage needed for the scissor motion.
+3. **Position scissor legs**: Place your top leg (the leg on the collar grip side) across opponent's lower abdomen or belt line with your shin making contact. Your bottom leg (sleeve grip side) lies on the mat with the calf against the outside of their near knee. Your feet should be flexed, creating tension in both legs.
+4. **Pull opponent forward with grips**: Using your collar and sleeve grips, pull the opponent's upper body strongly toward the mat on your sleeve grip side. This breaks their base by shifting their center of gravity forward and to the side. The sleeve grip prevents them from posting with that arm, while the collar grip controls their upper body rotation.
+5. **Execute scissor motion**: Simultaneously drive your top shin across opponent's abdomen, while sweeping your bottom leg sharply back against their near knee. This scissoring motion creates opposing forces that sweep the opponent backward and to the side. Your hips should come off the mat slightly to generate maximum power.
 6. **Follow through to mount**: As opponent falls backward, immediately come up on your knees while maintaining your grips. Follow their falling motion by posting your inside knee next to their ribs and bringing your outside leg over their body. Establish mount position by settling your hips down and controlling their upper body with your grips.
 
 
@@ -319,7 +319,7 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 
 - **Opponent posts with their free hand to prevent being swept** (Effectiveness: Medium) - Your Response: Switch to attacking the posted arm with a kimura or armbar, or transition to a different sweep like the Hip Bump if they commit weight to the post → Leads to [[Positions/Closed Guard]]
 - **Opponent establishes strong posture and pulls back, preventing forward weight commitment** (Effectiveness: High) - Your Response: Transition to a Pendulum Sweep on the opposite side, or use their backward weight shift to attempt a Hip Bump Sweep → Leads to [[Positions/Closed Guard]]
-- **Opponent steps over your bottom leg to prevent the scissor motion** (Effectiveness: Medium) - Your Response: Convert to a Hook Sweep using the top leg as a hook, or transition to Flower Sweep by switching your leg positioning → Leads to [[Positions/Closed Guard]]
+- **Opponent steps over your top leg to prevent the scissor motion** (Effectiveness: Medium) - Your Response: Convert to a Hook Sweep using the bottom leg as a hook, or transition to Flower Sweep by switching your leg positioning → Leads to [[Positions/Closed Guard]]
 - **Opponent grips your pants at the knees to control your legs** (Effectiveness: Low) - Your Response: Use your grips to break their posture more aggressively, or kick your legs free while pulling them forward to disrupt their grip → Leads to [[Positions/Closed Guard]]
 
 
@@ -346,15 +346,15 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 - **Consequence**: Opponent can post with their arms or adjust their base, neutralizing the sweep attempt
 - **Correction**: Pull strongly with both grips as you execute the scissor motion - the sweep requires coordinated upper and lower body action
 
-### 4. Positioning bottom leg too high on opponent's body near their chest
+### 4. Positioning top leg too high on opponent's body near their chest
 
 - **Consequence**: Loss of leverage and opponent can easily step over the leg or maintain their base
-- **Correction**: Place bottom leg across opponent's belt line or lower abdomen for optimal leverage and control
+- **Correction**: Place top leg across opponent's belt line or lower abdomen for optimal leverage and control
 
-### 5. Failing to extend bottom leg fully during the scissor motion
+### 5. Failing to extend top leg fully during the scissor motion
 
 - **Consequence**: Weak sweep with insufficient driving force, allowing opponent to maintain position
-- **Correction**: Fully extend the bottom leg with explosive power while simultaneously pulling the top leg back sharply
+- **Correction**: Fully extend the top leg with explosive power while simultaneously pulling the bottom leg back sharply
 
 ### 6. Delaying the follow-up to mount after completing the sweep
 
@@ -398,7 +398,7 @@ Execute the sweep during positional sparring from closed guard with full resista
 
 <p class="section-subtitle">What are the safety concerns for Scissor Sweep?</p>
 
-The Scissor Sweep is generally one of the safer techniques in BJJ when practiced properly, but several precautions should be observed. Execute the sweep with controlled power, especially when training with beginners or lighter partners - the goal is technical proficiency, not sending your partner flying across the mat. Ensure adequate mat space behind your opponent before initiating the sweep to prevent them from landing awkwardly on hard floor or wall. When being swept, tap if you feel yourself falling in an uncontrolled manner or if your arm becomes trapped. Partners should practice breakfalls and know how to safely receive the sweep. Start slowly and progressively build speed and power as both practitioners become comfortable with the mechanics. Be mindful of your top leg placement to avoid accidentally striking your partner's face or head during the scissor motion.
+The Scissor Sweep is generally one of the safer techniques in BJJ when practiced properly, but several precautions should be observed. Execute the sweep with controlled power, especially when training with beginners or lighter partners - the goal is technical proficiency, not sending your partner flying across the mat. Ensure adequate mat space behind your opponent before initiating the sweep to prevent them from landing awkwardly on hard floor or wall. When being swept, tap if you feel yourself falling in an uncontrolled manner or if your arm becomes trapped. Partners should practice breakfalls and know how to safely receive the sweep. Start slowly and progressively build speed and power as both practitioners become comfortable with the mechanics. Keep your top shin at the belt line, so that it does not strike your partner's ribs or face during the scissor motion.
 
 </section>
 

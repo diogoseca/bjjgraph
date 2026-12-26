@@ -1,4 +1,4 @@
-// The introduction's core (v1.427.0), neural/src/intro.src.js: when a story begins, and that a telling's file which fails or kills its
+// The introduction's core (v1.430.0), neural/src/intro.src.js: when a story begins, and that a telling's file which fails or kills its
 // page is given up. No browser: the app is a stand-in with the few fields `ngIntro` asks, and a telling's file is a `data:` module, so it
 // runs for real when it is fetched. What is seen and pressed is e2e/journeys/introduction.spec.ts.
 //   1. a try is counted before the file runs   2. a file that does not load   3. when the group is drawn, and over whom not   4. the story is

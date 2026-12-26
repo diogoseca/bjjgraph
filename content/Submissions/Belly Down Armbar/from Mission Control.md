@@ -94,7 +94,7 @@ description: "The Belly Down Armbar from Mission Control begins with your leg hi
 
 The belly down armbar finish from Mission Control exploits the rubber guard's inherent shoulder isolation to create one of the most mechanically powerful armbar finishes available from bottom position. Unlike standard closed guard armbars that rely on hip elevation and leg squeeze alone, the Mission Control entry provides pre-existing arm isolation through the high guard configuration. The attacker's inside leg is already threaded across the opponent's back, and the overhook control naturally guides the opponent's arm into the armbar position with minimal telegraphing.
 
-What distinguishes this variant is the transition from the high guard directly into a belly down finish rather than the conventional supine armbar. After isolating the arm using Mission Control's shoulder trap, the attacker pivots their hips and rotates prone while maintaining wrist control. The belly down orientation eliminates the hitchhiker escape because the opponent cannot rotate their body in the direction needed to relieve elbow pressure. The prone position also allows the attacker to use their entire bodyweight as downward force on the elbow joint, creating a finishing mechanic that is both higher percentage and faster than the traditional supine approach.
+What distinguishes this variant is the transition from the high guard directly into a belly down finish rather than the conventional supine armbar. After isolating the arm using Mission Control's shoulder trap, the attacker pivots their hips and rotates prone while maintaining wrist control. The belly down orientation eliminates the hitchhiker escape because the opponent cannot rotate their body in the direction needed to relieve elbow pressure. The prone position also puts the hips straight over the elbow. That makes the finish very strong, so it is closed slowly and never with the body weight.
 
 From a strategic standpoint, this submission creates a powerful dilemma within the rubber guard system. When the opponent defends triangle and omoplata threats from Mission Control, they often expose the arm in ways that feed directly into the belly down armbar. The technique chains naturally with other Mission Control attacks, forcing the opponent to defend multiple threats simultaneously while the attacker maintains positional control throughout the transition.
 
@@ -166,7 +166,7 @@ From a strategic standpoint, this submission creates a powerful dilemma within t
 
 - Knee squeeze controls the upper arm and prevents extraction during the rotation phase where your legs are transitioning between positions
 
-- The belly down finish uses bodyweight and hip extension, not arm pulling - let gravity and structure do the work rather than muscular effort
+- The belly down finish uses a slow hip extension, not arm pulling - carry your weight on your knees and feet, never on the arm
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -250,7 +250,7 @@ From a strategic standpoint, this submission creates a powerful dilemma within t
 
 - Turning into the attacker and blocking the leg swing to prevent armbar establishment and force reset to Mission Control
 
-- Rolling through the armbar during the belly down rotation before it is fully consolidated to scramble to top position
+- While your elbow is still bent, rolling through the armbar during the belly down rotation to scramble to top position
 
 
 </section>

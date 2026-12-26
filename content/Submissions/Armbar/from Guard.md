@@ -265,7 +265,7 @@ The armbar from guard is one of the most fundamental and highest-percentage subm
 
 - Stack and pass: drive forward pressure to compress attacker's hips, walk around their guard to pass to side control as the armbar position collapses
 
-- Hitchhiker escape: rotate the trapped arm so thumb points toward the mat, then walk your body in a circle toward the attacker's head, extracting the arm from the hyperextension plane
+- Hitchhiker escape, while the elbow is still bent: rotate the trapped arm so thumb points toward the mat, then walk your body in a circle toward the attacker's head, extracting the arm from the hyperextension plane
 
 - Posture recovery: before the armbar is established, drive hips back and chest up to restore structural posture, strip the controlling grip, and return to neutral guard top
 

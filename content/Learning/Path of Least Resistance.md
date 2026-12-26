@@ -1,6 +1,6 @@
 ---
 title: "Work around the defense | BJJ Learning | BJJ Graph"
-description: "Choose a new angle or target when a BJJ attack meets a strong barrier. Learn what to keep, what to change, and when rebuilding control is better than switching moves."
+description: "The Path of Least Resistance looks for a better angle or target when a defense blocks one route. Move around a stiff frame, remove it or restore balance."
 tags: ["bjj", "strategy", "efficiency", "passing", "route-selection", "redirection", "adaptability"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "efficiency", "passing", "route-selection", "redirecti
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Work around the defense",
-  "description": "Choose a new angle or target when a BJJ attack meets a strong barrier. Learn what to keep, what to change, and when rebuilding control is better than switching moves.",
+  "description": "The Path of Least Resistance looks for a better angle or target when a defense blocks one route. Move around a stiff frame, remove it or restore balance.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Path-of-Least-Resistance",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted Lasso Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the stack pass from inverted lasso guard. Recognition cues, frame-based defenses, counter-sweep techniques, and recovery strategies to maintain your guard position."
+description: "Stack from Inverted Lasso goes for your raised hips. Frame both arms on their shoulders early, then hip escape to the side so your spine is not folded."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the stack pass from inverted lasso guard. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted Lasso Defender",
-  "description": "Defend against the stack pass from inverted lasso guard. Recognition cues, frame-based defenses, counter-sweep techniques, and recovery strategies to maintain your guard position.",
+  "description": "Stack from Inverted Lasso goes for your raised hips. Frame both arms on their shoulders early, then hip escape to the side so your spine is not folded.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

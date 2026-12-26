@@ -210,7 +210,7 @@ Omoplata Control Top represents a dominant shoulder lock position where the top 
 <p class="section-subtitle">What is Omoplata Control (Top)?</p>
 
 - Top practitioner's leg is positioned over the opponent's shoulder with the shin crossing their upper back, creating downward pressure on the shoulder capsule and trapping their arm extended
-- Opponent's trapped arm is isolated and extended away from their body with the shoulder joint in external rotation, creating mechanical disadvantage and submission pressure
+- Opponent's trapped arm is isolated and extended away from their body with the shoulder joint in internal rotation, creating mechanical disadvantage and submission pressure
 - Top practitioner's hips are positioned close to the opponent's shoulder and upper back, allowing control of the angle of attack and application of rotational pressure to the shoulder joint
 - Top practitioner's opposite leg is used for base, posting, and creating additional pressure by controlling the opponent's posture or hip position
 - Top practitioner's upper body maintains balance and control through grip management while keeping weight distributed to prevent opponent's forward roll escape

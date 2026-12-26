@@ -51,7 +51,7 @@ description: "A Cross Collar Choke from High Mount puts your hands at their coll
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Pull both elbows down and outward toward your hips while expanding your chest forward and upward. This creates a spreading force that tightens the collar across both carotid arteries simultaneously. Maintain steady, progressive pressure rather than jerking. The choke compresses blood flow bilaterally—monitor your opponent's responses and be prepared for a tap or unconsciousness within 5-8 seconds of proper application.",
+      "text": "Pull both elbows down and outward toward your hips while expanding your chest forward and upward. This creates a spreading force that tightens the collar across both carotid arteries simultaneously. Maintain steady, progressive pressure rather than jerking. The choke compresses blood flow bilaterally—hold it there and wait for the tap, which comes within 5-8 seconds of proper application. If they go limp or quiet before it, let go at once.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "A Cross Collar Choke from High Mount puts your hands at their coll
       "name": "How do you recognize when the cross collar choke turns into real carotid compression?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point occurs when both wrist blades are properly aligned against the carotid arteries and the elbows begin pulling down toward the hips. You feel a distinct tightening as the collar material cinches around the neck. The opponent's resistance typically changes—they may begin tapping immediately, their face may flush or become pale, and their defensive movements become less coordinated. The transition from pressure to effective choke happens quickly once both grips are deep and the finishing angle is correct."
+        "text": "The breaking point occurs when both wrist blades are properly aligned against the carotid arteries and the elbows begin pulling down toward the hips. You feel a distinct tightening as the collar material cinches around the neck. They may begin tapping immediately, and their face may flush. If they become pale or their movements lose coordination, let go at once: they are passing out. The transition from pressure to effective choke happens quickly once both grips are deep and the finishing angle is correct."
       }
     },
     {
@@ -277,7 +277,7 @@ Attacking the Cross Collar Choke from High Mount demands patience in grip establ
 3. **Secure first grip and neutralize defense**: Once the first grip is established, drop your elbow tight to their chest to lock the grip in place. If the opponent reaches up to strip the grip, note their arm extension as a potential armbar target. Use your free hand to control their wrist, pin their arm, or begin opening the opposite collar for the second grip. (Timing: 5-10 seconds to consolidate)
 4. **Insert second collar grip**: Reach your second hand across and insert it into the opposite collar, feeding deep past the midline so your wrist blade aligns against the opposite carotid artery. The second hand can enter thumb-first or four-fingers-first depending on the angle and opponent's defensive posture. Both wrists should now be positioned against opposite sides of the neck. (Timing: 2-4 seconds for second grip insertion)
 5. **Set choking angle and eliminate space**: With both grips established, lower your elbows toward your own hips, creating a scissoring action across the neck. Drop your forehead toward the mat beside their head to eliminate space and prevent them from inserting hands between your arms and their neck. Your forearms should form an X across their throat with wrist blades pressing both carotid arteries. (Timing: 1-2 seconds for angle adjustment)
-6. **Apply finishing pressure**: Pull both elbows down and outward toward your hips while expanding your chest forward and upward. This creates a spreading force that tightens the collar across both carotid arteries simultaneously. Maintain steady, progressive pressure rather than jerking. The choke compresses blood flow bilaterally—monitor your opponent's responses and be prepared for a tap or unconsciousness within 5-8 seconds of proper application. (Timing: 3-8 seconds to finish)
+6. **Apply finishing pressure**: Pull both elbows down and outward toward your hips while expanding your chest forward and upward. This creates a spreading force that tightens the collar across both carotid arteries simultaneously. Maintain steady, progressive pressure rather than jerking. The choke compresses blood flow bilaterally—hold it there and wait for the tap, which comes within 5-8 seconds of proper application. If they go limp or quiet before it, let go at once. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 7. **Monitor and release**: Throughout the finishing sequence, monitor your opponent for tap signals including hand taps, foot taps, verbal taps, or signs of unconsciousness such as going limp or gurgling sounds. Release immediately upon any signal. If the opponent goes unconscious, release immediately, roll them to recovery position, and ensure they regain consciousness before continuing. (Timing: Immediate release upon any tap signal)
 
 
@@ -349,7 +349,7 @@ Attacking the Cross Collar Choke from High Mount demands patience in grip establ
 ### 7. Releasing collar grips when opponent begins to escape rather than following with the choke
 
 - **Consequence**: Abandons near-complete submission setup, requiring full restart of the grip sequence from the beginning
-- **Correction**: If grips are deep and the choke is close, maintain grips and follow the opponent's movement—often the escape attempt actually tightens the choke. Only release grips if position is clearly lost
+- **Correction**: If grips are deep and the choke is close, keep the grips, follow the opponent's movement and pull nothing while they move: the escape attempt itself often tightens the choke. Only release grips if position is clearly lost
 
 
 

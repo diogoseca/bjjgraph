@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Rodeo Ride to Turtle transition in BJJ. Recognize grip changes, exploit transition windows, and escape to guard or standing during the attacker's positional adjustment."
+description: "Rodeo Ride to Turtle makes the rider let go of one hold to take another. Stay tight in turtle, feel the pressure move behind you, then sit back or stand up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Rodeo Ride to Turtle transition in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Turtle Defender",
-  "description": "Defend against the Rodeo Ride to Turtle transition in BJJ. Recognize grip changes, exploit transition windows, and escape to guard or standing during the attacker's positional adjustment.",
+  "description": "Rodeo Ride to Turtle makes the rider let go of one hold to take another. Stay tight in turtle, feel the pressure move behind you, then sit back or stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -57,7 +57,7 @@ description: "The Omoplata from Rubber Guard builds from broken posture, step by
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Lean your torso forward toward the mat while maintaining the waist grip. The combined pressure of your leg across their shoulder and your body weight creates rotational force on the shoulder joint. Apply pressure gradually over 4-6 seconds, allowing time for the tap. If they attempt to posture, adjust hip angle to maintain perpendicular alignment.",
+      "text": "Lean your torso forward toward the mat while maintaining the waist grip. The combined pressure of your leg across their shoulder and your body weight creates rotational force on the shoulder joint. Apply pressure gradually over 4-6 seconds, and at firm resistance hold there and wait for the tap. If they attempt to posture, adjust hip angle to maintain perpendicular alignment.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Omoplata from Rubber Guard builds from broken posture, step by
       "name": "What is the primary anatomical target of the omoplata from Rubber Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata targets the shoulder joint, specifically creating rotational force on the rotator cuff, shoulder capsule, and AC joint through external rotation of the humerus while the scapula is fixed by body weight and leg pressure across the upper back."
+        "text": "The omoplata targets the shoulder joint, specifically creating rotational force on the rotator cuff, shoulder capsule, and AC joint through internal rotation of the humerus while the scapula is fixed by body weight and leg pressure across the upper back."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "The Omoplata from Rubber Guard builds from broken posture, step by
       "name": "Rubber guard omoplata: they roll forward under your pressure — what adjustment stops the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their roll by driving your hips forward and maintaining wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the wrist trapped, converting the escape attempt into a positional advancement to mount with continued submission threat on the arm."
+        "text": "Follow their roll with your hips, without leaning on the shoulder, and maintain wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the wrist trapped, converting the escape attempt into a positional advancement to mount with continued submission threat on the arm."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking the omoplata from Rubber Guard demands systematic progression through 
 4. **Initiate hip rotation**: Release remaining grips and begin rotating your hips perpendicular to your opponent's body. Drive your inside hip toward the mat while your leg maintains heavy pressure across the opponent's shoulder and upper back. Your body should rotate like a compass needle, pivoting on the trapped shoulder. (Timing: 2-3 seconds for controlled rotation)
 5. **Sit up and secure waist control**: Complete the hip rotation by sitting up perpendicular to your opponent. Immediately wrap your near arm around their waist or secure a seatbelt grip on their midsection. This waist control is the highest-priority grip because it eliminates the forward roll escape that experienced defenders attempt. (Timing: 1-2 seconds to sit up and establish grip)
 6. **Establish perpendicular alignment**: Adjust your hip angle so your body is fully perpendicular to your opponent's torso. Your leg across their shoulder should form a right angle with their spine. Post your free hand on the mat behind you for base stability, preventing them from driving you backward. (Timing: 1-2 seconds for final alignment)
-7. **Apply finishing pressure**: Lean your torso forward toward the mat while maintaining the waist grip. The combined pressure of your leg across their shoulder and your body weight creates rotational force on the shoulder joint. Apply pressure gradually over 4-6 seconds, allowing time for the tap. If they attempt to posture, adjust hip angle to maintain perpendicular alignment. (Timing: 4-6 seconds of progressive pressure application)
+7. **Apply finishing pressure**: Lean your torso forward toward the mat while maintaining the waist grip. The combined pressure of your leg across their shoulder and your body weight creates rotational force on the shoulder joint. Apply pressure gradually over 4-6 seconds, and at firm resistance hold there and wait for the tap. If they attempt to posture, adjust hip angle to maintain perpendicular alignment. (Timing: 4-6 seconds of progressive pressure application)
 
 
 </section>
@@ -302,10 +302,10 @@ Attacking the omoplata from Rubber Guard demands systematic progression through 
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Rubber Guard?</p>
 
-- **Forward roll escape over the trapped shoulder to relieve rotational pressure** (Effectiveness: High) - Your Response: Follow their roll by driving your hips forward and maintaining wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the arm trapped, converting the escape into positional advancement. → Leads to [[Positions/Rubber Guard]]
+- **Forward roll escape over the trapped shoulder to relieve rotational pressure** (Effectiveness: High) - Your Response: Follow their roll with your hips, without leaning on the shoulder, and maintain wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the arm trapped, converting the escape into positional advancement. → Leads to [[Positions/Rubber Guard]]
 - **Posture up and extract the trapped arm before hip rotation completes** (Effectiveness: Medium) - Your Response: As their arm begins to clear, immediately switch to triangle by bringing your opposite leg across their neck. The arm extraction creates the space needed for the triangle lock, turning their escape into a worse position. → Leads to [[Positions/Rubber Guard]]
 - **Stack and drive forward to flatten the attacker and prevent hip rotation** (Effectiveness: Low) - Your Response: Use their forward momentum to accelerate your hip rotation. Their stacking pressure actually assists the perpendicular alignment. Secure the waist grip as they drive forward and redirect their energy into the finishing position. → Leads to [[Positions/Closed Guard]]
-- **Grab own belt or pants to prevent arm extension and block the shoulder rotation** (Effectiveness: Medium) - Your Response: Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release, then immediately re-establish finishing pressure. → Leads to [[Positions/Rubber Guard]]
+- **Grab own belt or pants to prevent arm extension and block the shoulder rotation** (Effectiveness: Medium) - Your Response: Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release. Stop when the grip opens, then go on slowly. → Leads to [[Positions/Rubber Guard]]
 
 
 </section>

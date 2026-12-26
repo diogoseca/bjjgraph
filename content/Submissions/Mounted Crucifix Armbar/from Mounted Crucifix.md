@@ -202,9 +202,9 @@ Mechanically, the armbar requires the attacker to pivot their hips toward the ta
 
 - Pivot hips toward the target arm incrementally rather than jumping into position, maintaining weight and control throughout
 
-- Apply extension pressure through hip elevation rather than pulling with arms, creating mechanically superior breaking force
+- Apply extension pressure through hip elevation rather than pulling with arms, slowly, until the arm is straight
 
-- Keep knees pinched tightly during the extension to prevent the defender from retracting the arm past the breaking line
+- Keep knees pinched tightly during the extension to prevent the defender from pulling the elbow back past your hips
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -224,7 +224,7 @@ Mechanically, the armbar requires the attacker to pivot their hips toward the ta
 
 - **Extend the arm past the hip line**: With wrist control secured and legs positioned, straighten the opponent's arm by pulling the wrist t...
 
-- **Apply breaking pressure and finish**: Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pu...
+- **Apply slow finishing pressure**: Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pu...
 
 
 ### Common Mistakes

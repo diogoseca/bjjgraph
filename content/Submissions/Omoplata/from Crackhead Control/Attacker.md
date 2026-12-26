@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Crackhead Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "An omoplata from Crackhead Control requires releasing the reinforcing clinch, isolating one shoulder with the leg, and establishing finishing control before applying pressure."
+description: "Open your second high leg for the Omoplata from Crackhead Control, but keep hold of their upper body. Enclose one shoulder, control the hip and load slowly."
 ---
 
 
@@ -45,7 +45,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
     {
       "@type": "HowToStep",
       "name": "Load the shoulder gradually",
-      "text": "Take up slack without bouncing or forcing the knee; stop before the shoulder is driven beyond its available range.",
+      "text": "Take up slack without bouncing or forcing the knee; stop before the shoulder is driven beyond its available range. At its first firm resistance keep your hips still, hold the angle and wait for the tap.",
       "position": 5
     },
     {
@@ -124,7 +124,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Crackhead Control Attacker",
-  "description": "An omoplata from Crackhead Control requires releasing the reinforcing clinch, isolating one shoulder with the leg, and establishing finishing control before applying pressure.",
+  "description": "Open your second high leg for the Omoplata from Crackhead Control, but keep hold of their upper body. Enclose one shoulder, control the hip and load slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -275,7 +275,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 2. **Release the reinforcement**: Open the reinforcing leg while retaining enough upper-body connection to organize the shoulder entry.
 3. **Isolate one arm**: Bring the leg into the omoplata shoulder enclosure while keeping the opponent's wrist and upper arm controlled.
 4. **Build the finishing angle**: Establish the body angle and hip control that stop the opponent from freely following the shoulder movement.
-5. **Load the shoulder gradually**: Take up slack without bouncing or forcing the knee; stop before the shoulder is driven beyond its available range.
+5. **Load the shoulder gradually**: Take up slack without bouncing or forcing the knee; stop before the shoulder is driven beyond its available range. At its first firm resistance keep your hips still, hold the angle and wait for the tap.
 6. **Release the whole enclosure**: Stop at a tap or verbal signal, remove the joint pressure, and release the leg clamp so the arm can move freely.
 
 

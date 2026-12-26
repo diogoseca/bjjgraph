@@ -269,7 +269,7 @@ What makes the Kesa Gatame entry particularly dangerous is the head and arm cont
 **Walk-around finish to perpendicular side control**: After establishing the head-and-arm lock from Kesa Gatame, you disengage your hips from the scarf hold angle and walk around to a perpendicular side control position before applying the final squeeze. This provides maximum chest compression and eliminates the space opponents use to breathe or create defensive frames. (When to use: Against larger or more flexible opponents who can create space when you attempt to finish from the initial Kesa Gatame angle)
 
 
-**In-place finish from Kesa Gatame angle**: Instead of walking to perpendicular angle, you finish the arm triangle directly from the Kesa Gatame position by dropping your weight onto the opponent's face and using the scarf hold's inherent chest-to-face pressure to generate the compression. Requires tighter grip and more precise shoulder alignment but preserves the existing control. (When to use: Against smaller opponents or when you have an exceptionally tight grip and do not want to risk losing position during the walk-around)
+**In-place finish from Kesa Gatame angle**: Instead of walking to perpendicular angle, you finish the arm triangle directly from the Kesa Gatame position by lowering your chest slowly onto the opponent's trapped shoulder and upper chest, never onto their face, until both sides of the neck are pressed. Requires tighter grip and more precise shoulder alignment but preserves the existing control. (When to use: Against smaller opponents or when you have an exceptionally tight grip and do not want to risk losing position during the walk-around)
 
 
 

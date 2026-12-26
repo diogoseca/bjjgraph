@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Collar Sleeve Sweep with precision. Complete attacking guide covering grip setup, hip mechanics, timing windows, and follow-through to secure top position from collar sleeve guard."
+description: "Set grips, foot and hook before you kick in the Collar Sleeve Sweep. Pull the collar toward your shoulder and stretch the sleeve so they cannot post a hand."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Collar Sleeve Sweep with precision. Complete attacking
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve Sweep Attacker",
-  "description": "Execute the Collar Sleeve Sweep with precision. Complete attacking guide covering grip setup, hip mechanics, timing windows, and follow-through to secure top position from collar sleeve guard.",
+  "description": "Set grips, foot and hook before you kick in the Collar Sleeve Sweep. Pull the collar toward your shoulder and stretch the sleeve so they cannot post a hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

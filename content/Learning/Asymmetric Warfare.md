@@ -1,6 +1,6 @@
 ---
 title: "Choose the exchange | BJJ Learning | BJJ Graph"
-description: "Choose BJJ exchanges that suit the skills you can actually reach and use. Test your read of a partner, plan an entry, and change course when the matchup demands it."
+description: "Asymmetric Warfare means choosing exchanges that fit your practiced skills. Change the distance, the side you pass toward or the guard connection you offer."
 tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry", "tactical", "matchup"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry",
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Choose the exchange",
-  "description": "Choose BJJ exchanges that suit the skills you can actually reach and use. Test your read of a partner, plan an entry, and change course when the matchup demands it.",
+  "description": "Asymmetric Warfare means choosing exchanges that fit your practiced skills. Change the distance, the side you pass toward or the guard connection you offer.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Asymmetric-Warfare",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

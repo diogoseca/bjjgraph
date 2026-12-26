@@ -156,7 +156,7 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - Trap the opponent's arm to prevent defensive hand fighting and neck protection
 
-- Drive shoulder pressure into the neck while pulling with the choking arm
+- Bring the shoulder slowly against the side of the neck while pulling with the choking arm
 
 - Use your legs to control opponent's posture and prevent escape routes
 
@@ -180,9 +180,9 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - **Adjust Head Position**: Position your head to the opposite side of where you're choking (if choking from the right, your hea...
 
-- **Drive Shoulder and Hip Pressure**: Begin applying the choke by driving your shoulder into the side of their neck while simultaneously p...
+- **Drive Shoulder and Hip Pressure**: Begin applying the choke by bringing your shoulder slowly against the side of their neck while pulli...
 
-- **Finish with Core Engagement**: Tighten the choke by squeezing your entire core, engaging your lats, and driving continuous pressure...
+- **Finish with Core Engagement**: Tighten the choke slowly with your whole core, your lats and the shoulder at the side of their neck....
 
 
 ### Common Mistakes
@@ -270,7 +270,7 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 **Buggy Choke to Electric Chair Combination**: If opponent defends the choke by freeing their trapped arm, immediately transition to the electric chair position by controlling their far leg and extending your lockdown. This creates a devastating submission chain. (When to use: When opponent successfully defends the initial choke attempt but remains in your half guard)
 
 
-**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, maintain all your grips and follow them through the roll. Often the submission actually tightens during the roll, or you can take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
+**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, keep your grips closed without squeezing and follow them through the roll: it tightens the choke by itself. Close it slowly when you both lie still, or take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
 
 
 

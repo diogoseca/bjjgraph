@@ -1,6 +1,6 @@
 ---
 title: "Give your defense a next step | BJJ Learning | BJJ Graph"
-description: "Turn frames and grip fights into progress toward an escape. Learn to choose a reachable next position, protect it, and recognize when stopping is the right response."
+description: "To Defend With Purpose is to answer the immediate threat and keep a next step in reach. Free an elbow, turn onto a side or stop a hand reaching your neck."
 tags: ["bjj", "strategy", "defense", "escapes", "frames", "positional-improvement", "fundamentals"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "defense", "escapes", "frames", "positional-improvemen
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Give your defense a next step",
-  "description": "Turn frames and grip fights into progress toward an escape. Learn to choose a reachable next position, protect it, and recognize when stopping is the right response.",
+  "description": "To Defend With Purpose is to answer the immediate threat and keep a next step in reach. Free an elbow, turn onto a side or stop a hand reaching your neck.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Defend-With-Purpose",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

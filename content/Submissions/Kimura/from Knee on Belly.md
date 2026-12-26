@@ -284,7 +284,7 @@ The finishing mechanics differ from other positions because the top player can c
 
 - Use the attacker's weight commitment to the kimura grip as an opportunity to shrimp away and recover half guard or closed guard
 
-- Roll toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position
+- Before your arm turns, roll once toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position
 
 
 </section>

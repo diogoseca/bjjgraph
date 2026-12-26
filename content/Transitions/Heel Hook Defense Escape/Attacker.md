@@ -39,7 +39,7 @@ description: "The Heel Hook Defense Escape works from under Cross Ashi-Garami. C
     {
       "@type": "HowToStep",
       "name": "Initiate explosive hip rotation into heel hook direction",
-      "text": "Drive your hips explosively in the direction that your heel is being twisted, rotating into the heel hook rather than against it. This counterintuitive movement relieves rotational pressure on your knee joint while creating the angle needed to begin extracting your trapped leg from the inside triangle configuration.",
+      "text": "Before the heel turns, drive your hips explosively in the direction the grip would twist it, rotating into the heel hook rather than against it. If the heel is already turning, tap. This counterintuitive movement relieves rotational pressure on your knee joint while creating the angle needed to begin extracting your trapped leg from the inside triangle configuration.",
       "position": 4
     },
     {
@@ -91,7 +91,7 @@ description: "The Heel Hook Defense Escape works from under Cross Ashi-Garami. C
       "name": "What conditions must exist before you can successfully attempt the rotational escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You need rotational mobility in your hips (not completely flattened), at least one free leg for posting on opponent's hip, the heel hook breaking pressure must not have reached ligament tension threshold, and you must identify the direction of heel hook rotation to know which way to rotate. If any of these conditions is missing, the escape probability drops significantly."
+        "text": "You need rotational mobility in your hips (not completely flattened), at least one free leg for posting on opponent's hip, the heel must not be turning yet, and you must identify the direction of heel hook rotation to know which way to rotate. If any of these conditions is missing, the escape probability drops significantly; if the heel is already turning, tap."
       }
     },
     {
@@ -123,7 +123,7 @@ description: "The Heel Hook Defense Escape works from under Cross Ashi-Garami. C
       "name": "In which direction should you drive your hips during the primary escape movement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive your hips in the same direction your heel is being rotated by the opponent. If they are twisting your heel clockwise, rotate your entire body clockwise. Push off your free foot posted on their hip to generate the rotational force while pulling your trapped knee toward your chest. The hip drive must be explosive and fully committed to succeed."
+        "text": "Drive your hips in the same direction the opponent wants to rotate your heel, before it turns. If the grip would twist your heel clockwise, rotate your entire body clockwise. Push off your free foot posted on their hip to generate the rotational force while pulling your trapped knee toward your chest. The hip drive must be explosive and fully committed to succeed."
       }
     }
   ]
@@ -246,11 +246,11 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 
 - React immediately when feeling the inside leg triangle form — every second increases submission danger exponentially
 - Protect the heel before anything else — boot defense by curling toes buys critical time for the escape sequence
-- Rotate INTO the heel hook direction to relieve knee torque during escape rather than fighting against the rotation
+- Rotate INTO the heel hook direction before the heel turns, rather than against it
 - Commit fully to the escape attempt — half-measures fail and waste the narrow window of opportunity
 - Use your free leg actively as a posting and framing tool throughout the entire escape sequence
 - Chain grip fighting with rotational movement as one continuous action rather than treating them as separate phases
-- Tap immediately when escape has failed and heel hook pressure begins reaching the knee — preservation over pride
+- Tap immediately once the heel begins to turn — preservation over pride
 
 
 </section>
@@ -264,7 +264,7 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 - You are caught in Honey Hole bottom with opponent's inside leg triangle established around your thigh
 - Your heel is exposed or opponent is actively working to cup it with four-finger grip for heel hook finish
 - You retain sufficient rotational mobility in your hips to execute explosive direction change
-- Heel hook breaking pressure has not yet reached the point of ligament tension in your knee
+- Your heel is not yet being turned; if it is, tap
 - You can identify the direction of heel hook rotation to determine which way to rotate for escape
 
 
@@ -279,7 +279,7 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 1. **Protect heel immediately with boot defense**: The instant you feel the inside leg triangle forming, curl your toes toward your shin and drive your heel deep into your own hip crease to create boot defense. This makes it significantly harder for your opponent to establish the four-finger cup grip needed for the heel hook finish and buys critical seconds for the escape.
 2. **Fight opponent's grip on heel with both hands**: Using both hands simultaneously, aggressively attack your opponent's grip on your heel or ankle with two-on-one grip breaks targeting their weakest finger connections, typically the pinky side of their cupping hand. Explosive and continuous grip fighting prevents them from re-establishing the breaking grip configuration.
 3. **Post free foot on opponent's hip for framing**: Plant your free foot firmly on your opponent's near-side hip or inner thigh to create a pushing frame that generates initial space. This foot position serves a dual purpose: it prevents them from advancing hip pressure closer and provides the critical push point needed for the rotational escape that follows.
-4. **Initiate explosive hip rotation into heel hook direction**: Drive your hips explosively in the direction that your heel is being twisted, rotating into the heel hook rather than against it. This counterintuitive movement relieves rotational pressure on your knee joint while creating the angle needed to begin extracting your trapped leg from the inside triangle configuration.
+4. **Initiate explosive hip rotation into heel hook direction**: Before the heel turns, drive your hips explosively in the direction the grip would twist it, rotating into the heel hook rather than against it. If the heel is already turning, tap. This counterintuitive movement relieves rotational pressure on your knee joint while creating the angle needed to begin extracting your trapped leg from the inside triangle configuration.
 5. **Drive rotation through while pulling knee to chest**: Continue the rotational momentum by pushing hard off your posted free foot while simultaneously pulling your trapped knee toward your own chest. As you rotate, the triangle configuration loosens because your body alignment shifts relative to your opponent's leg position, creating space for extraction.
 6. **Extract leg completely from triangle entanglement**: Pull your leg fully free from the triangle by driving your knee past your opponent's guard legs with continuous momentum. Do not stop at partial extraction — a partially freed leg is easily recaptured by a skilled opponent who simply retightens the triangle. Continue movement until completely clear.
 7. **Establish defensive guard frames immediately**: Post both feet on your opponent's hips or create shin frames across their thighs to prevent immediate re-engagement into leg entanglement. Your hands should grip their wrists or collar to control distance and posture. The transition from leg extraction to guard frames must be seamless with no pause.
@@ -307,9 +307,9 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 
 <p class="section-subtitle">How might your opponent counter Heel Hook Defense Escape?</p>
 
-- **Opponent re-grips heel during rotation by cupping with other hand** (Effectiveness: High) - Your Response: Continue rotation with even more explosive commitment while using your near hand to strip the new grip. If they re-grip successfully, immediately assess whether you can complete the rotation or need to chain into inversion escape. → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Opponent tightens triangle and follows rotation with their hips** (Effectiveness: High) - Your Response: Switch from rotational escape to inversion escape, rolling toward their legs to change the geometric angle. If triangle remains tight through both attempts, prepare to tap if heel hook pressure begins. → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Opponent transitions to kneebar as your leg extends during extraction** (Effectiveness: Medium) - Your Response: Immediately bend your knee and pull it to your chest to prevent full extension. If kneebar is established, transition to kneebar defense protocols — boot defense and rotational escape from kneebar control. → Leads to [[Positions/Kneebar Control]]
+- **Opponent re-grips heel during rotation by cupping with other hand** (Effectiveness: High) - Your Response: Strip the new grip with one try of your near hand, before it turns the heel. If the grip stays closed, stop rotating and tap; do not add an inversion against a held heel. → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Opponent tightens triangle and follows rotation with their hips** (Effectiveness: High) - Your Response: Switch from rotational escape to inversion escape, rolling toward their legs to change the geometric angle. Do this only while no hand holds the heel, and tap as soon as the heel begins to turn. → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Opponent transitions to kneebar as your leg extends during extraction** (Effectiveness: Medium) - Your Response: Immediately bend your knee and pull it to your chest to prevent full extension. If the kneebar is established and you cannot bend the leg again at once, do not twist and do not wait: tap. → Leads to [[Positions/Kneebar Control]]
 - **Opponent controls your free leg to eliminate posting ability** (Effectiveness: Medium) - Your Response: Kick the free leg aggressively to break their grip before they establish two-leg control. Use your hands to push their reaching arm away and immediately re-post the free foot on their hip to maintain escape capability. → Leads to [[Positions/Ashi Garami/Honey Hole]]
 
 
@@ -334,12 +334,12 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 ### 3. Rotating away from the heel hook direction instead of into it
 
 - **Consequence**: Rotating against the heel hook direction increases rotational torque on the knee, accelerating ligament damage and making the heel hook tighter rather than relieving pressure
-- **Correction**: Always rotate in the same direction the heel hook is twisting your foot — this counterintuitive movement relieves knee pressure and creates the extraction angle needed for escape
+- **Correction**: Always rotate in the direction the grip wants to twist your foot, before it does — this counterintuitive movement relieves knee pressure and creates the extraction angle needed for escape
 
 ### 4. Making half-committed escape attempts that use partial effort
 
 - **Consequence**: Partial rotation or weak hip movement fails to create sufficient angle change while burning precious energy and signaling your escape direction to your opponent, who then counters accordingly
-- **Correction**: Commit 100% effort to the escape in the first 2 seconds — explosive full-body rotation with total commitment is the only approach that succeeds against a trained leg lock practitioner
+- **Correction**: Commit 100% effort to the escape in the first 2 seconds, before the heel is held — explosive full-body rotation with total commitment is the only approach that succeeds against a trained leg lock practitioner
 
 ### 5. Neglecting grip fighting on opponent's hands before attempting rotation
 
@@ -351,10 +351,10 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 - **Consequence**: Without the free leg creating push frames on opponent's hip, there is no base for generating rotational force and no mechanism for creating the initial space needed for escape
 - **Correction**: Keep the free leg actively posted on opponent's hip throughout the escape — it provides the pushing force that drives rotation and prevents the opponent from advancing their hip pressure
 
-### 7. Continuing to fight the escape after opponent has established full heel hook breaking pressure
+### 7. Continuing to fight the escape after the heel has begun to turn
 
 - **Consequence**: Catastrophic knee injury including ACL, MCL, and meniscus tears requiring surgical reconstruction and 6-12 months of rehabilitation, potentially ending competitive career
-- **Correction**: Tap immediately when heel hook pressure reaches the point of ligament tension — there is no escape from a fully locked heel hook with breaking pressure applied, and the injury timeline is measured in fractions of a second
+- **Correction**: Tap as soon as the heel begins to turn — there is no escape from a locked heel hook, and the injury timeline is measured in fractions of a second
 
 
 
@@ -379,7 +379,7 @@ Partner establishes Honey Hole with graduated resistance: 30%, 50%, 70%, then 90
 Practice chaining rotational escape into inversion escape into standing extraction as a continuous sequence. When first escape is blocked, immediately flow into second without pause. Partner provides 70% resistance and varies their counter each repetition to train adaptive chaining.
 
 **Phase 5: Competition Simulation** - Full-speed escape under realistic conditions
-Positional sparring starting from Honey Hole bottom against a skilled leg lock practitioner at 100% intensity. 30-second rounds with reset on escape or submission. Track escape success rate across rounds to measure progression. Mandatory tap protocol when escape fails — no exceptions.
+Positional sparring starting from Honey Hole bottom against a skilled leg lock practitioner with full resistance. 30-second rounds with reset on escape or as soon as the heel is held; nobody turns it. Track escape success rate across rounds to measure progression. Mandatory tap as soon as the grip closes on the heel — no exceptions.
 
 
 

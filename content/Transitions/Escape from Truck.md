@@ -240,7 +240,7 @@ Timing is essential when executing this escape. Attempting to escape when the tr
 
 - **Transition to back control by inserting hooks during escape movement** - When: When the bottom player has begun their escape roll or hip escape and maintaining truck control is becoming compromised
 
-- **Attack calf slicer on the trapped leg when bottom player begins leg extraction** - When: When the bottom player begins circling their ankle or extending their trapped leg to create extraction space
+- **Attack calf slicer on the trapped leg when bottom player begins leg extraction** - When: When the bottom player begins circling their ankle to create extraction space and the knee is still bent
 
 
 </section>

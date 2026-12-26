@@ -67,7 +67,7 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "name": "What is the safest way to signal a tap when caught in a Guillotine from Butterfly Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and repeatedly on the opponent's body, your own body, or the mat with your hand. If your hands are trapped, use a verbal tap by saying 'tap' clearly or making any vocal sound. You can also tap with your feet on the mat. Tap early before losing consciousness. There is no advantage to fighting a fully locked guillotine past the point of safety in training."
+        "text": "Tap clearly and repeatedly on the opponent's body, your own body, or the mat with your hand. If your hands are trapped, use a verbal tap by saying 'tap' clearly or making any vocal sound. You can also tap with your feet on the mat. Tap early before losing consciousness. There is no advantage to fighting a fully locked guillotine."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "name": "Why is pulling your head straight backward the wrong escape strategy against a butterfly guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling the head backward extends the neck directly into the choking forearm, tightening the compression on the carotid arteries. It also increases the distance between your torso and the attacker's body, which is exactly the stretching force the attacker wants. The correct approach is to drive forward to compress the space and eliminate the choking angle, or circle laterally toward the choking arm to create slack."
+        "text": "Pulling the head backward extends the neck directly into the choking forearm, tightening the compression on the carotid arteries. It also stretches your neck against the grip, which loads the spine. The correct approach is to drive forward to compress the space and eliminate the choking angle, or circle laterally toward the choking arm to create slack."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "name": "The guillotine grip is locked and they fall back with hooks elevated — what defense remains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your best option is to drive forward aggressively to stack the attacker, pinning their hips to the mat to eliminate hook elevation power. Simultaneously work to clear at least one hook by pushing the knee to the mat. If you can flatten them and remove the hooks, the choke loses most of its finishing power and you can work to strip the grip from top position. If you cannot escape, tap immediately rather than risking unconsciousness."
+        "text": "At this late stage, your best option is to drive forward aggressively to stack the attacker, pinning their hips to the mat to eliminate hook elevation power. Simultaneously work to clear at least one hook by pushing the knee to the mat. If you can flatten them and remove the hooks, the choke loses most of its finishing power and you can work to strip the grip from top position. Make one try: if the pressure on both sides of your neck does not ease at once, tap."
       }
     }
   ]
@@ -288,21 +288,21 @@ Defending the Guillotine Choke from Butterfly Guard requires early recognition o
 - **When to use**: Early in the attack when the grip is not yet fully locked and you still have upright posture with base
 - **Targets**: [[Positions/Butterfly Guard]]
 - **If successful**: Return to neutral butterfly guard top position with posture restored and immediate passing opportunity
-- **Risk**: If the grip is already deep, attempting to strip it while posturing may extend your neck into the choke
+- **Risk**: If the grip is already deep, attempting to strip it while posturing may extend your neck into the choke; if both sides of your neck are pressed, tap
 
 ### 2. Drive forward aggressively to stack the attacker flat on their back, pinning their hips to the mat and eliminating hook elevation
 
 - **When to use**: When the attacker has already begun falling back and you cannot strip the grip cleanly from upright
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Attacker loses hook elevation and finishing leverage; you end up in their closed guard where the choke angle is weaker
-- **Risk**: If you drive without clearing the hooks, the attacker can redirect your momentum into a sweep
+- **Risk**: If you drive without clearing the hooks, the attacker can redirect your momentum into a sweep; if both sides of your neck are pressed, tap
 
 ### 3. Circle toward the choking arm side while keeping your head tight to the attacker's body to create slack in the choke
 
 - **When to use**: When the grip is locked but the attacker has not yet fully committed to the fall-back, giving you time to change angles
 - **Targets**: [[Positions/Butterfly Guard]]
 - **If successful**: The angle change creates enough slack to extract your head or transition to a Von Flue counter position
-- **Risk**: Circling slowly or in the wrong direction can tighten the choke rather than loosen it
+- **Risk**: Circling slowly or in the wrong direction can tighten the choke rather than loosen it; if both sides of your neck are pressed, tap
 
 ### 4. Clear one butterfly hook by pushing the knee to the mat and immediately driving through to pass to side control
 
@@ -370,7 +370,7 @@ Strip the grip early before it locks by peeling the choking wrist and recovering
 ### 4. Panicking and using explosive energy without a technical escape plan
 
 - **Consequence**: Rapid energy depletion with no positional improvement, leaving you exhausted and still in the choke with less ability to defend
-- **Correction**: Stay calm, tuck the chin, and systematically work through escape options: strip grip first, then drive or circle, addressing one problem at a time
+- **Correction**: Stay calm, tuck the chin, and systematically work through escape options: strip grip first, then drive or circle, addressing one problem at a time; once both sides of your neck are pressed, tap
 
 
 
@@ -386,13 +386,13 @@ Strip the grip early before it locks by peeling the choking wrist and recovering
 Practice recognizing the snap-down and arm-thread entries while maintaining chin-tucked upright posture. Partner initiates guillotine entries at slow speed while you focus on keeping your head above shoulder level and reacting immediately to any hand around the neck.
 
 **Phase 2: Grip Stripping** - Removing the choking grip before it locks
-Partner secures a loose guillotine grip and you practice two-on-one grip stripping while recovering posture. Graduate to scenarios where the grip is progressively tighter, learning the feel of when stripping is viable versus when you need to switch to driving or circling.
+Partner secures a loose guillotine grip and you practice two-on-one grip stripping while recovering posture. Graduate to scenarios where the grip is progressively firmer, without squeezing the neck, learning the feel of when stripping is viable versus when you need to switch to driving or circling.
 
 **Phase 3: Stack and Drive Escapes** - Escaping locked guillotines through forward pressure
-Partner locks a full guillotine grip from butterfly guard and falls back. Practice driving forward to stack, clearing hooks, and landing in top position. Work on maintaining calm under the choke pressure while executing the technical escape sequence methodically.
+Partner locks a full guillotine grip from butterfly guard without squeezing and sits back slowly. Practice driving forward to stack, clearing hooks, and landing in top position. Stay calm, go through the escape sequence step by step, and tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defensive Sparring** - Full resistance defense from butterfly guard top
-Positional sparring where partner starts in butterfly guard with guillotine as a primary weapon. Defend the guillotine under full resistance while also working to pass the guard. Develops realistic timing for when to strip grips, when to drive, and when to tap.
+Positional sparring where partner starts in butterfly guard with guillotine as a primary weapon. Defend the guillotine under full resistance while also working to pass the guard; partner always closes the choke slowly. Develops realistic timing for when to strip grips, when to drive, and when to tap.
 
 
 

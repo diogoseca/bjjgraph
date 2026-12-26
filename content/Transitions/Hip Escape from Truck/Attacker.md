@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the hip escape from truck position to recover half guard. Systematic guide covering boot clearing, framing sequences, and leg extraction mechanics for escaping the truck."
+description: "The Hip Escape from Truck works under threat of the twister and calf slicer. Tuck your chin, push off the free foot and circle the leg out into Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the hip escape from truck position to recover half guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Truck Attacker",
-  "description": "Execute the hip escape from truck position to recover half guard. Systematic guide covering boot clearing, framing sequences, and leg extraction mechanics for escaping the truck.",
+  "description": "The Hip Escape from Truck works under threat of the twister and calf slicer. Tuck your chin, push off the free foot and circle the leg out into Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

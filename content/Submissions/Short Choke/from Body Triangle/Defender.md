@@ -276,7 +276,7 @@ Defending the short choke from body triangle presents a layered challenge that c
 - **When to use**: When the lapel has partially crossed your neck but the cross-grip is not yet secured—you have a narrow window to strip the fabric before the choke locks in
 - **Targets**: [[Positions/Back Control/Body Triangle]]
 - **If successful**: Removes the lapel from your neck and forces the opponent to restart the entire feeding sequence, buying significant time
-- **Risk**: Both hands committed to grip stripping leaves your neck momentarily unprotected if the opponent releases and switches to a rear naked choke
+- **Risk**: Both hands committed to grip stripping leaves your neck momentarily unprotected if the opponent releases and switches to a rear naked choke; if the strip fails once the pull starts, tap
 
 ### 3. Turn into the attacker with frame and hip escape
 
@@ -331,7 +331,7 @@ Turn fully into the attacker by using frames and hip escapes when their body tri
 ### 1. Panicking from the combined breathing restriction and choke threat, leading to wild scrambling that wastes energy
 
 - **Consequence**: Rapid oxygen depletion under already restricted breathing conditions, creating a downward spiral where each failed escape attempt leaves you with less energy and less time before the choke finishes
-- **Correction**: Accept the discomfort and work methodically through defensive priorities: protect neck first, manage breathing second, address body triangle third. Controlled technique conserves oxygen far better than explosive effort
+- **Correction**: Stay calm and work methodically through defensive priorities: protect neck first, manage breathing second, address body triangle third. Controlled technique conserves oxygen far better than explosive effort
 
 ### 2. Using both hands to fight the lapel while leaving the chin elevated and neck exposed
 
@@ -362,13 +362,13 @@ Turn fully into the attacker by using frames and hip escapes when their body tri
 Partner establishes body triangle and works through the short choke setup at slow speed. Practice recognizing the grip transitions that signal the choke attempt and respond with chin tuck and hand defense to block the lapel feed. No finishing pressure—focus entirely on early detection and prevention.
 
 **Phase 2: Grip Stripping Under Pressure** - Breaking established grips while maintaining neck safety
-Partner completes the lapel feed and secures the cross-grip at moderate resistance. Practice stripping the grip with one hand while the other protects the neck, then with two-hand strips when the window allows. Include recovery sequences after successful strips to prevent immediate re-establishment.
+Partner completes the lapel feed and secures the cross-grip, without pulling it tight. Practice stripping the grip with one hand while the other protects the neck, then with two-hand strips when the window allows. Include recovery sequences after successful strips to prevent immediate re-establishment.
 
 **Phase 3: Full Escape Integration** - Combining choke defense with body triangle escape
-Partner attacks with the short choke at increasing intensity while maintaining the body triangle. Practice the complete defensive sequence: defend the choke, create a window to address the body triangle, clear the leg lock, and escape to a recoverable position. Build up to full resistance over multiple sessions.
+Partner attacks with the short choke at increasing speed, closing it slowly, while maintaining the body triangle. Practice the complete defensive sequence: defend the choke, create a window to address the body triangle, clear the leg lock, and escape to a recoverable position. Build up to full resistance over multiple sessions.
 
 **Phase 4: Live Survival Rounds** - Defending under full competition pressure
-Start in body triangle with the partner using full offensive pressure including choke attempts and attack chains. Survive for timed rounds, practicing all defensive tools in combination. Focus on composure, breathing management, and making correct decisions under genuine physical and psychological pressure.
+Start in body triangle with the partner using full offensive pressure including choke attempts and attack chains. Work in timed rounds, practicing all defensive tools in combination, and tap as soon as the lapel is closed on both sides of your neck. Focus on composure, breathing management, and making correct decisions under genuine physical and psychological pressure.
 
 
 

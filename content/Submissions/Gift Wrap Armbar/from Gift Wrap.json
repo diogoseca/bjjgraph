@@ -211,8 +211,8 @@
       {
         "step_number": 7,
         "action": "Apply Progressive Armbar Extension",
-        "description": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively, creating hyperextension pressure against the elbow joint. Maintain the hip bridge and wait for the tap without bouncing or jerking the extension.",
-        "timing": "2-4 seconds of progressive pressure—never rush the finish"
+        "description": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap without bouncing or jerking.",
+        "timing": "2-4 seconds, slowly, then hold"
       }
     ],
     "common_counters": [
@@ -231,13 +231,13 @@
       {
         "counter": "Opponent performs hitchhiker escape by rotating toward the trapped arm and spinning out",
         "effectiveness": "Medium",
-        "your_response": "Follow the rotation by switching your hips and maintaining leg pressure on the head. The gift wrap trap on the opposite arm significantly limits their ability to complete the hitchhiker compared to a standard armbar because they cannot post or frame with the trapped arm. Keep squeezing knees and adjust angle to match their rotation.",
+        "your_response": "Follow the rotation by switching your hips and maintaining leg pressure on the head. The gift wrap trap on the opposite arm significantly limits their ability to complete the hitchhiker compared to a standard armbar because they cannot post or frame with the trapped arm. Keep your knees closed, adjust your angle to match their rotation, and do not lift your hips while they turn.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent explosively bridges and rolls toward the armbar side to escape",
         "effectiveness": "Low",
-        "your_response": "Ride the bridge by maintaining tight leg clamp and following the rotation. The gift wrap prevents them from using the trapped arm to complete a full reversal. If they do roll, transition to a mounted armbar or belly-down armbar position to maintain the submission threat through the scramble.",
+        "your_response": "Ride the bridge with the leg clamp closed and follow the rotation without lifting your hips. The gift wrap prevents them from using the trapped arm to complete a full reversal. If they do roll, transition to a mounted armbar or belly-down armbar position, and straighten the arm slowly only once you both lie still.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -313,7 +313,7 @@
       },
       {
         "question": "During the gift wrap armbar extension, what visible signs show the elbow is near breaking?",
-        "answer": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, slow your hip elevation immediately and allow time for the tap—continuing aggressive extension past these signs risks injury.",
+        "answer": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, stop lifting your hips, hold, and wait for the tap: going on past these signs risks injury. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -394,7 +394,7 @@
         "distractors": {
           "plausible": [
             "Hold pressure and wait it out",
-            "Release and reset the grip"
+            "Fast, if you hold the wrist well"
           ],
           "trap": [
             "Keep extending after a pop"
@@ -432,7 +432,7 @@
       },
       {
         "question": "Armbar locked but they resist with a bent arm — what finishing detail breaks that resistance?",
-        "answer": "Against bent-arm resistance, pure hip elevation alone may be insufficient because the opponent's bicep is strongest in a partially flexed position. Apply the breaking-the-line adjustment by angling the captured wrist slightly toward your centerline rather than holding it directly over your sternum. This subtle wrist redirection changes the force vector so the extension pressure attacks the elbow at a less mechanically advantageous angle for the bicep, reducing their resistance capacity. Additionally, pulse your hip elevation in small increments rather than attempting one sustained bridge, as each incremental pulse advances the extension past the opponent's ability to reset their resistance. Maintain constant adductor squeeze throughout to prevent any elbow rotation that would relieve the pressure angle.",
+        "answer": "Against bent-arm resistance, pure hip elevation alone may be insufficient because the opponent's bicep is strongest in a partially flexed position. Apply the breaking-the-line adjustment by angling the captured wrist slightly toward your centerline rather than holding it directly over your sternum. This subtle wrist redirection changes the force vector so the extension pressure attacks the elbow at a less mechanically advantageous angle for the bicep, reducing their resistance capacity. Additionally, pulse your hip elevation in small increments rather than attempting one sustained bridge, as each small lift takes a little more of the bend out. When the arm is straight or gives no more before that, stop lifting: hold there and wait for the tap. Maintain constant adductor squeeze throughout to prevent any elbow rotation that would relieve the pressure angle.",
         "safety_critical": false,
         "answer_line": "Angle wrist in, pulse hip bridges",
         "distractors": {
@@ -447,7 +447,7 @@
       },
       {
         "question": "What anatomical structure does the Gift Wrap Armbar attack, and how does it fail structurally?",
-        "answer": "The Gift Wrap Armbar hyperextends the elbow joint past its normal range until its ligaments and joint capsule are forced beyond tolerance. Specifically, the ulnar and radial collateral ligaments and the capsule bear the load, risking ligament tears or dislocation if the tap is ignored.",
+        "answer": "The Gift Wrap Armbar straightens the elbow joint to the end of its range, where the ligaments and the joint capsule bear the load. Past that point the ulnar and radial collateral ligaments and the capsule tear, or the elbow dislocates, so you stop when the arm is straight.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -462,7 +462,7 @@
       },
       {
         "question": "Before you ever lift your hips, what two control points must be locked for the finish to work?",
-        "answer": "Before lifting your hips, lock thumb-up two-on-one control of the free-arm wrist and seat the opponent's elbow tight on your thigh or hip fulcrum. Without both control points, the lever feeds into empty space and the arm slips free instead of breaking.",
+        "answer": "Before lifting your hips, lock thumb-up two-on-one control of the free-arm wrist and seat the opponent's elbow tight on your thigh or hip fulcrum. Without both control points, the lever feeds into empty space and the arm slips free.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -477,7 +477,7 @@
       },
       {
         "question": "What tells you the elbow is at the breaking point during the finish?",
-        "answer": "The elbow is at the breaking point when the arm straightens fully, rotation stops, and firm resistance replaces the remaining slack. From there even small, slow hip elevation reaches the break, so pressure must stay gradual and you must release on the tap.",
+        "answer": "The elbow is at the breaking point when the arm straightens fully, rotation stops, and firm resistance replaces the remaining slack. That is the end: stop lifting, hold there and wait for the tap. From there even a small, slow lift reaches the break.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -537,7 +537,7 @@
       },
       {
         "question": "They bend the elbow and grab their own belt to stall your armbar — what is your best fix?",
-        "answer": "Strip the stalling grip by peeling or stepping on the hand, or convert to a same-arm Americana or kimura to break it. Once the grip breaks and the arm is free, return to the straight-arm extension to finish.",
+        "answer": "Strip the stalling grip by peeling or stepping on the hand, or convert to a same-arm Americana or kimura to break it. Stop the moment the grip opens; then go back to the straight-arm extension, slowly.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -645,7 +645,7 @@
       },
       {
         "action": "Stack forward by driving weight onto the attacker once the leg is over your head",
-        "when_to_use": "After the attacker has swung the leg over but before they have elevated hips for the finish",
+        "when_to_use": "After the attacker has swung the leg over but before they have elevated hips for the finish, and while your arm is still bent",
         "targets_outcome": "Gift Wrap/Top",
         "if_successful": "Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free",
         "risk": "If the attacker angles away from the stack, your forward weight commitment can actually extend your arm further"
@@ -654,7 +654,7 @@
     "escape_paths": [
       "Turn toward the attacker before the leg crosses your face, collapsing the armbar angle and recovering to a scramble or guard position",
       "Stack forward and drive your weight onto the attacker to prevent hip elevation, then work to extract the arm while maintaining forward pressure",
-      "Hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm"
+      "While your arm is still bent: hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm"
     ],
     "favorable_outcomes": [
       {
@@ -685,7 +685,7 @@
       {
         "error": "Panicking and making explosive random movements once the leg crosses over the head",
         "consequence": "Uncontrolled movement in a locked armbar position risks self-inflicted elbow injury and wastes energy without addressing the submission mechanics",
-        "correction": "If the armbar position is locked, focus on controlled stacking or hitchhiker rotation rather than explosive jerking. If the position is fully locked with hips elevated, tap early to prevent injury."
+        "correction": "As long as the arm is bent, use controlled stacking or hitchhiker rotation rather than explosive jerking. Once the arm is straight and you cannot bend it again at once, tap."
       }
     ],
     "flashcards": [
@@ -796,7 +796,7 @@
       },
       {
         "question": "How do you reduce hyperextension pressure if your arm is already caught and straightening?",
-        "answer": "Rotate your thumb down and turn your body toward the trapped elbow, following the arm to relieve the joint and chase the roll-through rather than pulling straight back against the lever.",
+        "answer": "As long as the arm still bends, rotate your thumb down and turn your body toward the trapped elbow, following the arm to relieve the joint and chase the roll-through rather than pulling straight back against the lever. Once the arm is straight, do not turn it: tap.",
         "safety_critical": true,
         "answer_line": "Thumb down, rotate toward elbow",
         "distractors": {
@@ -839,12 +839,12 @@
       {
         "phase": "Phase 3: Escape Drilling",
         "focus": "Complete escape sequences under moderate pressure",
-        "description": "Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique."
+        "description": "Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense",
         "focus": "Survival and escape under full resistance",
-        "description": "Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Develops composure, timing, and defensive decision-making under realistic pressure."
+        "description": "Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Tap as soon as the arm is straight. Develops composure, timing, and defensive decision-making under realistic pressure."
       }
     ],
     "clips": []

@@ -1,4 +1,4 @@
-// The introduction's draw and its events (v1.427.0): neural/src/intro-draw.src.js, bundled into the introduction's later file.
+// The introduction's draw and its events (v1.430.0): neural/src/intro-draw.src.js, bundled into the introduction's later file.
 // The app is the real class where it matters: `rng`, `track`, `_returningVisitor`, and in test 11 the real progress host. The
 // statistics library is a model of posthog-js 1.447.12's order (`Library` below): the page's snippet is an array that queues; on landing
 // a pushed function runs first, with the library as `this`, then every other call, then every `capture`; `window.posthog` becomes the

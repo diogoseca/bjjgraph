@@ -192,7 +192,7 @@ Strategically, the Reverse X to Back Take creates a powerful dilemma for the opp
 ### Defensive Options
 
 
-- **Drop hips and sit back immediately to deny inversion space** - When: At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline
+- **Drop hips low and stay heavy immediately to deny inversion space** - When: At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline
 
 - **Post near hand firmly on the mat and turn aggressively to face the guard player** - When: When the inversion is already in progress but the guard player has not yet established chest-to-back connection
 

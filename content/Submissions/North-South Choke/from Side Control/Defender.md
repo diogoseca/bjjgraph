@@ -83,7 +83,7 @@ description: "Defending the North-South Choke from Side Control means stopping t
       "name": "North-South Choke, arm in, no sprawl yet: what's your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Insert your near-side arm inside the choke space to block the carotid compression. Your forearm between the opponent's bicep and your neck prevents the blood choke from engaging. Simultaneously, hip escape aggressively and fight to turn into the attacker to disrupt their base. This is a temporary measure — the arm block buys time but is not sustainable. You must use the window to either escape to guard or force the attacker to abandon the choke and reset to side control."
+        "text": "Insert your near-side arm inside the choke space to block the carotid compression. Your forearm between the opponent's bicep and your neck prevents the blood choke from engaging. Simultaneously, hip escape aggressively and fight to turn into the attacker to disrupt their base. This is a temporary measure: if both sides of your neck are pressed, tap. You must use the window to either escape to guard or force the attacker to abandon the choke and reset to side control."
       }
     }
   ]
@@ -276,7 +276,7 @@ Defending against the North-South Choke from Side Control requires early recogni
 - **When to use**: When the arm thread has already started but is not yet fully locked — you feel the bicep entering under your neck
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Your arm blocks the choking pressure and prevents the blood choke from engaging, buying time to work a more complete escape
-- **Risk**: Your arm may get trapped in an uncomfortable position and the attacker may adjust around it. Not a long-term solution — you must escape the position soon after.
+- **Risk**: Your arm may get trapped in an uncomfortable position and the attacker may adjust around it. Not a long-term solution — use it to get out at once; if both sides of your neck are pressed, tap.
 
 ### 4. Hip escape aggressively toward the attacker's legs and fight to recover closed guard
 
@@ -329,7 +329,7 @@ Frame early against the attacker's hips to prevent the north-south walk. Create 
 ### 1. Waiting too long to defend, attempting to escape only after the choke is locked and pressure applied
 
 - **Consequence**: Once the arm is threaded deep and the attacker is sprawled in position, there are almost no reliable escapes. The blood choke takes effect within seconds, leaving no time for technical escape work.
-- **Correction**: React to the early warning signs — crossface deepening, body rotation starting, near-side arm being cleared. Defend during the transition, not after the lock.
+- **Correction**: React to the early warning signs — crossface deepening, body rotation starting, near-side arm being cleared. Defend during the transition; after the lock, tap.
 
 ### 2. Turning away from the attacker to try to roll out of the choke
 

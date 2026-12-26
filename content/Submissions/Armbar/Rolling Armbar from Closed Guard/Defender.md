@@ -75,7 +75,7 @@ description: "Facing a Rolling Armbar from Closed Guard, spot the two hands on o
       "name": "Rolling Armbar, roll done: what do you do with your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape."
+        "text": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape. If the arm is pulled straight and you cannot bend it again at once, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Facing a Rolling Armbar from Closed Guard, spot the two hands on o
       "name": "Rolling Armbar, defending: what do you do during the roll itself?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are last-resort measures with higher injury risk if timed incorrectly."
+        "text": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are one last try and only work with a bent arm. If the arm is already straight, tap."
       }
     }
   ]
@@ -291,7 +291,7 @@ The defender must understand that the rolling armbar attack typically emerges fr
 - **When to use**: When the roll is complete and the attacker has established the finishing position but has not yet fully extended your arm
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves elbow pressure and allows you to extract your arm, recovering to top position or neutral scramble
-- **Risk**: High risk if arm is already near full extension - the rotation must happen before the breaking point is reached or serious injury results
+- **Risk**: High risk if the arm is already near full extension - turn only while the elbow is still bent; once it is straight, tap
 
 
 
@@ -303,7 +303,7 @@ The defender must understand that the rolling armbar attack typically emerges fr
 
 <p class="section-subtitle">How do you escape Rolling Armbar from Closed Guard?</p>
 
-- Hitchhiker escape: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm
+- Hitchhiker escape, while the elbow is still bent: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm
 - Stack and drive: pin the attacker's shoulders to the mat with heavy forward pressure to kill rotational momentum, then work to free your arm while maintaining top pressure
 - Follow the roll: turn your entire body in the direction of the attacker's rotation, keeping your elbow bent and arm tight, ending up in top position as the roll completes
 
@@ -371,7 +371,7 @@ Partner establishes two-on-one grips from closed guard at slow speed while you p
 Partner performs the complete rolling armbar sequence at 50% speed while you practice both defensive strategies: stacking forward to kill rotation, and turning with the roll to end up in top position. Alternate between both responses for 10 repetitions each side. Partner should complete the roll slowly enough for you to experiment with timing and body positioning.
 
 **Phase 3: Post-Roll Escape Mechanics** - Drilling hitchhiker escape and hand-clasping defense from the finishing position
-Start in the rolling armbar finishing position with the attacker's legs crossed and hips against your shoulder but with no extension applied. Practice the hitchhiker escape by rotating your thumb, turning belly-down, and stepping over the head. Perform 15 repetitions per side. Partner progressively adds light extension pressure as your timing improves, never exceeding safe levels.
+Start in the rolling armbar finishing position with the attacker's legs crossed and hips against your shoulder but with no extension applied. While your arm is still bent, practice the hitchhiker escape by rotating your thumb, turning belly-down, and stepping over the head. Perform 15 repetitions per side. Partner adds light pressure as your timing improves and stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defense Integration** - Applying defensive skills against fully committed rolling armbar attempts in sparring
 Positional sparring rounds starting in closed guard where the bottom player is hunting specifically for rolling armbars. Defend using the full defensive toolkit: grip denial during setup, stacking or following during the roll, and escape mechanics during the finish. Track which phase of defense you most commonly rely on and work to improve earlier-phase interventions. Film rounds for technical review.

@@ -57,7 +57,7 @@ description: "Back Control Maintenance drives your heels in and your chest into 
     {
       "@type": "HowToStep",
       "name": "Integrate body triangle option",
-      "text": "When opponent's escape attempts become predictable, transition to body triangle by bringing one leg over their hip and locking your feet together. This adds a new layer of control that is extremely difficult to remove while maintaining all upper body threats.",
+      "text": "When opponent's escape attempts become predictable, transition to body triangle by bringing one leg over their hip and locking its foot behind your other knee. This adds a new layer of control that is extremely difficult to remove while maintaining all upper body threats.",
       "position": 7
     }
   ],
@@ -280,7 +280,7 @@ Advanced back control maintenance integrates threat cycling—the continuous rot
 4. **Adjust to escape attempts**: When opponent attempts to remove a hook by straightening their leg, immediately drive that hook deeper and switch your hips to follow their movement. Use their escape energy against them by riding the movement rather than fighting it.
 5. **Switch grip configurations**: Rotate between standard seatbelt, gift wrap control, and collar grip setups based on which defensive structure opponent presents. Each grip change creates a new threat that requires different defensive response.
 6. **Lower hip positioning**: If opponent begins creating space, drop your hips lower than theirs and increase forward chest pressure. This removes their ability to sit back into you while maintaining the compression that limits their movement options.
-7. **Integrate body triangle option**: When opponent's escape attempts become predictable, transition to body triangle by bringing one leg over their hip and locking your feet together. This adds a new layer of control that is extremely difficult to remove while maintaining all upper body threats.
+7. **Integrate body triangle option**: When opponent's escape attempts become predictable, transition to body triangle by bringing one leg over their hip and locking its foot behind your other knee. This adds a new layer of control that is extremely difficult to remove while maintaining all upper body threats.
 
 
 </section>

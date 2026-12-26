@@ -223,33 +223,33 @@
       {
         "step_number": 6,
         "action": "Finish or Transition",
-        "description": "Continue the circular rotation until opponent taps. If they resist strongly or begin to roll, be prepared to transition: maintain your figure-four grip and follow their roll to take the back, or step over their head into an armbar position. Never release the grip prematurely - the Kimura control allows multiple submission and positional options even if the shoulder lock itself doesn't finish immediately.",
-        "timing": "Until tap or transition initiated"
+        "description": "Continue the circular rotation slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If they resist strongly or begin to roll, be prepared to transition: maintain your figure-four grip and follow their roll to take the back, or step over their head into an armbar position. Never release the grip prematurely - the Kimura control allows multiple submission and positional options even if the shoulder lock itself doesn't finish immediately.",
+        "timing": "Hold until the tap or a transition"
       }
     ],
     "common_counters": [
       {
         "counter": "Grabbing their own gi pants or belt (defensive grip)",
         "effectiveness": "Medium",
-        "your_response": "Maintain pressure and use your bodyweight to break the grip by continuing the circular motion. Alternatively, post your hand on their head and use leverage to force their hand away from their body, then complete the arc down toward their hip and lower back.",
+        "your_response": "Keep the figure-four closed and open their grip first; do not break it by turning the shoulder harder, because the arm flies through when the grip opens. Alternatively, post your hand on their head and take their hand away from their body; stop when the grip opens, then complete the arc slowly down toward their hip and lower back.",
         "targets_outcome": "Mount/Top"
       },
       {
         "counter": "Rolling toward the trapped arm to relieve pressure",
         "effectiveness": "Low",
-        "your_response": "Follow the roll while maintaining figure-four grip. As they roll, transition your legs to take the back with seat belt control, or use the momentum to transition to a crucifix position. The Kimura grip remains secure throughout the transition.",
+        "your_response": "Follow the roll while maintaining figure-four grip. As they roll, transition your legs to take the back with seat belt control, or use the momentum to transition to a crucifix position. Keep the Kimura grip without turning the shoulder while you both move.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Bridging explosively to disrupt base and mount control",
         "effectiveness": "Medium",
-        "your_response": "Lower your hips and widen your base immediately when you feel the bridge. Post your head on the mat on the trapped arm side to prevent being swept. Keep the figure-four grip locked and maintain elbow height - even if mount is threatened, the submission pressure continues.",
+        "your_response": "Lower your hips and widen your base immediately when you feel the bridge. Post your head on the mat on the trapped arm side to prevent being swept. Keep the figure-four grip locked, but do not turn it while they bridge: the bridge itself loads the shoulder. Go on slowly once they lie flat again.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Straightening the trapped arm to prevent rotation",
         "effectiveness": "Low",
-        "your_response": "If they straighten the arm, you gain access to a straight armbar. Simply adjust your angle, bring your leg over their face, and fall back for the armbar. The Kimura grip naturally transitions to armbar control when they extend.",
+        "your_response": "If they straighten the arm, you gain access to a straight armbar. Simply adjust your angle, bring your leg over their face, and sit back slowly for the armbar, without lifting: the arm is straight already. The Kimura grip naturally transitions to armbar control when they extend.",
         "targets_outcome": "Mount/Top"
       },
       {
@@ -288,7 +288,7 @@
       {
         "error": "Applying explosive or jerking rotational pressure",
         "consequence": "CRITICAL SAFETY VIOLATION: Can cause immediate rotator cuff tear, shoulder dislocation, or labrum damage without giving opponent time to tap safely",
-        "correction": "ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum in training. The submission should build gradually, allowing clear opportunity to tap. Save competition speed for competition only."
+        "correction": "ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. The submission should build gradually, allowing clear opportunity to tap. Stop at the first firm resistance and hold, in competition too."
       },
       {
         "error": "Continuing pressure after hearing popping or clicking sounds from shoulder",
@@ -321,7 +321,7 @@
     "flashcards": [
       {
         "question": "Mounted Kimura in training: why go slow instead of explosive?",
-        "answer": "The shoulder joint contains multiple vulnerable structures including the rotator cuff tendons, labrum, and joint capsule that can tear or rupture without adequate warning if explosive force is applied. Slow, progressive application over 3-5 seconds allows the training partner to recognize the danger, assess their defense options, and tap safely before structural damage occurs. The shoulder joint's complex anatomy means injury can happen rapidly and without pain signals until damage is already done. Competition-speed application should only occur in competition where both athletes accept this risk.",
+        "answer": "The shoulder joint contains multiple vulnerable structures including the rotator cuff tendons, labrum, and joint capsule that can tear or rupture without adequate warning if explosive force is applied. Slow, progressive application over 3-5 seconds allows the training partner to recognize the danger, assess their defense options, and tap safely before structural damage occurs. The shoulder joint's complex anatomy means injury can happen rapidly and without pain signals until damage is already done. In competition too the turn stays slow and stops at the first firm resistance.",
         "safety_critical": true,
         "answer_line": "Progressive pressure, time to tap",
         "distractors": {
@@ -417,7 +417,7 @@
       },
       {
         "question": "Mounted Kimura, they straighten their arm: what do you switch to?",
-        "answer": "When the opponent straightens their trapped arm in an attempt to reduce rotational pressure on the shoulder, they create an immediate opening for a straight armbar. Maintain your grip on their wrist, adjust your angle by bringing your leg over their face toward the trapped arm side, and fall back while controlling their arm for the armbar finish. The figure-four grip naturally transitions to armbar control when they extend. This is why Kimura defense by arm extension is considered poor technique - it trades one submission threat for another without escaping danger.",
+        "answer": "When the opponent straightens their trapped arm in an attempt to reduce rotational pressure on the shoulder, they create an immediate opening for a straight armbar. Maintain your grip on their wrist, adjust your angle by bringing your leg over their face toward the trapped arm side, and sit back slowly while controlling their arm, without lifting: it is straight already. The figure-four grip naturally transitions to armbar control when they extend. This is why Kimura defense by arm extension is considered poor technique - it trades one submission threat for another without escaping danger.",
         "safety_critical": false,
         "answer_line": "Switch to the straight armbar",
         "distractors": {
@@ -449,7 +449,7 @@
       },
       {
         "question": "Kimura from Mount: which joint does it attack and with what motion?",
-        "answer": "The Kimura targets the shoulder joint complex, specifically the glenohumeral joint, rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), and the surrounding ligamentous capsule. The figure-four grip creates internal rotation of the humerus while the elbow is flexed and the arm is elevated. This forces the humeral head against the posterior capsule and stretches the external rotator muscles beyond their natural range. The breaking mechanism occurs when continued rotation exceeds the structural limits of the capsule, tendons, or the joint itself, resulting in dislocation or tissue rupture.",
+        "answer": "The Kimura targets the shoulder joint complex, specifically the glenohumeral joint, rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), and the surrounding ligamentous capsule. The figure-four grip creates internal rotation of the humerus while the elbow is flexed and the arm is elevated. This forces the humeral head against the posterior capsule and stretches the external rotator muscles to the end of their range. The breaking mechanism occurs when continued rotation exceeds the structural limits of the capsule, tendons, or the joint itself, resulting in dislocation or tissue rupture.",
         "safety_critical": false,
         "answer_line": "Shoulder: forced internal rotation",
         "distractors": {
@@ -481,7 +481,7 @@
       },
       {
         "question": "Mounted Kimura, they resist the finish: what do you adjust?",
-        "answer": "If resistance prevents the finish, first verify your grip distance on your own wrist is maximized. Then check your body angle - you may need to shift your chest more perpendicular to their body. If the resistance is grip-based (they're holding their belt or pants), increase your body angle toward their head while maintaining elbow height, using the mechanical advantage of the longer lever to break their grip. You can also post your far hand on their head to create additional pressure. Never compensate for poor positioning by adding explosive force - instead, troubleshoot mechanics systematically.",
+        "answer": "If resistance prevents the finish, first verify your grip distance on your own wrist is maximized. Then check your body angle - you may need to shift your chest more perpendicular to their body. If the resistance is grip-based (they're holding their belt or pants), hold the figure-four still and peel their fingers open first. Do not use the lever of the lock to break the grip: when it opens, the arm flies through. Never compensate for poor positioning by adding explosive force - instead, troubleshoot mechanics systematically.",
         "safety_critical": false,
         "answer_line": "Max grip distance, adjust angle",
         "distractors": {
@@ -720,7 +720,7 @@
       {
         "phase": "Phase 3: Integrated Escape and Defense",
         "focus": "Combining Kimura grip defense with mount escape mechanics under progressive resistance",
-        "description": "Partner attacks Kimura from mount at 50-75% resistance. Practice the combined defense: grip defense with one hand while hip escaping with the other, timing bridges during the attacker's angle shifts, and rolling toward the trapped arm as a last resort. Focus on reading the attacker's weight distribution to identify escape windows. 3-minute rounds with increasing resistance."
+        "description": "Partner attacks Kimura from mount at 50-75% resistance. Practice the combined defense: grip defense with one hand while hip escaping with the other, timing bridges during the attacker's angle shifts, and rolling toward the trapped arm as a last resort. Focus on reading the attacker's weight distribution to identify escape windows. 3-minute rounds with increasing resistance. Roll only before the arm turns; once it turns and you cannot stop it, tap."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
@@ -786,7 +786,7 @@
     },
     {
       "variation_name": "Kimura to Back Take Transition",
-      "description": "When opponent defends the Kimura by rolling toward the trapped arm, maintain your figure-four grip and follow the roll. As they complete the roll to their stomach, release the bottom leg and take the back with seat belt control, keeping the Kimura grip active. This creates immediate submission opportunities from back control.",
+      "description": "When opponent defends the Kimura by rolling toward the trapped arm, keep your figure-four grip closed without turning the arm and follow the roll. As they complete the roll to their stomach, release the bottom leg and take the back with seat belt control, keeping the Kimura grip active. This creates immediate submission opportunities from back control.",
       "when_to_use": "When opponent commits to rolling defense - use their momentum for positional advancement"
     }
   ]

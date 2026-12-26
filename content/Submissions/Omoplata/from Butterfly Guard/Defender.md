@@ -33,7 +33,7 @@ description: "Defend the Omoplata from Butterfly Guard with early recognition, p
     {
       "@type": "HowToStep",
       "name": "Forward roll over the trapped shoulder to relieve rotational pressure and scramble to neutral",
-      "text": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip If successful: Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard",
+      "text": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip and your shoulder is not under pressure yet; once it is, do not roll: tap If successful: Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard",
       "position": 3
     }
   ],
@@ -265,7 +265,7 @@ Defending the Omoplata from Butterfly Guard requires recognizing the attack earl
 
 ### 3. Forward roll over the trapped shoulder to relieve rotational pressure and scramble to neutral
 
-- **When to use**: Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip
+- **When to use**: Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip and your shoulder is not under pressure yet; once it is, do not roll: tap
 - **Targets**: [[Positions/Butterfly Guard]]
 - **If successful**: Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard
 - **Risk**: Medium; if attacker follows the roll with maintained hip control, you may end up in a worse finishing position
@@ -281,8 +281,8 @@ Defending the Omoplata from Butterfly Guard requires recognizing the attack earl
 <p class="section-subtitle">How do you escape Omoplata from Butterfly Guard?</p>
 
 - Early arm withdrawal by pulling the trapped arm free and posturing upward before the leg clears over the shoulder
-- Forward roll escape over the trapped shoulder to relieve rotational pressure before the attacker secures far hip control
-- Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm
+- Forward roll escape over the trapped shoulder before your shoulder is under pressure and before the attacker secures far hip control
+- Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm; once your shoulder is under pressure and it does not go at once, tap
 
 
 </section>
@@ -320,7 +320,7 @@ Stack the omoplata attempt by driving your weight forward through the attacking 
 ### 3. Attempting the forward roll escape after the attacker has already secured far hip control
 
 - **Consequence**: The roll is blocked by the hip grip and the rolling attempt actually accelerates the shoulder rotation, dramatically increasing injury risk
-- **Correction**: Only attempt the forward roll when the attacker's hands are still transitioning from overhook to hip control; if hip control is established, focus on turning into the attacker instead
+- **Correction**: Only attempt the forward roll when the attacker's hands are still transitioning from overhook to hip control; if hip control is established, focus on turning into the attacker instead; if the pressure on your shoulder does not go at once, tap
 
 ### 4. Extending the trapped arm away from the body while trying to muscle out of the finish
 
@@ -341,7 +341,7 @@ Stack the omoplata attempt by driving your weight forward through the attacking 
 Partner initiates the omoplata entry from butterfly guard at varying speeds. Practice recognizing the overhook deepening, hook elevation change, and hip rotation initiation. Focus purely on early detection without attempting escapes to build pattern recognition.
 
 **Phase 2: Early Defense and Escape Mechanics** - Posture recovery, arm withdrawal, and forward roll techniques
-Practice maintaining posture and extracting the arm during early stages, then transition to forward roll and stack escapes from later stages. Partner applies progressive resistance while you develop the timing for when each defensive option is still viable.
+Practice maintaining posture and extracting the arm during early stages, then transition to forward roll and stack escapes from later stages. Partner applies progressive resistance while you develop the timing for when each defensive option is still viable. Roll or stack only before your shoulder is under pressure; once it is, tap.
 
 **Phase 3: Positional Sparring Defense** - Full defensive decision tree against live attacks
 Positional sparring from butterfly guard where the partner actively pursues omoplata. Practice the complete defensive sequence from recognition through escape under full resistance. Develop ability to read which option is appropriate based on the attack stage.

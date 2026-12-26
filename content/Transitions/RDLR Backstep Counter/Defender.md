@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR Backstep Counter Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the RDLR Backstep Counter in BJJ. Learn recognition cues, guard retention strategies, and counter-techniques to maintain Reverse De La Riva or sweep during backstep attempts."
+description: "To keep your guard against the RDLR Backstep Counter, hold the ankle and turn your hips with the step. Hook again, invert under them or go to X-Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the RDLR Backstep Counter in BJJ. Learn recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR Backstep Counter Defender",
-  "description": "Defend against the RDLR Backstep Counter in BJJ. Learn recognition cues, guard retention strategies, and counter-techniques to maintain Reverse De La Riva or sweep during backstep attempts.",
+  "description": "To keep your guard against the RDLR Backstep Counter, hold the ankle and turn your hips with the step. Hook again, invert under them or go to X-Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

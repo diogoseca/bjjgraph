@@ -4,7 +4,7 @@
 
 ---
 title: "Demi Guard to Lapel Guard | BJJ Technique | BJJ Graph"
-description: "Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Demi Guard to Lapel Guard suits the moment the passer backs off. The foot leaves the lapel, a leg frame takes its place and the grip on the gi stays."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Demi Guard to Lapel Guard",
-  "description": "Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Demi Guard to Lapel Guard suits the moment the passer backs off. The foot leaves the lapel, a leg frame takes its place and the grip on the gi stays.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

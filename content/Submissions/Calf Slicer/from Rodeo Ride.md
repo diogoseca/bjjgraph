@@ -76,7 +76,7 @@ description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled op
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Rodeo Ride",
-  "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.",
+  "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, pressing the calf against the shinbone until it is fully compressed, then holding for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled op
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.**
+**The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, pressing the calf against the shinbone until it is fully compressed, then holding for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Compression</span>
 <span class="meta-chip">Calf Crush</span>
@@ -242,7 +242,7 @@ The calf slicer from this position requires precise leg threading mechanics and 
 
 - Prioritize leg straightening over all other defensive actions once the shin thread begins
 
-- Roll toward the attacker rather than away to reduce compression angle and create scramble opportunities
+- Before the figure-four is locked, roll toward the attacker rather than away to reduce compression angle and create scramble opportunities
 
 - Use the free leg actively to push off the attacker's hip, create leverage for escape, or hook their leg to prevent hip extension
 
@@ -270,7 +270,7 @@ The calf slicer from this position requires precise leg threading mechanics and 
 
 - Straighten the trapped leg before the figure-four is locked—this is the highest percentage defense and must be attempted immediately upon recognizing the shin threading
 
-- Roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos
+- Before the figure-four is locked, roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos
 
 - Use the free leg to hook the attacker's far leg and prevent them from generating the hip extension needed to finish the compression
 
@@ -288,7 +288,7 @@ The calf slicer from this position requires precise leg threading mechanics and 
 **Standard Entry from Rodeo Ride**: Thread the near-side shin behind the opponent's knee while maintaining chest-to-back connection and upper body control. Secure the foot and establish figure-four lock before driving hips forward to finish. (When to use: When opponent maintains tight turtle with legs bent and accessible, and you have stable rodeo ride control with near-arm secured.)
 
 
-**Rolling Calf Slicer Entry**: Use a barrel roll motion from rodeo ride to thread the leg behind the knee during the rotation. The rolling momentum helps secure the leg position and can catch opponents who are defending the standard entry by keeping their legs straight. (When to use: When the opponent is actively defending the standard entry by straightening their legs or when they attempt to roll away from your rodeo ride control.)
+**Rolling Calf Slicer Entry**: Use a barrel roll motion from rodeo ride to thread the leg behind the knee during the rotation. Take only the position during the roll, and press only when you both lie still. It can catch opponents who are defending the standard entry by keeping their legs straight. (When to use: When the opponent is actively defending the standard entry by straightening their legs or when they attempt to roll away from your rodeo ride control.)
 
 
 **Calf Slicer to Back Take Chain**: Threaten the calf slicer entry to force the opponent to straighten their leg defensively, which opens space between their hips and the mat. Use this reaction to abandon the calf slicer and insert hooks for full back control instead. (When to use: When the primary goal is back control rather than the submission finish—use the calf slicer as a threat to create the reaction needed for hook insertion.)

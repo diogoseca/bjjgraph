@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer from Crucifix | BJJ Submission | BJJ Graph"
-description: "The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit."
+description: "The Bicep Slicer from Crucifix wedges your shin into the crook of a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Bicep Slicer from Crucifix uses your shin as the wedge behind 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bicep Slicer from Crucifix",
-  "description": "The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.",
+  "description": "The Bicep Slicer from Crucifix wedges your shin into the crook of a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -158,7 +158,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 
 - Maintain tight connection between your body and opponent's trapped arm to prevent space creation
 
-- Apply pressure progressively in training, never suddenly or explosively
+- Apply pressure progressively, in training and in competition, never suddenly or explosively
 
 - Position your shin perpendicular to the opponent's arm for maximum compression
 
@@ -192,7 +192,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 
 - **Applying the submission too quickly or explosively in training**
   - Consequence: High risk of serious bicep tear or elbow injury to your training partner
-  - Correction: Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds to reach full pressure. Maintain constant verbal communication with your partner and release immediately upon tap.
+  - Correction: Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds until the arm resists firmly, and stop there. Maintain constant verbal communication with your partner and release immediately upon tap.
 
 - **Positioning the shin across the forearm instead of in the crook of the elbow**
   - Consequence: Little to no submission pressure, allowing easy escape
@@ -250,7 +250,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 
 - Shin displacement escape: Use the free hand to push the attacker's shin out of the crook of your elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
 
-- Rolling escape: When the attacker's base is compromised during the submission attempt, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
+- Rolling escape: Only before the compression begins, and only when the attacker's base is broken, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
 
 
 </section>

@@ -57,7 +57,7 @@ description: "For a Side Control Kimura, reach under the near arm, set your knee
     {
       "@type": "HowToStep",
       "name": "Finish with Walking Motion",
-      "text": "If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. Continue applying slow, steady pressure until the tap, never jerking or spiking the submission.",
+      "text": "If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. At firm resistance in the joint, hold there and wait for the tap, never jerking or spiking the submission.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "For a Side Control Kimura, reach under the near arm, set your knee
       "name": "Side Control Kimura in training: what is the minimum finishing time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "3-5 seconds minimum from position establishment to submission pressure. The shoulder joint is extremely vulnerable to injury from sudden or explosive movements. Progressive, slow application allows the training partner adequate time to recognize the submission, process the danger, and tap before injury occurs. Competition speed should never be used during training applications."
+        "text": "3-5 seconds minimum from position establishment to submission pressure. The shoulder joint is extremely vulnerable to injury from sudden or explosive movements. Progressive, slow application allows the training partner adequate time to recognize the submission, process the danger, and tap before injury occurs. In competition too the turn stays this slow."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "For a Side Control Kimura, reach under the near arm, set your knee
       "name": "Side Control Kimura, they grip their belt or pants: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use head and shoulder pressure to drive their elbow away from their body while using your near hand to pry or break their defensive grip. If the grip is very strong, maintain control and wait for grip fatigue while applying chest pressure to prevent hip escape. Alternatively, you can transition to alternative submissions like the Americana which works well when they're holding their own gi, or use the control time to advance position. Never force the grip break explosively as this can injure fingers or wrists."
+        "text": "Use head and shoulder pressure to drive their elbow away from their body while using your near hand to pry or break their defensive grip. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip is very strong, maintain control and wait for grip fatigue while applying chest pressure to prevent hip escape. Alternatively, you can transition to alternative submissions like the Americana which works well when they're holding their own gi, or use the control time to advance position. Never force the grip break explosively as this can injure fingers or wrists."
       }
     },
     {
@@ -300,7 +300,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 4. **Control the Hip and Establish Base**: Post your near-side knee tight against the opponent's near hip to prevent them from turning into you. Your far leg should be posted wide and back for base. This hip control is critical - if they can turn toward you, they escape the submission. Maintain chest pressure throughout this adjustment. (Timing: 1-2 seconds)
 5. **Elevate the Elbow**: With the figure-four grip secured, begin lifting their elbow toward the ceiling while keeping it close to their body. The elevation should be smooth and controlled, not sudden. As you lift, maintain downward pressure with your chest to keep their shoulder pinned to the mat. This creates the initial stretch on the shoulder. (Timing: 2-3 seconds gradual elevation)
 6. **Rotate the Arm Behind the Back**: Once the elbow is elevated to approximately 90 degrees from their body, begin rotating their hand toward their back (like a hammerlock position). The rotation should be slow and progressive. The combination of elevation and rotation creates the shoulder lock. Stop immediately upon feeling tap or resistance. (Timing: 3-5 seconds progressive rotation)
-7. **Finish with Walking Motion**: If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. Continue applying slow, steady pressure until the tap, never jerking or spiking the submission. (Timing: 2-4 seconds if additional pressure needed)
+7. **Finish with Walking Motion**: If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. At firm resistance in the joint, hold there and wait for the tap, never jerking or spiking the submission. (Timing: 2-4 seconds if additional pressure needed)
 
 
 </section>
@@ -324,10 +324,10 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Side Control?</p>
 
-- **Opponent grabs their own belt or gi pants to prevent arm isolation** (Effectiveness: High) - Your Response: Use your head and shoulder to drive their elbow away from their body while using your near hand to pry their grip open. Alternatively, transition to Americana or maintain control and wait for grip fatigue. → Leads to [[Positions/Side Control]]
+- **Opponent grabs their own belt or gi pants to prevent arm isolation** (Effectiveness: High) - Your Response: Use your head and shoulder to drive their elbow away from their body while using your near hand to pry their grip open. Stop the moment it opens. Alternatively, transition to Americana or maintain control and wait for grip fatigue. → Leads to [[Positions/Side Control]]
 - **Opponent turns into you (toward your legs) to escape the rotation** (Effectiveness: High) - Your Response: Block their hip with your near knee and maintain chest pressure to prevent the turn. If they succeed in turning, follow them to take the back or adjust to a rolling Kimura variation. → Leads to [[Positions/Closed Guard]]
 - **Opponent straightens their arm completely to break the figure-four structure** (Effectiveness: Medium) - Your Response: Keep your elbows pinched together near their body to prevent full extension. If they straighten, transition to an armbar or use the Kimura grip to sweep them when they push. → Leads to [[Positions/Side Control]]
-- **Opponent bridges explosively to create space and escape their hips** (Effectiveness: Medium) - Your Response: Maintain the Kimura grip and ride the bridge, then as they come down, immediately reestablish side control pressure. Use the grip to prevent them from turning away. → Leads to [[Positions/Side Control]]
+- **Opponent bridges explosively to create space and escape their hips** (Effectiveness: Medium) - Your Response: Maintain the Kimura grip and ride the bridge without turning the arm, then as they come down, immediately reestablish side control pressure. Use the grip to prevent them from turning away. → Leads to [[Positions/Side Control]]
 - **Opponent uses their free hand to push your head or create frames** (Effectiveness: Low) - Your Response: Use your head position to swim under their framing arm or pin it with your body weight. Your dominant side control position should neutralize single-arm frames if your pressure is correct. → Leads to [[game-over]]
 
 

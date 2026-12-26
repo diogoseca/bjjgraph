@@ -27,31 +27,31 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
     {
       "@type": "HowToStep",
       "name": "Establish hip connection",
-      "text": "Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the back of their knee. Your hip bone should sit directly against their knee, creating the fulcrum point necessary for hyperextension leverage.",
+      "text": "Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the front of their leg. Your hip bone should sit just above their kneecap, creating the fulcrum point necessary for hyperextension leverage.",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Break defensive posture",
-      "text": "Address the opponent's bent-knee defense by pulling their leg firmly toward your chest while using short rhythmic hip pulses to fatigue their hamstring resistance. Combine pulling pressure with slight lateral angle adjustments to find the line where their knee defense is weakest.",
+      "text": "Address the opponent's bent-knee defense by holding their leg firmly against your chest with your hips still, and walking your grip toward the ankle for a longer lever. Do not pulse your hips and do not jerk: when a bent knee gives, it gives all at once, and then your hips must not be pushing.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Straighten the captured leg",
-      "text": "Once defensive posture begins to crack, accelerate the straightening process by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance.",
+      "text": "Once defensive posture begins to crack, go on straightening the leg slowly by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Execute hip extension",
-      "text": "With the leg substantially straightened, drive your hips forcefully forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule.",
+      "text": "With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. Go no further than a straight leg: past it, this three-point force tears the posterior cruciate ligament and the joint capsule.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with controlled pressure",
-      "text": "Apply progressive, steadily increasing pressure through continued hip drive until the opponent taps. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
+      "text": "Drive the hips slowly until the leg is straight (if it already is, do not push at all) or gives no more before that, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
       "name": "Kneebar Control, top: what control do you need before you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips positioned directly against the back of the opponent's knee with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage."
+        "text": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips set just above the opponent's kneecap with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
       "name": "Kneebar finish, attacker: what is the most dangerous training error?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most dangerous errors are: jerking or spiking the extension rather than applying progressive pressure, continuing to apply pressure after receiving a tap signal, using competition-speed finishing in training, and failing to recognize that the submission is locked before full extension. The knee joint can sustain permanent damage in under one second of uncontrolled hyperextension. Always apply pressure over a minimum 3-5 second window in training and release immediately upon any tap, verbal signal, or distress vocalization."
+        "text": "The most dangerous errors are: jerking or spiking the extension rather than applying progressive pressure, continuing to apply pressure after receiving a tap signal, using competition-speed finishing, and failing to recognize that the submission is locked before full extension. The knee joint can sustain permanent damage in under one second of uncontrolled hyperextension. Always apply pressure over a minimum 3-5 second window and release immediately upon any tap, verbal signal, or distress vocalization."
       }
     }
   ]
@@ -198,7 +198,7 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
 
 <section id="overview" class="content-section">
 
-Attacking with the kneebar from kneebar control requires methodical execution through a sequence of grip consolidation, posture breaking, and hip-driven extension. The attacker's primary advantage from this established control position is the ability to systematically dismantle defensive structures before committing to the finish. Unlike scramble-based entries, kneebar control provides a stable platform for reading defensive reactions and adjusting grip configurations, hip angles, and extension timing. The key to high-percentage finishes lies in patience—breaking the opponent's bent-knee defense through rhythmic hip pulses and grip adjustments before applying full extension force. Rushing the finish against a locked-out defense wastes energy and opens counter opportunities.
+Attacking with the kneebar from kneebar control requires methodical execution through a sequence of grip consolidation, posture breaking, and hip-driven extension. The attacker's primary advantage from this established control position is the ability to systematically dismantle defensive structures before committing to the finish. Unlike scramble-based entries, kneebar control provides a stable platform for reading defensive reactions and adjusting grip configurations, hip angles, and extension timing. The key to high-percentage finishes lies in patience—breaking the opponent's bent-knee defense through grip work with the hips still, before the slow extension. Rushing the finish against a locked-out defense wastes energy and opens counter opportunities.
 
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
@@ -250,7 +250,7 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 <p class="section-subtitle">What do you need before attempting Kneebar from Kneebar Control?</p>
 
 - Kneebar control position established with opponent's leg secured across your torso using figure-four or gable grip
-- Hips positioned directly against the back of opponent's knee joint with minimal gap
+- Hips positioned just above opponent's kneecap, on the front of the leg, with minimal gap
 - At least one leg entangling opponent's body to prevent hip rotation and create control framework
 - Opponent's ability to immediately extract their leg neutralized through grip and entanglement configuration
 - Assessment complete that kneebar is legal under current ruleset and appropriate for training context
@@ -267,11 +267,11 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 <p class="section-subtitle">How do you execute Kneebar from Kneebar Control step by step?</p>
 
 1. **Consolidate grip control**: Secure a tight figure-four or gable grip around the opponent's lower leg, positioning your hands near the ankle and lower calf. Squeeze your elbows together to eliminate slack and prevent the opponent from rotating their foot to relieve pressure on the knee joint. (Timing: 2-3 seconds)
-2. **Establish hip connection**: Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the back of their knee. Your hip bone should sit directly against their knee, creating the fulcrum point necessary for hyperextension leverage. (Timing: 1-2 seconds)
-3. **Break defensive posture**: Address the opponent's bent-knee defense by pulling their leg firmly toward your chest while using short rhythmic hip pulses to fatigue their hamstring resistance. Combine pulling pressure with slight lateral angle adjustments to find the line where their knee defense is weakest. (Timing: 3-8 seconds)
-4. **Straighten the captured leg**: Once defensive posture begins to crack, accelerate the straightening process by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance. (Timing: 2-4 seconds)
-5. **Execute hip extension**: With the leg substantially straightened, drive your hips forcefully forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule. (Timing: 1-3 seconds)
-6. **Complete the finish with controlled pressure**: Apply progressive, steadily increasing pressure through continued hip drive until the opponent taps. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence. (Timing: 1-3 seconds to tap)
+2. **Establish hip connection**: Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the front of their leg. Your hip bone should sit just above their kneecap, creating the fulcrum point necessary for hyperextension leverage. (Timing: 1-2 seconds)
+3. **Break defensive posture**: Address the opponent's bent-knee defense by holding their leg firmly against your chest with your hips still, and walking your grip toward the ankle for a longer lever. Do not pulse your hips and do not jerk: when a bent knee gives, it gives all at once, and then your hips must not be pushing. (Timing: 3-8 seconds)
+4. **Straighten the captured leg**: Once defensive posture begins to crack, go on straightening the leg slowly by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance. (Timing: 2-4 seconds)
+5. **Execute hip extension**: With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. Go no further than a straight leg: past it, this three-point force tears the posterior cruciate ligament and the joint capsule. (Timing: 3-5 seconds, slowly)
+6. **Complete the finish with controlled pressure**: Drive the hips slowly until the leg is straight (if it already is, do not push at all) or gives no more before that, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence. (Timing: Slowly until the leg is straight, then hold)
 
 
 </section>
@@ -295,10 +295,10 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 
 <p class="section-subtitle">How might your opponent defend against Kneebar from Kneebar Control?</p>
 
-- **Opponent maintains strong bent-knee position by engaging hamstrings and hip flexors to resist extension** (Effectiveness: High) - Your Response: Use short rhythmic hip pulses combined with arm pulling to fatigue their resistance. If bent-knee defense holds for more than 10 seconds, transition to toe hold by redirecting grip to the foot. → Leads to [[Positions/Kneebar Control]]
-- **Opponent rotates hips toward the attacker to relieve extension angle on the knee joint** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your angle while maintaining grip. If they rotate far enough to expose their heel, immediately transition to heel hook or saddle entry to capitalize on the new angle. → Leads to [[Positions/Kneebar Control]]
+- **Opponent maintains strong bent-knee position by engaging hamstrings and hip flexors to resist extension** (Effectiveness: High) - Your Response: Hold the leg with your hips still and lengthen the lever by walking your grip toward the ankle. Do not pulse your hips against the bent knee. If bent-knee defense holds for more than 10 seconds, transition to toe hold by redirecting grip to the foot. → Leads to [[Positions/Kneebar Control]]
+- **Opponent rotates hips toward the attacker to relieve extension angle on the knee joint** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your angle while maintaining grip. If they rotate far enough to expose their heel, take your hips off the knee and transition to heel hook or saddle entry. Turn a heel slowly and stop at the first resistance. → Leads to [[Positions/Kneebar Control]]
 - **Opponent uses explosive hip movement and free leg push to extract their captured leg from grip configuration** (Effectiveness: Medium) - Your Response: Tighten elbow squeeze immediately upon feeling extraction attempt. If partial extraction occurs, switch to straight ankle lock on the exposed foot before they fully clear the entanglement. → Leads to [[Positions/Closed Guard]]
-- **Opponent posts on their free leg and bridges explosively to create separation distance from attacker's hips** (Effectiveness: Low) - Your Response: Ride the bridge by maintaining hip connection and lowering your center of gravity. Their bridge creates momentary instability that actually weakens their bent-knee defense—attack immediately as the bridge subsides. → Leads to [[Positions/Kneebar Control]]
+- **Opponent posts on their free leg and bridges explosively to create separation distance from attacker's hips** (Effectiveness: Low) - Your Response: Ride the bridge by maintaining hip connection and lowering your center of gravity. Do not push while they bridge, because the bridge can straighten the leg by itself. Go on slowly once they lie still. → Leads to [[Positions/Kneebar Control]]
 
 
 </section>
@@ -312,7 +312,7 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 ### 1. Attempting full extension before breaking the opponent's bent-knee defensive posture
 
 - **Consequence**: Opponent maintains locked-out knee defense indefinitely, wasting attacker energy while the opponent waits for grip fatigue to escape
-- **Correction**: Invest time in breaking defensive posture through rhythmic hip pulses and pulling pressure before committing to full extension force
+- **Correction**: Invest time in opening the bent knee with a longer lever and a steady hold, without pulses, before the slow extension
 
 ### 2. Relying on arm strength to create extension force instead of hip drive and back arch
 
@@ -332,7 +332,7 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 ### 5. Applying pressure too quickly or jerking the extension in training
 
 - **Consequence**: Risk of serious knee injury to training partner including PCL tear, MCL damage, or meniscus injury requiring surgical intervention
-- **Correction**: Always apply slow, progressive pressure with minimum 3-5 seconds from initial engagement to full extension, giving partner time to tap
+- **Correction**: Always apply slow, progressive pressure with minimum 3-5 seconds from initial engagement until the leg is straight or gives no more, giving partner time to tap
 
 ### 6. Continuing to force a defended kneebar for extended periods instead of transitioning
 
@@ -356,10 +356,10 @@ Practice the finishing sequence against a compliant partner focusing purely on b
 Partner introduces increasing resistance including bent-knee defense, hip rotation, and extraction attempts. Attacker focuses on maintaining kneebar control through defensive reactions without pursuing the finish. Develops the ability to hold position and read defensive patterns.
 
 **Phase 3: Finish or Flow** - Decision-making between finishing and transitioning
-From established kneebar control, attacker has 15 seconds to either finish the submission or transition to an alternate leg attack. Partner defends intelligently. Develops the critical skill of recognizing when finish probability is high versus when to flow to better opportunities.
+From established kneebar control, attacker has 15 seconds to decide: either begin the slow stretch, which has no time limit, or transition to an alternate leg attack. Partner defends intelligently. Develops the critical skill of recognizing when finish probability is high versus when to flow to better opportunities.
 
 **Phase 4: Live Positional Sparring** - Full application under competition conditions
-Start with attacker in kneebar control against fully resisting opponent. Attacker wins by submission or advancing to superior position. Defender wins by escaping to neutral or establishing guard. Full resistance with controlled submission intensity. Develops realistic timing and pressure management.
+Start with attacker in kneebar control against fully resisting opponent. Attacker wins by submission or advancing to superior position. Defender wins by escaping to neutral or establishing guard. Full resistance with controlled submission intensity. Develops realistic timing and pressure management. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Zombie | BJJ Position Guide | BJJ Graph"
-description: "Zombie is the rubber-guard arm-pummeling action that moves the opponent's hand to the mat from Mission Control so the bottom player can hug the knee and establish New York."
+description: "Zombie is a Rubber Guard step from Mission Control to New York. The bottom player's free arm pummels inside and moves the opponent's hand to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Zombie is the rubber-guard arm-pummeling action that moves the opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Zombie",
-  "description": "Zombie is the rubber-guard arm-pummeling action that moves the opponent\u0027s hand to the mat from Mission Control so the bottom player can hug the knee and establish New York.",
+  "description": "Zombie is a Rubber Guard step from Mission Control to New York. The bottom player\u0027s free arm pummels inside and moves the opponent\u0027s hand to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

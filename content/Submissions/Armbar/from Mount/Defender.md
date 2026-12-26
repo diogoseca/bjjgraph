@@ -27,7 +27,7 @@ description: "To survive the Armbar from Mount, keep your elbows tight and clasp
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape by turning toward the trapped arm and rolling to knees",
-      "text": "When attacker has established the armbar position with both legs but has not eliminated the space between your arm and their chest. Requires timing and commitment. If successful: You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position",
+      "text": "When attacker has established the armbar position with both legs but your elbow is still bent. Once the arm is straight, do not roll: tap. If successful: You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position",
       "position": 2
     },
     {
@@ -83,7 +83,7 @@ description: "To survive the Armbar from Mount, keep your elbows tight and clasp
       "name": "Mount Armbar, both legs over, hands still clasped: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free."
+        "text": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free. If the clasp opens and your arm is pulled straight, tap."
       }
     },
     {
@@ -317,10 +317,10 @@ Defensive hierarchy follows a strict sequence: prevent arm isolation first, disr
 
 ### 2. Hitchhiker escape by turning toward the trapped arm and rolling to knees
 
-- **When to use**: When attacker has established the armbar position with both legs but has not eliminated the space between your arm and their chest. Requires timing and commitment.
+- **When to use**: When attacker has established the armbar position with both legs but your elbow is still bent. Once the arm is straight, do not roll: tap.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position
-- **Risk**: If attacker has tight chest-to-arm contact and strong knee squeeze, the rotation is blocked and you exhaust energy without escaping
+- **Risk**: If attacker has tight chest-to-arm contact and strong knee squeeze, the rotation is blocked. If your arm is pulled straight by then, tap
 
 ### 3. Pull arm back to body before leg swing completes
 

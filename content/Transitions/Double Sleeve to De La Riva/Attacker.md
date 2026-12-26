@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Double Sleeve to De La Riva Guard transition. Step-by-step grip conversion, DLR hook insertion, and guard flow techniques for building a connected open guard system."
+description: "For Double Sleeve to De La Riva, push off their far hip for an angle and hook the lead leg. Your far hand keeps the sleeve while the near one takes the ankle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Double Sleeve to De La Riva Guard transition. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to De La Riva Attacker",
-  "description": "Execute the Double Sleeve to De La Riva Guard transition. Step-by-step grip conversion, DLR hook insertion, and guard flow techniques for building a connected open guard system.",
+  "description": "For Double Sleeve to De La Riva, push off their far hip for an angle and hook the lead leg. Your far hand keeps the sleeve while the near one takes the ankle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -50,7 +50,7 @@
         "recovery_time": "3-6 weeks with potential for chronic instability"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure",
     "tap_signals": [
       "Verbal tap (preferred for leg locks)",
       "Multiple rapid hand taps on opponent or mat",
@@ -162,7 +162,7 @@
     },
     {
       "variation_name": "Rolling Kneebar from SLX Top",
-      "description": "When the bottom player blocks the standard backstep by keeping their hooks tight and hips close, the top player initiates a forward roll over the bottom player's entangling leg while maintaining ankle control. The rolling momentum carries you past their defensive structure and lands you in kneebar position on the opposite side. This entry is faster than the backstep but requires more precise timing and commitment.",
+      "description": "When the bottom player blocks the standard backstep by keeping their hooks tight and hips close, the top player initiates a forward roll over the bottom player's entangling leg while maintaining ankle control. The rolling momentum carries you past their defensive structure and lands you in kneebar position on the opposite side. Press nothing during the roll, and begin slowly once you both lie still. This entry is faster than the backstep but requires more precise timing and commitment.",
       "when_to_use": "Effective when the bottom player anticipates the backstep and tightens their hooks defensively, or when their hips are positioned too close for a clean backstep angle."
     },
     {
@@ -231,8 +231,8 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure through progressive hip extension",
-        "description": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The fulcrum point — your lower abdomen or hip flexor area — should be positioned just above their kneecap. Engage your glutes and drive your hips toward the ceiling in a controlled hip thrust motion. Do NOT arch your back excessively — the power source is hip extension, not spinal extension. In training, apply pressure over a minimum of 5-7 seconds, stopping immediately at any tap signal. The submission pressure should feel like slowly increasing tension, never a sudden spike.",
-        "timing": "5-7 seconds minimum in training — NEVER rush"
+        "description": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The fulcrum point — your lower abdomen or hip flexor area — should be positioned just above their kneecap. Engage your glutes and drive your hips toward the ceiling in a controlled hip thrust motion. Do NOT arch your back excessively — the power source is hip extension, not spinal extension. Apply pressure over a minimum of 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap, and release at once when it comes. The submission pressure should feel like slowly increasing tension, never a sudden spike.",
+        "timing": "5-7 seconds minimum — NEVER rush"
       }
     ],
     "common_counters": [
@@ -257,13 +257,13 @@
       {
         "counter": "Bridging and hip escaping to create space and rotate their trapped leg free",
         "effectiveness": "Medium",
-        "your_response": "Tighten your figure-four leg triangle by squeezing your knees together and follow their hip movement by scooting your own hips to maintain the perpendicular angle. Their bridge creates momentary space but does not address the structural isolation of the leg triangle if properly locked. Use their movement to adjust your angle rather than fighting against it.",
+        "your_response": "Tighten your figure-four leg triangle by squeezing your knees together and follow their hip movement by scooting your own hips to maintain the perpendicular angle. Their bridge creates momentary space but does not address the structural isolation of the leg triangle if properly locked. Use their movement to adjust your angle, with your hips off the knee until they lie still.",
         "targets_outcome": "Single Leg X-Guard/Top"
       },
       {
         "counter": "Rolling in the direction of the kneebar to relieve hyperextension pressure",
         "effectiveness": "Low",
-        "your_response": "Maintain tight heel control and follow their roll — this often lands you in an even stronger finishing position with their body weight now assisting the hyperextension. Be prepared to adjust your leg triangle and hip position as they rotate, keeping the perpendicular angle throughout the roll.",
+        "your_response": "Maintain tight heel control and follow their roll without pressing your hips — their body weight now loads the knee by itself. Be prepared to adjust your leg triangle and hip position as they rotate, keeping the perpendicular angle throughout the roll.",
         "targets_outcome": "game-over"
       }
     ],
@@ -291,7 +291,7 @@
       {
         "error": "Jerking or spiking the submission with sudden explosive pressure",
         "consequence": "IMMEDIATE SEVERE KNEE INJURY to training partner — PCL tear, MCL rupture, or meniscus damage requiring surgery and months of rehabilitation",
-        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds in training. The submission should feel like slowly increasing tension, never a sudden spike. Your training partner must have time to recognize the danger and tap safely."
+        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds. The submission should feel like slowly increasing tension, never a sudden spike. Your training partner must have time to recognize the danger and tap safely."
       },
       {
         "error": "Neglecting upper body control with your free leg after establishing the kneebar position",
@@ -318,7 +318,7 @@
       {
         "phase": "Phase 3: Controlled Finishing and Transition Chains",
         "focus": "Progressive pressure application with partner feedback and alternative attacks",
-        "description": "Begin applying slow finishing pressure with verbal communication — partner signals pressure levels on a 1-10 scale and taps at their comfort threshold. Drill transitioning between kneebar finish and alternative attacks (guard passing, other leg locks) when partner successfully defends. Introduce common counters at 50% resistance and practice appropriate responses. Emphasize safety protocols throughout every repetition."
+        "description": "Begin applying slow finishing pressure with verbal communication — partner taps as soon as the leg is straight, before anything is felt in the knee. Drill transitioning between kneebar finish and alternative attacks (guard passing, other leg locks) when partner successfully defends. Introduce common counters at 50% resistance and practice appropriate responses. Emphasize safety protocols throughout every repetition."
       },
       {
         "phase": "Phase 4: Live Positional Sparring from SLX",
@@ -359,7 +359,7 @@
       },
       {
         "question": "Which structures does the kneebar from SLX attack, and what is the injury mechanism?",
-        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning the fulcrum point (your hip or lower abdomen) just above the patella while controlling the heel, then extending your hips to create a lever that forces the knee beyond its natural range of extension. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under rotational or compressive forces if the heel is not properly controlled during application.",
+        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning the fulcrum point (your hip or lower abdomen) just above the patella while controlling the heel, then extending your hips to create a lever that straightens the knee; past straight the knee is hyperextended. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under rotational or compressive forces if the heel is not properly controlled during application.",
         "safety_critical": true,
         "answer_line": "PCL via knee hyperextension",
         "distractors": {
@@ -419,7 +419,7 @@
       },
       {
         "question": "At what point during the kneebar from SLX is there effectively no escape for your opponent?",
-        "answer": "The point of no escape occurs when three simultaneous conditions are achieved: perpendicular hip positioning with your fulcrum directly above their kneecap, a locked figure-four leg triangle preventing any leg extraction, and tight heel control eliminating all space between their heel and your chest. Once these three elements are secured and you begin hip extension, the mechanical advantage is overwhelming and escape becomes nearly impossible without significant injury risk. Prior to achieving all three conditions, the bottom player has viable escapes including retracting hooks, sitting up, grip fighting, or stepping over with their free leg.",
+        "answer": "The point of no escape occurs when three simultaneous conditions are achieved: perpendicular hip positioning with your fulcrum directly above their kneecap, a locked figure-four leg triangle preventing any leg extraction, and tight heel control eliminating all space between their heel and your chest. Once these three elements are secured and you begin hip extension, there is no way out any more, so extend slowly and hold as soon as the leg is straight or gives no more. Prior to achieving all three conditions, the bottom player has viable escapes including retracting hooks, sitting up, grip fighting, or stepping over with their free leg.",
         "safety_critical": false,
         "answer_line": "All three controls locked at once",
         "distractors": {
@@ -704,17 +704,17 @@
       {
         "phase": "Phase 2: Grip Defense and Leg Extraction",
         "focus": "Defensive grip fighting and escaping partial leg isolation after backstep",
-        "description": "Partner completes the backstep at 50% speed and you practice the defensive grip sequence: grabbing your own knee with both hands, maintaining grip integrity against two-on-one breaks, bending the trapped knee deeply, and working to extract your leg while sitting up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions."
+        "description": "Partner completes the backstep at 50% speed and you practice the defensive grip sequence: grabbing your own knee with both hands, maintaining grip integrity against two-on-one breaks while partner keeps the hips still, bending the trapped knee deeply, and working to extract your leg while sitting up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions."
       },
       {
         "phase": "Phase 3: Late Defense and Tap Discipline",
         "focus": "Recognizing the point of no return and developing critical tap awareness",
-        "description": "Partner achieves full kneebar control including leg triangle and heel grip, then applies VERY slow progressive finishing pressure. Practice identifying the moment when escape is no longer viable and tapping cleanly and early. Develop the discipline to tap before danger rather than fighting through compromised positions. Discuss safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries."
+        "description": "Partner achieves full kneebar control including leg triangle and heel grip, with your knee still bent, then straightens the leg VERY slowly. Tap as soon as you cannot bend the knee again at once. Develop the discipline to tap before danger rather than fighting through compromised positions. Discuss safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring from SLX",
         "focus": "Integrating kneebar defense into live SLX guard exchanges",
-        "description": "Positional sparring rounds where you play SLX Bottom while your partner has the kneebar counter-attack as their primary option alongside guard passing. Integrate recognition, early hook retraction, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage and develop your personal defensive hierarchy based on your timing and flexibility."
+        "description": "Positional sparring rounds where you play SLX Bottom while your partner has the kneebar counter-attack as their primary option alongside guard passing. Integrate recognition, early hook retraction, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage and develop your personal defensive hierarchy based on your timing and flexibility. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses."
       }
     ],
     "clips": [
