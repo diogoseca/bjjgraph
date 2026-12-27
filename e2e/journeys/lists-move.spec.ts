@@ -267,7 +267,6 @@ async function browserAt(browser: Browser) {
     keepTutorial: true,
     beforeNavigate: async (p) => {
       await installNeuralAuthSDK(p);
-      await p.route(/\/app\/game-values\.js(?:\?|$)/, (route) => route.abort("failed"));
     },
   });
   await waitNeuralAuthOwner(page, null);

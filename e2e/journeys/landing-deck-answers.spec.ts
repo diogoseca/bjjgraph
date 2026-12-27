@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { handNumbersIn, journey } from "../dsl";
 
 /**
  * EVERY FLASHCARD YOU ANSWER COUNTS, AND SHOWS IT (v1.221.0, owner 2026-10-05).
@@ -264,15 +264,10 @@ test(`wrong answers stack down the table, −4 −3 −2 −1, and stop at its c
 
 test(`correct answers stack with never-growing steps, and stop when there is nothing left to add`, async ({ page }) => {
   const j = await setup(page, 1440, 900);
-  // Works comes from the worker, unlike the immediate Move chance. Its first — → number paint
+  // Works comes with the win chances, unlike the immediate Move chance. A first — → number paint
   // is not an answer delta. Wait once before answering: these Mount answers do not change the
-  // follow-up finish's chance, and pending re-solves retain the populated number (WINLAT1).
-  await expect.poll(() => page.evaluate(() => {
-    const a: any = (window as any).__neural, s = a._choiceValues?.snapshot();
-    return !!(s && s.handId === a._choiceHandId && ["ready", "bounded"].includes(s.status)
-      && !a._choiceValueQueued && !a._residencyHold
-      && a._choiceValueSource?.isCurrent(a, s.request, a._choiceHandId));
-  }), { timeout: 120_000, message: "this hand's initial worker values are current before measuring answer deltas" }).toBe(true);
+  // follow-up finish's chance, and a hand that is worked out again keeps its number (WINLAT1).
+  await handNumbersIn(page, "this hand's first win chances are in before measuring answer deltas");
   const pos = (await st(page)).pos;
   const seen: number[] = [];
   for (let k = 1; k <= 6; k++) {

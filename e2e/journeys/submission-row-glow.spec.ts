@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handNumbersIn, journey } from "../dsl"
 
 /**
  * A SUBMISSION'S HAND DOES NOT GLOW (v1.214.1). Owner, 2026-10-01: "there's this strange glowing
@@ -95,10 +95,7 @@ test("a submission's hand keeps its beacon state but not its light, like every o
   await expect.poll(async () => { await j.advance(250); return page.evaluate(() => (window as any).__neural.wrapRef.current.dataset.ngOpen ?? "in sight") },
     { message: "premise: the opening has brought its board", timeout: 30_000 }).toBe("in sight")
   // values settled first, so nothing repaints between the two shots but the beacon itself
-  await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural, s = a._choiceValues?.snapshot()
-    return !!(s && s.handId === a._choiceHandId && ["ready", "bounded"].includes(s.status)) }), { timeout: 120_000 }).toBe(true)
-  // ...and the cards lie still: the hand and the opponent's threats sort in the task that sets that status (`_slideCards`)
-  await page.waitForFunction(() => (window as any).__neural._optionCards.every((c: any) => ["none", "0px"].includes(getComputedStyle(c.card).translate)), null, { timeout: 10_000 })
+  await handNumbersIn(page)
   const delta = await regionDelta(page)
   expect(delta, "the row and its surroundings look the same with and without the beacon (mean channel delta)").toBeLessThan(0.5)
   expect(await regionDelta(page, "row"), "premise: the row is in the pictures (without it they differ; 6.4 as measured)").toBeGreaterThan(3)

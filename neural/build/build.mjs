@@ -116,6 +116,8 @@ const ratingRule = stripExports("rating.src.js");
 // belt-avatar.src.js (v1.401.0): what the player's belted avatar wears, for the sidebar's foot and the map's corner. Pure like
 // the two above; the unit suite imports it. Its drawing and the slab's pace are the deferred belt-art.js below (v1.401.0).
 const beltAvatar = stripExports("belt-avatar.src.js");
+// intro-ask.src.js (v1.430.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
+const introAsk = stripExports("intro-ask.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -126,7 +128,7 @@ const beltAvatar = stripExports("belt-avatar.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -265,6 +267,10 @@ ${ratingRule}
 ${beltAvatar}
 /* ---- end belt-avatar.src.js ---- */
 
+/* ---- begin intro-ask.src.js (whom the introduction is fetched for) ---- */
+${introAsk}
+/* ---- end intro-ask.src.js ---- */
+
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}
 ${challengeEngine}
@@ -280,8 +286,8 @@ const NG_SETTINGS_UI_BUILD = ${JSON.stringify(SETTINGS_UI_BUILD)};
 /* ---- begin app.src.jsx (patched) ---- */
 ${app}
 /* ---- end app.src.jsx ---- */
-// The runtime receives these existing laws by reference; no duplicate main solver.
-const NG_GAME_VALUE_KNOWLEDGE = { ngKnowledgeExplainMove, ngKnowledgeExplainEscape };
+// The hand's win chances (app/hand-odds.js) use the app's own probability rules, by reference (game-bundles.mjs checks the list).
+const NG_HAND_ODDS_KNOWLEDGE = { ngKnowledgeSharpAfter, ngKnowledgeOutcomeWeights, ngKnowledgeSkew, ngKnowledgeRulesetTable, ngKnowledgeOpponentDefenseKey, ngKnowledgeOpponentWeights };
 Component.prototype._fetchGameplanStudyHost = async function(attempt, { onState }) {
   const ownerStamp = this._progressOwnerStamp, generation = this._gameStudyGeneration || 0;
   const isCurrent = () => !this.__ngDestroyed && this._progressCurrent()
@@ -472,6 +478,20 @@ await build({
 await build({
   entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
+});
+
+// THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
+// newcomer's device (intro-ask.src.js), and one file per telling, of which a device fetches its own group's. No static import between them: the story's
+// file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
+for (const name of ["intro", "intro-light", "intro-film", "intro-map"]) await build({
+  entryPoints: [R("src/" + name + ".src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/" + name + ".js"), logLevel: "info",
+});
+
+// The belt lessons and the collection, drawn (v1.429.0): asked for when Master the game first opens (`_ensureCorridor`), never on boot.
+await build({
+  entryPoints: [R("src/challenge-corridor.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/corridor.js"), logLevel: "info",
 });
 
 // Independent article renderer: requested on reading intent or after the real first hand.

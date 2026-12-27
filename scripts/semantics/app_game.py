@@ -665,9 +665,9 @@ class AppPort:
         av, bv = a["ord"], b["ord"]
         if (av is None) != (bv is None):
             return 1 if av is None else -1
-        if av is not None and av != bv:
+        if av is not None and abs(av - bv) > 1e-9:                              # equal to a billionth is equal
             return bv - av
-        if a["ordOdds"] != b["ordOdds"]:
+        if abs(a["ordOdds"] - b["ordOdds"]) > 1e-9:
             return b["ordOdds"] - a["ordOdds"]
         aa = (a["ev"] and a["ev"]["att"]) or 0
         ba = (b["ev"] and b["ev"]["att"]) or 0

@@ -1,6 +1,6 @@
 // v1.230.0: v1.218.1/v1.220.0 Inspect retires; the card tooltip retains the Works explanation.
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handNumbersIn, journey } from "../dsl"
 
 /**
  * THE SUBMISSION CARD'S SMALL NUMBER (v1.213.0). Owner, 2026-10-01: "inspect why every submission
@@ -40,10 +40,7 @@ const PRACTISED = {
 }
 const NAMED = ["Triangle Choke from Closed Guard", "Armbar from Guard", "Kimura from Guard"]
 
-const settled = (page: Page) => expect.poll(() => page.evaluate(() => {
-  const a = (window as any).__neural, s = a?._choiceValues?.snapshot()
-  return !!(s && s.handId === a._choiceHandId && ["ready", "bounded"].includes(s.status) && !a._execution)
-}), { timeout: 120_000, message: "Win chance values settle for this hand" }).toBe(true)
+const settled = (page: Page) => handNumbersIn(page)
 
 const faces = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural

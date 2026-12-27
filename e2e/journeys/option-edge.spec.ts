@@ -1,7 +1,7 @@
 // v1.230.0 reverses v1.218.1 Inspect and v1.220.0 sheet/category/score hierarchy.
 // Old sheet paint/inert cases are superseded by video-cards.spec.ts Watch modal tests.
 import { test, expect } from "@playwright/test";
-import { handSettled, journey } from "../dsl";
+import { journey } from "../dsl";
 
 /**
  * Legacy EDGE arithmetic remains an opponent/comparator regression boundary below.
@@ -272,8 +272,10 @@ test("the submissions constant is gone: the hand is ranked, not alphabetical", a
       k.edge,
     );
 
-  // sorted by that value, descending; unvalued cards LAST, never mixed in as if they were 0
-  const vals = keyed.map((k: any) => k.ord);
+  // DEALT by that value, descending; unvalued cards LAST, never mixed in as if they were 0. (The table lies by win chance since v1.429.0,
+  // hand-sorted.spec.ts; the dealt order decides among cards that print the same, and is the hand's order when there are no numbers.)
+  const vals: any[] = await page.evaluate(() => [...(window as any).__neural._choiceDealt.keys()].map((o: any) => o.ord));
+  expect(vals.length, "every card of the hand was dealt").toBe(keyed.length);
   const valued = vals.filter((v: number | null) => v != null);
   for (let i = 1; i < valued.length; i++)
     expect(
@@ -291,7 +293,7 @@ test("the submissions constant is gone: the hand is ranked, not alphabetical", a
 
 test("a study grade updates immediate chance without moving card or keyboard identity", async ({ page }) => {
   const j = journey(page);
-  await j.boot("/"); await j.land("Mount Top"); await j.decksSettled(); await handSettled(page);
+  await j.boot("/"); await j.land("Mount Top"); await j.decksSettled();
   const before = await cardEdges(page);
   const candidate = before.find((c: any) => c.ty === "transitions" && parseInt(c.odds, 10) < 80);
   expect(candidate, "an unclamped transition with a study deck").toBeTruthy();
@@ -371,15 +373,24 @@ test("a move the table cannot value shows NO number — never a fabricated 0", a
   ).toBeTruthy();
 });
 
-test("Read leaves the dealt card and its displayed value intact", async ({ page }) => {
+// A film's first look is worth 4 points to its technique's own chance, once (`_filmFirstLook`, NG_KNOWLEDGE's film row). Until v1.429.0 this test
+// read a first card that had no number yet, "—" before and after.
+test("Watch leaves the dealt card where it lies: its chance takes the film's first look, 4 points, once", async ({ page }) => {
   const j = journey(page);
   await j.boot("/"); await j.land("Mount Top");
   const first = page.locator('[data-choice-group="you"] [data-tech]').first();
   const name = (await first.getAttribute("data-tech"))!;
-  const values = await first.locator(".ngodds, [data-choice-win]").allTextContents();
+  const read = async () => (await first.locator(".ngodds, [data-choice-win]").allTextContents()).map(Number);
+  const values = await read();
+  expect(values.length === 2 && values.every((v) => v > 0 && v < 95), `premise: its chance and its win chance, with room above: ${values}`).toBe(true);
   await j.watchChoice(name);
   await expect(first).toBeVisible();
-  expect(await first.locator(".ngodds, [data-choice-win]").allTextContents()).toEqual(values);
+  expect(await first.getAttribute("data-tech"), "the same card first").toBe(name);
+  await expect.poll(async () => (await read())[0] - values[0], { message: "its own chance takes the first look" }).toBe(4);
+  const looked = await read();
+  expect(looked[1], "and its win chance does not fall").toBeGreaterThanOrEqual(values[1]);
+  await j.watchChoice(name);
+  expect(await read(), "a second look adds nothing").toEqual(looked);
   await expect(page.locator("[data-choice-value-detail], .ngedgebig")).toHaveCount(0);
 });
 

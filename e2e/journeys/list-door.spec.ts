@@ -91,7 +91,6 @@ async function service(page: Page) {
       return client
     } }
   })
-  await page.route(/\/app\/game-values\.js(?:\?|$)/, (r) => r.abort("failed"))
 }
 async function guest(page: Page, path = "/", blob: W = PRACTISED, payloads?: Record<string, PayloadRule>) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)

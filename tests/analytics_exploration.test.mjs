@@ -22,7 +22,7 @@ const noop = () => {};
 
 function fixture() {
   const events = [], opened = [], historyWrites = [];
-  globalThis.window = { posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440 };
+  globalThis.window = { NG_APP_VERSION: "1.2.3", posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440 };
   globalThis.location = { href: "https://example.test/Positions/Mount/Top", origin: "https://example.test", pathname: "/Positions/Mount/Top", search: "" };
   globalThis.history = { state: {}, pushState: (...args) => historyWrites.push(args), replaceState: (...args) => historyWrites.push(args) };
   const a = Object.create(Component.prototype);
@@ -86,7 +86,7 @@ test("Browse and search choose one event per action, with fixed properties and n
   for (const surface of ["browse", "search"]) {
     await a._readArticle("/Positions/Guard?search=private-text#private-fragment", true, true, surface);
     assert.equal(exploration(events).length, opened.length);
-    assert.deepEqual(events.at(-1), ["neural_node_opened", { variant: "neural", surface, node_type: "positions", role: "top", from_type: "positions", from_role: "top", ruleset: "gi" }]);
+    assert.deepEqual(events.at(-1), ["neural_node_opened", { variant: "neural", app_version: "1.2.3", surface, node_type: "positions", role: "top", from_type: "positions", from_role: "top", ruleset: "gi" }]);
   }
   assert.equal(opened.length, 2, "two real repeated choices count twice, without a time debounce");
   assert.doesNotMatch(JSON.stringify(events), /private|Guard|Mount|example|https/);
@@ -205,9 +205,10 @@ test("map partner redirect through the production reader wrapper does not duplic
 test("pan, wheel, cancellation, background and disabled graph are not exploration", () => {
   for (const gesture of ["pan", "wheel", "cancel", "background", "disabled", "roll"]) {
     const { a, events } = fixture(); const dispatch = input(a);
-    // ESC2: during a roll (the clock going, a move played) a press on a node is a press on the map: it leaves, one call
+    // ESC2: during a roll (the clock going, a move played) a press on a node is a press on the map: it leaves, one call. The node here is
+    // the pair's partner, which before any move is read instead (v1.430.2, the next test): so the move is said by its own mark
     let left = 0;
-    if (gesture === "roll") { a.paused = false; a._played = true; a._tapBackground = () => { left++; }; }
+    if (gesture === "roll") { a.paused = false; a._played = a._rollActed = true; a._tapBackground = () => { left++; }; }
     // v1.253.0 (U114 a): the map can no longer be hidden, so the film's theater is the graph's one off-switch (_graphInputOn).
     if (gesture === "disabled") a._filmTheater = true;
     if (gesture === "wheel") dispatch("wheel", 500, 400, { deltaY: -20 });
@@ -220,6 +221,13 @@ test("pan, wheel, cancellation, background and disabled graph are not exploratio
     assert.equal(exploration(events).length, 0, gesture);
     if (gesture === "roll") assert.equal(left, 1, "the press on the partner orb during a roll left (`_tapBackground`), once");
   }
+});
+
+test("in a roll nothing was played in, a press on the partner orb is read as on a held board: one exploration, no leaving", () => {
+  const { a, events } = fixture(); const dispatch = input(a); let left = 0;
+  a.paused = false; a._played = true; a._tapBackground = () => { left++; };
+  dispatch("pointerdown", 500, 470); dispatch("pointerup", 500, 470);
+  assert.deepEqual([exploration(events).length, left], [1, 0]);
 });
 
 // v1.255.1: "automatic zoom" went with `_zoomOpenCheck`, the phone zoom-open that nothing in the app called (§6.8).

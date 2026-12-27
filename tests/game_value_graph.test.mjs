@@ -73,10 +73,13 @@ test('actual boot fetch splice consumes once, preserves literal rewrite, and nev
   f.app._verifyGameValueGraph = (...args) => (verification = verify(...args));
   f.app._progressCurrent = () => true;
   f.app._fallbackToLegacy = () => assert.fail('valid graph fell back');
+  // the hand's win chances come from a file of their own: asked for once, beside the graph and not after it, so that the first hand can wait for both
+  const asked = []; f.app._loadHandOdds = () => asked.push(fetches);
   const boot = new Function('fetch', 'return async function() {\n' + splice + '\nreturn "first-hand-can-continue"; };')(
     async url => { assert.equal(url, 'graph-data.json'); fetches++; return { ok: true, async arrayBuffer() { reads++; return bytesFor(wire); }, json() { assert.fail('double read'); } }; });
   assert.equal(await boot.call(f.app), 'first-hand-can-continue');
   assert.equal(f.app._gameValueGraph.status, 'pending'); assert.equal(reads, 1); assert.equal(fetches, 1);
+  assert.deepEqual(asked, [0]);
   wait.resolve(await webcrypto.subtle.digest('SHA-256', bytesFor(wire)));
   assert.equal(await verification, true);
 });
@@ -89,7 +92,7 @@ test('boot splice guards the owner after fetch and body-read before real ingest'
       if (phase === 'fetch') owner = false;
       return { ok: true, async arrayBuffer() { reads++; owner = false; return bytesFor(wire); } };
     });
-    await boot.call({ _progressCurrent: () => owner, ingest() { ingests++; } });
+    await boot.call({ _progressCurrent: () => owner, _loadHandOdds() {}, ingest() { ingests++; } });
     assert.equal(ingests, 0); assert.equal(reads, phase === 'fetch' ? 0 : 1);
   }
 });

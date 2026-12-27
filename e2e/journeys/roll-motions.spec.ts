@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { handTakes, journey } from "../dsl"
+import { journey } from "../dsl"
 
 /**
  * THREE MOTIONS OF A ROLL (v1.427.0), in a real browser: a press works during each of them as it does at rest, and nothing of them is
@@ -22,7 +22,6 @@ const at = (page: Page) => page.evaluate(() => {
 const handStands = async (j: ReturnType<typeof journey>, page: Page) => {
   await j.openingBoardIn()
   await expect(page.locator("[data-choice-value-status]").first(), "premise: the hand has sorted itself").toHaveText("Sorted by win chance", { timeout: 30_000 })
-  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
 }
 
 /** His arrows as the last frame drew them, each as a part of the way between its two orbs; `legs`: how many his turn has. */
