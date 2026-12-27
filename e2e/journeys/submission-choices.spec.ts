@@ -13,6 +13,12 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   const errors:string[]=[]; page.on('pageerror', e=>errors.push(e.message))
   const j=journey(page)
   await j.boot('/Submissions/Triangle-Choke/from-Triangle-Control/Attacker')
+  // THE ROLL'S LENGTH AND ITS OPPONENT ARE HELD (v1.431.0; the page's own address has drawn them before a rig can). They were drawn at random,
+  // and the two threats' win chances hang on them. Until v1.431.0 the two lay 7 to 11 points apart in every draw; since then it is 0.01 to 2.4, in
+  // one draw of three with the same number printed. Two chances less than half a point apart may print 72 and 73 in ONE colour, and rightly:
+  // the bar's colour is the exact chance's. Twelve moves against the middle opponent: 75.5 and 73.2.
+  const roll={maxMoves:12,aiSkill:.13}
+  await page.evaluate(r=>{const a=(window as any).__neural;Object.assign(a,r);a._odds?.changed()},roll)
   await j.advance(4000)
   const own=page.locator('[data-choice-group="you"]')
   await expect(own.locator('[data-choice-action="finish"]')).toHaveCount(1)
@@ -30,6 +36,7 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   // STALE SPEC (v1.230.0, feat/video-cards, U8): a threat card carries no EDGE points (.ngedge); the two threats are told
   // apart by their Win value and their bar's colour.
   const marks=await threats.evaluateAll(cards=>cards.map(card=>({points:card.querySelector('[data-threat-win]')?.textContent,color:(card.querySelector('.ngbar') as HTMLElement).style.background,odds:card.querySelector('.ngodds')?.textContent})))
+  expect(await page.evaluate(()=>{const a=(window as any).__neural;return {maxMoves:a.maxMoves,aiSkill:a.aiSkill}}),'premise: the roll that was set is the one that is read').toEqual(roll)
   expect(marks[0].points).not.toBe(marks[1].points)
   expect(marks[0].color).not.toBe(marks[1].color)
   await page.evaluate(()=>{const a=(window as any).__neural,bonus=a.stateBonus;try{a.stateBonus=()=>0.3;a.refreshOptionOdds()}finally{a.stateBonus=bonus}})
