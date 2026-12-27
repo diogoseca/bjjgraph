@@ -30017,4 +30017,8 @@ Pages were renamed, merged and cut all year, most of them between February and J
 
 **Five defending decks enter the flow game.** Two escapes from the body triangle, Hip Escape to Turtle, Rolling Back Take Reversal and Triangle Clear to Side (20 cards) had no value for the practice plan, because a miss stood you on the wrong side and the opponent never had the turn there. Now every new card is priced; `tests/plan_blend.test.mjs` pins the zero and plants a deck the game does not hold.
 
+**The map's places, and the outline.** The app stands a move between the places it joins, so 143 moves stand a little elsewhere, and three dots of the outline a page shows before its map had no orb under them. The outline is drawn anew under a new name, `outline2.svg`, because browsers keep the old file for hours; `outline.svg` stays for this one release and goes in the next (the comment on `_mapOutline` names it, too). That is one byte in every page's script.
+
+**Tests that hung on one hand.** `tests/hand_odds.test.mjs` names the hands that hold a chance of exactly 0: without the gi that was Kimura Trap's, which holds none now, and is Back Control's; two counts grew with the new seats. The walk in `tests/hand_odds_app.test.mjs` takes any move of the hand, also one the opponent of the app never takes, and its draw had met none so far; it has another draw.
+
 **Not covered.** The other moves were read once, with 273 controls drawn by chance among the second reading; one control was wrong, so about five wrong seats may be left among them. Seven files name both players the wrong way round in their own sentence and wait for new text.
