@@ -22493,8 +22493,7 @@ class Component extends DCLogic {
    * this owns the archived RECORD and nothing else.
    */
   _closeRoll() {
-    const log = this.rollLog || [];
-    const acted = log.length > 1 || !!this._rollActed || !!this._lastOutcome;
+    const log = this.rollLog || [], acted = this._rollMoved();
     // OFF1: a study is not a roll, so it is never filed under Previous rolls nor counted in today's rolls (U218 b, point 4)
     if (log.length && this._played && acted && !this._studyRoll) {
       this._pastRolls = this._pastRolls || [];
@@ -22516,6 +22515,9 @@ class Component extends DCLogic {
     this._rollFocus = null;
     this._refreshHistoryRows();
   }
+  /** Something was played in this roll: a second place, a committed move, or a verdict. Not `_played`, which says only that the clock ran
+   *  over a dealt hand. What files a roll (`_closeRoll`) and what a press on the pair's other side asks (`_otherSide`). */
+  _rollMoved() { return (this.rollLog || []).length > 1 || !!this._rollActed || !!this._lastOutcome; }
 
   _drawMoves() { return 9 + ((this.rng("max-moves") * 4) | 0); }
   _drawSkill() { return 0.06 + this.rng("ai-skill") * 0.14; }
@@ -25971,10 +25973,17 @@ class Component extends DCLogic {
   }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
-  // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
+  // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused); in a roll nothing was
+  // played in yet, the pair's other side (`_otherSide`). Anywhere else a press
   // leaves the roll, or, the drawer open, only closes the drawer. The tap router and the hover's light both ask it (HOVER2):
   // so the drawer open over a live roll, or a drawer that keeps, lights nothing, as a press there selects nothing.
-  _pressSelects(i) { const sh = this._shownNode(); return !(this.deckShown && this._keepDrawer()) && (this._roam || !!sh && this._shown.by !== 2 && (i === sh.idx || i === sh.pi) || this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played); }
+  _pressSelects(i) { const sh = this._shownNode(); return !(this.deckShown && this._keepDrawer()) && (this._roam || !!sh && this._shown.by !== 2 && (i === sh.idx || i === sh.pi) || this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played || this._otherSide(i)); }
+  // THE OTHER SIDE OF THE PLACE A ROLL BEGINS AT (v1.430.2). The front page deals a first place, and a press on the pair's other orb left
+  // the roll for the bare map, where on a page opened by its address the same press reads the other side. A dealt hand counts as `_played` as
+  // soon as the clock runs, and nobody had played anything. So until something is played (`_rollMoved`) that one orb is pressed as on such a
+  // page; the orb you stand on, any other place and the bare map leave as ever, and with the drawer open the press only closes it.
+  // Where the map draws the pair as ONE orb (`pairGroup`'s threshold) there is no other side to press.
+  _otherSide(i) { return !this.deckShown && !(this._lodK < 0.5) && !this._rollMoved() && i === this.nodes[this.currentPos]?.pi; }
   // THE HOVER'S LIGHT (HOVER2; the owner, 5 Dec 2026: "i was referring to the highlight of the current node, like the bloom
   // around it and edges that light up"). A MOUSE resting on a node lights it as the selected node is lit: its edges (the same
   // pass, the same weights) and its bloom (the same resting glow), and nothing else. NOT the selected node's mark and rim:
@@ -25982,7 +25991,8 @@ class Component extends DCLogic {
   // It is drawn, never stored: read each frame from `_hover`, and only while the orb is still under the pointer where it
   // rested (the pick's 28 px, against the frame's own camera and lift), so it goes when the pointer leaves the orb, the map
   // (`_updateHover`, `pointerleave`) or the camera carries the orb away; no lifter to forget (§6.5). Only where a press on it
-  // selects it (`_pressSelects`): never over a roll (ESC2: a press there leaves it, and the roll's own lights stay readable);
+  // selects it (`_pressSelects`): never over a roll (ESC2: a press there leaves it, and the roll's own lights stay readable), but
+  // for the pair's other side before anything is played (`_otherSide`);
   // never by touch (a tap's pointerup writes `_hover` too); never the node in focus, already lit; and only a rest that came
   // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
   // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
@@ -26300,6 +26310,7 @@ class Component extends DCLogic {
             //    search or a list row): that is reading a place, and a press there is how the map is browsed (another place,
             //    one press) and the ONLY way to read the other seat of the place you read (D-318 U6a: the pair's other half,
             //    `readingOtherHalf` in e2e/dsl.ts). Neither was among the paths the ruling took; Esc and the bare map close it;
+            //  · the pair's other half in a roll nothing was played in yet (`_otherSide`, v1.430.2): that place is only read too;
             //  · the place the drawer showed (`_shownNode`, pressed as named, L3: that place, either half, and no other: during its
             //    camera lease a press on ANOTHER place leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has
             //    already closed something of its own (`spent`: a film ended, a menu shut), as on the bare map.

@@ -1053,6 +1053,19 @@ export const controls = [
     [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'LIT: the lines lit are the cards of the new hand'],
   // THE RESULT'S WORDS (v1.428.2): no name while the roll's result stands
   ['result-name-through-the-words', 'result-words.spec.ts', '390x691 a finish', [['(this.endZoom||this.deckShown&&this.isMobile())', '(this.deckShown&&this.isMobile())']], 'WORDS: nothing of the map'],
+  // THE OTHER SIDE OF THE PLACE A ROLL BEGINS AT (v1.430.2): other-side-press.spec.ts; the states no press is made in, in hover_light.test.mjs
+  ['other-side-leaves', 'other-side-press.spec.ts', '1280x800, mouse a roll begins at the Top',
+    [['&&!this._played||this._otherSide(t))', '&&!this._played)']], 'a resting mouse lights the other orb'],
+  ['other-side-leaves-touch', 'other-side-press.spec.ts', '390x631, touch a roll begins at the Bottom',
+    [['&&!this._played||this._otherSide(t))', '&&!this._played)']], 'one press reads the other side'],
+  ['other-side-asks-the-clock', 'other-side-press.spec.ts', '390x631, touch the whole drawn disc',
+    [['!this._rollMoved()&&t===this.nodes[this.currentPos]?.pi', '!this._played&&t===this.nodes[this.currentPos]?.pi']], 'presses on the disc leaves the roll'],
+  ['other-side-from-the-top-only', 'other-side-press.spec.ts', '1440x900, mouse a roll begins at the Bottom',
+    [['t===this.nodes[this.currentPos]?.pi', 't===this.nodes[this.currentPos]?.pi&&!this.nodes[t].rep']], 'a resting mouse lights the other orb'],
+  ['other-side-own-orb-too', 'other-side-press.spec.ts', '1280x800, mouse the orb you stand on leaves the roll',
+    [['t===this.nodes[this.currentPos]?.pi', '(t===this.currentPos||t===this.nodes[this.currentPos]?.pi)']], 'the orb you stand on: the bare map'],
+  ['other-side-after-a-miss', 'other-side-press.spec.ts', '390x631, touch the orb you stand on leaves the roll',
+    [['return(this.rollLog||[]).length>1||!!this._rollActed||!!this._lastOutcome', 'return(this.rollLog||[]).length>1||!!this._lastOutcome']], 'something was played: the other orb leaves'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

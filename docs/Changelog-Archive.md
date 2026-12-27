@@ -29954,3 +29954,17 @@ The solver counts a finish that the ruleset leaves out as nobody's win, and the 
 **Seen on the way, and left.** `result-words.spec.ts` was red once on a run of the whole suite: as the next roll began, its name in flight (`drawTravel`) crossed the fading "Restarting the roll" for four frames, with the words at 9 to 6 % of their strength. That is older than this version and hangs on the place drawn at random; none of 24 places spread over the draw did it. The mend has to measure the name against the words in every frame of the flight, so it is a change of its own. The journey now sets the next place to one with a free way.
 
 **Tests.** `tests/first_roll_ahead.test.mjs`, `tests/first_hand_app.test.mjs`, `e2e/journeys/first-hand-ahead.spec.ts`, and the group "while the cards come" in `e2e/journeys/card-faults-2.spec.ts`. Two mutants went with the rule they broke (a map deaf while the hand's mark is on); fifteen stand for the new one, three for the draws.
+
+## v1.430.2 — In a rolled first place, a press on the pair's other side reads it (27 Dec 2026)
+
+**What a player notices.** The front page deals a first place, say Side Control from the bottom. Before: a press on the other orb of the pair (the top) closed the page and showed the bare map. Now it reads the other side: its address, its page, its hand, the board held, exactly as on a page opened by its own address. On a computer that orb lights up under a resting mouse. The way back is one press too.
+
+**Why it left.** Since v1.359.0 a press on the map during a roll leaves it, and a board is only read, not played, while it is held before its first move (`paused && !_played`). `_played` turns true as soon as the clock runs over a dealt hand, so the first place of every roll counted as one in play, although nobody had played anything there.
+
+**The rule** (`_otherSide`, asked by `_pressSelects`, so by the press, the touch beside a control and the hover's light alike). Until something is played in the roll, the pair's other orb is selected. "Something is played" is no new flag: it is the test by which `_closeRoll` tells a roll from a board nobody used, now one method for both (`_rollMoved`: a second place, a committed move, or a verdict). It takes back the fourth of the paths named as lost under v1.359.0, for a roll nobody has played in.
+
+**What stays.** After a first move every orb leaves, though the move missed and left the player where they stood. The orb you stand on, any other place and the bare map leave as before. With the drawer open a press on the map only closes the drawer. Where the map draws the pair as one orb there is no other side to press. An introduction's story takes the presses on the map itself. The roll given up had no move, so it leaves no row in Last rolls and counts nowhere; what the browser stores changes by the side now read, among the places seen, as with any page that is read.
+
+**The phone.** There the two orbs stand 17 px apart, each 8 px in radius, so their discs do not meet, and the map's pick gives every point of a disc to its own orb (read point by point at 390x631, 768x1024, 1280x800 and 1440x900). No change was needed there.
+
+**Tests.** `e2e/journeys/other-side-press.spec.ts` (mouse and touch, both directions, nine points of the disc, each on a fresh roll) and `tests/hover_light.test.mjs` for the states no press is made in. `dual-node-role-url.spec.ts` had asserted the leave: its map-play test now reads the other side in one press and takes the road over the bare map from there. Six mutants, `other-side-*`.
