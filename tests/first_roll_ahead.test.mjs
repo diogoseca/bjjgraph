@@ -2,7 +2,7 @@
 // the win chances are summed while the map opens, and the roll that begins goes on with that sum, or, when it is another roll than the one
 // summed for, never with it. The app's own roll starters, sum and hands on the real download; only what they paint is left out.
 // MUTANTS: the pair kept for a second roll ["once"]; a roll that draws anew beside a kept pair ["goes on with the sum"]; the record without the
-// place of somebody with recent answers ["recent answers"]; without the skill ["a study"]; without the belt ["a belt test"].
+// skill ["a study"]; without the belt ["a belt test"]; an answer that begins no new sum ["an answer before the roll"].
 import test from "node:test";
 import assert from "node:assert/strict";
 import { appFor, dealt, K, Odds, ways } from "./_hand_odds_harness.mjs";
@@ -57,8 +57,8 @@ for (const how of ROLL) {
   });
 }
 
-// MUTANTS: every frame takes a piece ["a quick page"]; none does ["a slow page"]; one long frame makes a page a slow one ["one long frame"]; no frame at
-//   all beside a timer the browser holds back ["held back"]; a slow page asks for no timer ["its timers"]
+// MUTANTS: every frame takes a piece ["a quick page"]; none does ["a slow page"]; one long frame makes a page a slow one ["one long frame"]; after the roll
+//   no frame beside a timer the browser holds back ["held back"]; a slow page asks for no timer ["its timers"]
 test("before the roll a slow page's frames take a piece each, a quick page's none; after it a late frame does, where no timer gets through", t => {
   const run = (frame, rolled) => {   // `frame(i)`: how long the page's i-th frame is
     let timers = 0;
@@ -72,14 +72,16 @@ test("before the roll a slow page's frames take a piece each, a quick page's non
     } finally { [globalThis.setTimeout, globalThis.clearTimeout] = real; delete globalThis.requestAnimationFrame; delete globalThis.cancelAnimationFrame; clock.mock.restore(); }
   };
   const quick = run(() => 45), slow = run(() => 150), once = run(i => i === 3 ? 150 : 45), after = run(() => 60, true);
-  assert.deepEqual([quick.turns, quick.timers], [0, 0], "a quick page"); assert.deepEqual([once.turns, once.timers], [1, 0], "one long frame takes its one piece");
+  assert.deepEqual([quick.turns, quick.timers], [0, 0], "a quick page"); assert.ok(slow.turns > 1, "a slow page works ahead"); assert.deepEqual([once.turns, once.timers], [1, 0], "one long frame takes its one piece");
   assert.ok(slow.timers > 3, `a slow page has its timers too: ${slow.timers}`); assert.ok(slow.turns > 5 && slow.longest <= 34, `a slow page: ${slow.turns} pieces, the longest ${slow.longest} ms`);
   assert.ok(after.turns > 5 && after.ready, `held back: ${after.turns} pieces`);
 });
 
-test("a belt test as the page's first roll: its own budget and mark, summed for it", () => {
+test("a belt test as the page's first roll: its own budget and mark, summed for it, also where its budget is the length drawn ahead", () => {
   const a = ahead(), pair = [a.maxMoves, a.aiSkill]; a._beltTest = { beltId: "blue", maxMoves: 14, pointsWin: .6, names: [] }; a._beltStarting = true; a.rollFromPosition(seat(a), false, "top"); a._beltStarting = false;
   assert.deepEqual([a.maxMoves, a._drawnMoves, a.aiSkill], [14, ...pair]); assert.equal(numbers(a), null, "not the early numbers"); a._odds.finish(0); assert.deepEqual(numbers(a), afresh(a));
+  const b = ahead(); b._beltTest = { beltId: "blue", maxMoves: b.maxMoves, pointsWin: .6, names: [] }; b._beltStarting = true; b.rollFromPosition(seat(b), false, "top"); b._beltStarting = false;
+  assert.equal(numbers(b), null, "a belt test of the same length: not the early numbers");
 });
 
 test("an opponent set to Off draws nothing ahead; turned on before the first roll, that roll draws its own", () => {
@@ -87,7 +89,12 @@ test("an opponent set to Off draws nothing ahead; turned on before the first rol
   settings.difficulty = "normal"; a.startRoll({ pick: null, cancelled: false }); assert.deepEqual(drawn.filter(t => /max-moves|ai-skill/.test(t)), ["max-moves", "ai-skill"]); assert.ok(a.aiSkill > 0);
 });
 
-test("recent answers of an earlier visit: the sum leans on the place, so it begins with the roll as before, not first when the landing waits", () => {
-  const a = ahead({ app: { _sharp: { "Mount|Top": .1 } } }); a.startRoll({ pick: null, cancelled: false }); const place = a.currentPos, role = a.playerRole;
-  assert.equal(begun(() => a._odds.finish(0)), 1, "recent answers"); a.currentPos = place; a.playerRole = role; assert.equal(a._odds.ready(0), true);
+// (recent answers are in the page's memory only, so a page begins without any: such an answer is given in the second before the first roll)
+test("a card answered before the first roll: the sum leans on the place then, and the hand has the numbers of a page that never drew ahead", () => {
+  for (const early of [true, false]) {   // answered before the sum began, or after it
+    const a = ahead(early ? { app: { _sharp: { "Mount|Top": .1 } } } : {}); if (!early) a._sharp = { "Mount|Top": .1 };
+    a.startRoll({ pick: null, cancelled: false }); const h = numbers(a);
+    if (h) assert.deepEqual(h, afresh(a), "an answer before the roll"); else { a._odds.finish(0); assert.deepEqual(numbers(a), afresh(a), "an answer before the roll"); }
+    assert.ok(numbers(a).length > 5, "the hand has its numbers");
+  }
 });

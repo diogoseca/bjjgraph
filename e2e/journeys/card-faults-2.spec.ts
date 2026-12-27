@@ -151,16 +151,19 @@ async function heldAfterMove(page: Page, during?: (last: Box) => Promise<void>) 
   return { j, letGo, s }
 }
 /** a roll under way at Mount, a transition onto a position played, and the landing waiting for its win chances: no card on the table.
- *  `last` is where the last hand lay; `letGo` gives the sum back, and the hand is dealt. The app's pumped clock has no time to wait in
- *  (`_waitForOdds`), so for this one landing the page is not told that it is a test */
+ *  `last` is where the last hand lay; `letGo` gives the sum back, and the hand is dealt. Held back by the test, like the hold above: the
+ *  sum is never ready, and the bound of the wait (1.5 s of the real clock) never comes */
 async function waitingAfterMove(page: Page) {
   const j = journey(page)
   await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
   const was = await now(page), last = await rowBox(page)
-  await page.evaluate(() => { const w = window as W, a = w.__neural, ready = a._odds.ready, test = a.isTest
-    a._odds.ready = () => false; a.isTest = () => !!a._waitingSubmission; w.__sum = () => { a._odds.ready = ready; a.isTest = test; a._oddsLanding?.() } })
+  await page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout
+    a._odds.ready = a._odds.finish = () => false; w.__bounds = 0
+    w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms === 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
+    w.__sum = () => { Object.assign(a._odds, { ready, finish }); w.setTimeout = timer; a._oddsLanding?.() } })
   await moveOn(page, j)
   await expect.poll(async () => { await j.advance(300); return page.evaluate(() => !!(window as W).__neural._oddsLanding) }, { message: "premise: the landing waits for its win chances", timeout: 45_000, intervals: [20] }).toBe(true)
+  expect(await page.evaluate(() => (window as W).__bounds), "premise: the wait's own bound is held back too").toBe(1)
   const s = await now(page)
   expect([s.stands !== was.stands, s.roam, s.played, s.cards], "premise: a new place, the roll under way, no card on the table").toEqual([true, false, true, 0])
   return { j, s, last, letGo: () => page.evaluate(() => (window as W).__sum()) }
@@ -324,8 +327,8 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
 
   test("the landing waits, and the window has changed its size: the last hand's box is no place of a hand any more, a press there closes the page", async ({ page }) => {
     const { j, last } = await waitingAfterMove(page), h = await hand(page, size.touch)
-    // a phone turned on its side, a window made lower
-    await page.setViewportSize(size.touch ? { width: size.height, height: size.width } : { width: size.width - 160, height: size.height - 90 }); await j.advance(600)
+    // a phone's browser bar come back, a window made smaller (on a phone turned on its side the article covers the old box whole)
+    await page.setViewportSize(size.touch ? { width: size.width, height: size.height - 50 } : { width: size.width - 160, height: size.height - 90 }); await j.advance(600)
     expect((await now(page)).cards, "premise: it still waits").toBe(0)
     const at = await bare(page, { within: last })
     expect(at, "premise: the map lies under a part of the old box").not.toBeNull()

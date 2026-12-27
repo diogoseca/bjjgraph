@@ -366,11 +366,10 @@ const NG_ODDS_SLOW = 100;
 export function ngHandOdds(app, K, ways, graph, done) {
   let nodes, frame, board, stamp, sharp, age, steps, read, timer, late, dirty, broken;
   // What a sum is made of, and nothing else: a roll that begins with the length and the opponent already summed for goes on with that sum
-  // (`_drawAhead`, the page's first). For somebody with recent answers a sum leans on the place too, so one begun without a place is over
-  // once there is one. Which decks are loaded counts only while you are caught, and only for somebody who knows something.
+  // (`_drawAhead`, the page's first). Which decks are loaded counts only while you are caught, and only for somebody who knows something.
   const record = () => {
     const decks = app.flashcards?.decks || {}, prep = app._knowledgePrep() || {}, knows = k => prep[k] || sharp[k];
-    return JSON.stringify([app.currentPos == null && Object.keys(app._sharp || {}).length > 0, app.maxMoves, app.aiSkill, app._combo || 0, app._beltTest?.beltId, prep, app.userMods, app._filmLook,
+    return JSON.stringify([app.maxMoves, app.aiSkill, app._combo || 0, app._beltTest?.beltId, prep, app.userMods, app._filmLook,
       Object.keys({ ...prep, ...sharp }).length ? Object.keys(decks).filter(k => app._deckHasCards(k) && (k.endsWith("|Defender") || knows(k))) : 0]);
   };
   // Is the sum there still true? The recent answers fade with every arrival; how far they have tells how many there were.
