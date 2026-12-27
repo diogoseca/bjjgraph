@@ -17,7 +17,7 @@
 //          (`begin`) when the line is pressed, or on the front page at a later visit if nothing has been saved here by then.
 // Both are asked at a page's start: "newcomer" is fixed there, and does not see what is played after it.
 // THE KEY, `bjj_onboarding`: a plain browser key as the reading allowance's is, `{g, how, s, b, r, c, l, d}`: the group, the way
-// in, the last step passed (0 to 6), `b` the story has begun, `r` how often it began since the last new step, `c` whether the draw was
+// in, the last step passed (0 to 6), `b` the story has begun (1; 2 once the bottom side was picked in it), `r` how often it began since the last new step, `c` whether the draw was
 // counted (below), `l` "left" was sent, `d` the story is over. All of them stand there from the draw on, one digit each, so the key never
 // grows: a storage that has filled up since still takes a skip. Never in the saved progress, never a setting, never read for an account: no sync, pull or guest join can carry it, a
 // sign-in leaves it alone, and it goes when the browser's data for this site is cleared. No storage, no introduction: a key that
@@ -35,8 +35,12 @@
 //   neural_onboarding_drawn {group, how, loaded}       once per device, for `today` too, before anything is shown. `loaded`: the library
 //                          was there. If not, the event waits in the page and is lost when the page closes first, and how soon that is
 //                          depends on the group: only draws with `loaded: true` may be compared. For the same reason it does not wait in
-//                          the library either, which sends every 3 s (posthog-js 1.447.12, `send_instantly`; it keeps the queue's options)
-//   neural_onboarding_step  {group, step, how}         1 to 6, when the player has passed it, once each
+//                          the library either, which sends every 3 s (posthog-js 1.447.12, `send_instantly`; it keeps the queue's options).
+//                          A draw that counts (`auto`, loaded) says its group once more as `$feature/onboarding`: this event is then the
+//                          exposure of PostHog's own Experiments page (its "experiments without feature flags"). A device drawn before
+//                          v1.430.3 sends none later: only what comes after an exposure counts there, and theirs was long ago
+//   neural_onboarding_step  {group, step, how}         1 to 6, when the player has passed it, once each; 3 with the `side` picked, top or bottom
+//                          (until v1.430.2 step 3 was a question answered)
 //   neural_onboarding_left  {group, step, why, how}    `skip`, `closed` or `failed`, with the step they were in; once
 //   neural_onboarding_done  {group, how}               once
 // ORDER AND ONCE are the key's: each is written BEFORE its event goes out, so a page that dies between the two loses an event and
@@ -137,7 +141,7 @@ export class IntroDevice {
     if (v.c) {
       this.page.queued = v.c === 1;
       // not through `track`, which has no options to hand on: `counting` is its own test, `variant` its own mark
-      try { this.win.posthog.capture("neural_onboarding_drawn", { variant: "neural", app_version: this.win.NG_APP_VERSION, group: g, how, loaded: v.c === 2 }, { send_instantly: true }); } catch (e) { /* the statistics never break the app */ }
+      try { this.win.posthog.capture("neural_onboarding_drawn", { variant: "neural", app_version: this.win.NG_APP_VERSION, group: g, how, loaded: v.c === 2, ...(v.c === 2 && how === "auto" && { "$feature/onboarding": g }) }, { send_instantly: true }); } catch (e) { /* the statistics never break the app */ }
       this.carry(v);
     }
     return { g, how, s: 0 };
@@ -156,6 +160,7 @@ export class IntroDevice {
       const search = this.win.location?.search;
       if ((this.winner && v.g !== this.winner) || (v.b ? ngIntroAccount(this.app, this.store, search) || v.p !== played(this.app) : !ngIntroNewcomer(this.app, this.store, search))) { v.d = 1; this.write(v); return null; }
       if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }
+      if (v.b === 2) this.side = "bottom";   // picked before the page was loaded again
       return { g: v.g, how: v.how, s: v.s, begun: !!v.b };
     } catch (e) { return null; }
   }
@@ -164,7 +169,7 @@ export class IntroDevice {
     if (this.look) return true;
     try {
       const v = this.read(); if (!v || v.d || this.page.over) return false;
-      v.b = 1; v.r = (v.r || 0) + 1; v.p = played(this.app); this.write(v);
+      v.b ||= 1; v.r = (v.r || 0) + 1; v.p = played(this.app); this.write(v);
       return this.read()?.r === v.r;
     } catch (e) { return false; }
   }
@@ -186,13 +191,13 @@ export class IntroDevice {
     if (this.look) return;
     try {
       const v = this.read(), e = v && change(v); if (!e) return;
-      if (this.standing) v.p = played(this.app);   // the story's own question and move are no play since
+      if (this.standing) v.p = played(this.app);   // the story's own move is no play since
       this.write(v);
       if (e[0] && this.counts(v)) this.app.track("neural_onboarding_" + e[0], { group: v.g, ...e[1], how: v.how });
     } catch (e) { /* no storage any more */ }
   }
-  /** The player has passed step `n`. */
-  pass(n) { this.tell((v) => { if (v.d || n <= v.s) return; v.s = n; v.r = 1; return ["step", { step: n }]; }); }
+  /** The player has passed step `n`, the third with the side they picked. */
+  pass(n, side) { this.tell((v) => { if (v.d || n <= v.s) return; v.s = n; v.r = 1; if (side === "bottom") v.b = 2; return ["step", { step: n, ...(side && { side }) }]; }); }
   /** The story ends early: `skip`, `failed` or `late` (its file missed the opening: the visit had no story, and stays in its group). `closed` is no end: the page was left in the middle, and the next one may go on with it. */
   leave(why) {
     if (why !== "closed") this.end();

@@ -3,15 +3,15 @@
 // the three share is intro.src.js, handed in as `T`.
 const WORDS = {
   1: ["Jiu-jitsu on one map", "Dots are positions and moves. Lines connect them.", "Tap the light"],
-  2: ["You are here", "Pulses out are your moves. Pulses in lead here.", "Tap your place"],
-  3: ["What you know makes you better", "One question about this place.", "Tap the question"],
+  2: ["You are here", "Pulses out are your moves. Pulses in lead here.", "Tap to go on"],
+  3: ["Every technique has two sides", "Top or bottom, attack or defend. Pick yours."],
   4: ["Pick your first move", "The left number says how often it works.", "Tap a card"],
   5: ["The needle decides", "Stop in the green and the move works.", "Tap the needle"],
-  6: ["This is yours now", "Your belt, and {done} of today\u2019s {goal} questions.", "Keep playing"],
+  6: ["This is yours now", "Your belt grows with the questions you get right.", "Keep playing"],
 };
 const CSS = `.ngl{position:absolute;inset:0;width:100%;height:100%}.ngl-hit{position:absolute;border:0;padding:0;background:none}
 .ngl-w{position:absolute;max-width:320px}.ngl-w h2{font-size:28px;line-height:33px}.ngl-w p{margin-top:10px!important;font-size:17.5px;line-height:26px}.ngl-w .ngl-go{margin-top:13px!important;font-size:16px;line-height:22px;font-weight:600;color:#ffe7a6!important}
-.ngl-w button{height:46px;margin-top:10px;padding:0;border:0;background:none;color:#ffe7a6;font-size:16px;font-weight:700}
+.ngl-w button{height:46px;margin-top:10px;padding:0;border:0;background:none;color:#ffe7a6;font-size:16px;font-weight:700}.ngl-w .ngi-side{margin-top:16px;border:1.5px solid rgba(255,231,166,.6);border-radius:23px}
 @media (min-width:700px){.ngl-w{max-width:400px}.ngl-w h2{font-size:40px;line-height:47px}.ngl-w p{font-size:20px;line-height:30px}.ngl-w .ngl-go{font-size:17px}}`;
 
 export function tell(T) {
@@ -52,9 +52,9 @@ export function tell(T) {
   /** The dark comes round `b`, which stays lit until the light leaves it: there is no moment with nothing to see. */
   const dusk = (b, pad = 0, rad = 999) => { S.x = (b.l + b.r) / 2; S.y = (b.t + b.b) / 2; S.w = b.r - b.l + 2 * pad; S.h = b.b - b.t + 2 * pad; S.rad = rad; return dark(1); };
   /** The words, on the side of the lit thing with the most room, never on it; `more`: what is written beside the thing itself. */
-  const beside = (w, more = 0, last) => {
+  const beside = (w, more = 0, last, two = "") => {
     const W = innerWidth, H = innerHeight, m = phone ? 24 : 40, l = S.x - S.w / 2, r = S.x + S.w / 2, t = S.y - S.h / 2, b = S.y + S.h / 2;
-    word = T.el("div", "ngl-w", `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${w.go && `<${last ? 'button type="button"' : "p"} class="ngl-go ngi-in ngi-in3">${w.go}</${last ? "button" : "p"}>`}`);
+    word = T.el("div", "ngl-w", `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${w.go && `<${last ? 'button type="button"' : "p"} class="ngl-go ngi-in ngi-in3">${w.go}</${last ? "button" : "p"}>`}${two}`);
     word.setAttribute("data-words", ""); root.append(word); T.tellAloud(w);
     const q = word.getBoundingClientRect(), side = !phone && (W - r - 2 * m - more > q.width ? r + m + more : l - 2 * m > q.width ? l - m - q.width : 0);
     word.style.left = (side || Math.max(m, Math.min(W - m - q.width, phone ? m + 4 : S.x - q.width / 2))) + "px";
@@ -77,11 +77,15 @@ export function tell(T) {
     async say(n) {
       await busy; const w = T.line(WORDS[n]); S.deep = n === 1 ? 0.7 : 0.945;
       if (n === 1) { await to(round(T.here(), 26), 0, 99); beside(w, 165); await lit(w); await dark(0); }
-      if (n === 2) { await to(round(T.here(), phone ? Math.min(136, innerHeight * 0.2) : 215, phone ? 28 : 40), 0, 999); beside(w); await lit(w); T.home(); }   // wide enough for the place's name
-      if (n === 3) { T.show("land"); await dusk(home()); await to(rect(document.querySelector("[data-land-q]") || a._landEl), 8, 14); beside(w); await lit(w); T.show("hand"); await dark(0); }
+      if (n === 2) { await to(round(T.here(), phone ? Math.min(136, innerHeight * 0.2) : 215, phone ? 28 : 40), 0, 999); beside(w); await lit(w); }   // wide enough for the place's name
+      if (n === 3) {   // both halves in one light, near enough to press either
+        T.both(phone ? [innerWidth * 0.5, innerHeight * 0.3] : [innerWidth * 0.33, innerHeight * 0.47], phone ? 52 : 64); await T.rest();
+        const [p, q] = T.halves().map((h) => round(h, 0)); await to({ l: p.l, r: Math.min(innerWidth - 20, Math.max(p.r, T.nameEnd() + 8)), t: p.t, b: q.b }, phone ? 14 : 22, 60);   // (with the whole name of the place)
+        await T.pick([...beside(w, 0, false, T.sides()).querySelectorAll("button")], T.orbs("ngl-hit"), gone); T.home(); T.show("hand"); await dark(0);
+      }
       if (n === 4) { await T.nap(350); await to(hand(), 8, 18); beside(w); }
       if (n === 5) { const q = a.nodes[a._sweep.idx]; await dusk(round(q, 22 * T.xy(q)[3] + 26)); beside(w); await lit(w); }
-      if (n === 6) {   // the belt and the day's questions are at the foot of the side panel
+      if (n === 6) {   // the belt is at the foot of the side panel
         T.show("chrome"); if (!a.deckShown) { a.toggleExplorer(); T.opened = true; } await T.nap(900, true);
         const foot = document.querySelector(".ng-acctwrap"), join = foot.querySelector(".ng-join");
         if (phone) await dusk(rect(foot), 4, 16); else { await dusk(home()); await to(rect(foot), 4, 16); }   // (a phone's panel lies over the map)
