@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "6dc8e0230132fccc6b544b91d92cf1926c2f383f",
+   "git_head": "69083d816706996e946be0f40ccdfec74256f724",
    "inputs": {
-    "tree": "1f88da5ccafa040381f73a2141f6379cea48aae7"
+    "tree": "6098274e03a0782450ea5d0d62d58bf0c2e54a90"
    },
-   "package_version": "1.430.1",
+   "package_version": "1.430.3",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -110,20 +110,20 @@
     "sha256": "003ff0166373c39b24783ac3524ef0762980323edf6bcf76c54706d113f01aa8"
    },
    "static/neural/app/intro-film.js": {
-    "bytes": 5387,
-    "sha256": "26a09d668731a8c4cb1cf1074251db3171864f0be99dfcdcffef0eb8f4040161"
+    "bytes": 5388,
+    "sha256": "d20821eb25445cec18318219a9ffbe268a48baaf212fcbbe182e5edb20c237bb"
    },
    "static/neural/app/intro-light.js": {
-    "bytes": 6762,
-    "sha256": "60e1d7f1c43529ec5842f6955fb994018b63bb1ffeaa36c6aa2ba1bb4b63fbc7"
+    "bytes": 6558,
+    "sha256": "c9ebf1c23eab518c939d1ff2ba45dbcec113c486e662fc27d4d1227abf569632"
    },
    "static/neural/app/intro-map.js": {
-    "bytes": 7285,
-    "sha256": "14f3c92bfd611322bc013cea9bb846bc011533101a22406cc7a67953e805ca29"
+    "bytes": 7053,
+    "sha256": "eeb4db47d330d8634cf629b86940e2718ffbb30ebc980513d87bec40c9a174be"
    },
    "static/neural/app/intro.js": {
-    "bytes": 24248,
-    "sha256": "78b6fba5da529bf345b41484772c0e83d75656cd3a4b699b725cf25ae69c02d1"
+    "bytes": 24554,
+    "sha256": "b3e6a9896ec01abed458823ad774476ed61865a51dd7cf56320b2fdf9f29d57d"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -140,7 +140,7 @@
    },
    "static/neural/app/reader.js": {
     "bytes": 55959,
-    "sha256": "311764e1a06a2a585d43d016c60044c98cae338ffcc33be68a7787913a6c34ec"
+    "sha256": "f41fcc6d5b6fe646dd14c1ac2bbc9764d9bfc753bcf5d50fb8b616914e52a0b7"
    },
    "static/neural/app/reading.css": {
     "bytes": 13428,
