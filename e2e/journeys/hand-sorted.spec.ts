@@ -193,14 +193,16 @@ test("an answer changes the numbers of the hand on the table and moves no card; 
   const before = await read()
   expect(before.line, "premise: the hand came sorted").toBe("Sorted by win chance")
   expect(before.wins.length > 2 && falls(before.wins), `premise: ${before.wins}`).toBe(true)
-  // the deck of the hand's last card is learned: the card is worth more than others above it
-  await page.evaluate(() => { const a = (window as W).__neural, own = a._optList, k = a.deckKeyFor(own[own.length - 1].node).key; a.prep = { ...(a.prep || {}), [k]: 12 }; a._bumpStageVer(); a._publishKnowledge("answer") })
+  // the deck of the hand's THIRD card is learned: it is worth more than the two above it now, so a hand that sorts itself would move it.
+  // (The last card's was learned here first: in 10 of 24 rolls it climbed past no other card, and the mutant that sorts passed.)
+  await page.evaluate(() => { const a = (window as W).__neural, own = a._optList, k = a.deckKeyFor(own[2].node).key; a.prep = { ...(a.prep || {}), [k]: 12 }; a._bumpStageVer(); a._publishKnowledge("answer") })
   await expect.poll(async () => (await read()).wins.join(), { message: "ANSWER: the numbers follow the record", timeout: 30_000 }).not.toBe(before.wins.join())
   await handNumbersIn(page)
   const after = await read()
   expect([after.names, after.dealt], "ANSWER: no card moves").toEqual([before.names, before.dealt])
-  expect(rank(after.wins.at(-1)!), "the card learned is worth more").toBeGreaterThan(rank(before.wins.at(-1)!))
-  expect([after.line, after.press], "the line says what is so").toEqual(falls(after.wins) ? ["Sorted by win chance", ""] : ["", "Sort by win chance"])
+  expect(rank(after.wins[2]), "the card learned is worth more").toBeGreaterThan(rank(before.wins[2]))
+  expect(falls(after.wins), `premise: sorted by these numbers the cards would lie in another order: ${after.wins}`).toBe(false)
+  expect([after.line, after.press], "the line offers the sort, to the player's own press").toEqual(["", "Sort by win chance"])
   // GRAPH: the hash the app took of its graph file is the served file's
   const served = createHash("sha256").update(await (await request.get("/static/neural/graph-data.json")).body()).digest("hex")
   expect(await page.evaluate(() => (window as W).__neural._gameValueGraph)).toMatchObject({ status: "verified", hash: served })

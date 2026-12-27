@@ -487,11 +487,11 @@ export const controls = [
   ['hand-never-waits', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
     [['this._oddsGo||!this._oddsLoad||s())return!1', 'this._oddsGo||!this._oddsLoad||s()||1)return!1']], 'LATE: the landing waited for the file'],
   // THE BELT LESSONS COME IN A LATER FILE (v1.429.0, late-panels.spec.ts): landed and not drawn; drawn only once the mouse has left the
-  // drawer, as other late files are; no word that they are coming; a failed load kept as the answer for good.
+  // place it pressed (`_afterPress` is no such mutant: it waits for the search's list, which is hidden here); no word that they are coming; a failed load kept as the answer for good.
   ['late-lessons-not-drawn', 'late-panels.spec.ts', '1440x900 the belt lessons on a slow line',
     [['&&this._practiceCorridor()};this._panePress?(this._paneOwed||(this._paneOwed=[])).push(e):e()', '&&this._practiceCorridor()};0']], 'drawn the moment they land'],
   ['late-lessons-wait-for-the-pointer', 'late-panels.spec.ts', '1440x900 the belt lessons on a slow line',
-    [['&&this._practiceCorridor()};this._panePress?(this._paneOwed||(this._paneOwed=[])).push(e):e()', '&&this._practiceCorridor()};this._afterPress(e)']], 'drawn the moment they land'],
+    [['&&this._practiceCorridor()};this._panePress?(this._paneOwed||(this._paneOwed=[])).push(e):e()', '&&this._practiceCorridor()};this.drillListRef.current.addEventListener("pointerleave",e,{once:!0})']], 'drawn the moment they land'],
   ['late-lessons-without-a-word', 'late-panels.spec.ts', '390x631 the belt lessons on a slow line',
     [['t.corridor.append(s,t.support),e||', 't.corridor.append(t.support),e||']], 'the place says that they are coming'],
   ['late-lessons-failure-kept', 'late-panels.spec.ts', "390x631 the belt lessons' file does not come",

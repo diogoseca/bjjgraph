@@ -9,8 +9,8 @@ import { journey } from "../dsl"
  * presses throw nothing, and it is drawn there the moment it lands, with the pointer still where it pressed. If the file does not come,
  * the place says so and offers Retry. Settings' own waiting card, its Close and its Retry are settings-lazy.spec.ts's.
  *
- * MUTANTS (each in the served bundle): the landing draws nothing → "drawn the moment they land"; it waits for the pointer to leave, as
- * other late files do → the same, with the mouse; no sign → "says that they are coming"; a failed load kept as the answer → "Retry
+ * MUTANTS (each in the served bundle): the landing draws nothing → "drawn the moment they land"; it waits for the pointer to leave
+ * → the same, with the mouse; no sign → "says that they are coming"; a failed load kept as the answer → "Retry
  * asks again".
  */
 type W = any

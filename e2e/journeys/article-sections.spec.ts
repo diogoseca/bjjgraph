@@ -216,6 +216,8 @@ test('optional chrome frame preserves the node band and every flow gap', async (
   await j.boot(LOOP)
   await expect(page.locator(READY)).toBeVisible()
   await j.advance(500)
+  // every figure below is measured on the question's card: one that is not there yet measures 0 px everywhere (a red on CI, 26 Dec 2026)
+  await expect.poll(() => page.evaluate(() => (window as any).__neural._landEl?.getBoundingClientRect().height || 0), { message: "premise: the question's card is on the page" }).toBeGreaterThan(0)
   const result = await page.evaluate(() => {
     const a = (window as any).__neural, r = a._reader, head = r.root.querySelector('.ng-reader-head')
     // D-318 keeps the node reservation fixed. Chrome relocates the head out of the flow;
