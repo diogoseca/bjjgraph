@@ -13,6 +13,15 @@ The fixtures are small trees written here; one test reads the real content/. Wha
     are exactly pages_written_for's, in order, and the committed ones exist;
   - test_the_command: exit codes and the printed count; nothing under the tree is changed or deleted;
   - test_it_runs_in_ci: the npm script and the workflow step.
+And class Addresses (v1.430.4), every published address has a page, a rule or a reason:
+  - test_a_clean_record_passes_and_counts_each_kind;
+  - test_a_page_that_goes_needs_a_redirect_or_a_reason: the page of the fixture removed, then moved, then gone;
+  - test_a_new_page_must_be_recorded; test_a_move_ends_at_a_living_page; test_a_move_never_hides_a_page (a page, and
+    the folder page of a family without one); test_a_rule_must_lead_to_a_page; test_a_reason_is_words;
+    test_a_gone_address_that_answers_again; test_one_place_each; test_nothing_compared_with_a_page_is_a_failure;
+  - test_the_matcher_is_cloudflares: exact before wildcard, case-sensitive;
+  - test_the_real_record: the committed one, and a floor on what it holds;
+  - test_the_emitter_writes_every_move: one 301 per row, a category's row in the table alone, the others in _redirects.
 
 MUTANTS (each turns the named test red; measured 2026-12-22):
   - the gate: orphans never reported: test_a_page_without_a_source_..., and five more;
@@ -24,6 +33,12 @@ MUTANTS (each turns the named test red; measured 2026-12-22):
   - the workflow step removed: test_it_runs_in_ci;
   - the generator's rule giving a family role pages: test_a_role_page_a_family_..., test_the_rule_...;
   - the generator writing a page its rule does not name: test_the_rule_is_the_generators.
+Of the addresses (measured 2026-12-27; each red on the case named):
+  - a published address without page and rule accepted: test_a_page_that_goes_...;
+  - a new page not asked for: test_a_new_page_...; a move's end not checked: test_a_move_ends_...;
+  - a move over a page accepted, or over a folder page: test_a_move_never_hides_a_page, both;
+  - a rule's end not checked: test_a_rule_must_...; no reason accepted: test_a_reason_...;
+  - the emitter without the moves, or with a category's move in _redirects too: test_the_emitter_...
 On the real tree, the three pages this check was written for, put back, are named and nothing else is.
 Run by tests/page_sources.test.mjs, which `test:units` collects.
 """
@@ -192,6 +207,98 @@ class PageSources(unittest.TestCase):
         self.assertEqual(scripts["validate:page-sources"], "python3 scripts/check_page_sources.py")
         steps = [line.strip() for line in (ROOT / ".github/workflows/ci-validate.yml").read_text(encoding="utf-8").splitlines()]
         self.assertEqual(steps.count("run: npm run validate:page-sources"), 1)
+
+
+class Addresses(unittest.TestCase):
+    LIVE = {"/Transitions/Sweep", "/Transitions/Sweep/Attacker", "/Principles/Base"}
+    RULES = ["/transitions/sweep /Transitions/Sweep 301", "/Transitions/Old/* /Transitions/Sweep 301",
+             "/Transitions/Lift /Transitions/Sweep 301"]
+
+    def record(self, **change):
+        return {"published": sorted(self.LIVE | {"/transitions/sweep", "/Transitions/Old/Attacker"}),
+                "moved": {"/Transitions/Lift": "/Transitions/Sweep"},
+                "gone": [{"reason": "A collection nobody replaced.", "addresses": ["/Learning/Chart"]}], **change}
+
+    def findings(self, record=None, live=None, rules=None, folder=lambda address: False):
+        return gate.measure_addresses(live or self.LIVE, record or self.record(),
+                                      gate.rule_target(rules or self.RULES), folder)[0]
+
+    def assertNames(self, findings, address, words):
+        self.assertEqual(len(findings), 1, findings)
+        self.assertTrue(findings[0].startswith(address) and words in findings[0], findings)
+
+    def test_a_clean_record_passes_and_counts_each_kind(self):
+        findings, counts = gate.measure_addresses(self.LIVE, self.record(), gate.rule_target(self.RULES))
+        self.assertEqual((findings, counts), ([], {"page": 3, "rule": 2, "moved": 1, "gone": 1}))
+
+    def test_a_page_that_goes_needs_a_redirect_or_a_reason(self):
+        left = self.LIVE - {"/Principles/Base"}
+        self.assertNames(self.findings(live=left), "/Principles/Base", "nothing answers there")
+        published = [a for a in self.record()["published"] if a != "/Principles/Base"]
+        moved = {**self.record()["moved"], "/Principles/Base": "/Transitions/Sweep"}
+        self.assertEqual(self.findings(self.record(published=published, moved=moved), left,
+                                       [*self.RULES, "/Principles/Base /Transitions/Sweep 301"]), [])
+        gone = [{"reason": "Nothing teaches it any more.", "addresses": ["/Principles/Base"]}]
+        self.assertEqual(self.findings(self.record(published=published, gone=gone), left), [])
+
+    def test_a_new_page_must_be_recorded(self):
+        self.assertNames(self.findings(live=self.LIVE | {"/Principles/Posts"}), "/Principles/Posts", "--update")
+
+    def test_a_move_ends_at_a_living_page(self):
+        found = self.findings(self.record(moved={"/Transitions/Lift": "/Transitions/Gone"}))
+        self.assertNames(found, "/Transitions/Lift", "where no page is")
+
+    def test_a_move_never_hides_a_page(self):
+        published = [a for a in self.record()["published"] if a != "/Principles/Base"]
+        over = self.record(published=published, moved={"/Principles/Base": "/Transitions/Sweep"})
+        rules = [*self.RULES, "/Principles/Base /Transitions/Sweep 301"]
+        self.assertNames(self.findings(over, rules=rules), "/Principles/Base", "would hide it")
+        self.assertNames(self.findings(folder=lambda address: address == "/Transitions/Lift"), "/Transitions/Lift", "would hide it")
+
+    def test_a_rule_must_lead_to_a_page(self):
+        found = self.findings(rules=[*self.RULES[1:], "/transitions/sweep /Transitions/Gone 301"])
+        self.assertNames(found, "/transitions/sweep", "where no page is")
+
+    def test_a_reason_is_words(self):
+        for reason in ("", "  ", None):
+            found = self.findings(self.record(gone=[{"reason": reason, "addresses": ["/Learning/Chart"]}]))
+            self.assertNames(found, "`gone` holds 1", "without a reason")
+
+    def test_a_gone_address_that_answers_again(self):
+        found = self.findings(rules=[*self.RULES, "/Learning/Chart /Principles/Base 301"])
+        self.assertNames(found, "/Learning/Chart", "answers again")
+
+    def test_one_place_each(self):
+        twice = self.record(gone=[{"reason": "Twice.", "addresses": ["/transitions/sweep"]}])
+        self.assertIn("/transitions/sweep is recorded twice (published and gone)", self.findings(twice))
+
+    def test_nothing_compared_with_a_page_is_a_failure(self):
+        found, _ = gate.measure_addresses(set(), {"published": [], "moved": {}, "gone": []}, gate.rule_target(self.RULES))
+        self.assertEqual(found, ["page_addresses.json: 0 addresses compared with a page, so nothing was checked"])
+
+    def test_the_matcher_is_cloudflares(self):
+        target = gate.rule_target(["/A/x /exact 301", "/A/* /wild/:splat 301"])
+        self.assertEqual([target(a) for a in ("/A/x", "/A/y", "/a/x")], ["/exact", "/wild/y", None])
+
+    def test_the_real_record(self):
+        record = json.loads(gate.redirects.PAGE_ADDRESSES.read_text(encoding="utf-8"))
+        findings, counts = gate.measure_addresses(
+            gate.live_addresses(ROOT / "content"), record, gate.rule_target(gate.limits.unified_rules()),
+            gate.limits.Assets.from_content(ROOT).answers)
+        self.assertEqual(findings, [])
+        self.assertGreater(counts["page"], 4000)
+        self.assertGreater(counts["moved"], 700)
+
+    def test_the_emitter_writes_every_move(self):
+        moved = gate.redirects.moved_addresses()
+        edge, table = gate.redirects.split_rules(gate.limits.unified_rules())
+        in_table = {source: to for source, to, status in table if status == 301}
+        in_file = {line.split()[0]: line.split()[1] for line in edge}
+        category = {old for old in moved if old.startswith(gate.redirects.FALLBACK_PREFIXES)}
+        self.assertTrue(category and category != set(moved))
+        for old, new in moved.items():
+            where, other = (in_table, in_file) if old in category else (in_file, in_table)
+            self.assertEqual((where.get(old), other.get(old)), (new, None), old)
 
 
 if __name__ == "__main__":
