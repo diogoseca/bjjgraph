@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
-const TESTS = 27;
+const TESTS = 28;
 // [name, the test that must be red, old, new, the file if it is not the draw itself]
 const ASK = "neural/src/intro-ask.src.js";
 const M = [
@@ -115,6 +115,17 @@ const M = [
   ["a page where it has ended fetches ahead", 27, "try { return this.page.over || this.read()", "try { return this.read()"],
   ["a story left in the middle fetches nothing", 27, "if (this.look || left) return this.look || left.g;", "if (this.look) return this.look;"],
   ["a storage that is refused stops it", 27, 'this.guess(); } catch (e) { return ""; }', "this.guess(); } catch (e) { throw e; }"],
+  ["played since: told all the same", 28, " || v.p !== played(this.app)", ""],
+  ["the story's own play ends it", 28, "      if (this.standing) v.p = played(this.app);", "      "],
+  ["play on any page is taken for the story's", 28, "if (this.standing) v.p = played", "v.p = played"],
+  ["a card is no play", 28, "[app.srs, app.moves, app.flow, app.lists]", "[app.moves, app.flow, app.lists]"],
+  ["a move is no play", 28, "[app.srs, app.moves, app.flow, app.lists]", "[app.srs, app.flow, app.lists]"],
+  ["an exchange is no play", 28, "[app.srs, app.moves, app.flow, app.lists]", "[app.srs, app.moves, app.lists]"],
+  ["a list is no play", 28, "[app.srs, app.moves, app.flow, app.lists]", "[app.srs, app.moves, app.flow]"],
+  ["a place seen is play", 28, "app.flow, app.lists]", "app.flow, app.lists, app._exploredKeys?.size]"],
+  ["an empty progress is another one than none", 28, ".map((x) => x || {})", ""],
+  ["the key grows after the draw", 26, ".padStart(7, \"0\")", ".padStart(7 + (app._zz = (app._zz || 0) + 1), \"0\")"],
+  ["the word comes only with the story", 26, ", p: played(this.app) };", " };"],
 ];
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "intro-draw-"));
 const run = (name, text, file = FILE) => new Promise((ok) => {

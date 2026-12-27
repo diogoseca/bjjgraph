@@ -4,6 +4,9 @@
 // `zz-intro-<name>.spec.ts`: the journey itself, the one test that must see it, and the changed file put in the served one's place.
 // Run: node tests/artifacts/intro_journey_mutants.mjs [names]. It prints the commit, then the spec names; run those specs at that commit:
 // every one of them must have exactly one red test, at the claim named here. (No line of a mutant says "ok": a green one is a survivor.)
+// THE CHANGED FILE HAS TO REACH THE PAGE, AND SAYS SO. The harness lays routes of its own over everything as it boots, and the last one laid
+// answers first: a route laid before the boot was never asked, and on 26 December 66 of 67 mutants were green for that alone. It is laid
+// after the boot's now (`beforeNavigate`), and a mutant whose file was not fetched is red at "the changed file was served", which is no claim.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -47,7 +50,7 @@ const M = [
   ["hides", "intro", FILM, "toEqual", "root.remove(); style.remove(); this.hides.remove();", "root.remove(); style.remove();"],
   ["undone", "intro", FILM, "toEqual", "if (own) a[name] = was; else delete a[name];", ""],
   ["day", "intro", FILM, "the day's number", "Object.assign(this.facts, a.practiceToday());", "Object.assign(this.facts, { done: 3, goal: 20 });"],
-  ["keys", "intro", KEYS, "", 'if (this.free && e.key !== "Escape" &&', 'if (0 && e.key !== "Escape" &&'],
+  ["keys", "intro", KEYS, "", 'if (this.free && ((this.free', 'if (0 && ((this.free'],
   ["esc", "intro", KEYS, "", 'if (e.key === "Escape") this.leave("skip"); else if', 'if (e.key === "Escape") 0; else if'],
   ["resume", "intro", BACK, "What you know", "Math.min(passed + 1, NG_INTRO_STEPS)", "1"],
   ["calm", "intro", "with less motion", "Arrows out", "Arrows out are", "Pulses out are"],
@@ -81,12 +84,21 @@ const M = [
   ["under", "intro-map", KEYS, "every name tag stands clear", "if (more?.tag && word) word.after(e); else root.prepend(e);", "root.prepend(e);"],
   ["title", "intro-map", KEYS, "every name tag stands clear", "...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: W - 90, r: W, t: 0, b: 60 }]), ", ""],
   ["tagkeys", "intro-map", KEYS, "the first name tag has the keys", 'root.querySelector(".ngm-tag")?.focus({ preventScroll: true });', ""],
+  ["digit", "intro", "the keyboard alone", "a digit at the question plays no card", "(this.free === PARTS.land ? /^[a-c]$/i : /^[1-9]$/)", "/^[1-9a-c]$/i"],
+  ["turn", "intro", "a phone turned in the middle", "", "Math.abs(innerWidth - W) > W / 8 || innerHeight < H * 0.8", "false"],
+  ["bars", "intro", "a phone turned in the middle", "390 x 560", "innerHeight < H * 0.8", "innerHeight < H"],
+  ["study", "intro", "Settings shows it with the opponent Off", "It worked", "const ENDS = [\"land\", \"roll_end\", \"study_finish\"];", "const ENDS = [\"land\", \"roll_end\"];"],
+  ["breaks", "intro", "a story that breaks as it starts", "", "try { this.mount(); this.teller = make(this); await", "this.mount(); this.teller = make(this); try { await"],
+  ["empty", "intro", "a story that breaks as it starts", "a place, and a hand to play", "if (this.first && a.currentPos == null) a.introDone = false;", ""],
+  ["twice", "intro", "a story that breaks in the middle", "one landing, no second beginning", "if (this.first && a.currentPos == null)", "if (this.first)"],
 ];
 
 const git = (...a) => execFileSync("git", a, { cwd: ROOT, env: { ...process.env, GIT_INDEX_FILE: join(work, "index") }, maxBuffer: 1e8 }).toString().trim();
 const put = (path, text) => { const f = join(work, "blob"); writeFileSync(f, text); git("update-index", "--add", "--cacheinfo", "100644," + git("hash-object", "-w", f) + "," + path); };
-const spec = readFileSync(ROOT + "e2e/journeys/introduction.spec.ts", "utf8"), at = "type W = any", names = []; let bad = 0;
-if (spec.split(at).length !== 2) throw Error("the journey has no single place for the mutant's hook");
+let spec = readFileSync(ROOT + "e2e/journeys/introduction.spec.ts", "utf8"), bad = 0; const at = "type W = any", names = [];
+for (const [a, b] of [[at, at], ["...boot })\n", "...boot, beforeNavigate: async (p: Page) => { await zzServe(p); await (boot as any).beforeNavigate?.(p) } })\n"], [': r.abort() })\n    for (const [path, g]', ': r.abort() }); await zzServe(page)\n    for (const [path, g]']]) {
+  if (spec.split(a).length !== 2) throw Error("the journey has no single place for the mutant's hook: " + a); spec = spec.replace(a, () => b);
+}
 try {
   git("read-tree", "HEAD");
   for (const [name, file, title, claim, a, b] of M) {
@@ -94,7 +106,7 @@ try {
     const src = readFileSync(ROOT + `neural/src/${file}.src.js`, "utf8"); if (src.split(a).length !== 2) { bad++; console.error("NO SINGLE MATCH", name); continue; }
     const js = execFileSync(ROOT + "source/node_modules/.bin/esbuild", ["--bundle", "--format=esm", "--target=es2020", "--minify", "--charset=utf8", "--log-level=error"], { cwd: ROOT + "neural/src", input: src.replace(a, () => b) }).toString();
     const top = `// ${name}: must be red at "${claim}"\nimport { readFileSync as zzRead } from "node:fs"\nconst ZZ = zzRead(__dirname + "/zz-intro/${name}.txt", "utf8")\n`;
-    const hook = `\ntest.beforeEach(({}, info) => { test.skip(!info.title.startsWith(${JSON.stringify(title)})) })\ntest.beforeEach(async ({ page }) => { await page.route("**/app/${file}.js*", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: ZZ })) })\n`;
+    const hook = `\ntest.beforeEach(({}, info) => { test.skip(!info.title.startsWith(${JSON.stringify(title)})) })\nlet zz = 0; const zzServe = (p: Page) => p.route("**/app/${file}.js*", (r) => { zz++; return r.fulfill({ status: 200, contentType: "text/javascript", body: ZZ }) })\ntest.afterEach(({}, info) => { if (info.status !== "skipped") expect(zz, "the changed file was served").toBeGreaterThan(0) })\n`;
     put(`e2e/journeys/zz-intro/${name}.txt`, js); put(`e2e/journeys/zz-intro-${name}.spec.ts`, top + spec.replace(at, () => hook + at)); names.push("zz-intro-" + name);
   }
   if (names.length) { console.log(git("commit-tree", git("write-tree"), "-p", git("rev-parse", "HEAD"), "-m", "never merged, only so that the browser tests run")); console.log(names.join(",")); }

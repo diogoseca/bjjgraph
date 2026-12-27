@@ -190,7 +190,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
     // the cards' numbers held back from the answer on, as on a slow device: "late" for 5 s, "never" until the words of the hand stand, "part" the same but for the first card
     if (numbers) await page.evaluate((how) => {
       const w = window as W, was = new Map<Element, string>(), hold = () => { for (const c of w.__neural._optionCards || []) { if (how === "part" && c.opt === w.__neural._optList.find((q: any) => !q.threat)) continue; const e = c.card.querySelector(".ngodds"); if (e && e.textContent !== "\u2014") { was.set(e, e.textContent); e.textContent = "\u2014" } } }
-      hold(); const t = setInterval(hold, 20); w.__give = () => { clearInterval(t); for (const [e, text] of was) e.textContent = text }; if (how === "late") setTimeout(w.__give, 5000)
+      hold(); const t = new MutationObserver(hold); t.observe(document.body, { childList: true, characterData: true, subtree: true }); w.__give = () => { t.disconnect(); for (const [e, text] of was) e.textContent = text }; if (how === "late") setTimeout(w.__give, 5000)
     }, numbers)
     await press(page, `[data-land-mc-opt="${right ? m.correct : (m.correct + 1) % m.n}"]`)
   }
@@ -324,10 +324,39 @@ test.describe("on a phone", () => {
     await expect.poll(async () => (await landed(page)).places.length, { message: "the app has the landing it always had" }).toBe(1)
   })
 
+  for (const [when, tell, told, place] of [
+    ["as it starts", "throw new Error('broken')", ["drawn", "left 1 failed"], null],
+    ["in the middle", "return { frame: { l: 0, r: 390, t: 60, b: 400 }, low: 400, async say(n) { if (n === 2) throw new Error('broken') } }", ["drawn", "step 1", "left 2 failed"], ALONE.places],
+  ] as const) test(`a story that breaks ${when} is told, and the page is the app's own again, with a place and a hand`, async ({ page }) => {
+    await arrive(page, "/", "film", { beforeNavigate: (p: Page) => p.route("**/app/intro-film.js*", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: `export function tell() { ${tell} }` })) })
+    await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(told); await givenBack(page); expect(await key(page)).toMatchObject({ d: 1 })
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return a.currentPos != null && a._optList?.length > 0 && [...document.querySelectorAll(".ng-opttray [data-tech], [data-tech]")].some((e) => e.getClientRects().length > 0) }), { timeout: 60_000, message: "a place, and a hand to play" }).toBe(true)
+    const { places } = await landed(page); expect(places.length, "one landing, no second beginning").toBe(1); if (place) expect(places).toEqual(place)
+  })
+
+  test("a phone turned in the middle ends the story quietly; a browser's own bars do not", async ({ page }) => {
+    await arrive(page, "/", "map"); await title(page, TITLES.map[0]); await press(page, GO.map[1]); await title(page, TITLES.map[1])
+    for (const height of [691, 560]) { await page.setViewportSize({ width: 390, height }); await page.waitForTimeout(400); await expect(page.locator("#ng-intro"), "390 x " + height).toHaveCount(1) }
+    await page.setViewportSize({ width: 631, height: 390 }); await givenBack(page); expect(await sent(page)).toEqual(["drawn", "step 1", "left 2 resized"]); expect(await key(page)).toMatchObject({ d: 1 })
+  })
+
+  test("what was played in the story is no reason to end it, and what was played elsewhere since is", async ({ page }) => {
+    await arrive(page, "/", "light", { loaded: true }); await title(page, TITLES.light[0]); for (const n of [1, 2, 3]) { await title(page, TITLES.light[n - 1]); await press(page, GO.light[n]) }
+    await taken(page); await press(page, `[data-land-mc-opt="${await page.evaluate(() => (window as W).__neural._mc.correct)}"]`); await title(page, TITLES.light[3])
+    const cards = () => page.evaluate(() => Object.keys((window as W).__neural.srs || {}).length), open = async (path: string) => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.goto(path); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
+    expect(await cards(), "premise: the answer is kept as progress").toBeGreaterThan(0)
+    await open("/"); expect(await cards(), "premise: ...and there after a reload").toBeGreaterThan(0); await title(page, TITLES.light[3]); expect(await key(page), "the story goes on after its own question").toMatchObject({ s: 3, d: 0 })
+    // a move from an article's own hand: a roll of their own
+    const told = await sent(page); await open("/Positions/Mount/Top"); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader?.root.dataset.readerReady), { timeout: 60_000 }).toBe("true"); await expect(page.locator("[data-intro-offer]"), "the front page's story has no line on an article").toHaveCount(0)
+    const rolled = () => page.evaluate(() => JSON.stringify((window as W).__neural.flow || {})), was = await rolled(); await press(page, ".ng-opttray [data-tech], [data-tech]"); await expect.poll(rolled, { timeout: 60_000, message: "premise: an exchange was played" }).not.toBe(was)
+    await open("/"); await expect.poll(async () => (await page.evaluate(() => (window as W).__neural.currentPos)) != null, { timeout: 60_000, message: "the app's own opening" }).toBe(true); await page.waitForTimeout(1500)
+    await expect(page.locator("#ng-intro"), "no story over a player's game").toHaveCount(0); expect(await key(page)).toMatchObject({ s: 3, d: 1 }); expect((await sent(page)).filter((t: string) => !/^left/.test(t)), "and without a word").toEqual(told.filter((t: string) => !/^left/.test(t)))
+  })
+
   test("a file that is late is waited for to a limit, and then the visit has no story: no second beginning", async ({ page }) => {
     for (const [file, told] of [["intro-map", ["drawn", "left 1 late"]], ["intro", []]] as const) {
       let come = () => {}; const gate = new Promise<void>((ok) => { come = ok })
-      await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route(`**/app/${file}.js*`, async (r) => { await gate; await r.continue() }) })
+      await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route(`**/app/${file}.js*`, async (r) => { await gate; await r.fallback() }) })
       await expect.poll(async () => (await landed(page)).places.length, { timeout: 60_000, message: file + ": the opening goes on without it" }).toBe(1)
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._camOpen?.boardDone && a._optList?.length > 0 }), { timeout: 60_000 }).toBe(true); const was = await landed(page)
       expect(await page.evaluate(() => [(window as W).__first.word, [...document.querySelectorAll("p[role=status]")].filter((e) => /^Setting up/.test(e.textContent!)).length]), file + ": the wait for a story has a word on the map, and it is gone with the wait").toEqual([file === "intro" ? "" : "Setting up your first roll\u2026", 0])
@@ -357,6 +386,7 @@ test.describe("at a desk", () => {
     expect(await page.evaluate(() => { const l = (window as W).__neural._lastPairLabel; return l ? Math.round(l.nameY - 0.72 * l.namePx - l.subY) : "no such label" }), "the role stands clear over the name, in px").toBeGreaterThanOrEqual(4)
     for (const n of [0, 1, 2]) { await title(page, TITLES.map[n]); await page.keyboard.press("Enter") }
     await taken(page)
+    await page.keyboard.press("1"); await page.waitForTimeout(400); expect(await page.evaluate(() => { const a = (window as W).__neural; return { asked: a._mc?.surface, move: a._execution?.idx ?? null } }), "a digit at the question plays no card, and the question stays").toEqual({ asked: "land", move: null })
     await page.keyboard.press("abcd"[await page.evaluate(() => (window as W).__neural._mc.correct)])
     await title(page, TITLES.map[3]); await expect(page.locator(".ngm-tag").nth(2)).toBeAttached()
     expect(await page.evaluate(() => { const w = document.querySelector("#ng-intro [data-words]:not(.ngi-out)")!, h = document.createRange(); h.selectNodeContents(w.querySelector("h2")!); const t = h.getBoundingClientRect()
@@ -402,5 +432,15 @@ test.describe("at a desk", () => {
     expect(await page.evaluate(() => (window as W).__neural._readerIntent), "premise: an article is being read").toBe(true)
     const before = [await sent(page), await key(page)]; await j.openSettings(); await expect.poll(() => page.evaluate(() => Object.hasOwn((window as W).__neural, "_edge")), { message: "premise: the marks along the map's edges are in before this story" }).toBe(true); await page.locator("[data-intro-again]").scrollIntoViewIfNeeded(); await press(page, "[data-intro-again]")
     await title(page, TITLES.film[0]); expect(await page.evaluate(() => (window as W).__neural.deckShown), "the drawer Settings stood in is closed").toBeFalsy(); await play(page, "film"); await press(page, GO.film[6]); await givenBack(page); expect([await sent(page), await key(page)]).toEqual(before)
+  })
+
+  test("Settings shows it with the opponent Off too: a finish there has no needle and no win, and the story goes on to its end", async ({ page }) => {
+    const j = await arrive(page, "/", "film"); await title(page, TITLES.film[0]); await press(page, ".ngi-skip"); await givenBack(page); await page.evaluate(() => (window as W).__neural.set("gameMode", "off"))
+    await j.openSettings(); await page.locator("[data-intro-again]").scrollIntoViewIfNeeded(); await press(page, "[data-intro-again]")
+    for (const n of [1, 2, 3]) { await title(page, TITLES.film[n - 1]); await press(page, GO.film[n]) }
+    await taken(page); await press(page, `[data-land-mc-opt="${await page.evaluate(() => (window as W).__neural._mc.correct)}"]`); await title(page, TITLES.film[3])
+    const CARD = ".ng-opttray [data-tech], [data-tech]", next = page.locator(TITLE).last(); await press(page, CARD); await expect(next).toHaveText(/It worked|[Ff]inish it/, { timeout: 60_000 }); if (/inish it/.test((await next.textContent()) || "")) await press(page, CARD)
+    await title(page, /It worked/); expect(await page.evaluate(() => (window as W).__neural._lastOutcome), "premise: a study's finish").toBe("study")
+    await press(page, GO.film.after); await title(page, TITLES.film[5]); await press(page, GO.film[6]); await givenBack(page)
   })
 })

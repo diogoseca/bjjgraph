@@ -7,12 +7,12 @@ import { join } from "node:path";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 6, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 8, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
 // [what breaks, the test that must see it, the text as it is, the text as broken]
 const M = [
   ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(\"intro-\" + got.g + \".js\")); if (!dev.begin()) return free();"],
-  ["a file that fails is not told", 2, "dev.leave(make ? \"skip\" : make === 0 ? \"late\" : \"failed\"); return free();", "return free();"],
-  ["a file that fails holds the opening to its limit", 2, "dev.leave(make ? \"skip\" : make === 0 ? \"late\" : \"failed\"); return free();", "dev.leave(make ? \"skip\" : make === 0 ? \"late\" : \"failed\"); return;"],
+  ["a file that fails is not told", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "return free();"],
+  ["a file that fails holds the opening to its limit", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return;"],
   ["a device through with it holds the opening", 2, "  if (!g) return free();\n", ""],
   ["the file is not fetched ahead", 3, " document.head.append(ahead);", ""],
   ["the file runs ahead", 3, "ahead.rel = \"modulepreload\";", "ahead.rel = \"modulepreload\"; import(app._appAsset(\"intro-\" + g + \".js\"));"],
@@ -72,6 +72,18 @@ const M = [
   ["where the opponent's move led is said twice", 6, '(/^It /.test(text) ? "" : text)', "text"],
   ["whatever the app says is told", 6, '/^(You go|Opponent goes) for$/.test(kicker) ? kicker + " " + text : ""', 'kicker + " " + text'],
   ["a reload begins the asked story at its start", 5, "tell(app, dev, got); };", "tell(app, dev, { ...got, s: 0 }); };"],
+  ["who opened something of their own is told as a skip", 4, "dev.leave(make ? \"busy\" : make === 0", "dev.leave(make ? \"skip\" : make === 0"],
+  ["the layer stands before the net", 7, "try { this.mount(); this.teller = make(this); await", "this.mount(); try { this.teller = make(this); await"],
+  ["the telling is made before the net", 7, "try { this.mount(); this.teller = make(this); await", "this.mount(); this.teller = make(this); try { await"],
+  ["broken before its place: the opening is not given back", 7, "if (this.first && a.currentPos == null) a.introDone = false;", ""],
+  ["broken at its place: a second beginning", 7, "if (this.first && a.currentPos == null)", "if (this.first)"],
+  ["asked for and broken: a roll nobody began", 7, "if (this.first && a.currentPos == null)", "if (a.currentPos == null)"],
+  ["a slow file takes away what was begun", 8, "make && at() === was", "make"],
+  ["...a place", 8, "location.pathname, app.currentPos, app._staged", "location.pathname, app._staged"],
+  ["...a place staged", 8, "app.currentPos, app._staged, app._execution", "app.currentPos, app._execution"],
+  ["...a move", 8, "app._staged, app._execution?.idx].join", "app._staged].join"],
+  ["...another page", 8, "[location.pathname, app.currentPos, app._staged", "[app.currentPos, app._staged"],
+  ["...and is told as failed", 8, "dev.leave(make ? \"busy\" : \"failed\")", "dev.leave(\"failed\")"],
 ];
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
 function run(text) {

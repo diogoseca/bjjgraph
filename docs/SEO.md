@@ -219,12 +219,14 @@ drawer shut, the Path open), and a page closed before it lands send nothing. Pin
 
 A device nobody has played on is given one of four openings, once, by chance and in equal parts: `today` (the app as it is, no
 introduction), `light`, `film` or `map`. The group stands in the device's own key `bjj_onboarding` (`neural/src/intro-draw.src.js`).
+The opening of `today` waits for the same small file (`intro.js`) as that of the other three, so compare the four groups with each other,
+and not `today` with the weeks before the test.
 
 | Event | When |
 |-------|------|
 | `neural_onboarding_drawn` | Once per device, when the group is drawn: on the front page when the app is ready to choose its first place, before anything of a story shows; on an article with the line. `loaded`: the library was there already; false means the event waited in the page's queue |
 | `neural_onboarding_step` | Once per step passed, with `step` (1 to 6) |
-| `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it), `failed` (its file did not load or broke) or `late` (its file missed the opening, so this visit had no introduction). A device that is `failed` or `late` stays in its group when groups are compared |
+| `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it), `failed` (its file did not load, or the introduction broke), `late` (its file missed the opening, so this visit had no introduction), `busy` (its file came when the visitor had begun something of their own: they saw no introduction) or `resized` (a phone was turned or a window made small in the middle, and it ended). A device that is `failed`, `late` or `busy` stays in its group when groups are compared. `closed` can be followed by more steps and by `done`, and a later `skip` is then not told: let `done` win |
 | `neural_onboarding_done` | The sixth step was passed |
 
 All four carry `group` and `how`: `auto` (the front page began it) or `asked` (the line "Show me how it works" on an article was offered). The
