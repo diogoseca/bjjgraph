@@ -63,10 +63,12 @@ const cards = (page: Page, group: "you" | "opponent") =>
 // ("received 0") while Gift Wrap itself went 45% -> 41%. A card is its data-tech plus its occurrence
 // (escapes share a data-tech). Every comparison below asserts a FLOOR on the pairs it compared, so a
 // pairing that matches nothing, or a skip that skips everything, is red rather than vacuously green.
+// The cards that lead into a finish print how often that finish works, one arrival from now, and no question's outcome moves it: they are
+// left out here (until v1.429.0 they had no number yet when these tests read them, and were skipped for that).
 const paired = (before: Card[], after: Card[]) => {
   const key = (list: Card[]) => { const seen = new Map<string, number>(); return list.map((c) => { const k = c.t + "#" + (seen.get(c.t) ?? 0); seen.set(c.t, (seen.get(c.t) ?? 0) + 1); return k; }); };
   const kb = key(before), ka = key(after), at = new Map(ka.map((k, i) => [k, after[i]]));
-  return before.flatMap((b, i) => (at.has(kb[i]) ? [{ b, a: at.get(kb[i])! }] : []));
+  return before.flatMap((b, i) => (at.has(kb[i]) && b.word !== "works" ? [{ b, a: at.get(kb[i])! }] : []));
 };
 // FLOORS, measured on the Mount Top hand (setup), 1440 and 390 alike: 8 transition move chances, all
 // above the 5% and 8% clamps (its 8 entry cards print "Works", which a question outcome never moves),
@@ -271,7 +273,7 @@ for (const vp of VIEWS) {
     const after = await cards(page, "you");
     expect((await causes(page)).map((x) => x.text), "the cause says correct").toEqual(["correct"]);
     const pairs = paired(before, after);
-    expect(pairs.length, "every own card paired").toBe(before.length);
+    expect(pairs.length, "every own card paired, but those that lead into a finish").toBe(before.filter((c) => c.word !== "works").length);
     const rose = pairs.filter(({ b, a }) => (pct(a.n) ?? 0) > (pct(b.n) ?? 0)).map(({ a }) => a);
     expect(rose.length, "the move chances that rose").toBeGreaterThanOrEqual(MOVES_FLOOR);
     for (const { b, a: x } of pairs) {
@@ -307,7 +309,7 @@ for (const vp of VIEWS) {
     expect(me.n, "the pin held: this card's number did not move").toBe(pinned!.keep);
     expect(me.hit || me.delta != null, "so it takes no hit").toBe(false);
     const pairs = paired(before, after);
-    expect(pairs.length, "every own card paired").toBe(before.length);
+    expect(pairs.length, "every own card paired, but those that lead into a finish").toBe(before.filter((c) => c.word !== "works").length);
     const rose = pairs.filter(({ b, a }) => (pct(a.n) ?? 0) > (pct(b.n) ?? 0)).map(({ a }) => a);
     expect(rose.length, "the others still rose (all move chances but the pinned one)").toBeGreaterThanOrEqual(MOVES_FLOOR - 1);
     expect(rose.every((x) => x.hit), "and each of them glints").toBe(true);

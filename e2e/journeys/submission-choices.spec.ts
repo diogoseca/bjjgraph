@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-import { handTakes, journey } from '../dsl'
+import { journey } from '../dsl'
 
 // Mutation coverage: shared fixed-red threat palette and hidden threat odds fail the first journey.
 // An initial-render-only red override survives because the live refresh restores the score color.
@@ -45,12 +45,11 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   await page.keyboard.press('Enter')
   expect(await page.evaluate(()=>{const a=(window as any).__neural;return [a.currentPos,a.playerRole,a.moveCount]})).toEqual(before)
   const kimura=own.locator('[data-tech="Kimura from Triangle Control"]')
-  await kimura.scrollIntoViewIfNeeded();await handTakes(page);await kimura.click() // deterministic entry; not in the half second after the sort
+  await kimura.scrollIntoViewIfNeeded();await kimura.click() // deterministic entry
   await j.advance(3000)
   await expect.poll(()=>page.evaluate(()=>(window as any).__neural.nodes[(window as any).__neural.currentPos].t)).toBe('Kimura from Triangle Control')
   await expect(own.locator('[data-choice-action="finish"]')).toHaveCount(1)
   await j.rig('resolve',[0]);await j.rig('outcome',[0])
-  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await own.locator('[data-choice-action="finish"]').click()
   await j.advance(8000)
   expect(await j.lastOutcome()).toBe('win')
@@ -80,7 +79,7 @@ test('triangle defender sees escape actions and can preview the opponent finish 
   const finishOdds=await finish.locator('.ngodds').textContent()
   await page.evaluate(()=>(window as any).__neural.refreshEscapeOdds())
   await expect(finish.locator('.ngodds')).toHaveText(finishOdds!)
-  // The hand sorted itself ONCE when its values arrived (owner, 2026-09-29), so an escape's key is
+  // The hand is laid down sorted by win chance, not in the order dealt, so an escape's key is
   // its CURRENT place in the tray, read off the tray.
   const key=String((await own.locator('.ngchoice-title').allTextContents()).findIndex(t=>t.trim()==='Posture up')+1)
   expect(key,'Posture up is in the tray').not.toBe('0')
@@ -96,7 +95,6 @@ test('triangle defender sees escape actions and can preview the opponent finish 
   expect(await inspecting(),'Shift+Digit inspects nothing').toBe(false)
   await expect(page.locator('[data-choice-preview], [data-executing-tech]'),'...and plays nothing').toHaveCount(0)
   await j.rig('escape',[0])
-  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press(key)
   expect(await inspecting(),'the plain digit plays the escape: nothing inspects').toBe(false)
   await expect(page.locator('[data-executing-tech="Posture up"]'),'...and the chosen escape stays on the table').toHaveCount(1)

@@ -47,8 +47,6 @@ async function bootOwner(page: Page) {
     keepTutorial: true,
     beforeNavigate: async page => {
       await installNeuralAuthSDK(page)
-      // Registered after the DSL catch-all, before the first navigation/import.
-      await page.route(/\/app\/game-values\.js(?:\?|$)/, route => route.abort('failed'))
     },
   })
   await expect.poll(() => page.evaluate(() => {
@@ -137,7 +135,6 @@ test('@curated a guest meeting a cached v1 facade boots the app, never the hold 
     keepTutorial: true,
     beforeNavigate: async page => {
       await installNeuralAuthSDK(page)
-      await page.route(/\/app\/game-values\.js(?:\?|$)/, route => route.abort('failed'))
       // The v1 façade shape: the real emitted façade, minus its two v2 members.
       await page.addInitScript(() => {
         let v1: any

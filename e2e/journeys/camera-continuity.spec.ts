@@ -517,7 +517,6 @@ for (const viewport of VIEWPORTS) {
       const S = await record(page, 60 * 2);                 // the catch's framing settles
       const title = await page.evaluate(() => {
         const a = (window as any).__neural;
-        a._handTouched = true;
         const hit = (a._optionCards || []).find((c: any) => !c.opt.threat && c.opt.action === "escape");
         hit.card.setAttribute("data-cam-test", "escape");
         hit.card.scrollIntoView({ inline: "nearest", block: "nearest" });
@@ -573,7 +572,6 @@ for (const viewport of VIEWPORTS) {
       expect(await page.evaluate(() => (window as any).__neural.camHeld()), "the lease is over").toBe(false);
       const title = await page.evaluate(() => {
         const a = (window as any).__neural;
-        a._handTouched = true;
         const hit = (a._optionCards || []).find((c: any) => !c.opt.threat && c.opt.action === "escape");
         hit.card.setAttribute("data-cam-test", "escape");
         hit.card.scrollIntoView({ inline: "nearest", block: "nearest" });
@@ -611,7 +609,6 @@ for (const viewport of VIEWPORTS) {
       const until = await page.evaluate(() => (window as any).__neural._calmCatchUntil);
       const title = await page.evaluate(() => {
         const a = (window as any).__neural;
-        a._handTouched = true;
         const hit = (a._optionCards || []).find((c: any) => !c.opt.threat && c.opt.action === "escape");
         hit.card.setAttribute("data-cam-test", "escape");
         hit.card.scrollIntoView({ inline: "nearest", block: "nearest" });

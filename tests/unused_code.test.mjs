@@ -18,11 +18,12 @@ test("no method of the class is replaced as the script loads", () => {
   const cls = new Set(names(body, /^ {2}(?:async |static |get |set )*([A-Za-z_$][\w$]*)\s*\([^\n]*\{/gm));
   assert.ok(cls.size > 900, `${cls.size} class methods read`);
   let read_ = 0;
-  for (const [file, object] of [["challenge-ui.src.js", "NG_CHALLENGE_UI_METHODS"], ["challenge-feedback.src.js", "NG_CHALLENGE_FEEDBACK_METHODS"]]) {
+  for (const [file, object] of [["challenge-ui.src.js", "NG_CHALLENGE_UI_METHODS"], ["challenge-feedback.src.js", "NG_CHALLENGE_FEEDBACK_METHODS"], ["challenge-corridor.src.js"]]) {
     const src = read("neural/src/" + file);
-    const at = src.indexOf(`const ${object} = {`), end = src.indexOf(`Object.assign(Component.prototype, ${object})`);
+    // the later file hands its methods over (`ngCorridor`), and the app lays them on the class when it lands
+    const at = src.indexOf(object ? `const ${object} = {` : "export function ngCorridor("), end = object ? src.indexOf(`Object.assign(Component.prototype, ${object})`) : src.length;
     assert.ok(at >= 0 && end > at, `${object} and its Object.assign are in ${file}`);
-    const own = names(src.slice(at, end), /^ {2}(?:async )?([A-Za-z_$][\w$]*)\s*\([^\n]*\{/gm);
+    const own = names(src.slice(at, end), /^ {2}(?!return )(?:async )?([A-Za-z_$][\w$]*)\s*\([^\n]*\{/gm);
     read_ += own.length;
     assert.deepEqual(own.filter((n) => cls.has(n)), [], `${file} replaces these at load: their bodies in app.src.jsx never run`);
   }

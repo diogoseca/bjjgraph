@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { handTakes, journey } from "../dsl";
+import { journey } from "../dsl";
 
 /**
  * THE OPPONENT'S "OFF" IS A STUDY (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices: Normal · Off (new)").
@@ -37,7 +37,7 @@ import { handTakes, journey } from "../dsl";
  *     WINBAR3 (v1.415.0) this read the win bar away in Off and shown in Normal; the bar is retired, so test 2 reads the state's own
  *     Win % blank ("—", `currentWinView`, what the film's seat row prints) and this control reads it worked out. MUTANTS (v1.415.0):
  *     a study that publishes the state's Win % -> test 2's "the state's own Win % is blank" red; Normal's state never published
- *     (`_publishWinView` returning for a roll) -> "the state gets its Win %" red (both run on v1.415.0 at 1440, winbar3-off-view-published
+ *     (`currentWinView` blank for a roll) -> "the state gets its Win %" red (both run on v1.415.0 at 1440, winbar3-off-view-published
  *     and winbar3-normal-view-unpublished, each killed at its claim). REMOVED with the bar: test 2's "the win bar is
  *     away", this control's "the win bar is not away" and "and it shows, unless its own 3 s faded it", and the two mutants that
  *     killed them (the bar away in every mode; `_paintWinThermometer` returning). "There is no bar" in Off is winbar-retired.spec.ts's.
@@ -45,8 +45,7 @@ import { handTakes, journey } from "../dsl";
  *     Win % once, 200 ms after landing, where this control polls for up to 30 s, so a study that published a number late passed. Off
  *     now waits as long as Normal needs: with the study landed, a Normal page boots, lands on the same place and gets its numbers
  *     (`normalNumbers`, this control's own wait), and only then is Off read, so a solve asked for at its landing has long returned.
- *     MUTANT winbarf-off-publishes-late (a study asks for the solve and publishes the state's number when it returns) -> test 2's
- *     "the state's own Win % is blank" red; the 200 ms read let it SURVIVE (run on both forms).
+ *     (Its mutant, a study that publishes a solve's number seconds later, went with the solver: the hand comes with its numbers.)
  * The drawer's roll count (a closed study is never counted) is tests/study_uncounted.test.mjs's test 4, a unit.
  * NOT PINNED, a finding (reports/escapekey.md, OFF5): a study can earn the coin Tap and Carry On after a lost Normal roll (the
  * engine pays it on the next `roll_staged`, a beat a study counts). No test pins that fault; the fix is the owner's call.
@@ -67,7 +66,6 @@ const OPPONENT_BEATS = ["impact_fail", "opponent_move", "opponent_attack", "defe
 /** Press as a player does: the real mouse, or a touch tap at the control's measured centre, which must be its own. */
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, touch: boolean, what: string) {
   await j.openingBoardIn();   // a page's opening keeps its board out of reach until it is whole
-  await handTakes(page);      // not in the half second after the sort (press-after-sort.spec.ts), and no sort between here and the press
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   if (!touch) return j.clickByMouse(sel, what);
   const b = (await page.locator(sel).first().boundingBox())!;
@@ -324,7 +322,7 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
 
 // OFF5 rule 3: the Off test above reads no Win % anywhere at this moment (landed, then `normalNumbers` on a Normal page beside it);
 // here Normal, by the same wait and at the same sizes, has a Win % on every own card and the state's own worked out
-// (`_publishWinView`, `currentWinView`), so that blank is the study's. (Until WINBAR3 this control read the win bar shown where
+// (`currentWinView`), so that blank is the study's. (Until WINBAR3 this control read the win bar shown where
 // Off had it away, at 1440 only: at 390x631 WINBAR1 had Normal's bar away too, under the phone's column.)
 for (const [w, h] of [[1440, 900], [390, 631]] as [number, number][]) {
   test(`OFF5: Normal control: at the moment Off shows no Win %, Normal's cards carry theirs and the state gets its own (${w}x${h})`, async ({ page }) => {
