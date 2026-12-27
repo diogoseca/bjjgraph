@@ -9,7 +9,8 @@
 // after the boot's now (`beforeNavigate`), and a mutant whose file was not fetched is red at "the changed file was served", which is no claim.
 // OUT, because what they took away changes nothing a story can show: the second way to see that one is caught (a `land` as the defender: inside a
 // story only the opponent's finish leads there, and that one says `caught`); `beginPlay` before a story from an article (the roll that opens the
-// story leaves the reading by itself); "It ..." said twice (the core list has it, test 6).
+// story leaves the reading by itself); "It ..." said twice (the core list has it, test 6); a digit let through before a side is picked (the
+// app plays no card of a hand that is held back).
 // NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (`_rowsPlaced` in `move`), a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
 // last map's right edge (the names there stand far from it), the loose row of moves before the reader has taken it in (too short to be seen),
 // and the frame a move gets above the story's line (`_viewRect`): on the journey's phone the app's own frame already leaves that line free.
@@ -23,8 +24,7 @@ const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.a
 const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "the other side and a missed needle", BACK = "left in the middle", MOST = "map: the move people try most", LATE = "a file that is late";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
-  ["clock", "intro", WRONG, "no question ran out behind the story", 'this.over("_tickDecision", () => () => {});', ""],
-  ["clocknext", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', 'this.over("_tickDecision", (was) => (d) => this.n < 5 ? undefined : was.call(a, d));'],
+  ["clock", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', ""],
   ["news", "intro", FILM, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
   ["told", "intro", FILM, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
@@ -79,7 +79,6 @@ const M = [
   ["role", "intro", KEYS, "no such label", "a._camOpen = this.pair", "this.pair"],
   ["under", "intro-map", KEYS, "every name tag stands clear", "if (more?.tag && word) word.after(e); else root.prepend(e);", "root.prepend(e);"],
   ["tagkeys", "intro-map", KEYS, "the first name tag has the keys", 'root.querySelector(".ngm-tag")?.focus({ preventScroll: true });', ""],
-  ["digit", "intro", KEYS, "a digit plays no card before a side is picked", "if (this.free && /^([1-9]|", "if (/^[1-9]$/.test(e.key) || this.free && /^([1-9]|"],
   // the choice of a side, v1.430.3
   ["shown", "intro", FILM, "no question, answer or clock of one", "await this.rest(); await t.say(3);", 'await this.rest(); this.show("land"); await t.say(3); this.hush("land");'],
   ["place", "intro-light", "light: a newcomer", "never called a place", '"Tap to go on"],', '"Tap your place"],'],

@@ -303,7 +303,9 @@ test.describe("on a phone", () => {
   })
 
   test("the other side and a missed needle: the story says so and goes on", async ({ page }) => {
-    await arrive(page, "/", "film", { roll: 0.995, opp: OPP.place }); await play(page, "film", { side: "bottom", roll: 0.995, numbers: "never" })
+    // ...for a player who has opened a question in this visit: every later one opens by itself, and has its clock
+    await arrive(page, "/", "film", { roll: 0.995, opp: OPP.place }); await page.evaluate(() => (window as W).__neural._landOptIn()); await play(page, "film", { side: "bottom", roll: 0.995, numbers: "never" })
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { folded: a._landAsk, timed: !!a._cwArm || a._decision?.total > 0 } }), "premise: the next place's question stands open, with a clock").toEqual({ folded: false, timed: true })
     await page.evaluate(() => (window as W).__neural.advance(30_000))
     // (its clock is set, or parked until the app's own frames may set it: `_cwArm`)
     expect(await page.evaluate(() => { const a = (window as W).__neural, q = a._landQ, d = a._decision; return { open: !!q && !q.answered && !q.revealed, kept: a._cwArm ? "all" : d?.total > 0 && d.remaining === d.total ? "all" : JSON.stringify(d) } }), "the next place's question, unseen under the last words, keeps all its time").toEqual({ open: true, kept: "all" })
