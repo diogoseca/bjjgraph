@@ -537,7 +537,8 @@ test.describe("what the pointer is on is named (1440x900)", () => {
         const n = a.nodes[c.opt.idx], o = (window as W).__at(n.idx); if (!o) continue
         const { x, y } = o, cr = c.card.getBoundingClientRect()
         if (written.has(n.idx) || x < 40 || x > a.W - 40 || y < 80 || y > rowTop - 20) continue
-        if (needCard && (cr.left < 0 || cr.right > a.W)) continue
+        // (the pointer must meet the card itself: the row shows a part of its cards, and one past its edge is not under the mouse)
+        if (needCard && (cr.left < 0 || cr.right > a.W || !c.card.contains(document.elementFromPoint(cr.left + cr.width / 2, cr.top + cr.height / 2)))) continue
         out.push({ idx: n.idx, x, y, card: { x: cr.left + cr.width / 2, y: cr.top + cr.height / 2 } })
       }
       return out

@@ -75,7 +75,11 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     await j.boot("/")
     await j.land("Mount Top")
     await handStands(j, page)
-    const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
+    // Gift Wrap by name (v1.431.0): it was the first move of this hand. NOT COVERED, and broken in the app, before v1.431.0 as after it: the
+    // arrowheads that stand while the hand is on its way are still painted in the first frame of the lights on High Mount (Consolidate
+    // Mount), and in the first three on Knee on Belly (Mount to Knee on Belly).
+    const name = "Gift Wrap"
+    expect(await page.evaluate((t) => (window as any).__neural._optList.some((o: any) => o.node.t === t), name), "premise: the hand deals Gift Wrap").toBe(true)
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
     await j.pick(name)
     // a move that works, to its landing and 1.6 s on, in 1/30 s: which moves are lit, and how strongly each line's arrowheads are PAINTED

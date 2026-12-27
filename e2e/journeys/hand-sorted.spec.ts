@@ -39,7 +39,7 @@ type Frame = { t: number; hand: string; own: string[]; wins: string[]; threats: 
 /** Runs before any script of the page: what the hand on the table looks like, one entry for every frame on which that changed. */
 const WATCH = () => {
   const w = window as W, L: Frame[] = (w.__hands = []), t0 = performance.now()
-  let u = 0.37, was = ""
+  let u = w.__start ?? 0.37, was = ""
   Math.random = () => (u = (u * 9301 + 0.49297) % 1)   // the same place and the same draws on every run
   const look = () => {
     const a = w.__neural, el = a?.optionsRef?.current as HTMLElement | undefined, cards = (g: string) => [...(el?.querySelectorAll(`[data-choice-group="${g}"] .ng-choice-card`) || [])] as HTMLElement[]
@@ -62,10 +62,11 @@ const beats = (page: Page, name: string) => page.evaluate((n) => ((window as W).
 const rank = (s: string) => (s === "<1" ? 0.5 : s === ">99" ? 99.5 : Number(s))
 const falls = (list: string[]) => list.every((s, i) => !i || rank(s) <= rank(list[i - 1])), rises = (list: string[]) => falls([...list].reverse())
 
-type Hold = { file?: "late" | "never"; slow?: number }
+type Hold = { file?: "late" | "never"; slow?: number; start?: number }
 /** The front page opened in real time, up to its first hand. `free()` lets a held file go. */
 async function open(page: Page, hold: Hold = {}) {
   let free = () => {}
+  if (hold.start != null) await page.addInitScript((u) => { (window as W).__start = u }, hold.start)
   await page.addInitScript(WATCH)
   await page.route((u) => u.hostname !== "localhost", (r) => (r.request().resourceType() === "stylesheet" ? r.fulfill({ contentType: "text/css", body: "" }) : r.abort()))
   if (hold.file === "late") { const gate = new Promise<void>((r) => (free = r)); await page.route("**/app/hand-odds.js*", async (r) => { await gate; await r.continue().catch(() => {}) }) }
@@ -144,7 +145,8 @@ for (const s of SIZES) {
     })
 
     test(`the file comes after the hand: the numbers come onto the cards where they lie (${s.name})`, async ({ page }) => {
-      const { free } = await open(page, { file: "late" })
+      // (Side Control, top: over twenty cards, which no deal brings in order; the usual start deals four, and in v1.431.0 they happen to be)
+      const { free } = await open(page, { file: "late", start: 0.83 })
       const before = await hands(page), first = before[0]
       expect(await beats(page, "hand_odds_late"), "LATE: the landing waited for the file, up to its bound, once").toBe(1)
       expect(first.wins.every((t) => t === "—") && first.risks.every((t) => t === "—"), `LATE: a dash on every card: ${first.wins} ${first.risks}`).toBe(true)

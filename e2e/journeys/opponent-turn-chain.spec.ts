@@ -96,7 +96,7 @@ const hisCase = async (page: Page, j: ReturnType<typeof journey>) => {
     if (await page.evaluate(() => { const a = (window as W).__neural; return (a.optionIdxs || []).length > 0 && a._arriveGlideUntil == null && !a.pulse; })) break;
   }
   await j.engage();
-  await rigAll(j, 0.55, 0.34, 0.5);
+  await rigAll(j, 0.55, 0, 0.5);   // (the first of his three: opponent-landing-seat.spec.ts says why)
   const before = await snap(page);
   await j.pick("Arm Drag to Back");
   return before;

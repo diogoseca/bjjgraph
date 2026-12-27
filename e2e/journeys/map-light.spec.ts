@@ -193,18 +193,19 @@ const emptyMapPoint = (page: Page) => page.evaluate(() => {
  */
 const ink = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, live = a.ctx, dpr = a.dpr || 1
-  const shot = () => {
+  const shot = (mute = false) => {
     const c = document.createElement("canvas"); c.width = live.canvas.width; c.height = live.canvas.height
     const ctx = c.getContext("2d", { willReadFrequently: true })!
+    if (mute) ctx.fillText = ctx.strokeText = () => {}
     a.ctx = ctx; ctx.save()
     try { a.draw() } finally { a.ctx = live; ctx.restore() }
     return { ctx, names: (a._lastNameBoxes || []).map((b: W) => ({ l: b.l, r: b.r, t: b.t, b: b.b, i: b.i, w: b.w })), light: a._lastLight ? JSON.parse(JSON.stringify(a._lastLight)) : null }
   }
-  const lit = shot()
+  const lit = shot(), litBare = shot(true)
   const keep = { shown: a._shown, k: a._lightK, at: a._lightAt, t: a._lightT, s: a._lightS }
-  let ctl: W
+  let ctl: W, ctlBare: W
   a._shown = null; a._lightK = 0
-  try { ctl = shot() } finally { a._shown = keep.shown; a._lightK = keep.k; a._lightAt = keep.at; a._lightT = keep.t; a._lightS = keep.s }
+  try { ctl = shot(); ctlBare = shot(true) } finally { a._shown = keep.shown; a._lightK = keep.k; a._lightAt = keep.at; a._lightT = keep.t; a._lightS = keep.s }
   a.draw()   // the real frame again on the live canvas, so what the page publishes (`_lastLight`, the labels) is not the control's
   const L = lit.light
   if (!L) return { L: null }
@@ -217,7 +218,7 @@ const ink = (page: Page) => page.evaluate(() => {
     plain.push({ x, y, p, q, off: +Math.max(...p.map((v, i) => Math.abs(v - want[i]))).toFixed(1) })
   }
   const read = (i: number, x: number, y: number, place: boolean) => {
-    const p = px(lit.ctx, x, y), q = px(ctl.ctx, x, y)
+    const p = px((place ? litBare : lit).ctx, x, y), q = px((place ? ctlBare : ctl).ctx, x, y)
     return { i, place, p, q, dimmed: Math.max(...q.map((v, k) => v - p[k])) }
   }
   // the MOVES where the light says it cut their holes; the PLACE where the frame draws its two orbs (`pairMid` is not the
@@ -225,11 +226,10 @@ const ink = (page: Page) => page.evaluate(() => {
   // that cut no hole for the place cannot pass by having nothing to read
   const sc = a.W / a.cam.vw, shown = a.nodes[L.place], at = (n: W) => ({ x: a.W / 2 + (n.x - a.cam.cx) * sc, y: a.H / 2 + (a._LY(n) - a.cam.cy) * sc })
   const holes = L.holes.filter((h: W) => !h.place && !nearName(h.x, h.y, 12)).map((h: W) => read(h.i, h.x, h.y, false))
-  // each orb of the place at its centre, kept clear of every name by what a name's ink reaches, 8 px: its shadow (`write` in
-  // draw(): shadowBlur 6, in canvas pixels, so 6 CSS px at dpr 1 and 3 at dpr 2) and its glyphs' edge. Not the 12 px the moves
-  // keep (ML-RED, 23 Nov 2026): at 390 the place's orb is 3.4 px in half width, both halves drawn on one point, and the sorted
-  // hand names a move 11 px from it and the place itself 10 px from it, so 12 px left no pixel of the place to read
-  for (const n of [shown, shown.pi >= 0 ? a.nodes[shown.pi] : null]) if (n) { const o = at(n); if (!nearName(o.x, o.y, 8)) holes.push(read(n.idx, o.x, o.y, true)) }
+  // each orb of the place at its centre, on a frame drawn WITHOUT ITS NAMES (`litBare`, `ctlBare`): at 390 the place's orb is a few px
+  // wide, both halves drawn on one point, and a name may lie on it (High Mount's, 2.5 px below its centre, since v1.431.0). Until then
+  // the orb was read only where no name's ink reached it, which left nothing of it to read there.
+  for (const n of [shown, shown.pi >= 0 ? a.nodes[shown.pi] : null]) if (n) { const o = at(n); holes.push(read(n.idx, o.x, o.y, true)) }
   // the place's own name, its brightest pixel OUTSIDE every hole's soft edge: its first letters can sit in the place's own
   // hole, where a layer drawn over the names would leave them bright anyway
   const own = lit.names.find((b: W) => (b.i === L.place || b.i === shown.pi) && b.w === "hover")
@@ -334,7 +334,7 @@ for (const [label, vp] of [["mouse 1440x900 dpr 1", { viewport: { width: 1440, h
       const worst = r.plain!.reduce((m: W, p: W) => (p.off > m.off ? p : m), { off: -1 })
       expect(worst.off, `the map steps back to 40% of rgb(7, 8, 16) everywhere it is not lit (worst at ${worst.x},${worst.y}: ${worst.p} against ${worst.q})`).toBeLessThanOrEqual(3)
       const place = r.holes!.filter((h: W) => h.place), moves = r.holes!.filter((h: W) => !h.place)
-      expect(place.length, "premise: an orb of the place's pair is read").toBeGreaterThan(0)
+      expect(place.length, "premise: both orbs of the place's pair are read").toBe(2)
       for (const h of place) expect(h.dimmed, `the place's orbs are not dimmed (orb ${h.i}: ${h.p} against ${h.q})`).toBeLessThanOrEqual(2)
       expect(moves.length, "premise: the moves it deals stand clear: three or more are in view").toBeGreaterThanOrEqual(3)
       for (const h of moves) expect(h.dimmed, `the moves it deals stand clear (move ${h.i}: ${h.p} against ${h.q})`).toBeLessThanOrEqual(2)

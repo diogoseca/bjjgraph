@@ -964,7 +964,10 @@ test('D-433: at 390x631 the smaller live band reverts without moving the native 
   // stays in place, including when the result restores the taller band.
   const stand = await rect('[data-executing-tech]')
   expect(stand.map((v, i) => Math.abs(v - chosen[i])).every((d) => d <= 2), `the stand-in sits where the escape was (${stand} vs ${chosen})`).toBe(true)
-  await expect.poll(async () => { await j.advance(200); return (await look()).pressure }, 'the escape resolves').toBe(false)
+  // (counted in the game's time: the first escape leads to the closed guard since v1.431.0, 4.2 s away, where the half guard was 1.8 s)
+  let held = true
+  for (let i = 0; i < 60 && held; i++) { await j.advance(200); held = (await look()).pressure }
+  expect(held, 'the escape resolves').toBe(false)
   await expect.poll(async () => (await look()).conceded, 'the reader lays out the result').toBe(false)
   const after = await look()
   expect(after, 'the result transition restores the usual 186px band').toMatchObject({ band: 186, cue: 'visible', conceded: false })

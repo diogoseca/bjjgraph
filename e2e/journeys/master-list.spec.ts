@@ -638,7 +638,11 @@ for (const touch of [true, false]) {
         for (const c of a._cardsOf(a.flashcards.decks[seat]) || []) {
           const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
           if (n >= 4) break
-          if (!a.srs[seat][qh]) a.srs[seat][qh] = [day - 20, 7, day - 27]
+          if (a.srs[seat][qh]) continue
+          a.srs[seat][qh] = [day - 20, 7, day - 27]
+          a._paintPractice(a._session)
+          // (a question that stands in two decks is asked in one: the app may owe this one at another place, and then it is not the fourth)
+          if (![...(a._session.owedAt?.get(seat)?.values() || [])].flat().includes(qh)) delete a.srs[seat][qh]
         }
         a._paintPractice(a._session)
         return Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length

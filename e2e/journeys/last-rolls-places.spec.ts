@@ -263,10 +263,13 @@ const theRoll = (page: Page) => page.evaluate(() => {
     url: location.pathname, explored: [...(a._exploredKeys || [])].length }
 })
 /** a point inside the visible map with a NODE under it that is not the shown place (the app's own hit test), nothing over it */
+// (and a finger's width from every control: a phone's browser gives a press a few px beside a button to the button. It did so 2 px beside
+// Search on v1.431.0's map, and does it 6 px beside the logo on any)
 const nodePoint = (page: Page, notKey: string) => page.evaluate((k) => {
+  const free = (x: number, y: number) => [[-16, 0], [16, 0], [0, -16], [0, 16], [-11, -11], [11, -11], [-11, 11], [11, 11]].every(([p, q]) => !document.elementFromPoint(x + p, y + q)?.closest("button, a, [role=button]"))
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect(), not = a.nodeForKey(k), notPi = a.nodes[not].pi
   for (let y = c.top + R.top + 12; y < c.top + R.top + R.height - 8; y += 9) for (let x = c.left + R.left + 12; x < c.left + R.left + R.width - 12; x += 11) {
-    if (document.elementFromPoint(x, y) !== a.canvas) continue
+    if (document.elementFromPoint(x, y) !== a.canvas || !free(x, y)) continue
     a._updateHover({ clientX: x, clientY: y, type: "pointerup", target: a.canvas })
     const h = a._hover ? a._hover.idx : -1
     a._hover = null

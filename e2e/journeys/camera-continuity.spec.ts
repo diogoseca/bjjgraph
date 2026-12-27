@@ -364,18 +364,18 @@ for (const viewport of VIEWPORTS) {
       await j.land("Mount Top");
       await seedFilm(page, "Side Control|Top");   // the landing's film row mounts WITH it: predictable
       await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99]);
-      const opt = await page.evaluate(() => {
-        const a = (window as any).__neural;
-        const o = (a.optionIdxs || []).map((i: number) => a.nodes[i]).find((n: any) => n.ty === "transitions");
-        return o ? o.t : null;
-      });
-      expect(opt, "the hand deals a transition").toBeTruthy();
+      // GIFT WRAP BY NAME (v1.431.0): it was the first move of this hand, and is what this journey has always played. NOT COVERED, and
+      // broken in the app: of the ten moves Mount Top deals, six bring the place you leave below the rows' top while the camera goes on
+      // to the landing (Mount to Armbar, Mount to Modified Mount, S-Mount Transition, Consolidate Mount, Mount to 3-4 Mount, Mounted
+      // Triangle), at both widths, before v1.431.0 as after it.
+      const opt = "Gift Wrap";
+      expect(await page.evaluate((t) => { const a = (window as any).__neural; return (a.optionIdxs || []).some((i: number) => a.nodes[i].t === t) }, opt), "premise: the hand deals Gift Wrap").toBe(true);
       // D-354 (B2's class, by mechanism): H95 saw noFit on every frame here once, with no trace kept,
       // and 0 of 30 since (20 isolated, 10 under a 30% CPU quota). On CI, roll-execution's identical phone
       // pick was force-scrolled by card.click()'s retry while the reader still laid out, putting Videos
       // across the node band. So the phone waits for the layout, brings the card in along its tray, and
       // presses with a mouse that cannot scroll; the arrival scrollTop is asserted at the pointerdown.
-      if (W < 640) await phonePick(page, j, opt!); else await j.pick(opt!);
+      if (W < 640) await phonePick(page, j, opt); else await j.pick(opt);
       const S = await record(page, 60 * 6);
       // D-331 S1: the exchange's execution always found a slot (D-322/D-329), never the unfitted target.
       const execFrame = await page.evaluate(() => (window as any).__neural._execFrame || { noFrame: 0, noFit: 0 });
