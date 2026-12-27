@@ -54,7 +54,7 @@ test("@curated v1.255.2: Continue with Google writes the sign-in intent its SIGN
   const intent = await page.evaluate(k => JSON.parse(localStorage.getItem(k) || "null"), KEY)
   expect(intent && { method: intent.method, mode: intent.mode }, "the Google button writes the intent").toEqual({ method: "google", mode: "login" })
   expect(Math.abs(Date.now() - intent.at), "stamped now").toBeLessThan(60_000)
-  expect(await events(page, "neural_signin_started"), "premise: the start is tracked as before").toEqual([{ method: "google", mode: "login", variant: "neural" }])
+  expect(await events(page, "neural_signin_started"), "premise: the start is tracked as before").toEqual([{ method: "google", mode: "login", variant: "neural", app_version: expect.any(String) }])
 })
 
 async function openLogin(page: Page, j: ReturnType<typeof journey>) {

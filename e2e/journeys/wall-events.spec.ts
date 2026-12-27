@@ -164,7 +164,7 @@ test("app: the wall is reported once with its properties, and each control on it
   await j.boot(APP_PAGE + "?meter=on", { preserveStorage: true, beforeNavigate: spy })
   await expect(page.locator("[data-meter-wall]"), "the page is walled").toBeVisible({ timeout: 20_000 })
   await j.readerLayoutSettled()
-  const props = { variant: "neural", surface: "app", signed_in: false, section: "Transitions", used: 30, limit: 30 }
+  const props = { variant: "neural", app_version: expect.any(String), surface: "app", signed_in: false, section: "Transitions", used: 30, limit: 30 }
   expect(await walls(page), "one neural_wall_shown, exactly these properties").toEqual([{ event: "neural_wall_shown", ...props }])
 
   // a re-render of the same open (the reader renders its records again: a setting, a grade's count, a late index) sends nothing
@@ -215,7 +215,7 @@ test("page: the edge's wall in the reader is reported once with the edge's count
   await j.readerLayoutSettled()
   await j.advance(500)
   expect(await wall.count(), "one wall in the reader (the page's own article, hidden under the app, holds the other copy)").toBe(1)
-  const props = { variant: "neural", surface: "page", signed_in: false, section: "Transitions", used: 1, limit: 1 }
+  const props = { variant: "neural", app_version: expect.any(String), surface: "page", signed_in: false, section: "Transitions", used: 1, limit: 1 }
   expect(await walls(page), "one neural_wall_shown, exactly these properties").toEqual([{ event: "neural_wall_shown", ...props }])
   expect(await page.locator("[data-meter-wall]").count(), "the app's own meter is off here").toBe(0)
 
