@@ -476,6 +476,8 @@ const NG_READER_FIRST_LAYOUT_MS = 3000;
 // How long a landing waits for its hand's win chances (`_waitForOdds`), wall clock. A sum takes about 0.3 s on a computer and up to
 // 1.5 s on a phone four times slower, most of it spent while the exchange plays out; a hand that is not ready by then comes without.
 const NG_ODDS_WAIT_MS = 1500;
+// ...and the page's FIRST hand, which the opening brings: its sum runs beside the whole start of the page (v1.430.1).
+const NG_ODDS_FIRST_WAIT_MS = 2500;
 // Cards dealt again under the player's hand take no press for this long (`_dealAgain`), as anything that has just come up under one (`_held`).
 const NG_FRESH_HAND_MS = 400;
 // THE PANE'S VIEWS — `setViewMode` validates against this set. Since v1.242.0 (owner A5/E1) they are no
@@ -17531,6 +17533,7 @@ class Component extends DCLogic {
     // any commit/teardown consumes a staged exchange (rollFromPosition sets it AFTER this runs)
     this._stagedTech = null;
     this._waitingSubmission = null;
+    this._keepHandBox();
     const el = this.optionsRef.current; if (el) { el.innerHTML = ""; el.style.pointerEvents = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.overflowX = "auto"; el.style.overflowY = "hidden"; el.style.webkitMaskImage = ""; el.style.maskImage = ""; el.style.justifyContent = "safe center"; el.removeAttribute("data-fade"); el.scrollLeft = 0; } this._trayStop(); this.clearLandCard(); this.optionIdxs = []; this._optionCards = []; this.setBeacon(null); this._dropCountdownEvent(); }
   // "Decide 1…" IS THE HAND'S SENTENCE, so it cannot outlive the hand. Clicking another node mid
   // countdown stages a fresh board — clock held, bars back to full — and the owner met the old
@@ -17799,6 +17802,7 @@ class Component extends DCLogic {
     const current = () => this._journeyId === journey && this._waitingSubmission === token && this.currentPos === pos && this.playerRole === role && !this.__ngDestroyed;
     const el = this.optionsRef.current;
     const message = (failed) => {
+      token.failed = failed;   // no hand comes by itself any more: `_cardsComing`
       if (!el) return;
       el.style.pointerEvents = "auto";
       el.innerHTML = '<div role="status" style="color:#b7c5dc;padding:18px;">' +
@@ -18021,7 +18025,8 @@ class Component extends DCLogic {
   }
   /**
    * A LANDING WAITS FOR ITS HAND'S NUMBERS, and is told so by nobody: most have them ready, because the sum runs while the
-   * exchange plays out. True while it waits; `go` lands it then. Never longer than NG_ODDS_WAIT_MS: then the hand comes in its dealt
+   * exchange plays out. True while it waits; `go` lands it then. Never longer than NG_ODDS_WAIT_MS (the page's first hand:
+   * NG_ODDS_FIRST_WAIT_MS): then the hand comes in its dealt
    * order, with a dash for each win chance, and KEEPS that order (numbers that come after all are written on the cards where they lie).
    * The wait is `waitForSubmissionChoices`' kind, with its token and its lifters: a new journey, a new hand and the end of the app
    * end it. `later`: 1 when this landing's own arrival is still to be counted (`decaySharp`).
@@ -18030,6 +18035,7 @@ class Component extends DCLogic {
    * or 1.5 s after the tab shows.
    */
   _waitForOdds(later, go) {
+    const wait = this._choiceHandId ? NG_ODDS_WAIT_MS : NG_ODDS_FIRST_WAIT_MS;   // the page has shown no hand yet
     // a pumped clock (tests) has no time to wait in: the same sum, in one go
     const ready = () => this._oddsLate || !this._odds && this._oddsMissed || !!this._odds && (this._odds.ready(later) || this.isTest() && this._odds.finish(later));
     if (this._studyRoll || this._oddsGo || !this._oddsLoad || ready()) return false;
@@ -18046,12 +18052,12 @@ class Component extends DCLogic {
     const ask = this._oddsLanding = () => { if (this._waitingSubmission !== token || ready()) land(); else this._odds?.want(later); };
     const late = () => {
       if (!over()) {
-        if (document.hidden) { bound = setTimeout(late, NG_ODDS_WAIT_MS); return; }
+        if (document.hidden) { bound = setTimeout(late, wait); return; }
         this._oddsMissed = !this._odds; this.fx("hand_odds_late", {});
       }
       land();
     };
-    let bound = setTimeout(late, NG_ODDS_WAIT_MS);
+    let bound = setTimeout(late, wait);
     this._odds?.want(later); this._gameStudyPriorityChanged();   // the plan's own sums stand back
     return true;
   }
@@ -21805,7 +21811,7 @@ class Component extends DCLogic {
     this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
     this._lastActor = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
-    this.moveCount = 0; this.maxMoves = this._drawnMoves = 9 + ((this.rng("max-moves") * 4) | 0);
+    const ahead = this._takeAhead(); this.moveCount = 0; this.maxMoves = this._drawnMoves = ahead ? ahead.maxMoves : this._drawMoves();
     if (this._beltStarting) this.maxMoves = this._beltTest.maxMoves;   // the authored budget, before the deal: the hand is worked out for it
     // THE OPPONENT'S "OFF" IS A STUDY, NOT A WEAKER OPPONENT (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices:
     // Normal · Off (new)"). Until this, "off" only zeroed the opponent's sampled skill: moves still missed (the opponent's position
@@ -21821,7 +21827,7 @@ class Component extends DCLogic {
     // roll beat reaches challenges or coins (`fx`, NG_STUDY_UNCOUNTED); nothing in Last rolls (`_closeRoll`,
     // `renderRollHistory`, `_renderRollsHome`). The cards the player answers count as they always did. Settings: "Opponent".
     this._studyRoll = !this._beltTest && this.get("difficulty", "normal") === "off";
-    this.aiSkill = this._studyRoll ? 0 : 0.06 + this.rng("ai-skill") * 0.14;
+    this.aiSkill = this._studyRoll ? 0 : ahead ? ahead.aiSkill : this._drawSkill();
     // ROLE: an explicit request wins. Deriving from the title is a CONSTANT for positions — the
     // visual layer titles all 136 of them "… Top" — which is exactly why playFrom had to set the
     // role itself, and why merging the two paths needs this parameter rather than a heuristic.
@@ -22511,6 +22517,20 @@ class Component extends DCLogic {
     this._refreshHistoryRows();
   }
 
+  _drawMoves() { return 9 + ((this.rng("max-moves") * 4) | 0); }
+  _drawSkill() { return 0.06 + this.rng("ai-skill") * 0.14; }
+  /**
+   * THE PAGE'S FIRST ROLL HAS ITS LENGTH AND ITS OPPONENT BEFORE IT HAS A PLACE (v1.430.1). The win chances need the two and not the
+   * place (hand-odds.src.js, `seeds`), so their sum runs while the map opens instead of after it: on a machine four times slower the first
+   * hand was dealt without them. Drawn by the frame that begins the opening (`_firstOpening`), under the same two names, once, and used by the
+   * first roll that starts, whichever way it starts; every other roll draws where it did. An opponent set to Off draws nothing ahead. What the
+   * roll turns out to be is the sum's own question (`record`): a study, a belt test's budget, another ruleset or record begins it again.
+   */
+  _drawAhead() {
+    if (this._ahead !== undefined || this.maxMoves != null || this.get("difficulty", "normal") === "off") return;
+    Object.assign(this, this._ahead = { maxMoves: this._drawMoves(), aiSkill: this._drawSkill() }); this._odds?.changed();
+  }
+  _takeAhead() { const ahead = this._ahead; this._ahead = null; return ahead; }
   startRoll(opening, keepShownSession) {
     // THE ARRIVAL IS DIRECTED (NG_CAM_OPEN_*): updateCamera passes the first opening's token, and
     // every later staged restart mints its own below. Without one (a first roll under a camera lease)
@@ -22545,10 +22565,10 @@ class Component extends DCLogic {
     this._lastActor = null;
     this._startSpot = null; // the crack a weak-spots opening is about, for the toast below
     if (!kept) { this._sessionNodes = null; this._session = null; this._inSession = false; }
-    this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
+    const ahead = this._takeAhead(); this.moveCount = 0; this.maxMoves = ahead ? ahead.maxMoves : this._drawMoves();
     this.playerRole = this.rng("role") < 0.5 ? "top" : "bottom"; // you start either side
     this._studyRoll = this.get("difficulty", "normal") === "off";   // OFF1: a study (see rollFromPosition); `_beltTest` was cleared above
-    this.aiSkill = this._studyRoll ? 0 : 0.06 + this.rng("ai-skill") * 0.14; // opponent resistance; a study has none
+    this.aiSkill = this._studyRoll ? 0 : ahead ? ahead.aiSkill : this._drawSkill(); // opponent resistance; a study has none
     // random starting position — ONE ENTRY PER SITE, NEVER PER MEMBER (v1.125.0). The
     // first-impression draw (v1.82.3) is a measured distribution over 136 positions: gamma 1.5
     // against `curriculum.weights` puts ~2/3 of first impressions on the six hubs a beginner can
@@ -24762,6 +24782,7 @@ class Component extends DCLogic {
     if (this.introDone || this._urlSeeded || this._refPage || this._staged != null
       || this.currentPos != null || this.camHeld()) return null;
     this._openBoot = true;   // this boot's intro hands over on the opening's clock (NG_CAM_OPEN_PICK), even once the token is gone
+    this._drawAhead();
     return (this._camOpen = { pick: null, cancelled: false });
   }
   /** The reader is seating a place's own page (`rollFromPosition`) while its opening is under way: the seat is part of it, and ends
@@ -25910,6 +25931,10 @@ class Component extends DCLogic {
   }
   // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
   // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
+  // WHILE THE CARDS COME IT WAITS ONLY WHERE THEY AND THEIR QUESTION LIE, OR ARE ABOUT TO (v1.430.1): anywhere else a press does at once
+  // what it always does.
+  // There were two rules: with the hand held hidden no press on the map did anything, and with the landing still waiting for its numbers
+  // or for a finish's choices (`_waitingSubmission`, no card on the table) every press did, the one meant for a card too, which closed the page.
   //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` while the article is laid out, for up to
   //    800 ms A HOLD: with the card, the article and the film all late, two in a row came to 1,487 ms, and to 1,549 on a computer slowed
   //    six times. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
@@ -25921,7 +25946,29 @@ class Component extends DCLogic {
   //    "Answer for Points" stands right of the open card, so the second click of a double click met the bare map and closed the
   //    page with the question. The map only: a move pressed in the row inside that half second plays, as it always did.
   _handHeld() { const r = this.optionsRef.current; return !!(r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")); }
-  _mapWaits() { return this._handHeld() || this._landTapGuard("land"); }
+  _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land"); }
+  /** A landing waits, and lays its cards by itself when it is over. Not one whose choices could not load: that one waits for Retry. */
+  _cardsComing() { return !!this._waitingSubmission && !this._waitingSubmission.failed; }
+  /** Where the hand stands, kept as it is cleared: the next one is laid in the same box (to the pixel at 390x631 and 1280x800, for hands of
+   *  18 and 11 cards). A landing begins at the pane's top, so a pane scrolled to an open question (127 px at 390x631) is counted out. The
+   *  question's box is not kept: while a landing waits the article covers the whole of it (measured at five sizes, 390 to 1920 wide), so
+   *  no press there meets the map. */
+  _keepHandBox() {
+    const row = this.optionsRef.current, root = this._reader?.root;
+    if (!row || !this._optionCards?.length || !this._handShown() || row.hasAttribute("data-reader-pending") || !row.offsetHeight) return;
+    const b = row.getBoundingClientRect(), up = root?.contains(row) ? root.scrollTop : 0;
+    this._handBox = { left: b.left, top: b.top + up, right: b.right, bottom: b.bottom + up, at: window.innerWidth + "x" + window.innerHeight };
+  }
+  /** The press is where something of the landing lies hidden: the hand, its question, the question's buttons, the hand's cross, whatever
+   *  carries the hold's mark (`_readerHold`; the question's card has it from its mounting). Or, while the landing waits and the table is
+   *  empty, where the last hand stood (`_keepHandBox`). A page that has shown no hand yet, a window of another size, a hand the player has
+   *  put away has no such place. */
+  _onHand(e) {
+    const row = this.optionsRef.current, shown = this._handShown(), last = this._handBox;
+    const boxes = this._handHeld() ? [...document.querySelectorAll("[data-reader-pending]")].filter((x) => shown || x !== row && x !== this._handCloseEl).map((x) => x.getBoundingClientRect())
+      : this._cardsComing() && shown && last?.at === window.innerWidth + "x" + window.innerHeight ? [last] : [];
+    return boxes.some((b) => e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom);
+  }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
   // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
@@ -26016,10 +26063,11 @@ class Component extends DCLogic {
       // ...and THE CLICK OF A PRESS THAT BEGAN WHILE THE HAND WAS HELD (`_handHeld`, G0) plays and answers nothing: a finger's click
       // goes to what is under it at the LIFT, so a hand that came under a resting finger was played by a press on a card nobody
       // could see (measured at 390x631: one move committed). `detail` is 0 for a key's click, which has no press.
+      // A button of theirs that was on the screen when the press began is pressed as ever (Retry, beside choices that could not load).
       let waited = false;
-      const late = (e) => {
-        if (e.type === "pointerdown") waited = this._handHeld();
-        if (waited && e.detail && [this._landEl, this.optionsRef.current].some((x) => x?.contains(e.target))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+      const ours = (t) => [this._landEl, this.optionsRef.current].some((x) => x?.contains(t)), late = (e) => {
+        if (e.type === "pointerdown") waited = (this._handHeld() || this._cardsComing()) && !(ours(e.target) && e.target.closest("button,a"));
+        if (waited && e.detail && ours(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
         if (!this._rowsLate) return;
         if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
         if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
@@ -26099,7 +26147,7 @@ class Component extends DCLogic {
         this._lookEnd("map", true);
         if (looked && ptrs.size === 0) closing = true;
       }
-      if (ptrs.size === 0 && this._mapWaits()) closing = true;   // consumed whole, as those are (G0): a drag begun with it still pans
+      if (ptrs.size === 0 && this._mapWaits(e)) closing = true;   // consumed whole, as those are (G0): a drag begun with it still pans
       ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
       try { el.setPointerCapture(e.pointerId); } catch (err) {}
       if (ptrs.size === 2) {
@@ -26190,7 +26238,7 @@ class Component extends DCLogic {
         // had not moved was routed as a tap: on the bare map it closed the page and a roll under way (on v1.293.4 it took the
         // ladder's first step, the question: a fault older than BGCLOSE), on a node it opened that node. It ends the gesture
         // and presses nothing: the capture is released, the pointer forgotten, a pinch or a pan ended, as above and below.
-        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside && !this._mapWaits()) {
+        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside && !this._mapWaits(e)) {
           // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it", reversing the pane law's "on desktop a graph click
           // NEVER closes the pane"), U259 a (owner, 2026-12-07): A TAP ON THE MAP BESIDE THE DRAWER (a computer's: a phone's is
           // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it (but during a

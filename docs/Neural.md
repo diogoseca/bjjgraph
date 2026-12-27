@@ -503,7 +503,8 @@ numbers. The game plan's study keeps the MDP solver (`game-study.worker.js`, `st
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
 - **Current Win**: the film's seat row reads chrome's `currentWinView()` (`{text, handId}`, "—"
   when blank), off the same sum. No win bar (WINBAR3): the suggested card's Win % is the state's.
-- **"—"** keeps the move playable. A landing waits for its sum at most `NG_ODDS_WAIT_MS`; without it (late,
+- **"—"** keeps the move playable. A landing waits for its sum at most `NG_ODDS_WAIT_MS` (first:
+  `NG_ODDS_FIRST_WAIT_MS`); without it (late,
   or the file missing: `hand_odds_late`, `hand_odds_missing`) the hand lies as dealt, and stays so.
 
 EDGE (`cal.ev`) is no longer printed: it is the dealt order, FLOW's feature and the opponent's

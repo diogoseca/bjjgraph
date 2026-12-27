@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "7d7eba7e490cc35115a08bca4957f1a532e24b89",
+   "git_head": "6dc8e0230132fccc6b544b91d92cf1926c2f383f",
    "inputs": {
-    "tree": "11492b79d9961836daf3594f696a8fd75a0042ea"
+    "tree": "1f88da5ccafa040381f73a2141f6379cea48aae7"
    },
-   "package_version": "1.430.0",
+   "package_version": "1.430.1",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -89,12 +89,12 @@
    },
    "static/neural/app/game-study.js": {
     "bytes": 78707,
-    "sha256": "3a74acf1c2944fc3b60ec55d6d316e70c09ed4ee76d84868057b828b6fd9821d",
+    "sha256": "445de24ae90b479a7ad2fb18f2802a7761a57d6f67d18601e5dffca5d4bc0c2b",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "bb7ada70b32ca9e581040f94b01c54052facd366ef04decd9e3cf8d9b54e24c7",
+    "sha256": "398e0850b6692c6df6704006efa74a90382f8e5a98cc506aab3c79475eee2387",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a.js": {
@@ -106,8 +106,8 @@
     "sha256": "cfbb5dedd6ec6e133ac009654220e3a6488b516d8c31c05415495fc9a3a4e38b"
    },
    "static/neural/app/hand-odds.js": {
-    "bytes": 13969,
-    "sha256": "3e91657840d5af26f1bad652f8c66c0424fd5558152ec06f850fe30d47899cc1"
+    "bytes": 14251,
+    "sha256": "003ff0166373c39b24783ac3524ef0762980323edf6bcf76c54706d113f01aa8"
    },
    "static/neural/app/intro-film.js": {
     "bytes": 5387,
@@ -134,8 +134,8 @@
     "sha256": "05b1a047d3861e3a67507cdb2ef09ab9c88b69d8f03365432b238d9a874f3c67"
    },
    "static/neural/app/neural.js": {
-    "bytes": 804550,
-    "sha256": "a1695dbb0d6612f73f8b93240beaca2d106fb74a720dec1567d2b57c35bf0b6b",
+    "bytes": 805972,
+    "sha256": "08da067f03e1f75223bc577507590a385e6d26b75f67e78a4e905ae974adc615",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
