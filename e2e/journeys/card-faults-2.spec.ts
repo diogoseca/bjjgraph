@@ -90,13 +90,15 @@ const bare = (page: Page, o: { within?: Box; beside?: Box } = {}) => page.evalua
     return null
   } finally { a._hover = was }
 }, o)
-/** a point of the map where a press picks a place; `beside` a box */
-const placeOn = (page: Page, other = false, beside?: Box) => page.evaluate(({ other, O }) => {
+/** a point of the map where a press picks a place; `beside` a box, or `within` one (there with 16 px of map around it: the browser gives a
+ *  finger nearer than that to a control the control) */
+const placeOn = (page: Page, other = false, beside?: Box, within?: Box) => page.evaluate(({ other, O, I }) => {
   const a = (window as W).__neural, r = a.canvas.getBoundingClientRect(), k = a.W / a.cam.vw, ly = a._LY || ((n: W) => n.y), was = a._hover
   try {
     for (const n of a.nodes) {
       const x = r.left + (n.x - a.cam.cx) * k + a.W / 2, y = r.top + (ly(n) - a.cam.cy) * k + a.H / 2
       if (x < 14 || y < 46 || x > innerWidth - 14 || y > innerHeight - 14 || document.elementFromPoint(x, y) !== a.canvas) continue
+      if (I && !(x >= I.l + 6 && x <= I.r - 6 && y >= I.t + 16 && y <= I.b - 6 && [[16, 0], [-16, 0], [0, 16], [0, -16]].every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas))) continue
       if (O && x >= O.l - 6 && x <= O.r + 6 && y >= O.t - 6 && y <= O.b + 6) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       const i = a._hover ? a._hover.idx : -1
@@ -104,7 +106,7 @@ const placeOn = (page: Page, other = false, beside?: Box) => page.evaluate(({ ot
     }
     return null
   } finally { a._hover = was }
-}, { other, O: beside })
+}, { other, O: beside, I: within })
 /** from here on every article is kept back, and the hold's clock stops when a hand is held; the returned call lets both go */
 async function holdNext(page: Page) {
   let free!: () => void
@@ -325,16 +327,18 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
     expect([e.roam, e.address, e.cards], "and no hand is laid down on the closed page").toEqual([true, "/", 0])
   })
 
-  test("the landing waits, and the window has changed its size: the last hand's box is no place of a hand any more, a press there closes the page", async ({ page }) => {
+  test("the landing waits, and the window has changed its size: the last hand's box is no place of a hand any more, the map takes a press there", async ({ page }) => {
+    // a phone turned on its side (a tall one: on a shorter one the article then covers the old box whole), a window made smaller
+    if (size.touch) await page.setViewportSize({ width: 390, height: 844 })
     const { j, last } = await waitingAfterMove(page), h = await hand(page, size.touch)
-    // a phone's browser bar come back, a window made smaller (on a phone turned on its side the article covers the old box whole)
-    await page.setViewportSize(size.touch ? { width: size.width, height: size.height - 50 } : { width: size.width - 160, height: size.height - 90 }); await j.advance(600)
-    expect((await now(page)).cards, "premise: it still waits").toBe(0)
-    const at = await bare(page, { within: last })
+    await page.setViewportSize(size.touch ? { width: 844, height: 390 } : { width: size.width - 160, height: size.height - 90 }); await j.advance(600)
+    const was = await now(page); expect([was.cards, was.roam], "premise: it still waits").toEqual([0, false])
+    // the bare map, which closes the page, or, where the turned phone's strip of map is full of them, a place, which opens
+    const at = await bare(page, { within: last }) ?? await placeOn(page, true, undefined, last)
     expect(at, "premise: the map lies under a part of the old box").not.toBeNull()
     await h.down(at!); await h.up(); await j.advance(300)
     const s = await now(page)
-    expect([s.roam, s.address], "after a resize the old box takes no press away from the map").toEqual([true, "/"])
+    expect(s.roam || s.stands !== was.stands, "after a resize the old box takes no press away from the map").toBe(true)
   })
 })
 

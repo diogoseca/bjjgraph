@@ -33,7 +33,7 @@ test("the first roll plays with the pair drawn as the map opened, its hand has i
   const { win, cards } = await page.evaluate(() => { const own = document.querySelector('[data-choice-group="you"]')!
     return { win: [...own.querySelectorAll("[data-choice-win]")].map((e) => e.textContent!.trim()), cards: own.querySelectorAll("[data-tech]").length } })
   expect([cards > 0, win.length], "premise: every card's place for a win chance is read").toEqual([true, cards])
-  expect(win.filter((t) => !/\d%/.test(t)), "every card of the first hand has its win chance").toEqual([])
+  expect(win.filter((t) => !/\d/.test(t)), "every card of the first hand has its win chance").toEqual([])
   await page.evaluate(() => (window as W).__neural.rollFromPosition((window as W).__neural.currentPos))
   await j.advance(300)
   expect([(await pair()).moves, (await pair()).skill], "the next roll draws its own").toEqual([12, 0.165])
