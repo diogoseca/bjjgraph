@@ -17533,8 +17533,8 @@ class Component extends DCLogic {
     // any commit/teardown consumes a staged exchange (rollFromPosition sets it AFTER this runs)
     this._stagedTech = null;
     this._waitingSubmission = null;
-    const el = this.optionsRef.current; if (el && this._optionCards?.length && this._handShown() && !el.hasAttribute("data-reader-pending")) { const { left, top, right, bottom } = el.getBoundingClientRect(); if (bottom > top) this._handBox = { left, top, right, bottom, at: window.innerWidth + "x" + window.innerHeight }; }   // `_onHand`
-    if (el) { el.innerHTML = ""; el.style.pointerEvents = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.overflowX = "auto"; el.style.overflowY = "hidden"; el.style.webkitMaskImage = ""; el.style.maskImage = ""; el.style.justifyContent = "safe center"; el.removeAttribute("data-fade"); el.scrollLeft = 0; } this._trayStop(); this.clearLandCard(); this.optionIdxs = []; this._optionCards = []; this.setBeacon(null); this._dropCountdownEvent(); }
+    this._keepHandBox();
+    const el = this.optionsRef.current; if (el) { el.innerHTML = ""; el.style.pointerEvents = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.overflowX = "auto"; el.style.overflowY = "hidden"; el.style.webkitMaskImage = ""; el.style.maskImage = ""; el.style.justifyContent = "safe center"; el.removeAttribute("data-fade"); el.scrollLeft = 0; } this._trayStop(); this.clearLandCard(); this.optionIdxs = []; this._optionCards = []; this.setBeacon(null); this._dropCountdownEvent(); }
   // "Decide 1…" IS THE HAND'S SENTENCE, so it cannot outlive the hand. Clicking another node mid
   // countdown stages a fresh board — clock held, bars back to full — and the owner met the old
   // window's last warning still on screen over it. `enterLand` already drops a stale announcer,
@@ -17802,6 +17802,7 @@ class Component extends DCLogic {
     const current = () => this._journeyId === journey && this._waitingSubmission === token && this.currentPos === pos && this.playerRole === role && !this.__ngDestroyed;
     const el = this.optionsRef.current;
     const message = (failed) => {
+      token.failed = failed;   // no hand comes by itself any more: `_cardsComing`
       if (!el) return;
       el.style.pointerEvents = "auto";
       el.innerHTML = '<div role="status" style="color:#b7c5dc;padding:18px;">' +
@@ -25930,7 +25931,8 @@ class Component extends DCLogic {
   }
   // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
   // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
-  // WHILE THE CARDS COME IT WAITS ONLY WHERE THEY LIE, OR ARE ABOUT TO (v1.430.1): anywhere else a press does at once what it always does.
+  // WHILE THE CARDS COME IT WAITS ONLY WHERE THEY AND THEIR QUESTION LIE, OR ARE ABOUT TO (v1.430.1): anywhere else a press does at once
+  // what it always does.
   // There were two rules: with the hand held hidden no press on the map did anything, and with the landing still waiting for its numbers
   // or for a finish's choices (`_waitingSubmission`, no card on the table) every press did, the one meant for a card too, which closed the page.
   //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` while the article is laid out, for up to
@@ -25945,12 +25947,27 @@ class Component extends DCLogic {
   //    page with the question. The map only: a move pressed in the row inside that half second plays, as it always did.
   _handHeld() { const r = this.optionsRef.current; return !!(r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")); }
   _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land"); }
-  /** The press is where the hand lies hidden (its row's own box), or, while the landing waits and the table is empty, where the last hand
-   *  lay: the next one is laid in the same box (to the pixel at 390x631 and 1280x800, for hands of 18 and 11 cards). A page that has shown
-   *  no hand yet, or a window of another size, has no such place, and its map takes every press. */
+  /** A landing waits, and lays its cards by itself when it is over. Not one whose choices could not load: that one waits for Retry. */
+  _cardsComing() { return !!this._waitingSubmission && !this._waitingSubmission.failed; }
+  /** Where the hand stands, kept as it is cleared: the next one is laid in the same box (to the pixel at 390x631 and 1280x800, for hands of
+   *  18 and 11 cards). A landing begins at the pane's top, so a pane scrolled to an open question (127 px at 390x631) is counted out. The
+   *  question's box is not kept: while a landing waits the article covers the whole of it (measured at five sizes, 390 to 1920 wide), so
+   *  no press there meets the map. */
+  _keepHandBox() {
+    const row = this.optionsRef.current, root = this._reader?.root;
+    if (!row || !this._optionCards?.length || !this._handShown() || row.hasAttribute("data-reader-pending") || !row.offsetHeight) return;
+    const b = row.getBoundingClientRect(), up = root?.contains(row) ? root.scrollTop : 0;
+    this._handBox = { left: b.left, top: b.top + up, right: b.right, bottom: b.bottom + up, at: window.innerWidth + "x" + window.innerHeight };
+  }
+  /** The press is where something of the landing lies hidden: the hand, its question, the question's buttons, the hand's cross, whatever
+   *  carries the hold's mark (`_readerHold`; the question's card has it from its mounting). Or, while the landing waits and the table is
+   *  empty, where the last hand stood (`_keepHandBox`). A page that has shown no hand yet, a window of another size, a hand the player has
+   *  put away has no such place. */
   _onHand(e) {
-    const b = this._handHeld() ? this.optionsRef.current.getBoundingClientRect() : this._waitingSubmission && this._handBox;
-    return !!b && (!b.at || b.at === window.innerWidth + "x" + window.innerHeight) && e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom;
+    const row = this.optionsRef.current, shown = this._handShown(), last = this._handBox;
+    const boxes = this._handHeld() ? [...document.querySelectorAll("[data-reader-pending]")].filter((x) => shown || x !== row && x !== this._handCloseEl).map((x) => x.getBoundingClientRect())
+      : this._cardsComing() && shown && last?.at === window.innerWidth + "x" + window.innerHeight ? [last] : [];
+    return boxes.some((b) => e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom);
   }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
@@ -26046,10 +26063,11 @@ class Component extends DCLogic {
       // ...and THE CLICK OF A PRESS THAT BEGAN WHILE THE HAND WAS HELD (`_handHeld`, G0) plays and answers nothing: a finger's click
       // goes to what is under it at the LIFT, so a hand that came under a resting finger was played by a press on a card nobody
       // could see (measured at 390x631: one move committed). `detail` is 0 for a key's click, which has no press.
+      // A button of theirs that was on the screen when the press began is pressed as ever (Retry, beside choices that could not load).
       let waited = false;
-      const late = (e) => {
-        if (e.type === "pointerdown") waited = this._handHeld() || !!this._waitingSubmission;
-        if (waited && e.detail && [this._landEl, this.optionsRef.current].some((x) => x?.contains(e.target))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+      const ours = (t) => [this._landEl, this.optionsRef.current].some((x) => x?.contains(t)), late = (e) => {
+        if (e.type === "pointerdown") waited = (this._handHeld() || this._cardsComing()) && !(ours(e.target) && e.target.closest("button,a"));
+        if (waited && e.detail && ours(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
         if (!this._rowsLate) return;
         if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
         if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
