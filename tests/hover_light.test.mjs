@@ -97,6 +97,25 @@ test("the rule turned under a still mouse: the rest's light goes with it (H6)", 
   assert.deepEqual([!!a._pressSelects(0), lit(a)], [false, -1], "the same rest, the rule turned: nothing lit");
 });
 
+// THE OTHER SIDE OF THE PLACE A ROLL BEGINS AT (v1.430.2): X and Y are the pair, Z another place.
+test("in a roll nothing was played in, the pair's other side is lit and pressed; the own orb and another place are not", () => {
+  const first = (more = {}) => { const a = app(); a.nodes[0].pi = 1; a.nodes[1].pi = 0; a._seatStarAnchors = []; rolling(a, []); return Object.assign(a, { rollLog: [{}], _rollActed: false, _lastOutcome: null }, more); };
+  const asks = (a) => [0, 1, 2].map((i) => !!a._pressSelects(i));
+  const a = first();
+  assert.ok(a._played && !a.paused && !a._roam, "premise: the clock has run over the dealt hand");
+  assert.deepEqual(asks(a), [false, true, false], "standing on X: Y alone");
+  move(a, 433, 428);
+  assert.deepEqual([lit(a), press(a, 433, 428)], [1, 1], "a mouse resting on Y lights it, and a press there selects it");
+  move(a, 530, 470);
+  assert.deepEqual([lit(a), press(a, 530, 470)], [-1, -1], "on Z nothing is lit, and a press there leaves");
+  assert.deepEqual(asks(first({ currentPos: 1 })), [true, false, false], "standing on Y: X alone");
+  assert.deepEqual(asks(first({ rollLog: [] })), [false, true, false], "on the way in, before the hand is dealt");
+  for (const [what, more] of [["a move was committed, though it left the player where they stood", { _rollActed: true }], ["a second place was reached", { rollLog: [{}, {}] }],
+    ["the roll has its verdict", { _lastOutcome: "win" }], ["the drawer is open", { deckShown: true, _paneAutoPaused: true, paused: true, _keepDrawer: () => false }],
+    ["the pair is drawn as one orb", { _lodK: 0.2 }], ["no place is chosen yet", { currentPos: null }]])
+    assert.deepEqual(asks(first(more)), [false, false, false], what + ": nothing is selected");
+});
+
 test("a 1 px jitter on the same node keeps the pulses' clock; leaving and coming back starts it again (R3)", () => {
   const a = app();
   move(a, 400, 400); frame(a);

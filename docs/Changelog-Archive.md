@@ -29955,6 +29955,38 @@ The solver counts a finish that the ruleset leaves out as nobody's win, and the 
 
 **Tests.** `tests/first_roll_ahead.test.mjs`, `tests/first_hand_app.test.mjs`, `e2e/journeys/first-hand-ahead.spec.ts`, and the group "while the cards come" in `e2e/journeys/card-faults-2.spec.ts`. Two mutants went with the rule they broke (a map deaf while the hand's mark is on); fifteen stand for the new one, three for the draws.
 
+## v1.430.2 — In a rolled first place, a press on the pair's other side reads it (27 Dec 2026)
+
+**What a player notices.** The front page deals a first place, say Side Control from the bottom. Before: a press on the other orb of the pair (the top) closed the page and showed the bare map. Now it reads the other side: its address, its page, its hand, the board held, exactly as on a page opened by its own address. On a computer that orb lights up under a resting mouse. The way back is one press too.
+
+**Why it left.** Since v1.359.0 a press on the map during a roll leaves it, and a board is only read, not played, while it is held before its first move (`paused && !_played`). `_played` turns true as soon as the clock runs over a dealt hand, so the first place of every roll counted as one in play, although nobody had played anything there.
+
+**The rule** (`_otherSide`, asked by `_pressSelects`, so by the press, the touch beside a control and the hover's light alike). Until something is played in the roll, the pair's other orb is selected. "Something is played" is no new flag: it is the test by which `_closeRoll` tells a roll from a board nobody used, now one method for both (`_rollMoved`: a second place, a committed move, or a verdict). It takes back the fourth of the paths named as lost under v1.359.0, for a roll nobody has played in.
+
+**What stays.** After a first move every orb leaves, though the move missed and left the player where they stood. The orb you stand on, any other place and the bare map leave as before. With the drawer open a press on the map only closes the drawer. Where the map draws the pair as one orb there is no other side to press. An introduction's story takes the presses on the map itself. The roll given up had no move, so it leaves no row in Last rolls and counts nowhere; what the browser stores changes by the side now read, among the places seen, as with any page that is read.
+
+**The phone.** There the two orbs stand 17 px apart, each 8 px in radius, so their discs do not meet, and the map's pick gives every point of a disc to its own orb (read point by point at 390x631, 768x1024, 1280x800 and 1440x900). No change was needed there.
+
+**Tests.** `e2e/journeys/other-side-press.spec.ts` (mouse and touch, both directions, nine points of the disc, each on a fresh roll) and `tests/hover_light.test.mjs` for the states no press is made in. `dual-node-role-url.spec.ts` had asserted the leave: its map-play test now reads the other side in one press and takes the road over the bare map from there. Six mutants, `other-side-*`.
+
+## v1.430.3 — The introductions ask no question, and explain the two sides (27 Dec 2026)
+
+**What a newcomer notices**, in all three tellings alike:
+- The third step was one of the app's questions. It is gone, and no question, answer or clock of one is shown anywhere in a story. Afterwards the app is as always.
+- In its place: "Every technique has two sides", "Top or bottom, attack or defend. Pick yours.", and two buttons, Top and Bottom. `light` and `map` draw near and take a press on either dot as well.
+- **The choice is real.** The other side is a roll of its own at the same position, with that side's hand, its first move, its needle and its last words. Who keeps the side they stand on keeps their roll and waits for nothing.
+- Nothing is called "your place" any more: "Tap the bright dot", "Tap to go on".
+- The last step counts no questions, since nobody has answered one: "Your belt grows with the questions you get right." The film's credits lose the answer's row and the day's, and name the side played.
+- A move that works and leads back to where one stands (Frame, from the bottom) is told as "You are still in Side Control", no longer as a new one.
+
+**What is kept.** The six steps stay six. A page loaded again in the middle goes on with the side picked: the device's key says it with the digit that says the story has begun (`b`: 2 for the bottom), so the key does not grow. A story left in the version before goes on at its next step, on top. The question of every place still comes in the app's own way and is held back (`land`); its clock stands still, and it is asked when the story is over. A question left unanswered costs nothing, as for any player who picks a card past it.
+
+**The two dots stand one over the other**, 6.8 of the map's units apart wherever the map draws two (`_liftNow`), so `both` can set how far apart they are on the screen: 52 px on a phone, 64 on a computer. Each press is a square of that size on its own dot. What a screen reader finds is the two buttons.
+
+**What is counted.** `neural_onboarding_step` carries `side` with step 3. A draw that counts (`auto`, with the library there) carries `$feature/onboarding: <group>`: PostHog's documented way to read an experiment whose groups are assigned elsewhere, so there is no second event. A device drawn earlier sends none later: only what comes after an exposure counts there.
+
+**Tests.** `tests/intro_draw.test.mjs` 29 is new; every journey of `e2e/journeys/introduction.spec.ts` that played the question plays the choice, on both sides in each telling, and `watch` looks in every frame for a question on the screen and for the word "place". "A wrong answer and a missed needle" became "the other side and a missed needle". Two claims had hung on the question alone and have their own checks now: a card keeps its digit while the cards are asked for, and no question runs out behind a story. Mutants: twelve new ones of the journey, eight of the draw; those of the question's own scrolling and of the day's number went with what they broke. The question behind the last words is opened for that check: a folded one has no clock, and the mutant of the story's hold on it had passed. Not covered: the wait for the reader to place the hand before its words come; a digit let through before a side is picked, which plays no card in any case, since the hand is held back.
+
 ## v1.430.4 — Old addresses lead to the page that took their place, and a page that goes needs a redirect or a reason (ADDRESSES, 27 Dec 2026)
 
 Pages were renamed, merged and cut all year, most of them between February and July. 860 addresses that had once been a page of ours answered 404, with no rule to lead a reader on.
