@@ -228,8 +228,10 @@ export class Intro {
       const r = was.call(a, o); if (!this.run) return r;
       const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y)); return { ...r, top, bottom, height: bottom - top };
     });
-    // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none
-    this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done; if (at) a.pulse = null; const r = was.apply(a, x); if (at) a.pulse = p; return r; });
+    // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none.
+    // And while a roll's result stands it writes none at all (`endZoom`), for the app's own words lie there; in a story they are away
+    // (`showCenter`), and the name of where the roll ended is what its words speak of.
+    this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done, end = a.endZoom; if (at) a.pulse = null; a.endZoom = false; const r = was.apply(a, x); if (at) a.pulse = p; a.endZoom = end; return r; });
     // THE MARKS ALONG THE MAP'S EDGES REST (edge-line.src.js). Their file lays itself over the app as the story does, and comes after the first
     // hand, so in the middle of one: taken off in the wrong order, it would keep the dots it has on the edge there for good. With an `_edge` in
     // its place it stays away, and `stop` asks for it.

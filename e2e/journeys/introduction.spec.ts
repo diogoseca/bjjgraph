@@ -1,6 +1,6 @@
 import { test, expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
-import { journey, collectConsoleErrors, handTakes } from "../dsl"
+import { journey, collectConsoleErrors } from "../dsl"
 
 /**
  * THE INTRODUCTION IN THE BROWSER (v1.430.0): neural/src/intro.src.js and its three tellings. What is drawn, kept and counted is
@@ -145,7 +145,6 @@ const files = (page: Page) => page.evaluate(() => performance.getEntriesByType("
 
 /** A finger or a mouse at the middle of what `sel` shows, once it stands still and nothing lies over it. "" is the middle of the screen. */
 async function press(page: Page, sel: string) {
-  if (sel.includes("data-tech")) await handTakes(page)   // a card: not in the half second after the sort (press-after-sort.spec.ts)
   const at = async () => page.evaluate((s) => {
     if (!s) return { x: innerWidth / 2, y: innerHeight / 2, ok: true }
     const e = [...document.querySelectorAll(s)].find((q) => q.getClientRects().length), r = e?.getBoundingClientRect(); if (!e || !r) return null
@@ -350,7 +349,7 @@ test.describe("on a phone", () => {
     await open("/"); expect(await cards(), "premise: ...and there after a reload").toBeGreaterThan(0); await title(page, TITLES.light[3]); expect(await key(page), "the story goes on after its own question").toMatchObject({ s: 3, d: 0 })
     // a move from an article's own hand: a roll of their own
     const told = await sent(page); await open("/Positions/Mount/Top"); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader?.root.dataset.readerReady), { timeout: 60_000 }).toBe("true"); await expect(page.locator("[data-intro-offer]"), "the front page's story has no line on an article").toHaveCount(0)
-    const rolled = () => page.evaluate(() => JSON.stringify((window as W).__neural.flow || {})), was = await rolled(); await handTakes(page)
+    const rolled = () => page.evaluate(() => JSON.stringify((window as W).__neural.flow || {})), was = await rolled()
     expect(await page.evaluate(() => { const a = (window as W).__neural, c = a._optionCards.find((c: any) => !c.opt.threat && a.nodes[c.opt.idx].ty === "transitions"); c?.card.setAttribute("data-mine", ""); return !!c }), "premise: a move to another place, not into an attack").toBe(true)
     await page.locator("[data-mine]").scrollIntoViewIfNeeded(); await press(page, "[data-mine]"); await expect.poll(rolled, { timeout: 60_000, message: "premise: an exchange was played" }).not.toBe(was)
     await open("/"); await expect.poll(async () => (await page.evaluate(() => (window as W).__neural.currentPos)) != null, { timeout: 60_000, message: "the app's own opening" }).toBe(true); await page.waitForTimeout(1500)
