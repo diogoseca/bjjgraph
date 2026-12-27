@@ -29968,3 +29968,21 @@ The solver counts a finish that the ruleset leaves out as nobody's win, and the 
 **The phone.** There the two orbs stand 17 px apart, each 8 px in radius, so their discs do not meet, and the map's pick gives every point of a disc to its own orb (read point by point at 390x631, 768x1024, 1280x800 and 1440x900). No change was needed there.
 
 **Tests.** `e2e/journeys/other-side-press.spec.ts` (mouse and touch, both directions, nine points of the disc, each on a fresh roll) and `tests/hover_light.test.mjs` for the states no press is made in. `dual-node-role-url.spec.ts` had asserted the leave: its map-play test now reads the other side in one press and takes the road over the bare map from there. Six mutants, `other-side-*`.
+
+## v1.430.3 — The introductions ask no question, and explain the two sides (27 Dec 2026)
+
+**What a newcomer notices**, in all three tellings alike:
+- The third step was one of the app's questions. It is gone, and no question, answer or clock of one is shown anywhere in a story. Afterwards the app is as always.
+- In its place: "Every technique has two sides", "Top or bottom, attack or defend. Pick yours.", and two buttons, Top and Bottom. `light` and `map` draw near and take a press on either dot as well.
+- **The choice is real.** The other side is a roll of its own at the same position, with that side's hand, its first move, its needle and its last words. Who keeps the side they stand on keeps their roll and waits for nothing.
+- Nothing is called "your place" any more: "Tap the bright dot", "Tap to go on".
+- The last step counts no questions, since nobody has answered one: "Your belt grows with the questions you get right." The film's credits lose the answer's row and the day's, and name the side played.
+- A move that works and leads back to where one stands (Frame, from the bottom) is told as "You are still in Side Control", no longer as a new one.
+
+**What is kept.** The six steps stay six. A page loaded again in the middle goes on with the side picked: the device's key says it with the digit that says the story has begun (`b`: 2 for the bottom), so the key does not grow. A story left in the version before goes on at its next step, on top. The question of every place still comes in the app's own way and is held back (`land`); its clock stands still, and it is asked when the story is over. A question left unanswered costs nothing, as for any player who picks a card past it.
+
+**The two dots stand one over the other**, 6.8 of the map's units apart wherever the map draws two (`_liftNow`), so `both` can set how far apart they are on the screen: 52 px on a phone, 64 on a computer. Each press is a square of that size on its own dot. What a screen reader finds is the two buttons.
+
+**What is counted.** `neural_onboarding_step` carries `side` with step 3. A draw that counts (`auto`, with the library there) carries `$feature/onboarding: <group>`: PostHog's documented way to read an experiment whose groups are assigned elsewhere, so there is no second event. A device drawn earlier sends none later: only what comes after an exposure counts there.
+
+**Tests.** `tests/intro_draw.test.mjs` 29 is new; every journey of `e2e/journeys/introduction.spec.ts` that played the question plays the choice, on both sides in each telling, and `watch` looks in every frame for a question on the screen and for the word "place". "A wrong answer and a missed needle" became "the other side and a missed needle". Two claims had hung on the question alone and have their own checks now: a card keeps its digit while the cards are asked for, and no question runs out behind a story. Mutants: twelve new ones of the journey, eight of the draw; those of the question's own scrolling and of the day's number went with what they broke. The question behind the last words is opened for that check: a folded one has no clock, and the mutant of the story's hold on it had passed. Not covered: the wait for the reader to place the hand before its words come; a digit let through before a side is picked, which plays no card in any case, since the hand is held back.

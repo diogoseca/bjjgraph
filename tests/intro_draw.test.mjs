@@ -150,13 +150,13 @@ const whole = async (g, how = "auto", opts = {}) => {
 test("4. the four events: exact, in order, each once", async () => {
   for (const how of ["auto", "asked"]) for (const g of ["light", "film", "map"]) {
     const { d, p } = await whole(g, how);
-    assert.deepEqual(four(p.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how, loaded: true },
+    assert.deepEqual(four(p.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how, loaded: true, ...(how === "auto" && { "$feature/onboarding": g }) },
       ...[1, 2, 3, 4, 5, 6].map((step) => ({ event: "neural_onboarding_step", group: g, step, how })), { event: "neural_onboarding_done", group: g, how }]);
     const n = p.out.length; p.pass(3); p.pass(6); p.done(); p.leave("skip"); p.leave("closed");
     assert.equal(p.out.length, n, "none of them twice, and nothing after the end"); assert.equal(d.key.d, 1);
   }
   const t = device().page({ u: [U.today] }); await t.draw("auto"); t.pass(1); t.leave("closed"); t.done();
-  assert.deepEqual(four(t.out).map(bare), [{ event: "neural_onboarding_drawn", group: "today", how: "auto", loaded: true }], "`today` is counted, and is only ever drawn");
+  assert.deepEqual(four(t.out).map(bare), [{ event: "neural_onboarding_drawn", group: "today", how: "auto", loaded: true, "$feature/onboarding": "today" }], "`today` is counted, and is only ever drawn");
   // left: with the step the player was in, whatever the reason; then it is over
   for (const why of ["skip", "failed"]) {
     const p = device().page({ u: [U.map] }); await p.draw("auto"); p.stand(true); if (why === "skip") { p.pass(1); p.pass(2); } p.leave(why); p.pass(4); p.done(); p.leave("closed");
@@ -316,8 +316,19 @@ test("14. the key is named in one module, and the list of an account's own keys 
 test("15. `drawn` says whether the library was there when the group was drawn, before the group can act", async () => {
   for (const g of NG_INTRO_GROUPS) for (const stats of ["here", "coming"]) {
     const p = device().page({ stats, u: [U[g]] }); await p.draw("auto"); const lib = stats === "here" ? p.w.posthog : p.land();
-    assert.deepEqual(four(lib.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how: "auto", loaded: stats === "here" }], g + ", " + stats);
+    assert.deepEqual(four(lib.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how: "auto", loaded: stats === "here", ...(stats === "here" && { "$feature/onboarding": g }) }], g + ", " + stats);
   }
+});
+
+test("29. the side picked in step 3: told with that step alone, kept in the device's key, and the story goes on there on the next page", async () => {
+  for (const side of ["top", "bottom"]) {
+    const d = device(), p = d.page({ u: [U.map] }); await p.draw("auto"); p.begin(); p.stand(true); p.pass(1); p.pass(2); const size = d.store.getItem(NG_INTRO_KEY).length; assert.equal(p.intro.side, undefined);
+    p.pass(3, side); p.leave("closed"); assert.equal(d.store.getItem(NG_INTRO_KEY).length, size, "the key does not grow");
+    const q = d.page(); assert.deepEqual([q.owed().s, q.intro.side], [3, side === "bottom" ? side : undefined], side); assert.equal(q.begin(), true); q.stand(true); q.leave("closed"); const r = d.page(); assert.equal(r.owed().s, 3); assert.equal(r.intro.side, q.intro.side, "...and on the one after it"); r.begin(); r.stand(true); r.pass(4);
+    assert.deepEqual([...four(p.out), ...four(r.out)].filter((e) => e.event.endsWith("step")).map((e) => [e.properties.step, e.properties.side]), [[1, undefined], [2, undefined], [3, side], [4, undefined]]);
+  }
+  // left in the version before, whose third step was a question: on from the hand, on top
+  const d = device({ [NG_INTRO_KEY]: JSON.stringify({ g: "map", how: "auto", s: 3, b: 1, r: 1, c: 2, l: 1, d: 0, p: await (async () => { const o = device(), p = o.page({ u: [U.map] }); await p.draw("auto"); return o.key.p; })() }) }), p = d.page(); assert.equal(p.owed()?.s, 3); assert.equal(p.intro.side, undefined);
 });
 
 test("16. a device drawn names its group on every page this runs on, its story over or not", async () => {
