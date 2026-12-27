@@ -243,6 +243,22 @@ export const handNumbersIn = (page: Page, message = "this hand's win chances are
   return !!(a?._handNumbers?.() && !a._odds.busy() && !a._choiceValueQueued && !a._residencyHold && !a._execution);
 }), { timeout: 60_000, message }).toBe(true);
 
+/**
+ * THE HAND IS DEALT, AND SHOWN. For up to 800 ms after a landing the cards are in the row with all they carry (a win chance,
+ * "Suggested", "Hover to reveal") while the row is still held hidden (`data-reader-pending`): a hover or a press made then meets the
+ * map, not a card. So a test that waits for something the hand CARRIES waits for this as well before it hovers or presses. By the hand,
+ * not by a time, and on three frames in a row: between the deal and the layout that begins the hold the cards stand without its mark
+ * for less than a frame, and a wait that read that instant pressed inside the hold (3 of 3).
+ */
+export const handShown = (page: Page, what: string) => expect.poll(() => page.evaluate(async () => {
+  for (let n = 0; n < 3; n++) {
+    await new Promise(requestAnimationFrame);
+    const r = (window as W).__neural.optionsRef.current as HTMLElement | null;
+    if (!r?.querySelector("[data-tech]") || r.hasAttribute("data-reader-pending")) return false;
+  }
+  return true;
+}), { message: `${what}: the hand is dealt and shown`, timeout: 15_000, intervals: [20] }).toBe(true);
+
 /** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
  *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
  *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the

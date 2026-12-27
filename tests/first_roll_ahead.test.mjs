@@ -57,6 +57,26 @@ for (const how of ROLL) {
   });
 }
 
+// MUTANTS: every frame takes a piece ["a quick page"]; none does ["a slow page"]; one long frame makes a page a slow one ["one long frame"]; no frame at
+//   all beside a timer the browser holds back ["held back"]; a slow page asks for no timer ["its timers"]
+test("before the roll a slow page's frames take a piece each, a quick page's none; after it a late frame does, where no timer gets through", t => {
+  const run = (frame, rolled) => {   // `frame(i)`: how long the page's i-th frame is
+    let timers = 0;
+    let now = 0, turns = 0, next = null, id = 0; const real = [globalThis.setTimeout, globalThis.clearTimeout], clock = t.mock.method(performance, "now", () => now += .5), at = [];
+    Object.assign(globalThis, { setTimeout: () => (timers++, ++id), clearTimeout() {}, requestAnimationFrame: fn => { next = fn; return ++id; }, cancelAnimationFrame() { next = null; } });   // timers held back, frames served
+    try {
+      const a = page(); a._odds = Odds.ngHandOdds(a, K, ways.text, GRAPH, () => {}); a._drawAhead();
+      if (rolled) { a._takeAhead(); a.introDone = true; a.currentPos = seat(a); a._odds.changed(); }
+      for (let i = 0; i < 60 && next; i++) { const fn = next; next = null; now += frame(i); const from = now; fn(); if (now - from > 5) { turns++; at.push(now - from); } }
+      return { turns, timers, longest: Math.max(0, ...at), ready: a._odds.ready(0) };
+    } finally { [globalThis.setTimeout, globalThis.clearTimeout] = real; delete globalThis.requestAnimationFrame; delete globalThis.cancelAnimationFrame; clock.mock.restore(); }
+  };
+  const quick = run(() => 45), slow = run(() => 150), once = run(i => i === 3 ? 150 : 45), after = run(() => 60, true);
+  assert.deepEqual([quick.turns, quick.timers], [0, 0], "a quick page"); assert.deepEqual([once.turns, once.timers], [1, 0], "one long frame takes its one piece");
+  assert.ok(slow.timers > 3, `a slow page has its timers too: ${slow.timers}`); assert.ok(slow.turns > 5 && slow.longest <= 34, `a slow page: ${slow.turns} pieces, the longest ${slow.longest} ms`);
+  assert.ok(after.turns > 5 && after.ready, `held back: ${after.turns} pieces`);
+});
+
 test("a belt test as the page's first roll: its own budget and mark, summed for it", () => {
   const a = ahead(), pair = [a.maxMoves, a.aiSkill]; a._beltTest = { beltId: "blue", maxMoves: 14, pointsWin: .6, names: [] }; a._beltStarting = true; a.rollFromPosition(seat(a), false, "top"); a._beltStarting = false;
   assert.deepEqual([a.maxMoves, a._drawnMoves, a.aiSkill], [14, ...pair]); assert.equal(numbers(a), null, "not the early numbers"); a._odds.finish(0); assert.deepEqual(numbers(a), afresh(a));

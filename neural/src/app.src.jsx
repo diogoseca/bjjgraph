@@ -17533,7 +17533,8 @@ class Component extends DCLogic {
     // any commit/teardown consumes a staged exchange (rollFromPosition sets it AFTER this runs)
     this._stagedTech = null;
     this._waitingSubmission = null;
-    const el = this.optionsRef.current; if (el) { el.innerHTML = ""; el.style.pointerEvents = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.overflowX = "auto"; el.style.overflowY = "hidden"; el.style.webkitMaskImage = ""; el.style.maskImage = ""; el.style.justifyContent = "safe center"; el.removeAttribute("data-fade"); el.scrollLeft = 0; } this._trayStop(); this.clearLandCard(); this.optionIdxs = []; this._optionCards = []; this.setBeacon(null); this._dropCountdownEvent(); }
+    const el = this.optionsRef.current; if (el && this._optionCards?.length && this._handShown() && !el.hasAttribute("data-reader-pending")) { const { left, top, right, bottom } = el.getBoundingClientRect(); if (bottom > top) this._handBox = { left, top, right, bottom, at: window.innerWidth + "x" + window.innerHeight }; }   // `_onHand`
+    if (el) { el.innerHTML = ""; el.style.pointerEvents = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.overflowX = "auto"; el.style.overflowY = "hidden"; el.style.webkitMaskImage = ""; el.style.maskImage = ""; el.style.justifyContent = "safe center"; el.removeAttribute("data-fade"); el.scrollLeft = 0; } this._trayStop(); this.clearLandCard(); this.optionIdxs = []; this._optionCards = []; this.setBeacon(null); this._dropCountdownEvent(); }
   // "Decide 1…" IS THE HAND'S SENTENCE, so it cannot outlive the hand. Clicking another node mid
   // countdown stages a fresh board — clock held, bars back to full — and the owner met the old
   // window's last warning still on screen over it. `enterLand` already drops a stale announcer,
@@ -25929,6 +25930,9 @@ class Component extends DCLogic {
   }
   // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
   // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
+  // WHILE THE CARDS COME IT WAITS ONLY WHERE THEY LIE, OR ARE ABOUT TO (v1.430.1): anywhere else a press does at once what it always does.
+  // There were two rules: with the hand held hidden no press on the map did anything, and with the landing still waiting for its numbers
+  // or for a finish's choices (`_waitingSubmission`, no card on the table) every press did, the one meant for a card too, which closed the page.
   //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` while the article is laid out, for up to
   //    800 ms A HOLD: with the card, the article and the film all late, two in a row came to 1,487 ms, and to 1,549 on a computer slowed
   //    six times. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
@@ -25940,7 +25944,14 @@ class Component extends DCLogic {
   //    "Answer for Points" stands right of the open card, so the second click of a double click met the bare map and closed the
   //    page with the question. The map only: a move pressed in the row inside that half second plays, as it always did.
   _handHeld() { const r = this.optionsRef.current; return !!(r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")); }
-  _mapWaits() { return this._handHeld() || this._landTapGuard("land"); }
+  _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land"); }
+  /** The press is where the hand lies hidden (its row's own box), or, while the landing waits and the table is empty, where the last hand
+   *  lay: the next one is laid in the same box (to the pixel at 390x631 and 1280x800, for hands of 18 and 11 cards). A page that has shown
+   *  no hand yet, or a window of another size, has no such place, and its map takes every press. */
+  _onHand(e) {
+    const b = this._handHeld() ? this.optionsRef.current.getBoundingClientRect() : this._waitingSubmission && this._handBox;
+    return !!b && (!b.at || b.at === window.innerWidth + "x" + window.innerHeight) && e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom;
+  }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
   // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
@@ -26037,7 +26048,7 @@ class Component extends DCLogic {
       // could see (measured at 390x631: one move committed). `detail` is 0 for a key's click, which has no press.
       let waited = false;
       const late = (e) => {
-        if (e.type === "pointerdown") waited = this._handHeld();
+        if (e.type === "pointerdown") waited = this._handHeld() || !!this._waitingSubmission;
         if (waited && e.detail && [this._landEl, this.optionsRef.current].some((x) => x?.contains(e.target))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
         if (!this._rowsLate) return;
         if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
@@ -26118,7 +26129,7 @@ class Component extends DCLogic {
         this._lookEnd("map", true);
         if (looked && ptrs.size === 0) closing = true;
       }
-      if (ptrs.size === 0 && this._mapWaits()) closing = true;   // consumed whole, as those are (G0): a drag begun with it still pans
+      if (ptrs.size === 0 && this._mapWaits(e)) closing = true;   // consumed whole, as those are (G0): a drag begun with it still pans
       ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
       try { el.setPointerCapture(e.pointerId); } catch (err) {}
       if (ptrs.size === 2) {
@@ -26209,7 +26220,7 @@ class Component extends DCLogic {
         // had not moved was routed as a tap: on the bare map it closed the page and a roll under way (on v1.293.4 it took the
         // ladder's first step, the question: a fault older than BGCLOSE), on a node it opened that node. It ends the gesture
         // and presses nothing: the capture is released, the pointer forgotten, a pinch or a pan ended, as above and below.
-        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside && !this._mapWaits()) {
+        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside && !this._mapWaits(e)) {
           // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it", reversing the pane law's "on desktop a graph click
           // NEVER closes the pane"), U259 a (owner, 2026-12-07): A TAP ON THE MAP BESIDE THE DRAWER (a computer's: a phone's is
           // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it (but during a

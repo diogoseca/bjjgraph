@@ -80,8 +80,8 @@ test("hydrating every deck asks for new win chances a bounded number of times, a
   expect(restarts, "the burst did ask for new win chances").toBeGreaterThan(0)
   expect(restarts, `${restarts} restarts for ${shape} (ceiling ${ceiling})`).toBeLessThanOrEqual(ceiling)
   expect(settled.length, "the hand shows values").toBeGreaterThan(0)
-  // the settled values ARE those of a sum begun anew: the roll's own revision is part of its record, so a new one starts it over
-  const rests = await page.evaluate(() => { const a = (window as any).__neural; a._gameValueRollRevision = (a._gameValueRollRevision || 0) + 1; a._odds.changed(); a.refreshChoiceValues(); return a._odds.busy() })
+  // the settled values ARE those of a sum begun anew: another opponent, and then the roll's own again, starts it over
+  const rests = await page.evaluate(() => { const a = (window as any).__neural; const own = a.aiSkill; a.aiSkill = own + 0.01; a._odds.changed(); a.aiSkill = own; a._odds.changed(); a.refreshChoiceValues(); return a._odds.busy() })
   expect(rests, "premise: it starts over").toBe(true)
   expect(await settledValues(page), "settled values equal those of a sum begun anew").toEqual(settled)
 })

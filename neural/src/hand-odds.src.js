@@ -346,6 +346,10 @@ const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14, NG_ODDS_LONGEST = 30;
 // A PAGE THAT IS BEHIND WITH ITS DRAWING LETS NO TIMER THROUGH (v1.430.1): the browser serves its late frames first. While the map opened on a
 // computer four times slower, 12 frames went by with 7 pieces. So a frame that comes this long after the last piece, in ms, takes the next along.
 const NG_ODDS_BEHIND = 50;
+// BEFORE THE PAGE'S FIRST ROLL ONLY A SLOW PAGE WORKS AHEAD (`_drawAhead`): a frame this long, in ms, takes a piece along, a shorter one
+// none, and from the second on the page is a slow one and works as it does after the roll's start. On a quick machine the sum is ready in
+// time from the roll's start, and its opening keeps its frames as they were.
+const NG_ODDS_SLOW = 100;
 
 /**
  * THE HAND'S NUMBERS FOR THE APP: one sum, kept in step with the roll and the player's record, and the words a card shows.
@@ -402,18 +406,26 @@ export function ngHandOdds(app, K, ways, graph, done) {
     const within = (ms, low, high) => Math.min(Math.max(ms, low), high);
     return globalThis.document?.hidden ? Infinity : app._waitingSubmission || app._againGo || !app._handNumbers?.() ? within(page, NG_ODDS_HURRY, NG_ODDS_LONGEST) : within(page / 3, NG_ODDS_BREATH, NG_ODDS_HURRY);
   };
+  let slow = 0;   // long frames seen before the first roll
+  const early = () => slow < 2 && !!app._ahead && !app.introDone;
   const breathe = () => {
-    if (timer) return;
-    const from = performance.now(), frames = globalThis.requestAnimationFrame;   // the page's turn begins
+    if (timer || late && early()) return;
+    let from = performance.now(); const frames = globalThis.requestAnimationFrame;   // the page's turn begins
     const turn = () => {
-      clearTimeout(timer); timer = 0; if (late) cancelAnimationFrame(late); late = 0;
+      clearTimeout(timer); if (late) cancelAnimationFrame(late); timer = late = 0;
       if (app.__ngDestroyed) return;
       safely(() => { if (dirty && !fits()) begin(0); dirty = false; if (steps) work(breath(performance.now() - from)); });
       if (steps) breathe(); else done();
     };
-    timer = setTimeout(turn);
-    const look = () => { if (performance.now() - from < NG_ODDS_BEHIND) late = frames(look); else { late = 0; turn(); } };
-    if (frames) late = frames(look);
+    const look = () => {
+      const now = performance.now(), ahead = early();
+      if (now - from >= (ahead ? NG_ODDS_SLOW : NG_ODDS_BEHIND)) { if (ahead) slow++; return turn(); }
+      if (ahead) from = now;   // each frame by itself
+      late = frames(look);
+    };
+    if (late) cancelAnimationFrame(late);
+    late = frames ? frames(look) : 0;
+    if (!late || !early()) timer = setTimeout(turn);
   };
   // A look that finds the sum still true answers the question a change had raised: what is read off it now is not on its way to change.
   const holds = later => { if (steps || !fits()) return false; dirty = false; return read.covers(age, later); };

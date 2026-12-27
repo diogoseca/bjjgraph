@@ -7,8 +7,11 @@ import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-ge
  *
  * G0. A press a moment too early never ends the roll. For up to 800 ms after a landing the new hand is held hidden while the
  *     article is laid out (`data-reader-pending`, app.src.jsx `_readerHold`). Hidden, it takes no press: the press went to the
- *     map behind it, where one press closes the page and files the roll. While the hand is held a press on the map or on a place
+ *     map behind it, where one press closes the page and files the roll. While the hand is held a press where the hand lies
  *     does nothing, judged at both ends of the press (`_mapWaits`). A drag pans, a pinch zooms, Esc closes, as ever.
+ *     v1.430.1, ONE RULE WHILE THE CARDS COME: the hand's place takes no press, also while a landing still waits for its win chances and
+ *     the table is empty (there it is the last hand's box: the next hand is laid in the same one); beside it the map does at once what
+ *     it always does. Until then the held hand made the whole map deaf, and the empty table made none of it.
  * G1. On a phone shorter than 844 px every answer of a question just taken up is on the screen, or, where the pane cannot hold the
  *     card, the card's top is at the pane's top. The card opened from y 514 whatever the phone, and its answers end at 716 to 895:
  *     at 390x631 only the first showed. The pane goes to the card in the press itself, so nothing moves afterwards. A phone of 844
@@ -26,7 +29,9 @@ import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-ge
  *
  * MUTANTS (tests/artifacts/neural_app_mutants.mjs, `fault2-*`), each red at its own claim:
  *   G0 hold-not-asked, at both sizes, and press-down-not-judged, lift-not-judged  → "the roll is still on, at its place and address"
- *      map-deaf-with-no-hand (the hold's mark alone asked, no card)               → "a press on a place opens it", the Principle
+ *      whole-map-waits (held), whole-map-waits-for-the-sum (waiting)              → "a press beside the hand… closes the page at once"
+ *      empty-table-not-asked, at both sizes, and box-of-the-empty-row             → "a press while waiting: the roll is still on, …"
+ *      old-box-kept, at both sizes (a hand's box outlives a turned phone)         → "after a resize the old box takes no press away …"
  *      finger-plays-the-hidden-card · enter-refused                               → "and no card was played by it" · "Enter on a card then plays it"
  *   G1 take-up-stays-put, take-up-by-the-700-line                                 → "each answer's four corners are on the screen"
  *      take-up-after-the-paint (the same scroll two frames late)                  → "the answers stand where they were first painted"
@@ -71,29 +76,35 @@ const firstCard = (page: Page) => page.evaluate(() => {
   const at = { x: Math.round(r.left + r.width / 2), y: Math.round(r.top + r.height / 2) }, e = document.elementFromPoint(at.x, at.y)
   return { ...at, map: e === a.canvas, card: !!e && c.contains(e), tech: c.getAttribute("data-tech") }
 })
-/** a point of the bare map, 14 px clear of every node and of every control */
-const bare = (page: Page) => page.evaluate(() => {
-  const a = (window as W).__neural, was = a._hover, ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
+type Box = { l: number; t: number; r: number; b: number }
+/** where the hand's row lies (with cards in it, or held hidden) */
+const rowBox = (page: Page): Promise<Box> => page.evaluate(() => { const r = (window as W).__neural.optionsRef.current.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom } })
+/** a point of the bare map, 14 px clear of every node and of every control; `beside` a box, or `within` one (there 4 px clear, and 16 below
+ *  the box's top: an empty row is a strip of 16 px at the hand's top edge) */
+const bare = (page: Page, o: { within?: Box; beside?: Box } = {}) => page.evaluate(({ within: I, beside: O }) => {
+  const a = (window as W).__neural, was = a._hover, d = I ? 4 : 14, ring = [[0, 0], [d, 0], [-d, 0], [0, d], [0, -d]], q = I ? 5 : 13
+  const lies = (x: number, y: number, b: Box, by: number) => x >= b.l - by && x <= b.r + by && y >= b.t - by && y <= b.b + by
   try {
-    for (let y = 46; y < innerHeight - 30; y += 13) for (let x = innerWidth - 24; x >= 20; x -= 13)
-      if (ring.every(([dx, dy]) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return document.elementFromPoint(x + dx, y + dy) === a.canvas && (!a._hover || a._hover.idx < 0) })) return { x, y }
+    for (let y = I ? Math.ceil(I.t) + 16 : 46; y < (I ? I.b - 6 : innerHeight - 30); y += q) for (let x = innerWidth - 24; x >= 20; x -= q)
+      if ((!I || lies(x, y, I, -6)) && (!O || !lies(x, y, O, 6)) && ring.every(([dx, dy]) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return document.elementFromPoint(x + dx, y + dy) === a.canvas && (!a._hover || a._hover.idx < 0) })) return { x, y }
     return null
   } finally { a._hover = was }
-})
-/** a point of the map where a press picks a place */
-const placeOn = (page: Page, other = false) => page.evaluate((other) => {
+}, o)
+/** a point of the map where a press picks a place; `beside` a box */
+const placeOn = (page: Page, other = false, beside?: Box) => page.evaluate(({ other, O }) => {
   const a = (window as W).__neural, r = a.canvas.getBoundingClientRect(), k = a.W / a.cam.vw, ly = a._LY || ((n: W) => n.y), was = a._hover
   try {
     for (const n of a.nodes) {
       const x = r.left + (n.x - a.cam.cx) * k + a.W / 2, y = r.top + (ly(n) - a.cam.cy) * k + a.H / 2
       if (x < 14 || y < 46 || x > innerWidth - 14 || y > innerHeight - 14 || document.elementFromPoint(x, y) !== a.canvas) continue
+      if (O && x >= O.l - 6 && x <= O.r + 6 && y >= O.t - 6 && y <= O.b + 6) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       const i = a._hover ? a._hover.idx : -1
       if (i >= 0 && !(other && (i === a.currentPos || i === a.nodes[a.currentPos]?.pi))) return { x, y }   // `other`: not the place stood on, nor its other half
     }
     return null
   } finally { a._hover = was }
-}, other)
+}, { other, O: beside })
 /** from here on every article is kept back, and the hold's clock stops when a hand is held; the returned call lets both go */
 async function holdNext(page: Page) {
   let free!: () => void
@@ -117,22 +128,42 @@ async function holdNext(page: Page) {
 async function until(page: Page, j: W, held: boolean, what: string) {
   await expect.poll(async () => { await j.advance(held ? 300 : 16); const s = await now(page); return s.cards > 0 && s.held === held && (held || s.shown > 0) }, { message: what, timeout: 45_000, intervals: [20] }).toBe(true)
 }
-/** a roll under way at Mount, a transition onto a position played, and the next hand dealt and held; `during` runs while the move is in flight */
-async function heldAfterMove(page: Page, during?: () => Promise<void>) {
-  const j = journey(page)
-  await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
-  const letGo = await holdNext(page), was = await now(page)
+/** a transition onto another position is played from the hand on the table */
+async function moveOn(page: Page, j: W) {
   await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
   const move = await page.evaluate(() => { const a = (window as W).__neural
     const lands = (o: W) => { try { return a._tableLanding(a._actOf(o), a.playerRole, o.idx, a.currentPos) } catch { return -1 } }
     return (a._optList || []).filter((o: W) => a.nodes[o.idx].ty === "transitions" && lands(o) !== a.currentPos && a.nodes[lands(o)]?.ty === "positions").map((o: W) => a.nodes[o.idx].t as string).sort()[0] })
   expect(move, "premise: a transition onto another position is dealt").toBeTruthy()
   await j.pick(move)
-  if (during) await during()
+}
+/** a roll under way at Mount, a transition onto a position played, and the next hand dealt and held; `during` runs while the move is in
+ *  flight, and is given where the last hand lay */
+async function heldAfterMove(page: Page, during?: (last: Box) => Promise<void>) {
+  const j = journey(page)
+  await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
+  const letGo = await holdNext(page), was = await now(page), last = await rowBox(page)
+  await moveOn(page, j)
+  if (during) await during(last)
   await until(page, j, true, "premise: the next hand is dealt, and held")
   const s = await now(page)
   expect([s.stands !== was.stands, s.roam, s.played, s.shown], "premise: a new place, the roll under way, no card on the screen").toEqual([true, false, true, 0])
   return { j, letGo, s }
+}
+/** a roll under way at Mount, a transition onto a position played, and the landing waiting for its win chances: no card on the table.
+ *  `last` is where the last hand lay; `letGo` gives the sum back, and the hand is dealt. The app's pumped clock has no time to wait in
+ *  (`_waitForOdds`), so for this one landing the page is not told that it is a test */
+async function waitingAfterMove(page: Page) {
+  const j = journey(page)
+  await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
+  const was = await now(page), last = await rowBox(page)
+  await page.evaluate(() => { const w = window as W, a = w.__neural, ready = a._odds.ready, test = a.isTest
+    a._odds.ready = () => false; a.isTest = () => !!a._waitingSubmission; w.__sum = () => { a._odds.ready = ready; a.isTest = test; a._oddsLanding?.() } })
+  await moveOn(page, j)
+  await expect.poll(async () => { await j.advance(300); return page.evaluate(() => !!(window as W).__neural._oddsLanding) }, { message: "premise: the landing waits for its win chances", timeout: 45_000, intervals: [20] }).toBe(true)
+  const s = await now(page)
+  expect([s.stands !== was.stands, s.roam, s.played, s.cards], "premise: a new place, the roll under way, no card on the table").toEqual([true, false, true, 0])
+  return { j, s, last, letGo: () => page.evaluate(() => (window as W).__sum()) }
 }
 /** the roll goes on: the same place and address, and the hand arrives */
 async function goesOn(page: Page, j: W, was: Awaited<ReturnType<typeof now>>, letGo: () => Promise<void>, what: string) {
@@ -176,10 +207,10 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     expect([c.roam, c.address, c.cards], "control: a press on the bare map after the hold closes the page").toEqual([true, "/", 0])
   })
 
-  test("a press begun before the hand is dealt and ended while it is held does nothing", async ({ page }) => {
+  test("a press begun before the hand is dealt and ended while it is held, on the hand's place, does nothing", async ({ page }) => {
     const h = await hand(page, size.touch)
     let at: At | null = null
-    const { j, letGo, s } = await heldAfterMove(page, async () => { at = await bare(page); expect(at, "premise: a bare point of the map").not.toBeNull(); await h.down(at!) })
+    const { j, letGo, s } = await heldAfterMove(page, async (last) => { at = await bare(page, { within: last }); expect(at, "premise: a bare point of the map where the hand lies").not.toBeNull(); await h.down(at!) })
     await h.up()
     await goesOn(page, j, s, letGo, "a press that ends while held")
   })
@@ -204,7 +235,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     expect(await page.evaluate((n) => (window as W).__neural.beats.slice(n).filter((b: W) => b.beat === "commit").length, beats), "Enter on a card then plays it").toBe(1)
   })
 
-  test("browsing: a place pressed while another place's hand is held opens nothing; after the hold it opens", async ({ page }) => {
+  test("browsing: a place pressed beside another place's held hand opens at once", async ({ page }) => {
     const j = journey(page), h = await hand(page, size.touch)
     await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown")
     await page.keyboard.press("Escape"); await j.advance(3000)
@@ -212,16 +243,14 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     expect(first, "premise: a place on the map").not.toBeNull()
     await h.down(first!); await h.up()
     await until(page, j, true, "premise: the place is staged, its hand held")
-    const s = await now(page), other = await placeOn(page, true)
+    const s = await now(page), other = await placeOn(page, true, await rowBox(page))
     expect([s.roam, s.played], "premise: a place being read, no move played").toEqual([false, false])
-    expect(other, "premise: another place on the map").not.toBeNull()
+    expect(other, "premise: another place on the map, beside the hand").not.toBeNull()
     await h.down(other!); await h.up(); await j.advance(300)
     const e = await now(page)
-    expect([e.address, e.stands], "the place pressed while the hand was held did not open").toEqual([s.address, s.stands])
-    await letGo(); await until(page, j, false, "the hand arrives"); await j.advance(1500)
-    const again = await placeOn(page, true); expect(again, "premise: another place, after the hold").not.toBeNull()
-    await h.down(again!); await h.up(); await j.advance(300)
-    expect((await now(page)).address, "control: after the hold a press on another place opens it").not.toBe(s.address)
+    expect([e.address !== s.address, e.address !== "/", e.stands !== s.stands], "the place pressed beside the held hand opens at once").toEqual([true, true, true])
+    await letGo(); await until(page, j, false, "its hand arrives")
+    expect([(await now(page)).address, (await now(page)).stands], "and it is the one that stays").toEqual([e.address, e.stands])
   })
 
   // at a computer's size: on a phone a Principle's page leaves no place on the map to press
@@ -252,6 +281,57 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     await h.down(node!); await h.up(); await j.advance(300)
     const t = await now(page)
     expect([t.roam, t.address !== "/"], "a press on a place opens it").toEqual([false, true])
+  })
+})
+
+for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: false }, SIZES[1]]) test.describe(`G0, while the cards come, ${size.name}`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch })
+
+  test("a press beside the hand while it is held closes the page at once, and nothing of it comes back", async ({ page }) => {
+    const { j, letGo } = await heldAfterMove(page), h = await hand(page, size.touch), at = await bare(page, { beside: await rowBox(page) })
+    expect(at, "premise: a bare point of the map beside the hand").not.toBeNull()
+    await h.down(at!); await h.up(); await j.advance(300)
+    const s = await now(page)
+    expect([s.roam, s.address, s.cards], "a press beside the hand closes the page at once").toEqual([true, "/", 0])
+    await letGo(); await j.advance(2500)
+    const e = await now(page)
+    expect([e.roam, e.address, e.cards], "and it stays closed when the hold would have ended").toEqual([true, "/", 0])
+  })
+
+  test("the landing still waits for its win chances, the table empty: a press where the hand will lie does nothing, and the hand comes there", async ({ page }) => {
+    const { j, letGo, s, last } = await waitingAfterMove(page), h = await hand(page, size.touch), at = await bare(page, { within: last })
+    expect(at, "premise: the map lies under a part of the hand's place").not.toBeNull()
+    await h.down(at!); await h.up()
+    let e = await now(page)
+    expect([e.roam, e.address, e.stands, e.states], "a press while waiting: the roll is still on, at its place and address").toEqual([false, s.address, s.stands, s.states])
+    await letGo(); await until(page, j, false, "the hand arrives"); await j.readerLayoutSettled()
+    e = await now(page)
+    expect([e.roam, e.stands], "and the roll with it").toEqual([false, s.stands])
+    const row = await rowBox(page)
+    expect([row.l, row.t, row.r, row.b].map(Math.round), "the hand lies where the last one lay").toEqual([last.l, last.t, last.r, last.b].map(Math.round))
+  })
+
+  test("the landing still waits for its win chances: a press beside the hand's place closes the page at once, and no hand comes after it", async ({ page }) => {
+    const { j, letGo, last } = await waitingAfterMove(page), h = await hand(page, size.touch), at = await bare(page, { beside: last })
+    expect(at, "premise: a bare point of the map beside the hand's place").not.toBeNull()
+    await h.down(at!); await h.up(); await j.advance(300)
+    const s = await now(page)
+    expect([s.roam, s.address, s.cards], "a press beside the hand's place closes the page at once").toEqual([true, "/", 0])
+    await letGo(); await j.advance(2500)
+    const e = await now(page)
+    expect([e.roam, e.address, e.cards], "and no hand is laid down on the closed page").toEqual([true, "/", 0])
+  })
+
+  test("the landing waits, and the window has changed its size: the last hand's box is no place of a hand any more, a press there closes the page", async ({ page }) => {
+    const { j, last } = await waitingAfterMove(page), h = await hand(page, size.touch)
+    // a phone turned on its side, a window made lower
+    await page.setViewportSize(size.touch ? { width: size.height, height: size.width } : { width: size.width - 160, height: size.height - 90 }); await j.advance(600)
+    expect((await now(page)).cards, "premise: it still waits").toBe(0)
+    const at = await bare(page, { within: last })
+    expect(at, "premise: the map lies under a part of the old box").not.toBeNull()
+    await h.down(at!); await h.up(); await j.advance(300)
+    const s = await now(page)
+    expect([s.roam, s.address], "after a resize the old box takes no press away from the map").toEqual([true, "/"])
   })
 })
 
