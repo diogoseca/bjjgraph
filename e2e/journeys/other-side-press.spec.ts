@@ -106,11 +106,14 @@ for (const v of VIEWS) test.describe(`${v.width}x${v.height}, ${v.touch ? "touch
     const j = journey(page)
     await j.boot("/")
     const got: string[] = [], points = [[0, 0], ...Array.from({ length: 8 }, (_, k) => [Math.cos(k * Math.PI / 4), Math.sin(k * Math.PI / 4)])]
+    let left = true   // the page is fresh, or a press closed it: a roll of the page's own beginning; else one more from the held board
     for (const [k, [dx, dy]] of points.entries()) {
-      const side = SIDES[k % 2], { other: o } = await dealt(page, j, side, k > 0)
+      if (left && k) await j.boot("/")
+      const side = SIDES[k % 2], { other: o } = await dealt(page, j, side, !left)
       await press(page, v.touch, o.x + dx * o.r * 0.9, o.y + dy * o.r * 0.9)
       await j.advance(300)
       const s = await now(page)
+      left = s.roam
       if (s.path !== `/Positions/${PLACE}/${other(side)}` || !s.held) got.push(`${side}, (${dx.toFixed(2)}, ${dy.toFixed(2)}) of ${o.r.toFixed(1)} px: ${JSON.stringify(s)}`)
     }
     expect(got, `none of ${points.length} presses on the disc leaves the roll`).toEqual([])
