@@ -631,7 +631,9 @@ for (const touch of [true, false]) {
         return null
       })
       expect(cut, "premise: at a goal of 10 the plan takes one card of a place that owes more").not.toBeNull()
-      // a fourth card comes due there (the reader's record): the place owes 4, the plan asked 1
+      // a fourth card comes due there: the place owes 4, the plan asked 1. Missed yesterday, like its other three (v1.431.0; the reader's was
+      // 20 days old): then it owes as much as the place the plan passed over, at a higher price a card, and the next round deals it first
+      // on any graph. With the old card the two were so near that the turned sides changed which came first
       const owes = await page.evaluate(async (seat) => {
         const a = (window as W).__neural, day = a._epochDay()
         await a.hydrateDeck(seat)
@@ -639,7 +641,7 @@ for (const touch of [true, false]) {
           const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
           if (n >= 4) break
           if (a.srs[seat][qh]) continue
-          a.srs[seat][qh] = [day - 20, 7, day - 27]
+          a.srs[seat][qh] = [day, 1, day - 1]
           a._paintPractice(a._session)
           // (a question that stands in two decks is asked in one: the app may owe this one at another place, and then it is not the fourth)
           if (![...(a._session.owedAt?.get(seat)?.values() || [])].flat().includes(qh)) delete a.srs[seat][qh]
