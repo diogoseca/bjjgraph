@@ -100,13 +100,15 @@ class Emitter(unittest.TestCase):
                         "Transitions/100% Sweep/Attacker.md": "x", "Positions/Side Control.md": "x"})
         public = folder("redirects-public-")
         rr = importlib.import_module("regenerate_redirects")
-        saved = (rr.CONTENT_DIR, rr.PUBLIC_DIR, rr.OUTPUT, rr.AUTHORED_REDIRECTS)
+        saved = (rr.CONTENT_DIR, rr.PUBLIC_DIR, rr.OUTPUT, rr.AUTHORED_REDIRECTS, rr.PAGE_ADDRESSES)
         try:
             rr.CONTENT_DIR, rr.PUBLIC_DIR, rr.OUTPUT = content, public, public / "_redirects"
             rr.AUTHORED_REDIRECTS = content / "none"
+            rr.PAGE_ADDRESSES = public / "page_addresses.json"
+            rr.PAGE_ADDRESSES.write_text('{"moved": {}}')
             rr.main()
         finally:
-            rr.CONTENT_DIR, rr.PUBLIC_DIR, rr.OUTPUT, rr.AUTHORED_REDIRECTS = saved
+            rr.CONTENT_DIR, rr.PUBLIC_DIR, rr.OUTPUT, rr.AUTHORED_REDIRECTS, rr.PAGE_ADDRESSES = saved
         rules = sorted((public / "_redirects").read_text().splitlines())
         self.assertEqual(rules, ["/positions/side-control /Positions/Side-Control 301",
                                  "/transitions/100-percent-sweep /Transitions/100-percent-Sweep 301"])

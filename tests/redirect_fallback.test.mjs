@@ -247,7 +247,8 @@ const HOST_FILES = new Set([
   "/Positions.html", "/Positions/index.html", FLAT + ".html", FLAT + "/index.html", FLAT + "/Top.html",
   "/Learning/Caf\u00e9.html", "/Learning/Caf\u00e9/index.html",
   FOLDER_ONLY + "/index.html",
-  ...NEW_PAGES.flatMap((page) => [page + ".html", page + "/index.html"]),
+  // A page at the root (/terms, a move's target since v1.430.4) has no folder: only the pages below have one.
+  ...NEW_PAGES.flatMap((page) => [page + ".html", ...(page.lastIndexOf("/") > 0 ? [page + "/index.html"] : [])]),
 ]);
 
 // Pages' asset server on HOST_FILES: the four-case table of the slash forms, measured on the live host.
