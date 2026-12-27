@@ -280,8 +280,8 @@ const NG_SETTINGS_UI_BUILD = ${JSON.stringify(SETTINGS_UI_BUILD)};
 /* ---- begin app.src.jsx (patched) ---- */
 ${app}
 /* ---- end app.src.jsx ---- */
-// The runtime receives these existing laws by reference; no duplicate main solver.
-const NG_GAME_VALUE_KNOWLEDGE = { ngKnowledgeExplainMove, ngKnowledgeExplainEscape };
+// The hand's win chances (app/hand-odds.js) use the app's own probability rules, by reference (game-bundles.mjs checks the list).
+const NG_HAND_ODDS_KNOWLEDGE = { ngKnowledgeSharpAfter, ngKnowledgeOutcomeWeights, ngKnowledgeSkew, ngKnowledgeRulesetTable, ngKnowledgeOpponentDefenseKey, ngKnowledgeOpponentWeights };
 Component.prototype._fetchGameplanStudyHost = async function(attempt, { onState }) {
   const ownerStamp = this._progressOwnerStamp, generation = this._gameStudyGeneration || 0;
   const isCurrent = () => !this.__ngDestroyed && this._progressCurrent()
@@ -472,6 +472,12 @@ await build({
 await build({
   entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
+});
+
+// The belt lessons and the collection, drawn (v1.429.0): asked for when Master the game first opens (`_ensureCorridor`), never on boot.
+await build({
+  entryPoints: [R("src/challenge-corridor.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/corridor.js"), logLevel: "info",
 });
 
 // Independent article renderer: requested on reading intent or after the real first hand.

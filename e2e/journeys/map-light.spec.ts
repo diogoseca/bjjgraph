@@ -135,7 +135,7 @@ async function rolled(page: Page, touch: boolean, beforeNavigate?: (p: Page) => 
   // named "Short Choke from Gift Wrap" 11 px left of Mount's orbs (PR #454's shard, once; here 100 of 100 with the CPU
   // throttled 6x, 0 of 200 without; the band, the camera and every block the names avoid were the same). Every test here
   // starts from the hand as a player who has not touched it sees it: sorted.
-  await expect(page.locator("[data-choice-value-status]").first(), "premise: the hand's win chances landed and it sorted itself").toHaveText("Sorted by win chance", { timeout: 30_000 })
+  await expect(page.locator("[data-choice-value-status]").first(), "premise: the hand came with its win chances, sorted").toHaveText("Sorted by win chance", { timeout: 30_000 })
   await dismissReward(page, touch)
   expect(await page.evaluate(() => ((window as W).__neural.rollLog || [])[0]?.key), "premise: the roll started at Mount, top").toBe("Mount|Top")
   expect(await page.evaluate(() => !!(window as W).__neural.paused), "premise: the roll is live").toBe(false)

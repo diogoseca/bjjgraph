@@ -108,6 +108,7 @@ const BANNED_ON_BOOT = [
   /\/game-model\.worker\.js(\?|$)/,
   /\/game-worker-core-[0-9a-f]{64}\.js(\?|$)/,
   /\/choice-values\.js(\?|$)/,
+  /\/corridor\.js(\?|$)/,   // v1.429.0: the belt lessons drawn, when Master the game first opens
   /\/gameplan\.js(\?|$)/,
   /\/game-study\.js(\?|$)/,
   /\/game-study\.worker\.js(\?|$)/,
@@ -137,9 +138,9 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
     }
   })
   // THE PAGE STAMPS ITS OWN FIRST HAND (v1.207.7). `frozen` below flips when Playwright NOTICES the
-  // card, a poll later than the card attached, and the full game starts its deferred value modules
-  // one frame after the hand (`_ensureGameValues`: rAF, then a task). Those requests landed in that
-  // gap and read as "before the hand". A MutationObserver fires before that frame, on the page's
+  // card, a poll later than the card attached, and what waits for the first hand starts one frame
+  // after it (`_afterFirstHand`: rAF, then a task). Those requests landed in that gap and read as
+  // "before the hand". A MutationObserver fires before that frame, on the page's
   // own clock, which is also the clock of its resource timing.
   await page.addInitScript(() => {
     performance.setResourceTimingBufferSize(4000)

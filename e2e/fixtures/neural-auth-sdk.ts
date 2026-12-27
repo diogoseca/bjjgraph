@@ -117,7 +117,6 @@ export async function installNeuralAuthSDK(page: Page) {
 // the DSL catch-all. The actual owner host and emitted SSG auth facade still run.
 export async function beforeNeuralAuthNavigate(page: Page) {
   await installNeuralAuthSDK(page)
-  await page.route(/\/app\/game-values\.js(?:\?|$)/, route => route.abort('failed'))
 }
 
 /** `decksHeld`: the boot holds the deck manifest back on purpose, so "ready" is everything but it */

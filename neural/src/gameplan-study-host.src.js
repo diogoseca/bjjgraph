@@ -17,9 +17,7 @@ const messages = {
 };
 
 export function ngGameplanStudyLiveBusy(app) {
-  return !!(app._gameValueLoading || app._choiceValueQueued ||
-    ["scheduled", "loading", "preparing"].includes(app._gameValueState) ||
-    app._choiceValues?.snapshot?.()?.status === "pending");
+  return !!app._odds?.busy();   // the hand's own win chances come first (hand-odds.src.js)
 }
 
 /** Deferred construction is inert. Root supplies authoritative input identities,

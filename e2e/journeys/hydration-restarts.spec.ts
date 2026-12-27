@@ -1,31 +1,22 @@
 import { expect, test } from "@playwright/test"
-import { journey } from "../dsl"
+import { handNumbersIn, journey } from "../dsl"
 
 /**
- * DECK HYDRATION RESTARTS THE WIN-CHANCE SOLVE ONCE PER BURST, NOT ONCE PER DECK (FGHYD1).
+ * DECK HYDRATION ASKS FOR NEW WIN CHANCES ONCE PER BURST, NOT ONCE PER DECK (FGHYD1).
  *
- * Every deck that lands changes the solve's input (`deckReady` is part of the request), and each
- * one used to cancel the running solve and post a new one: hydrating the corpus with a hand on
- * screen (game-knowledge.spec.ts's `soloDeck`) restarted it per deck, and those four tests went from
- * ~13 s to ~70 s on CI. `_residencyChanged` now restarts on a burst's first deck, once when it settles,
- * and once per NG_RESIDENCY_MAX_HOLD_MS while it streams.
+ * A deck that lands can change the hand's win chances (a deck counts only once its cards are in), and each one used to restart
+ * the sum: hydrating the corpus with a hand on screen restarted it 2,893 times for 2,896 decks (measured 2026-10-01, when a solver
+ * in a Worker did it, and four journeys went from ~13 s to ~70 s on CI). `_residencyChanged` asks on a burst's first deck, once when
+ * it settles, and once per NG_RESIDENCY_MAX_HOLD_MS while it streams.
  *
- * WHAT IS COUNTED: the `snapshot` and `evaluate` messages the page posts to a Worker, from its first
- * script on. It is the transport, not the app's own bookkeeping, so a second restart path cannot
- * hide from it. A restart is a SNAPSHOT: the residency changed, so the new request needs a new one.
- * Measured before the fix (2026-10-01, dev 55c238ade, 2,896 decks): 2,893 snapshots but only 2-5
- * evaluates, because each restart was cancelled before its evaluate was ever posted. So counting
- * evaluates alone would have reported the bug as healthy.
+ * WHAT IS COUNTED: the calls that tell the sum its record may have changed (`_odds.changed`, hand-odds.src.js), from a wrapper around
+ * it: every path that restarts it goes through there, whatever the coalescer's own bookkeeping says.
  *
- * NO VALUE CHANGES: the values that settle after the burst must equal a fresh solve of the same
- * state (a control restart with nothing else changed), read off the cards the app rendered.
+ * NO VALUE CHANGES: the values that settle after the burst must equal those of a sum begun anew for the same state, unrounded.
  *
- * Mutants, recorded 2026-10-01 on the built bundle (dev a7bc58ce4), all killed:
- *   - restarting per deck (the pre-fix `_onDeckHydrated`)  -> 2,852 restarts OUTSIDE the coalescer;
- *   - the knowledge notice not routed to the coalescer      -> 2,896 OUTSIDE;
- *   - the option-odds refresh not held                      -> 27 OUTSIDE;
- *   - the same-key drill panel not held                     -> 25 OUTSIDE;
- *   - the coalescer itself restarting on every arrival      -> 2,886 snapshots against a ceiling of 32.
+ * Mutants, recorded 2026-10-01 on the bundle of that day (dev a7bc58ce4), all killed: restarting per deck (2,852 restarts OUTSIDE the
+ * coalescer) · the knowledge notice not routed to it (2,896 OUTSIDE) · the option-odds refresh not held (27 OUTSIDE) · the same-key
+ * drill panel not held (25 OUTSIDE) · the coalescer itself restarting on every arrival (2,886 against a ceiling of 32).
  *
  * THE CEILING IS COUNTED IN BURSTS, NOT IN SECONDS (FGHYD2). The first ceiling, 4 + ceil(ms / 2000),
  * assumed the decks arrive as ONE stream. Often they do not, even locally: 19 of 40 local runs had a
@@ -45,34 +36,20 @@ import { journey } from "../dsl"
  * the same SLACK as above. Every pre-fix path restarted beside the coalescer, not through it.
  */
 
-const COUNT = () => {
-  const w = window as any
-  w.__wm = { evaluate: 0, snapshot: 0 }
-  const post = Worker.prototype.postMessage
-  Worker.prototype.postMessage = function (this: Worker, msg: any, ...rest: any[]) {
-    if (msg && (msg.op === "evaluate" || msg.op === "snapshot")) w.__wm[msg.op]++
-    return (post as any).call(this, msg, ...rest)
-  } as any
-}
-const status = (page: any) => page.evaluate(() => (window as any).__neural?._choiceValues?.snapshot()?.status || "none")
-// polled WITH its reasons, so a red names why the values did not settle: the controller's reason,
-// then the runtime's state and reason (FGHYD2: one local red ended "unavailable" and said nothing more)
-const statusWhy = (page: any) => page.evaluate(() => {
-  const a = (window as any).__neural, s = a?._choiceValues?.snapshot()
-  return [s?.status || "none", s?.reason, a?._gameValueState, a?._gameValueReason].map((x) => x || "-").join(" | ")
-})
 const settledValues = async (page: any) => {
-  await expect.poll(() => statusWhy(page), { timeout: 120_000, message: "Win chance values settle (status | reason | game-value state | its reason)" }).toMatch(/^(ready|bounded) \|/)
-  return page.locator('[data-choice-group="you"] [data-choice-win]').allTextContents()
+  await handNumbersIn(page)
+  return page.evaluate(() => { const a = (window as any).__neural; return a._optList.map((o: any) => o.node.id + " " + a._handNumbers().cards.get(o).win) }) as Promise<string[]>
 }
 
-test("hydrating every deck restarts the solve a bounded number of times, and the values equal a fresh solve", async ({ page }) => {
+test("hydrating every deck asks for new win chances a bounded number of times, and the values equal a sum begun anew", async ({ page }) => {
   test.setTimeout(300_000)
   const j = journey(page)
-  await j.boot("/", { beforeNavigate: async (p: any) => { await p.addInitScript(COUNT) } })
+  // for somebody who knows something: only then does a deck that lands count at all (`record`, hand-odds.src.js)
+  await j.boot("/", { initialState: { v: 2, prep: { "Mount|Top": 5, "Side Control|Top": 3 } } })
   await j.land("Mount Top")
   await settledValues(page)
-  const counts = () => page.evaluate(() => ({ ...(window as any).__wm, coalesced: (window as any).__neural._residencyStats?.restarts || 0 }))
+  await page.evaluate(() => { const w = window as any, odds = w.__neural._odds, changed = odds.changed; w.__asked = 0; odds.changed = () => { w.__asked++; changed() } })
+  const counts = () => page.evaluate(() => ({ asked: (window as any).__asked as number, coalesced: (window as any).__neural._residencyStats?.restarts || 0 }))
   const start = await counts()
   // arrival times come from `_onDeckHydrated`, the event the coalescer is fed by, never from the
   // coalescer itself: a mutant that bypasses it must not be able to move the bound it is held to
@@ -86,7 +63,7 @@ test("hydrating every deck restarts the solve a bounded number of times, and the
   })
   const settled = await settledValues(page)
   const end = await counts()
-  const restarts = end.snapshot - start.snapshot, evaluates = end.evaluate - start.evaluate
+  const restarts = end.asked - start.asked
   const coalesced = end.coalesced - start.coalesced, outside = restarts - coalesced
   // coverage: the burst really happened (a positive count, never "no restarts because nothing landed")
   expect(hydrated, "the corpus hydrated with a hand on screen").toBeGreaterThan(1000)
@@ -99,16 +76,12 @@ test("hydrating every deck restarts the solve a bounded number of times, and the
   const ceiling = 2 * bursts + Math.floor(streamMs / MAX_HOLD_MS) + SLACK
   const shape = `${hydrated} decks in ${bursts} burst(s) over ${streamMs} ms, largest gap ${Math.round(Math.max(0, ...gaps))} ms`
   // names the path first: a restart that did not come through the coalescer is a new per-deck path
-  expect(outside, `${outside} solve restarts came from OUTSIDE the burst coalescer (${restarts} snapshots, ${coalesced} coalesced restarts; ${shape})`).toBeLessThanOrEqual(SLACK)
-  expect(restarts, `${restarts} solve restarts (snapshots) for ${shape} (ceiling ${ceiling})`).toBeLessThanOrEqual(ceiling)
-  expect(evaluates, `${evaluates} solves started for ${shape} (ceiling ${ceiling})`).toBeLessThanOrEqual(ceiling)
+  expect(outside, `${outside} restarts came from OUTSIDE the burst coalescer (${restarts} in all, ${coalesced} coalesced; ${shape})`).toBeLessThanOrEqual(SLACK)
+  expect(restarts, "the burst did ask for new win chances").toBeGreaterThan(0)
+  expect(restarts, `${restarts} restarts for ${shape} (ceiling ${ceiling})`).toBeLessThanOrEqual(ceiling)
   expect(settled.length, "the hand shows values").toBeGreaterThan(0)
-  expect(settled.every((v) => v !== "—"), "every card settled to a value").toBe(true)
-  // the settled values ARE a fresh solve's: restart once with nothing else changed and compare,
-  // waiting for that NEW request to settle (a fast solve can pass through "pending" unseen)
-  const req = () => page.evaluate(() => (window as any).__neural._choiceValues.snapshot()?.request?.requestId || null)
-  const was = await req()
-  await page.evaluate(() => (window as any).__neural._gameValueChanged("control-fresh-solve"))
-  await expect.poll(async () => (await req()) !== was && /^(ready|bounded)$/.test(await status(page)), { timeout: 120_000 }).toBe(true)
-  expect(await settledValues(page), "settled values equal a fresh solve of the same state").toEqual(settled)
+  // the settled values ARE those of a sum begun anew: the roll's own revision is part of its record, so a new one starts it over
+  const rests = await page.evaluate(() => { const a = (window as any).__neural; a._gameValueRollRevision = (a._gameValueRollRevision || 0) + 1; a._odds.changed(); a.refreshChoiceValues(); return a._odds.busy() })
+  expect(rests, "premise: it starts over").toBe(true)
+  expect(await settledValues(page), "settled values equal those of a sum begun anew").toEqual(settled)
 })

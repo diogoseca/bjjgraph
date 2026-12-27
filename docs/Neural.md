@@ -371,7 +371,7 @@ calmly. Only an in-roll opponent catch enables the vignette and defensive questi
 ### The hand
 
 `optionsFor` deals **every legal move** — origin-filtered (or a `deal_here` listing, wire `alsoFrom`) and role-filtered, uncapped — ranked by
-EDGE, then sorted ONCE by Win chance (§4). The order is otherwise **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
+EDGE, then laid down by Win chance (§4). The order is **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
 compares only stamped values (EDGE desc → odds desc → attempt% desc → name asc, unvalued last and
 never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
 deals the hand again; a place it lacks: a new roll on close.
@@ -488,29 +488,27 @@ the stamp, and `clearOptions` drops the line only if the stamp still stands.
 ## 4. Win chance — the number on every card
 
 **Win chance** is the chance you win this roll if you take this move and then keep choosing the
-best moves, against the game's own opponent, counting what you have studied: an MDP solved in a
-deferred worker (`game-model.worker.js`; mechanics under `static/neural/mdp/`) over the LIVE rules —
-seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdict, `opponentDefend`. Objective `max-win/min-loss/min-nontermination`. Practice moves odds and forward
-value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
+best moves, against the game's own opponent, counting what you have studied. `neural/src/hand-odds.src.js`
+works it out on the page, in slices of a few ms, over the LIVE rules (seats, gi/no-gi, move counter, momentum,
+sharpness, question penalty, belt verdict, `opponentDefend`), and it is ready before the hand is dealt. Practice
+moves odds and forward value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the
+numbers. The game plan's study keeps the MDP solver (`game-study.worker.js`, `static/neural/mdp/`);
+`tests/hand_odds.test.mjs` holds the two to one answer.
 
-- **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
-  **Win %**, whole numbers, no percent sign. Certified intervals and
-  endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
-  submission entry prints **Works**, the follow-up finish chance, never the step's
-  100%. The best card is **Suggested** (certified) or **Recommended** (exact).
-  The tooltip keeps the decomposition
+- **Card**: equal score columns under small labels **Move % / Works % / Submit % / Escape %** and
+  **Win %**, with whole-number values and no repeated percent sign. A stale value reads “52…” and is
+  announced “…, updating”. A submission entry prints **Works**, the follow-up finish chance, never the
+  certain step's 100%. The best card is **Suggested**.
+  The tooltip keeps the engine's decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
-- **Order**: dealt by EDGE, **sorted once** by Win chance when all have one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. They slide
-  0.25 s (`_slideCards`); no press plays for 0.5 s (`_handTakes`). Then
-  "Sorted by win chance", or that sort offered.
+- **Order**: laid down **sorted by Win chance**, ties in dealt (EDGE) order, and it never re-sorts itself: when
+  the numbers change the cards keep their places, and "Sorted by win chance" becomes that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
 - **Current Win**: the film's seat row reads chrome's `currentWinView()` (`{text, handId}`, "—"
-  when blank), published by `_publishWinView` after the all-values gate; no second solve or
-  formatter. No win bar (WINBAR3): the suggested card's Win % is the state's.
-- **"—"** keeps the move playable: pending, failed, or over admission (40k states, 400k branches,
-  10 s build, 15 s solve). Values follow the first hand.
+  when blank), off the same sum. No win bar (WINBAR3): the suggested card's Win % is the state's.
+- **"—"** keeps the move playable. A landing waits for its sum at most `NG_ODDS_WAIT_MS`; without it (late,
+  or the file missing: `hand_odds_late`, `hand_odds_missing`) the hand lies as dealt, and stays so.
 
 EDGE (`cal.ev`) is no longer printed: it is the dealt order, FLOW's feature and the opponent's
 tie-break. The wire

@@ -1,5 +1,4 @@
 import { expect, test, type Page } from "@playwright/test"
-import { handTakes } from "../dsl"
 
 /**
  * A MAP THAT IS COVERED IS NOT DRAWN. What covers it is a box over the whole page, whose ground dims the map: the menu's boxes, a legal
@@ -122,7 +121,7 @@ test.describe("a hand dealt anew under the cover", () => {
     test("a move landed under a box: the box gone, the cards of its place are what is lit", async ({ page }) => {
       // (one card by its name, never the first: which is first hangs on whether the hand has sorted itself, and most passes land in Side Control,
       // which deals all it lists: there a map that lights the whole list is right. The press is on the card's name, clear of a film's Play)
-      await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); await handTakes(page); const from = (await lines(page)).here
+      await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); const from = (await lines(page)).here
       await page.locator('[data-tech="Half Guard to Quarter Guard"] .ng-choice-title-button').click(); await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
       await page.evaluate(() => (window as unknown as W).__neural.openLegal("contact"))
       await page.waitForFunction((from) => { const a = (window as unknown as W).__neural; return !a.activeMove && a.currentPos !== from && document.querySelector('[data-choice-group="you"] [data-tech]') }, from, { timeout: 30_000 }); await settled(page)
@@ -143,7 +142,7 @@ test.describe("what goes on under a box", () => {
     const m = await moveUnder(page, 20); expect(m.drew, `BESIDE: pictures in ${m.ran} frames`).toBeGreaterThanOrEqual(19)
   })
   test("a move played runs to its end, its clock with it", async ({ page }) => {
-    await boot(page); await handTakes(page)
+    await boot(page)
     const from = await page.evaluate(() => { const a = (window as unknown as W).__neural; return { pos: a.currentPos, step: a.rollStep ?? null } })
     await page.locator("[data-tech] .ng-choice-title-button").first().click()
     await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })

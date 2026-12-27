@@ -180,9 +180,6 @@ DEFERRED = (
     "app/reference.css",
     # Model code is real deferred JS, still charged to the aggregate raw cap.
     # Mechanics data lives in bounded mdp/ shards; the entire path is boot-banned.
-    "app/game-values.js",
-    "app/game-model.worker.js",
-    "app/choice-values.js",
     "app/gameplan.js",
     "app/game-study.js",
     "app/game-study.worker.js",
@@ -192,6 +189,8 @@ DEFERRED = (
     "app/belt-art.js",
     # v1.428.0 (EDGE1): the marks for the linked dots out of sight, imported with belt-art.js.
     "app/edge-line.js",
+    # The belt lessons and the collection, drawn (v1.429.0): imported when Master the game first opens (`_ensureCorridor`).
+    "app/corridor.js",
 )
 
 # Ordinary worker JavaScript, shared between two independently created workers.

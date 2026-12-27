@@ -113,7 +113,7 @@ const frame = (page: Page) => page.evaluate(() => {
     names: (a._lastNameBoxes || []).filter((b: W) => !own(b)).map((b: W) => b.w + ":" + (a.nodes[b.i]?.t || "?")),
     pair: pl ? pl.main : null, rich: a._lastRichLabel ? a._lastRichLabel.name : null,
     glows: log.glows, lines: log.lines,
-    // ESC2-R2: the state's Win % (WINBAR3: no win bar by any of its names, and the view `_publishWinView` writes, which a film's
+    // ESC2-R2: the state's Win % (WINBAR3: no win bar by any of its names, and `currentWinView`, which a film's
     // seat row prints), the momentum chip and its pop, the outcome flash (`flashFx`'s layer) and the slow-motion dim (`draw()`
     // dims the whole map from `_slowmo`, read at its source)
     win: { bar: document.querySelectorAll(".ng-winbar, [data-legend-win], [data-win-chance]").length, view: String(a.currentWinView().text) },
@@ -797,11 +797,10 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //  R1  `_closePage` without its map check: red at both "before the map exists…" (the press and the Esc throw "Cannot read
 //      properties of undefined (reading 'filter')" in `_pullBack`)
 //  R2  `_bareMap` without the win bar's line: red at all four "…its Win % on the win bar" (+0.1 s: "Win 90%", the marker up);
-//      WINBAR3 (v1.415.0): the line is `_publishWinView(null)`, the moment "…its Win % worked out"; re-run (winbar3-baremap-keeps-view,
+//      WINBAR3 (v1.415.0): the line is `_handOdds = null` now, the moment "…its Win % worked out"; re-run (winbar3-baremap-keeps-view,
 //      1440): red at "no win bar, and the state's Win % blank as free roam has it"
 //  R2b the label left, the marker hidden; R2c the marker left (`adv.shown` kept): RETIRED with the bar (WINBAR3), their code
-//      gone. R2b's finding stands for the view: a value refresh landing after the close repaints it through the value painter
-//      (`_publishWinView(complete ? snapshot : null)`, no cards left: blank), a second writer on its own timing
+//      gone.
 //  R3  `_bareMap` without momentum's line: red at all four "…momentum ×2…" ("×2momentum · +3%")
 //  R3b the pop left (its removal timer goes with `clearTimers`): red at both "Esc while the momentum pop is up…" ("MOMENTUM
 //      ×2DOUBLE COMBO!…"); green at the momentum moment, whose press comes after the pop's 1.15 s fade (wall clock) has run

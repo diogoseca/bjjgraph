@@ -26,7 +26,6 @@ async function seat(page: Page, where: "Mount Top" | "Attacker" | "Defender") {
 async function mark(page: Page, kind: "transition" | "entry" | "escape" | "threat") {
   return page.evaluate((kind) => {
     const a = (window as any).__neural
-    a._handTouched = true
     document.querySelectorAll("[data-cp-target]").forEach((e) => e.removeAttribute("data-cp-target"))
     const hit = (a._optionCards || []).find((c: any) => kind === "threat" ? c.opt.threat
       : !c.opt.threat && (kind === "escape" ? c.opt.action === "escape" : kind === "entry" ? c.opt.node.ty === "submissions" && !c.opt.action : c.opt.node.ty === "transitions"))

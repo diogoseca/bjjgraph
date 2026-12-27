@@ -61,8 +61,8 @@ test('stale import generation/owner or mismatched graph is rejected before repla
 });
 test('live-card work preempts only study, then resumes the same explicit intent',async()=>{
   const f=fixture(),h=f.install(),p=h.request('open-plan');await flush();assert.equal(f.workers.length,1);
-  f.app._choiceValueQueued=true;h.reconcile('live-priority');assert.equal(f.workers[0].terminations,1);assert.equal(f.counts.release,1);assert.equal(h.snapshot().phase,'queued');
-  f.app._choiceValueQueued=false;h.reconcile('live-settled');await flush();assert.equal(f.workers.length,2);f.workers[1].reply();await p;
+  f.app._odds={busy:()=>true};h.reconcile('live-priority');assert.equal(f.workers[0].terminations,1);assert.equal(f.counts.release,1);assert.equal(h.snapshot().phase,'queued');
+  f.app._odds={busy:()=>false};h.reconcile('live-settled');await flush();assert.equal(f.workers.length,2);f.workers[1].reply();await p;
   assert.equal(f.counts.release,2);assert.equal(f.counts.live,0);h.destroy();
 });
 test('replacement waits for stale backend admission and releases its late lease once before new admission',async()=>{

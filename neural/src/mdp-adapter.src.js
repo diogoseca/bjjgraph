@@ -290,7 +290,8 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
       const an = node(a.techniqueId), bn = node(b.techniqueId), name = an.t < bn.t ? -1 : an.t > bn.t ? 1 : 0;
       if (a.relaxed || b.relaxed) return value(bn, s.role) - value(an, s.role) || name;
       if ((a.order == null) !== (b.order == null)) return a.order == null ? 1 : -1;
-      return (a.order != null ? b.order - a.order : 0) || b.chance - a.chance || ((b.ev && b.ev.att) || 0) - ((a.ev && a.ev.att) || 0) || name;
+      const by = (x, y) => Math.abs(x - y) > 1e-9 ? x - y : 0;   // equal to a billionth is equal (`_cmpDealt`)
+      return (a.order != null ? by(b.order, a.order) : 0) || by(b.chance, a.chance) || ((b.ev && b.ev.att) || 0) - ((a.ev && a.ev.att) || 0) || name;
     });
     handCache.set(cacheKey,result);return result;
   }

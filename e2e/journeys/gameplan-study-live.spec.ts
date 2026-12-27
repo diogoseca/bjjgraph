@@ -18,7 +18,7 @@ const mountTop = `${form} [data-study-action="select"][data-study-key="Mount|Top
 
 test.beforeAll(async ({ request }) => {
   sharedCore = await verifySharedCoreArtifact(request);
-  for (const file of ['neural.js', 'neural.css', 'game-values.js', 'game-model.worker.js', 'gameplan.js', 'game-study.js', 'game-study.worker.js']) {
+  for (const file of ['neural.js', 'neural.css', 'gameplan.js', 'game-study.js', 'game-study.worker.js']) {
     const response = await request.get('/static/neural/app/' + file);
     expect(response.ok(), file).toBe(true);
     expect(digest(await response.body()), 'served artifact must match current dist: ' + file).toBe(digest(readFileSync('neural/dist/' + file)));

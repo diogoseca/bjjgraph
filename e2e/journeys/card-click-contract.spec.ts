@@ -20,7 +20,6 @@ type Kind = "transition" | "entry" | "finish" | "escape"
 async function mark(page: Page, kind: Kind, title?: string) {
   return page.evaluate(({ kind, title }) => {
     const a = (window as any).__neural
-    a._handTouched = true
     document.querySelectorAll("[data-cc-target]").forEach((e) => e.removeAttribute("data-cc-target"))
     const own = (a._optionCards || []).filter((c: any) => !c.opt.threat)
     const kindOf = (o: any) => o.action === "escape" ? "escape" : o.action === "finish" ? "finish" : o.node.ty === "submissions" ? "entry" : "transition"
@@ -109,7 +108,6 @@ test("a threat is the opponent's move: its title is inert and no execute or Read
   await expect.poll(() => page.evaluate(() => ((window as any).__neural._optionCards || []).some((c: any) => c.opt.threat))).toBe(true)
   const title = await page.evaluate(() => {
     const a = (window as any).__neural
-    a._handTouched = true
     const t = (a._optionCards || []).find((c: any) => c.opt.threat)
     t.card.setAttribute("data-cc-threat", "1"); t.card.scrollIntoView({ inline: "nearest", block: "nearest" })
     return t.card.querySelector(".ngchoice-title").textContent.trim()

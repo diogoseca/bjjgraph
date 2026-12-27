@@ -144,22 +144,6 @@ type NavEvent = { url: string; type: string; userInitiated: boolean; source: str
 export const barTakes = (page: Page) =>
   page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
 
-/** A PERSON'S PRESS ON A CARD OF THE HAND (v1.424.8): once the hand takes one. For half a second after it sorted itself no card plays,
- *  pointer or key (`_handTakes`, app.src.jsx). The hand is frozen first, as a finger going down on it freezes it: else it could still
- *  sort between this and the press. A test that measures where a card lies asks this BEFORE it measures. Returns at once with no such
- *  sort. What a press INSIDE the half second does is press-after-sort.spec.ts's, which presses without this. */
-export const handTakes = (page: Page) =>
-  page.waitForFunction(() => { const a = (window as any).__neural; if (!a || !a._handTakes) return true; a._handTouched = true; return a._handTakes(); });
-
-/** THE HAND STANDS (v1.424.8): no sort is still to come. An untouched hand sorts itself once, when its win chances land from a worker in
- *  real time, and `land`, `decksSettled` and `readerLayoutSettled` do not wait for that. A test that keeps the hand's cards or their
- *  order and compares them later asks this first, or it is red for the sort alone. Two endings: "Sorted by win chance", or "Win chance
- *  unavailable" with its Retry, on a machine so slow that the solver meets its own limit. Without the Retry nothing has been asked for
- *  yet. Not for a study roll or an Off opponent (no win chances there), nor for a hand a player has touched, which stays as it is. */
-export const handSettled = (page: Page) =>
-  expect.poll(() => page.evaluate(() => [document.querySelector("[data-choice-value-status]")?.textContent, document.querySelector("[data-choice-value-press]")?.getAttribute("data-act")].filter(Boolean).join(", ")),
-    { message: "premise: the hand has sorted itself, or never will", timeout: 30_000 }).toMatch(/^(Sorted by win chance|Win chance unavailable, retry)$/);
-
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press
  *  of the open card leads to it (U280 d, the owner, 10 Dec 2026: route 4's title left). Exported for the journeys whose own
@@ -252,6 +236,13 @@ export async function lateSettingsGlide(page: Page) {
   });
 }
 
+/** This hand's own win chances are on the table and none are on their way (`_handNumbers`, hand-odds.src.js). Most hands are dealt with
+ *  them; an answer, a deck that lands or a jump to another place works them out again under the hand. */
+export const handNumbersIn = (page: Page, message = "this hand's win chances are in") => expect.poll(() => page.evaluate(() => {
+  const a = (window as W).__neural;
+  return !!(a?._handNumbers?.() && !a._odds.busy() && !a._choiceValueQueued && !a._residencyHold && !a._execution);
+}), { timeout: 60_000, message }).toBe(true);
+
 /** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
  *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
  *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
@@ -322,6 +313,8 @@ export class Journey {
        *  EVERY boot, true or false, and Playwright runs init scripts in registration order, so the
        *  latest boot's value wins and a `noPairs` boot can never leak into the next one. */
       noPairs?: boolean;
+      /** the belt lessons' own file is left to the app, which asks for it when Master the game first opens (late-panels.spec.ts) */
+      lateLessons?: boolean;
     } = {},
   ) {
     // A SLOWER CPU, ON REQUEST (OPENFIX2): NG_CPU_THROTTLE=4 slows this page's CPU 4x through CDP, the stress the v1.306.1
@@ -582,14 +575,18 @@ export class Journey {
     // does not (the fetch is fire-and-forget, app_ready fires right after the graph ingest), and the
     // whole point of the delay is to play the first hand without decks, exactly as a 4G visitor does.
     const needDecks = !this.delayedNow("flashcards/_index.json");
-    const ready = (want: boolean) => {
+    // The hand's win chances come from a file of their own, and a landing waits for it in REAL time (`_waitForOdds`), which a pumped
+    // clock knows nothing of: so it is in (or has failed) before a journey starts. Unless the spec holds it back.
+    const needOdds = !this.delayedNow("app/hand-odds.js");
+    const ready = ([want, odds]: boolean[]) => {
       const a = (window as W).__neural;
       return !!(
         a &&
         a.nodes &&
         a.nodes.length &&
         typeof a.advance === "function" &&
-        (!want || (a.flashcards && a.flashcards.decks))
+        (!want || (a.flashcards && a.flashcards.decks)) &&
+        (!odds || a._oddsLate || (a._odds && /^(verified|unavailable)$/.test(a._gameValueGraph?.status)))
       );
     };
     const snapshot = async () =>
@@ -599,6 +596,7 @@ export class Journey {
           hasNeural: !!(window as any).__neural,
           nodes: (window as any).__neural?.nodes?.length ?? null,
           hasFlashcards: !!(window as any).__neural?.flashcards,
+          odds: (window as any).__neural?._oddsLate ? "late" : !!(window as any).__neural?._odds,
           hasDecks: !!(window as any).__neural?.flashcards?.decks, // every predicate clause, so a stall names its blocker exactly
           advanceType: typeof (window as any).__neural?.advance,
           pending: performance
@@ -610,7 +608,7 @@ export class Journey {
         new Promise((res) => setTimeout(() => res("diag-evaluate-hung"), 5000)),
       ]).catch((x) => String(x));
     try {
-      await this.page.waitForFunction(ready, needDecks, {
+      await this.page.waitForFunction(ready, [needDecks, needOdds], {
         timeout: 120_000,
       });
     } catch {
@@ -627,7 +625,7 @@ export class Journey {
             .catch(() => {});
         }
         await this.page.reload({ waitUntil: "commit" });
-        await this.page.waitForFunction(ready, needDecks, {
+        await this.page.waitForFunction(ready, [needDecks, needOdds], {
           timeout: 120_000,
         });
       } catch {
@@ -639,6 +637,10 @@ export class Journey {
         );
       }
     }
+    // THE BELT LESSONS' DRAWING IS A LATER FILE (v1.429.0, corridor.js), and some sixty journeys read the lessons in the turn that opens
+    // them. It is in before a journey starts, as on a player's second visit; what a player sees while it is on its way is
+    // late-panels.spec.ts's, which asks for that (`lateLessons`).
+    if (!opts.lateLessons) await this.page.evaluate(() => (window as W).__neural._ensureCorridor?.());
     // ── LET THE DEFERRED CURRICULUM LAND BEFORE WE PLANT ANY EVIDENCE ──────────────────────
     // `ready()` above waits for graph + flashcards, but NOT for curriculum.json, which the app
     // fetches in the background and finishes with `_onCurriculum() -> _refreshChallengeEvidence()`
@@ -936,7 +938,14 @@ export class Journey {
 
   /** Put the reward notice on screen away by its ✕, as a player does; false with none up (`heldReward`: the look keeps it there). */
   async dismissReward(what = "dismiss the earned reward"): Promise<boolean> {
-    if (!(await heldReward(this.page))) return false;
+    if (!(await heldReward(this.page))) {
+      // THE HARNESS VISITOR'S PATCH, NOT YET ANNOUNCED (v1.429.0): boot() marks White complete behind the app's back, and the app
+      // announces the patch at whatever comes next, which on a phone puts its card over the map minutes into a journey (the round's
+      // verdict, a star about to be pressed). Whoever asks here wants it out of the way: a snapshot takes it in and announces nothing.
+      // A player's patch comes with the event that earns it and never waits like this.
+      await this.page.evaluate(() => { (window as W).__neural?._refreshChallengeEvidence?.(); });
+      return false;
+    }
     await this.clickByMouse("[data-reward-close]", what);
     return true;
   }
@@ -1414,9 +1423,6 @@ export class Journey {
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
     if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
-    // A card of the hand, however the selector names it: by its look alone `[data-choice-action="finish"]` and a mark a test sets went by.
-    const inHand = await this.page.evaluate((sel) => { const el = document.querySelector(sel); return !!el && ((window as W).__neural?._optionCards || []).some((c: any) => c.card.contains(el)); }, selector);
-    if (inHand) await handTakes(this.page);
     await this.openingBoardIn();
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
@@ -1645,15 +1651,10 @@ export class Journey {
     });
   }
 
-  /** Commit an own option through its title, clear of the separate play circle.
-   * THE SCROLL FREEZES THE HAND, AS A PLAYER'S DOES (v1.424.6). An untouched hand sorts itself once, when its win chances land from
-   * a worker in real time. A wheel, a finger or a key on the row stops that (`_handTouched`, where the hand is dealt); the scroll
-   * below is the browser's own and did not, so a hand that sorted itself between it and the press put the card somewhere else, now
-   * and then out of the row (landing-reveal.spec.ts, one red shard of #593). The press ends the hand, so nothing after it changes. */
+  /** Commit an own option through its title, clear of the separate play circle. */
   async pick(technique: string) {
     const card = this.page.locator(`[data-tech="${technique}"]`).first();
     await expect(card, `option card for "${technique}" visible`).toBeVisible();
-    await this.page.evaluate(() => { (window as W).__neural._handTouched = true; });
     await card.locator(".ng-choice-title-button").scrollIntoViewIfNeeded();
     await this.clickByMouse(`[data-tech="${technique}"] .ng-choice-title-button`, "Choose " + technique);
     return this;

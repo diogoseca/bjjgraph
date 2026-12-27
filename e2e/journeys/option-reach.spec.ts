@@ -1,5 +1,5 @@
 import { test, expect, Page } from "@playwright/test"
-import { handTakes, journey, canonical, recordDiff } from "../dsl"
+import { journey, canonical, recordDiff } from "../dsl"
 
 /**
  * AN OPTION IS PLAYED ONLY WHEN THE PLAYER CAN SEE WHAT THEY ARE PLAYING (FOLLOW2, v1.293.3)
@@ -39,11 +39,11 @@ import { handTakes, journey, canonical, recordDiff } from "../dsl"
  *     under the drawer's edge included; pane-law.spec.ts pins the press and the digit there, and that both store the same.
  *
  * Mutants (each alone, in the served bundle, a clean control first):
- *   R1 a key plays its card wherever the card is (the middle's test out: THE FIRST PRESS PLAYS) → "digit 7 on a card out of
- *      view…" at "the first 7 plays nothing", "…a card half under the drawer's edge…" at "its middle under the drawer, its
+ *   R1 a key plays its card wherever the card is (the middle's test out: THE FIRST PRESS PLAYS) → "digit 9 on a card out of
+ *      view…" at "the first 9 plays nothing", "…a card half under the drawer's edge…" at "its middle under the drawer, its
  *      digit plays nothing at the first press", "Enter on a focused card…" at "Enter plays nothing: the card's middle is
  *      under the drawer", and "on a reading arrival…" at "the digit began nothing: the page is still being read"
- *   R7 the key marks its card and does not bring it into view (THE SECOND PRESS DOES NOTHING) → "digit 7 on a card out of
+ *   R7 the key marks its card and does not bring it into view (THE SECOND PRESS DOES NOTHING) → "digit 9 on a card out of
  *      view…" at "the card is whole in the row's view"
  *   R8 the key brings its card into view and does not mark it → the same test at "and marked: the keyboard's focus is on
  *      its play button"
@@ -51,7 +51,7 @@ import { handTakes, journey, canonical, recordDiff } from "../dsl"
  *      refused) → "the key's own show step does not strand the first card…" at "the first card is brought back clear of
  *      the drawer and takes the mark", and "…a card half under the drawer's edge is brought clear…" at "it is brought back
  *      and marked…"
- *   R10 the same digit again does nothing (a marked card is not played by a key) → "digit 7 on a card out of view…" at "7
+ *   R10 the same digit again does nothing (a marked card is not played by a key) → "digit 9 on a card out of view…" at "9
  *      again plays it"
  *   R11 a held digit's repeat acts (`e.repeat` not read) → "a held digit is one press…" at "7 down again while held plays
  *      nothing: a repeat is not a second press"
@@ -69,10 +69,10 @@ import { handTakes, journey, canonical, recordDiff } from "../dsl"
  *   ORDER of a field's keys (see "two records are compared by value…" and `recordDiff`):
  *   O1 the comparison reads the order of keys again (`canonical` does not sort; e2e/dsl.ts) → "two records are compared by
  *      value…" at "equal but for the order of their keys, at every depth: no difference"
- *   S1 the key's show step stores something (a setting written in `_showCard`) → "digit 7 on a card out of view…" at "and
+ *   S1 the key's show step stores something (a setting written in `_showCard`) → "digit 9 on a card out of view…" at "and
  *      nothing is stored", the message naming `settings` with both values
  *   S2 a move played by key stores a mark a press does not (a setting written in `activateOption` on the key's road) →
- *      "digit 7 on a card out of view…" at "the key's two presses leave the record a press on that card leaves", and
+ *      "digit 9 on a card out of view…" at "the key's two presses leave the record a press on that card leaves", and
  *      pane-law.spec.ts "…whichever road…" at "the digit stores what the press stores"
  *   R2 a press on the hand beside the open drawer on a phone goes on to the card (the row's listener out) → "the sliver…"
  *      at "a touch on a card's end shuts the drawer"
@@ -127,8 +127,8 @@ const clear = (page: Page, n: number) => page.evaluate((n) => {
 const drawerRight = (page: Page) => page.evaluate(() => ((window as W).__neural.drillRef.current as HTMLElement).getBoundingClientRect().right)
 /** the hand's row moved sideways by so much (what a wheel or a drag over it does; the fixture, not the claim) */
 const slideHand = (page: Page, by: number) => page.evaluate((by) => { const a = (window as W).__neural; a._trayStop && a._trayStop(); (a.optionsRef.current as HTMLElement).scrollLeft += by }, by)
-// nothing focused, and the hand takes a key: not in the half second after it sorted itself (press-after-sort.spec.ts)
-const noFocus = async (page: Page) => { await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()); await handTakes(page) }
+// nothing focused
+const noFocus = async (page: Page) => { await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()) }
 const rigged = async (j: any) => { await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01]) }
 
 // ORDER1 (v1.294.0): THE COMPARISON ITSELF, both ways. Equal but for the order their keys were written in is no
@@ -156,31 +156,32 @@ test.describe("1440x900, the drawer shut", () => {
   }, n)
   const marks = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).map((oc: W, i: number) => (document.activeElement && oc.card.contains(document.activeElement) ? i + 1 : 0)).filter(Boolean) })
 
-  test("digit 7 on a card out of view: nothing played, the card brought whole into the row and marked, nothing stored; 7 again plays it, with the record a press on that card leaves", async ({ page, browser, baseURL }) => {
+  test("digit 9 on a card out of view: nothing played, the card brought whole into the row and marked, nothing stored; 9 again plays it, with the record a press on that card leaves", async ({ page, browser, baseURL }) => {
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
-    const seventh = await cardAt(page, 7)
-    expect(seventh, "premise: the hand has a seventh card").not.toBeNull()
-    expect([(await cardAt(page, 1))!.inReach, seventh!.inReach, (await inRow(page, 7)).whole], "premise: the first card is in view, the seventh is scrolled out of the row (it shows five)").toEqual([true, false, false])
+    // the ninth: the hand lies by win chance (v1.429.0), eight cards into a finish first, and only a move is filed in the record
+    const ninth = await cardAt(page, 9)
+    expect(ninth, "premise: the hand has a ninth card").not.toBeNull()
+    expect([(await cardAt(page, 1))!.inReach, ninth!.inReach, (await inRow(page, 9)).whole], "premise: the first card is in view, the ninth is scrolled out of the row (it shows five)").toEqual([true, false, false])
     const was = await game(page), rec = await stored(page)
     await rigged(j)
     await noFocus(page)
-    await page.keyboard.press("7")
+    await page.keyboard.press("9")
     await j.advance(700)
-    expect(await game(page), "the first 7 plays nothing").toEqual(was)
-    const shown = await inRow(page, 7)
+    expect(await game(page), "the first 9 plays nothing").toEqual(was)
+    const shown = await inRow(page, 9)
     expect(shown.whole, "the card is whole in the row's view").toBe(true)
-    expect((await cardAt(page, 7))!.inReach, "its middle in reach of a press now").toBe(true)
+    expect((await cardAt(page, 9))!.inReach, "its middle in reach of a press now").toBe(true)
     expect([shown.marked, shown.ring], "and marked: the keyboard's focus is on its play button, with the outline a keyboard's focus draws").toEqual([true, true])
-    expect(await marks(page), "that card and no other").toEqual([7])
+    expect(await marks(page), "that card and no other").toEqual([9])
     expect(Object.keys(rec).length, "premise: the record is read whole").toBeGreaterThan(15)
     expect(differ(rec, await stored(page)), "and nothing is stored").toEqual([])
     // the same digit again, the card now seen
-    await page.keyboard.press("7")
+    await page.keyboard.press("9")
     await j.advance(300)
     const after = await game(page)
-    expect(after.moves > 0 || after.running, "7 again plays it").toBe(true)
+    expect(after.moves > 0 || after.running, "9 again plays it").toBe(true)
     await j.nextHand()
     const byKey = { rec: noVisit(await stored(page)), log: (await game(page)).log }
     expect((byKey.rec.flow as unknown[]).length, "premise: the move is filed").toBeGreaterThan(0)
@@ -188,11 +189,11 @@ test.describe("1440x900, the drawer shut", () => {
     const ctx = await browser.newContext({ baseURL, viewport: { width: 1440, height: 900 } }), page2 = await ctx.newPage(), j2 = journey(page2)
     await j2.boot("/")
     await j2.land("Mount Top")
-    const c7 = (await cardAt(page2, 7))!
+    const c9 = (await cardAt(page2, 9))!
     await rigged(j2)
-    await slideHand(page2, c7.x - 700)
-    await expect.poll(async () => (await cardAt(page2, 7))!.inReach, { message: "premise: the seventh card scrolled into view by hand" }).toBe(true)
-    await j2.clickByMouse(`[data-tech="${c7.tech}"] .ng-choice-title-button`, "the seventh card, by a mouse")
+    await slideHand(page2, c9.x - 700)
+    await expect.poll(async () => (await cardAt(page2, 9))!.inReach, { message: "premise: the ninth card scrolled into view by hand" }).toBe(true)
+    await j2.clickByMouse(`[data-tech="${c9.tech}"] .ng-choice-title-button`, "the ninth card, by a mouse")
     await j2.nextHand()
     expect((await game(page2)).log, "the same roll either way").toBe(byKey.log)
     expect(differ(byKey.rec, noVisit(await stored(page2))), "the key's two presses leave the record a press on that card leaves").toEqual([])
@@ -395,7 +396,6 @@ test.describe("641x800, the drawer open beside the board", () => {
   test("beside the open drawer at 641: a press on the end of a card half under the drawer plays it, as ever", async ({ page }) => {
     const { j, edge } = await firstCardHalfUnder(page)
     await rigged(j)
-    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const c = (await cardAt(page, 1))!
     const at = await page.evaluate(({ tech, from }) => { const b = document.querySelector(`[data-tech="${tech}"] .ng-choice-title-button`) as HTMLElement, r = b.getBoundingClientRect(); for (let x = Math.max(from + 6, r.left + 4); x < r.right - 4; x += 4) { const t = document.elementFromPoint(x, r.top + r.height / 2); if (t && b.contains(t)) return { x, y: r.top + r.height / 2 } } return null }, { tech: c.tech, from: edge })
     expect(at, "premise: the card's title shows beside the drawer").not.toBeNull()
@@ -422,7 +422,7 @@ test.describe("641x800, the drawer open beside the board", () => {
   })
 
   test("Enter on a focused card is a key: under the drawer it brings the card clear and plays nothing; held, its repeat does nothing; pressed again, it plays", async ({ page }) => {
-    const { j } = await firstCardHalfUnder(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
+    const { j } = await firstCardHalfUnder(page)
     const was = await game(page), c = (await cardAt(page, 1))!
     await rigged(j)
     const focused = await page.evaluate((tech) => { const b = document.querySelector(`[data-tech="${tech}"] [data-choice-execute]`) as HTMLElement; b.focus({ preventScroll: true }); return document.activeElement === b }, c.tech)

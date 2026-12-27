@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { handTakes, journey } from "../dsl"
+import { journey } from "../dsl"
 
 /** A MOVE YOU KNOW WEARS A GOLD SEAL, NOT A GOLD OUTLINE (v1.272.0, the owner, 13 Nov 2026).
  *
@@ -166,7 +166,6 @@ async function seat(page: Page, hidden: boolean) {
   await expect.poll(() => page.evaluate(() => ((window as W).__neural._optionCards || []).filter((c: W) => !c.opt.threat).length)).toBeGreaterThan(3)
   const n = await page.evaluate((id) => {
     const a = (window as W).__neural
-    a._handTouched = true   // the hand keeps its order from here
     let n = 0
     for (const c of a._optionCards) for (const [k, v] of Object.entries(id)) if (c.opt.node.id === v && !c.opt.threat) { c.card.setAttribute("data-ks", k); n++ }
     return n
@@ -259,7 +258,6 @@ async function into(page: Page, sel: string) {
 }
 
 async function pointOn(page: Page, sel: string, y = 22) {
-  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate(([sel, y]) => {
     const c = document.querySelector(sel as string) as HTMLElement
     c.scrollIntoView({ inline: "nearest", block: "nearest" })
@@ -447,7 +445,6 @@ test.describe("touch 320x631, moves shown, the long row", () => {
     await expect.poll(() => page.evaluate(() => ((window as W).__neural._optionCards || []).filter((c: W) => !c.opt.threat).length), { message: "the bottom hand is dealt" }).toBeGreaterThan(20)
     const row = await page.evaluate(() => {
       const a = (window as W).__neural, own = [...document.querySelectorAll('[data-choice-group="you"] .ng-choice-card')] as W[]
-      a._handTouched = true
       const pick = [0, own.length >> 1, own.length - 1], learned = own.findIndex((c, i) => !pick.includes(i) && c._choiceOpt.action !== "escape")
       pick.forEach((i, n) => own[i].setAttribute("data-ks", "k" + n)); own[learned].setAttribute("data-ks", "learned")
       const key = a.deckKeyFor(own[learned]._choiceOpt.node).key

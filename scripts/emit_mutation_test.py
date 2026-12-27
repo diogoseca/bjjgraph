@@ -497,7 +497,7 @@ def version_value_suite():
         expect('a ROOT bundle embedding the version fails too', '2.0.10', census_needles=('bundle prescript.js: CHANGED',),
                version_needles=("prescript.js: embeds the app version '2.0.10' 1 time(s) but is NOT listed",))
         pre.write_bytes(b'loader();')
-        assert 'static/neural/app/game-values.js' in gate.VERSIONED_APP_ASSETS and not (app / 'game-values.js').exists()
+        assert 'static/neural/app/game-study.js' in gate.VERSIONED_APP_ASSETS and not (app / 'game-study.js').exists()
         expect('a listed file that is absent is simply not checked', '2.0.10')
         print(f'PASS coverage: {checked} version-value cases; real filesystem trees, no build')
 

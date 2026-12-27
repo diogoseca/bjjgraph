@@ -226,20 +226,20 @@ test("late producer output cannot publish across owner changes and producer capt
 });
 
 test("live priority queues explicit study and later resumes it without touching the live provider", async () => {
-  const h = fixture(); h.app._gameValueState = "loading"; const p = h.host.request("open-plan"); await flush();
+  const h = fixture(); h.app._odds = { busy: () => true }; const p = h.host.request("open-plan"); await flush();
   assert.equal(h.host.snapshot().phase, "queued"); assert.equal(h.host.snapshot().dependency, "live-choice");
   assert.equal(h.counts.starts, 0); assert.equal(h.workers.length, 0);
-  h.app._gameValueState = "prepared"; h.host.reconcile("live-settled"); await flush(); assert.equal(h.workers.length, 1);
+  h.app._odds = { busy: () => false }; h.host.reconcile("live-settled"); await flush(); assert.equal(h.workers.length, 1);
   h.host.invalidate("done"); await p; assert.equal(h.counts.liveCalls, 0); h.host.destroy();
 });
 
 test("new live work terminates only the study worker and late study replies cannot install", async () => {
   const h = fixture(), p = h.host.request("open-plan"); await flush(); const old = h.workers[0], stale = old.listeners.get("message"), wire = old.messages[0];
-  h.app._choiceValues = { snapshot: () => ({ status: "pending" }) }; h.host.reconcile("live-started");
+  h.app._odds = { busy: () => true }; h.host.reconcile("live-started");
   assert.equal(old.terminations, 1); assert.equal(h.counts.releases, 1); assert.equal(h.host.snapshot().phase, "queued");
   stale({ data: { protocol: wire.protocol, jobId: wire.jobId, key: wire.key, type: "result", result: await readyPayload(h, old) } }); await flush();
   assert.equal(h.host.snapshot().phase, "queued"); assert.equal(h.app._gameplanProvider.status, "pending");
-  h.app._choiceValues = { snapshot: () => ({ status: "ready" }) }; h.host.reconcile("live-settled"); await flush();
+  h.app._odds = { busy: () => false }; h.host.reconcile("live-settled"); await flush();
   assert.equal(h.workers.length, 2); const w = h.workers[1]; w.reply({ type: "result", result: await readyPayload(h, w) });
   assert.equal((await p).phase, "ready"); assert.equal(h.counts.liveCalls, 0); h.host.destroy();
 });
@@ -250,7 +250,7 @@ test("root deferral remains queued until notified and live work during admission
   const p = h.host.request("open-plan"); await flush(); assert.equal(h.host.snapshot().dependency, "memory-admission"); assert.equal(h.workers.length, 0);
   allow = true; h.host.reconcile("admission-available"); await flush(); assert.equal(h.workers.length, 1); h.host.invalidate("done"); await p; h.host.destroy();
   const gate = deferred(), second = fixture(); second.deps.admit = () => gate.promise;
-  const wait = second.host.request("open-plan"); await flush(); second.app._choiceValueQueued = {};
+  const wait = second.host.request("open-plan"); await flush(); second.app._odds = { busy: () => true };
   gate.resolve({ status: "admitted", id: "late-study", expiresAt: 4000, release() { second.counts.releases++; } }); await flush();
   assert.equal(second.counts.releases, 1); assert.equal(second.workers.length, 0); assert.equal(second.host.snapshot().phase, "queued");
   second.host.invalidate("done"); await wait; second.host.destroy();
@@ -295,8 +295,8 @@ test("a foreign recommendation or replacement host cannot be overwritten by an o
   }
 });
 
-test("live activity checks are read-only and include scheduled, queued and pending work", () => {
-  for (const app of [{ _gameValueState: "scheduled" }, { _gameValueState: "preparing" }, { _gameValueLoading: {} }, { _choiceValueQueued: {} },
-    { _choiceValues: { snapshot: () => ({ status: "pending" }) } }]) assert.equal(ngGameplanStudyLiveBusy(app), true);
-  assert.equal(ngGameplanStudyLiveBusy({ _gameValueState: "prepared" }), false);
+test("the live work is the sum of the hand's win chances: read, never asked for, and none before its file is in", () => {
+  let read = 0; const app = busy => ({ _odds: Object.freeze({ busy: () => { read++; return busy; } }) });
+  assert.equal(ngGameplanStudyLiveBusy(app(true)), true); assert.equal(ngGameplanStudyLiveBusy(app(false)), false); assert.equal(read, 2);
+  assert.equal(ngGameplanStudyLiveBusy({}), false, "no file yet, or none at all: the plan waits for nobody");
 });
