@@ -11,7 +11,8 @@
 // story only the opponent's finish leads there, and that one says `caught`); `beginPlay` before a story from an article (the roll that opens the
 // story leaves the reading by itself); "It ..." said twice (the core list has it, test 6).
 // NOT COVERED by a journey, so no row: a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
-// last map's right edge (the names there stand far from it), and the loose row of moves before the reader has taken it in (too short to be seen).
+// last map's right edge (the names there stand far from it), the loose row of moves before the reader has taken it in (too short to be seen),
+// and the frame a move gets above the story's line (`_viewRect`): on the journey's phone the app's own frame already leaves that line free.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -37,9 +38,8 @@ const M = [
   ["nomarks", "intro", FILM, "the marks along the map's edges come once the story is over", 'if (!a._edge && a._beltArtLoad) import(', 'if (0) import('],
   ["cutname", "intro-light", "light: a missed needle", "the whole name of where you are is in the light", "T.nameEnd() + 22", "0"],
   ["swing", "intro", FILM, "a win is shown where it happens", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', "a.releaseCamera();"],
-  ["way", "intro", WRONG, "the picture goes with the move", "if (!this.run) return r;", "return r;"],
   ["lies", "intro", "light: a newcomer", "stands low, under the picture", "innerHeight * 0.76; }", "innerHeight * 0.3; }"],
-  ["onbar", "intro-film", FILM, "stands on the film's own bar", "low: edge + 26,", "low: edge - 60,"],
+  ["onbar", "intro-film", FILM, "in the film on its own bar", "low: edge + 26,", "low: edge - 60,"],
   ["still", "intro-map", MAP, "every title and line is on the screen", 'y)) + "px"; return e;', 'y)) + "px"; { const q = T.here(), [x0, y0] = T.xy(q), go = () => { const [x1, y1] = T.xy(q); e.style.transform = `translate(${x1 - x0}px,${y1 - y0}px)`; if (e.isConnected) requestAnimationFrame(go); }; go(); } return e;'],
   ["number", "intro", FILM, "the number the words speak of", "i < 40 && none()", "0 && none()"],
   ["dumb", "intro", WRONG, "a number is spoken of where there is one", "this.dumb = none();", "this.dumb = false;"],
