@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { handTakes, journey } from "../dsl"
+import { journey } from "../dsl"
 
 /** NAMES ON THE MAP NEVER SIT ON EACH OTHER, ARE NEVER CUT BY THE SCREEN, NEVER RUN UNDER A CONTROL (v1.275.0).
  *
@@ -153,7 +153,7 @@ async function seat(page: Page, title: string, role: "top" | "bottom", initialSt
   // a CSS transition) while this harness pumps the game clock, so wait for the fade a player's eye would have seen end;
   // and the badge toast the DSL's tutorial skip raises (White Foundations) is not part of the map: removed.
   await expect.poll(() => page.evaluate(() => +getComputedStyle((window as W).__neural.evCenterRef.current).opacity), { message: "the arrival heading has faded" }).toBeLessThan(0.05)
-  await page.evaluate(() => { document.querySelectorAll("[data-reward]").forEach((e) => e.remove()); (window as W).__neural._handTouched = true })   // the row keeps its order (no re-sort when win chances land)
+  await page.evaluate(() => { document.querySelectorAll("[data-reward]").forEach((e) => e.remove()) })
   await j.advance(34)
   expect(await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos]; return n.t + "/" + a.playerRole }), "seated where asked").toBe(title + "/" + role)
   return j
@@ -531,7 +531,9 @@ test.describe("what the pointer is on is named (1440x900)", () => {
     const pick = (needCard: boolean) => page.evaluate((needCard) => {
       const a = (window as W).__neural, written = new Set(a._lastOptLabels || []), out: W[] = []
       const rowTop = a.optionsRef.current.getBoundingClientRect().top
-      for (const c of (a._optionCards || []).filter((c: W) => !c.opt.threat)) {
+      // in the order dealt, so that this looks at the same orbs whatever the win chances are (the table lies by them since v1.429.0)
+      const dealt = [...a._choiceDealt.keys()]
+      for (const c of (a._optionCards || []).filter((c: W) => !c.opt.threat).sort((x: W, y: W) => dealt.indexOf(x.opt) - dealt.indexOf(y.opt))) {
         const n = a.nodes[c.opt.idx], o = (window as W).__at(n.idx); if (!o) continue
         const { x, y } = o, cr = c.card.getBoundingClientRect()
         if (written.has(n.idx) || x < 40 || x > a.W - 40 || y < 80 || y > rowTop - 20) continue
@@ -643,7 +645,7 @@ test.describe("a card turned up by touch names its orb (390x631)", () => {
       return null
     })
     expect(t, "a face-down card whose orb is in the free map").not.toBeNull()
-    await journey(page).advance(300); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
+    await journey(page).advance(300)
     const at = await page.evaluate(() => { const r = document.querySelector('[data-mn="1"]')!.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + 40, inView: r.left >= 0 && r.right <= innerWidth } })
     expect(at.inView, "the card is on screen").toBe(true)
     await page.touchscreen.tap(at.x, at.y)

@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
-import { journey } from "../dsl"
+import { handShown, journey } from "../dsl"
 
 /**
  * WALKING A LIT SET ONE PLACE AT A TIME, BESIDE THE DRAWER (PR #513's independent reader, H1; the orchestrator's ruling, 7 Dec
@@ -19,8 +19,8 @@ import { journey } from "../dsl"
  *  - a press on the bare map puts the staged place's page away (BGCLOSE; its article and hand stand over the map's middle), the
  *    set still lit, as on dev; and a second lit place, pressed with the drawer shut, stages there too, the set still lit (and its
  *    page is put away the same way);
- *  - THE HAND SHOWN FIRST (v1.416.3, G0): the place's new hand is held hidden while its article is laid out, and a press on the map
- *    in that moment does nothing (`_mapWaits`; card-faults-2.spec.ts). The hold runs on the real clock, 800 ms at most (a second one
+ *  - THE HAND SHOWN FIRST (v1.416.3, G0): the place's new hand is held hidden while its article is laid out, and a press where it
+ *    lies does nothing in that moment (`_onHand`; card-faults-2.spec.ts; from v1.430.1 only there). The hold runs on the real clock, 800 ms at most (a second one
  *    can follow it when the question's card comes late), and `j.advance` steps the app's, so a script pressed inside it, at
  *    every CPU speed. It waits for what a person waits for, the hand on the screen (`handShown`), and one case
  *    holds the other half of the rule: the hold over, the FIRST press on the bare map closes the page;
@@ -114,18 +114,6 @@ const barePoint = (page: Page) => page.evaluate(() => {
     return null
   } finally { a._hover = was }
 })
-
-/** The staged place's hand is dealt, and shown: until then the map takes no press (v1.416.3, `_mapWaits`). By the hand, not by a time,
- *  and on three frames in a row: between the deal and the layout that begins the hold the cards are in the row without its mark, for
- *  less than a frame, and a wait that read that instant pressed inside the hold (3 of 3). */
-const handShown = (page: Page, what: string) => expect.poll(() => page.evaluate(async () => {
-  for (let n = 0; n < 3; n++) {
-    await new Promise(requestAnimationFrame)
-    const r = (window as W).__neural.optionsRef.current as HTMLElement | null
-    if (!r?.querySelector("[data-tech]") || r.hasAttribute("data-reader-pending")) return false
-  }
-  return true
-}), { message: `${what}: the hand is dealt and shown`, timeout: 15_000, intervals: [20] }).toBe(true)
 
 /** The staged place's page put away: its article and its hand stand over the map's middle, so the player presses the bare map,
  *  which closes the page (BGCLOSE: free roam, the address the site's root, the map pulled back) and, as on dev, leaves the light. */

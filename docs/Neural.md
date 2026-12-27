@@ -317,22 +317,21 @@ question or plays in place (VID1: "show the video only on top of everything, and
 follow-cam — and the pick's own click wrote it, so the camera stood still while the pulse left.
 `enterAttempt` ages the latch out and releases any focus lease: committing is the ownership
 doctrine's "asking to go somewhere else is a decision" case. Execution framing then owns the
-technique and result until handoff or a deliberate camera gesture. The previous follow-cam
-regression remains covered by `roll-card.spec.ts`; the execution cases live in
-`roll-execution.spec.ts`.
+technique and result until handoff or a deliberate camera gesture. Pinned by `roll-card.spec.ts`
+and `roll-execution.spec.ts`.
 
 ### The panic drill is multiple choice (v1.135.0)
 
 The shared defending card uses `_mcBlock` on surface `"panic"` (`data-panic-mc-opt`, RNG tags
-`panic-mc-pick`/`panic-mc-shuffle`), preserving its knowledge/telemetry identity. Defense always uses MC despite the in-play recall preference.
+`panic-mc-pick`/`panic-mc-shuffle`). Defense always uses MC despite the in-play recall preference.
 Correct answers pump escape odds and deal the next card; wrong answers reveal without a boost
 and break momentum. Expiry reveals a miss. Reveal/Got-it is the cold-pool fallback, with one
 warm-upgrade attempt per deck. Seeing the answer permanently prevents that upgrade, even
 after Space hides it or paging brings it back.
 
-**Danger animation**, beside Answer time in Rolling, uses permanent boolean `dangerAnimation`
+**Danger animation**, beside Answer time in Rolling, uses boolean `dangerAnimation`
 (default `true`). Off removes pulsing edges and card warnings, retaining static catch status,
-countdown and mechanics. Reduced motion also suppresses frame-driven glow without changing
+countdown and mechanics. Reduced motion also stops frame-driven glow without changing
 the saved key.
 U36: a catch starts with one full-strength double beat in 1 second, then one
 softer double beat every 30 seconds (peaks .4 and .296 opacity). The question clock cannot
@@ -343,17 +342,14 @@ caught and expiry cues; no heartbeat audio loops.
 
 The pair label group anchors at the pair MIDLINE — "the name never moves". A role word adjacent to
 the headline **rides its orb**: `subY = min(nameY − clearance, orbY + 4)` above (mirrored below), so
-a wide split binds TOP to the blue orb it names instead of the red bottom orb. One exception keeps
-a qualified lower label legible: `from …` and DEFENDING/ESCAPING are adjacent subtitle rows, one
-`NG_LABEL_LEAD` apart, rather than letting the lower role chase its orb and open a large hole in the
-stack. At merge scale `richLabel` preserves the same short headline plus qualifier row; zoom never
+a wide split binds TOP to the blue orb it names. One exception: `from …` and DEFENDING/ESCAPING are
+adjacent subtitle rows, one `NG_LABEL_LEAD` apart, so the lower role does not chase its orb. At merge scale `richLabel` preserves the same short headline plus qualifier row; zoom never
 recomposes `from …` into the title. Geometry is published through `_lastPairLabel` and
 `_lastRichLabel`; the pair behavior is pinned by `dual-pair.spec.ts` and `graph-naming.spec.ts`.
 
 ### The turn-based shell
 
-A move needs an explicit commit. There is no transport or Space-to-pause control; live history
-rows have no pause button. `setPaused` controls internal motion: staging pauses, committing
+A move needs an explicit commit. There is no transport, Space-to-pause or pause button. `setPaused` controls internal motion: staging pauses, committing
 unpauses, and an open pane freezes travel.
 
 Esc or a press on empty sky closes the page whole: the card declined freely, a played roll
@@ -371,7 +367,7 @@ calmly. Only an in-roll opponent catch enables the vignette and defensive questi
 ### The hand
 
 `optionsFor` deals **every legal move** — origin-filtered (or a `deal_here` listing, wire `alsoFrom`) and role-filtered, uncapped — ranked by
-EDGE, then sorted ONCE by Win chance (§4). The order is otherwise **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
+EDGE, then laid down by Win chance (§4). The order is **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
 compares only stamped values (EDGE desc → odds desc → attempt% desc → name asc, unvalued last and
 never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
 deals the hand again; a place it lacks: a new roll on close.
@@ -488,29 +484,28 @@ the stamp, and `clearOptions` drops the line only if the stamp still stands.
 ## 4. Win chance — the number on every card
 
 **Win chance** is the chance you win this roll if you take this move and then keep choosing the
-best moves, against the game's own opponent, counting what you have studied: an MDP solved in a
-deferred worker (`game-model.worker.js`; mechanics under `static/neural/mdp/`) over the LIVE rules —
-seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdict, `opponentDefend`. Objective `max-win/min-loss/min-nontermination`. Practice moves odds and forward
-value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
+best moves, against the game's own opponent, counting what you have studied. `neural/src/hand-odds.src.js`
+works it out on the page, in slices of a few ms, over the LIVE rules (seats, gi/no-gi, move counter, momentum,
+sharpness, question penalty, belt verdict, `opponentDefend`), and it is ready before the hand is dealt. Practice
+moves odds and forward value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the
+numbers. The game plan's study keeps the MDP solver (`game-study.worker.js`, `static/neural/mdp/`);
+`tests/hand_odds.test.mjs` holds the two to one answer.
 
-- **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
-  **Win %**, whole numbers, no percent sign. Certified intervals and
-  endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
-  submission entry prints **Works**, the follow-up finish chance, never the step's
-  100%. The best card is **Suggested** (certified) or **Recommended** (exact).
-  The tooltip keeps the decomposition
+- **Card**: equal score columns under small labels **Move % / Works % / Submit % / Escape %** and
+  **Win %**, with whole-number values and no repeated percent sign. A stale value reads “52…” and is
+  announced “…, updating”. A submission entry prints **Works**, the follow-up finish chance, never the
+  certain step's 100%. The best card is **Suggested**.
+  The tooltip keeps the engine's decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
-- **Order**: dealt by EDGE, **sorted once** by Win chance when all have one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. They slide
-  0.25 s (`_slideCards`); no press plays for 0.5 s (`_handTakes`). Then
-  "Sorted by win chance", or that sort offered.
+- **Order**: laid down **sorted by Win chance**, ties in dealt (EDGE) order, and it never re-sorts itself: when
+  the numbers change the cards keep their places, and "Sorted by win chance" becomes that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
 - **Current Win**: the film's seat row reads chrome's `currentWinView()` (`{text, handId}`, "—"
-  when blank), published by `_publishWinView` after the all-values gate; no second solve or
-  formatter. No win bar (WINBAR3): the suggested card's Win % is the state's.
-- **"—"** keeps the move playable: pending, failed, or over admission (40k states, 400k branches,
-  10 s build, 15 s solve). Values follow the first hand.
+  when blank), off the same sum. No win bar (WINBAR3): the suggested card's Win % is the state's.
+- **"—"** keeps the move playable. A landing waits for its sum at most `NG_ODDS_WAIT_MS` (first:
+  `NG_ODDS_FIRST_WAIT_MS`); without it (late,
+  or the file missing: `hand_odds_late`, `hand_odds_missing`) the hand lies as dealt, and stays so.
 
 EDGE (`cal.ev`) is no longer printed: it is the dealt order, FLOW's feature and the opponent's
 tie-break. The wire
@@ -671,6 +666,10 @@ app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`); below 10% opacity the rows are hid
 asked again as they show. A pan, pinch or drag takes the camera until the next move, navigation or roll; a pause
 or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
 `tests/camera_opening.test.mjs`.
+
+**The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
+six steps, a question, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
+while words do; Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
@@ -981,10 +980,9 @@ slots, outside arrows, coalesced layout and optional `readerChromeFrame` hook.
 **Control sizes.** 24px is the pane's control figure (WCAG 2.2 AA 2.5.8 Target Size Minimum); 44px
 is for surfaces a thumb uses mid-roll — the option hand, the escape hand, the landing card. Glyphs
 stay small and hit areas grow via padding plus a matching negative margin, so a 44px target never
-sets a 24px row's layout box. Flex `gap` measures between **margin** boxes, so control gaps must
-account for negative margins. `title` is not an accessible name — use `aria-label`. Hover, active
-and focus-visible states belong in CSS, never JS hover painting, which cannot express
-`:focus-visible`.
+sets a 24px row's layout box. Flex `gap` measures between **margin** boxes: allow for negative
+margins. `title` is not an accessible name: use `aria-label`. Hover, active and focus-visible
+states belong in CSS, never JS hover painting.
 
 **A row of tabs never decides its panel's width** (v1.196.1). Settings' tabs are one declared list
 (`NG_SETTINGS_TABS`), rendered as a real tablist by `_settingsTabRow`. ←/→ wrap and Home/End jump,

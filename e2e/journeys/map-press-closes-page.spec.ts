@@ -405,6 +405,8 @@ for (const size of SIZES) {
     // "Americana" link with its HTML 2.5 s late: `/`, then `/Submissions/Americana` with its title, a 4th entry, nothing on screen).
     // Here the page's HTML is HELD until the press is made, then let go. Mutant R7: the close does not end the request → red at
     // "the page that was loading writes nothing after the close".
+    // THE PRESS WAITS FOR NOTHING of the linked place's hand: beside the hand's place the map takes it at once, also while the hand is held
+    // hidden (v1.430.1; card-faults-2.spec.ts). From v1.416.3 to v1.430.0 such a press did nothing, and this went red now and then.
     if (size.width === 1074) test(`a page still loading when the press comes writes nothing after the close: its address, its title and its entry never come (${size.width})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", (route) => route.continue()) } })

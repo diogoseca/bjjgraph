@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync, readdirSync } from "node:fs"
 import { resolve } from "node:path"
-import { barTakes, journey, masterListSeam } from "../dsl"
+import { barTakes, handShown, journey, masterListSeam } from "../dsl"
 
 /** THE CLOZE (L2, v1.292.0): a position's moves, asked in Master the game's list. The owner's U198 (a cloze, Show then Hide),
  * U200 (six techniques, six points), U201 b (Bars, and where a move takes you once revealed) and U204 a (a quiet second
@@ -634,6 +634,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     expect([h.down, h.how], "premise: this player's own setting holds every card down").toEqual([h.n, "badge"])
     // (the "Suggested" badge lands with the hand's win chances, a few seconds after the deal: hidden-moves.spec.ts waits the same way)
     await expect.poll(async () => (await hand()).offers, { timeout: 30_000, message: "premise: a down card offers its reveal (the suggested one says \"Hover to reveal\")" }).toBeGreaterThan(0)
+    await handShown(page, "premise: Mount, bottom")   // the badge comes with the cards, and the cards while the row is still held hidden (v1.429.0)
     expect((await hover()).up, "premise: a hover turns a card up").toBe(1)
     // one card turned up by the keyboard stays up (no pointer leaves it): the state a hidden cloze must not leave on screen
     await page.locator('[data-choice-group="you"] .ng-choice-card [data-choice-execute]').first().focus()

@@ -303,35 +303,7 @@ test("the card escapes labels and numbers, and labels both probability columns",
   assert.match(html, /aria-label="Win 60%"/);
 });
 
-test("the real app's first card can render with no value-module globals at all", () => {
-  const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
-  // Function runs outside this module's imports: no ngChoiceValue or namespace binding
-  // exists there. This catches early references that an eager browser bundle would hide.
-  const Component = new Function("DCLogic", "React", source + "\nreturn Component;")(class {}, { createRef: () => ({ current: null }) });
-  const a = new Component({}); a.choiceChance = () => .001;
-  assert.equal(a.choiceValueRuntime(), null);
-  const opt = { node: { ty: "transitions" } }, view = a.choiceValueView(opt);
-  assert.equal(view.value, "—"); assert.equal(view.immediate, "<1%");
-  assert.match(view.detail, /still choose this move/);
-  assert.match(a.choiceStatsHTML(view), /data-choice-win[^>]*>—/);
-  const entry = a.choiceValueView({ action: "enter", node: { ty: "submissions" } });
-  assert.equal(entry.immediateLabel, "Works"); assert.equal(entry.immediate, "—");
-  assert.doesNotMatch(a.choiceStatsHTML(entry), />100</);
-  // The app's pre-load copy of the small line and the module's own say the same words for every kind
-  // and chance: two bundles, one sentence. An entry never prints its certain step.
-  let compared = 0;
-  for (const kind of ["entry", "enter", "finish", "escape", "transition"]) for (const p of [1, .997, .58, .001, 0, NaN]) {
-    assert.deepEqual(a.choiceImmediateFallback(kind, p), ngChoiceValueImmediate(kind, p, null), kind + " " + p); compared++;
-  }
-  assert.equal(compared, 30);
-  a.setChoiceValueRuntime(null, "loading");
-  assert.equal(a.choiceValueView(opt).status, "pending");
-  a.setChoiceValueRuntime({}, "loading");
-  assert.equal(a.choiceValueView(opt).status, "error");
-  a.cancelChoiceValues = a.refreshChoiceValues = () => {};
-  assert.equal(a.setChoiceValueRuntime(NG_CHOICE_VALUE_RUNTIME), true, "the reduced lazy runtime still passes the live admission gate");
-  assert.equal(a.choiceValueRuntime(), NG_CHOICE_VALUE_RUNTIME);
-});
+// The app's own card without this module is tests/hand_paint_app.test.mjs.
 
 // THE TOOLTIP (owner, 2026-09-29): the engine's landed/missed regrouping is shown only when it adds
 // back up to the card's own total; an inconsistent split is dropped, never displayed.

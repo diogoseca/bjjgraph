@@ -23,7 +23,7 @@
 //   deploy-dev's gate timeout put back to 45                 → "both deploys" (WIRING)
 //   deploy.yaml's tripwire without continue-on-error         → "both deploys" (WIRING)
 //   e2e-full's push trigger removed                          → "e2e-full" (WIRING)
-//   game-value-live's condition widened to every width       → NOT killed here, by design (see above); killed by
+//   a parametrised title's condition widened to every case   → NOT killed here, by design (see above); killed by
 //                                                              `check --listed`: "the gate runs a test with no row"
 //
 // GATE6 (v1.263.3, the reviewer's findings 1, 5 and 6 on #388), each mutant applied alone to a scratch copy, this file

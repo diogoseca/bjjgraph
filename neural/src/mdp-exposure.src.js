@@ -262,9 +262,12 @@ function ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter,identity
   //     they hold ("no-action-reset" before). Label-neutral: no label is added or changed. The rows that are new are finishes of
   //     his, which read nothing of yours on his turn (the defence is your escape, labelled on your turn), and a seat where the
   //     pool leaves a move keeps its rows as they were (tests/mdp_adapter.test.mjs, tests/opp_finish_chance.test.mjs).
+  //   - v1.429.0, the ADAPTER pin (from 873ca0…): two moves whose authored share or chance differ by less than a billionth count
+  //     as equal when a hand is dealt, as in the app (`_cmpDealt`). Label-neutral: it decides an order among equals, no label. Every
+  //     data shard of the metadata is byte-identical before and after; only the manifest's hashes moved.
   // Evidence: the live-routing corpus replay (mdp_corpus), the metadata differential
   // (mdp_data_corpus), tests/mdp_adapter.test.mjs and tests/mdp_threats.test.mjs.
-  const expected={adapter:'873ca093a40f6ca80643f5665f330e85eed4354bc08e41f2348c8653da80fe0f',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+  const expected={adapter:'368b1729e94fbeb63d59d05b41a0e2aa944ec88e013ce9a5d7fe4a8923baaca6',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
   if(Object.entries(expected).some(([key,hash])=>lawHashes?.[key]!==hash))ngMdpExposureFail('unsupported-exposure-label-law');
   if(metadata?.coverage?.status!=='COMPLETE'||metadata.ruleset!==request.ruleset||profile?.status!=='ready'||profile.fingerprint!==request.profileHash||typeof knowledge.ngKnowledgeOverride!=='function'||typeof knowledge.ngKnowledgeOpponentDefenseKey!=='function')ngMdpExposureFail('incomplete-exposure-adapter-context');
   const contractHash=M.ngMdpContractHash(request),metadataHash=M.ngMdpDigest(metadata);

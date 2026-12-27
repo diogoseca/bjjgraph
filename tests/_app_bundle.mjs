@@ -10,7 +10,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const GAME = ["game-values.js", "game-model.worker.js", "choice-values.js", "gameplan.js"];
+const GAME = ["hand-odds.js", "gameplan.js"];
 
 export function appBundle() {
   const dir = mkdtempSync(join(tmpdir(), "app-bundle-"));
@@ -25,6 +25,6 @@ export async function buildGameBundles({ root }) { for (const f of ${JSON.string
     const run = spawnSync(process.execPath, [join(dir, "neural/build/build.mjs")], { encoding: "utf8" });
     if (run.status !== 0) throw new Error("the app bundle did not build:\n" + run.stderr);
     const read = (name) => readFileSync(join(dir, "neural/dist", name), "utf8");
-    return { js: read("neural.js"), css: read("neural.css"), late: Object.fromEntries(["edge-line.js", "reader.js"].map((name) => [name, read(name)])) };
+    return { js: read("neural.js"), css: read("neural.css"), late: Object.fromEntries(["edge-line.js", "reader.js", "corridor.js", "settings-ui.js"].map((name) => [name, read(name)])) };
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }

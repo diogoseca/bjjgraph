@@ -41,11 +41,11 @@ class Accounting(unittest.TestCase):
         a = self.core(b'self.a=1;')
         b = self.core(b'self.a=2;')
         self.write('systems-index.json', b'{"systems":[]}')
-        self.write('app/game-model.worker.js', b'importScripts("core");')
+        self.write('app/game-study.worker.js', b'importScripts("core");')
         self.write('app/neural.js', b'play();')
         got = ns['measure_neural']()
         self.assertEqual(got['deferred_raw_bytes'], 18 + 14 + 22)
-        self.assertEqual({x['path'] for x in got['deferred_files']}, {a,b,'systems-index.json','app/game-model.worker.js'})
+        self.assertEqual({x['path'] for x in got['deferred_files']}, {a,b,'systems-index.json','app/game-study.worker.js'})
         self.assertEqual(got['chunk_count'], 0)
         self.assertEqual(got['eager_raw_bytes'], 7)
 
