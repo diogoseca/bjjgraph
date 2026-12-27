@@ -204,6 +204,15 @@ export class IntroDevice {
   }
   done() { this.end(); this.tell((v) => { if (v.d) return; v.d = 1; return ["done"]; }); }
   end() { if (!this.look) this.page.over = true; }
+  /** `owed`, and A CARD PLAYED OR A QUESTION ANSWERED ON A PAGE WHERE NO STORY STANDS ENDS THE ONE LEFT IN THE MIDDLE, without a word.
+   *  `played` cannot see all of it: an attack is entered and finished from the submission, and the ledger keeps exchanges from a place only.
+   *  It listens to the app's beats for that until the first one, or until the story is gone on with here (`stand`): nothing stays behind. */
+  since() {
+    const left = this.owed(), self = this, a = this.app, was = a.fx, own = Object.hasOwn(a, "fx"); if (!left?.begun) return left;
+    const mine = a.fx = function (beat, ...x) { if (/^(commit|land_q_answered)$/.test(beat)) { self.off(); self.tell((v) => { v.d = 1; return []; }); } return was.call(this, beat, ...x); };
+    this.off = () => { if (a.fx === mine) if (own) a.fx = was; else delete a.fx; };   // (not from under a story asked for in Settings, which lies over it)
+    return left;
+  }
 
   // ───── what every other event carries ─────
   /** From here on the app's own events name the group, and the library keeps it for its own. */
@@ -222,6 +231,7 @@ export class IntroDevice {
     if (on === this.standing || (on && this.app.__ngDestroyed)) return;
     this.standing = on; this.mark();
     if (!on) { this.unhook(); return; }
+    this.off?.();
     (this.app._life ||= new AbortController()).signal.addEventListener("abort", this.gone ||= () => this.stand(false), { once: true });
     this.hook(this.win.posthog); this.listen();
   }

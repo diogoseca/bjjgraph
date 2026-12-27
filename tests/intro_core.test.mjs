@@ -4,10 +4,12 @@
 //   1. a try is counted before the file runs   2. a file that does not load   3. when the group is drawn, and over whom not   4. the story is
 //   the first thing that lands, or there is none   5. an article is not stopped: the line, for whom, what its press does, and a reload
 //   6. what a move does is said in one short line   7. a story that breaks gives the page back   8. a slow file, and what was begun meanwhile
+//   9. a card played or a question answered where no story stands ends the one left in the middle
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { Intro, ngIntro, ngIntroFirst, ngIntroLine } from "../neural/src/intro.src.js";
+import { IntroDevice } from "../neural/src/intro-draw.src.js";
 
 const PLAY = Intro.prototype.play;   // (`device` lays a stand-in over it)
 const KEY = "bjj_onboarding", tick = (ms) => new Promise((ok) => setTimeout(ok, ms));
@@ -22,14 +24,14 @@ function device() {
      *  telling's file does when it runs. `frame(t)`: the app's own question at the end of its opening's first part, t s after the map stood. */
     page({ file = HANGS, slug = "index", rng = 0.6, app = {}, look = null, now, reload = false, nav } = {}) {
       const w = { navigator: nav, localStorage: store, location: { search: "" }, posthog: { __loaded: true, capture: (e, p) => d.sent.push([e.replace("neural_onboarding_", ""), p.step, p.why].filter((x) => x != null).join(" ")), register() {}, set_config() {}, config: {} } };
-      globalThis.window = w; globalThis.localStorage = store; globalThis.location = { search: look == null ? "" : "?onboarding=" + look };
+      globalThis.window = w; globalThis.localStorage = store; globalThis.location = { search: look == null ? "" : "?onboarding=" + look, pathname: slug === "index" ? "/" : "/" + slug };
       globalThis.document = { createElement: node, body: { dataset: { slug } }, head: { append: (l) => d.ahead.push([l.rel, l.href]) } };
       performance.getEntriesByType = () => [{ type: reload ? "reload" : "navigate" }];
       globalThis.__fetched = (name) => { d.fetched.push([name, d.key?.r]); };
       const a = { _returningVisitor: () => false, _auth: () => null, rng: () => rng, _reducedMotion: () => false, posNodeForId: () => 0, nodes: [{}], wrapRef: { current: { dataset: {} } }, modalRef: { current: { style: {} } }, _introHold: (t) => t < 1.3, __ngRoot: { append: (l) => d.lines.push(l) },
         track(e, p) { w.posthog.capture(e, p); }, _appAsset: (f) => "data:text/javascript," + encodeURIComponent(`globalThis.__fetched("${f}");${file};//${++files}`), ...app };
       const p = { a, rolled: null, frame(t) { if (!a.introDone && !a._introHold?.(t)) { a.introDone = true; p.rolled = t; } return p.rolled; } };
-      Intro.prototype.play = async function (make, passed, first) { d.played.push([make, passed, first, a.introDone, a._introHold]); };   // what it shows is the journey's
+      Intro.prototype.play = async function (make, passed, first) { d.played.push([make, passed, first, a.introDone, a._introHold]); d.story = this; };   // what it shows is the journey's
       p.done = slug === "index" && !now ? ngIntroFirst(a) : ngIntro(a, look, now);
       return p;
     } };
@@ -153,4 +155,23 @@ test("8. asked for, and its file slow: a page opened, a place or a move begun me
     const d = device(), p = d.page({ look: "map", now: true, slug: "Systems/x", file: SOON, app: { deckShown: true, currentPos: 3 } }); await tick(20); act(p.a); await p.done; assert.equal(d.played.length, plays, what);
   }
   const d = device(), { r, app } = article(), p = d.page({ slug: "Positions/Mount", file: SOON, app }); await p.done; r.game.kids[0].kids[0].onclick(); await tick(20); p.a._staged = 5; await tick(80); assert.deepEqual([d.played, d.sent, d.key.d], [[], ["drawn", "left 1 busy"], 1]);
+});
+
+test("9. a story left in the middle is over with the first card played or question answered where none stands, an attack too, and without a word", async () => {
+  const left = async () => { const d = device(), p = d.page(); await tick(5); p.frame(1); await tick(30); assert.deepEqual([d.key.b, d.key.d], [1, 0], "premise: begun, and not over"); return d; };
+  const other = async (d, more = {}) => { const heard = [], { app } = article(), fx = (b, q) => { heard.push([b, q]); return "said"; }, p = d.page({ slug: "Positions/Mount/Top", app: { ...app, fx }, ...more }); await p.done; return { ...p, heard, fx }; };
+  for (const beat of ["commit", "land_q_answered"]) {
+    const d = await left(), { a, heard, fx } = await other(d); assert.notEqual(a.fx, fx, "premise: it listens"); a.fx("options_dealt"); a.fx("land_q_shown"); assert.equal(d.key.d, 0, "a place looked at is not play");
+    assert.equal(a.fx(beat, { technique: "Kimura" }), "said"); assert.deepEqual(heard.at(-1), [beat, { technique: "Kimura" }], "the app hears its own beat as before"); assert.equal(d.key.d, 1, beat); assert.deepEqual(d.sent, ["drawn"]); assert.equal(a.fx, fx, "and hears no more of it");
+    const front = d.page(); await front.done; assert.deepEqual([front.frame(0), d.fetched.length], [0, 1], beat + ": and the front page tells nothing more");
+  }
+  // on the front page too, where no story could stand: the drawer was open, or this file came when the app had its own opening already
+  for (const app of [{ deckShown: true }, { introDone: true }]) { const d = await left(), p = d.page({ app: { fx() {}, ...app } }); await tick(5); p.frame(1); await p.done; assert.equal(d.key.d, 0); p.a.fx("commit"); assert.equal(d.key.d, 1, JSON.stringify(app)); }
+  // a story that stands is not ended by its own card, asked for once more on its article or gone on with on the front page
+  const d = device(), one = await other(d); one.a._reader.game.kids[0].kids[0].onclick(); await tick(20); d.store.setItem(KEY, JSON.stringify({ ...d.key, s: 3 })); const two = await other(d, { reload: true, file: "export const tell = 7" }); two.a._reader.game.kids[0].kids[0].onclick(); await tick(5);
+  await tick(30); assert.equal(d.played.length, 1, "premise: gone on with"); assert.notEqual(two.a.fx, two.fx); d.story.dev.stand(true); assert.equal(two.a.fx, two.fx, "it listens no more once the story stands"); two.a.fx("commit"); assert.equal(d.key.d, 0, "its own move");
+  // a story asked for in Settings lies over it: its beats are not taken from it
+  const e = await left(), r = await other(e), below = r.a.fx, over = (b) => below.call(r.a, b); r.a.fx = over; r.a.fx("commit"); assert.equal(r.a.fx, over); assert.equal(e.key.d, 1);
+  // nothing is laid over an app whose device owes no story
+  const none = device(), fx = () => {}, p = none.page({ slug: "Positions/Mount/Top", app: { ...article().app, fx } }); await p.done; assert.equal(p.a.fx, fx);
 });

@@ -68,9 +68,9 @@ const busy = (app) => !!(app._refPage || app._sharedIncoming || app._staged != n
 export async function ngIntroFirst(app) {
   const line = el("p", "", "Setting up your first roll\u2026"), look = new URLSearchParams(location.search).get("onboarding");
   let word, over; const free = () => { app._introHold = null; clearTimeout(word); line.remove(); };
-  if (app.introDone || app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
-  const dev = new IntroDevice(app, { look }), left = dev.owed(), g = dev.coming(left);
-  if (!g) return free();
+  if (app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
+  const dev = new IntroDevice(app, { look }), left = dev.since(), g = dev.coming(left);
+  if (app.introDone || !g) return free();
   if (g !== "today") { const ahead = el("link", ""); ahead.rel = "modulepreload"; ahead.href = app._appAsset("intro-" + g + ".js"); document.head.append(ahead); }
   await new Promise((ready) => { app._introHold = () => { over ||= real(LATE).then(() => { free(); return 0; }); ready(); return true; }; });
   if (busy(app)) return free();
@@ -91,7 +91,8 @@ export async function ngIntro(app, look, now) {
   if (look != null && !NG_INTRO_GROUPS.includes(look)) return;
   const dev = new IntroDevice(app, { look });
   if (now) return tell(app, dev, { g: look, s: 0 });
-  if (document.body.dataset.slug !== "index" && !app._sharedIncoming) await offer(app, dev, dev.owed());
+  if (location.pathname === "/") return;   // `ngIntroFirst` has it
+  const left = dev.since(); if (!app._sharedIncoming) await offer(app, dev, left);
 }
 /** The story, called for by a press. */
 async function tell(app, dev, { g, s }) {

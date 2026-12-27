@@ -91,6 +91,7 @@ const M = [
   ["breaks", "intro", "a story that breaks as it starts", "", "try { this.mount(); this.teller = make(this); await", "this.mount(); this.teller = make(this); try { await"],
   ["empty", "intro", "a story that breaks as it starts", "a place, and a hand to play", "if (this.first && a.currentPos == null) a.introDone = false;", ""],
   ["twice", "intro", "a story that breaks in the middle", "one landing, no second beginning", "if (this.first && a.currentPos == null)", "if (this.first)"],
+  ["attack", "intro", "an attack and its finish played elsewhere", "no story over a player's game", "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
 ];
 
 const git = (...a) => execFileSync("git", a, { cwd: ROOT, env: { ...process.env, GIT_INDEX_FILE: join(work, "index") }, maxBuffer: 1e8 }).toString().trim();

@@ -7,13 +7,13 @@ import { join } from "node:path";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 8, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 9, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
 // [what breaks, the test that must see it, the text as it is, the text as broken]
 const M = [
   ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(\"intro-\" + got.g + \".js\")); if (!dev.begin()) return free();"],
   ["a file that fails is not told", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "return free();"],
   ["a file that fails holds the opening to its limit", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return;"],
-  ["a device through with it holds the opening", 2, "  if (!g) return free();\n", ""],
+  ["a device through with it holds the opening", 2, "if (app.introDone || !g) return free();", "if (app.introDone) return free();"],
   ["the file is not fetched ahead", 3, " document.head.append(ahead);", ""],
   ["the file runs ahead", 3, "ahead.rel = \"modulepreload\";", "ahead.rel = \"modulepreload\"; import(app._appAsset(\"intro-\" + g + \".js\"));"],
   ["`today` fetches a file ahead", 3, "if (g !== \"today\") { const ahead", "{ const ahead"],
@@ -25,7 +25,7 @@ const M = [
   ["over an open drawer", 3, "app.deckShown || ", ""],
   ["over a page being read", 3, "app._readerIntent || app.modalRef", "app.modalRef"],
   ["over a window that is open", 3, " || app.modalRef.current?.style.display === \"flex\"", ""],
-  ["an app that is gone draws", 3, "app.introDone || app.__ngDestroyed ||", "app.introDone ||"],
+  ["an app that is gone draws", 3, "if (app.__ngDestroyed || look != null", "if (look != null"],
   ["a name that is no group is drawn for", 3, " || look != null && !NG_INTRO_GROUPS.includes(look)) return free();", ") return free();"],
   ["it begins over what the player has opened meanwhile", 4, "if (!make || busy(app)) {", "if (!make) {"],
   ["the app lands somewhere of its own too", 4, "free(); app.introDone = true;", "free();"],
@@ -34,7 +34,7 @@ const M = [
   ["a reload fetches nothing", 4, "dev.coming(left)", "dev.coming()"],
   ["`today` on request fetches a file", 4, "if (g === \"today\" || !dev.begin()) return;", "if (!dev.begin()) return;"],
   ["a name that is no group draws somebody", 5, "  if (look != null && !NG_INTRO_GROUPS.includes(look)) return;\n", ""],
-  ["the reader asks on the front page too", 4, "document.body.dataset.slug !== \"index\" && !app", "!app"],
+  ["the reader asks on the front page too", 4, "if (location.pathname === \"/\") return;", ""],
   ["drawn before the app is ready", 3, "await new Promise((ready) => { app._introHold = () => { over ||= real(LATE).then(() => { free(); return 0; }); ready(); return true; }; });", "app._introHold = () => true; over = real(LATE).then(() => { free(); return 0; });"],
   ["the opening is held past its limit", 4, "over ||= real(LATE).then(() => { free(); return 0; });", "over ||= real(LATE).then(() => 0);"],
   ["twice the limit", 4, "const LATE = 1500;", "const LATE = 3000;"],
@@ -45,11 +45,11 @@ const M = [
   ["the word at once, for a wait nobody notices", 4, ".append(line), 350);", ".append(line), 0);"],
   ["the word stays", 4, "clearTimeout(word); line.remove(); };", "clearTimeout(word); };"],
   ["the word comes though the story has begun", 4, "clearTimeout(word); line.remove(); };", "line.remove(); };"],
-  ["it draws under an opening that went on without it", 4, "if (app.introDone || app.__ngDestroyed ||", "if (app.__ngDestroyed ||"],
+  ["it draws under an opening that went on without it", 4, "if (app.introDone || !g) return free();", "if (!g) return free();"],
   ["the line is drawn as the test's own", 5, 'dev.draw("asked")', 'dev.draw("auto")'],
   ["`today` gets the line", 5, 'if (!got || got.g === "today" || !here()) return;', "if (!got || !here()) return;"],
   // (that it comes on one page only is the draw's own rule, "never drawn again": tests/intro_draw.test.mjs)
-  ["the line under a shared class", 5, '"index" && !app._sharedIncoming) await', '"index") await'],
+  ["the line under a shared class", 5, 'if (!app._sharedIncoming) await offer', 'await offer'],
   ["the line takes room in the article", 5, "r.game.prepend(line);", "r.body.prepend(line);"],
   ["the line is in the flow", 5, "position:absolute;top:8px", "top:8px"],
   ["the line stays over a roll", 5, "function () { off(); return leave.call(this); }", "function () { return leave.call(this); }"],
@@ -84,6 +84,9 @@ const M = [
   ["...a move", 8, "app._staged, app._execution?.idx].join", "app._staged].join"],
   ["...another page", 8, "[location.pathname, app.currentPos, app._staged", "[app.currentPos, app._staged"],
   ["...and is told as failed", 8, "dev.leave(make ? \"busy\" : \"failed\")", "dev.leave(\"failed\")"],
+  ["a story left in the middle is not watched on another page", 9, "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
+  ["...nor on the front page", 9, "left = dev.since(), g = dev.coming(left);", "left = dev.owed(), g = dev.coming(left);"],
+  ["...nor there once the app has opened by itself", 9, "  if (app.__ngDestroyed || look != null &&", "  if (app.introDone || app.__ngDestroyed || look != null &&"],
 ];
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
 function run(text) {

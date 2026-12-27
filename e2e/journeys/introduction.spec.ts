@@ -357,6 +357,17 @@ test.describe("on a phone", () => {
     await expect(page.locator("#ng-intro"), "no story over a player's game").toHaveCount(0); expect(await key(page)).toMatchObject({ s: 3, d: 1 }); expect((await sent(page)).filter((t: string) => !/^left/.test(t)), "and without a word").toEqual(told.filter((t: string) => !/^left/.test(t)))
   })
 
+  test("an attack and its finish played elsewhere, nothing answered, end a story left in the middle", async ({ page }) => {
+    await arrive(page, "/", "light", { loaded: true }); for (const n of [1, 2]) { await title(page, TITLES.light[n - 1]); await press(page, GO.light[n]) }
+    await title(page, TITLES.light[2]); const open = async (path: string) => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.goto(path); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
+    await open("/Positions/Mount/Top"); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader?.root.dataset.readerReady), { timeout: 60_000 }).toBe("true"); expect(await key(page), "reading ends nothing").toMatchObject({ s: 2, d: 0 }); await expect.poll(() => files(page), { message: "premise: the introduction's file is here" }).toEqual(["intro"])
+    const CARD = ".ng-opttray [data-tech], [data-tech]", at = () => page.evaluate(() => { const a = (window as W).__neural; return a.nodes[a.currentPos]?.ty }), first = await page.evaluate((s) => { const a = (window as W).__neural, t = [...document.querySelectorAll(s)].find((e) => e.getClientRects().length), c = a._optionCards.find((c: any) => c.card === t || c.card.contains(t)); return a.nodes[c.opt.idx].ty }, CARD)
+    expect(first, "premise: the first card is an attack").toBe("submissions"); await press(page, CARD); await expect.poll(at, { timeout: 60_000 }).toBe("submissions"); await expect.poll(() => page.evaluate(() => (window as W).__neural._optList?.length), { timeout: 30_000 }).toBeGreaterThan(0); await press(page, CARD)
+    await expect.poll(() => page.evaluate(() => { const b = (window as W).__neural.beats.map((b: any) => b.beat); return b.filter((x: string) => x === "commit").length > 1 && b.includes("sweep_land") }), { timeout: 60_000, message: "premise: the attack and its finish are played" }).toBe(true); expect(await page.evaluate(() => { const a = (window as W).__neural; return [Object.keys(a.flow || {}).length, Object.keys(a.srs || {}).length] }), "premise: no exchange and no card is kept of it").toEqual([0, 0])
+    await open("/"); await expect.poll(async () => (await page.evaluate(() => (window as W).__neural.currentPos)) != null, { timeout: 60_000, message: "the app's own opening" }).toBe(true); await page.waitForTimeout(1500)
+    await expect(page.locator("#ng-intro"), "no story over a player's game").toHaveCount(0); expect(await key(page)).toMatchObject({ s: 2, d: 1 }); expect((await sent(page)).filter((t: string) => !/^left/.test(t)), "and without a word").toEqual(["drawn", "step 1", "step 2"])
+  })
+
   test("a file that is late is waited for to a limit, and then the visit has no story: no second beginning", async ({ page }) => {
     for (const [file, told] of [["intro-map", ["drawn", "left 1 late"]], ["intro", []]] as const) {
       let come = () => {}; const gate = new Promise<void>((ok) => { come = ok })
