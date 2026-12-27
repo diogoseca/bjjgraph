@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handNumbersIn, journey } from "../dsl"
 
 /**
  * THE RULESET SWITCHED IN SETTINGS WITH A HAND ON THE TABLE (v1.425.4), each press as a player makes it: the cog, the General
@@ -200,18 +200,20 @@ const escapes = (page: Page) => page.evaluate(() => [...document.querySelectorAl
 test("caught in a finish at the switch: the escapes stay where they lie and show the new ruleset's numbers, and those of the next answer too", async ({ page }) => {
   const j = journey(page), FINISH = "Heel Hook from Kneebar Control"; await j.boot("/"); await seated(page, j, "gi", "Mount Top")
   const deal = async () => { await page.evaluate((t) => { const a = (window as any).__neural, n = a.nodes.find((n: any) => n.ty === "submissions" && n.rep && n.t === t); a.playerRole = n.fromRole === "top" ? "bottom" : "top"; a.enterDefense(n.idx) }, FINISH)
-    await expect.poll(async () => (await escapes(page)).filter((c) => /\d+ \d+$/.test(c)).length, { message: "premise: the escapes, with their numbers" }).toBeGreaterThan(1); return escapes(page) }
+    await expect.poll(async () => (await escapes(page)).filter((c) => /\d+ \d+$/.test(c)).length, { message: "premise: the escapes, with their numbers" }).toBeGreaterThan(1); await handNumbersIn(page, "premise: the escapes' win chances"); return escapes(page) }
   const names = (list: string[]) => list.map((c) => c.replace(/( [\d<>—]+){2}$/, "")), sorted = (list: string[]) => [...list].sort()
   const gi = await deal()
   await openGeneral(page, j); await press(page, "No-gi"); await close(page)
   await expect.poll(async () => (await escapes(page)).join(), { message: "the switch: the numbers follow the ruleset" }).not.toBe(gi.join())
+  // until the new sum is in, the old win chances stay up beside the new escape chances, marked as being updated
+  await handNumbersIn(page, "the switch: the new ruleset's win chances are in")
   const switched = await escapes(page); expect(names(switched), "and no card has moved").toEqual(names(gi))
   // the truth to hold them against: the same finish dealt in no-gi, in the same roll
   expect(sorted(switched), "what the same finish shows when it is dealt in no-gi").toEqual(sorted(await deal()))
-  await openGeneral(page, j); await press(page, "Gi"); await close(page); await openGeneral(page, j); await press(page, "No-gi"); await close(page)
+  await openGeneral(page, j); await press(page, "Gi"); await close(page); await openGeneral(page, j); await press(page, "No-gi"); await close(page); await handNumbersIn(page, "there and back: the win chances are in")
   const before = await escapes(page)
   await page.evaluate(() => { const a = (window as any).__neural; a.prep = { ...(a.prep || {}), [a._panicKey]: 12 }; a._bumpStageVer(); a._publishKnowledge("answer") })
-  await expect.poll(async () => (await escapes(page)).join(), { message: "an answer after the switch: the numbers follow it" }).not.toBe(before.join())
+  await expect.poll(async () => (await escapes(page)).join(), { message: "an answer after the switch: the numbers follow it" }).not.toBe(before.join()); await handNumbersIn(page, "the answer's win chances are in")
   const answered = await escapes(page); expect(sorted(answered), "what the same finish shows when it is dealt after that answer").toEqual(sorted(await deal()))
 })
 

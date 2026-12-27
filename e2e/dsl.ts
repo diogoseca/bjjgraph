@@ -938,7 +938,14 @@ export class Journey {
 
   /** Put the reward notice on screen away by its ✕, as a player does; false with none up (`heldReward`: the look keeps it there). */
   async dismissReward(what = "dismiss the earned reward"): Promise<boolean> {
-    if (!(await heldReward(this.page))) return false;
+    if (!(await heldReward(this.page))) {
+      // THE HARNESS VISITOR'S PATCH, NOT YET ANNOUNCED (v1.429.0): boot() marks White complete behind the app's back, and the app
+      // announces the patch at whatever comes next, which on a phone puts its card over the map minutes into a journey (the round's
+      // verdict, a star about to be pressed). Whoever asks here wants it out of the way: a snapshot takes it in and announces nothing.
+      // A player's patch comes with the event that earns it and never waits like this.
+      await this.page.evaluate(() => { (window as W).__neural?._refreshChallengeEvidence?.(); });
+      return false;
+    }
     await this.clickByMouse("[data-reward-close]", what);
     return true;
   }

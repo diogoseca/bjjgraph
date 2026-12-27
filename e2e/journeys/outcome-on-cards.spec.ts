@@ -273,7 +273,7 @@ for (const vp of VIEWS) {
     const after = await cards(page, "you");
     expect((await causes(page)).map((x) => x.text), "the cause says correct").toEqual(["correct"]);
     const pairs = paired(before, after);
-    expect(pairs.length, "every own card paired").toBe(before.length);
+    expect(pairs.length, "every own card paired, but those that lead into a finish").toBe(before.filter((c) => c.word !== "works").length);
     const rose = pairs.filter(({ b, a }) => (pct(a.n) ?? 0) > (pct(b.n) ?? 0)).map(({ a }) => a);
     expect(rose.length, "the move chances that rose").toBeGreaterThanOrEqual(MOVES_FLOOR);
     for (const { b, a: x } of pairs) {
@@ -309,7 +309,7 @@ for (const vp of VIEWS) {
     expect(me.n, "the pin held: this card's number did not move").toBe(pinned!.keep);
     expect(me.hit || me.delta != null, "so it takes no hit").toBe(false);
     const pairs = paired(before, after);
-    expect(pairs.length, "every own card paired").toBe(before.length);
+    expect(pairs.length, "every own card paired, but those that lead into a finish").toBe(before.filter((c) => c.word !== "works").length);
     const rose = pairs.filter(({ b, a }) => (pct(a.n) ?? 0) > (pct(b.n) ?? 0)).map(({ a }) => a);
     expect(rose.length, "the others still rose (all move chances but the pinned one)").toBeGreaterThanOrEqual(MOVES_FLOOR - 1);
     expect(rose.every((x) => x.hit), "and each of them glints").toBe(true);
