@@ -339,12 +339,16 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
   if (!size.touch) test("the hand put away with its cross: while the next landing waits no hand is coming, and the map takes a press where the last one lay", async ({ page }) => {
     const j = journey(page), h = await hand(page, size.touch)
     await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
+    // a second place, so that the first hand's place is kept from its clearing
+    const to = (t: string) => page.evaluate((t) => { const a = (window as W).__neural; a.rollFromPosition(a.nodes.findIndex((n: W) => n.t === t), false, "top") }, t)
+    await to("Side Control Top"); await expect.poll(async () => { await j.advance(200); return page.evaluate(() => { const a = (window as W).__neural; return [a.nodes[a.currentPos].t, !!a._optionCards?.length] }) }, { message: "premise: the second place's hand" }).toEqual(["Side Control Top", true])
+    await until(page, j, false, "premise: the second hand is shown"); await j.readerLayoutSettled()
+    expect(await page.evaluate(() => !!(window as W).__neural._handBox), "premise: a hand's place is kept").toBe(true)
     const last = await rowBox(page)
     await page.evaluate(() => (window as W).__neural._handCloseEl.click())
     expect(await page.evaluate(() => (window as W).__neural._handShown()), "premise: the hand is put away").toBe(false)
     await holdSum(page)
-    await page.evaluate(() => { const a = (window as W).__neural; a.rollFromPosition(a.nodes.findIndex((n: W) => n.t === "Half Guard Top"), false, "top") })
-    await waits(page, j)
+    await to("Half Guard Top"); await waits(page, j)
     const at = await bare(page, { within: last }); expect(at, "premise: the map lies under a part of that place").not.toBeNull()
     await onTheMap(page, () => h.down(at!)); await h.up(); await j.advance(300)
     const s = await now(page)
@@ -396,14 +400,15 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
   if (size.touch) test("the landing still waits for its win chances, the pane was scrolled to an open question: the next hand comes lower than the last one stood, and above it the map takes a press", async ({ page }) => {
     const h = await hand(page, true)
     const { j, last } = await waitingAfterMove(page, async (j) => { await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(600) })
-    const kept = await page.evaluate(() => { const b = (window as W).__neural._handBox; return { l: b.left, t: b.top, r: b.right, b: b.bottom } }) as Box
+    const up = await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), next = last.t + up
+    expect(up, "premise: the pane is scrolled while it waits").toBeGreaterThan(40)
     // the pane stays scrolled while it waits, so some 20 px of the last hand's old place are left to the map, above the article
     // (moved up or down a little until one of its bare points lies there)
-    const old = { ...last, t: last.t - 5, b: Math.min(last.b, kept.t) - 8 }
+    const old = { ...last, t: last.t - 5, b: Math.min(last.b, next) - 8 }
     let at = await bare(page, { within: old, finger: true })
     for (let i = 0; !at && i < 20; i++) { await page.evaluate(() => { const c = (window as W).__neural.cam; c.cy += 12 * c.vw / innerWidth }); at = await bare(page, { within: old, finger: true }) }
     expect(at, "premise: the map lies where the last hand stood on the scrolled pane").not.toBeNull()
-    expect([at!.y > last.t, at!.y < kept.t], "premise: on the last hand's old place, above the next one's").toEqual([true, true])
+    expect([at!.y > last.t, at!.y < next], "premise: on the last hand's old place, above the next one's").toEqual([true, true])
     await onTheMap(page, () => h.down(at!)); await h.up(); await j.advance(300)
     const s = await now(page)
     expect([s.roam, s.address], "above the next hand's place the map takes the press, and the page closes").toEqual([true, "/"])

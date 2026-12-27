@@ -824,7 +824,7 @@ export const controls = [
     [['==="pointerdown"&&(b=(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a")))', '==="pointerdown"&&(b=this._landTapGuard("land"))']], 'the move is played'],
   // THE HAND'S PLACE, NOT THE MAP (v1.430.1). Two rows went with the rule they broke, a map that takes no press while the hand's mark is on:
   // fault2-map-deaf-with-no-hand and fault2-map-deaf-while-a-hand-stands. What such a mark can still cost is a press on the row's own strip: fault2-cards-not-asked.
-  ['fault2-whole-map-waits', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch a press beside the hand while it is held',
+  ['fault2-whole-map-waits', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch a press beside the hand and the question while they are held',
     [['return this._onHand(t)||this._landTapGuard("land")', 'return this._handHeld()||this._landTapGuard("land")']], 'a press beside the hand closes the page at once'],
   ['fault2-whole-map-waits-for-the-sum', 'card-faults-2.spec.ts', "G0, while the cards come, 1280x800, mouse the landing still waits for its win chances: a press beside",
     [['return this._onHand(t)||this._landTapGuard("land")', 'return!!this._waitingSubmission||this._landTapGuard("land")']], "a press beside the hand's place closes the page at once"],
