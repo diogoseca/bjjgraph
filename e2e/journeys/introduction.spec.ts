@@ -71,7 +71,7 @@ const watch = () => {
     }
     log.marks = Math.max(log.marks, a._marks?.length || 0)
     const mine = root.querySelector(".ngi-now"), up = news(); if (mine && text(mine) && log.lines.at(-1) !== text(mine)) log.lines.push(text(mine)); if (up) note(log.news, text(up))
-    const bar = root.querySelector(".ngf-shut .ngf-low"); if (mine && bar && !bar.getAnimations().length && box(mine).top < bar.getBoundingClientRect().top) note(log.ground, text(mine))
+    const bar = root.querySelector(".ngf-shut .ngf-low"); if (mine && (box(mine).top < innerHeight / 2 || bar && !bar.getAnimations().length && box(mine).top < bar.getBoundingClientRect().top)) note(log.ground, text(mine))
     // the light of a move on its way: how long at most, by the app's clock, it was off the picture (the camera catches up with it)
     const p = mine && a.pulse && !a.pulse.done ? a.headPos() : null
     if (p) { const s = a.W / a.cam.vw, x = (p.x - a.cam.cx) * s + a.W / 2, y = (p.y - a.cam.cy) * s + a.H / 2 + a.canvas.getBoundingClientRect().top; left = x > 0 && x < innerWidth && y > (root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0) && y < box(mine!).top ? null : left ?? a.now; if (left != null) log.away = Math.max(log.away, a.now - left) } else left = null
@@ -104,7 +104,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1, move = "fi
   await expect.poll(() => page.evaluate(() => { const w = window as W; return w.__watch.titles.at(-1) === w.__title() }), { message: "premise: the last title has been looked at" }).toBe(true)
   const s = await page.evaluate(() => (window as W).__watch); expect(s.frames, "premise: the story was looked at").toBeGreaterThan(100); expect(s.titles.length, "premise: its titles were seen: " + s.titles.join(" | ")).toBeGreaterThanOrEqual(8 - from); expect(s.names, "premise: the map wrote names while a line of what happens stood").toBeGreaterThan(20)
   expect(s.off, "every title and line is on the screen in every frame it takes").toEqual([]); expect(s.moved, "words stand still, whatever the camera does").toEqual([])
-  expect(s.over, "what happens is never written over a name on the map, and none comes to rest under it").toEqual([]); expect(s.news, "...nor twice: the app's own line of it is away").toEqual([]); expect(s.ground, "...and stands on the film's own bar").toEqual([])
+  expect(s.over, "what happens is never written over a name on the map, and none comes to rest under it").toEqual([]); expect(s.news, "...nor twice: the app's own line of it is away").toEqual([]); expect(s.ground, "...and stands low, under the picture, in the film on its own bar").toEqual([])
   const caught = s.titles.some((t: string) => /They have you/.test(t)), want = hit ? [/^You go for /, /^Your .+ works$/, ...(move === "finish" ? [] : [/^You are in /])] : [/^You go for /, /^Your .+ (failed|was countered)$/, /^Opponent goes for /, caught ? /^You are caught in / : /^You are (still )?in /]
   let i = 0; for (const t of s.lines) if (want[i]?.test(t)) i++
   expect(i < want.length ? { said: s.lines, missing: String(want[i]) } : "all", "what the move does is told where the words stand, while it happens").toBe("all")
@@ -284,7 +284,7 @@ test.describe("on a phone", () => {
 
   test("map: the move people try most leads to a place, and the story ends there", async ({ page }) => {
     // here only four are tried more than twice in 100, one of them a move that seldom works: those four have a name, and no other
-    const often = ["Side Control to Mount", "Kimura from Side Control", "Knee on Belly", "North-South Choke from Side Control"], tried = Object.fromEntries(Object.entries(TRIED).map(([t, n]) => [t, often.includes(t) ? n : Math.min(n, 2)]))
+    const often = ["Side Control to Mount", "Kimura from Side Control", "Knee on Belly", "North-South Choke from Side Control"], tried = Object.fromEntries(Object.entries(TRIED).map(([t, n]) => [t, t === often[3] ? 4 : often.includes(t) ? n : Math.min(n, 2)]))   // (4 tried, and under 3 that work: it counts by how often it is tried)
     await arrive(page, "/", "map"); await title(page, TITLES.map[0])
     expect(await page.evaluate((tried) => { const a = (window as W).__neural; let n = 0; for (const k of a.nodes) if (k.t in tried && k.cal?.successRate) { a._edgeW.set(a.currentPos * a.nodes.length + k.idx, (tried[k.t] / 100) * (k.cal.successRate / 100)); n++ } delete a._rulesetMask().plays; return n }, tried), "premise: the map has these shares").toBeGreaterThan(20)
     await play(page, "map", { move: "place", tried }); expect(await page.evaluate(() => (window as W).__named), "their names").toBe(4)
