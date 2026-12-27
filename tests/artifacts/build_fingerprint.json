@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "b65f450e695f11e91900efdff69374e4274e0699",
+   "git_head": "9ce089171e1e090de2b95ef297fc2e797fb3e46c",
    "inputs": {
-    "tree": "a90780d241c5362bfc771531edfc8a2025bca0b0"
+    "tree": "3cfd08f74752d6c1b8a313032f72c746228da180"
    },
-   "package_version": "1.430.3",
+   "package_version": "1.431.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -89,12 +89,12 @@
    },
    "static/neural/app/game-study.js": {
     "bytes": 78707,
-    "sha256": "cf02bbccd94a99c03fa05357e6dbd7022105e56a6b699c06254abcea98aed8fc",
+    "sha256": "524659ef7f160d9ac09754e5ce94936ceaedc380566592298fbb6d9c8614806e",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "5850616f3e65e7be841db6e6c76d865a3868a0293c93f42a3cc04faad82c7d51",
+    "sha256": "c65bfd984c50836c39f8d1b6547ac2329366514a7e0fbc4a7475739b1bae35e5",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a.js": {
@@ -106,8 +106,8 @@
     "sha256": "cfbb5dedd6ec6e133ac009654220e3a6488b516d8c31c05415495fc9a3a4e38b"
    },
    "static/neural/app/hand-odds.js": {
-    "bytes": 14251,
-    "sha256": "003ff0166373c39b24783ac3524ef0762980323edf6bcf76c54706d113f01aa8"
+    "bytes": 14253,
+    "sha256": "44827da4aa26d55032f48555a4a2cc874117bcf09be35da4f54619206663b858"
    },
    "static/neural/app/intro-film.js": {
     "bytes": 5388,
