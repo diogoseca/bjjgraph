@@ -100,7 +100,14 @@ builds the site. `npm run dev` builds and serves but does not run the content re
 replacement path. The originals leave the active content tree; their ordinal assignments remain
 in `node_ordinals.json` and are marked retired by the normal graph pipeline. Never reuse them.
 After changing the archive mappings, run `python3 scripts/regenerate_identity_redirects.py`.
-It regenerates the marked section of `source/quartz/static/_redirects`, with entry-specific
+
+**A page you rename, merge or remove leaves its address behind.** `page_addresses.json` holds every address a page
+was published at. Take the old one, and those of its two sides, out of `published` and either name the page that
+teaches the same thing in `moved` (the build writes one exact 301 per row), or, if no page does, put it in `gone`
+under a reason. `npm run validate:page-sources` fails until it is in one of them. For new pages run
+`python3 scripts/check_page_sources.py --update`.
+
+`regenerate_identity_redirects.py` regenerates the marked section of `source/quartz/static/_redirects`, with entry-specific
 rules before family wildcards: the Title-Case hub and its wildcard, and the lowercase hub as an
 exact rule only (nothing was ever published under a lowercase hub). The normal build then emits
 two files from it: `_redirects`, every exact rule first, and `static/redirect-fallback.json`, every

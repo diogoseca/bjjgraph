@@ -809,6 +809,8 @@ class PostprocessorFreshOutputTest(unittest.TestCase):
             shutil.copyfile(ROOT / 'scripts/_slug.py', target.with_name('_slug.py'))
             # v1.237.2: the emitter refuses a file Cloudflare would truncate, using the parser port.
             shutil.copyfile(ROOT / 'scripts/check_redirect_limits.py', target.with_name('check_redirect_limits.py'))
+            # v1.430.4: the emitter reads the recorded moves (tests/page_sources_test.py pins what it writes of them).
+            self.write_input('page_addresses.json', '{"moved": {}}')
         if name == 'regenerate_agent_discovery.py':
             # v1.393.2 (INDEXNOW1): the emitter publishes the IndexNow key at the root by the one rule in _indexnow.py.
             shutil.copyfile(ROOT / 'scripts/_indexnow.py', target.with_name('_indexnow.py'))
