@@ -23,7 +23,8 @@ const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.a
 const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "the other side and a missed needle", BACK = "left in the middle", MOST = "map: the move people try most", LATE = "a file that is late";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
-  ["clock", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', ""],
+  ["clock", "intro", WRONG, "no question ran out behind the story", 'this.over("_tickDecision", () => () => {});', ""],
+  ["clocknext", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', 'this.over("_tickDecision", (was) => (d) => this.n < 5 ? undefined : was.call(a, d));'],
   ["news", "intro", FILM, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
   ["told", "intro", FILM, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
@@ -47,7 +48,7 @@ const M = [
   ["frame", "intro", FILM, "nothing of the question's card", ".ng-landcard,.ng-landstack,[data-land-nav]", ".ng-landcard,[data-land-nav]"],
   ["hides", "intro", FILM, "toEqual", "root.remove(); style.remove(); this.hides.remove();", "root.remove(); style.remove();"],
   ["undone", "intro", FILM, "toEqual", "if (own) a[name] = was; else delete a[name];", ""],
-  ["keys", "intro", KEYS, "", 'if (this.free && /^([1-9]|', 'if (0 && /^([1-9]|'],
+  ["keys", "intro", "with less motion", "a card keeps its digit", 'if (this.free && /^([1-9]|', 'if (0 && /^([1-9]|'],
   ["esc", "intro", KEYS, "", 'if (e.key === "Escape") this.leave("skip"); else if', 'if (e.key === "Escape") 0; else if'],
   ["resume", "intro", BACK, "What you know", "Math.min(passed + 1, NG_INTRO_STEPS)", "1"],
   ["calm", "intro", "with less motion", "Arrows out", "Arrows out are", "Pulses out are"],
@@ -78,7 +79,7 @@ const M = [
   ["role", "intro", KEYS, "no such label", "a._camOpen = this.pair", "this.pair"],
   ["under", "intro-map", KEYS, "every name tag stands clear", "if (more?.tag && word) word.after(e); else root.prepend(e);", "root.prepend(e);"],
   ["tagkeys", "intro-map", KEYS, "the first name tag has the keys", 'root.querySelector(".ngm-tag")?.focus({ preventScroll: true });', ""],
-  ["digit", "intro", KEYS, "a digit plays no card before a side is picked", "if (this.free && /^([1-9]|", "if (/^([1-9]|"],
+  ["digit", "intro", KEYS, "a digit plays no card before a side is picked", "if (this.free && /^([1-9]|", "if (/^[1-9]$/.test(e.key) || this.free && /^([1-9]|"],
   // the choice of a side, v1.430.3
   ["shown", "intro", FILM, "no question, answer or clock of one", "await this.rest(); await t.say(3);", 'await this.rest(); this.show("land"); await t.say(3); this.hush("land");'],
   ["place", "intro-light", "light: a newcomer", "never called a place", '"Tap to go on"],', '"Tap your place"],'],

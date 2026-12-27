@@ -66,7 +66,8 @@ const watch = () => {
       if (Math.abs(q.left - was[0]) > 1.5 || Math.abs(q.width - was[1]) > 1.5) note(log.moved, text(e))
     }
     // no question of the app's, its answers or its clock; and what the story says, or has read out, never calls a side or a dot a "place"
-    if (log.titles.length) for (const e of document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav],[data-land-q],[data-land-mc-opt]")) if (e.getClientRects().length && opacity(e) > 0.05 && !cut(e)) note(log.asked, `${log.titles.at(-1)}: ${e.className || e.tagName}`)
+    // (from this story's own first words on: what stood before a story asked for in Settings fades away under it)
+    if ((root as W).__words ||= !!root.querySelector("[data-words] h2")) for (const e of document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav],[data-land-q],[data-land-mc-opt]")) if (e.getClientRects().length && opacity(e) > 0.05 && !cut(e)) note(log.asked, `${log.titles.at(-1)}: ${e.className || e.tagName}`)
     for (const t of [root.textContent!, ...[root, ...root.querySelectorAll("[aria-label]")].map((e) => e.getAttribute("aria-label")!)]) if (/place/i.test(t)) note(log.place, t.trim().slice(0, 90))
     // `light`: its dark, looked at in cells of about 10 px. While it is up there is a hole in it, or the light itself
     const veil = root.querySelector<HTMLCanvasElement>(".ngl")
@@ -306,6 +307,7 @@ test.describe("on a phone", () => {
     await page.evaluate(() => (window as W).__neural.advance(30_000))
     // (its clock is set, or parked until the app's own frames may set it: `_cwArm`)
     expect(await page.evaluate(() => { const a = (window as W).__neural, q = a._landQ, d = a._decision; return { open: !!q && !q.answered && !q.revealed, kept: a._cwArm ? "all" : d?.total > 0 && d.remaining === d.total ? "all" : JSON.stringify(d) } }), "the next place's question, unseen under the last words, keeps all its time").toEqual({ open: true, kept: "all" })
+    expect(await page.evaluate(() => (window as W).__neural.beats.map((b: any) => b.beat).filter((b: string) => /^land_q_(expired|answered)$/.test(b))), "no question ran out behind the story, or was answered in it").toEqual([])
     await expect(page.locator("#ng-intro dl")).toContainText("Your sideBottom"); await expect(page.locator("#ng-intro dl")).toContainText("past the green")
     await press(page, GO.film[6]); await givenBack(page); expect(await sent(page)).toEqual(all("bottom"))
   })
@@ -449,6 +451,7 @@ test.describe("at a desk", () => {
     await page.emulateMedia({ reducedMotion: "reduce" }); await arrive(page, "/", "light"); await title(page, TITLES.light[0]); await press(page, GO.light[1])
     await title(page, TITLES.light[1]); await expect(page.locator("#ng-intro")).toContainText("Arrows out are your moves"); await press(page, GO.light[2]); await title(page, TITLES.light[2])
     await press(page, "#ng-intro .ngl-hit ~ .ngl-hit"); await title(page, TITLES.light[3]); expect(await seat(page)).toEqual(seated("bottom"))
+    const first = await page.evaluate(() => (window as W).__neural._optList.find((o: any) => !o.threat).idx); await page.keyboard.press("1"); await expect.poll(() => page.evaluate(() => (window as W).__neural._execution?.idx), { message: "a card keeps its digit while the cards are asked for" }).toBe(first)
     await page.keyboard.press("Escape"); await givenBack(page)
   })
 
