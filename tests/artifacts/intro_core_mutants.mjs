@@ -7,8 +7,8 @@ import { join } from "node:path";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 9, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
-// [what breaks, the test that must see it, the text as it is, the text as broken]
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 9, source = (f) => readFileSync(ROOT + `neural/src/${f}.src.js`, "utf8");
+// [what breaks, the test that must see it, the text as it is, the text as broken, the file if it is not intro.src.js]
 const M = [
   ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(\"intro-\" + got.g + \".js\")); if (!dev.begin()) return free();"],
   ["a file that fails is not told", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "return free();"],
@@ -87,26 +87,34 @@ const M = [
   ["a story left in the middle is not watched on another page", 9, "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
   ["...nor on the front page", 9, "left = dev.since(), g = dev.coming(left);", "left = dev.owed(), g = dev.coming(left);"],
   ["...nor there once the app has opened by itself", 9, "  if (app.__ngDestroyed || look != null &&", "  if (app.introDone || app.__ngDestroyed || look != null &&"],
+  ["the watch for play elsewhere: a card is no play", 9, "(commit|land_q_answered)", "(land_q_answered)", "intro-draw"],
+  ["the watch for play elsewhere: an answer is no play", 9, "(commit|land_q_answered)", "(commit)", "intro-draw"],
+  ["the watch for play elsewhere: any beat is play", 9, "if (/^(commit|land_q_answered)$/.test(beat))", "if (1)", "intro-draw"],
+  ["the watch for play elsewhere: it stays while the story stands", 9, "    this.off?.();\n", "", "intro-draw"],
+  ["the watch for play elsewhere: it stays after its work", 9, "{ self.off(); self.tell(", "{ self.tell(", "intro-draw"],
+  ["the watch for play elsewhere: it takes the beats from a story over it", 9, "if (a.fx === mine) if (own)", "if (own)", "intro-draw"],
+  ["the watch for play elsewhere: the app does not hear its beat", 9, "return was.call(this, beat, ...x); };\n    this.off", "was.call(this, beat); };\n    this.off", "intro-draw"],
+  ["the watch for play elsewhere: it is laid over everybody", 9, "if (!left?.begun) return left;", "", "intro-draw"],
 ];
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
-function run(text) {
+function run(text, file = "intro") {
   const dir = mkdtempSync(join(work, "m-")); mkdirSync(join(dir, "neural/src"), { recursive: true }); mkdirSync(join(dir, "tests"));
-  writeFileSync(join(dir, "neural/src/intro.src.js"), text); for (const f of ["intro-draw", "intro-ask"]) cpSync(ROOT + `neural/src/${f}.src.js`, join(dir, `neural/src/${f}.src.js`)); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json")); symlinkSync(ROOT + "graph.json", join(dir, "graph.json"));
+  for (const f of ["intro", "intro-draw", "intro-ask"]) writeFileSync(join(dir, `neural/src/${f}.src.js`), f === file ? text : source(f)); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json")); symlinkSync(ROOT + "graph.json", join(dir, "graph.json"));
   return new Promise((done) => execFile(process.execPath, ["--test", "--test-reporter=tap", "tests/intro_core.test.mjs"], { cwd: dir, timeout: 40000 }, (e, out = "") => done(read(out))));
 }
 function read(out) {
   return { ok: [...out.matchAll(/^ok \d+ - (\d+)\./gm)].map((m) => +m[1]), red: [...out.matchAll(/^not ok \d+ - (\d+)\./gm)].map((m) => +m[1]) };
 }
 try {
-  const clean = await run(src);
+  const clean = await run(source("intro"));
   if (clean.ok.length !== TESTS || clean.red.length) { console.error("the file itself is not green:", clean); process.exit(2); }
-  // five side by side: the tests mostly wait, so together they cost hardly more than one
+  // ten side by side: the tests mostly wait, so together they cost hardly more than one
   const todo = M.filter(([name]) => !only.length || only.some((o) => name.includes(o)));
-  await Promise.all(Array.from({ length: 5 }, async () => {
+  await Promise.all(Array.from({ length: 10 }, async () => {
     for (let m; (m = todo.shift());) {
-      const [name, want, a, b] = m; ran++;
+      const [name, want, a, b, file = "intro"] = m, src = source(file); ran++;
       if (src.split(a).length !== 2) { bad++; console.log("NO SINGLE MATCH", name); continue; }
-      const { red } = await run(src.replace(a, () => b)), hit = red.includes(want); if (!hit) bad++;
+      const { red } = await run(src.replace(a, () => b), file), hit = red.includes(want); if (!hit) bad++;
       console.log(hit ? "killed  " : "SURVIVED", `${want}. ${name}${hit ? "" : `   (red: ${red.join(", ") || "none"})`}`);
     }
   }));
