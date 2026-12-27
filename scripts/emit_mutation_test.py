@@ -47,8 +47,10 @@ the raw hash, and BOTH reports name the gap. It does not extract visible dates.
 """
 import copy
 import argparse
+import contextlib
 import hashlib
 import importlib.util
+import io
 import json
 import os
 from pathlib import Path
@@ -220,7 +222,19 @@ def app_assets_suite():
             assert (any(needle in p for p in problems) if needle else not problems), (label, problems)
             checked += 1
             print(f'PASS app version {label}')
+        def expect_counts(label, cur, *keys):
+            """The rows of `cur` put into the old census give the census a capture of the changed tree has."""
+            nonlocal checked
+            new, moved = gate.with_app_files(base, cur['app_assets']['files'])
+            assert not gate.check_census(new, cur), (label, gate.check_census(new, cur))
+            for key in ('census', 'by_class', 'by_dir', 'app_assets'):   # line for line, so a class with no file has no line
+                assert new[key] == cur[key], (label, key, new[key], cur[key])
+            assert new['_meta']['outside_app'] == base['_meta']['outside_app'], label
+            assert sorted(moved) == sorted(keys), (label, moved)
+            assert gate.file_counts(base) != gate.file_counts(new) or not keys, label
+            checked += 1; print(f'PASS app counts {label}: {moved or "none moved"}')
         expect('identical', gate.capture(1, root))
+        expect_counts('identical', gate.capture(1, root))
         expect_version('matches package.json', gate.capture(1, root), '1.0.0', None)
         for path in (js, css):
             old = path.read_bytes()
@@ -257,21 +271,46 @@ def app_assets_suite():
         deferred = app / 'reading.css'; deferred.write_bytes(b'.reading{}')
         expect('new deferred CSS', gate.capture(1, root),
                'app asset static/neural/app/reading.css: ADDED', 'app asset count: 2 -> 3')
+        expect_counts('new deferred CSS', gate.capture(1, root), 'by_class.css', 'by_dir.static', 'census.files', 'census.static_files')
         deferred.unlink()
         renamed = app / 'reference.css'; css.rename(renamed)
         expect('same-count rename', gate.capture(1, root),
                'app asset static/neural/app/neural.css: REMOVED',
                'app asset static/neural/app/reference.css: ADDED')
+        expect_counts('same-class rename', gate.capture(1, root))
+        renamed.rename(css)
+        renamed = app / 'late.js'; css.rename(renamed)
+        expect_counts('CSS renamed to JS', gate.capture(1, root), 'by_class.css', 'by_class.js')
         renamed.rename(css)
         oldcss = css.read_bytes(); css.unlink()
         expect('removed CSS', gate.capture(1, root),
                'app asset static/neural/app/neural.css: REMOVED')
+        expect_counts('removed CSS', gate.capture(1, root), 'by_class.css', 'by_dir.static', 'census.files', 'census.static_files')
         css.write_bytes(oldcss)
         nested = app / 'chunks/.future.bin'; nested.parent.mkdir()
         nested.write_bytes(b'\x00\x01')
         expect('new nested arbitrary extension', gate.capture(1, root),
                'app asset static/neural/app/chunks/.future.bin: ADDED')
-        nested.unlink()
+        expect_counts('new class', gate.capture(1, root), 'by_class.binary', 'by_dir.static', 'census.files', 'census.static_files')
+        # A file OUTSIDE app/ is not the re-seed's: it moves no count for it, and the gate stays red.
+        beside = root / 'static/neural/beside.css'; beside.write_bytes(b'.b{}')
+        cur = gate.capture(1, root)
+        problems = gate.check_census(gate.with_app_files(base, cur['app_assets']['files'])[0], cur)
+        assert [p.split(':')[0] for p in problems] == ['census files', 'census static_files', 'file class css', 'top-level dir static'], problems
+        checked += 1; print('PASS app counts: a file outside app/ is left to the gate, which names it')
+        beside.unlink(); nested.unlink()
+        # Two branches each add a file and move the same line to the same number: git keeps both rows and one count.
+        one, two = app / 'one.js', app / 'two.js'
+        one.write_bytes(b'1'); alone = gate.capture(1, root); two.write_bytes(b'2'); both = gate.capture(1, root)
+        merged = {**copy.deepcopy(alone), 'app_assets': both['app_assets']}
+        problems = gate.check_baseline(merged)
+        assert len(problems) == 4 and all('rows and counts do not belong together' in p for p in problems), problems
+        bare = copy.deepcopy(base); del bare['_meta']['outside_app']
+        assert any('_meta.outside_app is missing' in p for p in gate.check_baseline(bare)), gate.check_baseline(bare)
+        healed, moved = gate.with_app_files(merged, merged['app_assets']['files'])
+        assert not gate.check_census(healed, both) and len(moved) == 4, moved
+        checked += 1; print('PASS app counts: a merge that kept two rows and one count is refused, and the re-seed heals it')
+        one.unlink(); two.unlink()
         # A malformed baseline must fail too, including empty compared to empty.
         js_row = base['app_assets']['files']['static/neural/app/neural.js']
         css_row = base['app_assets']['files']['static/neural/app/neural.css']
@@ -470,11 +509,12 @@ def app_reseed_suite():
     # see a revert of APP_BUILD to bare build.mjs, which would seed PR #231's content-coupled bundles
     # from stale local data. This pin can.
     assert gate.APP_BUILD == ('npm', 'run', 'regenerate:neural'), gate.APP_BUILD
-    def fake_build(bake):
+    def fake_build(bake, *names):
+        """neural.js, and the named files (neural.css when none is named)."""
         return ('python3', '-c', 'import pathlib; d = pathlib.Path("neural/dist"); '
                 'd.mkdir(parents=True, exist_ok=True); '
                 f'(d / "neural.js").write_bytes(b\'let a=1;globalThis.NG_APP_VERSION="{bake}";\'); '
-                '(d / "neural.css").write_bytes(b".a{}")')
+                f'[(d / n).write_bytes(b".a{{}}") for n in {names or ("neural.css",)!r}]')
     with tempfile.TemporaryDirectory(prefix='v-app-reseed-') as tmp:
         root = Path(tmp)
         def run(*cmd):
@@ -491,23 +531,28 @@ def app_reseed_suite():
         run('git', '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'fixture')
         head = subprocess.run(('git', 'rev-parse', 'HEAD'), cwd=root, check=True,
                               capture_output=True, text=True).stdout.strip()
-        receipt = {'schema': 'fixture-receipt', 'capture_id': 'untouched'}
+        receipt = {'schema': 'fixture-receipt', 'capture_id': 'untouched', 'capture_git_head': head}
         base = {'_meta': {'format': gate.FORMAT, 'content_provenance': receipt}, '_note': 'old',
-                'census': {'files': 123}, 'bundles': {'postscript.js': {'bytes': 1, 'sha256': '0' * 64,
+                'census': {'files': 123, 'static_files': 60, 'html_pages': 9}, 'by_dir': {'static': 60, 'Positions': 9},
+                'by_class': {'html': 9, 'css': 2, 'js': 4}, 'bundles': {'postscript.js': {'bytes': 1, 'sha256': '0' * 64,
                                                                         'version_token': 'normalised'}},
                 'distinct_values': {}, 'markers': {'tag:main': 7},
                 'app_assets': {'count': 1, 'files': {'static/neural/app/neural.js':
                                                      {'bytes': 1, 'sha256': 'a' * 64}}}}
         bl = root.parent / (root.name + '-baseline.json')
         checked = 0
-        def refuse(label, needle, build):
+        def commit(message):
+            run('git', 'add', '-A'); run('git', '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', message)
+        def refuse(label, needle, build, printed=''):
             nonlocal checked
             bl.write_text(json.dumps(base))
-            before = bl.read_bytes()
+            before, out = bl.read_bytes(), io.StringIO()
             try:
-                gate.update_app_assets(bl, root, build)
+                with contextlib.redirect_stdout(out):
+                    gate.update_app_assets(bl, root, build)
             except SystemExit as e:
                 assert needle in str(e.code) or needle == 'exit 1' and e.code == 1, (label, e.code)
+                assert printed in out.getvalue(), (label, out.getvalue())
             else:
                 raise AssertionError(f'{label}: re-seeded instead of refusing')
             assert bl.read_bytes() == before, f'{label}: baseline was written anyway'
@@ -525,14 +570,47 @@ def app_reseed_suite():
             tree = subprocess.run(('git', 'rev-parse', 'HEAD^{tree}'), cwd=root, check=True,
                                   capture_output=True, text=True).stdout.strip()
             assert prov['inputs'] == {'tree': tree} and prov['schema'] == 'app-assets-rebuild-v2', prov
+            # neural.css is new against the fixture's rows: the counts it moves by being there, and nothing else.
+            assert new['census'] == {'files': 124, 'static_files': 61, 'html_pages': 9}, new['census']
+            assert new['by_class'] == {'html': 9, 'css': 3, 'js': 4} and new['by_dir'] == {'static': 61, 'Positions': 9}, new
+            assert new['_meta']['outside_app'] == {'census.files': 122, 'census.static_files': 59, 'by_dir.static': 59,
+                                                   'by_class.html': 9, 'by_class.css': 2, 'by_class.js': 3}, new['_meta']
             for key in set(base) | set(new):
-                if key not in ('app_assets', '_meta', '_note'):
+                if key not in ('app_assets', '_meta', '_note', 'census', 'by_class', 'by_dir'):
                     assert new.get(key) == base.get(key), f'{key} changed'
             rows = new['app_assets']['files']
             assert set(rows) == {'static/neural/app/neural.js', 'static/neural/app/neural.css'}, \
                 'a leftover dist file from an older build was seeded'
             assert rows['static/neural/app/neural.js']['version_token'] == 'normalised'
-            checked += 1; print('PASS app re-seed: only app rows + app provenance moved; leftover not seeded')
+            checked += 1; print('PASS app re-seed: only app rows, their counts + app provenance moved; leftover not seeded')
+            def reseed(label, build, census, by_class):
+                nonlocal checked, new
+                bl.write_text(json.dumps(new)); out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    new = gate.update_app_assets(bl, root, build)
+                got = [new['census'][k] for k in ('files', 'static_files')] + [new['by_dir']['static']]
+                assert got == census and new['by_class'] == {'html': 9, **by_class}, (label, new)
+                checked += 1; print(f'PASS app re-seed: {label}')
+                return out.getvalue()
+            out = reseed('a second file added, on top of the first', fake_build('2.0.0', 'neural.css', 'late.js'),
+                         [125, 62, 62], {'css': 3, 'js': 5})
+            assert 'census.files: 124 -> 125 (+1)' in out and 'by_class.js: 4 -> 5 (+1)' in out and 'by_class.css:' not in out, out
+            reseed('one removed, one renamed to another class', fake_build('2.0.0', 'late.css'), [124, 61, 61], {'css': 3, 'js': 4})
+            (root / 'content/Mount.json').write_text('{"n": 3}\n'); commit('a text changed')
+            out = reseed('an EDIT outside app/ since the capture', fake_build('2.0.0'), [124, 61, 61], {'css': 3, 'js': 4})
+            assert 'the counts stand' in out, out
+            (root / 'content/Page.md').write_text('new\n'); commit('a page more')
+            reseed('a page more, but no app file more: only rows', fake_build('2.0.0'), [124, 61, 61], {'css': 3, 'js': 4})
+            refuse('a page added outside app/ beside the new app file', 'exit 1', fake_build('2.0.0'),
+                   'added outside app/ since the capture')
+            run('git', 'rm', '-q', 'content/Page.md', 'content/Mount.json'); commit('two pages gone')
+            refuse('a page removed outside app/ beside the new app file', 'exit 1', fake_build('2.0.0'),
+                   'removed outside app/ since the capture')
+            run('git', 'reset', '-q', '--hard', head)
+            refuse('an app file counted by what is in it', 'exit 1', fake_build('2.0.0', 'frame.html'), 'counted by what is in it')
+            receipt['capture_git_head'] = '0' * 40
+            refuse('a capture commit this clone does not have', 'exit 1', fake_build('2.0.0'), 'is not in this clone')
+            receipt['capture_git_head'] = head
             refuse('bundle baked at a stale version', 'exit 1', fake_build('1.9.9'))
             (root / 'neural/src/app.src.jsx').write_text('y\n')
             refuse('dirty tracked input', 'not clean committed bytes', fake_build('2.0.0'))

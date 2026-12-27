@@ -27236,7 +27236,10 @@ class Component extends DCLogic {
     const seatStars = [];
     // labels — none while a phone's drawer is open: it takes the screen (`applyDeckVisibility`), and a name under it cannot be
     // read, the position's own included (v1.275.0; measured: 343 of 390 px, the rest too narrow for any name)
-    const covered = cfg.showLabels && this.deckShown && this.isMobile();
+    // ...AND NONE WHILE A ROLL'S RESULT STANDS (v1.428.2, result-words.spec.ts): its camera holds the place the roll ended at in the middle
+    // of the screen, where "You finished it" is, and a place's own name gives way only to paint that hides it (`_hides`; a line of text
+    // has none), so it was written through the title. `endZoom`, not the words' opacity: they are still fading for 0.55 s when it is 0.
+    const covered = cfg.showLabels && (this.endZoom || this.deckShown && this.isMobile());
     let nb;
     if (covered) this._lastPairLabel = this._lastRichLabel = this._lastHoverLabel = this._lastOptLabels = this._lastOptBoxes = null, this._lastNameBoxes = [];
     if (cfg.showLabels && !covered) {

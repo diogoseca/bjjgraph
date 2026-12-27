@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "f0118f2786a2865b71534bc5a16b059d1afc50ea",
+   "git_head": "d555cb8bfe118903334c259f3a74f3801dfbbec4",
    "inputs": {
-    "tree": "d91ba933ccd13ebe39cf4c321fc76f365233a3f1"
+    "tree": "b02841dc22cb1b875ce9f38b35f640c540a8f8ba"
    },
-   "package_version": "1.429.0",
+   "package_version": "1.428.2",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -54,12 +54,26 @@
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
-  "counts_set_by_hand": "v1.429.0: the same four numbers are two more than v1.428.0's, for the two new files static/neural/app/hand-odds.js and static/neural/app/corridor.js, whose rows are in app_assets; the pull request's own whole run measures them. Before it: v1.428.0: census.files, census.static_files, by_class.js and by_dir.static are NOT from the capture named here. They are what GitHub Actions run 51784031420 (job \"Build tested site\", commit 87d134cc9cfe3083f873820bf222ff7263748d17) printed as measured on its own build, each one more than the capture had: the one new file is static/neural/app/edge-line.js, whose row is in app_assets. Everything else is the capture's, output_identity too. The next capture (--update) replaces this line with its own.",
-  "format": 5
+  "format": 5,
+  "outside_app": {
+   "by_class.binary": 18,
+   "by_class.css": 2,
+   "by_class.gzip": 1,
+   "by_class.html": 6121,
+   "by_class.js": 4,
+   "by_class.json_opaque": 4990,
+   "by_class.json_semantic": 5,
+   "by_class.text_opaque": 4604,
+   "by_class.text_semantic": 7,
+   "by_class.xml": 13,
+   "by_dir.static": 5075,
+   "census.files": 15765,
+   "census.static_files": 5075
+  }
  },
- "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
+ "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved (its rows, and the counts a file moves by being there: _meta.outside_app plus the rows), and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 18,
+  "count": 16,
   "files": {
    "static/neural/app/belt-art.js": {
     "bytes": 8401,
@@ -69,44 +83,36 @@
     "bytes": 18168,
     "sha256": "1e32cfd87fcea9c9e2955da520df48a6a58c8db95f1d4b06153e600edd5d0066"
    },
-   "static/neural/app/corridor.js": {
-    "bytes": 12918,
-    "sha256": "9213eccf0a1c46d5f6be3369dcd149e7aefa513c9f8b3a271701ebd92110a5f0"
-   },
    "static/neural/app/edge-line.js": {
     "bytes": 6279,
     "sha256": "db98a60d762bc1af6165c422a9116c2ed90bf8a1e54c73e01d7185651f49515c"
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "39f79725ae0d718f4dcf127969f1ffc1cac7a28ecbe213ac23c9f453843d995f"
+    "sha256": "6d50897ce03db1573c779ab0485f89b7d78bc6a4c29063b4e31a45cbc6da1726"
    },
    "static/neural/app/game-study.js": {
-    "bytes": 78707,
-    "sha256": "25c0b375d4b085276c78e938997e13c1298b96f2364bb6f38fa58c5d43d4ed68",
+    "bytes": 78851,
+    "sha256": "67f4f52b32bf52c673ae1da81c058352bc7bfedc7324514db3e34b2d71e5115e",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "6fd6bffe706870409c8dbed63e57b212cc515d834b436c7b39d41f5c2f9c8dd8",
+    "sha256": "a74c5dd53fdac591b3688a6b8d9b88bbbd9352ac8531b320f383cf0a20e56673",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "30644c3c80599e4e91f4f50ea164e810442391380e0dbc3ebc8a1f619777ee05",
+    "sha256": "75dc3ef953a63c8b738aa2dd180c1239213c0a3c33595e8aee7a3041a8f2c222",
     "version_token": "normalised"
    },
-   "static/neural/app/game-worker-core-27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a.js": {
-    "bytes": 72316,
-    "sha256": "27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a"
+   "static/neural/app/game-worker-core-fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e.js": {
+    "bytes": 72245,
+    "sha256": "fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e"
    },
    "static/neural/app/gameplan.js": {
     "bytes": 80134,
     "sha256": "cfbb5dedd6ec6e133ac009654220e3a6488b516d8c31c05415495fc9a3a4e38b"
-   },
-   "static/neural/app/hand-odds.js": {
-    "bytes": 13784,
-    "sha256": "47fe156a0434c4c20b5316cb366b8ec35f587ab9403198e4ad1cc59c0c4a2401"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -117,8 +123,8 @@
     "sha256": "05b1a047d3861e3a67507cdb2ef09ab9c88b69d8f03365432b238d9a874f3c67"
    },
    "static/neural/app/neural.js": {
-    "bytes": 803715,
-    "sha256": "b8d06bd7de2086d41e0bdb3aae307e110de517f46d2135f90f110bbf9d3c677c",
+    "bytes": 836714,
+    "sha256": "3e7b397c2418da5aca9d30ed82fc93ea19d7c3d4bd9b92aba2541b437c41523d",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
@@ -134,8 +140,8 @@
     "sha256": "fdf760b6a9a136ef78ab78a8133e1b77e0a1d0376046c88c1b75502b45fad374"
    },
    "static/neural/app/settings-ui.js": {
-    "bytes": 41992,
-    "sha256": "9a569855b56e45dfbb618b7aeab1a9a7dd82eb4b558474adbdb536d8474c09de",
+    "bytes": 33057,
+    "sha256": "e5236b7551fad29d7389a0daeadbc247d763ba435dbd3312adf623d33618a4a3",
     "version_token": "normalised"
    }
   }
@@ -165,7 +171,7 @@
   "css": 5,
   "gzip": 1,
   "html": 6121,
-  "js": 19,
+  "js": 17,
   "json_opaque": 4990,
   "json_semantic": 5,
   "text_opaque": 4604,
@@ -182,13 +188,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5093,
+  "static": 5091,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15783,
+  "files": 15781,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -204,7 +210,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5093
+  "static_files": 5091
  },
  "distinct_values": {
   "name=description": 4542,

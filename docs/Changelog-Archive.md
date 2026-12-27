@@ -29820,6 +29820,28 @@ v1.427.3 gave every joint lock a step that says where the pressure ends, and cor
 
 **Payload.** The file is 6,279 B (3,499 gzip) and comes after the first playable hand; `reader.js` grows by 174 B. The later files together stand at 605,313 B, and their ceiling steps to that. The first download is 403,164 B gzip, 227 B more than v1.427.4.
 
+## v1.428.1 — The build census counts a new app file by itself (26 Dec 2026)
+
+`npm run validate:build-shape:app` wrote the rows of the app's files but not the counts that a file moves by being there: all files, the static files, the folder `static`, and the files of its class (js, css). When v1.428.0 brought `edge-line.js`, those four were set by hand from the numbers a CI build had printed.
+
+The command moves them now and prints what it moved. The census names how many files are not the app's (`_meta.outside_app`, 15,765 of 15,781), and each count is that number plus the app's rows, by name. Tried on v1.428.0's own history: from the census before `edge-line.js` it gives the four numbers that were set by hand (15,781 files, 5,091 static, 5,091 in `static`, 17 js). No count of the committed census moves with this version; the note about the hand-set ones is gone from it.
+
+**Not the old rows against the new ones.** Two branches that each add a file change the same line to the same number, and git merges that without a conflict: both rows are there, one is counted, and the difference of old and new rows is nothing. Such a census is refused now, by the gate and by a new step of `ci-validate.yml` that needs no build (`--check-baseline`), and the command sets it right.
+
+**When it refuses.** If the counts would move and a page or a static file outside `static/neural/app/` was added or removed since the commit the census was captured at, that is more than the app, and needs a capture. The same if that commit is not in the clone, and for an app file whose class is counted by what is in it (html, xml, gzip). What only a build can show, a new kind of page or one more generated data file, it cannot see; it moves nothing for it, and the gate on the built site stays red.
+
+**Tests.** `emit_mutation_test.py --app-assets`: on real small trees the census after a re-seed equals, line for line, the census of a capture of the changed tree (a file added, removed, renamed within its class and out of it, a class of its own); in a real git repository the command itself, with each of its refusals. 14 mutants of the script, all red.
+
+## v1.428.2 — The words of a roll's result stand alone (26 Dec 2026)
+
+When a roll ended, the map wrote the name of the place it ended at ("BOTTOM / Kimura / from Guard") through the middle of "You finished it", on a phone and on a computer; after a tap it could lie on "You got caught" as well.
+
+**Why.** The end's camera flies far out and holds that place in the middle of the screen, where the title stands, and the map writes a place's name beside its dot at every zoom (since v1.114.0). In v1.280.0 the name learned to give way, but only to something whose paint hides it, and a line of text has no paint. Every other name already kept clear: the notice's box is the whole screen. Neither the edge line (v1.428.0) nor the overview had a part in it.
+
+**Now** the map writes no name while the result stands, until the next roll begins; so none under the words' fade either, which goes on for half a second after they are told to leave. The map stays as it was; the small arrowheads that run along its lines, which keep clear of the notice as well, wait with the names. All come back with the next roll.
+
+**The test** (`result-words.spec.ts`) plays a finish and a tap from the hand, on a phone and a computer, and looks at every frame from the last move to the next hand, with a pause under the verdict: what the canvas writes, the marks on its edge and the names' stars, against the lines of the notice. On v1.428.0 all four are red (a name on the words 2,028 times in one finish on the phone).
+
 ## v1.429.0 — The hand comes sorted, with its win chances on it (26 Dec 2026)
 
 **What a player saw.** A hand was dealt in the order of EDGE with "—" in every Win % slot. The solver, asked for after the first hand was playable, answered after about two seconds, and the untouched hand then sorted itself under the player's eyes. Now the hand is laid down once, sorted by win chance, with its numbers.
