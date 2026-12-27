@@ -343,6 +343,9 @@ export function ngOdds(app, ways, K) {
 // limits: with a hand waiting for it (a landing, or one dealt again for another ruleset) or no numbers on the table yet, from NG_ODDS_HURRY
 // up to NG_ODDS_LONGEST; beside a roll a third of it, from NG_ODDS_BREATH up to NG_ODDS_HURRY. In a tab nobody is looking at, where a timer runs once a second, it works in one go.
 const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14, NG_ODDS_LONGEST = 30;
+// A PAGE THAT IS BEHIND WITH ITS DRAWING LETS NO TIMER THROUGH (v1.430.1): the browser serves its late frames first. While the map opened on a
+// computer four times slower, 12 frames went by with 7 pieces. So a frame that comes this long after the last piece, in ms, takes the next along.
+const NG_ODDS_BEHIND = 50;
 
 /**
  * THE HAND'S NUMBERS FOR THE APP: one sum, kept in step with the roll and the player's record, and the words a card shows.
@@ -357,11 +360,13 @@ const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14, NG_ODDS_LONGEST = 30;
  *   hand(own, threats, table)  `table`: your cards as they lie, once the hand is on the table. { cards: Map of the options to what their cards show, best, order, danger }, or null
  */
 export function ngHandOdds(app, K, ways, graph, done) {
-  let nodes, frame, board, stamp, sharp, age, steps, read, timer, dirty, broken;
-  // What a sum is made of. Which decks are loaded counts only while you are caught, and only for somebody who knows something.
+  let nodes, frame, board, stamp, sharp, age, steps, read, timer, late, dirty, broken;
+  // What a sum is made of, and nothing else: a roll that begins with the length and the opponent already summed for goes on with that sum
+  // (`_drawAhead`, the page's first). For somebody with recent answers a sum leans on the place too, so one begun without a place is over
+  // once there is one. Which decks are loaded counts only while you are caught, and only for somebody who knows something.
   const record = () => {
     const decks = app.flashcards?.decks || {}, prep = app._knowledgePrep() || {}, knows = k => prep[k] || sharp[k];
-    return JSON.stringify([app._gameValueRollRevision, app.maxMoves, app.aiSkill, app._combo || 0, app._beltTest?.beltId, prep, app.userMods, app._filmLook,
+    return JSON.stringify([app.currentPos == null && Object.keys(app._sharp || {}).length > 0, app.maxMoves, app.aiSkill, app._combo || 0, app._beltTest?.beltId, prep, app.userMods, app._filmLook,
       Object.keys({ ...prep, ...sharp }).length ? Object.keys(decks).filter(k => app._deckHasCards(k) && (k.endsWith("|Defender") || knows(k))) : 0]);
   };
   // Is the sum there still true? The recent answers fade with every arrival; how far they have tells how many there were.
@@ -398,13 +403,17 @@ export function ngHandOdds(app, K, ways, graph, done) {
     return globalThis.document?.hidden ? Infinity : app._waitingSubmission || app._againGo || !app._handNumbers?.() ? within(page, NG_ODDS_HURRY, NG_ODDS_LONGEST) : within(page / 3, NG_ODDS_BREATH, NG_ODDS_HURRY);
   };
   const breathe = () => {
-    const from = performance.now();   // the page's turn begins
-    timer ||= setTimeout(() => {
-      timer = 0;
+    if (timer) return;
+    const from = performance.now(), frames = globalThis.requestAnimationFrame;   // the page's turn begins
+    const turn = () => {
+      clearTimeout(timer); timer = 0; if (late) cancelAnimationFrame(late); late = 0;
       if (app.__ngDestroyed) return;
       safely(() => { if (dirty && !fits()) begin(0); dirty = false; if (steps) work(breath(performance.now() - from)); });
       if (steps) breathe(); else done();
-    });
+    };
+    timer = setTimeout(turn);
+    const look = () => { if (performance.now() - from < NG_ODDS_BEHIND) late = frames(look); else { late = 0; turn(); } };
+    if (frames) late = frames(look);
   };
   // A look that finds the sum still true answers the question a change had raised: what is read off it now is not on its way to change.
   const holds = later => { if (steps || !fits()) return false; dirty = false; return read.covers(age, later); };

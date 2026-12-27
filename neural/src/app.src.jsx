@@ -476,6 +476,8 @@ const NG_READER_FIRST_LAYOUT_MS = 3000;
 // How long a landing waits for its hand's win chances (`_waitForOdds`), wall clock. A sum takes about 0.3 s on a computer and up to
 // 1.5 s on a phone four times slower, most of it spent while the exchange plays out; a hand that is not ready by then comes without.
 const NG_ODDS_WAIT_MS = 1500;
+// ...and the page's FIRST hand, which the opening brings: its sum runs beside the whole start of the page (v1.430.1).
+const NG_ODDS_FIRST_WAIT_MS = 2500;
 // Cards dealt again under the player's hand take no press for this long (`_dealAgain`), as anything that has just come up under one (`_held`).
 const NG_FRESH_HAND_MS = 400;
 // THE PANE'S VIEWS — `setViewMode` validates against this set. Since v1.242.0 (owner A5/E1) they are no
@@ -18021,7 +18023,8 @@ class Component extends DCLogic {
   }
   /**
    * A LANDING WAITS FOR ITS HAND'S NUMBERS, and is told so by nobody: most have them ready, because the sum runs while the
-   * exchange plays out. True while it waits; `go` lands it then. Never longer than NG_ODDS_WAIT_MS: then the hand comes in its dealt
+   * exchange plays out. True while it waits; `go` lands it then. Never longer than NG_ODDS_WAIT_MS (the page's first hand:
+   * NG_ODDS_FIRST_WAIT_MS): then the hand comes in its dealt
    * order, with a dash for each win chance, and KEEPS that order (numbers that come after all are written on the cards where they lie).
    * The wait is `waitForSubmissionChoices`' kind, with its token and its lifters: a new journey, a new hand and the end of the app
    * end it. `later`: 1 when this landing's own arrival is still to be counted (`decaySharp`).
@@ -18030,6 +18033,7 @@ class Component extends DCLogic {
    * or 1.5 s after the tab shows.
    */
   _waitForOdds(later, go) {
+    const wait = this._choiceHandId ? NG_ODDS_WAIT_MS : NG_ODDS_FIRST_WAIT_MS;   // the page has shown no hand yet
     // a pumped clock (tests) has no time to wait in: the same sum, in one go
     const ready = () => this._oddsLate || !this._odds && this._oddsMissed || !!this._odds && (this._odds.ready(later) || this.isTest() && this._odds.finish(later));
     if (this._studyRoll || this._oddsGo || !this._oddsLoad || ready()) return false;
@@ -18046,12 +18050,12 @@ class Component extends DCLogic {
     const ask = this._oddsLanding = () => { if (this._waitingSubmission !== token || ready()) land(); else this._odds?.want(later); };
     const late = () => {
       if (!over()) {
-        if (document.hidden) { bound = setTimeout(late, NG_ODDS_WAIT_MS); return; }
+        if (document.hidden) { bound = setTimeout(late, wait); return; }
         this._oddsMissed = !this._odds; this.fx("hand_odds_late", {});
       }
       land();
     };
-    let bound = setTimeout(late, NG_ODDS_WAIT_MS);
+    let bound = setTimeout(late, wait);
     this._odds?.want(later); this._gameStudyPriorityChanged();   // the plan's own sums stand back
     return true;
   }
@@ -21805,7 +21809,7 @@ class Component extends DCLogic {
     this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
     this._lastActor = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
-    this.moveCount = 0; this.maxMoves = this._drawnMoves = 9 + ((this.rng("max-moves") * 4) | 0);
+    const ahead = this._takeAhead(); this.moveCount = 0; this.maxMoves = this._drawnMoves = ahead ? ahead.maxMoves : this._drawMoves();
     if (this._beltStarting) this.maxMoves = this._beltTest.maxMoves;   // the authored budget, before the deal: the hand is worked out for it
     // THE OPPONENT'S "OFF" IS A STUDY, NOT A WEAKER OPPONENT (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices:
     // Normal · Off (new)"). Until this, "off" only zeroed the opponent's sampled skill: moves still missed (the opponent's position
@@ -21821,7 +21825,7 @@ class Component extends DCLogic {
     // roll beat reaches challenges or coins (`fx`, NG_STUDY_UNCOUNTED); nothing in Last rolls (`_closeRoll`,
     // `renderRollHistory`, `_renderRollsHome`). The cards the player answers count as they always did. Settings: "Opponent".
     this._studyRoll = !this._beltTest && this.get("difficulty", "normal") === "off";
-    this.aiSkill = this._studyRoll ? 0 : 0.06 + this.rng("ai-skill") * 0.14;
+    this.aiSkill = this._studyRoll ? 0 : ahead ? ahead.aiSkill : this._drawSkill();
     // ROLE: an explicit request wins. Deriving from the title is a CONSTANT for positions — the
     // visual layer titles all 136 of them "… Top" — which is exactly why playFrom had to set the
     // role itself, and why merging the two paths needs this parameter rather than a heuristic.
@@ -22511,6 +22515,20 @@ class Component extends DCLogic {
     this._refreshHistoryRows();
   }
 
+  _drawMoves() { return 9 + ((this.rng("max-moves") * 4) | 0); }
+  _drawSkill() { return 0.06 + this.rng("ai-skill") * 0.14; }
+  /**
+   * THE PAGE'S FIRST ROLL HAS ITS LENGTH AND ITS OPPONENT BEFORE IT HAS A PLACE (v1.430.1). The win chances need the two and not the
+   * place (hand-odds.src.js, `seeds`), so their sum runs while the map opens instead of after it: on a machine four times slower the first
+   * hand was dealt without them. Drawn by the frame that begins the opening (`_firstOpening`), under the same two names, once, and used by the
+   * first roll that starts, whichever way it starts; every other roll draws where it did. An opponent set to Off draws nothing ahead. What the
+   * roll turns out to be is the sum's own question (`record`): a study, a belt test's budget, another ruleset or record begins it again.
+   */
+  _drawAhead() {
+    if (this._ahead !== undefined || this.maxMoves != null || this.get("difficulty", "normal") === "off") return;
+    Object.assign(this, this._ahead = { maxMoves: this._drawMoves(), aiSkill: this._drawSkill() }); this._odds?.changed();
+  }
+  _takeAhead() { const ahead = this._ahead; this._ahead = null; return ahead; }
   startRoll(opening, keepShownSession) {
     // THE ARRIVAL IS DIRECTED (NG_CAM_OPEN_*): updateCamera passes the first opening's token, and
     // every later staged restart mints its own below. Without one (a first roll under a camera lease)
@@ -22545,10 +22563,10 @@ class Component extends DCLogic {
     this._lastActor = null;
     this._startSpot = null; // the crack a weak-spots opening is about, for the toast below
     if (!kept) { this._sessionNodes = null; this._session = null; this._inSession = false; }
-    this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
+    const ahead = this._takeAhead(); this.moveCount = 0; this.maxMoves = ahead ? ahead.maxMoves : this._drawMoves();
     this.playerRole = this.rng("role") < 0.5 ? "top" : "bottom"; // you start either side
     this._studyRoll = this.get("difficulty", "normal") === "off";   // OFF1: a study (see rollFromPosition); `_beltTest` was cleared above
-    this.aiSkill = this._studyRoll ? 0 : 0.06 + this.rng("ai-skill") * 0.14; // opponent resistance; a study has none
+    this.aiSkill = this._studyRoll ? 0 : ahead ? ahead.aiSkill : this._drawSkill(); // opponent resistance; a study has none
     // random starting position — ONE ENTRY PER SITE, NEVER PER MEMBER (v1.125.0). The
     // first-impression draw (v1.82.3) is a measured distribution over 136 positions: gamma 1.5
     // against `curriculum.weights` puts ~2/3 of first impressions on the six hubs a beginner can
@@ -24762,6 +24780,7 @@ class Component extends DCLogic {
     if (this.introDone || this._urlSeeded || this._refPage || this._staged != null
       || this.currentPos != null || this.camHeld()) return null;
     this._openBoot = true;   // this boot's intro hands over on the opening's clock (NG_CAM_OPEN_PICK), even once the token is gone
+    this._drawAhead();
     return (this._camOpen = { pick: null, cancelled: false });
   }
   /** The reader is seating a place's own page (`rollFromPosition`) while its opening is under way: the seat is part of it, and ends

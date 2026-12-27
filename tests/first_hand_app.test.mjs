@@ -21,7 +21,7 @@ function fixture() {
     fn => { frames.set(++serial, fn); return serial; }, id => frames.delete(id),
     (fn, ms) => { tasks.set(++serial, { fn, ms }); return serial; }, id => tasks.delete(id), fn => microtasks.push(fn), { now: () => 100 }, testImport);
   const app = Object.create(C.prototype), opt = {};
-  Object.assign(app, { _progressLoaded: true, _optPick() {}, _decision: {}, _optList: [opt], _optionCards: [{ opt, card }], _journeyId: 1, beats: [],
+  Object.assign(app, { _choiceHandId: 'hand-1', _progressLoaded: true, _optPick() {}, _decision: {}, _optList: [opt], _optionCards: [{ opt, card }], _journeyId: 1, beats: [],
     optionsRef: { current: row }, modalRef: { current: null }, _handShown: () => true, _dataBase: () => '/static/neural/', isTest: () => false,
     refreshChoiceValues: () => calls.push(['refresh']), renderTabSubtitles() {}, _ensureBeltArt: () => calls.push(['belt']), _gameStudyPriorityChanged: () => calls.push(['plan']),
     clearOptions() { this._waitingSubmission = null; this._stagedTech = null; calls.push(['clear']); }, fx: beat => app.beats.push(beat) });
@@ -54,7 +54,7 @@ test('a hand retired between the frame and the task starts nothing, and the next
   f.app._optPick = pick; f.app._afterFirstHand(); f.runFrames(); f.runTasks(); assert.equal(f.count('belt'), 1);
 });
 test('knowledge notifications coalesce after final qMod/combo mutation without replacing Gameplan observer', () => {
-  const f = fixture(), observations = [];
+  const f = fixture(), observations = []; f.app._choiceHandId = undefined;   // no hand to paint
   f.app._gameValueChanged = reason => observations.push([reason, f.app._qMod, f.app._combo]);
   f.app._onGameplanKnowledgeChanged = e => observations.push(['gameplan', e.revision]);
   f.app._publishKnowledge('grade-a'); f.app._publishKnowledge('grade-b');
@@ -63,7 +63,7 @@ test('knowledge notifications coalesce after final qMod/combo mutation without r
 });
 
 // ── A LANDING WAITS FOR ITS WIN CHANCES ──
-const BOUND = Number(/^const NG_ODDS_WAIT_MS = (\d+);$/m.exec(appSource)[1]);
+const BOUND = Number(/^const NG_ODDS_WAIT_MS = (\d+);$/m.exec(appSource)[1]), FIRST = Number(/^const NG_ODDS_FIRST_WAIT_MS = (\d+);$/m.exec(appSource)[1]);
 test('a landing waits for the file and for the sum, and lands once', async () => {
   const f = fixture(); let landed = 0; const go = () => { landed++; assert.equal(f.app._waitForOdds(1, go), false, 'the landing that goes on does not wait again'); };
   assert.equal(f.app._waitForOdds(0, go), false, 'nothing was asked for: nothing to wait for');
@@ -79,6 +79,12 @@ test('never longer than its bound: then it lands without, and says so', () => {
   const f = fixture(); let landed = 0; f.app._loadHandOdds(); f.app._waitForOdds(1, () => landed++);
   f.runTasks(BOUND - 1); assert.equal(landed, 0); f.runTasks(BOUND); assert.equal(landed, 1);
   assert.deepEqual(f.app.beats, ['hand_odds_late']); assert.ok(BOUND <= 1500, 'a second and a half is the most a player waits');
+});
+// MUTANT: the bound of any hand for the page's first too → "the page's first hand"
+test("the page's first hand, and no other, has a bound of its own", () => {
+  assert.ok(FIRST > BOUND && FIRST <= 2500, `${FIRST} ms`);
+  const f = fixture(); let landed = 0; f.app._choiceHandId = undefined; f.app._loadHandOdds(); f.app._waitForOdds(1, () => landed++);
+  f.runTasks(FIRST - 1); assert.equal(landed, 0, "the page's first hand"); f.runTasks(FIRST); assert.deepEqual([landed, f.app.beats], [1, ['hand_odds_late']]);
 });
 // S3 and S2 of the independent read. MUTANTS: `_oddsMissed` never set → "one landing waits"; the hidden tab's bound let through → "nobody looks at"
 test('one landing waits for a file that hangs, no other; the hand offers Retry, and the file is still taken when it comes', async () => {
