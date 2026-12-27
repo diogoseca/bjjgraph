@@ -122,7 +122,7 @@ test("a deck lands just before the deal: the hand that is read is current, and i
 
 // THE SHARE OF THE TIME (v1.429.0). Between two pieces the page draws, and on a slow machine that takes longer than a piece: 14 ms of work and
 // 50 ms of drawing left the sum of a new roll unfinished at the landing's bound, on every roll. A clock of the test's own: each look at it
-// costs half a millisecond (0.4 s for the whole sum, as on a phone four times slower), each turn of the page `page` ms. MUTANTS: a piece that never grows; one that grows without an end; the hidden tab's rule dropped.
+// costs half a millisecond (0.4 s for the whole sum, as on a phone four times slower), each turn of the page `page` ms. MUTANTS: a piece that never grows; a hand dealt again worked out at the pace beside a roll; one that grows without an end; the hidden tab's rule dropped.
 test("a slow page: a waiting landing has its sum in time, no piece is long; beside a roll the pieces stay short; a hidden tab works in one go", (t) => {
   const run = (page, more, doc) => {
     let now = 0, longest = 0, turns = 0, next = null; const real = globalThis.setTimeout, had = Object.getOwnPropertyDescriptor(globalThis, "document");
@@ -132,12 +132,15 @@ test("a slow page: a waiting landing has its sum in time, no piece is long; besi
       fresh(place("mount", "top"), { maxMoves: 12, _waitingSubmission: null, _handNumbers: () => null, ...more }); const odds = make(); odds.want(0);
       while (next) { const fn = next; next = null; now += page; const from = now; fn(); longest = Math.max(longest, now - from); turns++; }
       assert.equal(odds.ready(0), true);
-    } finally { globalThis.setTimeout = real; clock.mock.restore(); if (had) Object.defineProperty(globalThis, "document", had); else if (doc) delete globalThis.document; delete a._handNumbers; a._waitingSubmission = null; }
+    } finally { globalThis.setTimeout = real; clock.mock.restore(); if (had) Object.defineProperty(globalThis, "document", had); else if (doc) delete globalThis.document; delete a._handNumbers; a._waitingSubmission = a._againGo = null; }
     return { took: now, longest, turns };
   };
   const slow = run(50, { _waitingSubmission: {} }), quick = run(4, { _waitingSubmission: {} }), beside = run(50, { _handNumbers: () => ({}) }), hidden = run(1000, {}, { hidden: true });
+  // the ruleset changed under a hand: the new one waits for its sum as a landing does, and the old one still has its numbers
+  const again = run(50, { _handNumbers: () => ({}), _againGo: () => {} });
   assert.ok(slow.took < 1500, `a landing on a page that draws for 50 ms: ${slow.took} ms, its bound is 1500`); assert.ok(slow.longest > 20 && slow.longest <= 34, `its longest piece ${slow.longest} ms`);
   assert.ok(quick.longest <= 18, `on a quick page ${quick.longest} ms`); assert.ok(beside.longest <= 18 && beside.turns > slow.turns, `beside a roll ${beside.longest} ms`);
+  assert.ok(again.took < 1500 && again.longest <= 34, `a hand dealt again: ${again.took} ms, its bound is 1500`);
   assert.equal(hidden.turns, 1, "in a tab nobody looks at");
 });
 

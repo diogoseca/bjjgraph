@@ -340,8 +340,8 @@ export function ngOdds(app, ways, K) {
 // HOW LONG THE SUM WORKS BEFORE THE PAGE GETS ITS TURN, in ms (one piece of work may run over). Between two turns the page draws, and on a
 // slow machine that takes longer than the work: with pieces of 14 ms against 50 ms of drawing the sum of a new roll (0.1 s of work, 0.4 s
 // on a phone four times slower) was not there at the landing's bound. So a piece lasts as long as the page itself has just taken, within
-// limits: with no numbers on the table yet from NG_ODDS_HURRY up to NG_ODDS_LONGEST, beside a roll a third of it, from NG_ODDS_BREATH up to
-// NG_ODDS_HURRY. In a tab nobody is looking at, where a timer runs once a second, it works in one go.
+// limits: with a hand waiting for it (a landing, or one dealt again for another ruleset) or no numbers on the table yet, from NG_ODDS_HURRY
+// up to NG_ODDS_LONGEST; beside a roll a third of it, from NG_ODDS_BREATH up to NG_ODDS_HURRY. In a tab nobody is looking at, where a timer runs once a second, it works in one go.
 const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14, NG_ODDS_LONGEST = 30;
 
 /**
@@ -395,7 +395,7 @@ export function ngHandOdds(app, K, ways, graph, done) {
   };
   const breath = page => {
     const within = (ms, low, high) => Math.min(Math.max(ms, low), high);
-    return globalThis.document?.hidden ? Infinity : app._waitingSubmission || !app._handNumbers?.() ? within(page, NG_ODDS_HURRY, NG_ODDS_LONGEST) : within(page / 3, NG_ODDS_BREATH, NG_ODDS_HURRY);
+    return globalThis.document?.hidden ? Infinity : app._waitingSubmission || app._againGo || !app._handNumbers?.() ? within(page, NG_ODDS_HURRY, NG_ODDS_LONGEST) : within(page / 3, NG_ODDS_BREATH, NG_ODDS_HURRY);
   };
   const breathe = () => {
     const from = performance.now();   // the page's turn begins
