@@ -10,7 +10,7 @@
 // OUT, because what they took away changes nothing a story can show: the second way to see that one is caught (a `land` as the defender: inside a
 // story only the opponent's finish leads there, and that one says `caught`); `beginPlay` before a story from an article (the roll that opens the
 // story leaves the reading by itself); "It ..." said twice (the core list has it, test 6).
-// NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (a story taken up again at its fourth step), a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
+// NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (`_rowsPlaced` in `move`), a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
 // last map's right edge (the names there stand far from it), the loose row of moves before the reader has taken it in (too short to be seen),
 // and the frame a move gets above the story's line (`_viewRect`): on the journey's phone the app's own frame already leaves that line free.
 import { execFileSync } from "node:child_process";
@@ -27,7 +27,7 @@ const M = [
   ["news", "intro", FILM, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
   ["told", "intro", FILM, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
-  ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.facts.now);', ""],
+  ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.end);', ""],
   ["away", "intro", WRONG, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],
   ["veiled", "intro", "light: a missed needle", "the place one is in now has its name", " && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height)", ""],
@@ -86,9 +86,9 @@ const M = [
   ["counted", "intro-film", FILM, "and none is counted", '["Your belt", a.beltWorn().id]]', '["Your belt", a.beltWorn().id], ["Today", a.practiceToday().done + " of 20"]]'],
   ["notreal", "intro", MAP, "stands on the side they picked", "i !== own && this.deal(", "0 && this.deal("],
   ["redeal", "intro", FILM, "who keeps their side keeps their roll", "i !== own && this.deal(", "this.deal("],
-  ["swapped", "intro", FILM, "the two sides, in the app's own words", '(p.role === "bottom") - (q.role === "bottom")', '(q.role === "bottom") - (p.role === "bottom")'],
-  ["far", "intro", MAP, "an orb is large enough for a finger", "z = 6.8 / px;", "z = 13.6 / px;"],
-  ["offorb", "intro", MAP, "each press lies on its own orb", "top:${y - w / 2}px", "top:${y}px"],
+  ["swapped", "intro", FILM, "the two sides, in the app's own words", "p.y - q.y", "q.y - p.y"],
+  ["far", "intro", MAP, "an orb is large enough for a finger", "z = 6.8 / (", "z = 13.6 / ("],
+  ["offorb", "intro", MAP, "each press lies on its own orb", "x - w / 2, y - w / 2, w, w", "x - w / 2, y, w, w"],
   ["sidekept", "intro", BACK, "the side picked is still theirs", 'this.dev.side || "top"', '"top"'],
   ["owntab", "intro", KEYS, "Enter keeps the side one stands on", "btns[own].focus({ preventScroll: true });", "0;"],
   ["yours", "intro", WRONG, "Your sideBottom", "this.side = a.playedRole(this.here());", 'this.side = "Top";'],

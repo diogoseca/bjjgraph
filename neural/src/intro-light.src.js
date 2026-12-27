@@ -4,14 +4,13 @@
 const WORDS = {
   1: ["Jiu-jitsu on one map", "Dots are positions and moves. Lines connect them.", "Tap the light"],
   2: ["You are here", "Pulses out are your moves. Pulses in lead here.", "Tap to go on"],
-  3: ["Every technique has two sides", "Top or bottom, attack or defend. Pick yours."],
   4: ["Pick your first move", "The left number says how often it works.", "Tap a card"],
   5: ["The needle decides", "Stop in the green and the move works.", "Tap the needle"],
   6: ["This is yours now", "Your belt grows with the questions you get right.", "Keep playing"],
 };
 const CSS = `.ngl{position:absolute;inset:0;width:100%;height:100%}.ngl-hit{position:absolute;border:0;padding:0;background:none}
 .ngl-w{position:absolute;max-width:320px}.ngl-w h2{font-size:28px;line-height:33px}.ngl-w p{margin-top:10px!important;font-size:17.5px;line-height:26px}.ngl-w .ngl-go{margin-top:13px!important;font-size:16px;line-height:22px;font-weight:600;color:#ffe7a6!important}
-.ngl-w button{height:46px;margin-top:10px;padding:0;border:0;background:none;color:#ffe7a6;font-size:16px;font-weight:700}.ngl-w .ngi-side{margin-top:16px;border:1.5px solid rgba(255,231,166,.6);border-radius:23px}
+.ngl-w button{height:46px;margin-top:10px;padding:0;border:0;background:none;color:#ffe7a6;font-size:16px;font-weight:700}
 @media (min-width:700px){.ngl-w{max-width:400px}.ngl-w h2{font-size:40px;line-height:47px}.ngl-w p{font-size:20px;line-height:30px}.ngl-w .ngl-go{font-size:17px}}`;
 
 export function tell(T) {
@@ -63,8 +62,7 @@ export function tell(T) {
   const gone = async () => { const d = word; word = null; if (!d) return; d.classList.add("ngi-out"); await T.nap(240); d.remove(); };
   /** What is lit is the button. */
   const lit = async (w) => {
-    const h = T.el("button", "ngl-hit"); h.type = "button"; h.setAttribute("aria-label", w.go); h.style.cssText = `left:${S.x - S.w / 2}px;top:${S.y - S.h / 2}px;width:${S.w}px;height:${S.h}px`; root.append(h);
-    await T.press(h); h.remove(); await gone();
+    const h = T.pad("ngl-hit", w.go, S.x - S.w / 2, S.y - S.h / 2, S.w, S.h); await T.press(h); h.remove(); await gone();
   };
   const round = (n, min, more = 0) => { const [x, y, r] = T.xy(n), k = Math.max(min, r + 14); return { l: x - k - more, r: x + k + more, t: y - k, b: y + k }; };
   const home = (more) => round(T.here(), phone ? 72 : 110, more);   // the place one stands in
@@ -79,9 +77,9 @@ export function tell(T) {
       if (n === 1) { await to(round(T.here(), 26), 0, 99); beside(w, 165); await lit(w); await dark(0); }
       if (n === 2) { await to(round(T.here(), phone ? Math.min(136, innerHeight * 0.2) : 215, phone ? 28 : 40), 0, 999); beside(w); await lit(w); }   // wide enough for the place's name
       if (n === 3) {   // both halves in one light, near enough to press either
-        T.both(phone ? [innerWidth * 0.5, innerHeight * 0.3] : [innerWidth * 0.33, innerHeight * 0.47], phone ? 52 : 64); await T.rest();
+        T.both(innerWidth * (phone ? 0.5 : 0.33), innerHeight * (phone ? 0.3 : 0.47)); await T.rest();
         const [p, q] = T.halves().map((h) => round(h, 0)); await to({ l: p.l, r: Math.min(innerWidth - 20, Math.max(p.r, T.nameEnd() + 8)), t: p.t, b: q.b }, phone ? 14 : 22, 60);   // (with the whole name of the place)
-        await T.pick([...beside(w, 0, false, T.sides()).querySelectorAll("button")], T.orbs("ngl-hit"), gone); T.home(); T.show("hand"); await dark(0);
+        await T.pick(beside(w, 0, false, T.sides()), T.orbs("ngl-hit"), gone); T.home(); T.show("hand"); await dark(0);
       }
       if (n === 4) { await T.nap(350); await to(hand(), 8, 18); beside(w); }
       if (n === 5) { const q = a.nodes[a._sweep.idx]; await dusk(round(q, 22 * T.xy(q)[3] + 26)); beside(w); await lit(w); }
@@ -90,7 +88,7 @@ export function tell(T) {
         const foot = document.querySelector(".ng-acctwrap"), join = foot.querySelector(".ng-join");
         if (phone) await dusk(rect(foot), 4, 16); else { await dusk(home()); await to(rect(foot), 4, 16); }   // (a phone's panel lies over the map)
         const go = beside(w, 0, true).querySelector("button"), q = rect(join);
-        if (join.offsetWidth) { const h = T.el("button", "ngl-hit"); h.type = "button"; h.setAttribute("aria-label", join.textContent.trim()); h.style.cssText = `left:${q.l}px;top:${q.t}px;width:${q.r - q.l}px;height:${q.b - q.t}px`; h.onclick = () => T.join(go); root.append(h); }
+        if (join.offsetWidth) T.pad("ngl-hit", join.textContent.trim(), q.l, q.t, q.r - q.l, q.b - q.t).onclick = () => T.join(go);
         go.focus({ preventScroll: true }); await T.press(go);
       }
     },

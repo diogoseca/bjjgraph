@@ -37,9 +37,11 @@ const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;col
 .ngi-in{animation:ngiIn .52s cubic-bezier(.2,.75,.25,1) both}.ngi-in2{animation-delay:.09s}.ngi-in3{animation-delay:.42s}@keyframes ngiIn{from{opacity:0;transform:translateY(14px)}}
 .ngi-out{animation:ngiOut .24s ease-in both!important}@keyframes ngiOut{to{opacity:0;transform:translateY(-10px)}}@keyframes ngiCame{from{opacity:.01}}
 #ng-intro .ngi-now{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center;text-wrap:balance;color:#f2f3f7;font-size:18px;line-height:26px;font-weight:600}.ngi-now span{display:inline-block}
-.ngi-side{min-width:112px}.ngi-side+.ngi-side{margin-left:12px!important}
+#ng-intro .ngi-side{min-width:112px;height:46px;margin:16px 12px 0 0;border:1.5px solid #e2c877;border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
 @media (min-width:700px){#ng-intro .ngi-now{font-size:22px;line-height:32px}}
 .ngi-calm :is(.ngi-in,.ngi-out,.ngi-ground:before){animation-duration:.01s!important;animation-delay:0s!important}`;
+/** Step 3, in the same words in every telling. */
+const SIDES = ["Every technique has two sides", "Top or bottom, attack or defend. Pick yours."];
 const AFTER = {
   hit: ["It worked", "You are {now}."], win: ["They tapped. You won", "That was your first roll."],
   miss: ["Not this time", "You are {now}. Play on."], caught: ["They have you", "Look for the way out."],
@@ -135,7 +137,7 @@ async function offer(app, dev, left) {
 export class Intro {
   constructor(app, dev) {
     this.app = app; this.dev = dev; this.n = 0; this.on = true; this.undo = []; this.timers = new Set(); this.queue = []; this.hid = new Set();
-    this.facts = {}; this.calm = app._reducedMotion(); this.phone = innerWidth < 700;
+    this.calm = app._reducedMotion(); this.phone = innerWidth < 700; this.touch = globalThis.matchMedia?.("(pointer:coarse)").matches;
   }
 
   /** The telling's own file: its maker, or nothing. */
@@ -167,9 +169,8 @@ export class Intro {
     const a = this.app, t = this.teller;
     this.n = 4; this.side = a.playedRole(this.here()); this.show("hand"); this.stand(true); this.queue.length = 0;
     const cards = (a._optionCards || []).map((c) => [c.opt.idx, a.choiceLabel(c.opt)]), picked = this.beat("commit"); this.hold = true;
-    await this.rest(); for (let i = 0; i < 40 && !a._rowsPlaced(); i++) await this.nap(200, true);   // (the reader, which places the hand, can come late)
-    const none = () => !/\d/.test(this.works((a._optList || []).find((o) => !o.threat)));
-    for (let i = 0; i < 40 && none(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`)
+    await this.rest(); const none = () => !a._rowsPlaced() || !/\d/.test(this.works((a._optList || []).find((o) => !o.threat)));
+    for (let i = 0; i < 40 && none(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`); and so can the reader, which places the hand
     this.dumb = none(); this.free = PARTS.hand; await t.say(4); this.dumb = false; await picked;
     this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
     this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
@@ -189,16 +190,15 @@ export class Intro {
       t.landed?.();
       if (this.hit) this.now(`Your ${name} works`); b = await this.beat(...ENDS, "caught");
     }
-    const to = a.nodes[a.currentPos] ? a.posFamily(a.nodes[a.currentPos].t) : "";
-    this.facts.now = this.currentIsSeat() ? "still in " + to : "in " + to + " now";
+    const at = this.here(), to = at ? a.posFamily(at.t) : "";
+    this.end = at?.posId === PLACE ? "still in " + to : "in " + to + " now";
     // (caught: the app lands the player in the opponent's attack first, and says so a moment later)
-    const sub = a.submissionNode(a.nodes[a.currentPos]), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
+    const sub = a.submissionNode(at), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
     this.caught = caught;
-    if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") this.now("You are " + this.facts.now);
+    if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") this.now("You are " + this.end);
     this.dev.pass(5); await this.nap(500, true); this.stand(true); this.run = false;
     await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : caught ? "caught" : this.hit === false ? "miss" : "hit"]));
   }
-  currentIsSeat() { const a = this.app, n = a.nodes[a.currentPos]; return !!n && n.posId === PLACE; }
 
   // ───── the beginning and the end ─────
   mount() {
@@ -294,22 +294,25 @@ export class Intro {
     await Promise.race([dealt, this.nap(4000, true)]); this.want = null; this.stand(true);
   }
   /** The place's two halves, the upper first. */
-  halves() { const a = this.app, n = this.here(); return [n, a.nodes[n.pi]].sort((p, q) => (p.role === "bottom") - (q.role === "bottom")); }
-  /** STEP 3, THE SIDE: a press for each half, `btns` the words' own buttons, `more` what else of the teller's stands for them, in the same order;
+  halves() { const a = this.app, n = this.here(); return [n, a.nodes[n.pi]].sort((p, q) => p.y - q.y); }
+  /** STEP 3, THE SIDE: a press for each half, the buttons in the words `e` and what else of the teller's stands for them (`more`), in the same order;
    *  `gone` takes the words away. THE CHOICE IS REAL: the other side is a roll of its own there, with that side's hand; who keeps theirs goes on. */
-  async pick(btns, more, gone) {
-    const two = this.halves(), own = two.indexOf(this.here()); matchMedia("(pointer:coarse)").matches || btns[own].focus({ preventScroll: true });
+  async pick(e, more, gone) {
+    const two = this.halves(), own = two.indexOf(this.here()), btns = e.querySelectorAll(".ngi-side"); this.touch || btns[own].focus({ preventScroll: true });
     const i = await new Promise((ok) => { for (const l of [btns, more]) l.forEach((b, i) => { b.onclick = () => ok(i); }); });
     for (const b of more) b.remove();
     await Promise.all([gone(), i !== own && this.deal(two[i].role, () => this.home())]);
   }
   /** The buttons for it, in the app's own words for the two sides. */
-  sides(cls = "") { return `<div class="ngi-in ngi-in3">${this.halves().map((n) => `<button type="button" class="ngi-side ${cls}">${this.app.playedRole(n)}</button>`).join("")}</div>`; }
+  sides() { return this.row(this.halves().map((n) => this.app.playedRole(n)), "ngi-side"); }
+  row(names, cls = "") { return `<div class="ngi-in ngi-in3">${names.map((n) => `<button type="button" class="${cls}">${n}</button>`).join("")}</div>`; }
   /** The two orbs as presses, each as large as they stand apart. (What is read out is the buttons.) */
   orbs(cls) {
-    const at = this.halves().map((n) => this.xy(n)), w = Math.hypot(at[0][0] - at[1][0], at[0][1] - at[1][1]);
-    return at.map(([x, y]) => { const b = el("button", cls, "<i></i>"); b.type = "button"; b.tabIndex = -1; b.setAttribute("aria-hidden", "true"); b.style.cssText = `left:${x - w / 2}px;top:${y - w / 2}px;width:${w}px;height:${w}px`; this.root.append(b); return b; });
+    const at = this.halves().map((n) => this.xy(n)), w = at[1][1] - at[0][1];
+    return at.map(([x, y]) => { const b = this.pad(cls, "", x - w / 2, y - w / 2, w, w); b.tabIndex = -1; b.setAttribute("aria-hidden", "true"); return b; });
   }
+  /** A press of the story's own over something of the app's, `name` what it does. */
+  pad(cls, name, x, y, w, h) { const b = el("button", cls, "<i></i>"); b.type = "button"; b.setAttribute("aria-label", name); b.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`; this.root.append(b); return b; }
   leave(why) { if (!this.on) return; this.dev.leave(why); this.stop(); }
   /** The end, whoever calls it: everything as it was, at the place the player stands in now. */
   stop() {
@@ -381,8 +384,8 @@ export class Intro {
 
   // ───── the words ─────
   /** `[title, line, press line]` as said: places read from the app, "Tap" for a finger and "Click" for a mouse, and announced. */
-  line([t, b = "", go = ""]) {
-    const say = (s) => { s = s.replace(/\{(\w+)\}/g, (m, k) => this.facts[k] ?? ""); return matchMedia("(pointer:coarse)").matches ? s : s.replace(/\bTap\b/g, "Click").replace(/\btap\b/g, "click"); };
+  line([t, b = "", go = ""] = SIDES) {
+    const say = (s) => { s = s.replace("{now}", this.end); return this.touch ? s : s.replace(/\bTap\b/g, "Click").replace(/\btap\b/g, "click"); };
     if (this.n === 2 && this.calm) b = CALM2;
     if (this.dumb) b = "";   // the app has given its numbers up (a slow device): nothing is said of a number that is not there
     // two short sentences break between them, never inside the second
@@ -410,8 +413,8 @@ export class Intro {
   }
   /** Node `n` at the point `at` of the screen, `vw` of the map's units across. */
   onto(n, at, vw) { const a = this.app, z = vw / a.W, y = a._LY ? a._LY(n) : n.y; this.fly({ cx: n.x - (at[0] - a.W / 2) * z, cy: y - (at[1] - a.H / 2) * z, vw }); }
-  /** Both halves of the place round the point `at`, one `px` over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
-  both(at, px) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / px; this.fly({ cx: m.x - (at[0] - a.W / 2) * z, cy: m.y - (at[1] - a.H / 2) * z, vw: a.W * z }); }
+  /** Both halves of the place round the point `x`, `y`, one 52 or 64 px over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
+  both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
   into() { const s = this.teller.spot?.(); if (s) this.onto(this.here(), s.at, s.vw); else this.home(); }
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
