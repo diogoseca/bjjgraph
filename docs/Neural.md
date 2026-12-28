@@ -91,7 +91,7 @@ stacks is one centred box, at most 496px. **U65 b: tiles end at their own
 content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **U90 a, U99 b:** on a
 desktop the map ends at half the window, or `NG_LIVE_ANSWER_ROOM` above its bottom if that is higher, never under
 144px; it reads the window alone, so nothing moves when a question opens. Half of all cards need a scroll for their last
-answer (his ruling). **U90 note:** the asking line's text starts on the "Your moves" label's left edge. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
+answer (his ruling). **U90 note:** the asking line runs from the "Your moves" label to the grid's end. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
 text is a centred 46ch column, except an article holding a wide table.
 The media slot is outside the prose measure. Reader, legend end above the share cue;
 the account badge lives in the drawer. When the grid's width changes (Explore
@@ -111,8 +111,8 @@ width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92)
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
 unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); no win bar (WINBAR3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
-Hidden questions are not built; hidden hands stay dealt and untimed. Card and hand publish once
-the landing's article renders (≤800ms, D-351); late Videos or film never move them. The hand starts its Win
+Hidden questions are not built; hidden hands stay dealt and untimed. Card, hand, film publish at once when
+the landing's article renders (≤800ms, D-351); what is late moves nothing. The hand starts its Win
 chance only after the reader has laid its landing out once (`_readerAwaited`, D-354; 3 s at most). D-338 retired Focus:
 `readingFocus`, `readingCard/Hand/Map/Feedback` unread. Restores start no play. References offer Study tools.
 
@@ -210,9 +210,8 @@ and its option sheet. A title sits above the first clip
 only if it has `front: true` in the move's own role. Otherwise the media region stays empty.
 Escape choices never borrow destination footage.
 
-The 176px card commits once anywhere except its centered 44px **play circle**, which opens
-the theater without committing and plays at once (VID1: "not wait for me to press play
-a second time"). D-318 removes the Choose/Read footer. Digits
+The 176px card commits once anywhere except the 44px **film button** in its picture's corner
+(in the middle while the card asks): the theater opens without committing and plays at once. D-318 removes the Choose/Read footer. Digits
 1–9 sit inside the title's category shape: diamond transition, triangle submission, circle
 position. Current-node cards use the shape without a digit. Move / Works / Submit / Escape %
 and Win % keep their meaning. A digit commits a card in view; drags and Shift do nothing.
@@ -236,8 +235,8 @@ included (v1.218.1). Its face rises 1/12 of its
 height and settles (`_placeOnTable`, 0.44 s, none under reduced motion); its holder never moves.
 The execution handoff retains the measured row position and game height through its result;
 the same dock supplies fixed-layout callers. Resizing or reading releases the reservation.
-It keeps the displayed odds and shows Executing, then the actual Landed, Failed or Countered
-result. Submission entry shows Entering and remains deterministic; it does not acquire a roll
+It keeps the displayed odds and shows Executing, then Failed or Countered; what lands brings
+its hand. Submission entry shows Entering and remains deterministic; it does not acquire a roll
 or a new interpretation of its printed odds. The existing sweep lasts **1.08 seconds** and
 uses the same probability and conditional outcome draws. Its band and needle use the drawn
 orb coordinate, and its progress pauses with its verdict timer.
@@ -412,8 +411,8 @@ catch covers only its question; native Moves remain separate and untimed. U37: t
 next-step overlay inside a video player.
 
 The clock times the QUESTION, never the hand (v1.133.0). `decisionSec` (the "Answer time" slider, 5–15s, flat) arms when the player presses **Answer for Points**
-(`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), on arrival
-once the player has engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
+(`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), once
+44px of it show and the player engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
 3…2…1" in the announcer). Expiry (`_expireLandQ`) reveals the answer as a MISS — correct option
 highlighted, a failed SRS review, −4% and momentum broken (a later card: its smaller step) — and
 the hand stays
@@ -454,7 +453,7 @@ draw) uses the whole table at this ruleset's rate (GI1), its success less your d
 `momentumSkew()` scales counter rows down inside the miss branch, so "too fast to capitalise" reads
 as written.
 
-**Initiative is asymmetric, and it is the shipped rule.** A success returns to `enterLand(false)` —
+**Initiative is asymmetric, and it is the rule.** A success runs `enterLand(false)` at the verdict:
 you move again. A miss that moves you costs a ply and hands over the turn; a miss that leaves you
 in place costs nothing. `opponentDefend` always ends by handing the board back, so the opponent
 never keeps initiative.
@@ -618,22 +617,21 @@ the halves' grey/blue/red weights, never final RGB; halves keep `n.col`/`n.colU`
 technique poles share purple-grey. It warms after the first playable hand paints (idle, 1s
 deadline); base paint holds until then. DOM glyphs, labels and advantage chrome never read it.
 
-`tests/mastery_gold.test.mjs` pins the mix (purple band, continuity) and that the stored key changes
-nothing; journeys pin the row's absence, draw, reload and default boot bytes.
+Pinned by `tests/mastery_gold.test.mjs`.
 
 **Labels.** `pairGroup` pins name/qualifier at the midline; roles ride their halves except
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
 
-**Direction (v1.417.0).** On the lines of your place, lights run out on its ways out and
-in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
-arrowheads. None on other lines or while a move travels.
+**Direction (v1.417.0).** From your place, lights run out on ways out, in on ways in (over 12: the
+busiest per 15°), more where likelier; after 45 s idle or under reduced motion, still
+arrowheads. None elsewhere, or while a move travels.
 
 **What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
-**Out of sight** (`edge-line.src.js`) linked dots stand where lines leave; touching ones, a number
-(filled: dealt).
+**Out of sight** (`edge-line.src.js`) dealt moves stand where lines leave; touching ones, a number.
+Others: no mark.
 
 ---
 
@@ -668,8 +666,11 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 `tests/camera_opening.test.mjs`.
 
 **The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
-six steps, a side, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
-while words do; Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+six steps, a side, a move. The opening waits 1.5 s for it, then has none. The roll stands while words do;
+Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+
+**The space above the moves** (`fold.src.js`): half of new devices on an article get a larger map, the video's
+edge, then the question. Pinned by `fold.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

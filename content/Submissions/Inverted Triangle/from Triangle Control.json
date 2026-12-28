@@ -64,7 +64,7 @@
     ],
     "training_restrictions": [
       "Never spike the technique or jerk into position rapidly",
-      "Never apply competition speed or pressure in training",
+      "Never close the choke fast, neither in training nor in competition",
       "Never continue past light resistance during drilling",
       "Always ensure training partner can tap with at least one hand",
       "Never attempt this technique on beginners or those unfamiliar with choke safety",
@@ -84,7 +84,7 @@
     },
     {
       "variation_name": "Arm-Pull Assisted Inversion",
-      "description": "Initiate the transition by pulling the opponent's trapped arm forcefully across their own throat while simultaneously rotating your hips. The arm pull breaks their defensive structure and the combined rotation creates immediate choking pressure before the inverted figure-four is even fully locked.",
+      "description": "Begin by guiding the opponent's trapped arm across to the other side while you rotate your hips. The arm breaks their defensive structure. Lock the inverted figure-four completely before you add any pressure.",
       "when_to_use": "When you have a strong grip on the opponent's trapped wrist or sleeve and they are focused on defending the choke rather than extracting their arm"
     }
   ],
@@ -198,7 +198,7 @@
       {
         "step_number": 5,
         "action": "Secure the inverted figure-four lock",
-        "description": "Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
+        "description": "Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Bring your knees together only until the slack is gone, and then refine the angle. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
         "timing": "1-2 seconds"
       },
       {
@@ -236,7 +236,7 @@
       {
         "counter": "Turning away and attempting to spin out of the triangle",
         "effectiveness": "Medium",
-        "your_response": "If the opponent turns away during the transition, follow their rotation and consider whether the standard triangle angle has reopened. Their turning motion can sometimes realign them perfectly for the original choke, giving you two finishing angles to choose from based on their defensive direction.",
+        "your_response": "If the opponent turns away during the transition, follow their rotation without squeezing and consider whether the standard triangle angle has reopened. Their turning motion can sometimes realign them perfectly for the original choke, giving you two finishing angles to choose from based on their defensive direction.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -281,17 +281,17 @@
       {
         "phase": "Phase 2: Flow Drilling Standard to Inverted",
         "focus": "Smooth transition between standard and inverted triangle",
-        "description": "Chain the standard triangle attempt directly into the inverted variation in a continuous flow. Partner provides no resistance but maintains realistic positioning. Practice recognizing the moment to switch based on partner's simulated defensive positioning. Complete 10 full chains per side."
+        "description": "Chain the standard triangle attempt directly into the inverted variation in a continuous flow. Partner provides no resistance but maintains realistic positioning. Practice recognizing the moment to switch based on partner's simulated defensive positioning. Complete 10 full chains per side. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 3: Progressive Resistance Training",
         "focus": "Executing the transition against increasing defensive resistance",
-        "description": "Partner defends the standard triangle at 50% effort, creating realistic defensive reactions. Practice timing the inverted switch to coincide with their defensive commitment. Increase resistance to 75% as proficiency develops. Focus on maintaining control when the opponent actively resists the transition."
+        "description": "Partner defends the standard triangle at 50% effort, creating realistic defensive reactions. Practice timing the inverted switch to coincide with their defensive commitment. Increase resistance to 75% as proficiency develops. Focus on maintaining control when the opponent actively resists the transition. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Live Application from Triangle Control",
         "focus": "Integrating the inverted triangle into live sparring sequences",
-        "description": "Begin positional sparring rounds starting from triangle control. Attempt the inverted transition when the opponent's standard triangle defense creates the appropriate opening. Evaluate success rate, identify patterns in defensive reactions, and refine timing based on live feedback against fully resisting opponents."
+        "description": "Begin positional sparring rounds starting from triangle control. Attempt the inverted transition when the opponent's standard triangle defense creates the appropriate opening. Evaluate success rate, identify patterns in defensive reactions, and refine timing based on live feedback against fully resisting opponents. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -357,7 +357,7 @@
       },
       {
         "question": "What indicates the inverted figure-four lock is positioned correctly to finish?",
-        "answer": "The lock is correctly positioned when the crossing ankle sits high behind the opponent's neck rather than on the shoulders, both knees are pulled together creating bilateral compression, the opponent's trapped arm is pulled diagonally across their own throat amplifying the choking mechanism, and your hips are angled 30-45 degrees off the opponent's centerline relative to the inverted position. If the opponent's face is changing color and they are unable to turn their head, the compression geometry is correct. A correctly positioned lock produces submission pressure with minimal muscular effort.",
+        "answer": "The lock is correctly positioned when the crossing ankle sits high behind the opponent's neck rather than on the shoulders, both knees are pulled together creating bilateral compression, the opponent's trapped arm is pulled diagonally across their own throat amplifying the choking mechanism, and your hips are angled 30-45 degrees off the opponent's centerline relative to the inverted position. The pressure is then on both sides of the neck. Do not wait for a change of color in the face: hold, add nothing, and let go at the tap, or if they go limp or quiet. A correctly positioned lock produces submission pressure with minimal muscular effort.",
         "safety_critical": false,
         "answer_line": "Ankle high, knees tight, off-angle",
         "distractors": {
@@ -372,7 +372,7 @@
       },
       {
         "question": "What are the safety considerations when drilling the inverted triangle in training?",
-        "answer": "The inverted triangle must be applied with extremely slow progression—minimum 5-7 seconds from setup to full pressure. Blood chokes can produce unconsciousness within 8-12 seconds of full compression, and the inverted angle can catch the opponent by surprise, meaning they may not recognize the danger quickly enough to tap. Always ensure your training partner can tap with at least one hand, watch for signs of loss of consciousness including going limp or unusual sounds, and release immediately upon any tap signal. Never jerk or spike into the position, and never apply competition-level pressure during training.",
+        "answer": "The inverted triangle must be applied with extremely slow progression—minimum 5-7 seconds from setup to full pressure. Blood chokes can produce unconsciousness within 8-12 seconds of full compression, and the inverted angle can catch the opponent by surprise, meaning they may not recognize the danger quickly enough to tap. Always ensure your training partner can tap with at least one hand, watch for signs of loss of consciousness including going limp or unusual sounds, and release immediately upon any tap signal. Never jerk or spike into the position, and never close the choke fast, in competition either.",
         "safety_critical": true,
         "answer_line": "Apply slowly, release on any tap",
         "distractors": {
@@ -479,7 +479,7 @@
   "defender": {
     "name": "Inverted Triangle from Triangle Control Defender",
     "description": "Stopping the Inverted Triangle from Triangle Control hinges on their hip swing. Posture up, pull your arm out or stack forward before the new lock closes.",
-    "overview": "Defending the inverted triangle from triangle control requires recognizing the transition early and responding before the new leg configuration is locked. The most dangerous moment occurs during the attacker's hip rotation, when the standard defensive positioning is no longer effective and the new choking angle has not yet been fully established. Successful defense depends on exploiting the brief instability during the transition rather than waiting for the inverted triangle to be locked, at which point escape becomes extremely difficult due to bilateral carotid compression from an unexpected angle. The defender must understand that the window for effective defense is narrow and exists primarily during the reconfiguration phase, making early recognition the single most important defensive skill.",
+    "overview": "Defending the inverted triangle from triangle control requires recognizing the transition early and responding before the new leg configuration is locked. The most dangerous moment occurs during the attacker's hip rotation, when the standard defensive positioning is no longer effective and the new choking angle has not yet been fully established. Successful defense depends on exploiting the brief instability during the transition rather than waiting for the inverted triangle to be locked, at which point escape becomes extremely difficult due to bilateral carotid compression from an unexpected angle. The defender must understand that the window for effective defense is narrow and exists primarily during the reconfiguration phase, making early recognition the single most important defensive skill. Once it is locked and both sides of your neck are pressed, tap.",
     "key_principles": [
       "Recognize the attacker's hip rotation early before the inverted lock is established, as the transition window is the primary escape opportunity",
       "Attack during the transition phase when the attacker's legs are momentarily loose and the figure-four is not yet secured in either direction",
@@ -520,7 +520,7 @@
         "when_to_use": "When the inverted lock is partially established but not yet fully tightened, walk your knees toward the side the attacker rotated to",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Circling toward the inverted side reduces the choking angle and creates an opportunity to stack and pass through the weakened triangle",
-        "risk": "Moving in the wrong direction can tighten the inverted angle and accelerate the submission"
+        "risk": "Moving in the wrong direction can tighten the inverted angle and accelerate the submission. Once both sides of your neck are pressed, stop and tap."
       }
     ],
     "escape_paths": [
@@ -538,7 +538,7 @@
       {
         "error": "Waiting for the inverted figure-four to be fully locked before attempting any defensive action",
         "consequence": "Once the inverted lock is secured with the arm across the throat, escape becomes extremely difficult and the bilateral carotid compression can produce unconsciousness rapidly",
-        "correction": "React during the transition phase when the attacker's legs are reconfiguring. The window between the standard lock release and the inverted lock completion is your primary escape opportunity—this is when the attacker is most vulnerable."
+        "correction": "React during the transition phase when the attacker's legs are reconfiguring. The window between the standard lock release and the inverted lock completion is your primary escape opportunity—this is when the attacker is most vulnerable. Once it is locked and both sides of your neck are pressed, tap."
       },
       {
         "error": "Pulling away from the attacker rather than driving forward during the transition",
@@ -553,7 +553,7 @@
       {
         "error": "Continuing to defend against the standard triangle angle after the attacker has already rotated to the inverted position",
         "consequence": "Your defensive frames and shoulder positioning are oriented in the wrong direction, providing zero protection against the inverted compression vector while wasting time and energy",
-        "correction": "When you recognize the inverted transition, immediately reassess the threat direction and adjust your defensive structure to address the new angle. Defending the wrong direction is worse than no defense at all."
+        "correction": "When you recognize the inverted transition, immediately reassess the threat direction and adjust your defensive structure to address the new angle. Defending the wrong direction is worse than no defense at all. If the new lock is already closed on both sides of your neck, tap."
       }
     ],
     "flashcards": [
@@ -652,12 +652,12 @@
       {
         "phase": "Phase 3: Decision-Making Under Pressure",
         "focus": "Selecting the correct defensive option based on live conditions",
-        "description": "Positional sparring starting from triangle control. The attacker can attempt either the standard triangle finish or the inverted transition. Defend both threats, choosing the appropriate defensive technique based on what the attacker initiates. Builds the ability to read and react rather than relying on a single pre-planned defense."
+        "description": "Positional sparring starting from triangle control. The attacker can attempt either the standard triangle finish or the inverted transition. Defend both threats, choosing the appropriate defensive technique based on what the attacker initiates. Builds the ability to read and react rather than relying on a single pre-planned defense. Tap as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Phase 4: Full Integration Sparring",
         "focus": "Applying inverted triangle defense in live rolling",
-        "description": "During regular sparring, actively seek triangle control positions and practice defending both standard and inverted triangle attempts with full resistance. Evaluate which defensive options work best against different body types and skill levels. Refine timing and technique selection based on accumulated live experience."
+        "description": "During regular sparring, actively seek triangle control positions and practice defending both standard and inverted triangle attempts with full resistance. Evaluate which defensive options work best against different body types and skill levels. Refine timing and technique selection based on accumulated live experience. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

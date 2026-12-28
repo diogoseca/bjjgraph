@@ -162,9 +162,9 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - Maintain connection between your chest and opponent's trapped shoulder throughout
 
-- Angle your body to maximize compression on the carotid arteries, not the windpipe
+- Angle your body so that the pressure lands on the carotid arteries, not the windpipe
 
-- Squeeze with your entire core and back muscles, not just arm strength
+- Squeeze slowly with your entire core and back muscles, not just arm strength, until both sides of the neck are closed and no further
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -220,9 +220,9 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - Keep at least one hand free to defend your neck at all times when in top half guard
 
-- Address the arm trap first before worrying about the choking pressure—free the arm and the choke dissolves
+- Address the arm trap first while the choke is still open—free the arm and the choke dissolves
 
-- Use posture changes and hip movement to destroy the angle the attacker needs for carotid compression
+- Use posture changes and hip movement to destroy the angle before the choke closes; once both sides of your neck are pressed, tap
 
 
 ### Recognition Cues
@@ -246,11 +246,11 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - Extract the trapped arm by turning your elbow down and swimming it back to your hip, then immediately posture up to reset in half guard top
 
-- Drive through to complete the half guard pass to side control, which removes the positional framework the Buggy Choke requires
+- Early, before the choke closes, drive through to complete the half guard pass to side control, which removes the positional framework the Buggy Choke requires
 
-- Posture up explosively to break the compression angle, then re-establish dominant crossface and shoulder pressure from top half guard
+- Before the choke is locked, posture up explosively to break the compression angle, then re-establish dominant crossface and shoulder pressure from top half guard
 
-- Roll toward the choking side to relieve the angle, accepting a scramble to reset the position rather than remaining in the choke
+- While the grip around your head is still open, roll toward the choking side to relieve the angle and accept a scramble; once it is closed a roll tightens it, so tap
 
 
 </section>

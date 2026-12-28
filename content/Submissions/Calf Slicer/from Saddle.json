@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training, never spike or jerk",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum, in competition too, never spike or jerk",
     "tap_signals": [
       "Verbal tap (encouraged due to leg entanglement limiting hand movement)",
       "Physical hand tap on partner or mat",
@@ -62,7 +62,7 @@
       "Check partner's mobility and sensation before continuing training"
     ],
     "training_restrictions": [
-      "Never apply at competition speed in training",
+      "Never apply the compression fast, neither in training nor in competition",
       "Never spike or jerk the compression",
       "Never hold after tap to finish the position",
       "Always allow immediate tap access with both hands",
@@ -165,13 +165,13 @@
       {
         "step_number": 3,
         "action": "Begin folding the lower leg over your shin",
-        "description": "Pull the opponent's foot toward your chest in a curling motion, folding their lower leg over your shin bone. The fold should feel like you are closing a book with your shin as the spine. Keep your elbows tight to your body to maintain mechanical advantage during the pull.",
+        "description": "Pull the opponent's foot toward your chest in a curling motion, folding their lower leg over your shin bone. Fold slowly and only until the slack is gone. It should feel like you are closing a book with your shin as the spine. Keep your elbows tight to your body to maintain mechanical advantage during the pull.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 4,
         "action": "Drive hips forward to increase compression angle",
-        "description": "As you fold the leg, simultaneously drive your hips forward into the opponent's thigh. This prevents them from scooting away to create space and increases the compression angle on the calf. Your hip drive and hand pull should work in opposition to maximize the crushing force on the muscle.",
+        "description": "As you fold the leg, simultaneously drive your hips forward into the opponent's thigh. This prevents them from scooting away to create space and increases the compression angle on the calf. Your hips and your hand hold the fold between them; do not press yet.",
         "timing": "1-2 seconds"
       },
       {
@@ -183,15 +183,15 @@
       {
         "step_number": 6,
         "action": "Apply progressive finishing compression",
-        "description": "With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. The compression peaks when your shin bone drives maximally into the calf muscle. Apply slowly, and at firm resistance hold there and wait for the tap. Release immediately upon any tap.",
-        "timing": "3-5 seconds minimum, apply slowly"
+        "description": "With the figure-four secured, arch your back slightly while maintaining hip pressure. Pull the locked foot toward your chest in a slow, controlled motion. Apply slowly, and at firm resistance hold there and wait for the tap. Release immediately upon any tap.",
+        "timing": "5-7 seconds minimum, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Straightening the trapped leg to remove compression angle",
         "effectiveness": "High",
-        "your_response": "Increase hip pressure forward and pull the foot more firmly toward your chest before they achieve full extension. If they create partial extension, transition back to heel hook attack on the now-exposed heel.",
+        "your_response": "Keep your hips against their thigh and hold the foot where it is, without folding any further against the push: when it gives way, the leg would snap shut over your shin. If they get the leg partly straight, let the slicer go and take the grip on the now-exposed heel.",
         "targets_outcome": "Saddle/Top"
       },
       {
@@ -203,13 +203,13 @@
       {
         "counter": "Rolling toward you to relieve compression and attempt guard recovery",
         "effectiveness": "Medium",
-        "your_response": "Ride the roll while maintaining foot control and hip pressure. Their rotation often tightens the calf slicer rather than relieving it. If they fully roll through, you may lose saddle but can transition to a top position while maintaining the compression lock.",
+        "your_response": "Follow the roll with the foot held, and add no pressure while they turn: a turn on the folded knee can tear it. If they fully roll through, you may lose saddle but can take a top position. Fold on slowly only when you both lie still.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Gripping their own foot to prevent the fold and buying time",
         "effectiveness": "Low",
-        "your_response": "Use two-on-one grip fighting to peel their hands off their foot one at a time. Your two hands controlling one of their hands creates a significant mechanical advantage. Once you break one grip, immediately fold the leg before they can re-grip.",
+        "your_response": "Use two-on-one grip fighting to peel their hands off their foot one at a time. Your two hands controlling one of their hands creates a significant mechanical advantage. Keep the fold still while you peel, stop the moment the hands come off, and only then fold on slowly.",
         "targets_outcome": "Saddle/Top"
       }
     ],
@@ -227,17 +227,17 @@
       {
         "error": "Attempting the calf slicer with the opponent's leg nearly straight",
         "consequence": "Insufficient folding angle means the compression cannot generate enough force to elicit a tap, wasting energy and position",
-        "correction": "Only attempt the calf slicer when the opponent's knee is bent at 90 degrees or tighter. If their leg is too straight, use hip pressure and foot control to bend it first."
+        "correction": "Only attempt the calf slicer when the opponent's knee is bent at 90 degrees or tighter. If their leg is too straight, leave the slicer and take another attack: a leg that is bent by force against their push snaps shut over your shin."
       },
       {
         "error": "Jerking or spiking the compression in an attempt to force a fast tap",
         "consequence": "Causes sudden calf muscle tears, Achilles damage, or nerve injury that can sideline training partners for months",
-        "correction": "Apply compression progressively over 3-5 seconds minimum. The fold should feel like slowly closing a book, giving your partner adequate time to recognize and signal the tap."
+        "correction": "Apply compression progressively over 5-7 seconds minimum, in competition too, and stop at the first firm resistance. The fold should feel like slowly closing a book, giving your partner adequate time to recognize and signal the tap."
       },
       {
         "error": "Losing hip pressure during the folding phase, allowing opponent to scoot away",
         "consequence": "Opponent creates enough space to straighten their leg, nullifying the compression and potentially escaping the saddle entirely",
-        "correction": "Actively drive hips forward as you fold the leg. Your hip drive and hand pull work in opposition—as one increases, so should the other."
+        "correction": "Keep your hips forward as you fold the leg, so that they cannot scoot away. Hips and hands only hold the fold: press slowly, and stop at the first firm resistance."
       }
     ],
     "training_progressions": [
@@ -254,12 +254,12 @@
       {
         "phase": "Phase 3: Finishing Against Resistance",
         "focus": "Completing the submission against active defense",
-        "description": "Partner provides moderate resistance including straightening the leg, framing with the free leg, and gripping their own foot. Practice adjusting hip pressure, grip fighting, and completing the fold against each defensive response."
+        "description": "Partner provides moderate resistance including straightening the leg, framing with the free leg, and gripping their own foot. Practice adjusting hip pressure, grip fighting, and completing the fold slowly after each defensive response, never against it."
       },
       {
         "phase": "Phase 4: Live Integration",
         "focus": "Competition-realistic scenarios and chain attacks",
-        "description": "Start from saddle in positional sparring. Use the calf slicer as part of your complete submission system, flowing between heel hook, calf slicer, and ankle lock threats based on opponent reactions. Track success rates and identify which transitions need refinement."
+        "description": "Start from saddle in positional sparring. Use the calf slicer as part of your complete submission system, flowing between heel hook, calf slicer, and ankle lock threats based on opponent reactions. Track success rates and identify which transitions need refinement. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -295,7 +295,7 @@
       },
       {
         "question": "What are the critical safety protocols when applying the calf slicer in training?",
-        "answer": "Apply compression progressively over a minimum of 5-7 seconds, never jerking or spiking. Listen for verbal taps since leg entanglement may prevent hand tapping. Release immediately upon any tap signal by first releasing foot control, then slowly removing shin pressure. Check your partner's calf mobility and sensation before continuing. Never hold the position after a tap to practice finishing mechanics.",
+        "answer": "Apply compression progressively over a minimum of 5-7 seconds, in competition too, never jerking or spiking, and stop at the first firm resistance. Listen for verbal taps since leg entanglement may prevent hand tapping. Release immediately upon any tap signal by first releasing foot control, then slowly removing shin pressure. Check your partner's calf mobility and sensation before continuing. Never hold the position after a tap to practice finishing mechanics.",
         "safety_critical": true,
         "answer_line": "Compress slowly, release instantly",
         "distractors": {
@@ -325,13 +325,13 @@
       },
       {
         "question": "Saddle calf slicer: they start straightening the trapped leg—what adjustment stops the escape?",
-        "answer": "Drive your hips forward steadily into their thigh to counter their extension force. Simultaneously pull their foot harder toward your chest. If they achieve partial extension, you have two options: increase hip drive to re-bend the leg, or abandon the calf slicer and immediately transition to a heel hook attack since their straightening motion re-exposes the heel. Never fight a losing battle against leg extension when the heel hook is available.",
+        "answer": "Keep your hips against their thigh and hold the foot where it is, without folding any further against the push: when it gives way, the leg would snap shut over your shin. If they achieve partial extension, abandon the calf slicer and change to the grip on the heel, since their straightening motion re-exposes it. Never fight a losing battle against leg extension when the heel is available.",
         "safety_critical": false,
-        "answer_line": "Drive hips, or switch to heel hook",
+        "answer_line": "Hold the fold, or take the heel",
         "distractors": {
           "plausible": [
             "Pull the foot, hips stay still",
-            "Squeeze knees, wait it out"
+            "Fold faster before it is straight"
           ],
           "trap": [
             "Sit back, releasing the saddle"
@@ -436,7 +436,7 @@
       "Straighten your trapped leg as the primary defense but remain aware this re-exposes your heel to hook attacks",
       "Use your free leg to frame on the opponent's hips, preventing them from driving forward to increase compression",
       "Fight grips on your foot immediately when the opponent releases heel hook control to transition to calf slicer",
-      "Tap early and decisively when the fold is locked and compression is increasing—calf injuries have long recovery times",
+      "Tap early and decisively as soon as the fold is locked, before the compression builds—calf injuries have long recovery times",
       "Accept that defending one submission may expose another and manage the dilemma rather than trying to eliminate all threats simultaneously"
     ],
     "recognition_cues": [
@@ -462,7 +462,7 @@
       },
       {
         "action": "Frame on opponent's hips with free leg and push to create space for leg extraction",
-        "when_to_use": "When the opponent is committed to the calf slicer and you need to address the overall saddle entanglement rather than just the submission",
+        "when_to_use": "When the opponent goes for the calf slicer, the fold is not locked yet, and you need to address the overall saddle entanglement rather than just the submission",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creating sufficient hip space allows you to extract your leg from the entanglement entirely, recovering to closed guard",
         "risk": "If the frame is not strong enough, the opponent drives through it and the calf slicer tightens while you lose heel protection"
@@ -478,7 +478,7 @@
     "escape_paths": [
       "Straighten the trapped leg before the fold locks, then immediately re-address heel protection and work standard saddle escapes",
       "Strip the opponent's grips from your foot using two-on-one grip fighting, then use the free moment to begin leg extraction from the saddle",
-      "Frame with the free leg on the opponent's hips to create separation, then extract the trapped leg through the space created"
+      "Before the fold is locked, frame with the free leg on the opponent's hips to create separation, then extract the trapped leg through the space created"
     ],
     "favorable_outcomes": [
       {
@@ -494,7 +494,7 @@
       {
         "error": "Panicking and explosively yanking the trapped leg away from the opponent",
         "consequence": "Creates sudden force that tears calf muscle fibers or damages the Achilles tendon, causing the exact injury the submission threatens",
-        "correction": "Move your body toward the opponent rather than pulling the leg away. Use controlled extension of the leg combined with hip framing to create space methodically."
+        "correction": "Move your body toward the opponent rather than pulling the leg away. Use controlled extension of the leg combined with hip framing to create space methodically. If the fold is locked already, tap."
       },
       {
         "error": "Focusing only on the calf slicer defense while ignoring the heel hook threat",
@@ -502,7 +502,7 @@
         "correction": "Defend both threats simultaneously by straightening the leg while keeping your knee rotated to protect the heel. Manage the dilemma rather than solving one threat at the cost of the other."
       },
       {
-        "error": "Waiting too long to tap when the fold is locked and compression is increasing",
+        "error": "Waiting to tap once the fold is locked, until the compression increases",
         "consequence": "Calf muscle tears, Achilles strain, and potential nerve damage that requires weeks to months of recovery",
         "correction": "Recognize the point of no return—when the figure-four is locked on your foot and your leg is folded past 90 degrees, the submission is finished. Tap immediately and reset."
       },
@@ -530,7 +530,7 @@
       },
       {
         "question": "What is the safest way to tap to the calf slicer from saddle to prevent injury?",
-        "answer": "Tap verbally first since your hands may be occupied with grip fighting or trapped in the leg entanglement. Shout tap clearly and repeatedly. If you can free a hand, tap rapidly on the opponent or the mat. Tap as soon as you recognize the fold is locked and compression is increasing—do not wait to see if you can escape. Calf injuries from delayed tapping have long recovery times and the training reset is always preferable to injury.",
+        "answer": "Tap verbally first since your hands may be occupied with grip fighting or trapped in the leg entanglement. Shout tap clearly and repeatedly. If you can free a hand, tap rapidly on the opponent or the mat. Tap as soon as the fold is locked, before the compression builds: do not wait to see if you can escape. Calf injuries from delayed tapping have long recovery times and the training reset is always preferable to injury.",
         "safety_critical": true,
         "answer_line": "Tap loudly, verbally, right away",
         "distractors": {
@@ -578,22 +578,22 @@
       {
         "phase": "Phase 1: Recognition and Tap Awareness",
         "focus": "Identifying the calf slicer setup and practicing timely tapping",
-        "description": "Partner establishes saddle and slowly transitions to calf slicer. Focus on recognizing the grip transition and feeling the compression build. Practice tapping at the correct moment—after recognizing the lock but before injury-level pressure. Build the reflex to tap verbally when hands are occupied."
+        "description": "Partner establishes saddle, slowly transitions to calf slicer, and stops when the fold is closed. Focus on recognizing the grip transition. Practice tapping at the correct moment: as soon as the fold is locked, before any pressure builds. Build the reflex to tap verbally when hands are occupied."
       },
       {
         "phase": "Phase 2: Early Intervention Defense",
         "focus": "Preventing the fold through leg extension and grip fighting",
-        "description": "Partner transitions to calf slicer at moderate speed. Practice straightening the leg to prevent the fold and stripping grips during the transition window. Learn the timing of when extension is still possible versus when the fold has passed the point of no return."
+        "description": "Partner transitions to calf slicer at moderate speed. Practice straightening the leg to prevent the fold and stripping grips during the transition window. The partner stops as soon as the fold is closed and never pulls it tight. Learn the timing of when extension is still possible versus when the fold is locked and you tap."
       },
       {
         "phase": "Phase 3: Dilemma Management",
         "focus": "Defending calf slicer and heel hook threats simultaneously",
-        "description": "Partner alternates between heel hook and calf slicer attacks based on your defensive posture. Practice managing the dual threat by maintaining partial knee bend while controlling exposure. Develop the ability to read which attack is coming and adjust without over-committing to either defense."
+        "description": "Partner alternates between heel hook and calf slicer attacks based on your defensive posture. The partner only takes the grips: no heel is turned and no fold is pulled tight. Practice managing the dual threat by maintaining partial knee bend while controlling exposure. Develop the ability to read which attack is coming and adjust without over-committing to either defense."
       },
       {
         "phase": "Phase 4: Full Escape Integration",
         "focus": "Complete escape sequences from saddle including calf slicer defense",
-        "description": "Start in saddle during positional sparring with full resistance. Integrate calf slicer defense into your overall saddle escape protocol. Practice the full sequence: defend immediate submission, fight grips, frame hips, extract leg. Track which defensive responses lead to successful escapes versus resets."
+        "description": "Start in saddle during positional sparring with full resistance. Integrate calf slicer defense into your overall saddle escape protocol. Practice the full sequence: defend immediate submission, fight grips, frame hips, extract leg. Track which defensive responses lead to successful escapes versus resets. The partner folds slowly in live rounds too, and you tap as soon as the fold is locked."
       }
     ],
     "clips": [

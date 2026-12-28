@@ -92,7 +92,7 @@ class Supersession(unittest.TestCase):
                     guard.hand(self.path, "bottom")
 
     def test_a_corrected_side_supersedes_both_older_approvals(self):
-        """v1.431.0. MUTANT: without the overlay of graph_side_corrections.json in _restructure_supersession.py the first two
+        """v1.436.0. MUTANT: without the overlay of graph_side_corrections.json in _restructure_supersession.py the first two
         assertions raise "approved hand drift" and "approved technique drift". The older seat must no longer pass."""
         move = {"transition": "Move", "attempt_probability": {"gi": 100, "nogi": None}, "outcomes": [{"to": "Guard/Top"}]}
         turned = {**move, "outcomes": [{"to": "Guard/Bottom"}]}

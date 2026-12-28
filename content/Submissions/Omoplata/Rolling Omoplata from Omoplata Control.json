@@ -45,7 +45,7 @@
         "recovery_time": "4-8 weeks"
       }
     ],
-    "application_speed": "SLOW and progressive - 4-6 seconds minimum in training with gradual pressure increase",
+    "application_speed": "SLOW and progressive - 4-6 seconds minimum, in competition too, with gradual pressure increase",
     "tap_signals": [
       "Verbal tap (most important during rolls)",
       "Physical hand tap on body or mat",
@@ -62,7 +62,7 @@
       "Check partner's shoulder mobility before continuing"
     ],
     "training_restrictions": [
-      "Never complete the roll at full speed in training",
+      "Never roll at full speed with their arm caught, neither in training nor in competition",
       "Never apply sudden jerking or explosive pressure",
       "Always allow partner to tap before locking the position",
       "Never practice on partners with known shoulder injuries",
@@ -182,7 +182,7 @@
     },
     {
       "variation_name": "Double Rolling Omoplata (Consecutive Rolls)",
-      "description": "If the first roll doesn't fully capture the shoulder, maintain arm control and execute a second roll to adjust your angle. This addresses situations where spatial awareness or initial positioning was slightly off.",
+      "description": "If the first roll doesn't fully capture the shoulder, keep the arm without pressing on the shoulder and roll slowly a second time to adjust your angle; if the arm does not come with you, let it go. This addresses situations where spatial awareness or initial positioning was slightly off.",
       "when_to_use": "When the first roll gets you close but not perfectly positioned; requires excellent control maintenance"
     }
   ],
@@ -224,7 +224,7 @@
       {
         "step_number": 3,
         "action": "Initiate the rolling motion",
-        "description": "Execute a smooth backward roll over your shoulder, similar to a granby roll, while maintaining control of the isolated arm. As you roll, your hips should rotate toward the opponent's head, and your legs should begin to position around their shoulder and head. The roll should be fluid and controlled, not explosive or sudden. Use your momentum to swing your legs into position.",
+        "description": "Execute a smooth backward roll over your shoulder, similar to a granby roll, while maintaining control of the isolated arm. As you roll, your hips should rotate toward the opponent's head, and your legs should begin to position around their shoulder and head. The roll should be fluid and controlled, not explosive or sudden. Bring your legs into position without pressing on the shoulder while you roll.",
         "timing": "2-3 seconds - complete the roll"
       },
       {
@@ -243,7 +243,7 @@
         "step_number": 6,
         "action": "Apply controlled shoulder pressure",
         "description": "Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. At firm resistance, hold there and watch carefully for the tap, as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping.",
-        "timing": "2-4 seconds - gradual pressure application"
+        "timing": "4-6 seconds minimum - gradual pressure application"
       }
     ],
     "common_counters": [
@@ -268,13 +268,13 @@
       {
         "counter": "Stacking and driving forward pressure",
         "effectiveness": "Low",
-        "your_response": "Your inverted position and rolling momentum naturally counter stacking pressure. As they drive forward, use their momentum to complete the roll more easily. Once inverted with legs positioned, stacking becomes ineffective as you're already past their pressure line.",
+        "your_response": "Your inverted position and rolling momentum naturally counter stacking pressure. As they drive forward, use their momentum to complete the roll more easily. If their weight comes onto your neck, let go of the arm and go back to guard.",
         "targets_outcome": "game-over"
       },
       {
         "counter": "Turning into the submission (internal rotation)",
         "effectiveness": "Medium",
-        "your_response": "Use your leg across their head to control their ability to turn. If they begin turning in, adjust your hip angle to maintain perpendicular pressure on the shoulder. Alternatively, transition to a triangle choke as they turn their body toward you.",
+        "your_response": "Use your leg across their head to control their ability to turn. If they begin turning in, adjust your hip angle without pressing while they turn, and go on slowly once they lie still. Alternatively, transition to a triangle choke as they turn their body toward you.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -282,7 +282,7 @@
       {
         "error": "Rolling too explosively or with excessive speed",
         "consequence": "Partner cannot tap in time, leading to serious shoulder injuries; also causes loss of control during the roll",
-        "correction": "Practice the rolling motion slowly in isolation. Focus on smooth, controlled movement with gradual acceleration. Always telegraph the technique in training and give your partner time to recognize the position."
+        "correction": "Practice the rolling motion slowly in isolation. Focus on smooth, controlled movement, and never roll faster because you hold an arm. Always telegraph the technique in training and give your partner time to recognize the position."
       },
       {
         "error": "Failing to maintain arm control during the roll",
@@ -307,7 +307,7 @@
       {
         "error": "Applying the submission with cranking or jerking motions",
         "consequence": "Sudden shoulder dislocation, rotator cuff tear, or other severe injuries requiring medical intervention",
-        "correction": "Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress."
+        "correction": "Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Hold at the first firm resistance, in competition too, and let go at once at the tap or any sign of distress."
       },
       {
         "error": "Attempting the technique without sufficient hip mobility",
@@ -329,12 +329,12 @@
       {
         "phase": "Phase 3: Positional Finishing",
         "focus": "Achieving correct finishing angle and controlled pressure application",
-        "description": "After completing the roll with arm capture, drill arriving at the correct perpendicular angle with hips against the shoulder joint. Practice the leg positioning across the head and back. Apply finishing pressure at training speed (4-6 seconds minimum) with partner tapping early to build safe habits. Add progressive resistance as accuracy improves, with partner defending at 30-50% intensity."
+        "description": "After completing the roll with arm capture, drill arriving at the correct perpendicular angle with hips against the shoulder joint. Practice the leg positioning across the head and back. Apply finishing pressure slowly (4-6 seconds minimum) and stop at the first firm resistance, with partner tapping early to build safe habits. Add progressive resistance as accuracy improves, with partner defending at 30-50% intensity."
       },
       {
         "phase": "Phase 4: Live Integration and Chaining",
         "focus": "Applying the rolling omoplata during live rolling with offensive chains",
-        "description": "Integrate the rolling omoplata into live sparring from specific entry positions. Begin with positional sparring from spider guard or scramble situations where the opportunity arises naturally. Chain the rolling omoplata with triangle and back-take transitions when the submission is defended. Develop the ability to recognize real-time opportunities and abort safely when the position is not achievable."
+        "description": "Integrate the rolling omoplata into live sparring from specific entry positions. Begin with positional sparring from spider guard or scramble situations where the opportunity arises naturally. Chain the rolling omoplata with triangle and back-take transitions when the submission is defended. Develop the ability to recognize real-time opportunities and abort safely when the position is not achievable. In live rounds too: roll and press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -370,7 +370,7 @@
       },
       {
         "question": "Your opponent rolls forward through your rolling omoplata attempt—what do you do and why?",
-        "answer": "Immediately post your outside hand on the mat and redistribute your weight to block their forward momentum while maintaining hip pressure on their shoulder. If they successfully complete the roll, follow through and transition to back control, as you'll be in position to take their back. The key is not to resist their momentum entirely but to control it and ensure you maintain a dominant position. Never try to force the omoplata if they're successfully rolling through, as this can create awkward angles and injury risk. Following their momentum to back control creates a seamless offensive transition and maintains your attacking position.",
+        "answer": "Immediately post your outside hand on the mat and redistribute your weight to block their forward momentum, without hip pressure on their shoulder while they roll. If they successfully complete the roll, follow through and transition to back control, as you'll be in position to take their back. The key is not to resist their momentum entirely but to control it and ensure you maintain a dominant position. Never try to force the omoplata if they're successfully rolling through, as this can create awkward angles and injury risk. Following their momentum to back control creates a seamless offensive transition and maintains your attacking position.",
         "safety_critical": false,
         "answer_line": "Post outside hand, ride to back",
         "distractors": {
@@ -460,7 +460,7 @@
       },
       {
         "question": "How do you adjust your grips during the rolling omoplata finish if their arm starts slipping?",
-        "answer": "If the arm begins slipping during the finish, immediately transition from wrist control to controlling the elbow or upper arm with your hands while simultaneously clamping your knees together to trap the arm between your legs. You can also hook their wrist with your foot or ankle if their arm is sliding toward your hips. Another option is to quickly switch to a two-on-one grip on their wrist, using both hands to maintain extension. The key is recognizing the slip early and making the adjustment before losing the arm entirely. If you cannot secure the arm, transition immediately to triangle control or back take rather than forcing a failing submission.",
+        "answer": "If the arm begins slipping during the finish, immediately transition from wrist control to controlling the elbow or upper arm with your hands while simultaneously clamping your knees together to trap the arm between your legs. You can also hook their wrist with your foot or ankle if their arm is sliding toward your hips. Another option is to quickly switch to a two-on-one grip on their wrist, using both hands to maintain extension. Keep your hips still while you change the grip. The key is recognizing the slip early and making the adjustment before losing the arm entirely. If you cannot secure the arm, transition immediately to triangle control or back take rather than forcing a failing submission.",
         "safety_critical": false,
         "answer_line": "Clamp knees, control the elbow",
         "distractors": {
@@ -475,7 +475,7 @@
       },
       {
         "question": "What indicators tell you the opponent has reached the point of no escape in the Rolling Omoplata?",
-        "answer": "The point of no escape is reached when your hips are directly pressuring their shoulder joint with their arm fully extended, your leg across their head prevents them from turning or posturing, and their shoulder is elevated above the level of their spine due to your hip pressure. Additional indicators include their free hand reaching to tap rather than defend, their body going flat to relieve pressure (which actually makes escape harder), and visible tension in their shoulder and arm muscles as they resist the rotation. At this point, even stopping the pressure briefly will not allow escape - the position is locked. This is why you must apply pressure gradually, because once these indicators appear, injury can occur within 1-2 seconds of continued pressure.",
+        "answer": "The point of no escape is reached when your hips are directly pressuring their shoulder joint with their arm fully extended, your leg across their head prevents them from turning or posturing, and their shoulder is elevated above the level of their spine due to your hip pressure. Additional indicators include their free hand reaching to tap rather than defend, their body going flat to relieve pressure (which actually makes escape harder), and visible tension in their shoulder and arm muscles as they resist the rotation. At this point, even stopping the pressure briefly will not allow escape - the position is locked. This is why you must apply pressure gradually, hold at the first firm resistance and wait for the tap, because once these indicators appear, injury can occur within 1-2 seconds of continued pressure.",
         "safety_critical": true,
         "answer_line": "Hips on shoulder, head pinned",
         "distractors": {
@@ -505,7 +505,7 @@
       },
       {
         "question": "In competition, what strategy maximizes your finishing percentage with the Rolling Omoplata?",
-        "answer": "In competition, maximize finishing percentage by threatening the sweep even more than the submission initially - this forces opponents to post their arms more aggressively, creating better submission opportunities. Chain the rolling omoplata with other attacks like triangle and armbar so opponents cannot focus solely on defending one threat. Time your roll for when the opponent is already moving or reacting to another stimulus, as static entries are much lower percentage. Once you achieve the position, prioritize controlling their far hip by grabbing their belt or pants before driving for the finish - this eliminates their primary escape. Finally, be willing to convert to the omoplata sweep for points if the submission is being defended well, then reattack from the resulting top position.",
+        "answer": "In competition, maximize finishing percentage by threatening the sweep even more than the submission initially - this forces opponents to post their arms more aggressively, creating better submission opportunities. Chain the rolling omoplata with other attacks like triangle and armbar so opponents cannot focus solely on defending one threat. Time your roll for when the opponent is already moving or reacting to another stimulus, as static entries are much lower percentage. Once you achieve the position, prioritize controlling their far hip by grabbing their belt or pants before you press, slowly, for the finish - this eliminates their primary escape. Finally, be willing to convert to the omoplata sweep for points if the submission is being defended well, then reattack from the resulting top position.",
         "safety_critical": false,
         "answer_line": "Threaten the sweep to bait posts",
         "distractors": {
@@ -545,13 +545,13 @@
   "defender": {
     "name": "Rolling Omoplata Defender",
     "description": "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up.",
-    "overview": "Defending the Rolling Omoplata requires understanding that this submission develops through a rapid sequence of rolling momentum followed by shoulder isolation, making early recognition the single most important defensive skill. Unlike defending a traditional omoplata where you have clear visual cues from a static guard position, the rolling version emerges from scrambles and transitions with minimal warning. Your defensive priorities shift based on the stage of the attack: during the rolling phase, your goal is to prevent arm isolation and deny the roll completion; once the roll is completed and your shoulder is captured, your goal shifts to preventing the perpendicular angle and creating space to extract your arm or roll through to a neutral position. The dynamic nature of this attack means that timing-based defenses are more effective than strength-based resistance - understanding when to posture, when to turn, and when to roll through is critical for survival. Experienced defenders treat the rolling omoplata as a transitional problem rather than a static one, using the attacker's momentum against them to create scramble opportunities rather than fighting from a locked defensive position.",
+    "overview": "Defending the Rolling Omoplata requires understanding that this submission develops through a rapid sequence of rolling momentum followed by shoulder isolation, making early recognition the single most important defensive skill. Unlike defending a traditional omoplata where you have clear visual cues from a static guard position, the rolling version emerges from scrambles and transitions with minimal warning. Your defensive priorities shift based on the stage of the attack: during the rolling phase, your goal is to prevent arm isolation and deny the roll completion; once the roll is completed and your shoulder is captured, your goal shifts to preventing the perpendicular angle and creating space to extract your arm or roll through to a neutral position before your shoulder is under pressure; once it is, tap. The dynamic nature of this attack means that timing-based defenses are more effective than strength-based resistance - understanding when to posture, when to turn, and when to roll through is critical for survival. Experienced defenders treat the rolling omoplata as a transitional problem rather than a static one, using the attacker's momentum against them to create scramble opportunities rather than fighting from a locked defensive position.",
     "key_principles": [
       "Early recognition - identify the rolling entry before the attacker completes the motion and isolates your shoulder",
       "Arm retraction priority - keep elbows tight to your body during scrambles to deny the arm isolation needed for the roll",
       "Posture maintenance - keep your head up and spine aligned to resist being broken down once the leg crosses your head",
-      "Turn into the attacker - rotating your body toward the attacker reduces shoulder torque and creates escape angles",
-      "Roll-through awareness - a controlled forward roll can escape the omoplata while potentially achieving top position",
+      "Turn into the attacker - before their hips press, rotating your body toward the attacker reduces shoulder torque and creates escape angles",
+      "Roll-through awareness - before the shoulder is under pressure, a controlled forward roll can escape the omoplata while potentially achieving top position",
       "Grip defense - grab your own belt, lapel, or pants to prevent the arm extension required for the submission finish"
     ],
     "recognition_cues": [
@@ -578,32 +578,32 @@
       },
       {
         "action": "Grab your own belt or lapel with the trapped hand to prevent arm extension while turning your body toward the attacker",
-        "when_to_use": "When the attacker has completed the roll and is working to extend your arm for the finish but has not yet achieved full hip pressure",
+        "when_to_use": "When the attacker has completed the roll and is working to extend your arm for the finish and your shoulder is not under pressure yet",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Prevents the arm extension needed for the submission finish, buying time to work a more complete escape or force the attacker to transition",
-        "risk": "This is a temporary stall that buys time but does not escape the position; attacker may transition to triangle or increase pressure to break the grip"
+        "risk": "This is a temporary stall that buys time but does not escape the position; attacker may transition to triangle or increase pressure to break the grip. If your grip opens and your shoulder comes under pressure, tap"
       },
       {
         "action": "Posture up explosively while stacking weight onto the attacker before they complete the rolling motion",
-        "when_to_use": "During the early phase of the roll when the attacker is inverted and loading onto their shoulders",
+        "when_to_use": "During the early phase of the roll when the attacker is inverted and loading onto their shoulders. Put your weight on their hips, never on their neck",
         "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Disrupts the rolling momentum and prevents the attacker from completing the technique, returning to a scramble or achieving top pressure",
         "risk": "If the attacker has already completed most of the roll, your forward pressure may actually help them finish positioning their legs"
       }
     ],
     "escape_paths": [
-      "Forward roll escape - execute a controlled forward roll to escape the shoulder pressure, potentially achieving top position or creating a scramble",
-      "Turn-in escape - rotate your body toward the attacker to reduce shoulder torque, then work to extract your arm while their angle is compromised",
-      "Posture and stack - drive your weight forward and upward to prevent the attacker from maintaining perpendicular hip pressure on your shoulder"
+      "Forward roll escape - before your shoulder is under pressure, execute a controlled forward roll, potentially achieving top position or creating a scramble; once the pressure is on, tap",
+      "Turn-in escape - rotate your body toward the attacker before their hips press on your shoulder, then work to extract your arm while their angle is compromised",
+      "Posture and stack - before their hips press, drive your weight forward and upward against their hips, never onto their neck, to prevent the attacker from maintaining perpendicular hip pressure on your shoulder"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Open Guard/Bottom",
-        "how": "Retract arm early before roll completion or execute a forward roll through the omoplata to reset to neutral positioning where neither player has established control"
+        "how": "Retract arm early before roll completion or, before your shoulder is under pressure, execute a forward roll through the omoplata to reset to neutral positioning where neither player has established control"
       },
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Turn into the attacker while defending the grip, use your posture and weight to drive them flat on their back, and work to establish top position inside their guard as they abandon the omoplata attempt"
+        "how": "Before their hips press on your shoulder, turn into the attacker while defending the grip, use your posture and weight to drive them flat on their back, and work to establish top position inside their guard as they abandon the omoplata attempt"
       }
     ],
     "common_errors": [
@@ -615,7 +615,7 @@
       {
         "error": "Trying to muscle out of the submission by pulling the arm straight back against the attacker's leg and hip pressure",
         "consequence": "Wastes energy rapidly and can actually increase shoulder torque if the attacker maintains hip pressure during your resistance, potentially causing injury",
-        "correction": "Use technique rather than strength - turn your body toward the attacker to change the angle of pressure, or commit to a forward roll escape. If you must defend the grip, grab your own clothing rather than trying to retract the arm against the leverage."
+        "correction": "Use technique rather than strength - turn your body toward the attacker to change the angle of pressure, or, as long as their hips do not press yet, commit to a forward roll escape. Once they press and it does not go at once, tap. If you must defend the grip, grab your own clothing rather than trying to retract the arm against the leverage."
       },
       {
         "error": "Remaining flat on your stomach after the attacker completes the roll instead of immediately working an escape",
@@ -625,7 +625,7 @@
       {
         "error": "Attempting to roll forward without controlling the direction or timing of the roll",
         "consequence": "Uncontrolled forward rolls can result in the attacker following you to back control, or can create awkward angles that increase shoulder injury risk",
-        "correction": "Time your forward roll for when the attacker's weight is committed to hip extension. Roll diagonally toward your free shoulder rather than straight forward. Post your free hand to control the roll speed and direction."
+        "correction": "Roll only before the attacker's hips press on your shoulder; after that, tap. Roll diagonally toward your free shoulder rather than straight forward. Post your free hand to control the roll speed and direction."
       }
     ],
     "flashcards": [
@@ -646,7 +646,7 @@
       },
       {
         "question": "Why is the forward roll escape from the omoplata high-risk, and what precautions should you take?",
-        "answer": "The forward roll escape is high-risk because it can transition the attacker directly to back control if they follow your momentum and maintain upper body connection. Additionally, rolling forward while your shoulder is under torque can cause injury if the angle is wrong or the attacker maintains hip pressure during your roll. To mitigate these risks, time the roll for when the attacker is extending their hips (not when they're adjusting position), roll diagonally toward your free shoulder to create an angle that makes back-take harder, and post your free hand to control the speed. Most importantly, tuck your chin and protect your neck during the roll to prevent the attacker from catching a rear choke during the transition.",
+        "answer": "The forward roll escape is high-risk because it can transition the attacker directly to back control if they follow your momentum and maintain upper body connection. Additionally, rolling forward while your shoulder is under torque can cause injury if the angle is wrong or the attacker maintains hip pressure during your roll. To mitigate these risks, roll only while the attacker is still adjusting position, before their hips press on your shoulder (after that, tap), roll diagonally toward your free shoulder to create an angle that makes back-take harder, and post your free hand to control the speed. Most importantly, tuck your chin and protect your neck during the roll to prevent the attacker from catching a rear choke during the transition.",
         "safety_critical": true,
         "answer_line": "Attacker can follow to your back",
         "distractors": {
@@ -724,7 +724,7 @@
       {
         "phase": "Phase 4: Live Defensive Integration",
         "focus": "Applying defensive skills during live rolling",
-        "description": "Positional sparring starting from guard situations and scrambles where the attacker is actively seeking rolling omoplata entries. Defend at full intensity, chaining recognition, early prevention, and late-stage escapes as needed. Track your success rate at each defensive stage. Develop the instinct to protect extended arms during scrambles without conscious thought."
+        "description": "Positional sparring starting from guard situations and scrambles where the attacker is actively seeking rolling omoplata entries. Defend at full intensity, chaining recognition, early prevention, and late-stage escapes as needed. Track your success rate at each defensive stage. Develop the instinct to protect extended arms during scrambles without conscious thought. The attacker rolls and presses slowly, and you tap as soon as you cannot stop it."
       }
     ],
     "clips": [

@@ -227,7 +227,7 @@ const ink = (page: Page) => page.evaluate(() => {
   const sc = a.W / a.cam.vw, shown = a.nodes[L.place], at = (n: W) => ({ x: a.W / 2 + (n.x - a.cam.cx) * sc, y: a.H / 2 + (a._LY(n) - a.cam.cy) * sc })
   const holes = L.holes.filter((h: W) => !h.place && !nearName(h.x, h.y, 12)).map((h: W) => read(h.i, h.x, h.y, false))
   // each orb of the place at its centre, on a frame drawn WITHOUT ITS NAMES (`litBare`, `ctlBare`): at 390 the place's orb is a few px
-  // wide, both halves drawn on one point, and a name may lie on it (High Mount's, 2.5 px below its centre, since v1.431.0). Until then
+  // wide, both halves drawn on one point, and a name may lie on it (High Mount's, 2.5 px below its centre, since v1.436.0). Until then
   // the orb was read only where no name's ink reached it, which left nothing of it to read there.
   for (const n of [shown, shown.pi >= 0 ? a.nodes[shown.pi] : null]) if (n) { const o = at(n); holes.push(read(n.idx, o.x, o.y, true)) }
   // the place's own name, its brightest pixel OUTSIDE every hole's soft edge: its first letters can sit in the place's own

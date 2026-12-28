@@ -194,7 +194,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
 
 <section id="overview" class="content-section">
 
-Defending the Cross Collar Choke from Mount requires early recognition of grip entries and immediate two-on-one grip stripping before the second hand is established. Once both grips are deep and the forearms form an X across your neck, escape becomes exponentially more difficult — the window for effective defense closes rapidly. Your defensive priority is preventing the first deep collar grip, followed by disrupting the second grip insertion, and finally using bridge-based escapes to recover guard if both grips are established. Frame discipline and composure under chest pressure are essential, as panicked arm extension creates armbar vulnerabilities that compound the positional danger beyond the choke threat alone.
+Defending the Cross Collar Choke from Mount requires early recognition of grip entries and immediate two-on-one grip stripping before the second hand is established. Once both grips are deep and the forearms form an X across your neck, escape becomes exponentially more difficult — the window for effective defense closes rapidly. Your defensive priority is preventing the first deep collar grip, followed by disrupting the second grip insertion, and using the bridge while the second hand is still reaching. If both grips are established and both sides of your neck are pressed, tap. Frame discipline and composure under chest pressure are essential, as panicked arm extension creates armbar vulnerabilities that compound the positional danger beyond the choke threat alone.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
@@ -289,7 +289,7 @@ Defending the Cross Collar Choke from Mount requires early recognition of grip e
 - **When to use**: When opponent is threading the second hand and has shifted weight forward, weakening their mount base
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Disrupts the choke setup and may create enough space to recover closed guard or half guard
-- **Risk**: If poorly timed, the bridge fails and you are now mounted with both grips partially established and depleted energy
+- **Risk**: If poorly timed, the bridge fails and you are now mounted with both grips partially established and depleted energy. Once both sides of your neck are pressed, tap.
 
 ### 3. Frame on hips and hip escape to create distance before grips are fully established
 
@@ -357,7 +357,7 @@ Strip the first collar grip using two-on-one control before the second grip is e
 ### 4. Relying solely on chin tuck and neck muscling to resist the choke pressure without addressing grips
 
 - **Consequence**: Chin tuck delays the finish briefly but does not prevent it — the forearm compression eventually overcomes neck muscle resistance while depleting your energy and trapping you under pressure
-- **Correction**: Use chin tuck only as a temporary measure while immediately working to strip grips or execute bridge escape — never treat it as a standalone defense
+- **Correction**: Use chin tuck only as a temporary measure while immediately working to strip grips or execute bridge escape — never treat it as a standalone defense. Once both sides of your neck are pressed, tap.
 
 
 
@@ -373,13 +373,13 @@ Strip the first collar grip using two-on-one control before the second grip is e
 Partner slowly inserts first collar grip from mount while you practice recognizing the entry and applying two-on-one grip stripping with elbows tight. Focus on feeling the fingers entering the collar and responding before the grip is fully set. 30 repetitions per side.
 
 **Phase 2: Bridge Timing Against Grip Insertion** - Timing explosive bridges to coincide with the opponent's weight shift during second grip threading
-Partner establishes first grip and begins reaching for the second collar. Practice timing your bridge to the moment their base weakens from the reaching motion. Partner provides progressive resistance from 30% to 70%. Focus on trapping the posting arm before bridging.
+Partner establishes first grip and begins reaching for the second collar. Practice timing your bridge to the moment their base weakens from the reaching motion. Partner provides progressive resistance from 30% to 70%. Focus on trapping the posting arm before bridging. Your partner holds the first grip without pulling while you bridge.
 
 **Phase 3: Complete Defense Sequence Under Pressure** - Chaining grip strips, bridges, and guard recovery against full choke attempts
-Partner attempts the full Cross Collar Choke sequence at 80% speed while you execute the complete defensive hierarchy: strip first grip, bridge during second grip, or hip escape if both grips establish. Practice tapping early when defense fails to build the habit of recognizing the point of no return.
+Partner attempts the full Cross Collar Choke sequence at 80% speed while you execute the complete defensive hierarchy: strip first grip, bridge during second grip, or hip escape if both grips establish. Practice tapping early when defense fails to build the habit of recognizing the point of no return. Your partner closes the choke slowly, and you tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Positional Sparring** - Defending the choke in realistic rolling conditions with full resistance
-Start in mount with the opponent attacking the Cross Collar Choke. Defender works complete defensive sequences including grip prevention, stripping, bridging, and guard recovery against 100% resistance. Track success rate and identify which defensive window you are most effective at exploiting.
+Start in mount with the opponent attacking the Cross Collar Choke. Defender works complete defensive sequences including grip prevention, stripping, bridging, and guard recovery against 100% resistance. Track success rate and identify which defensive window you are most effective at exploiting. Tap as soon as both sides of your neck are pressed.
 
 
 

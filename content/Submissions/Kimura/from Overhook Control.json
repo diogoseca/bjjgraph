@@ -62,7 +62,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the submission - rotation must be smooth and controlled",
-      "Never use competition speed or surprise attacks in training",
+      "Never turn the arm fast or by surprise, neither in training nor in competition",
       "Always ensure partner has at least one hand free to tap",
       "Do not apply while partner is in awkward body position that prevents tapping",
       "Never combine with weight pressure that restricts breathing while finishing",
@@ -82,7 +82,7 @@
     },
     {
       "variation_name": "Half Guard Top Overhook Kimura",
-      "description": "From top half guard where you have established an overhook on their underhook attempt, pin their wrist to the mat with your free hand, then transition to the figure-four by releasing the overhook grip behind their back. Use your top pressure and crossface to prevent them from following your grip transition with a hip escape. Finish by stepping your trapped leg free while applying rotation.",
+      "description": "From top half guard where you have established an overhook on their underhook attempt, pin their wrist to the mat with your free hand, then transition to the figure-four by releasing the overhook grip behind their back. Use your top pressure and crossface to prevent them from following your grip transition with a hip escape. Step your trapped leg free with the grip closed and the arm still, and only then turn it slowly.",
       "when_to_use": "When passing half guard and opponent commits to an underhook that you counter with an overhook, creating the Kimura opportunity before completing the pass"
     }
   ],
@@ -219,7 +219,7 @@
       {
         "counter": "Opponent pins their own wrist to their belt or hip to prevent figure-four establishment",
         "effectiveness": "High",
-        "your_response": "Peel their grip by wedging your fingers under their wrist and levering it away from their body using your forearm as a fulcrum. Alternatively, transition to a two-on-one arm drag and take the back instead of forcing the Kimura grip.",
+        "your_response": "Peel their grip by wedging your fingers under their wrist and levering it away from their body using your forearm as a fulcrum, and stop the moment it comes off. Alternatively, transition to a two-on-one arm drag and take the back instead of forcing the Kimura grip.",
         "targets_outcome": "Overhook Control/Top"
       },
       {
@@ -270,7 +270,7 @@
       {
         "error": "Applying the submission with jerky or explosive movements",
         "consequence": "Shoulder injuries including rotator cuff tears and labral damage that require months of recovery and potentially surgery. Destroys trust with training partners.",
-        "correction": "Apply smooth, progressive rotational pressure over 3-5 seconds minimum. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement."
+        "correction": "Apply smooth, progressive rotational pressure over 3-5 seconds minimum, in competition too, and stop at the first firm resistance. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement."
       }
     ],
     "training_progressions": [
@@ -282,22 +282,22 @@
       {
         "phase": "Phase 2: Finishing Mechanics Isolation",
         "focus": "Hip positioning and rotational pressure application",
-        "description": "With the figure-four already established, practice different finishing angles: sprawling away, stepping over, and stacking. Focus on using whole-body mechanics rather than arm strength. Partner provides light resistance to help you find the correct hip angle and pressure direction for each variation."
+        "description": "With the figure-four already established, practice different finishing angles: sprawling away and stepping over. Stop every turn at the first firm resistance. Focus on using whole-body mechanics rather than arm strength. Partner provides light resistance to help you find the correct hip angle and pressure direction for each variation."
       },
       {
         "phase": "Phase 3: Progressive Resistance Drilling",
         "focus": "Completing the full sequence against increasing defense",
-        "description": "Partner defends at 30%, then 50%, then 70% resistance across rounds. They use specific counters: wrist pinning, arm straightening, body rotation, and guard pulling. Practice recognizing each defense and applying the appropriate counter-response. Build timing for the grip switch under pressure."
+        "description": "Partner defends at 30%, then 50%, then 70% resistance across rounds. They use specific counters: wrist pinning, arm straightening, body rotation, and guard pulling. Practice recognizing each defense and applying the appropriate counter-response. Build timing for the grip switch under pressure. Stop every turn at the first firm resistance."
       },
       {
         "phase": "Phase 4: Chain Integration",
         "focus": "Connecting the Kimura to the broader overhook attack system",
-        "description": "Practice the overhook decision tree: when opponent pulls back, enter Kimura; when they drive forward, transition to Darce or Anaconda; when they turn away, take the back. Flow between all options based on partner's reactions. Develop the ability to switch between attacks without releasing positional control."
+        "description": "Practice the overhook decision tree: when opponent pulls back, enter Kimura; when they drive forward, transition to Darce or Anaconda; when they turn away, take the back. Flow between all options based on partner's reactions. Develop the ability to switch between attacks without releasing positional control. Only the changes are quick: no arm is turned fast."
       },
       {
         "phase": "Phase 5: Live Application",
         "focus": "Implementing the technique in positional sparring and rolling",
-        "description": "Start positional rounds from overhook control. Apply the complete Kimura sequence against fully resisting partners. Track your grip switch success rate and identify which defensive responses give you the most trouble. Adjust your timing and setups based on live feedback."
+        "description": "Start positional rounds from overhook control. Apply the complete Kimura sequence against fully resisting partners. Track your grip switch success rate and identify which defensive responses give you the most trouble. Adjust your timing and setups based on live feedback. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -363,7 +363,7 @@
       },
       {
         "question": "What specific indicators tell you the Kimura has reached the point of no escape for the defender?",
-        "answer": "The point of no escape occurs when three conditions are met simultaneously: the figure-four grip is locked at or below their wrist with elbows squeezed tight, their arm has been driven past the midline of their back removing their ability to use core rotation to resist, and your hips are positioned close to their shoulder with bodyweight committed to the rotational pressure. Once all three are achieved, the defender cannot generate sufficient counter-force to prevent the finish regardless of their strength level.",
+        "answer": "The point of no escape occurs when three conditions are met simultaneously: the figure-four grip is locked at or below their wrist with elbows squeezed tight, their arm has been driven past the midline of their back removing their ability to use core rotation to resist, and your hips are positioned close to their shoulder with bodyweight committed to the rotational pressure. Once all three are achieved, the defender cannot get out any more. You do not have to turn that far: hold at the first firm resistance, which comes earlier in a stiff shoulder, and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Grip set, arm past midline, hips in",
         "distractors": {
@@ -378,7 +378,7 @@
       },
       {
         "question": "Overhook control Kimura: they rotate toward you mid-finish—how do you keep the submission?",
-        "answer": "Follow their rotation without turning the arm, by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves.",
+        "answer": "Follow their rotation without turning the arm, by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back slowly. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves.",
         "safety_critical": false,
         "answer_line": "Follow rotation, keep angle",
         "distractors": {
@@ -408,7 +408,7 @@
       },
       {
         "question": "What are the key safety considerations when applying the Kimura from Overhook Control in training?",
-        "answer": "Apply rotational pressure slowly and progressively over 3-5 seconds minimum, never jerking or spiking the submission. The shoulder joint provides very little sensory warning between discomfort and structural failure—the rotator cuff can tear before the defender feels sharp pain. Always ensure your partner has at least one hand free to tap. Release all pressure immediately upon any tap signal (verbal, hand, or foot). Return the arm to neutral position gently after release rather than letting it spring back.",
+        "answer": "Apply rotational pressure slowly and progressively over 3-5 seconds minimum, in competition too, never jerking or spiking the submission, and stop at the first firm resistance. The shoulder joint provides very little sensory warning between discomfort and structural failure—the rotator cuff can tear before the defender feels sharp pain. Always ensure your partner has at least one hand free to tap. Release all pressure immediately upon any tap signal (verbal, hand, or foot). Return the arm to neutral position gently after release rather than letting it spring back.",
         "safety_critical": true,
         "answer_line": "Ramp pressure over 3-5 seconds",
         "distractors": {
@@ -510,7 +510,7 @@
     "escape_paths": [
       "Wrist extraction during grip switch - exploit the brief moment when attacker releases overhook to capture wrist by aggressively retracting your arm and pinching your elbow to your ribs",
       "Guard pull recovery - use the grip transition window to retract your arm while simultaneously closing your guard around the attacker, pulling them into closed guard where finishing mechanics are neutralized",
-      "Body rotation escape - turn your entire body toward the attacker to reduce the rotational angle on your shoulder, creating space to extract your arm or forcing them to release for a back take attempt"
+      "Body rotation escape - before the arm is turned, turn your entire body toward the attacker to reduce the rotational angle on your shoulder, creating space to extract your arm or forcing them to release for a back take attempt; once the turn begins, tap"
     ],
     "favorable_outcomes": [
       {
@@ -531,7 +531,7 @@
       {
         "error": "Trying to power out of an established figure-four grip with arm strength alone",
         "consequence": "Accelerates shoulder damage as you fight against mechanical leverage that favors the attacker. The figure-four multiplies their force beyond what your arm muscles can overcome, and the struggle applies uncontrolled pressure to your shoulder.",
-        "correction": "If the figure-four is locked, use body positioning rather than arm strength. Turn your body toward the attacker to reduce the rotational angle. If you cannot relieve pressure through body movement, tap immediately."
+        "correction": "If the figure-four is locked, use body positioning rather than arm strength: before the arm turns, turn your body toward the attacker to reduce the rotational angle. Once the arm turns and you cannot stop it, tap immediately."
       },
       {
         "error": "Waiting too long to tap when rotational pressure begins on the shoulder",
@@ -640,7 +640,7 @@
       {
         "phase": "Phase 4: Live Defense Integration",
         "focus": "Defending the complete sequence in positional sparring",
-        "description": "Start positional rounds in overhook control bottom. Defend the full attack sequence including chains to Darce, Anaconda, and back takes. Practice making defensive decisions in real time against fully resisting partners. Track which defensive responses work most consistently and refine your primary defense."
+        "description": "Start positional rounds in overhook control bottom. Defend the full attack sequence including chains to Darce, Anaconda, and back takes. Practice making defensive decisions in real time against fully resisting partners. Track which defensive responses work most consistently and refine your primary defense. The attacker turns the arm slowly, and you tap as soon as you cannot stop it."
       }
     ],
     "clips": [

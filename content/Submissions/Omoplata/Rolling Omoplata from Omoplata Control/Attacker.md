@@ -33,7 +33,7 @@ description: "The Rolling Omoplata from Omoplata Control turns a scramble or fai
     {
       "@type": "HowToStep",
       "name": "Initiate the rolling motion",
-      "text": "Execute a smooth backward roll over your shoulder, similar to a granby roll, while maintaining control of the isolated arm. As you roll, your hips should rotate toward the opponent's head, and your legs should begin to position around their shoulder and head. The roll should be fluid and controlled, not explosive or sudden. Use your momentum to swing your legs into position.",
+      "text": "Execute a smooth backward roll over your shoulder, similar to a granby roll, while maintaining control of the isolated arm. As you roll, your hips should rotate toward the opponent's head, and your legs should begin to position around their shoulder and head. The roll should be fluid and controlled, not explosive or sudden. Bring your legs into position without pressing on the shoulder while you roll.",
       "position": 3
     },
     {
@@ -87,7 +87,7 @@ description: "The Rolling Omoplata from Omoplata Control turns a scramble or fai
       "name": "Your opponent rolls forward through your rolling omoplata attempt—what do you do and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately post your outside hand on the mat and redistribute your weight to block their forward momentum while maintaining hip pressure on their shoulder. If they successfully complete the roll, follow through and transition to back control, as you'll be in position to take their back. The key is not to resist their momentum entirely but to control it and ensure you maintain a dominant position. Never try to force the omoplata if they're successfully rolling through, as this can create awkward angles and injury risk. Following their momentum to back control creates a seamless offensive transition and maintains your attacking position."
+        "text": "Immediately post your outside hand on the mat and redistribute your weight to block their forward momentum, without hip pressure on their shoulder while they roll. If they successfully complete the roll, follow through and transition to back control, as you'll be in position to take their back. The key is not to resist their momentum entirely but to control it and ensure you maintain a dominant position. Never try to force the omoplata if they're successfully rolling through, as this can create awkward angles and injury risk. Following their momentum to back control creates a seamless offensive transition and maintains your attacking position."
       }
     },
     {
@@ -290,10 +290,10 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 
 1. **Arm isolation and initial control**: During a scramble, failed sweep, or transition, identify when opponent posts their arm or extends it for base. Secure control of this arm by gripping the wrist or controlling it with your legs. Your opponent should be slightly off-balance with their weight forward or lateral. This is often available when they're defending a sweep or trying to pass your guard. (Timing: Opportunistic - requires reading the scramble)
 2. **Hip positioning for the roll**: Position your hips near the opponent's trapped shoulder while maintaining arm control. Your body should be oriented perpendicular or angled to your opponent. Begin to load your weight onto your shoulders and upper back in preparation for the rolling motion. Your free leg should be positioned to hook over the opponent's back or shoulder during the roll. (Timing: 1-2 seconds - establish position)
-3. **Initiate the rolling motion**: Execute a smooth backward roll over your shoulder, similar to a granby roll, while maintaining control of the isolated arm. As you roll, your hips should rotate toward the opponent's head, and your legs should begin to position around their shoulder and head. The roll should be fluid and controlled, not explosive or sudden. Use your momentum to swing your legs into position. (Timing: 2-3 seconds - complete the roll)
+3. **Initiate the rolling motion**: Execute a smooth backward roll over your shoulder, similar to a granby roll, while maintaining control of the isolated arm. As you roll, your hips should rotate toward the opponent's head, and your legs should begin to position around their shoulder and head. The roll should be fluid and controlled, not explosive or sudden. Bring your legs into position without pressing on the shoulder while you roll. (Timing: 2-3 seconds - complete the roll)
 4. **Leg positioning and shoulder isolation**: As you complete the roll and come up on your side or belly, thread one leg over the opponent's back and the other leg across their head/neck area. The leg over the back should sit deep on their shoulder blade, while the leg across the head controls their posture. Their trapped arm should be fully extended with your hip positioned directly against their shoulder joint. Your hips should be slightly elevated above their shoulder level. (Timing: 1-2 seconds - secure position)
 5. **Lock the triangle and adjust angle**: Lock your legs together in a figure-four configuration if possible, though this is optional depending on your flexibility and the angle. More importantly, adjust your body angle so you're perpendicular to your opponent's spine with your hips directly pressuring their shoulder joint. Your weight should be distributed to prevent them from rolling through or backward. Their arm should be straight and immobilized. (Timing: 1-2 seconds - secure configuration)
-6. **Apply controlled shoulder pressure**: Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. At firm resistance, hold there and watch carefully for the tap, as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping. (Timing: 2-4 seconds - gradual pressure application)
+6. **Apply controlled shoulder pressure**: Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. At firm resistance, hold there and watch carefully for the tap, as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping. (Timing: 4-6 seconds minimum - gradual pressure application)
 
 
 </section>
@@ -320,8 +320,8 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 - **Rolling through to escape (forward roll)** (Effectiveness: Medium) - Your Response: Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position, without hip pressure on the shoulder. Transition to back control if they complete the roll. → Leads to [[Positions/Open Guard]]
 - **Grabbing their own belt or gi pants to prevent arm extension** (Effectiveness: High) - Your Response: Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Keep your hips still while they hold the grip, and go on slowly only once it is open. → Leads to [[Positions/Open Guard]]
 - **Pulling arm back toward their body** (Effectiveness: High) - Your Response: Anticipate this defense during the setup phase. Secure wrist control before initiating the roll, or use your legs to hook their arm and prevent retraction. If they succeed in pulling the arm back, immediately transition to triangle control or back-take opportunities. → Leads to [[Positions/Open Guard]]
-- **Stacking and driving forward pressure** (Effectiveness: Low) - Your Response: Your inverted position and rolling momentum naturally counter stacking pressure. As they drive forward, use their momentum to complete the roll more easily. Once inverted with legs positioned, stacking becomes ineffective as you're already past their pressure line. → Leads to [[game-over]]
-- **Turning into the submission (internal rotation)** (Effectiveness: Medium) - Your Response: Use your leg across their head to control their ability to turn. If they begin turning in, adjust your hip angle to maintain perpendicular pressure on the shoulder. Alternatively, transition to a triangle choke as they turn their body toward you. → Leads to [[Positions/Closed Guard]]
+- **Stacking and driving forward pressure** (Effectiveness: Low) - Your Response: Your inverted position and rolling momentum naturally counter stacking pressure. As they drive forward, use their momentum to complete the roll more easily. If their weight comes onto your neck, let go of the arm and go back to guard. → Leads to [[game-over]]
+- **Turning into the submission (internal rotation)** (Effectiveness: Medium) - Your Response: Use your leg across their head to control their ability to turn. If they begin turning in, adjust your hip angle without pressing while they turn, and go on slowly once they lie still. Alternatively, transition to a triangle choke as they turn their body toward you. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -335,7 +335,7 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 ### 1. Rolling too explosively or with excessive speed
 
 - **Consequence**: Partner cannot tap in time, leading to serious shoulder injuries; also causes loss of control during the roll
-- **Correction**: Practice the rolling motion slowly in isolation. Focus on smooth, controlled movement with gradual acceleration. Always telegraph the technique in training and give your partner time to recognize the position.
+- **Correction**: Practice the rolling motion slowly in isolation. Focus on smooth, controlled movement, and never roll faster because you hold an arm. Always telegraph the technique in training and give your partner time to recognize the position.
 
 ### 2. Failing to maintain arm control during the roll
 
@@ -360,7 +360,7 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 ### 6. Applying the submission with cranking or jerking motions
 
 - **Consequence**: Sudden shoulder dislocation, rotator cuff tear, or other severe injuries requiring medical intervention
-- **Correction**: Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress.
+- **Correction**: Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Hold at the first firm resistance, in competition too, and let go at once at the tap or any sign of distress.
 
 ### 7. Attempting the technique without sufficient hip mobility
 
@@ -384,10 +384,10 @@ Drill granby rolls in isolation without a partner, focusing on smooth shoulder r
 With a cooperative partner, practice the complete rolling motion while capturing and maintaining control of their posted arm. Partner provides zero resistance initially, allowing you to develop timing between the roll and arm isolation. Focus on wrist grip retention throughout the entire movement arc. Drill from multiple starting positions including spider guard, closed guard, and scramble entries.
 
 **Phase 3: Positional Finishing** - Achieving correct finishing angle and controlled pressure application
-After completing the roll with arm capture, drill arriving at the correct perpendicular angle with hips against the shoulder joint. Practice the leg positioning across the head and back. Apply finishing pressure at training speed (4-6 seconds minimum) with partner tapping early to build safe habits. Add progressive resistance as accuracy improves, with partner defending at 30-50% intensity.
+After completing the roll with arm capture, drill arriving at the correct perpendicular angle with hips against the shoulder joint. Practice the leg positioning across the head and back. Apply finishing pressure slowly (4-6 seconds minimum) and stop at the first firm resistance, with partner tapping early to build safe habits. Add progressive resistance as accuracy improves, with partner defending at 30-50% intensity.
 
 **Phase 4: Live Integration and Chaining** - Applying the rolling omoplata during live rolling with offensive chains
-Integrate the rolling omoplata into live sparring from specific entry positions. Begin with positional sparring from spider guard or scramble situations where the opportunity arises naturally. Chain the rolling omoplata with triangle and back-take transitions when the submission is defended. Develop the ability to recognize real-time opportunities and abort safely when the position is not achievable.
+Integrate the rolling omoplata into live sparring from specific entry positions. Begin with positional sparring from spider guard or scramble situations where the opportunity arises naturally. Chain the rolling omoplata with triangle and back-take transitions when the submission is defended. Develop the ability to recognize real-time opportunities and abort safely when the position is not achievable. In live rounds too: roll and press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

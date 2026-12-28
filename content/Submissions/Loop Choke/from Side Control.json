@@ -55,7 +55,7 @@
     ],
     "training_restrictions": [
       "Never apply sudden jerking or yanking motions with collar grips",
-      "Never use competition speed in training - always give partner time to recognize and tap",
+      "Never close the choke fast, neither in training nor in competition - always give your partner time to recognize and tap",
       "Never continue pressure after tap is felt or heard",
       "Always ensure training partner can freely tap with at least one hand",
       "Never practice on partners who are visibly fatigued or disoriented"
@@ -155,7 +155,7 @@
       "Maintain heavy chest pressure throughout setup to prevent escape and disguise the transition from control to attack",
       "The sprawl-based finish generates horizontal choking force that differs fundamentally from mount-based gravity finishes",
       "Opponent escape attempts create opportunities - turning deepens the collar, shrimping exposes the neck angle",
-      "The loop configuration creates a self-tightening mechanism where resistance accelerates compression",
+      "The loop tightens by itself when the opponent moves or resists: pull nothing while they move, and close it slowly",
       "Hip control must be maintained throughout setup to prevent guard recovery before the choke is established",
       "Chain the loop choke threat with arm attacks to create unsolvable defensive dilemmas"
     ],
@@ -189,7 +189,7 @@
       {
         "step_number": 4,
         "action": "Thread choking forearm across the neck using collar tension",
-        "description": "With both grips established, begin walking your deep collar grip hand outward while pulling the near lapel across their throat. Your forearm lies diagonally in front of their neck without pressing on it, with the collar fabric as a band on both sides. The collar itself becomes the choking mechanism—your forearm serves as the fulcrum that presses the fabric into both carotid arteries simultaneously. Adjust your elbow angle so that the forearm bone never lies on the windpipe.",
+        "description": "With both grips established, begin walking your deep collar grip hand outward while pulling the near lapel across their throat. Your forearm lies diagonally in front of their neck without pressing on it, with the collar fabric as a band on both sides. The collar itself becomes the choking mechanism—your forearm serves as the fulcrum that presses the fabric into both carotid arteries simultaneously. Adjust your elbow angle so that the forearm bone never lies on the windpipe. Take out only the slack here.",
         "timing": "2-3 seconds"
       },
       {
@@ -201,7 +201,7 @@
       {
         "step_number": 6,
         "action": "Create diagonal pulling vectors for bilateral compression",
-        "description": "Pull your deep collar grip toward your same-side hip while drawing the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop symmetrically around both sides of the neck. Your forearms cross in front of their throat without pressing on it, with the collar fabric compressing the carotid arteries bilaterally. The combination of diagonal grip tension and horizontal sprawl pressure creates a compound strangling mechanism that is extremely difficult to escape once fully applied.",
+        "description": "Pull your deep collar grip toward your same-side hip while drawing the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop symmetrically around both sides of the neck. Your forearms cross in front of their throat without pressing on it, with the collar fabric compressing the carotid arteries bilaterally. The combination of diagonal grip tension and horizontal sprawl pressure creates a compound strangling mechanism that is extremely difficult to escape once fully applied. Pull only until both sides of the neck are closed.",
         "timing": "2-3 seconds"
       },
       {
@@ -233,7 +233,7 @@
       {
         "counter": "Defender turns into you attempting to go to turtle position to escape the collar pressure",
         "effectiveness": "Low",
-        "your_response": "The turning motion is advantageous for you—it deepens the collar grip and wraps the fabric tighter around their neck. Follow their turn by sprawling your hips and maintaining the collar tension. You can finish the loop choke as they turn, or transition to a clock choke or back take if the loop fails. Their turning motion accelerates the choking mechanism.",
+        "your_response": "The turning motion is advantageous for you—it deepens the collar grip and wraps the fabric tighter around their neck. Follow their turn with both grips closed and without pulling, because the turn tightens the collar by itself. Close the loop choke slowly once they are still, or transition to a clock choke or back take if the loop fails.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -283,17 +283,17 @@
       {
         "phase": "Phase 2: Loop Configuration and Sprawl Mechanics",
         "focus": "Coordinating dual grips with horizontal finishing force",
-        "description": "With both grips established on a compliant partner, practice the sprawl-based finish. Focus on driving your shoulder forward while your hips pull back, creating horizontal tension through the collar. Partner provides feedback on whether they feel bilateral carotid compression versus tracheal pressure. Adjust grip depth and sprawl angle until the blood choke sensation is consistent. Perform 15 repetitions per side."
+        "description": "With both grips established on a compliant partner, practice the sprawl-based finish. Focus on driving your shoulder forward while your hips pull back, creating horizontal tension through the collar. Partner provides feedback on whether they feel bilateral carotid compression versus tracheal pressure. Adjust grip depth and sprawl angle until the blood choke sensation is consistent. Perform 15 repetitions per side. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 3: Full Sequence Against Controlled Resistance",
         "focus": "Integrating setup, grip transitions, and finish against realistic defense",
-        "description": "From side control against a partner providing 50% resistance, execute the complete sequence: consolidate side control, convert crossface to collar, establish lapel grip, and sprawl to finish. Partner provides realistic but controlled defensive reactions including chin tucks, framing, and light shrimping. Focus on maintaining side control throughout the entire sequence and adjusting to their defensive responses."
+        "description": "From side control against a partner providing 50% resistance, execute the complete sequence: consolidate side control, convert crossface to collar, establish lapel grip, and sprawl to finish. Partner provides realistic but controlled defensive reactions including chin tucks, framing, and light shrimping. Focus on maintaining side control throughout the entire sequence and adjusting to their defensive responses. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Live Positional Sparring with Submission Chains",
         "focus": "Applying the loop choke within a multi-threat attack system",
-        "description": "Begin in side control against a fully resisting partner. Integrate the loop choke into your side control attack system alongside Americanas, kimuras, and arm triangles. Use the loop choke to create reactions you can exploit for other submissions, and use other submission threats to expose the collar for loop choke entries. Track which setups produce the highest completion rates."
+        "description": "Begin in side control against a fully resisting partner. Integrate the loop choke into your side control attack system alongside Americanas, kimuras, and arm triangles. Use the loop choke to create reactions you can exploit for other submissions, and use other submission threats to expose the collar for loop choke entries. Track which setups produce the highest completion rates. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -347,7 +347,7 @@
       },
       {
         "question": "Loop Choke from side control: what do you check to confirm it is set?",
-        "answer": "Key indicators include: your deep collar grip has four fingers past the trachea with the thumb against the side of the neck, your forearm lies diagonally across the centerline of their throat with collar fabric on both sides, the near lapel grip creates visible tension across their neck toward your opposite hip, your chest and shoulder are driving weight into their upper body, and you feel the collar tightening symmetrically around both sides of their neck rather than crushing the front of the throat. When you begin light sprawl pressure, the opponent should show signs of bilateral carotid compression—face color change and immediate defensive reaction—rather than coughing or gasping which indicates an air choke.",
+        "answer": "Key indicators include: your deep collar grip has four fingers past the trachea with the thumb against the side of the neck, your forearm lies diagonally across the centerline of their throat with collar fabric on both sides, the near lapel grip creates visible tension across their neck toward your opposite hip, your chest and shoulder are driving weight into their upper body, and you feel the collar tightening symmetrically around both sides of their neck rather than crushing the front of the throat. When you begin light sprawl pressure, the collar should close at both sides of the neck. Coughing or gasping indicates an air choke: let go and set the grip again. Do not wait for a change of color in the face.",
         "safety_critical": false,
         "answer_line": "Deep grip, even neck compression",
         "distractors": {
@@ -379,7 +379,7 @@
       },
       {
         "question": "Loop Choke from side control: how do you finish it?",
-        "answer": "From side control, the primary finishing force comes from horizontal tension created by sprawling the hips back while driving the shoulder forward, rather than the gravitational downward pressure used from mount. The perpendicular body alignment means you cannot simply drop your weight through the choke as you would from mount. Instead, the sprawl creates a stretching force that pulls the collar tight across the neck horizontally. Your shoulder acts as the forward anchor while your hips pull the collar taut in the opposite direction. This requires coordinating diagonal grip vectors with the sprawl motion to create compound compression on the carotid arteries.",
+        "answer": "From side control, the primary finishing force comes from horizontal tension created by sprawling the hips back while driving the shoulder forward, rather than the gravitational downward pressure used from mount. The perpendicular body alignment means you cannot simply drop your weight through the choke as you would from mount. Instead, the sprawl creates a stretching force that pulls the collar tight across the neck horizontally. Your shoulder acts as the forward anchor while your hips pull the collar taut in the opposite direction. This requires coordinating diagonal grip vectors with the sprawl motion to create compound compression on the carotid arteries. Once both sides of the neck are closed, hold and add nothing.",
         "safety_critical": false,
         "answer_line": "Sprawl back, don't drop weight",
         "distractors": {
@@ -473,12 +473,12 @@
   "defender": {
     "name": "from Side Control Defender",
     "description": "Defending the Loop Choke from Side Control means watching their crossface hand. Block it with your near hand and chin before it slides into your collar.",
-    "overview": "Defending the Loop Choke from Side Control requires constant awareness of collar grip activity from the crossface position, as the transition from standard crossface control to a choking collar grip can be subtle and rapid. The defender faces a compounded challenge: they must manage standard side control escape mechanics while simultaneously preventing the attacker from converting their controlling grips into submission threats. Once the deep collar grip is established and the secondary lapel grip creates the loop configuration, the defensive window narrows dramatically because the attacker can finish with a simple sprawl.\n\nSuccessful defense prioritizes early grip prevention over late-stage escape. The most effective interventions happen during the crossface-to-collar transition, before the attacker achieves deep collar penetration. Defenders must keep their near-side hand actively guarding the collar opening, maintain a strong chin tuck to physically block grip insertion, and time their escape attempts to exploit the moments when the attacker's base is compromised during grip transitions. When prevention fails and the loop begins to tighten, the defender must immediately choose between stripping the lapel grip to break the loop mechanism, or accepting a positional disadvantage by turning into the attacker to collapse the choking angle.",
+    "overview": "Defending the Loop Choke from Side Control requires constant awareness of collar grip activity from the crossface position, as the transition from standard crossface control to a choking collar grip can be subtle and rapid. The defender faces a compounded challenge: they must manage standard side control escape mechanics while simultaneously preventing the attacker from converting their controlling grips into submission threats. Once the deep collar grip is established and the secondary lapel grip creates the loop configuration, the defensive window narrows dramatically because the attacker can finish with a simple sprawl.\n\nSuccessful defense prioritizes early grip prevention over late-stage escape. The most effective interventions happen during the crossface-to-collar transition, before the attacker achieves deep collar penetration. Defenders must keep their near-side hand actively guarding the collar opening, maintain a strong chin tuck to physically block grip insertion, and time their escape attempts to exploit the moments when the attacker's base is compromised during grip transitions. When prevention fails and the loop begins to tighten, the defender must immediately choose between stripping the lapel grip to break the loop mechanism, or accepting a positional disadvantage by turning into the attacker to collapse the choking angle. Once both sides of your neck are pressed, tap.",
     "key_principles": [
       "Prevent the deep collar grip from being established—once four fingers pass the trachea from the crossface position, defensive options diminish dramatically",
       "Monitor the crossface hand constantly for any sliding motion toward the collar, as this is the primary entry point for the choke from side control",
       "Keep chin tucked and near-side hand actively defending the collar opening to physically block grip insertion attempts",
-      "Strip the secondary lapel grip immediately if the deep collar grip is already established—the loop cannot form without both grips",
+      "Strip the secondary lapel grip immediately if the deep collar grip is already established—the loop cannot form without both grips. Once it has closed on both sides of your neck, tap",
       "Time bridge and shrimp escapes to the moment the attacker releases hip control to reach for the lapel grip",
       "Never extend both arms simultaneously to push the attacker away, as this exposes them to Americana and kimura attacks"
     ],
@@ -502,7 +502,7 @@
         "when_to_use": "The moment the attacker's hip-control hand leaves your body to grab the lapel—their base is compromised with both hands occupied on collar work",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Bridge disrupts side control entirely, creating space to recover half guard or closed guard before the loop is established",
-        "risk": "Failed bridge expends significant energy, and the attacker may use the collar grip as an anchor to maintain position through the bridge"
+        "risk": "Failed bridge expends significant energy, and the attacker may use the collar grip as an anchor to maintain position through the bridge. If both sides of your neck are pressed, tap."
       },
       {
         "action": "Strip the near-side lapel grip with two-on-one grip breaking before the loop configuration closes",
@@ -516,7 +516,7 @@
         "when_to_use": "When both grips are established but before the sprawl finish is committed—turning eliminates the horizontal tension needed for the side control finish",
         "targets_outcome": "Side Control/Top",
         "if_successful": "Collapses the choke angle, forces attacker to readjust, and may create scramble opportunities from turtle or half guard",
-        "risk": "Turning exposes your back, and the attacker may follow with a back take while maintaining the collar grip"
+        "risk": "Turning exposes your back, and the attacker may follow with a back take while maintaining the collar grip. If both sides of your neck are pressed, tap."
       }
     ],
     "escape_paths": [
@@ -657,12 +657,12 @@
       {
         "phase": "Phase 3: Full Defense Against Controlled Choke Attempts",
         "focus": "Integrating all defensive responses against the complete loop choke sequence",
-        "description": "Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence."
+        "description": "Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence. If both sides of your neck are pressed, tap."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring Against Side Control Attacks",
         "focus": "Defending the loop choke within the full context of side control escape",
-        "description": "Start in side control bottom against a partner who hunts the loop choke alongside Americanas, kimuras, and arm triangles. Defend using all trained responses while also working standard side control escapes. Partner uses full resistance and chains the loop choke with other submissions. Track prevention rate versus late-escape rate to measure improvement in early recognition."
+        "description": "Start in side control bottom against a partner who hunts the loop choke alongside Americanas, kimuras, and arm triangles. Defend using all trained responses while also working standard side control escapes. Partner uses full resistance and chains the loop choke with other submissions. Track prevention rate versus late-escape rate to measure improvement in early recognition. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [
@@ -692,7 +692,7 @@
     },
     {
       "variation_name": "Escape Counter Loop Choke",
-      "description": "Set up the loop choke reactively when the bottom player attempts to turn into you or shrimp away. Their turning motion naturally deepens any existing collar grip, while their shrimping stretches the collar tight across the neck. Secure the collar grip as they begin their escape, then use their own movement to accelerate the choking mechanism.",
+      "description": "Set up the loop choke reactively when the bottom player attempts to turn into you or shrimp away. Their turning motion naturally deepens any existing collar grip, while their shrimping stretches the collar tight across the neck. Secure the collar grip as they begin their escape, then keep the grips closed without pulling while they move, and close the choke slowly once they are still.",
       "when_to_use": "Effective against active escape artists who constantly turn and shrimp from side control. Their escape attempts become the setup for the submission."
     },
     {

@@ -64,7 +64,7 @@
     "training_restrictions": [
       "Never apply full pressure during initial drilling phases",
       "Never hold the choke past the tap signal",
-      "Never use competition speed in training until advanced proficiency",
+      "Never close the choke fast, neither in training nor in competition, at any level",
       "Always ensure partner has clear tap access with at least one free hand",
       "Never practice on beginners until they understand proper defense and tap protocol",
       "Avoid finishing on partners with neck or spine injuries"
@@ -239,13 +239,13 @@
       {
         "counter": "Opponent drives forward and completes the pass before you finish",
         "effectiveness": "Medium",
-        "your_response": "Maintain the head-and-arm frame and follow them, hunting the choke from the scramble before they settle",
+        "your_response": "Keep the head-and-arm frame closed without squeezing and follow them; close the choke slowly only when you both lie still",
         "targets_outcome": "Side Control/Bottom"
       },
       {
         "counter": "Opponent stacks and walks toward your head to relieve carotid pressure",
         "effectiveness": "Low",
-        "your_response": "Follow the stack with your hips and keep drawing the knee to your head to maintain the compression angle",
+        "your_response": "Follow the stack with your hips and keep the loop closed, without drawing it tighter while they walk; close it slowly once they stand still",
         "targets_outcome": "Half Guard/Bottom"
       }
     ],
@@ -278,7 +278,7 @@
       {
         "error": "Applying the choke explosively at full speed",
         "consequence": "Risk of injuring your partner and a higher chance the opponent reacts before the loop seals",
-        "correction": "Apply progressively over three to five seconds, letting the compression build"
+        "correction": "Apply progressively over three to five seconds, letting the compression build. Once both sides of the neck are closed, hold and add nothing."
       }
     ],
     "training_progressions": [
@@ -300,7 +300,7 @@
       {
         "phase": "Live Integration",
         "focus": "Application",
-        "description": "Spar from bottom half guard at full resistance, finishing the Buggy Choke when available and transitioning to lockdown, the Electric Chair, or an underhook sweep when it is defended."
+        "description": "Spar from bottom half guard at full resistance, finishing the Buggy Choke when available and transitioning to lockdown, the Electric Chair, or an underhook sweep when it is defended. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -351,7 +351,7 @@
       },
       {
         "question": "You can reach your shin but the loop still feels loose — what grip adjustment finishes the choke?",
-        "answer": "Pull your gripping hand deeper down your shin toward the instep and draw your knee closer to your head, shortening the loop so there is no slack; the tighter closed frame removes the space the opponent needs to relieve pressure.",
+        "answer": "Pull your gripping hand deeper down your shin toward the instep and draw your knee closer to your head, shortening the loop so there is no slack; the tighter closed frame removes the space the opponent needs to relieve pressure. Shorten it slowly, and once both sides of the neck are closed, hold and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Pull hand to instep, knee closer",
         "distractors": {
@@ -486,7 +486,7 @@
   "defender": {
     "name": "Buggy Choke Defender",
     "description": "Defend the Buggy Choke while passing half guard: keep your head up, protect the crossface arm, and extract before the loop seals.",
-    "overview": "As the defender you are the top player passing half guard, and the Buggy Choke punishes the most common flattening pass when you drop your head and leave your crossface arm extended across the bottom player's neck. Your defense is built on prevention: keep your head and posture up, keep the crossface elbow tight rather than reaching, and recognize the entry the instant the bottom player chambers their knee toward their own head and hunts for their shin. If the loop is forming, extract the trapped arm and posture out before it closes; once the knee is drawn to their head, escape windows shrink dramatically, so early recognition is everything.",
+    "overview": "As the defender you are the top player passing half guard, and the Buggy Choke punishes the most common flattening pass when you drop your head and leave your crossface arm extended across the bottom player's neck. Your defense is built on prevention: keep your head and posture up, keep the crossface elbow tight rather than reaching, and recognize the entry the instant the bottom player chambers their knee toward their own head and hunts for their shin. If the loop is forming, extract the trapped arm and posture out before it closes; once the knee is drawn to their head, escape windows shrink dramatically, so early recognition is everything. If the loop is closed and both sides of your neck are pressed, tap.",
     "key_principles": [
       "Keep your head and posture up — the Buggy Choke needs your head dropped low and past the bottom player's centerline.",
       "Never leave the crossface arm extended and exposed — keep the elbow tight so it cannot be trapped as a wall of the choke.",
@@ -521,7 +521,7 @@
         "when_to_use": "When you feel pressure but the loop is incomplete and your head is still mobile",
         "targets_outcome": "Side Control/Bottom",
         "if_successful": "You clear the legs and settle into side control, ending the threat",
-        "risk": "Driving forward into a nearly-sealed loop tightens the choke and can cost you the match"
+        "risk": "Driving forward into a nearly-sealed loop tightens the choke and can cost you the match. Once both sides of your neck are pressed, tap."
       }
     ],
     "escape_paths": [
@@ -558,7 +558,7 @@
       {
         "error": "Recognizing the choke too late, after the loop has sealed",
         "consequence": "Once the hand-to-shin loop is closed there is almost no slack and the tap or the nap follows",
-        "correction": "Drill recognition of the knee-to-head cue so you defend at the entry, not after the seal"
+        "correction": "Drill recognition of the knee-to-head cue so you defend at the entry, not after the seal. If the loop has sealed and both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -652,7 +652,7 @@
       {
         "phase": "Live Pass with Buggy Defense",
         "focus": "Integration",
-        "description": "Pass half guard at full resistance against a partner hunting the Buggy Choke, keeping your head up and arm tight, and either defusing the choke or completing the pass to side control."
+        "description": "Pass half guard at full resistance against a partner hunting the Buggy Choke, keeping your head up and arm tight, and either defusing the choke or completing the pass to side control. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

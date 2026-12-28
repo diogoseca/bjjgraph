@@ -92,7 +92,7 @@ description: "The Loop Choke from Half Guard is set from on top: as they shrimp,
 
 <section id="overview" class="content-section">
 
-Among half guard top submissions, the Loop Choke fills a uniquely opportunistic niche because it converts the bottom player's own escape attempts into the finishing mechanism rather than relying on positional dominance. Unlike the Loop Choke from mount where gravity and positional dominance facilitate the finish, the half guard version relies heavily on timing and the opponent's defensive reactions—particularly their attempts to come up for the underhook or shrimp away. The attacker threads a deep collar grip under the opponent's chin and uses sprawling pressure or a rolling finish to cinch the loop tight around the carotid arteries.
+Among half guard top submissions, the Loop Choke fills a uniquely opportunistic niche because it converts the bottom player's own escape attempts into the finishing mechanism rather than relying on positional dominance. Unlike the Loop Choke from mount where gravity and positional dominance facilitate the finish, the half guard version relies heavily on timing and the opponent's defensive reactions—particularly their attempts to come up for the underhook or shrimp away. The attacker threads a deep collar grip under the opponent's chin and closes the loop around the carotid arteries with a slow sprawl, or rolls first and closes it once both lie still.
 
 This submission occupies a unique tactical niche in the half guard top game because it punishes the bottom player's most common offensive movements. When the bottom player fights for the underhook—their primary sweep pathway—they expose their neck to the collar thread. When they shrimp to create distance, they generate the space needed for grip insertion. The loop choke thus functions as a submission trap that weaponizes the opponent's guard recovery attempts, making it an excellent complement to pressure passing strategies.
 
@@ -168,7 +168,7 @@ The attacker must balance commitment to the choke against maintaining top positi
 
 - Never sacrifice half guard top position for a low-percentage choke attempt - position before submission
 
-- The opponent's own defensive movement is the primary tightening mechanism of the choke
+- The opponent's own defensive movement tightens the loop by itself: pull nothing while they move, and close it slowly once they are still
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -271,7 +271,7 @@ The attacker must balance commitment to the choke against maintaining top positi
 **Knee Cut to Loop Choke**: Establish the deep collar grip during a knee slice pass attempt from half guard. As the bottom player defends the knee cut by framing and hip escaping, thread the collar under their chin using the angle created by the knee slice position. The passing pressure forces them to choose between defending the pass or the collar. (When to use: Effective when the opponent consistently defends your knee slice passes—the collar grip adds a second threat that makes the pass-or-choke dilemma unsolvable.)
 
 
-**Rolling Loop Choke from Half Guard**: Instead of sprawling to finish, the attacker threads the collar and rolls to the side toward the collar grip, using the rolling motion to tighten the loop. This variation works well when the attacker cannot sprawl effectively due to the half guard leg entanglement. The roll takes the opponent over and creates the tightening through rotational force rather than linear distance. (When to use: Use when the opponent maintains tight half guard leg control that prevents an effective sprawl, or when the rolling motion catches them off-guard as an unexpected finishing angle.)
+**Rolling Loop Choke from Half Guard**: Instead of sprawling to finish, the attacker threads the collar and rolls slowly to the side toward the collar grip, with the loop still loose. This variation works well when the attacker cannot sprawl effectively due to the half guard leg entanglement. The roll takes the opponent over; close the loop slowly only when you both lie still. (When to use: Use when the opponent maintains tight half guard leg control that prevents an effective sprawl.)
 
 
 **Flattened Half Guard Loop Choke**: When the bottom player is flat on their back in flattened half guard with limited mobility, the attacker has easier collar access because the opponent cannot create angles or maintain strong frames. The collar grip is established while driving shoulder pressure into the opponent's face, and the thread occurs as the opponent attempts to turn to their side to escape the flattened position. (When to use: Use against opponents who have been flattened in half guard and are attempting to recover to their side—their recovery movement provides the threading opportunity.)

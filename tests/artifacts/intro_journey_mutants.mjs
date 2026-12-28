@@ -12,8 +12,7 @@
 // story leaves the reading by itself); "It ..." said twice (the core list has it, test 6); a digit let through before a side is picked (the
 // app plays no card of a hand that is held back).
 // NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (`_rowsPlaced` in `move`), a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
-// last map's right edge (the names there stand far from it), the loose row of moves before the reader has taken it in (too short to be seen),
-// and the frame a move gets above the story's line (`_viewRect`): on the journey's phone the app's own frame already leaves that line free.
+// last map's right edge (the names there stand far from it), and the loose row of moves before the reader has taken it in (too short to be seen).
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -28,6 +27,7 @@ const M = [
   ["news", "intro", FILM, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
   ["told", "intro", FILM, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
+  ["works-overwritten", "intro", MOST, "what the move does is told", "if (this.hit) await this.nap(1500, true);", ""],   // (the place comes with the verdict, v1.433.0)
   ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.end);', ""],
   ["away", "intro", WRONG, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],
@@ -99,6 +99,9 @@ const M = [
   ["empty", "intro", "a story that breaks as it starts", "a place, and a hand to play", "if (this.first && a.currentPos == null) a.introDone = false;", ""],
   ["again", "intro", "a story that breaks in the middle", "one landing, no second beginning", "if (this.first && a.currentPos == null)", "if (this.first)"],
   ["attack", "intro", "an attack and its finish played elsewhere", "no story over a player's game", "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
+  ["way", "intro", "film: the opponent's way", "keeps clear of the film's upper bar", "if (!this.run) return r;", "return r;"],
+  ["filmpress", "intro", "a film opened from a card", "its X closes it", " || a._filmTheater || ", " || "],
+  ["filmkeys", "intro", "a film opened from a card", "Escape closes the film", "if (a._filmTheater) return;", ""],
   ["result", "intro", FILM, "the place one is in now has its name", "if (at) a.pulse = null; a.endZoom = false;", "if (at) a.pulse = null;"],
 ];
 

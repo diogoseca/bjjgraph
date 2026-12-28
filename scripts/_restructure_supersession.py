@@ -32,7 +32,7 @@ class RestructureSupersession:
             row["name"]: (path, row)
             for path, row in self.ledger.get("techniques", {}).items()
         }
-        # THE CORRECTED SIDES (v1.431.0) come last and win over both: the same hands and moves, with the seat the outcome's own
+        # THE CORRECTED SIDES (v1.436.0) come last and win over both: the same hands and moves, with the seat the outcome's own
         # sentence gives, or a move under the seat it starts from. Nothing but the seats differs from the older approval.
         sides = root / "calibration/graph_side_corrections.json"
         self.sides = json.loads(sides.read_text()) if sides.exists() else {}

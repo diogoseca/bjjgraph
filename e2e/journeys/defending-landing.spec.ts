@@ -711,7 +711,8 @@ test('D-352: past the ceiling, a film arriving while the answers are pinned neve
       requestAnimationFrame(tick)
     })
   })
-  await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return !!a._readerPin && !!a._landFilmEl }), { timeout: 10_000, message: 'premise: the film arrived while the answers were pinned' }).toBe(true)
+  // counted in the trace itself: a look that finds the film just come, and then stops the trace, has one frame of it (1 of 3 needed, on GitHub)
+  await expect.poll(() => page.evaluate(() => (window as any).__d352.filter((x: any) => x.pinned && x.film && x.row).length), { timeout: 10_000, message: 'premise: the film arrived while the answers were pinned, and stood there for some frames' }).toBeGreaterThan(3)
   await j.advance(200)
   const S = await page.evaluate(() => { (window as any).__d352stop = true; return (window as any).__d352 as any[] })
   expect(late.held.length, 'premise: the defender article fetch was held 1.5s').toBeGreaterThan(0)
@@ -964,7 +965,7 @@ test('D-433: at 390x631 the smaller live band reverts without moving the native 
   // stays in place, including when the result restores the taller band.
   const stand = await rect('[data-executing-tech]')
   expect(stand.map((v, i) => Math.abs(v - chosen[i])).every((d) => d <= 2), `the stand-in sits where the escape was (${stand} vs ${chosen})`).toBe(true)
-  // (counted in the game's time: the first escape leads to the closed guard since v1.431.0, 4.2 s away, where the half guard was 1.8 s)
+  // (counted in the game's time: the first escape leads to the closed guard since v1.436.0, 4.2 s away, where the half guard was 1.8 s)
   let held = true
   for (let i = 0; i < 60 && held; i++) { await j.advance(200); held = (await look()).pressure }
   expect(held, 'the escape resolves').toBe(false)

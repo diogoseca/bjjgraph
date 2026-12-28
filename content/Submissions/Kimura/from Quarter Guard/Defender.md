@@ -27,13 +27,13 @@ description: "Your underhook or frame in Quarter Guard can give them the Kimura.
     {
       "@type": "HowToStep",
       "name": "Bridge toward trapped arm side and roll through to break the figure-four grip",
-      "text": "After the figure-four is locked but before significant rotation has started If successful: Breaks the grip through momentum and recovers to half guard or creates a scramble",
+      "text": "After the figure-four is locked but before the arm turns; once it turns and you cannot stop it, tap If successful: Breaks the grip through momentum and recovers to half guard or creates a scramble",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Turn body aggressively into the attacker to reduce available rotational angle",
-      "text": "During any phase where the opponent's base is compromised or weight is shifted forward If successful: Eliminates the rotational path needed for the finish and creates guard recovery opportunity",
+      "text": "When the opponent's base is compromised or weight is shifted forward, and the arm is not turning yet If successful: Eliminates the rotational path needed for the finish and creates guard recovery opportunity",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Your underhook or frame in Quarter Guard can give them the Kimura.
       "name": "Under quarter guard top, what defenses remain once the figure-four locks but rotation hasn't begun?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the figure-four locked pre-rotation, your best options are: bridge toward the trapped arm side to disrupt the attacker's base and potentially roll through; grab your own wrist with your free hand to fight straightening the arm; turn your body aggressively into the attacker to reduce the available rotational angle; or use your legs to hook the attacker's leg and create leverage for a bridge escape. These options diminish rapidly once rotation begins."
+        "text": "With the figure-four locked pre-rotation, your best options are: bridge toward the trapped arm side to disrupt the attacker's base and potentially roll through; grab your own wrist with your free hand to fight straightening the arm; turn your body aggressively into the attacker to reduce the available rotational angle; or use your legs to hook the attacker's leg and create leverage for a bridge escape. Once the arm turns and you cannot stop it, tap."
       }
     },
     {
@@ -254,14 +254,14 @@ Defending the Kimura from Quarter Guard demands early recognition and immediate 
 
 ### 2. Bridge toward trapped arm side and roll through to break the figure-four grip
 
-- **When to use**: After the figure-four is locked but before significant rotation has started
+- **When to use**: After the figure-four is locked but before the arm turns; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Breaks the grip through momentum and recovers to half guard or creates a scramble
 - **Risk**: If bridge is weak or mistimed, opponent can follow the roll and finish the kimura from the new angle
 
 ### 3. Turn body aggressively into the attacker to reduce available rotational angle
 
-- **When to use**: During any phase where the opponent's base is compromised or weight is shifted forward
+- **When to use**: When the opponent's base is compromised or weight is shifted forward, and the arm is not turning yet
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Eliminates the rotational path needed for the finish and creates guard recovery opportunity
 - **Risk**: Turning in may expose your back if the opponent abandons the kimura and takes back control
@@ -271,7 +271,7 @@ Defending the Kimura from Quarter Guard demands early recognition and immediate 
 - **When to use**: When figure-four is locked and you cannot straighten the arm or bridge effectively
 - **Targets**: [[Positions/Quarter Guard]]
 - **If successful**: Stalls the rotation and buys time to set up bridge escape or guard recovery
-- **Risk**: Temporary measure only—attacker can break the wrist grip with persistent pressure and angle changes
+- **Risk**: Temporary measure only—attacker can break the wrist grip with persistent pressure and angle changes; if it opens and the arm turns, tap
 
 
 
@@ -284,8 +284,8 @@ Defending the Kimura from Quarter Guard demands early recognition and immediate 
 <p class="section-subtitle">How do you escape Kimura from Quarter Guard?</p>
 
 - Straighten the captured arm powerfully and pull elbow tight to your ribcage, breaking the figure-four configuration before rotation can begin
-- Bridge toward the trapped arm side and roll through using momentum to break the grip and recover half guard position
-- Turn aggressively into the attacker while pulling the arm free, reducing rotational angle and creating space to recover guard
+- Before the arm turns, bridge toward the trapped arm side and roll through using momentum to break the grip and recover half guard position
+- Before the arm turns, turn into the attacker while pulling the arm free, reducing rotational angle and creating space to recover guard
 
 
 </section>
@@ -298,7 +298,7 @@ Defending the Kimura from Quarter Guard demands early recognition and immediate 
 
 ### → [[Positions/Half Guard]]
 
-Bridge and roll when attacker overcommits weight to the finish, using their grip attachment against them to disrupt base and recover to half guard with improved defensive position
+Bridge and roll before the arm turns, when attacker overcommits weight to the finish, using their grip attachment against them to disrupt base and recover to half guard with improved defensive position
 
 
 
@@ -323,7 +323,7 @@ Bridge and roll when attacker overcommits weight to the finish, using their grip
 ### 3. Pulling straight back against the figure-four direction to escape
 
 - **Consequence**: Fighting directly against the figure-four leverage accelerates the internal rotation and can cause sudden shoulder injury before you can tap
-- **Correction**: Turn your body into the attacker or bridge toward the trapped arm to reduce the angle rather than pulling directly against the submission's mechanical advantage
+- **Correction**: Turn your body into the attacker or bridge toward the trapped arm to reduce the angle rather than pulling directly against the submission's mechanical advantage. Once the arm turns and you cannot stop it, tap
 
 ### 4. Using the free arm to push the attacker's body away instead of fighting the grip
 
@@ -350,7 +350,7 @@ Start with a completed figure-four grip and practice bridge timing, directional 
 Practice maintaining underhook attempts from quarter guard bottom while keeping wrist protected, developing the ability to pursue offensive options without creating kimura vulnerabilities
 
 **Live Defense Application** - Real-time recognition and defense under pressure
-Defend kimura attempts during live rolling from quarter guard bottom, integrating recognition, prevention, grip fighting, and escape into fluid defensive responses at realistic intensity
+Defend kimura attempts during live rolling from quarter guard bottom, integrating recognition, prevention, grip fighting, and escape into fluid defensive responses at realistic intensity. The attacker turns the arm slowly, and you tap as soon as you cannot stop it
 
 
 

@@ -87,7 +87,7 @@ description: "The Straight Ankle Lock pins their foot against your chest while y
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock",
-  "description": "The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent's foot against your chest and bridging your hips forward, finishing from Ashi Garami and legal at every IBJJF belt level.",
+  "description": "The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent's foot against your chest and bridging your hips forward, finishing from Ashi Garami.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -100,7 +100,7 @@ description: "The Straight Ankle Lock pins their foot against your chest while y
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What is the Straight Ankle Lock?", "acceptedAnswer": { "@type": "Answer", "text": "The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent\u0027s foot against your chest and bridging your hips forward, finishing from Ashi Garami and legal at every IBJJF belt level." } },
+    { "@type": "Question", "name": "What is the Straight Ankle Lock?", "acceptedAnswer": { "@type": "Answer", "text": "The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent\u0027s foot against your chest and bridging your hips forward, finishing from Ashi Garami." } },
     { "@type": "Question", "name": "What positions can you finish the Straight Ankle Lock from?", "acceptedAnswer": { "@type": "Answer", "text": "You can finish the Straight Ankle Lock from Straight Ankle Lock Control." } },
     { "@type": "Question", "name": "Is the Straight Ankle Lock dangerous?", "acceptedAnswer": { "@type": "Answer", "text": "Straight Ankle Lock targets the Ankle joint, Achilles tendon, and foot ligaments. Primary risk: Ankle sprain or ligament damage. Tap early and release immediately on the tap." } }
   ]
@@ -112,7 +112,7 @@ description: "The Straight Ankle Lock pins their foot against your chest while y
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent's foot against your chest and bridging your hips forward, finishing from Ashi Garami and legal at every IBJJF belt level.**
+**The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent's foot against your chest and bridging your hips forward, finishing from Ashi Garami.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Ankle Lock</span>
@@ -125,7 +125,7 @@ description: "The Straight Ankle Lock pins their foot against your chest while y
 </aside>
 <section id="overview" class="content-section">
 
-The Straight Ankle Lock (also called Straight Footlock) is the most fundamental lower body submission in Brazilian Jiu-Jitsu, targeting the ankle joint through hyperextension while controlling the leg in Ashi Garami or similar entanglement positions. Unlike heel hooks which attack multiple planes, the straight ankle lock creates a single-axis pressure on the ankle, making it the safest entry point for leg lock training and the foundational technique from which all other lower body attacks develop. The submission works by securing the opponent's foot in your armpit, creating a fulcrum point with your forearm across the top of the foot, then extending your hips forward while pulling back on the foot to create hyperextension of the ankle. The straight ankle lock is legal at all belt levels in IBJJF competition (unlike heel hooks and most knee attacks), making it an essential tool for competitors and a critical defensive skill for all practitioners. When properly applied, the submission creates progressive pressure that allows training partners to recognize the danger and tap before injury occurs, though the ankle joint can be compromised rapidly if excessive force is applied. The technique's effectiveness lies in proper leg control, hip positioning, and the relationship between your chest and the opponent's knee line—control these elements and the finish becomes inevitable regardless of the opponent's defensive efforts.
+The Straight Ankle Lock (also called Straight Footlock) is the most fundamental lower body submission in Brazilian Jiu-Jitsu, targeting the ankle joint through hyperextension while controlling the leg in Ashi Garami or similar entanglement positions. Unlike heel hooks which attack multiple planes, the straight ankle lock creates a single-axis pressure on the ankle, making it the safest entry point for leg lock training and the foundational technique from which all other lower body attacks develop. The submission works by securing the opponent's foot in your armpit, creating a fulcrum point with your forearm across the top of the foot, then extending your hips forward while pulling back on the foot to create hyperextension of the ankle. From 1 January 2027 the IBJJF allows the straight ankle lock only from blue belt and from the Adult division (18 years) up; kneebars and toe holds come only at brown belt. That makes it an essential tool for competitors and a critical defensive skill for all practitioners. When properly applied, the submission creates progressive pressure that allows training partners to recognize the danger and tap before injury occurs, though the ankle joint can be compromised rapidly if excessive force is applied. The technique's effectiveness lies in proper leg control, hip positioning, and the relationship between your chest and the opponent's knee line—control these elements and the finish becomes inevitable regardless of the opponent's defensive efforts.
 
 </section>
 

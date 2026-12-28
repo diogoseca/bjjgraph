@@ -45,7 +45,7 @@ const MUTANTS = [
     // (v1.416.3: the journey drags the page back before it reaches, so the refusal shows at the first drag)
     tests: [["a finger on the card reaches every answer of a taken-up question.*390x631", "a finger on the card moves the page"]] },
   { name: "drill-excluded", file: "neural.js", why: "the reach seam ignores a catch's drill",
-    edit: t => once(t, /(_landView\([\w$]*\)\{(?:var [\w$,]+;)?let [\w$]+=this\._landQ,[\w$]+=this\._landEl;if\()/, '$1this._landMode==="defense"||', "drill-excluded"),
+    edit: t => once(t, /(_landView\([\w$,]*\)\{(?:var [\w$,]+;)?let [\w$]+=this\._landQ,[\w$]+=this\._landEl;if\()/, '$1this._landMode==="defense"||', "drill-excluded"),
     tests: [["the escape drill's card", "the drill keeps its clock"]] },
 ]
 

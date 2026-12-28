@@ -1255,9 +1255,9 @@
  },
  "Submissions/Achilles-Lock.html": {
   "canonical": "https://bjjgraph.org/Submissions/Achilles-Lock",
-  "content_floor": 4182,
-  "content_hash": "13233a451796343d7556d0682b2d8d090172de018ca54ee4c1e23db80c66a467",
-  "content_len": 4920,
+  "content_floor": 4225,
+  "content_hash": "b521e0716134aa6a564c959766b37ba0285726c890a23341a439f86591e8367e",
+  "content_len": 4971,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Submissions\", \"name\": \"Submissions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Submissions/Achilles-Lock\", \"name\": \"Achilles Lock\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"CollectionPage\", \"dateModified\": \"<volatile>\", \"datePublished\": \"<volatile>\", \"description\": \"The Achilles Lock wedges your forearm or wrist bone across their Achilles tendon. Extending your hips then compresses the tendon and overextends the ankle.\", \"image\": \"https://bjjgraph.org/static/og/submissions.jpg\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"BJJ Graph\", \"url\": \"https://bjjgraph.org\"}, \"name\": \"Achilles Lock\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BJJ Graph\", \"url\": \"https://bjjgraph.org\"}}",
@@ -1628,14 +1628,14 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "5268253d0ea533698c06fa97992948936b8e0fa8",
-   "capture_id": "21730c1f7e3b4f54bb60dcd14c6a7014",
+   "capture_git_head": "85b83be71e54a52da288c1df7ca91ce943cef9d9",
+   "capture_id": "27d867aa70484b6f82ab40b29bc4c318",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
    "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "16610dca8b1bee9301f8c4e7248ff12a779fa07d",
+   "content_tree": "6af898749f3ce3c939c7f1777309d98c7bb8ae90",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -1660,11 +1660,11 @@
    },
    "output_identity": {
     "files": 16350,
-    "sha256": "69093f7b723191429f2ab8deec0f6f198c54308d4a462d16e20c5397489bbc22"
+    "sha256": "c30f0a7e22352f85394fe69e54ced368ac45e3ffa466bc9de74c92667725c4ea"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-counter/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-counter-5268253d0/pr-counter-5268253d0"
+    "/home/user/bjj-orchestrator/qz/cap-errors/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-errors-85b83be71/pr-errors-85b83be71"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

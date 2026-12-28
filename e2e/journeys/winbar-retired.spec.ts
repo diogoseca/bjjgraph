@@ -272,6 +272,37 @@ for (const V of SIZES) {
       await noBar(page, j, "a roll, the next place")
     })
 
+    // A DECK THAT COMES IN HOLDS THE HAND'S REFRESHES BACK (`_residencyHold`, 250 ms after the last one), and the deal's own was one of
+    // them: the cards had their Win % and none was suggested until the hold was over. Read before any frame is drawn.
+    test(`a roll, a hand dealt while a deck comes in: the suggestion stands on it from the first (${V.width})`, async ({ page }) => {
+      const j = journey(page)
+      await landed(page, j)
+      const first = await winOnCards(page, j, "the first decision")
+      await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99])
+      const move = await page.evaluate(() => {
+        const w = window as W, a = w.__neural, deal = a.renderChoiceGroups
+        a.renderChoiceGroups = function (...x: unknown[]) {
+          this._residencyChanged()   // as the deck of the frame before leaves it
+          const r = deal.apply(this, x)
+          Promise.resolve().then(() => {
+            const own = [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')]
+            w.__wb3deal ??= { held: !!a._residencyHold, wins: own.filter((c) => /^\d+$/.test((c.querySelector("[data-choice-win]")?.textContent || "").trim())).length, n: own.length,
+              best: own.filter((c) => c.querySelector("[data-choice-recommended]")?.textContent).length }
+          })
+          return r
+        }
+        return (a.optionIdxs || []).map((i: number) => a.nodes[i].t).find((t: string) => t === "Mount to Knee on Belly") ?? null
+      })
+      expect(move, "premise: the hand deals a move to another position").toBeTruthy()
+      await j.pick(move!)
+      await j.nextHand(30000)
+      const deal = await page.evaluate(() => (window as W).__wb3deal)
+      expect(deal?.n, "premise: the next hand was dealt").toBeGreaterThan(0)
+      expect([deal.held, deal.wins], "premise: the deck's hold is on, and every card has its Win %").toEqual([true, deal.n])
+      expect(deal.best, "its suggested card says so before its first frame").toBe(1)
+      expect((await cards(page)).hand, "premise: it is another hand").not.toBe(first.hand)
+    })
+
     test(`a roll, after its end: no bar (${V.width})`, async ({ page }) => {
       const j = journey(page)
       await landed(page, j)

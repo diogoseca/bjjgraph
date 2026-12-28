@@ -67,7 +67,7 @@
       "Always ensure partner has clear tap access with at least one hand throughout the sequence",
       "Never hold the choke after partner taps or goes limp under any circumstances",
       "Beginners should practice only the positional transition and grip placement without applying choking pressure",
-      "Never use competition speed or full pressure in training—apply progressively and give time to tap"
+      "Never close the choke fast, neither in training nor in competition—apply progressively and give time to tap"
     ]
   },
   "from_positions": [
@@ -156,7 +156,7 @@
       "Walk hips toward the head in small incremental steps rather than one large movement that alerts the defender",
       "Thread the choking arm deep beneath the neck past the trachea before committing to the gable grip lock",
       "Lock the gable grip tight against your own chest at the jaw line to maximize bilateral carotid compression",
-      "Sprawl hips completely past the opponent's head and drop chest weight onto their shoulder line before squeezing",
+      "Sprawl hips completely past the opponent's head and lower chest weight slowly onto their shoulder line before squeezing",
       "Squeeze elbows together using chest and back muscles rather than pulling with arms to generate sustainable choking pressure"
     ],
     "setup_requirements": [
@@ -194,13 +194,13 @@
       {
         "step_number": 5,
         "action": "Complete the North-South Sprawl",
-        "description": "Sprawl your hips past the opponent's head while dropping your chest weight onto their shoulder line. Your body should arrive in line with theirs, facing the other way, with your head positioned near their far hip. Maintain the gable grip tight to your chest throughout the entire sprawl movement to prevent any gap between your arm and their neck that would relieve arterial compression.",
+        "description": "Sprawl your hips past the opponent's head while lowering your chest weight slowly onto their shoulder line. Your body should arrive in line with theirs, facing the other way, with your head positioned near their far hip. Maintain the gable grip tight to your chest throughout the entire sprawl movement to prevent any gap between your arm and their neck that would relieve arterial compression.",
         "timing": "1-2 seconds for the sprawl completion"
       },
       {
         "step_number": 6,
         "action": "Apply Finishing Squeeze",
-        "description": "Drive your elbows together toward each other while simultaneously dropping your shoulder weight downward and extending your hip sprawl further. The choke compresses both carotid arteries through the combined mechanics of arm squeeze, chest-to-shoulder pressure, and hip extension. Increase pressure progressively and smoothly over three to five seconds, giving your training partner time to recognize the choke and tap. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet.",
+        "description": "Drive your elbows together toward each other while lowering your shoulder weight slowly and extending your hip sprawl a little further. The choke compresses both carotid arteries through the combined mechanics of arm squeeze, chest-to-shoulder pressure, and hip extension. Increase pressure progressively and smoothly over three to five seconds, giving your training partner time to recognize the choke and tap. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds of progressive squeeze"
       },
       {
@@ -220,7 +220,7 @@
       {
         "counter": "Bridge and turn toward the choking arm",
         "effectiveness": "Medium",
-        "your_response": "Ride the bridge by widening your base and dropping hips heavier. Use their turning momentum to accelerate your hip walk toward north-south. Their turn often deepens your arm position rather than creating escape space.",
+        "your_response": "Ride the bridge by widening your base and dropping hips heavier. Use their turning momentum to accelerate your hip walk toward north-south. Their turn often deepens your arm position rather than creating escape space. Keep the arm in place without squeezing while they turn.",
         "targets_outcome": "Shoulder of Justice/Top"
       },
       {
@@ -232,7 +232,7 @@
       {
         "counter": "Pushing your head away with both hands to create space",
         "effectiveness": "Low",
-        "your_response": "Their hands on your head means their arms are extended and vulnerable. Maintain your threading arm position and use chest pressure to collapse their arm structure. Both arms on your head also means zero frame defense against the choke itself.",
+        "your_response": "Their hands on your head means their arms are extended and vulnerable. Maintain your threading arm position, turn your head off their hands and come forward slowly, so that their arms bend; never drop your weight onto straight arms. Both arms on your head also means zero frame defense against the choke itself.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -260,7 +260,7 @@
       {
         "error": "Pulling with arms rather than squeezing elbows together",
         "consequence": "Rapid arm fatigue from using biceps rather than chest muscles, plus inconsistent compression that allows blood flow past the choking surfaces",
-        "correction": "Squeeze elbows together using chest and back muscles while driving body weight downward through the arms for sustainable, bilateral compression"
+        "correction": "Squeeze elbows together using chest and back muscles while lowering your body weight slowly, and only until both sides of the neck are closed"
       },
       {
         "error": "Failing to sprawl hips completely past the opponent's head before squeezing",
@@ -287,17 +287,17 @@
       {
         "phase": "Phase 3: Finishing Pressure Development",
         "focus": "Gable grip lock, sprawl mechanics, and squeeze technique",
-        "description": "From an already-established North-South Choke position with grip locked, practice the sprawl and elbow squeeze finishing mechanics. Partner provides feedback on choke tightness and compression location. Focus on using body weight and elbow squeeze rather than arm pulling."
+        "description": "From an already-established North-South Choke position with grip locked, practice the sprawl and elbow squeeze finishing mechanics. Partner provides feedback on choke tightness and compression location. Focus on using body weight and elbow squeeze rather than arm pulling. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Full Chain with Progressive Resistance",
         "focus": "Complete sequence against live defense",
-        "description": "Execute the entire Shoulder of Justice to North-South Choke sequence against a partner providing 50-75% resistance. Partner attempts realistic defenses including frame insertion, bridging, and hip escape. Attacker must recognize defensive reactions and either adjust or reset to Shoulder of Justice."
+        "description": "Execute the entire Shoulder of Justice to North-South Choke sequence against a partner providing 50-75% resistance. Partner attempts realistic defenses including frame insertion, bridging, and hip escape. Attacker must recognize defensive reactions and either adjust or reset to Shoulder of Justice. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 5: Competition Simulation",
         "focus": "Decision-making under full resistance",
-        "description": "Timed rounds starting from Shoulder of Justice with full resistance. Practice deciding when to commit to the choke versus abandoning and returning to pressure control. Include transitions to alternative submissions when the choke is defended."
+        "description": "Timed rounds starting from Shoulder of Justice with full resistance. Practice deciding when to commit to the choke versus abandoning and returning to pressure control. Include transitions to alternative submissions when the choke is defended. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -348,7 +348,7 @@
       },
       {
         "question": "Why must you squeeze elbows together rather than pulling with your arms when finishing this choke?",
-        "answer": "Pulling with your arms engages the biceps and forearm flexors, which fatigue rapidly and produce inconsistent compression against the neck. Squeezing your elbows together toward each other activates the larger muscles of the chest and back, creating sustainable force that compresses both sides of the neck symmetrically. Additionally, the elbow squeeze maintains structural integrity of the gable grip, while pulling loosens the grip and allows the opponent to create space between your arm and their neck.",
+        "answer": "Pulling with your arms engages the biceps and forearm flexors, which fatigue rapidly and produce inconsistent compression against the neck. Squeezing your elbows together toward each other activates the larger muscles of the chest and back, creating sustainable force that compresses both sides of the neck symmetrically. Additionally, the elbow squeeze maintains structural integrity of the gable grip, while pulling loosens the grip and allows the opponent to create space between your arm and their neck. Squeeze slowly, and only until both sides of the neck are closed.",
         "safety_critical": false,
         "answer_line": "Squeeze elbows, use chest/back",
         "distractors": {
@@ -408,7 +408,7 @@
       },
       {
         "question": "In competition, when do you finish the choke versus returning to Shoulder of Justice control?",
-        "answer": "Commit to the finishing squeeze when your gable grip is locked at the jaw line and your hips have completely cleared past the opponent's head into the north-south position. If you have not secured a solid grip or your hips are still in transition, the choke is not yet viable and you should return to Shoulder of Justice pressure control. Maintaining the dominant positional control is more valuable than gambling on a low-percentage choke attempt with an incomplete setup.",
+        "answer": "Commit to the finishing squeeze when your gable grip is locked at the jaw line and your hips have completely cleared past the opponent's head into the north-south position. If you have not secured a solid grip or your hips are still in transition, the choke is not yet viable and you should return to Shoulder of Justice pressure control. Maintaining the dominant positional control is more valuable than gambling on a low-percentage choke attempt with an incomplete setup. Squeeze slowly in competition too, and hold once both sides of the neck are closed.",
         "safety_critical": false,
         "answer_line": "Grip locked, hips past head",
         "distractors": {
@@ -499,7 +499,7 @@
         "when_to_use": "When the arm has begun threading but the gable grip is not yet locked—turning your chin blocks the arm path",
         "targets_outcome": "Shoulder of Justice/Top",
         "if_successful": "Prevents the arm from deepening around the neck and stalls the choke attempt at an incomplete stage",
-        "risk": "Turning toward the attacker can expose your back if they abandon the choke and transition to back control"
+        "risk": "Turning toward the attacker can expose your back if they abandon the choke and transition to back control. Once the grip is locked, tap."
       },
       {
         "action": "Hip escape away during the attacker's weight shift toward your head",
@@ -513,7 +513,7 @@
         "when_to_use": "When the attacker has begun the hip walk but grip is not yet locked—use as a scramble initiator",
         "targets_outcome": "Shoulder of Justice/Top",
         "if_successful": "Disrupts the attacker's base and positioning, forcing a reset to side control or creating a scramble",
-        "risk": "If the bridge fails, you have expended significant energy and the attacker can re-establish position with better control"
+        "risk": "If the bridge fails, you have expended significant energy and the attacker can re-establish position with better control. Once the grip is locked, do not roll: tap."
       }
     ],
     "escape_paths": [
@@ -545,7 +545,7 @@
       {
         "error": "Panicking and making explosive random movements when the choke begins to tighten",
         "consequence": "Burns energy rapidly while creating openings that help the attacker settle into a tighter finishing position—the choke tightens on uncontrolled movement",
-        "correction": "Stay calm and focus on systematic frame insertion and hip escape rather than explosive bursts that accelerate your fatigue and improve the attacker's position"
+        "correction": "Stay calm and focus on systematic frame insertion and hip escape rather than explosive bursts that accelerate your fatigue and improve the attacker's position. Once the grip is locked, tap."
       },
       {
         "error": "Trapping your own arm inside the choke by reaching across your body to fight the grip",
@@ -576,7 +576,7 @@
         "answer_line": "Tap rapidly, early and often",
         "distractors": {
           "plausible": [
-            "Wait until the grip is set",
+            "Wait until it starts to hurt",
             "One firm signal is enough"
           ],
           "trap": [
@@ -601,7 +601,7 @@
       },
       {
         "question": "Why is panicking and making explosive movements particularly dangerous when defending this choke?",
-        "answer": "Explosive uncontrolled movements burn energy rapidly while creating openings that actually help the attacker settle into a tighter finishing position. The North-South Choke mechanically tightens on movement because thrashing creates gaps that the attacker fills with deeper arm positioning and heavier sprawl pressure. Calm, technical defense focused on frame insertion and timed hip escape is far more effective than explosive bursts that accelerate your fatigue and improve the attacker's finishing position.",
+        "answer": "Explosive uncontrolled movements burn energy rapidly while creating openings that actually help the attacker settle into a tighter finishing position. The North-South Choke mechanically tightens on movement because thrashing creates gaps that the attacker fills with deeper arm positioning and heavier sprawl pressure. Calm, technical defense focused on frame insertion and timed hip escape is far more effective than explosive bursts that accelerate your fatigue and improve the attacker's finishing position. Once the grip is locked, tap.",
         "safety_critical": false,
         "answer_line": "Movement tightens the choke",
         "distractors": {
@@ -644,7 +644,7 @@
       {
         "phase": "Phase 3: Integrated Defense with Hip Escape",
         "focus": "Combining recognition, framing, and hip escape into a complete defensive sequence",
-        "description": "Partner performs the full Shoulder of Justice to North-South Choke transition at 50-75% speed and resistance. Practice the complete defensive chain: recognize the cue, insert the frame, then hip escape to recover guard. Reset when defense succeeds or choke locks. Increase partner speed progressively."
+        "description": "Partner performs the full Shoulder of Justice to North-South Choke transition at 50-75% speed and resistance. Practice the complete defensive chain: recognize the cue, insert the frame, then hip escape to recover guard. Reset when defense succeeds or choke locks. Increase partner speed progressively. Only the entry gets faster: your partner does not squeeze, and you tap once the grip is locked."
       },
       {
         "phase": "Phase 4: Live Defense Under Pressure",

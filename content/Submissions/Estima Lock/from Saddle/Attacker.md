@@ -27,7 +27,7 @@ description: "A Saddle Estima Lock begins with a real heel hook threat. When the
     {
       "@type": "HowToStep",
       "name": "Threaten heel hook",
-      "text": "Attack the inside heel hook with genuine intent to force the opponent into heel-hiding defense. Reach for the heel with your inside hand while your outside hand controls the ankle. The threat must be real—a half-hearted attempt will not generate the committed defensive rotation you need to expose the foot.",
+      "text": "Take the inside heel hook grip in earnest, without turning the heel, to force the opponent into heel-hiding defense. Reach for the heel with your inside hand while your outside hand controls the ankle. The threat must be real—a half-hearted attempt will not generate the committed defensive rotation you need to expose the foot.",
       "position": 2
     },
     {
@@ -57,7 +57,7 @@ description: "A Saddle Estima Lock begins with a real heel hook threat. When the
     {
       "@type": "HowToStep",
       "name": "Monitor and adjust",
-      "text": "Throughout the finishing sequence, maintain awareness of your opponent's tap signals and defensive reactions. If the opponent begins rotating the foot within the trap, tighten the armpit seal and adjust your body angle to realign pressure. If they attempt to straighten their leg, use your Saddle entanglement to maintain the bend. Release immediately upon any tap signal.",
+      "text": "Throughout the finishing sequence, maintain awareness of your opponent's tap signals and defensive reactions. If the opponent begins rotating the foot within the trap, stop extending, tighten the armpit seal and adjust your body angle. Go on slowly only when the foot lies still. If they attempt to straighten their leg, use your Saddle entanglement to maintain the bend. Release immediately upon any tap signal.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "A Saddle Estima Lock begins with a real heel hook threat. When the
       "name": "They rotate the foot inside your armpit trap — what grip adjustment stops it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tighten the elbow against your ribs to eliminate any rotational space within the armpit trap, engaging your lat and pectoral muscles to compress the gap. Use your free hand to control the opponent's toes or the ball of the foot, preventing them from spinning the foot inside your grip. You can also adjust your body angle slightly to realign dorsiflexion pressure with the opponent's new foot orientation. The priority is maintaining the armpit seal—if the foot can rotate freely inside the trap, finishing pressure dissipates regardless of how much force you apply."
+        "text": "Tighten the elbow against your ribs to eliminate any rotational space within the armpit trap, engaging your lat and pectoral muscles to compress the gap. Use your free hand to control the opponent's toes or the ball of the foot, preventing them from spinning the foot inside your grip. You can also adjust your body angle slightly to the opponent's new foot orientation. Stop extending while the foot turns, and go on slowly once it lies still. The priority is maintaining the armpit seal—if the foot can rotate freely inside the trap, finishing pressure dissipates regardless of how much force you apply."
       }
     }
   ]
@@ -293,12 +293,12 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 <p class="section-subtitle">How do you execute Estima Lock from Saddle step by step?</p>
 
 1. **Confirm Saddle control**: Verify your Saddle leg entanglement is secure with perpendicular alignment, active hip pressure into the trapped leg, and inside position between the opponent's legs. Your legs should form a tight configuration that the opponent cannot easily clear. Do not proceed until positional control is confirmed. (Timing: Continuous—maintain throughout entire sequence)
-2. **Threaten heel hook**: Attack the inside heel hook with genuine intent to force the opponent into heel-hiding defense. Reach for the heel with your inside hand while your outside hand controls the ankle. The threat must be real—a half-hearted attempt will not generate the committed defensive rotation you need to expose the foot. (Timing: 2-4 seconds of sustained heel hook pressure)
+2. **Threaten heel hook**: Take the inside heel hook grip in earnest, without turning the heel, to force the opponent into heel-hiding defense. Reach for the heel with your inside hand while your outside hand controls the ankle. The threat must be real—a half-hearted attempt will not generate the committed defensive rotation you need to expose the foot. (Timing: 2-4 seconds of holding the heel grip, without turning it)
 3. **Recognize foot exposure**: As the opponent rotates their knee inward and flexes their ankle to hide the heel, the dorsal surface of the foot rotates upward and toward your body. This is your trigger—the top of the foot and toes are now accessible while the heel is protected. Do not hesitate at this recognition point; the window is time-sensitive. (Timing: Immediate recognition—less than 1 second decision)
 4. **Capture the foot**: Release the heel hook grip and reach over the top of the opponent's foot with your near-side arm. Thread your arm over the dorsal foot surface so the foot seats into the crook of your elbow and armpit. Your other hand maintains ankle control throughout this transition to prevent the opponent from retracting the foot during the grip change. (Timing: 1-2 seconds—smooth continuous motion, not a grab)
 5. **Seal the armpit trap**: Close your elbow tight against your ribs to eliminate all space between your arm and body, locking the foot in the armpit. The foot should be completely immobilized with the toes pointing toward your chest and the sole of the foot facing upward. Squeeze your lat and pectoral muscles to create a structural clamp rather than relying on grip strength alone. (Timing: 1 second to close and verify the seal)
 6. **Apply finishing pressure**: With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, and at firm resistance hold there and wait for the tap. Use your free hand to control the toes, not to add force. (Timing: 5-7 seconds minimum—NEVER rush the finish)
-7. **Monitor and adjust**: Throughout the finishing sequence, maintain awareness of your opponent's tap signals and defensive reactions. If the opponent begins rotating the foot within the trap, tighten the armpit seal and adjust your body angle to realign pressure. If they attempt to straighten their leg, use your Saddle entanglement to maintain the bend. Release immediately upon any tap signal. (Timing: Continuous monitoring until tap or release)
+7. **Monitor and adjust**: Throughout the finishing sequence, maintain awareness of your opponent's tap signals and defensive reactions. If the opponent begins rotating the foot within the trap, stop extending, tighten the armpit seal and adjust your body angle. Go on slowly only when the foot lies still. If they attempt to straighten their leg, use your Saddle entanglement to maintain the bend. Release immediately upon any tap signal. (Timing: Continuous monitoring until tap or release)
 
 
 </section>
@@ -323,7 +323,7 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 <p class="section-subtitle">How might your opponent defend against Estima Lock from Saddle?</p>
 
 - **Pulling foot free before armpit grip is sealed** (Effectiveness: High) - Your Response: Maintain ankle control with your non-gripping hand throughout the transition so the foot cannot be fully retracted. If the foot slips free, immediately re-threaten the heel hook to restart the dilemma cycle rather than chasing the foot. → Leads to [[Positions/Ashi Garami/Saddle]]
-- **Rotating body to face attacker during grip transition** (Effectiveness: Medium) - Your Response: Increase hip pressure with your Saddle entanglement to resist the rotation. If the opponent partially turns in, ride the rotation while adjusting your angle to maintain perpendicular alignment. Their turn often tightens the leg entanglement rather than loosening it when hip pressure is maintained. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Rotating body to face attacker during grip transition** (Effectiveness: Medium) - Your Response: Increase hip pressure with your Saddle entanglement to resist the rotation. If the opponent partially turns in, ride the rotation with no pressure on the heel or the foot, and adjust your angle to maintain perpendicular alignment. Their turn often tightens the leg entanglement rather than loosening it when hip pressure is maintained. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Framing on attacker's hip with free leg to create distance** (Effectiveness: Medium) - Your Response: Use your top leg to control or pin the opponent's free leg before initiating the Estima Lock transition. If the frame is already established, strip it with your free hand before committing to the foot capture. Never attempt to capture the foot while an active hip frame is pushing you away. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Counter-sweep during grip transition when attacker's base is compromised** (Effectiveness: Low) - Your Response: Maintain heavy hip pressure and low center of gravity during the grip change. The transition should not require you to sit up or shift your weight significantly. If you feel your base destabilizing, abort the Estima Lock attempt and re-secure Saddle control before trying again. → Leads to [[Positions/Closed Guard]]
 
@@ -343,7 +343,7 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 
 ### 2. Using isolated arm strength to generate finishing pressure instead of back extension
 
-- **Consequence**: Insufficient breaking force that fatigues your arms quickly, allowing the opponent to outlast the attempt and eventually escape
+- **Consequence**: Too little pressure, and your arms tire quickly, allowing the opponent to outlast the attempt and eventually escape
 - **Correction**: Generate pressure through back extension and lat engagement. Your body weight and posterior chain muscles provide far more sustainable force than your arms alone.
 
 ### 3. Leaving space between the foot and armpit when closing the trap
@@ -359,7 +359,7 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 ### 5. Applying pressure explosively or jerking the foot into dorsiflexion
 
 - **Consequence**: Causes sudden injury to training partner's Lisfranc joint or ankle ligaments before they can tap, potentially resulting in serious structural damage requiring surgical repair
-- **Correction**: Apply pressure over a minimum of five to seven seconds with gradual increase. Maintain verbal communication with partner during all training applications.
+- **Correction**: Apply pressure over a minimum of five to seven seconds with gradual increase, in competition too, and stop at the first firm resistance. Maintain verbal communication with partner during all training applications.
 
 ### 6. Losing perpendicular alignment during the grip transition phase
 
@@ -377,19 +377,19 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 <p class="section-subtitle">How do you train Estima Lock from Saddle (Attacker)?</p>
 
 **Phase 1: Grip Mechanics Isolation** - Developing the armpit trap and finishing pressure without positional complexity
-Partner presents their foot from a static seated position. Practice capturing the foot in the armpit, sealing the elbow, and applying slow dorsiflexion pressure through back extension. Focus on eliminating all space in the trap and generating pressure through body mechanics rather than arm strength. Drill 20 repetitions per side.
+Partner presents their foot from a static seated position. Practice capturing the foot in the armpit, sealing the elbow, and applying slow dorsiflexion pressure through back extension, only up to the first firm resistance. Focus on eliminating all space in the trap and generating pressure through body mechanics rather than arm strength. Drill 20 repetitions per side.
 
 **Phase 2: Transition Drilling from Saddle** - Connecting the heel hook threat to the Estima Lock capture in a fluid sequence
-Start in established Saddle position. Threaten the heel hook, partner hides the heel, transition to Estima Lock capture. Partner provides no resistance beyond the initial heel hide. Focus on maintaining leg entanglement throughout the grip change and recognizing the foot exposure window. Drill until the transition feels like one continuous movement.
+Start in established Saddle position. Threaten the heel hook with the grip alone, partner hides the heel, transition to Estima Lock capture. Partner provides no resistance beyond the initial heel hide. Focus on maintaining leg entanglement throughout the grip change and recognizing the foot exposure window. Drill until the transition feels like one continuous movement.
 
 **Phase 3: Graduated Resistance Training** - Executing the complete sequence against progressive defensive reactions
-Partner adds specific defensive responses incrementally: first foot retraction attempts, then hip frames, then body rotation, then combinations. Work through each counter systematically before increasing resistance level. Emphasize maintaining Saddle control as the non-negotiable foundation that enables the submission.
+Partner adds specific defensive responses incrementally: first foot retraction attempts, then hip frames, then body rotation, then combinations. Stop extending whenever the foot or the body turns. Work through each counter systematically before increasing resistance level. Emphasize maintaining Saddle control as the non-negotiable foundation that enables the submission.
 
 **Phase 4: Live Positional Sparring** - Integrating the Estima Lock into complete Saddle attacking systems with full resistance
-Begin rounds in Saddle position with full resistance from partner. Flow between heel hook threats and Estima Lock attempts based on defensive reactions. Include resets when position is lost and work on re-establishing Saddle to attempt again. Track submission completion rate and identify recurring failure points for targeted drilling.
+Begin rounds in Saddle position with full resistance from partner. Flow between heel hook threats and Estima Lock attempts based on defensive reactions. Include resets when position is lost and work on re-establishing Saddle to attempt again. Track submission completion rate and identify recurring failure points for targeted drilling. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 **Phase 5: Competition Simulation** - Executing the Estima Lock under time pressure and fatigue with full resistance
-Start from standing or guard positions with the goal of reaching Saddle and finishing with the Estima Lock. Include timed rounds, fatigue protocols, and opponents who are specifically trained to defend leg locks. Develop the ability to recognize when the Estima Lock opportunity presents itself organically during scrambles and transitions.
+Start from standing or guard positions with the goal of reaching Saddle and finishing with the Estima Lock. Include timed rounds, fatigue protocols, and opponents who are specifically trained to defend leg locks. Develop the ability to recognize when the Estima Lock opportunity presents itself organically during scrambles and transitions. The finish is no faster under the clock.
 
 
 

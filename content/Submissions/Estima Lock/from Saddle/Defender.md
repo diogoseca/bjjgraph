@@ -33,7 +33,7 @@ description: "Defend against the Estima Lock from Saddle with early recognition 
     {
       "@type": "HowToStep",
       "name": "Counter-sweep during compromised grip transition",
-      "text": "When the attacker's base is momentarily compromised during the grip change between heel hook and Estima Lock If successful: Reverses the position entirely, escaping both the Saddle and the submission threat",
+      "text": "When the attacker's base is momentarily compromised during the grip change between heel hook and Estima Lock, and nobody holds your heel or your foot If successful: Reverses the position entirely, escaping both the Saddle and the submission threat",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Defend against the Estima Lock from Saddle with early recognition 
       "name": "When should you tap to the Estima Lock from Saddle to prevent serious injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping or sharp pain in the midfoot or ankle, or your foot is bent beyond its normal range, you are late: tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation."
+        "text": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed. Do not wait for the back extension or for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping or sharp pain in the midfoot or ankle, or your foot is bent beyond its normal range, you are late: tap instantly. Always err toward early tapping, in competition too: a foot injury takes weeks or months of rehabilitation."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend against the Estima Lock from Saddle with early recognition 
       "name": "What defenses do you have during the grip transition to the Estima Lock from Saddle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the grip transition, actively pull your foot back toward your body while flexing your ankle to make the foot difficult to capture in the armpit. Use your free leg to frame on the attacker's hip, pushing them away to extend the distance between your foot and their armpit. You can also rotate your foot to prevent it from seating properly in the armpit trap. If these fail and the foot is partially captured, fight the elbow closure with both hands before the lock is fully sealed—once the armpit trap is complete, defensive options diminish dramatically."
+        "text": "During the grip transition, actively pull your foot back toward your body while flexing your ankle to make the foot difficult to capture in the armpit. Use your free leg to frame on the attacker's hip, pushing them away to extend the distance between your foot and their armpit. You can also rotate your foot to prevent it from seating properly in the armpit trap. If these fail and the foot is partially captured, fight the elbow closure with both hands before the lock is fully sealed—once the armpit trap is complete, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the Estima Lock from Saddle with early recognition 
       "name": "What is the most dangerous defensive mistake when caught in an Estima Lock from Saddle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most dangerous error is pulling your leg explosively toward your body while the foot is trapped in the attacker's armpit. This generates kinetic energy that the attacker's body position converts directly into breaking force on your foot and ankle joints. The explosive pull can cause the submission to reach injury threshold faster than either you or your training partner can react. Instead, push the attacker's body away from you to create space, or work to free the foot from the armpit trap through controlled rotation and systematic grip fighting."
+        "text": "The most dangerous error is pulling your leg explosively toward your body while the foot is trapped in the attacker's armpit. This generates kinetic energy that the attacker's body position converts directly into breaking force on your foot and ankle joints. The explosive pull can cause the submission to reach injury threshold faster than either you or your training partner can react. While the elbow is still open, frame on their hip and work the foot out slowly. Once the elbow is closed, hold still and tap."
       }
     }
   ]
@@ -223,7 +223,7 @@ The Estima Lock is particularly dangerous because the Lisfranc joint and ankle l
 
 ### 3. Counter-sweep during compromised grip transition
 
-- **When to use**: When the attacker's base is momentarily compromised during the grip change between heel hook and Estima Lock
+- **When to use**: When the attacker's base is momentarily compromised during the grip change between heel hook and Estima Lock, and nobody holds your heel or your foot
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reverses the position entirely, escaping both the Saddle and the submission threat
 - **Risk**: High-risk option that can tighten the Saddle entanglement if the sweep fails
@@ -247,7 +247,7 @@ The Estima Lock is particularly dangerous because the Lisfranc joint and ankle l
 
 - Retract foot during grip transition before armpit trap is sealed, then work standard Saddle escape sequence
 - Frame on attacker's hip with free leg to create distance, then extract trapped leg through systematic Saddle escape
-- Counter-sweep during attacker's compromised base to reverse position entirely
+- Before the foot is caught, counter-sweep during attacker's compromised base to reverse position entirely
 
 
 </section>
@@ -264,7 +264,7 @@ Retract the foot during the attacker's grip transition window before the armpit 
 
 ### → [[Positions/Closed Guard]]
 
-Execute a counter-sweep when the attacker's base is compromised during the grip change, reversing the position and escaping both the Saddle and the Estima Lock simultaneously
+Execute a counter-sweep when the attacker's base is compromised during the grip change and your foot is still free, reversing the position and escaping both the Saddle and the Estima Lock simultaneously
 
 
 
@@ -279,7 +279,7 @@ Execute a counter-sweep when the attacker's base is compromised during the grip 
 ### 1. Pulling the trapped leg explosively toward your body while the foot is captured in the armpit
 
 - **Consequence**: Generates kinetic energy that the attacker's body position converts directly into dorsiflexion force on the foot and ankle, potentially causing Lisfranc joint damage faster than either person can react
-- **Correction**: Push the attacker's body away from you with hip frames and free leg rather than pulling your leg toward you. Create space by moving them, not by moving your trapped limb.
+- **Correction**: Once the foot is captured and the elbow is closed, hold still and tap. Before that, push the attacker's body away from you with hip frames and free leg rather than pulling your leg toward you. Create space by moving them, not by moving your trapped limb.
 
 ### 2. Ignoring the grip transition and only reacting once dorsiflexion pressure is applied
 
@@ -294,7 +294,7 @@ Execute a counter-sweep when the attacker's base is compromised during the grip 
 ### 4. Waiting to feel pain before tapping to the Estima Lock
 
 - **Consequence**: The Lisfranc joint can sustain ligament tears and even fractures with minimal pain warning before structural failure, resulting in severe injury that may require surgical intervention
-- **Correction**: Tap based on positional indicators—once the foot is sealed in the armpit and back extension begins, the submission is mechanically sound. Tap when you recognize you cannot escape, not when you feel pain.
+- **Correction**: Tap based on positional indicators—once the foot is sealed in the armpit and the elbow is closed, tap. Do not wait for the back extension, and never for pain.
 
 
 
@@ -307,16 +307,16 @@ Execute a counter-sweep when the attacker's base is compromised during the grip 
 <p class="section-subtitle">How do you train defense against Estima Lock from Saddle?</p>
 
 **Phase 1: Recognition Drilling** - Developing the ability to identify the Estima Lock setup in real-time
-Partner alternates between genuine heel hook attacks and Estima Lock transitions from Saddle. Defender calls out which attack is being set up as soon as they recognize the grip change. No escaping—focus purely on recognition speed and accuracy until identification is reflexive.
+Partner alternates between the heel hook grip, without turning the heel, and the Estima Lock grip from Saddle. Defender calls out which attack is being set up as soon as they recognize the grip change. No escaping—focus purely on recognition speed and accuracy until identification is reflexive.
 
 **Phase 2: Defensive Response Training** - Building specific defensive reactions to the Estima Lock grip transition
-Partner sets up the Estima Lock at reduced speed. Defender practices foot retraction during the grip transition, hip framing with the free leg, and foot rotation to prevent the armpit seal. Work each defense in isolation before combining them. Partner provides feedback on timing and effectiveness.
+Partner sets up the Estima Lock at reduced speed and stops before extending the back. Defender practices foot retraction during the grip transition, hip framing with the free leg, and foot rotation to prevent the armpit seal. Work each defense in isolation before combining them. Partner provides feedback on timing and effectiveness.
 
 **Phase 3: Graduated Live Defense** - Defending the complete Estima Lock attack sequence with increasing resistance
-Start in Saddle with partner attacking at fifty percent speed and intensity. Defender applies the full defensive sequence: recognize, retract, frame, escape. Partner gradually increases speed and adds finishing pressure as the defender demonstrates competence at each level. Include tap training to reinforce early tap habits.
+Start in Saddle with partner attacking at fifty percent speed and intensity. Defender applies the full defensive sequence: recognize, retract, frame, escape. Partner gradually increases the speed of the grip change, never of the finish, as the defender demonstrates competence at each level. Tap as soon as the foot is sealed in the armpit.
 
 **Phase 4: Full Positional Sparring** - Integrating Estima Lock defense into complete Saddle escape systems
-Full resistance rounds starting in Saddle. Defender must manage the complete submission dilemma between heel hook and Estima Lock while working systematic Saddle escapes. Track escape success rate and identify which phase of the defense breaks down most frequently for targeted improvement.
+Full resistance rounds starting in Saddle. The finish stays slow, and you tap as soon as the foot is sealed. Defender must manage the complete submission dilemma between heel hook and Estima Lock while working systematic Saddle escapes. Track escape success rate and identify which phase of the defense breaks down most frequently for targeted improvement.
 
 
 

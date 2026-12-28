@@ -65,7 +65,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the choke - apply smooth progressive pressure only",
-      "Never use competition speed in training rolls",
+      "Never finish fast, neither in training rolls nor in competition",
       "Always maintain communication with training partner",
       "Never continue pressure after tap signal",
       "Beginners must drill truck position control before attempting finish",
@@ -140,7 +140,7 @@
     },
     {
       "variation_name": "Twister Fake to Bow and Arrow",
-      "description": "Initiate the twister setup by controlling the opponent's far arm and beginning spinal rotation. When the opponent fights the arm control by pulling the arm free and tucking, immediately redirect to the collar grip that their defensive movement has exposed. The twister threat forces them to bring hands low, opening the neck.",
+      "description": "Initiate the twister setup by controlling the opponent's far arm, without turning the spine. When the opponent fights the arm control by pulling the arm free and tucking, immediately redirect to the collar grip that their defensive movement has exposed. The twister threat forces them to bring hands low, opening the neck.",
       "when_to_use": "Against opponents who have strong twister defense but neglect collar protection when defending lower body threats."
     },
     {
@@ -190,13 +190,13 @@
       {
         "step_number": 4,
         "action": "Release the figure-four and climb to back control",
-        "description": "With the collar locked, release the truck figure-four and climb your hips up the opponent's back, threading both hooks in and locking a seatbelt over the shoulder and under the armpit. The truck only opened the door; the bow and arrow is a back-control finish, so you must abandon the perpendicular entanglement to reach genuine back mount with your chest sealed to their upper back. Keep the collar grip the entire climb so the choke stays primed as you arrive on the back.",
+        "description": "With the collar locked, release the truck figure-four and climb your hips up the opponent's back, threading both hooks in and locking a seatbelt over the shoulder and under the armpit. The truck only opened the door; the bow and arrow is a back-control finish, so you must abandon the perpendicular entanglement to reach genuine back mount with your chest sealed to their upper back. Keep the collar grip closed the entire climb, but do not pull on it.",
         "timing": "2-3 seconds for the climb to back control"
       },
       {
         "step_number": 5,
         "action": "Take the far-leg hand grip and create the bow shape",
-        "description": "From back control, reach your free hand down and grip the opponent's far pant leg or hip: this hand grip is the bow's far-leg anchor, supplying the lower-body force vector that the truck entanglement never could. Fall back to the choking-arm side, swing your hips out, and stretch your torso away while pulling the collar toward your hip and driving the hand-gripped far leg the opposite direction. The opponent's body stretches between the collar pull and the hand-gripped leg, creating the characteristic bow-and-arrow shape.",
+        "description": "From back control, reach your free hand down and grip the opponent's far pant leg or hip: this hand grip is the bow's far-leg anchor, supplying the lower-body force vector that the truck entanglement never could. Fall back to the choking-arm side with the collar grip closed and without pulling on it. When you both lie on your side, swing your hips out and slowly stretch your torso away while pulling the collar toward your hip and driving the hand-gripped far leg the opposite direction. The opponent's body stretches between the collar pull and the hand-gripped leg, creating the characteristic bow-and-arrow shape. Stretch only until the slack is gone: the finish is the next step.",
         "timing": "2-3 seconds for the grip and stretch"
       },
       {
@@ -234,7 +234,7 @@
       {
         "counter": "Opponent clears boot pressure and begins untangling legs",
         "effectiveness": "High",
-        "your_response": "If you have the collar grip established, commit immediately to the finish before leg control is fully lost. If the collar grip is not yet deep enough, abandon the bow and arrow and transition to back control by inserting hooks before they fully escape the entanglement.",
+        "your_response": "If you have the collar grip established, release the legs yourself and climb to back control at once, without pulling on the collar; the finish comes there, slowly. If the collar grip is not yet deep enough, abandon the bow and arrow and transition to back control by inserting hooks before they fully escape the entanglement.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -279,17 +279,17 @@
       {
         "phase": "Phase 2: Full Sequence Drill",
         "focus": "Complete attack chain from truck to finished choke",
-        "description": "Drill the entire sequence with a compliant partner: establish truck, assess collar, feed grip, lock collar, release the figure-four and climb to back control with seatbelt and hooks, take the far-leg hand grip, extend for the bow shape, and apply progressive pressure. Emphasize the clean handoff from truck entry to back-control finish. Ten full repetitions per side."
+        "description": "Drill the entire sequence with a compliant partner: establish truck, assess collar, feed grip, lock collar, release the figure-four and climb to back control with seatbelt and hooks, take the far-leg hand grip, extend for the bow shape, and apply progressive pressure. Emphasize the clean handoff from truck entry to back-control finish. Ten full repetitions per side. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 3: Dilemma Chain Integration",
         "focus": "Using twister and calf slicer threats to open collar access",
-        "description": "Partner provides moderate resistance focusing on collar defense. Practice threatening the twister to draw hands low, then transitioning to the collar grip. Alternate with calf slicer threats. Develop recognition of when the collar is open based on the opponent's defensive posture."
+        "description": "Partner provides moderate resistance focusing on collar defense. Practice threatening the twister to draw hands low, then transitioning to the collar grip. Alternate with calf slicer threats. Develop recognition of when the collar is open based on the opponent's defensive posture. Only the grips of the twister and the calf slicer are taken: nobody turns the spine or presses on the calf."
       },
       {
         "phase": "Phase 4: Progressive Resistance Sparring",
-        "focus": "Full-speed execution against increasing defensive pressure",
-        "description": "Positional sparring starting in established truck. Top player works the full submission chain including bow and arrow, while bottom player increases resistance from 50% to full effort. Focus on maintaining position when the choke stalls and transitioning between attacks based on defensive reactions."
+        "focus": "Execution against increasing defensive pressure, with a slow finish",
+        "description": "Positional sparring starting in established truck. Top player works the full submission chain including bow and arrow, while bottom player increases resistance from 50% to full effort. Focus on maintaining position when the choke stalls and transitioning between attacks based on defensive reactions. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -325,7 +325,7 @@
       },
       {
         "question": "In the Truck, they strip your collar grip with both hands — what does that open up?",
-        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by folding the trapped leg over your shin while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
+        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and starting the twister slowly, or attack the calf slicer by folding the trapped leg over your shin while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
         "safety_critical": false,
         "answer_line": "Attack twister or calf slicer",
         "distractors": {
@@ -464,7 +464,7 @@
         "when_to_use": "When the opponent has established the collar grip but has not yet begun the extension phase. Use both hands to strip the collar grip before the opposing-force mechanism activates.",
         "targets_outcome": "Truck/Top",
         "if_successful": "Collar grip is broken and the immediate choke threat is neutralized. You return to standard truck bottom defense.",
-        "risk": "Committing both hands to the collar strip leaves you completely vulnerable to calf slicer and twister. The attacker may release the collar and immediately attack the now-undefended lower body."
+        "risk": "Committing both hands to the collar strip leaves you completely vulnerable to calf slicer and twister. The attacker may release the collar and immediately attack the now-undefended lower body. If the grip does not open before the extension closes both sides of your neck, tap."
       },
       {
         "action": "Boot clearing and hip escape combination",
@@ -477,7 +477,7 @@
     "escape_paths": [
       "Granby roll during collar grip transition to escape truck and recover to open guard or closed guard",
       "Two-on-one collar strip followed by immediate boot clearing and hip escape to half guard",
-      "Forward roll using trapped leg as pivot to end in deep half guard when lower body escape is blocked"
+      "Before the collar grip is deep, forward roll using trapped leg as pivot to end in deep half guard when lower body escape is blocked"
     ],
     "favorable_outcomes": [
       {
@@ -508,7 +508,7 @@
       {
         "error": "Panicking and using explosive energy to fight the choke rather than defending systematically",
         "consequence": "Rapid exhaustion within 15-20 seconds leaves you unable to execute any meaningful escape, and the attacker simply waits for you to tire before finishing the choke at will.",
-        "correction": "Breathe calmly and work systematically: chin tuck, collar fight, boot clear, escape. Save explosive energy for the moment an escape opportunity presents itself."
+        "correction": "Breathe calmly and work systematically: chin tuck, collar fight, boot clear, escape. Save explosive energy for the moment an escape opportunity presents itself. Once both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -597,17 +597,17 @@
       {
         "phase": "Phase 2: Escape Timing from Truck",
         "focus": "Executing granby roll and hip escape during grip transitions",
-        "description": "Partner establishes truck and attempts the collar grip at moderate speed. Defender practices identifying the transition window and executing the granby roll or hip escape when control is reduced during the grip change. Partner provides 50% resistance."
+        "description": "Partner establishes truck and attempts the collar grip at moderate speed. Defender practices identifying the transition window and executing the granby roll or hip escape when control is reduced during the grip change. Partner provides 50% resistance. The partner holds the collar loosely while you roll."
       },
       {
         "phase": "Phase 3: Full Defense Under Pressure",
         "focus": "Complete defensive sequence against committed bow and arrow attacks",
-        "description": "Positional sparring from truck bottom against a partner working the full bow and arrow attack. Defender practices the complete defensive sequence: collar prevention, grip strip, boot clearing, and escape execution. Resistance increases from 50% to full effort over multiple rounds."
+        "description": "Positional sparring from truck bottom against a partner working the full bow and arrow attack. Defender practices the complete defensive sequence: collar prevention, grip strip, boot clearing, and escape execution. Resistance increases from 50% to full effort over multiple rounds. Tap as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Phase 4: Multi-Threat Defense Integration",
         "focus": "Defending bow and arrow within the context of all truck threats",
-        "description": "Partner alternates between twister, calf slicer, and bow and arrow from truck. Defender must read which attack is coming and adjust defensive priorities accordingly. Develops the split-attention awareness needed to survive the truck's multi-threat system."
+        "description": "Partner alternates between twister, calf slicer, and bow and arrow from truck. Defender must read which attack is coming and adjust defensive priorities accordingly. Develops the split-attention awareness needed to survive the truck's multi-threat system. The partner only takes the grips of the twister and the calf slicer: no spine is turned and no calf is pressed."
       }
     ],
     "clips": [

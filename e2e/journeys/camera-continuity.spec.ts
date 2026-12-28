@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 import { seatsWithoutVideos } from "../decks";
+import { lightRule, movesOf, walk } from "../exchange-walk";
 
 /**
  * THE CAMERA GLIDES, AND IT FRAMES WHAT YOU CAN SEE (v1.219.0).
@@ -364,10 +365,9 @@ for (const viewport of VIEWPORTS) {
       await j.land("Mount Top");
       await seedFilm(page, "Side Control|Top");   // the landing's film row mounts WITH it: predictable
       await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99]);
-      // GIFT WRAP BY NAME (v1.431.0): it was the first move of this hand, and is what this journey has always played. NOT COVERED, and
-      // broken in the app: of the ten moves Mount Top deals, six bring the place you leave below the rows' top while the camera goes on
-      // to the landing (Mount to Armbar, Mount to Modified Mount, S-Mount Transition, Consolidate Mount, Mount to 3-4 Mount, Mounted
-      // Triangle), at both widths, before v1.431.0 as after it.
+      // GIFT WRAP BY NAME (v1.436.0): it was the first move of this hand, and is what this journey has always played. It leads the camera
+      // sideways, so the place you leave stays above the cards too, which is asked here. For most moves of the hand it cannot, and what
+      // holds for them is asked in the next test (v1.430.12).
       const opt = "Gift Wrap";
       expect(await page.evaluate((t) => { const a = (window as any).__neural; return (a.optionIdxs || []).some((i: number) => a.nodes[i].t === t) }, opt), "premise: the hand deals Gift Wrap").toBe(true);
       // D-354 (B2's class, by mechanism): H95 saw noFit on every frame here once, with no trace kept,
@@ -384,6 +384,29 @@ for (const viewport of VIEWPORTS) {
       expectClearOfRows(S, W, "exchange");
       const landed = S.findIndex((x, i) => i > 0 && x.fi !== S[0].fi && x.rows != null);
       expect(landed, "the exchange landed inside the sampled window").toBeGreaterThan(0);
+    });
+
+    // EVERY MOVE OF A HAND (v1.430.12). The test above plays one move, which leads the camera sideways. Most lie above or below the place they
+    // are played from, and no calm camera keeps both over the cards (at 1440 px it would have to pull back 3.7 times, in the middle of 129
+    // moves of ten hands): the place you leave slides under them. So the rule is asked of where the light is (`lightRule`): that lies above
+    // the cards, and the place you left is out. Until v1.430.12 its glow came back as the light arrived at the move, and shone until the
+    // landing, 2 s, for six of these ten moves under the cards.
+    test("every move of a hand: the camera keeps its bounds, where the light is lies above the cards, and the place left behind is out", async ({ page }) => {
+      test.setTimeout(300_000);
+      const j = journey(page);
+      await j.boot("/");
+      await j.land("Mount Top");
+      const moves = await movesOf(page, "Mount", "top"), wrong: string[] = [], read = { move: 0, end: 0, out: 0 };
+      expect(moves.length, "premise: a hand of moves").toBeGreaterThan(5);
+      for (const move of moves) {
+        const w = await walk(page, j, "Mount", "top", move), r = lightRule(w);
+        expectContinuous(w.frames as any, W, `${move}, to ${w.to}`);
+        for (const k of ["move", "end", "out"] as const) read[k] += r.read[k];
+        wrong.push(...r.wrong);
+      }
+      console.log(`[light] ${W}: ${moves.length} moves, frames read ${JSON.stringify(read)}; wrong: ${JSON.stringify(wrong)}`);
+      expect(Math.min(read.move, read.end, read.out), "premise: all three were read").toBeGreaterThan(300);
+      expect(wrong, "where the light is lies above the cards, and the place left behind is out").toEqual([]);
     });
 
     // D5-S3 (D-347): the same exchange from a node whose article has NO Videos section, the state the

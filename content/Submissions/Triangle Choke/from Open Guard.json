@@ -141,7 +141,7 @@
       "Isolate one arm across centerline using coordinated grip pulls and foot pushes to establish the one-arm-in, one-arm-out configuration essential for the choke",
       "Control posture throughout the entire sequence using collar grip and leg pressure to prevent the opponent from posturing up and creating space to escape",
       "Cut the finishing angle after locking by walking shoulders away from the opponent, which dramatically increases choking pressure on the carotid arteries",
-      "Apply progressive finishing pressure through knee squeeze and head control rather than explosive cranking, allowing the blood choke to take effect over 4-6 seconds",
+      "Apply progressive finishing pressure through knee squeeze and head control rather than explosive cranking, and hold without adding once both sides of the neck are closed",
       "Maintain chain submission awareness throughout—every triangle defense opens armbar, omoplata, or gogoplata transitions that punish escape attempts"
     ],
     "setup_requirements": [
@@ -178,7 +178,7 @@
       {
         "step_number": 5,
         "action": "Lock the triangle figure-four configuration",
-        "description": "Close the triangle by tucking the foot of your choking leg into the pit of your opposite knee, creating a figure-four lock around the opponent's neck and trapped arm. Immediately pull down on the back of their head with both hands to prevent any posturing attempt. The lock should be tight with your inner thigh pressing firmly against one side of their neck and your calf pressing against the other side.",
+        "description": "Close the triangle by tucking the foot of your choking leg into the pit of your opposite knee, creating a figure-four lock around the opponent's neck and trapped arm. Immediately pull down on the back of their head with both hands to prevent any posturing attempt. The lock should be tight with your inner thigh pressing firmly against one side of their neck and your calf pressing against the other side. Take out only the slack here: the squeeze comes after the angle.",
         "timing": "1-2 seconds after leg shot"
       },
       {
@@ -198,25 +198,25 @@
       {
         "counter": "Opponent postures up strongly before triangle is locked, creating space and lifting your hips off the mat",
         "effectiveness": "High",
-        "your_response": "If they posture before the lock, switch to armbar by swinging your leg over their face and extending their trapped arm. Alternatively, transition to omoplata by pivoting your hips and threading your leg over their shoulder. Their posturing actually isolates the arm perfectly for these chain attacks.",
+        "your_response": "If they posture before the lock, switch to armbar by swinging your leg over their face and extending their trapped arm slowly, up to the first firm resistance. Alternatively, transition to omoplata by pivoting your hips and threading your leg over their shoulder. Their posturing actually isolates the arm perfectly for these chain attacks.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent stacks your body by driving forward and pinning your shoulders to the mat, compressing your spine",
         "effectiveness": "High",
-        "your_response": "When stacked, frame on their hip with one hand to create space and use the other to maintain head control. Angle your body to the side rather than accepting the stack square-on. If you can get to your side, the triangle pressure actually increases. Alternatively, transition to omoplata which becomes available when they drive their weight forward.",
+        "your_response": "When stacked, frame on their hip with one hand to create space and use the other to maintain head control. Angle your body to the side rather than accepting the stack square-on. If you can get to your side, the triangle pressure actually increases. Alternatively, transition to omoplata which becomes available when they drive their weight forward. If their weight comes onto your own neck, open your legs and let go.",
         "targets_outcome": "Side Control/Bottom"
       },
       {
         "counter": "Opponent clasps hands together to prevent arm isolation or to create a frame inside the triangle",
         "effectiveness": "Medium",
-        "your_response": "Attack the grip by pulling their wrist with both hands while squeezing your knees. If the grip is strong, switch to attacking the opposite arm with a kimura grip or transition to an armbar on the clasped arm by extending your hips. The clasping defense exposes both arms to different submission threats.",
+        "your_response": "Attack the grip by pulling their wrist with both hands while squeezing your knees. If the grip is strong, switch to attacking the opposite arm with a kimura grip or transition to an armbar on the clasped arm by extending your hips. The clasping defense exposes both arms to different submission threats. Take the kimura or the armbar slowly, and stop at the first firm resistance.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent turns and angles their body to slip their head out while driving toward side control",
         "effectiveness": "Medium",
-        "your_response": "If they begin turning, immediately tighten the triangle lock and pull their head back toward your centerline. If they create significant angle, transition to omoplata on the trapped arm as their rotation feeds directly into the omoplata hip position. Their turning defense trades one submission threat for another.",
+        "your_response": "If they begin turning, keep the triangle closed without squeezing harder, and do not pull their head against the turn. If they create significant angle, transition to omoplata on the trapped arm as their rotation feeds directly into the omoplata hip position. Their turning defense trades one submission threat for another.",
         "targets_outcome": "Side Control/Bottom"
       }
     ],
@@ -234,7 +234,7 @@
       {
         "error": "Failing to control the opponent's posture after locking the triangle, allowing them to sit up and stack",
         "consequence": "An opponent with posture inside a locked triangle can stack you, create passing angles, or generate enough space to extract their head entirely. The triangle becomes a liability rather than an attacking position.",
-        "correction": "Immediately grab the back of the opponent's head with both hands the moment the triangle locks. Pull their forehead toward your belly button. If they fight head control, grab your own shin to create a structural pull that doesn't rely on arm strength alone."
+        "correction": "Immediately grab the back of the opponent's head with both hands the moment the triangle locks. Hold their forehead close to your belly button; do not pull it down any harder. If they fight head control, grab your own shin to create a structural pull that doesn't rely on arm strength alone."
       },
       {
         "error": "Pulling the opponent's head down without the angle, creating a neck crank instead of a blood choke",
@@ -266,12 +266,12 @@
       {
         "phase": "Phase 3: Finishing Details",
         "focus": "Angle cutting and squeeze mechanics under resistance",
-        "description": "Partner provides 60-70% resistance specifically during the finishing phase. Practice cutting the angle after the lock is secured, adjusting head control, and applying progressive squeeze. Develop sensitivity to when the choke is properly positioned versus when angle adjustment is needed before squeezing."
+        "description": "Partner provides 60-70% resistance specifically during the finishing phase. Practice cutting the angle after the lock is secured, adjusting head control, and applying progressive squeeze. Develop sensitivity to when the choke is properly positioned versus when angle adjustment is needed before squeezing. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Chain Submissions and Live Integration",
         "focus": "Combination attacks and competition application",
-        "description": "Full positional sparring starting from open guard with triangle as primary attack. Develop triangle-to-armbar, triangle-to-omoplata, and triangle-to-gogoplata chains. Practice against full resistance with focus on recognizing triangle opportunities during live rolling and executing the complete sequence under pressure."
+        "description": "Full positional sparring starting from open guard with triangle as primary attack. Develop triangle-to-armbar, triangle-to-omoplata, and triangle-to-gogoplata chains. Practice against full resistance with focus on recognizing triangle opportunities during live rolling and executing the complete sequence under pressure. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -293,9 +293,9 @@
       },
       {
         "question": "Triangle Choke, they posture before you cut the angle: what now?",
-        "answer": "First, pull down on the back of their head with both hands or grab your own shin to create a structural barrier against their posturing. Simultaneously, squeeze your knees together to tighten the lock and hook your free leg over their back to pull them forward. If they continue posturing, use their upward movement to pivot your hips and cut the angle—their posture attempt actually creates space for you to rotate. If posture control is lost entirely, immediately transition to armbar by swinging your leg over their face, as their extended posture isolates the trapped arm perfectly.",
+        "answer": "First, hold the back of their head with both hands or grab your own shin to create a structural barrier against their posturing. Keep the lock closed without squeezing yet, and hook your free leg over their back to pull them forward. If they continue posturing, use their upward movement to pivot your hips and cut the angle—their posture attempt actually creates space for you to rotate. Squeeze slowly, and only once the angle is cut. If posture control is lost entirely, immediately transition to armbar by swinging your leg over their face, as their extended posture isolates the trapped arm perfectly. Extend it slowly, and stop at the first firm resistance.",
         "safety_critical": false,
-        "answer_line": "Pull head down, squeeze, cut angle",
+        "answer_line": "Hold head, cut angle, then squeeze",
         "distractors": {
           "plausible": [
             "Squeeze knees, hold square",
@@ -325,7 +325,7 @@
       },
       {
         "question": "Triangle Choke, they stack you: how do you recover the finish?",
-        "answer": "Frame on their hip with one hand to prevent them from fully flattening you while maintaining head control with your other hand. Turn your body to the side rather than accepting the stack square-on—this relieves spinal compression and actually increases triangle pressure. If you can get to your side, the triangle becomes tighter due to the angle created. If the stack is severe, consider transitioning to omoplata by pivoting your hips under their forward pressure, which converts their stacking momentum into your submission setup. Never accept the stack passively.",
+        "answer": "Frame on their hip with one hand to prevent them from fully flattening you while maintaining head control with your other hand. Turn your body to the side rather than accepting the stack square-on—this relieves spinal compression and actually increases triangle pressure. If you can get to your side, the triangle becomes tighter due to the angle created. If the stack is severe, consider transitioning to omoplata by pivoting your hips under their forward pressure, which converts their stacking momentum into your submission setup. Never accept the stack passively, and if their weight comes onto your own neck, open your legs and let go.",
         "safety_critical": false,
         "answer_line": "Frame hip, turn to your side",
         "distractors": {
@@ -357,7 +357,7 @@
       },
       {
         "question": "Triangle Choke, they clasp their hands inside it: how do you break it?",
-        "answer": "Pry inside their clasped arms with both hands, strip the wrist toward your hip while squeezing your knees, or bypass the grip with a kimura or armbar. To pry, insert both hands between their arms and lever outward; to strip, grab their wrist with both hands and pull it toward your hip as your knees squeeze to add pressure on the grip. If the grip is very strong, don't fight it—attack the arms directly by applying a kimura grip on the clasped wrist closest to you, or extending your hips to straighten their arm for an armbar. The clasping defense immobilizes both of their arms, which makes them vulnerable to arm attacks from within the triangle.",
+        "answer": "Pry inside their clasped arms with both hands, strip the wrist toward your hip while squeezing your knees, or bypass the grip with a kimura or armbar. To pry, insert both hands between their arms and lever outward; to strip, grab their wrist with both hands and pull it toward your hip as your knees squeeze to add pressure on the grip. If the grip is very strong, don't fight it—attack the arms directly by applying a kimura grip on the clasped wrist closest to you, or extending your hips to straighten their arm for an armbar. The clasping defense immobilizes both of their arms, which makes them vulnerable to arm attacks from within the triangle. When the grip opens, stop pulling; take the kimura or the armbar slowly, and stop at the first firm resistance.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -389,7 +389,7 @@
       },
       {
         "question": "Triangle, strong posture: which submissions can you chain to?",
-        "answer": "From the failed triangle attempt, several high-percentage transitions are available. First, the armbar: if one leg is already over the opponent's shoulder, swing the other leg over their face and extend their arm for an armbar. Second, the omoplata: pivot your hips and thread your leg over their shoulder to attack the shoulder joint. Third, the gogoplata: if you have very high guard with the shin under their chin, bring their head down slowly and stop as soon as it touches the throat. Fourth, if they pull the arm out, you can transition to a triangle on the other side. Each defense they use opens a different submission path.",
+        "answer": "From the failed triangle attempt, several high-percentage transitions are available. First, the armbar: if one leg is already over the opponent's shoulder, swing the other leg over their face and extend their arm for an armbar. Second, the omoplata: pivot your hips and thread your leg over their shoulder to attack the shoulder joint. Third, the gogoplata: if you have very high guard with the shin under their chin, bring their head down slowly and stop as soon as it touches the throat. Fourth, if they pull the arm out, you can transition to a triangle on the other side. Each defense they use opens a different submission path. Take every arm lock slowly, and stop at the first firm resistance.",
         "safety_critical": false,
         "answer_line": "Armbar, omoplata, or gogoplata",
         "distractors": {
@@ -421,7 +421,7 @@
       },
       {
         "question": "Triangle Choke, they turn to pass: what adjustment keeps it?",
-        "answer": "Squeeze your knees and pull their head down to kill the rotation, or ride their turn straight into an omoplata on the trapped arm. Tighten the figure-four immediately so they cannot create enough rotation to extract their head, and use your free hand to control their far hip or belt to resist the turn. If they generate significant rotational angle, their turning motion feeds directly into the omoplata by rotating their shoulder past the breaking point. You can also follow their rotation by hip-switching to the opposite side to keep your perpendicular angle as they turn.",
+        "answer": "Keep the figure-four closed without squeezing harder and slow the turn with your free hand on their far hip or belt, or ride their turn straight into an omoplata on the trapped arm. Do not pull their head against the turn. Once the turn has stopped, set the angle again and close the choke slowly. If they generate significant rotational angle, follow it into the omoplata slowly, and stop at the first firm resistance of the shoulder. You can also follow their rotation by hip-switching to the opposite side to keep your perpendicular angle as they turn.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -432,7 +432,7 @@
             "Let them spin out freely"
           ]
         },
-        "answer_line": "Kill rotation or ride to omoplata",
+        "answer_line": "Slow the turn or ride to omoplata",
         "id": "74b88892"
       }
     ],
@@ -459,13 +459,13 @@
   "defender": {
     "name": "from Open Guard Defender",
     "description": "Defend and escape the Triangle Choke from Open Guard. Recognition cues, posture defense, stack escapes, and counter-passing strategies for BJJ practitioners.",
-    "overview": "Defending the Triangle from Open Guard requires early recognition of the setup cues—posture breaking attempts, arm isolation, and hip angle creation—before the attacker can lock the figure-four leg configuration. The defender must maintain strong posture as the primary prevention tool, keeping their head up and elbows tight to prevent arm isolation across the centerline. Once the triangle is locked, every second matters: the defender must act immediately to posture up, stack the attacker, or create a passing angle, because the submission becomes exponentially more difficult to escape once the angle is fully cut and the bilateral squeeze is applied to the carotid arteries. Understanding the progressive danger stages—grip establishment, angle creation, leg shot, lock, angle cut, squeeze—allows the defender to match the appropriate response to each stage and escape before reaching the point of no return.",
+    "overview": "Defending the Triangle from Open Guard requires early recognition of the setup cues—posture breaking attempts, arm isolation, and hip angle creation—before the attacker can lock the figure-four leg configuration. The defender must maintain strong posture as the primary prevention tool, keeping their head up and elbows tight to prevent arm isolation across the centerline. Once the triangle is locked, every second matters: the defender must act immediately to posture up, stack the attacker, or create a passing angle, because the submission becomes exponentially more difficult to escape once the angle is fully cut and the bilateral squeeze is applied to the carotid arteries. Understanding the progressive danger stages—grip establishment, angle creation, leg shot, lock, angle cut, squeeze—allows the defender to match the appropriate response to each stage and escape before reaching the point of no return. Once the angle is cut and both sides of your neck are pressed, tap.",
     "key_principles": [
       "Maintain upright posture with head over hips and elbows tight to ribs to prevent arm isolation and posture breaking that enables triangle entries",
       "Recognize triangle setups at the earliest stage (grip establishment) rather than waiting until the legs are already shooting—early defense is exponentially easier than late escape",
       "Keep both arms inside or both arms outside the guard player's legs to prevent the one-arm-in, one-arm-out configuration the triangle requires",
       "When caught, posture up immediately as the first response—every second of delay allows the attacker to cut angle and tighten the lock",
-      "Stack and drive forward through the triangle to compress the attacker's spine and reduce their ability to squeeze and cut angles effectively"
+      "Stack slowly and walk forward, so that their hips fold and the legs lose their squeeze; never drop your weight onto their neck"
     ],
     "recognition_cues": [
       "Opponent secures a deep collar grip and begins pulling your head and posture down while simultaneously controlling one of your sleeves or wrists",
@@ -479,14 +479,14 @@
         "when_to_use": "As the first response the moment you recognize triangle entry—most effective before the lock is secured but still valuable after",
         "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Breaks the leg configuration before it closes, returning to open guard engagement where you can reset grips and posture",
-        "risk": "If posture attempt fails and legs are already high, you expose your arm to armbar transition as you extend"
+        "risk": "If posture attempt fails and legs are already high, you expose your arm to armbar transition as you extend. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Stack the opponent by driving forward, pinning their shoulders to the mat, and compressing their spine to neutralize the squeeze",
         "when_to_use": "When the triangle is already locked and posturing alone is insufficient—drive your trapped-side shoulder into them and walk forward on your toes",
         "targets_outcome": "Side Control/Bottom",
-        "if_successful": "Compresses attacker's spine, reduces squeeze power, and creates passing opportunity through the triangle to side control",
-        "risk": "Driving forward can tighten the choke if you don't keep your posture elevated during the stack; watch for omoplata transition"
+        "if_successful": "Folds the attacker's hips, takes the squeeze out of the legs, and creates a passing opportunity through the triangle to side control",
+        "risk": "Driving forward can tighten the choke if you don't keep your posture elevated during the stack; watch for omoplata transition. Walk forward slowly and never drop your weight onto their neck. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Hide the targeted arm by pulling it back to your hip and turning your elbow inward before the arm crosses centerline",
@@ -505,13 +505,13 @@
     ],
     "escape_paths": [
       "Posture up, create space between your neck and the attacker's thighs, and extract your head backward while controlling their hips to prevent them from following",
-      "Stack and pass by driving your weight forward through the locked triangle, walking your feet to the opposite side, and passing to side control as the attacker's spine compresses and they lose squeeze power",
-      "Turn into the triangle toward the trapped arm side while posturing, creating an angle that allows your head to slip free as the triangle loses its perpendicular choking alignment"
+      "Stack and pass by driving your weight forward through the locked triangle, walking your feet to the opposite side, and passing to side control slowly, as the attacker's hips fold and their legs lose squeeze power",
+      "Before the angle is cut, turn into the triangle toward the trapped arm side while posturing, creating an angle that allows your head to slip free as the triangle loses its perpendicular choking alignment"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Side Control/Bottom",
-        "how": "Stack the triangle attempt aggressively by driving forward with your shoulder, walk your feet to the far side, and pass through the triangle to establish side control as the attacker's squeeze breaks down under spinal compression"
+        "how": "Stack the triangle attempt early by walking forward slowly behind your shoulder, walk your feet to the far side, and pass through the triangle to establish side control once the attacker's hips are folded and the squeeze is gone. Never drop your weight onto their neck."
       },
       {
         "outcome": "Open Guard/Bottom",
@@ -532,12 +532,12 @@
       {
         "error": "Panicking when caught in the triangle and pushing on the attacker's leg with the free hand rather than addressing posture",
         "consequence": "Pushing on the legs wastes energy without addressing the choking mechanism. The leg configuration is designed to resist pushing force, and using your free hand on the leg means it is not being used for posture recovery or passing.",
-        "correction": "When caught, immediately address posture: grab your own collar or push on their hip with your free hand while driving your hips back and head up. Posture recovery neutralizes the choke even while locked. Only address the legs after establishing posture."
+        "correction": "When caught, immediately address posture: grab your own collar or push on their hip with your free hand while driving your hips back and head up. Posture recovery neutralizes the choke even while locked. Only address the legs after establishing posture. Once both sides of your neck are pressed, tap."
       },
       {
         "error": "Waiting too long to react after feeling the triangle lock, hoping the choke will not be effective",
         "consequence": "Once the attacker cuts the perpendicular angle and applies the squeeze, escape becomes extremely difficult. Blood chokes cause unconsciousness in 4-6 seconds of full bilateral compression—there is no time to wait and see.",
-        "correction": "React immediately the moment you feel legs closing around your neck. The escape window shrinks dramatically with each second of delay. An immediate posture response when the triangle first locks has a much higher success rate than any escape attempted after the angle is cut."
+        "correction": "React immediately the moment you feel legs closing around your neck. The escape window shrinks dramatically with each second of delay. An immediate posture response when the triangle first locks has a much higher success rate than any escape attempted after the angle is cut. Once both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -559,7 +559,7 @@
       },
       {
         "question": "Locked Triangle, angle cut: what is your top defensive priority?",
-        "answer": "Your highest priority is immediate posture recovery—driving your hips back, extending your spine, and elevating your head above the choking pressure. Posture addresses the choking mechanism directly by creating space between the attacker's thigh and your neck, reducing compression on the carotid arteries. Without posture, all other escapes become significantly harder because the squeeze tightens with every degree of forward bend. Posture also prevents the attacker from pulling your head down to complete the choke while giving you the base needed to attempt stacking or standing escapes.",
+        "answer": "Your highest priority is immediate posture recovery—driving your hips back, extending your spine, and elevating your head above the choking pressure. Posture addresses the choking mechanism directly by creating space between the attacker's thigh and your neck, reducing compression on the carotid arteries. Without posture, all other escapes become significantly harder because the squeeze tightens with every degree of forward bend. Posture also prevents the attacker from pulling your head down to complete the choke while giving you the base needed to attempt stacking or standing escapes. Make one try, at once; if both sides of your neck are pressed, tap.",
         "safety_critical": true,
         "answer_line": "Recover posture, drive hips back",
         "distractors": {
@@ -591,7 +591,7 @@
       },
       {
         "question": "Locked Triangle defense: in what order do you use posture and stack?",
-        "answer": "A posture escape uses structural alignment—driving hips back, spine straight, head up—to create distance and reduce choking pressure while remaining in the guard engagement. Use this as the first response when the triangle first locks. A stack escape uses forward pressure—driving your shoulder into the opponent and walking your feet forward—to compress their spine and neutralize their squeeze by folding them. Use this when the posture escape alone is insufficient because the lock is too tight, typically when the angle has already been cut. The stack escape carries more risk of tightening the choke momentarily but creates a passing opportunity to side control.",
+        "answer": "A posture escape uses structural alignment—driving hips back, spine straight, head up—to create distance and reduce choking pressure while remaining in the guard engagement. Use this as the first response when the triangle first locks. A stack escape uses forward pressure—driving your shoulder into the opponent and walking your feet forward—slowly, so that their hips fold and their legs lose the squeeze. Use this when the posture escape alone is insufficient because the lock is too tight, typically when the angle has already been cut. The stack escape carries more risk of tightening the choke momentarily but creates a passing opportunity to side control. If both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Posture first, stack if too tight",
         "distractors": {
@@ -607,7 +607,7 @@
       },
       {
         "question": "Triangle, you feel lightheaded in training: what do you do right away?",
-        "answer": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness.",
+        "answer": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness. Lightheadedness also means that the tap is late: tap already when both sides of your neck are pressed.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {
@@ -636,7 +636,7 @@
       {
         "phase": "Phase 3: Escape and Counter",
         "focus": "Escaping locked triangles and converting to passes",
-        "description": "Start from locked triangle position with partner applying progressive pressure. Practice posture recovery, stack escapes, and turning escapes at increasing resistance levels. Progress to converting successful escapes into immediate passing sequences to side control. Full-speed positional rounds with triangle as the starting position."
+        "description": "Start from locked triangle position with partner applying progressive pressure. Practice posture recovery, stack escapes, and turning escapes at increasing resistance levels. Progress to converting successful escapes into immediate passing sequences to side control. Full-speed positional rounds with triangle as the starting position. Stack slowly, and tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

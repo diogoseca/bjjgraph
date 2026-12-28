@@ -12,8 +12,8 @@ import { journey } from '../dsl'
 test('submission choices distinguish switching attacks, finishing, and opponent threats', async ({page})=>{
   const errors:string[]=[]; page.on('pageerror', e=>errors.push(e.message))
   const j=journey(page)
-  // THE ROLL'S LENGTH AND ITS OPPONENT ARE HELD (v1.431.0). They were drawn at random, and the two threats' win chances hang on them. Until
-  // v1.431.0 the two lay 7 to 11 points apart in every draw; since then it is 0.01 to 2.4, in one draw of three with the same number printed.
+  // THE ROLL'S LENGTH AND ITS OPPONENT ARE HELD (v1.436.0). They were drawn at random, and the two threats' win chances hang on them. Until
+  // v1.436.0 the two lay 7 to 11 points apart in every draw; since then it is 0.01 to 2.4, in one draw of three with the same number printed.
   // Two chances less than half a point apart may print 72 and 73 in ONE colour, and rightly: the bar's colour is the exact chance's.
   // Twelve moves against the middle opponent: 75.5 and 73.2. Held BEFORE the page opens: its own address draws the roll at once, and a
   // length set after that leaves the drawn roll's numbers on the cards until the new sum is in (7 of 20 red).
@@ -57,6 +57,7 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   await expect.poll(()=>page.evaluate(()=>(window as any).__neural.nodes[(window as any).__neural.currentPos].t)).toBe('Kimura from Triangle Control')
   await expect(own.locator('[data-choice-action="finish"]')).toHaveCount(1)
   await j.rig('resolve',[0]);await j.rig('outcome',[0])
+  await j.handTakesPress() // the submission's hand has only just come, and the page's clock is slower than this one
   await own.locator('[data-choice-action="finish"]').click()
   await j.advance(8000)
   expect(await j.lastOutcome()).toBe('win')

@@ -264,7 +264,7 @@ const theRoll = (page: Page) => page.evaluate(() => {
 })
 /** a point inside the visible map with a NODE under it that is not the shown place (the app's own hit test), nothing over it */
 // (and a finger's width from every control: a phone's browser gives a press a few px beside a button to the button. It did so 2 px beside
-// Search on v1.431.0's map, and does it 6 px beside the logo on any)
+// Search on v1.436.0's map, and does it 6 px beside the logo on any)
 const nodePoint = (page: Page, notKey: string) => page.evaluate((k) => {
   const free = (x: number, y: number) => [[-16, 0], [16, 0], [0, -16], [0, 16], [-11, -11], [11, -11], [-11, 11], [11, 11]].every(([p, q]) => !document.elementFromPoint(x + p, y + q)?.closest("button, a, [role=button]"))
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect(), not = a.nodeForKey(k), notPi = a.nodes[not].pi

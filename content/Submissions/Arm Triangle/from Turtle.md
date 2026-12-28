@@ -243,7 +243,7 @@ At the competition level, this submission serves as a powerful secondary attack 
 
 - Use your turtle base structure as resistance against the squeeze while actively working escape sequences
 
-- Time explosive escapes to the moment the attacker transitions off turtle, when their base is most compromised
+- Time your escape to the moment the attacker transitions off turtle, when their base is most compromised: one try, and once both sides of your neck are pressed, tap
 
 - Create distance and face the attacker whenever possible, as the arm triangle requires side or back alignment to finish
 
@@ -273,7 +273,7 @@ At the competition level, this submission serves as a powerful secondary attack 
 
 - Sit-through to closed guard timed to the attacker's transition off turtle, using their weight shift as the escape window
 
-- Explosive standup through the gap created when the attacker adjusts their grip, breaking the configuration entirely
+- Explosive standup through the gap created when the attacker adjusts their grip, before the figure-four is closed
 
 
 </section>
@@ -284,13 +284,13 @@ At the competition level, this submission serves as a powerful secondary attack 
 ## Variations
 
 
-**Walkover Arm Triangle**: From turtle top with the arm triangle grip locked, walk over the opponent's body to the far side while maintaining the squeeze. This forces the opponent flat onto their back as your body weight crosses over, eliminating the need to separately flatten them before finishing. (When to use: When the opponent maintains a strong four-point turtle base and resists being flattened to the near side)
+**Walkover Arm Triangle**: From turtle top with the arm triangle grip locked, walk over the opponent's body to the far side with the grip closed and without squeezing. This forces the opponent flat onto their back as your body weight crosses over, eliminating the need to separately flatten them before finishing. (When to use: When the opponent maintains a strong four-point turtle base and resists being flattened to the near side)
 
 
-**Snap-Down to Arm Triangle**: From a front headlock position on the turtled opponent, snap their head down while simultaneously threading your arm deeper under the chin. As they post their hands to resist the snap, drive their near arm into position against their neck using your chest. (When to use: When you have already circled to a front headlock position and the opponent is defending anaconda or darce entries)
+**Snap-Down to Arm Triangle**: From a front headlock position on the turtled opponent, snap their head down first, and thread your arm deeper under the chin only once it is down. As they post their hands to resist the snap, drive their near arm into position against their neck using your chest. (When to use: When you have already circled to a front headlock position and the opponent is defending anaconda or darce entries)
 
 
-**Rolling Arm Triangle from Turtle**: After securing the arm triangle grip from turtle top, roll the opponent over their trapped shoulder by driving forward and turning. This rolling motion uses their defensive posture against them, as the tucked position makes them easier to roll. You finish in side control with the choke already locked. (When to use: When the opponent is balling up defensively and their weight is centered, making them easy to roll)
+**Rolling Arm Triangle from Turtle**: After securing the arm triangle grip from turtle top, roll the opponent over their trapped shoulder by driving forward and turning. This rolling motion uses their defensive posture against them, as the tucked position makes them easier to roll. Keep the grip closed through the roll without squeezing: their neck turns with it. You finish in side control with the grip already locked, and close the choke slowly there. (When to use: When the opponent is balling up defensively and their weight is centered, making them easy to roll)
 
 
 

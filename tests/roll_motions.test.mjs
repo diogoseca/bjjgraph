@@ -164,6 +164,97 @@ test("the arrowheads that show direction come in from 0.6 s, on each line only o
   assert.ok(Math.min(...ink(g.frame(10.05))) > 0.3, "there once the opening is cancelled");
 });
 
+test("a landing whose place lies under a card in its first frames: the arrowheads wait for the lights there too", () => {
+  // the picked move's card still lies over the place the move leads to for a frame or three, and the arrowheads stand still under it
+  const f = stand(), { a, n } = f, y = a.H / 2, hand = a.optionsFor(n.idx).map((o) => o.idx);
+  const ink = () => f.frame().lights.filter((q) => q.op === "fill" && q.path.length).map((q) => +q.style.match(/,\s*([\d.e-]+)\)$/)[1]);
+  a._nameBlocks = () => ({ blocks: [{ l: 0, r: a.W, t: y - 60, b: y + 60 }], l: 0, r: a.W, b: a.H, v: "" });
+  a.now = 10; const before = ink(); assert.ok(before.length > 5 && Math.min(...before) > 0.3, `premise: ${before.length} arrowheads stand round the card at rest`);
+  a.startLandRipple(n.idx, hand); let read = 0;
+  for (let t = 0; t < 0.59; t += 0.03) { a.now = 10 + t; for (const x of ink()) { read++; assert.equal(x, 0, "none before 0.6 s, at " + t.toFixed(2)); } }
+  assert.ok(read > 100, `premise: lines read (${read})`);
+  a.now = 11.01; assert.ok(Math.min(...ink()) > 0.3, "whole 1 s after the landing, though the card still lies there");
+});
+
+// ── the place a move leaves ─────────────────────────────────────────────────────────────────────────────────────
+test("the place you leave goes out with the light and stays out until the exchange leads back to it; the camera's hold changes nothing", () => {
+  const f = stand(), { a, n } = f, move = a.optionsFor(n.idx).find((o) => o.node.ty === "transitions").idx, dest = a.nodes.find((q) => q.ty === "positions" && q.t === "Side Control Top").idx;
+  // the resting glow: one filled disc round the place, at least 44 px, in a gradient (its strength is in the gradient's first colour; the
+  // travelling light is a disc too, white, and stands there as it leaves)
+  let stops = []; const make = a.ctx.createRadialGradient; assert.ok(make);
+  a.ctx.createRadialGradient = (x, y) => ({ at: [x, y], addColorStop(k, c) { if (k === 0) this.white = /255,\s*255,\s*255/.test(c), this.first = +c.match(/,\s*([\d.e-]+)\)$/)[1]; } });
+  const glow = () => { const r = Math.max(44 / f.scale, 0) - 1e-9; stops = f.frame().map.filter((q) => q.op === "fill" && q.style?.at && !q.style.white && q.path.length === 1 && q.path[0].r >= r && q.path[0].x === n.x && q.path[0].y === a._LY(n)); assert.ok(stops.length < 2, "one glow"); return stops[0]?.style.first ?? 0; };
+  a.now = 20; const rest = glow(); assert.ok(rest > 0.05, `premise: the place glows at rest (${rest})`);
+  for (const camera of [true, false]) {
+    a._execution = { idx: move, card: null, camera, result: false }; a.activeMove = { idx: move, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
+    a.pulse = { path: [n.idx, move], seg: 0, t: 0, done: false }; assert.ok(glow() > 0.9 * rest, "it streams into the light as that leaves");
+    a.pulse.t = 0.35; const half = glow(); assert.ok(half > 0.3 * rest && half < 0.7 * rest, "half way out");
+    a.pulse.t = 0.8; assert.equal(glow(), 0, "out: the light has left");
+    Object.assign(a.pulse, { seg: 1, t: 0, done: true }); assert.equal(glow(), 0, "out while the move is decided");
+    a._execution.result = true; a.pulse = { path: [move, dest], seg: 0, t: 0.5, done: false, onArrive() {} }; assert.equal(glow(), 0, "out on the way to the landing");
+    a.pulse.done = true; assert.equal(glow(), 0, "out in the frame the light arrives, a frame before the place is yours");
+    a.pulse.onArrive = null; a.currentPos = dest; assert.equal(glow(), 0, "out until the landing has the map");
+    const ex = a._execution; a._execution = null; assert.equal(glow(), 0, "out while the landing waits for its own choices, the exchange already over"); a._execution = ex;
+    // a miss that leaves you where you stood: it is your place again
+    a.currentPos = n.idx; a.pulse = { path: [n.idx, move], seg: 1, t: 0, done: true }; assert.ok(glow() > 0.9 * rest, "lit again when the exchange leads back");
+    a.pulse.path = [move, move]; assert.equal(a._exchangeAt(), n.idx, "a staged move that fails leaves you where you stood");
+    a._execution = a.activeMove = a.pulse = null; assert.ok(glow() > 0.9 * rest, "and at rest");
+  }
+});
+
+/** the app's own timers on this file's clock, a frame at a time: the light goes on, `each` reads the picture (until it says so), then the timers run: as in
+ *  the app, where a light's arrival is drawn once before its callback */
+function clock(a) {
+  let q = []; a.after = (s, fn) => { q.push([a.now + s, fn]); return { id: null, remaining: 0 }; };
+  return (each, frames = 1200) => { for (let i = 1; i <= frames; i++) { a.now += 1 / 60; a.updateTravel(1 / 60); if (each(i)) return i; const due = q.filter((e) => e[0] <= a.now); q = q.filter((e) => e[0] > a.now); for (const [, fn] of due) fn(); } return frames; };
+}
+/** the resting glow of a place in the frame drawn now: 0 to 1 of its strength */
+function glows(f) {
+  const { a } = f; a.ctx.createRadialGradient = (x, y) => ({ at: [x, y], addColorStop(k, c) { if (k === 0) this.white = /255,\s*255,\s*255/.test(c), this.first = +(c.match(/,\s*([\d.e-]+)\)$/)?.[1] ?? 0); } });
+  // (`litK` 0 for the read: the bloom of a node just lit is a disc there too, and not what is asked)
+  return (m) => { const lit = a.nodes.map((z) => z.lit); for (const z of a.nodes) z.lit = -99; const s = f.frame().map.filter((z) => z.op === "fill" && z.style?.at && !z.style.white && z.path.length === 1 && z.path[0].r >= 44 / f.scale - 1e-9 && z.path[0].x === m.x && z.path[0].y === a._LY(m)); a.nodes.forEach((z, i) => { z.lit = lit[i]; }); return s.reduce((t, z) => t + z.style.first, 0); };
+}
+/** standing at Mount, top, with the parts of an exchange that are no light put away */
+function exchange() {
+  const f = stand(), { a } = f; for (const k of ["setEvent", "executionEvent", "clearOptions", "_chainFrame", "_chainArticle", "_chainLine", "_chainBack", "flashFx", "_ensureGameplanRuntime", "requestFrame", "_live", "showCenter", "_endBoard", "ladderMove", "clearTimers", "applyDeckVisibility"]) a[k] = () => {};
+  a.evRef = { current: null }; a.belts = {}; a.rollLog = []; a.maxMoves = 99; a.moveCount = 1; a.now = 20;
+  return Object.assign(f, { run: clock(a), glow: glows(f), at: (t) => a.nodes.find((z) => z.ty === "positions" && z.t === t), move: a.optionsFor(f.n.idx).find((o) => o.node.ty === "transitions") });
+}
+
+test("a roll that ends on its last move: the place that move landed on is the lit one, and the place it left stays out", () => {
+  const { a, n, run, glow, move } = exchange(), rest = glow(n), end = a.endRound; let over = 0; a.maxMoves = 2; assert.ok(rest > 0.05);
+  a.endRound = function (...x) { end.apply(this, x); over = a.now; };
+  a._execution = { idx: move.idx, card: null, camera: true, result: true }; a.enterSuccessCal(move, null); const dest = a.nodes[a.pulse.path[1]]; assert.notEqual(dest.idx, n.idx, "premise: it leads elsewhere");
+  let read = 0, after = 0;
+  run(() => { read++; assert.equal(glow(n), 0, `the place it left, ${over ? "after the round's end" : "before it"}`); if (over) { after++; assert.ok(glow(dest) > 0.7 * rest, "the place it landed on"); } return over && a.now > over + 1; });
+  assert.ok(read > 60 && after > 30, `read ${read}, ${after} after the end`);
+});
+
+test("a finish: the submission is the lit one at the round's end, not the place it was played from", () => {
+  const { a, n, glow } = exchange(), sub = a.optionsFor(n.idx).find((o) => o.node.ty === "submissions"), m = a.nodes[sub.idx], rest = glow(n);
+  a._execution = { idx: sub.idx, card: null, camera: true, result: true }; a.pulse = { path: [n.idx, sub.idx], seg: 1, t: 0, done: true }; a.enterSuccessCal(sub, null);
+  assert.equal(a._lastFinish.idx, sub.idx, "premise: the round is over"); a.now += 1.2;   // (the map is dim for 1.1 s while a finish burns)
+  assert.equal(glow(n), 0, "the place it was played from"); assert.ok(glow(m) > 0.7 * rest, "the finish");
+});
+
+test("the opponent's move that lands elsewhere: the place you stood does not flash in the frame his light arrives", () => {
+  const { a, n, run, glow, at } = exchange(), dest = at("Side Control Top"); let landed = 0, done = 0; a.enterLand = () => { landed = 1; };
+  a.rng = (tag) => (tag === "opp-finish" ? 0.999 : 0.01); a.drawOutcome = () => ({ to: "x", result: "success" }); a.resolveOutcomeTo = () => ({ idx: dest.idx, role: "bottom" });   // (his move leads to Side Control: any other place would do)
+  a.pulse = { path: [n.idx, n.idx], seg: 1, t: 0, done: true }; a.opponentDefend(); const last = a.nodes[a.pulse.path.at(-1)]; assert.ok(a.pulse.path.length === 3 && last.idx !== n.idx, "premise: his move leads elsewhere");
+  run(() => { if (a.pulse.done) { done++; assert.equal(glow(n), 0, `frame ${done} of his light's arrival`); } return landed; });
+  assert.ok(landed && done > 20, `read ${done} frames from the arrival to the landing`);
+});
+
+test("a move that misses and leaves you where you stood: your place is the lit one, not the move, from the hand and staged", () => {
+  for (const staged of [false, true]) for (const cal of [false, true]) {
+    const { a, n, run, glow, move } = exchange(), rest = glow(n), m = a.nodes[move.idx]; let his = 0, missed = 0, read = 0; a.opponentDefend = () => { his = 1; };
+    if (staged) a.focusIdx = move.idx; a.resolveOutcomeTo = () => ({ idx: n.idx, role: "top" }); a._execution = { idx: move.idx, card: null, camera: true, result: false };
+    a.startTravel([staged ? move.idx : n.idx, move.idx], () => { missed = 1; a._execution.result = true; if (cal) a.enterFailCal(move, { to: "x", result: "failure" }); else a.enterFail(move); });
+    run(() => { if (missed && !his) { read++; assert.ok(glow(n) > 0.7 * rest, `the place you stand on (${staged ? "staged" : "from the hand"})`); assert.equal(glow(m), 0, "the move"); } return his; });
+    assert.ok(his && read > 30, `read ${read} frames until the opponent's turn`);
+  }
+});
+
 test("reduced motion: nothing travels and nothing waits, every move's orb is lit in the landing's own frame and the arrowheads stand", () => {
   const f = stand({ calm: true }), { a, n } = f, hand = a.optionsFor(n.idx).map((o) => o.idx);
   a.startLandRipple(n.idx, hand);

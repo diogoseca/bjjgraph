@@ -304,7 +304,7 @@ Executing the Bow and Arrow Choke from Body Triangle requires establishing a dee
 
 - **Two-on-one grip fighting to strip the collar grip before it is set deep** (Effectiveness: High) - Your Response: Use your body triangle squeeze to restrict breathing and distract the opponent. Time your collar feed during grip transitions when both their hands are moving. If they commit both hands to collar defense, their arms are exposed for armbar or crucifix transitions. → Leads to [[Positions/Back Control/Body Triangle]]
 - **Deep chin tuck and shoulder shrug to block collar access to the neck** (Effectiveness: Medium) - Your Response: Work the collar grip behind the chin rather than over it. Use your free hand to frame against their forehead and create space for deeper collar penetration. Pulsing body triangle pressure often forces them to prioritize breathing over chin defense. → Leads to [[Positions/Back Control/Body Triangle]]
-- **Turning into the attacker to face them and neutralize the choking angle** (Effectiveness: Medium) - Your Response: The body triangle specifically prevents this rotation. If they begin turning, tighten the triangle squeeze and pull them back with the collar grip. Their turning attempt often exposes the neck further as they lift their chin during the rotation. → Leads to [[Positions/Closed Guard]]
+- **Turning into the attacker to face them and neutralize the choking angle** (Effectiveness: Medium) - Your Response: The body triangle specifically prevents this rotation. If they begin turning, tighten the triangle squeeze and hold them with your legs. Do not pull them back by the collar: it tightens by itself as they turn, and a pull twists the neck. → Leads to [[Positions/Closed Guard]]
 - **Stripping the pants grip by kicking the controlled leg free** (Effectiveness: Low) - Your Response: Regrip the pants immediately or switch to controlling the belt or hip. The collar grip alone still produces significant choking pressure even without the pants anchor. Use the freed hand to pull their wrist away from their collar defense instead. → Leads to [[Positions/Back Control/Body Triangle]]
 
 
@@ -334,7 +334,7 @@ Executing the Bow and Arrow Choke from Body Triangle requires establishing a dee
 ### 4. Jerking or spiking the extension instead of applying progressive pressure
 
 - **Consequence**: Risks serious neck injury to training partner, may cause collar grip to slip from the sudden force, and in competition can result in disqualification for unnecessary roughness
-- **Correction**: Extend smoothly over 3-5 seconds, progressively increasing pressure. A controlled extension maintains grip security and gives the opponent adequate time to recognize the choke and tap safely.
+- **Correction**: Extend smoothly over 3-5 seconds, and no further than both sides of the neck being closed. A controlled extension maintains grip security and gives the opponent adequate time to recognize the choke and tap safely.
 
 ### 5. Positioning the collar grip on the same side instead of cross-collar
 
@@ -355,13 +355,13 @@ Executing the Bow and Arrow Choke from Body Triangle requires establishing a dee
 Partner sits with back turned in non-resistant posture. Practice feeding the cross-collar grip deep behind the neck from seatbelt position. Focus on knuckle placement against cervical spine and pulling collar slack. No finishing, no resistance—pure grip insertion repetition for 20-30 reps each side.
 
 **Position-to-Finish Flow** - Complete sequence from body triangle to choke finish
-Start in established body triangle. Walk through the full sequence: seatbelt to collar feed, collar consolidation, pants grip, progressive extension, finish. Partner provides zero resistance. Build smooth transitions between each step until the sequence flows without pauses.
+Start in established body triangle. Walk through the full sequence: seatbelt to collar feed, collar consolidation, pants grip, progressive extension, finish. Partner provides zero resistance. Build smooth transitions between each step until the sequence flows without pauses. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Controlled Resistance Drilling** - Executing against defensive reactions
-Partner provides specific defensive responses one at a time: chin tuck, two-on-one grip fighting, hip rotation attempts. Work through each counter individually, learning the timing windows and grip adjustments needed. Gradually combine multiple defenses as proficiency develops.
+Partner provides specific defensive responses one at a time: chin tuck, two-on-one grip fighting, hip rotation attempts. Work through each counter individually, learning the timing windows and grip adjustments needed. Gradually combine multiple defenses as proficiency develops. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Live Application** - Execution against full resistance, with a slow squeeze
-Start from back control and work to establish body triangle, then hunt for the bow and arrow finish against full resistance. Partner uses all available defenses and escapes. Focus on recognizing the right moment to commit to the choke versus maintaining position when the setup is not available.
+Start from back control and work to establish body triangle, then hunt for the bow and arrow finish against full resistance. Partner uses all available defenses and escapes. Focus on recognizing the right moment to commit to the choke versus maintaining position when the setup is not available. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

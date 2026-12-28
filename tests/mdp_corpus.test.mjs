@@ -140,7 +140,7 @@ test('live routing replay covers every legal entry, outcome row and defense dest
     const adapter=M.ngMdpCreateGameAdapter(graph,profile,K,{deckReady:{}}),seen=new Set();
     function fork(snapshot){
       const a=Object.create(base);Object.assign(a,{currentPos:base.nodes.findIndex(n=>n.id===snapshot.nodeId),playerRole:snapshot.role,moveCount:snapshot.moveCount,maxMoves:9,_combo:snapshot.combo,_qMod:snapshot.qMod,_posKey:snapshot.positionKey,_panicKey:snapshot.panicKey,_sharp:{},_testAge:0,phase:snapshot.phase,rollLog:[],evRef:{current:null},optionsRef:{current:null}});
-      for(const k of ['fx','setEvent','flashFx','flare','clearTimers','clearOptions','clearLandCard','_flushSave','applyDeckVisibility','_syncUrl','_prefetchLandDeck','_prefetchDefendDeck','_endArrival','hideCenter','showCenter','_saveFlowSoon','_flushLandSkipDebt','_declineLandQ','setPaused','frameNodes','showVignette','killVignette','_syncHandLayer','renderLandCard','releaseCamera','_disarmLandClock','_noteFlow','renderChoiceGroups'])a[k]=()=>{};
+      for(const k of ['fx','setEvent','flashFx','flare','clearTimers','clearOptions','clearLandCard','_flushSave','applyDeckVisibility','_syncUrl','_prefetchLandDeck','_prefetchDefendDeck','ngContentFor','_endArrival','hideCenter','showCenter','_saveFlowSoon','_flushLandSkipDebt','_declineLandQ','setPaused','frameNodes','showVignette','killVignette','_syncHandLayer','renderLandCard','releaseCamera','_disarmLandClock','_noteFlow','renderChoiceGroups'])a[k]=()=>{};
       a.cfg=()=>({signalSpeed:1});a.pairMid=()=>null;a.waitForSubmissionChoices=()=>false;a.hydrateDeck=()=>null;
       a._deckHasCards=()=>false;a.startTravel=(_path,done)=>done();a.after=(_delay,done)=>done();
       a.decaySharp=()=>{a._testAge++;Component.prototype.decaySharp.call(a);};
@@ -187,7 +187,7 @@ test('live routing replay covers every legal entry, outcome row and defense dest
         for(const success of [true,false]){
           const all=opt.node.cal?.outcomes||[],filtered=all.filter(row=>(row.result==='success')===success),rows=filtered.length?filtered:all;
           const weights=rows.map(row=>Math.max(0,+row.probability||0)*(row.result==='counter'?1-a0.momentumSkew():1)),total=weights.reduce((x,y)=>x+y,0);
-          if(!rows.length){const a=fork(snapshot);run(a,()=>success?a.enterSuccess(opt):a.enterFail(opt));matches(endpoint(a,request),action.branches,kind+' fallback');counts.outcomes++;continue;}
+          if(!rows.length){const a=fork(snapshot);run(a,()=>success?a.enterSuccessCal(opt,null):a.enterFail(opt));matches(endpoint(a,request),action.branches,kind+' fallback');counts.outcomes++;continue;}
           let before=0;
           for(const [i,row]of rows.entries()){
             if(!weights[i])continue;

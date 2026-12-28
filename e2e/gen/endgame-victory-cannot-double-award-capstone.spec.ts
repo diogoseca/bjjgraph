@@ -20,7 +20,7 @@ import { multiBeltEndgame, CURRICULUM } from "./personas"
  *   - Only `if (kind === "win")` runs → victory_cascade + ladderMove(1) + finish +
  *     roll_end{outcome:"win"}. None of these touch capstone records.
  *   - A submission finish reaches endRound("win") through `enterSuccessCal` (its outcome
- *     resolves terminal: game-over) or the uncalibrated `enterSuccess` ty short-circuit — so the
+ *     resolves terminal: game-over; a submission with no table is one too) — so the
  *     win arrives on the generic path with _beltTest still null.
  *   - The sweep verdict is a single resolve draw: `tensionSweep` `success = rng("resolve")
  *     < moveChance`; 0.01 < any moveChance ⇒ success. `outcome` (drawOutcome's success pick) is

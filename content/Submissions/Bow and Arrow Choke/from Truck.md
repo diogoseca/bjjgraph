@@ -252,7 +252,7 @@ The mechanical key to the bow and arrow is that its far-leg vector comes from a 
 
 - Two-on-one collar strip followed by immediate boot clearing and hip escape to half guard
 
-- Forward roll using trapped leg as pivot to end in deep half guard when lower body escape is blocked
+- Before the collar grip is deep, forward roll using trapped leg as pivot to end in deep half guard when lower body escape is blocked
 
 
 </section>
@@ -266,7 +266,7 @@ The mechanical key to the bow and arrow is that its far-leg vector comes from a 
 **Boot Pressure Collar Feed**: From standard truck with boot on hip, use the non-boot hand to reach across and feed into the far collar while maintaining boot pressure. The perpendicular angle gives early access to the collar, but you must still convert to back control to reach a finishing angle. Pull the collar deep past the chin using a caterpillar grip motion while the boot keeps the opponent pinned on their side, then release the figure-four and climb to a seatbelt before finishing. (When to use: When opponent is focused on defending the twister and has arms protecting against spinal rotation rather than collar access.)
 
 
-**Twister Fake to Bow and Arrow**: Initiate the twister setup by controlling the opponent's far arm and beginning spinal rotation. When the opponent fights the arm control by pulling the arm free and tucking, immediately redirect to the collar grip that their defensive movement has exposed. The twister threat forces them to bring hands low, opening the neck. (When to use: Against opponents who have strong twister defense but neglect collar protection when defending lower body threats.)
+**Twister Fake to Bow and Arrow**: Initiate the twister setup by controlling the opponent's far arm, without turning the spine. When the opponent fights the arm control by pulling the arm free and tucking, immediately redirect to the collar grip that their defensive movement has exposed. The twister threat forces them to bring hands low, opening the neck. (When to use: Against opponents who have strong twister defense but neglect collar protection when defending lower body threats.)
 
 
 **Back-Control Conversion Finish**: Once the deep collar grip is secured from the truck, release the figure-four and climb up the opponent's back, threading both hooks in and locking a seatbelt to reach genuine back control. From there take the standard bow and arrow far-leg anchor with your free HAND, gripping the opponent's far pant leg or hip. Stretch your torso back while pulling the collar toward your hip and driving the hand-gripped far leg the opposite direction, creating the bow. The truck only opened the door; the finish lives in back control. (When to use: Whenever you have the collar fed from the truck and the opponent has not stripped it. This is the correct, mandatory path to a real bow and arrow finish from the truck entry.)

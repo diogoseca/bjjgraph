@@ -33,7 +33,7 @@
 //   A5 the presenter accepts v1 or v2 -> gameplan_study_presenter "an exposure labelled under convention v1 …" (that one test)
 //   A6 the bridge accepts v1 or v2    -> study_native_bridge "exposure labelled under convention v1 …" (that one test)
 // (A2, A5 and A6 are PR #506's reader's mutants, which survived round 1; the tests that kill them were added in round 2.)
-//   E1 (v1.431.0) every proven interval 0.001% lower -> 3 (the exact figures untouched)
+//   E1 (v1.436.0) every proven interval 0.001% lower -> 3 (the exact figures untouched)
 // RUNTIME: among the slowest unit files, mostly test 3: 45 s on a lightly loaded box and 98 s under load (PR #506's reader),
 // 65 s at load average 5 (round 2).
 import { test, after } from "node:test";
@@ -200,7 +200,7 @@ test("3. the exposure the comparison reads: one move before the roll's end, each
         // an escape of yours can bring the play back to his turn (an arrival is not a cap check), which reads the deck again:
         // so at least his chance here, and exactly it where the model holds no other turn of his
         // The engine reads a roll exactly while at most 64 of its places are in motion (`maxExactStates`), and above that as an
-        // interval it has proven, no wider than roundings. Those are all seats his turn can come back to (`proven`, v1.431.0).
+        // interval it has proven, no wider than roundings. Those are all seats his turn can come back to (`proven`, v1.436.0).
         const { exact: text, bounds } = rec.evidence, isExact = typeof text === "string", read = isExact ? text : bounds.join(" to ");
         assert.ok(isExact || bounds[1] - bounds[0] < 1e-13, `${nodeId}/${role} ${deckKey}: ${read} is as good as one number`);
         const [low, high] = isExact ? [rat(text), rat(text)] : bounds.map((x) => M.ngMdpRat(x));

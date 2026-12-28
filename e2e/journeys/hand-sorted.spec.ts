@@ -39,7 +39,7 @@ type Frame = { t: number; hand: string; own: string[]; wins: string[]; dealt: st
 /** Runs before any script of the page: what the hand on the table looks like, one entry for every frame on which that changed. */
 const WATCH = () => {
   const w = window as W, L: Frame[] = (w.__hands = []), t0 = performance.now()
-  let u = 0.58, was = ""   // (Headquarters, top: ten cards, not dealt in order. The start before it, 0.37, dealt only hands in order in v1.431.0)
+  let u = 0.58, was = ""   // (Headquarters, top: ten cards, not dealt in order. The start before it, 0.37, dealt only hands in order in v1.436.0)
   Math.random = () => (u = (u * 9301 + 0.49297) % 1)   // the same place and the same draws on every run
   const look = () => {
     const a = w.__neural, el = a?.optionsRef?.current as HTMLElement | undefined, cards = (g: string) => [...(el?.querySelectorAll(`[data-choice-group="${g}"] .ng-choice-card`) || [])] as HTMLElement[]
@@ -134,7 +134,7 @@ for (const s of SIZES) {
       const full = [...seen].filter(([, frames]) => frames[0].wins.length > 1 && !dashes.some(([, f]) => f === frames))
       expect(full.length, "premise: two hands and more came with their numbers").toBeGreaterThan(1)
       for (const [hand, frames] of full) sorted(frames[0], hand)
-      // (hands that are dealt in order prove nothing: an app that sorts none of them passed here on v1.431.0's graph, at the start before this)
+      // (hands that are dealt in order prove nothing: an app that sorts none of them passed here on v1.436.0's graph, at the start before this)
       expect(full.some(([, [f]]) => f.dealt.length === f.wins.length && !falls(f.dealt)), `premise: a hand at least was dealt in another order: ${full.map(([, [f]]) => f.dealt).join(" | ")}`).toBe(true)
       expect(asked.filter((p) => p.endsWith("/app/hand-odds.js")).length, "the file is asked for once").toBe(1)
       expect(asked.filter((p) => /\/game-(values|model|worker|study)|\/choice-values|\/neural\/mdp\//.test(p)), "ALONE").toEqual([])

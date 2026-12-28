@@ -202,7 +202,7 @@ Strategically, this Americana integrates into a powerful submission chain from r
 
 - **Applying the rotation too quickly or explosively**
   - Consequence: Serious risk of shoulder injury to training partner including rotator cuff tears, labral damage, or glenohumeral dislocation, plus reduced control that allows the defender to escape during fast movement
-  - Correction: Apply rotation slowly over three to five seconds minimum and use no more than ten to twenty percent pressure in drilling to give the defender time to tap safely
+  - Correction: Apply rotation slowly over three to five seconds minimum, in competition too, stop at the first firm resistance, and use no more than ten to twenty percent pressure in drilling to give the defender time to tap safely
 
 
 </section>
@@ -250,7 +250,7 @@ Strategically, this Americana integrates into a powerful submission chain from r
 
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
 
-- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration; if the arm turns, tap
 
 
 </section>

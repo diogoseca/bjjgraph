@@ -23,7 +23,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "The Achilles Lock is the compression finish of the straight-ankle family, here from the inside ashi garami entanglement. Where the Straight Ankle Lock hyperextends the ankle joint, the Achilles Lock drives the blade of the forearm or the wrist bone across the Achilles tendon itself and compresses it against the heel — the two differ in mechanism, not only in name, and the finishing details follow from that.\n\nFrom inside ashi garami the attacker has the opponent's leg threaded between their own with the foot trapped high against the ribs or armpit. The finishing sequence is a chain of small commitments: the foot must be captured above the level of your own hip line, the blade must sit on the tendon rather than the soft calf, your own knees must close to remove the escape lane, and only then do the hips extend. Extending before the blade is placed converts a submission into a leg-strength contest that a bigger opponent wins.\n\nThe Achilles Lock is legal at every IBJJF belt level in both gi and no-gi, which is why its attempt and success profile does not carry the ruleset asymmetry that the heel hooks at this same seat do. That legality also makes it the first serious leg attack most practitioners meet, and the one whose defensive recognition matters earliest. Failing the finish usually leaves the entanglement intact — you return to ashi garami and can rebuild — while losing the leg entirely concedes the position and puts you inside the opponent's guard.",
+  "overview": "The Achilles Lock is the compression finish of the straight-ankle family, here from the inside ashi garami entanglement. Where the Straight Ankle Lock hyperextends the ankle joint, the Achilles Lock drives the blade of the forearm or the wrist bone across the Achilles tendon itself and compresses it against the heel — the two differ in mechanism, not only in name, and the finishing details follow from that.\n\nFrom inside ashi garami the attacker has the opponent's leg threaded between their own with the foot trapped high against the ribs or armpit. The finishing sequence is a chain of small commitments: the foot must be captured above the level of your own hip line, the blade must sit on the tendon rather than the soft calf, your own knees must close to remove the escape lane, and only then do the hips extend. Extending before the blade is placed converts a submission into a leg-strength contest that a bigger opponent wins.\n\nThe IBJJF allows the Achilles Lock in both gi and no-gi (from 1 January 2027: blue belt and up, Adult division and up), which is why its attempt and success profile does not carry the ruleset asymmetry that the heel hooks at this same seat do. That legality also makes it the first serious leg attack most practitioners meet, and the one whose defensive recognition matters earliest. Failing the finish usually leaves the entanglement intact — you return to ashi garami and can rebuild — while losing the leg entirely concedes the position and puts you inside the opponent's guard.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -147,7 +147,7 @@
     },
     {
       "variation_name": "Wrist-bone compression",
-      "description": "Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous.",
+      "description": "Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous. Go even more slowly and stop at the first firm resistance.",
       "when_to_use": "Against a thick or flexible ankle where the flat blade cannot generate enough compression — and only with a trusted partner."
     },
     {
@@ -202,21 +202,21 @@
       },
       {
         "step_number": 6,
-        "action": "Extend slowly to the tap",
-        "description": "Drive the hips forward and the shoulders back as one unit over three to five seconds, arching only as far as the tap requires. Stop the instant resistance changes character, and release the extension before the grip."
+        "action": "Extend slowly, then hold",
+        "description": "Bring the hips forward and the shoulders back as one unit over three to five seconds. Stop at the first firm resistance, hold there and wait for the tap. Then release the extension before the grip."
       }
     ],
     "common_counters": [
       {
         "counter": "Rotating the knee inward to turn the heel away from the blade",
         "effectiveness": "High",
-        "your_response": "Follow the rotation with your hips and switch to a toe hold, or re-pinch the knees before they complete the turn.",
+        "your_response": "Follow the rotation with your hips without extending, and switch to a toe hold once they lie still, or re-pinch the knees before they complete the turn.",
         "targets_outcome": "Inside Ashi-Garami/Top"
       },
       {
         "counter": "Boot-and-roll — driving the free foot into your hip and rolling toward the trapped side",
         "effectiveness": "High",
-        "your_response": "Sit up into them and drop the outside leg to block the roll, keeping the blade seated throughout.",
+        "your_response": "Sit up into them and drop the outside leg to block the roll, keeping the blade in place but without extending while they move.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -267,7 +267,7 @@
       {
         "phase": "Resistance",
         "focus": "The slow ramp",
-        "description": "Live application against a defending partner with the explicit rule that the extension takes at least three seconds. A faster finish counts as a failed repetition regardless of the tap."
+        "description": "Live application against a defending partner with the explicit rule that the extension takes at least three seconds and stops at the first firm resistance. A faster finish counts as a failed repetition regardless of the tap."
       },
       {
         "phase": "Integration",
@@ -461,7 +461,7 @@
       {
         "phase": "Resistance",
         "focus": "The roll",
-        "description": "Start with the capture fully set and the knees pinched. Boot-and-roll toward the trapped side against live resistance, and tap immediately if the extension begins."
+        "description": "Start with the capture fully set and the knees pinched. Boot-and-roll toward the trapped side against live resistance. Your partner holds the capture and does not extend while you roll. Tap immediately if you feel the extension begin."
       }
     ],
     "clips": [

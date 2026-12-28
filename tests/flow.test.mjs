@@ -182,13 +182,13 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // 2.1082% apart, and the wire reads them 0.06548 and 0.06586, the other way round. The Python kernel with
 // ONLY its attempt shares rounded to whole percents, as the emitter rounds them, reproduces the JS top 10
 // exactly, order and all, worst gap 0.000006 over the top 40 (gi: the same top 10, worst gap 0.000181).
-// THE CUT AT 40 (v1.431.0). A deck may stand on one side of the cut here and on the other in the reference only when rounding the
+// THE CUT AT 40 (v1.436.0). A deck may stand on one side of the cut here and on the other in the reference only when rounding the
 // shares, and nothing else, carries it over: the reference holds the same Python sum with ONLY its shares rounded as the wire rounds
 // them (`whole`), and a deck whose distance to the cut that movement covers counts as equal and belongs to both lists.
 // Every such deck is printed with its distance and that movement; any other one is red: the floor is 40.
-// Until then a swap was only counted, whatever its cause. Measured at v1.431.0: no-gi 4 decks, gi 0, no-gi/standing 2, gi/standing 2,
+// Until then a swap was only counted, whatever its cause. Measured at v1.436.0: no-gi 4 decks, gi 0, no-gi/standing 2, gi/standing 2,
 // each the very deck the rounded sum names, so all four games share 40 of 40 (the floors were 39, and 38 in no-gi/standing).
-// MUTANTS (v1.431.0): ONE deck wrong in the browser's sum, the reference's 29th put 10% under the cut: red in each of the four
+// MUTANTS (v1.436.0): ONE deck wrong in the browser's sum, the reference's 29th put 10% under the cut: red in each of the four
 // games, 39 of 40. No deck ever equal: red in the three games with a swap.
 // v1.212.0 raised the no-gi worst-deck bounds 0.30 -> 0.35 and the top-10 near-tie 1% -> 1.5%, and
 // both are ROUNDING, proved rather than assumed: half-guard/bottom now deals Knee Shield Retention
@@ -223,12 +223,12 @@ const GAMES = {
 //   gi           Gift Wrap Arm Recovery        +6.15e-6 -> -4.7e-6  (-4.9e-6)
 //   gi/standing  Gift Wrap Arm Recovery        +1.01e-7 -> -8.7e-6  (-8.8e-6)
 //                Technical Mount to Mount      +2.43e-7 -> -1.2e-6  (-8.1e-7)
-// They came with v1.431.0; `Overhook Extraction|Attacker` in gi (v1.250.2) and the rounding gap `Knee Shield Retention|Defender` in
+// They came with v1.436.0; `Overhook Extraction|Attacker` in gi (v1.250.2) and the rounding gap `Knee Shield Retention|Defender` in
 // no-gi (DEF1) went with it: both are ordinary decks now, 8.7e-4 and 3.5e-3, read alike by both kernels.
 // A named deck must still BE a flip this small, in both kernels, or the test fails and the row goes.
 // MUTATION, re-run at v1.250.2, on the fixture: a named deck at -1e-4, or at +1e-6 so it stops flipping, red here, by name. An
 // unnamed deck (`Americana from Mount|Attacker`) at -3e-6, or a row removed: red at the set, "the decks whose drilling LOWERS the score". At
-// v1.431.0: the gi row removed: red at that set; an ordinary deck named: red, by name.
+// v1.436.0: the gi row removed: red at that set; an ordinary deck named: red, by name.
 const FLIP = 1e-5, FLIPS = {
   "nogi": ["Overhook to Closed Guard|Defender"], "gi": ["Gift Wrap Arm Recovery|Defender"], "nogi/standing": [],
   "gi/standing": ["Gift Wrap Arm Recovery|Defender", "Technical Mount to Mount|Defender"],
@@ -377,7 +377,7 @@ test("drilling can LOWER your score, and the negative set matches the reference 
   // |Defender deck of an opponent's move whose success leaves you better off than his miss, so defending it costs a hair;
   // the three kimura-trap entries (Kimura from Crab Ride, Kimura from Back, Shoulder of Justice Kimura Setup) are the named
   // ones, the rest by a hair. The owner sees the list (the PR's "For the owner"); no content changed.
-  // v1.431.0 (the seat after a counter): 107 -> 92 in no-gi, 113 -> 102 in gi.
+  // v1.436.0 (the seat after a counter): 107 -> 92 in no-gi, 113 -> 102 in gi.
   const jsNeg = K.deckKeys.filter((d, i) => RUN.grad[i] < -1e-12).sort();
   const pyNeg = NOGI.decks.filter((d) => PY.get(d) < -1e-12).sort();
   assert.equal(jsNeg.length, 92, "the decks that backfire at lam 2 on a blank no-gi profile"); // census:negDecks

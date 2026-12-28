@@ -91,13 +91,15 @@ const boxOf = async (page: Page, part: "_landEl"): Promise<Box> => page.evaluate
 /** where the hand's row lies (with cards in it, or held hidden) */
 const rowBox = (page: Page): Promise<Box> => page.evaluate(() => { const r = (window as W).__neural.optionsRef.current.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom } })
 /** a point of the bare map, 14 px clear of every node and of every control; `beside` some boxes, or `within` one: for a mouse 4 px clear and 16 below
- *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear, or the browser gives it to the control near it */
+ *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear, or the browser gives it to the control near it.
+ *  A number on the map's edge is not bare map: a press there shows more map and closes nothing (one stood where the scrolled pane's test
+ *  presses, and was never met while the patch's banner lay over it) */
 const bare = (page: Page, o: { within?: Box; beside?: Box[]; finger?: boolean } = {}) => page.evaluate(({ within: I, beside: O, finger }) => {
   const a = (window as W).__neural, was = a._hover, d = I && !finger ? 4 : 14, ring = [[0, 0], [d, 0], [-d, 0], [0, d], [0, -d]], q = I ? 5 : 13
   const lies = (x: number, y: number, b: Box, by: number) => x >= b.l - by && x <= b.r + by && y >= b.t - by && y <= b.b + by
   try {
     for (let y = I ? Math.ceil(I.t) + (finger ? 6 : 16) : 46; y < (I ? I.b - 6 : innerHeight - 30); y += q) for (let x = innerWidth - 24; x >= 20; x -= q)
-      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return document.elementFromPoint(x + dx, y + dy) === a.canvas && (!a._hover || a._hover.idx < 0) })) return { x, y }
+      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; const number = a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return document.elementFromPoint(x + dx, y + dy) === a.canvas && !number && (!a._hover || a._hover.idx < 0) })) return { x, y }
     return null
   } finally { a._hover = was }
 }, o)
@@ -164,11 +166,14 @@ async function heldAfterMove(page: Page, during?: (last: Box) => Promise<void>, 
   expect([s.stands !== was.stands, s.roam, s.played, s.shown], "premise: a new place, the roll under way, no card on the screen").toEqual([true, false, true, 0])
   return { j, letGo, s }
 }
-/** the sum is never ready, and the bound of a landing's wait (1.5 s of the real clock) never comes, until `__sum` gives both back */
-const holdSum = (page: Page) => page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout
+/** the sum is never ready, and the bound of a landing's wait (1.5 s of the real clock, or longer: `_waitForOdds`) never comes, until
+ *  `__sum` gives both back */
+const holdSum = (page: Page) => page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout, wait = a._waitForOdds
   a._odds.ready = a._odds.finish = () => false; w.__bounds = 0
-  w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms === 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
-  w.__sum = () => { Object.assign(a._odds, { ready, finish }); w.setTimeout = timer; a._oddsLanding?.() } })
+  a._waitForOdds = (...x: unknown[]) => {
+    w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms! >= 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
+    try { return wait.apply(a, x) } finally { w.setTimeout = timer } }
+  w.__sum = () => { Object.assign(a._odds, { ready, finish }); delete a._waitForOdds; a._oddsLanding?.() } })
 const waits = async (page: Page, j: W) => {
   await expect.poll(async () => { await j.advance(300); return page.evaluate(() => !!(window as W).__neural._oddsLanding) }, { message: "premise: the landing waits for its win chances", timeout: 45_000, intervals: [20] }).toBe(true)
   expect(await page.evaluate(() => (window as W).__bounds), "premise: the wait's own bound is held back too").toBe(1)
@@ -178,6 +183,8 @@ const waits = async (page: Page, j: W) => {
 async function waitingAfterMove(page: Page, first?: (j: W) => Promise<void>) {
   const j = journey(page)
   await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
+  // the harness visitor's patch, announced at whatever comes next, lay over the map where the press went (one red in a full run)
+  await j.dismissReward("a patch over the map")
   if (first) await first(j)
   const was = await now(page), last = await rowBox(page)
   await holdSum(page); await moveOn(page, j); await waits(page, j)
@@ -192,6 +199,7 @@ async function goesOn(page: Page, j: W, was: Awaited<ReturnType<typeof now>>, le
   expect([s.roam, s.address, s.stands, s.states, s.cards], `${what}: the roll is still on, at its place and address`).toEqual([false, was.address, was.stands, was.states, was.cards])
   await letGo(); await until(page, j, false, `${what}: the hand arrives`)
   expect([(await now(page)).roam, (await now(page)).address], `${what}: and the roll with it`).toEqual([false, was.address])
+  await j.handTakesPress()
 }
 
 for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
@@ -213,6 +221,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
   test("a press begun while the hand is held and ended after it does nothing either; the next press on the bare map closes the page, as ever", async ({ page }) => {
     const { j, letGo, s } = await heldAfterMove(page), h = await hand(page, size.touch), at = await firstCard(page)
     expect(at.map, "premise: the press reaches the map behind the hidden card").toBe(true)
+    await j.handTakesPress()   // the hand is held for longer than its first 0.4 s, in which no press counts anyway (`_handNew`)
     await h.down(at)
     await letGo(); await until(page, j, false, "premise: the hand arrives under the press")
     const beats = await page.evaluate(() => (window as W).__neural.beats.length)
@@ -400,6 +409,11 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
   if (size.touch) test("the landing still waits for its win chances, the pane was scrolled to an open question: the next hand comes lower than the last one stood, and above it the map takes a press", async ({ page }) => {
     const h = await hand(page, true)
     const { j, last } = await waitingAfterMove(page, async (j) => { await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(600) })
+    // the article of the new place is laid out while this waits, and came under the press (2 of 40)
+    await j.readerLayoutSettled()
+    // the question's own guard against a double click (0.5 s of the real clock) is over, as it is for any player by a verdict; the steps of the
+    // app's clock are quicker than that on a fast machine (1 of 1 red there since the hand comes with the verdict, v1.433.0)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._landTapGuard("land")), { message: "premise: the question's own guard is over" }).toBe(false)
     const up = await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), next = last.t + up
     expect(up, "premise: the pane is scrolled while it waits").toBeGreaterThan(40)
     // the pane stays scrolled while it waits, so some 20 px of the last hand's old place are left to the map, above the article

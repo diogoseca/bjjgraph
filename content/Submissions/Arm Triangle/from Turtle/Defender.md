@@ -83,7 +83,7 @@ description: "Turtled against the Arm Triangle, tuck your chin, swim the trapped
       "name": "What defensive options are available at each phase of the arm triangle setup from turtle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the arm-threading phase, chin tuck and hand fighting are most effective—prevent the arm from getting under your chin. During the grip-locking phase, arm extraction by swimming the trapped arm forward is the primary defense. During the transition phase when the attacker moves to flatten you, explosive sit-throughs or standups exploit their shifting weight. After the choke is fully locked in side control, only bridging toward the trapped arm and walking hips away remain, with low success rates."
+        "text": "During the arm-threading phase, chin tuck and hand fighting are most effective—prevent the arm from getting under your chin. During the grip-locking phase, arm extraction by swimming the trapped arm forward is the primary defense. During the transition phase when the attacker moves to flatten you, explosive sit-throughs or standups exploit their shifting weight. After the choke is fully locked in side control and both sides of your neck are pressed, tap."
       }
     },
     {
@@ -186,7 +186,7 @@ description: "Turtled against the Arm Triangle, tuck your chin, swim the trapped
 
 <section id="overview" class="content-section">
 
-Defending the arm triangle from turtle requires early recognition and immediate action before the attacker can lock the figure-four grip and transition to a finishing position. The defender's priorities shift through three phases: preventing the arm thread, disrupting the grip lock, and escaping if the choke is established. The turtle position offers unique defensive advantages because the four-point base provides structural resistance to the finishing squeeze, buying time that other positions do not. However, the defender must use this time actively rather than passively absorbing pressure. Successful defense combines chin protection, arm extraction techniques, and explosive positional escapes timed to the attacker's transition attempts.
+Defending the arm triangle from turtle requires early recognition and immediate action before the attacker can lock the figure-four grip and transition to a finishing position. The defender's priorities shift through three phases: preventing the arm thread, disrupting the grip lock, and escaping if the choke is established. The turtle position offers unique defensive advantages because the four-point base provides structural resistance to the finishing squeeze, buying time that other positions do not. However, the defender must use this time actively rather than passively absorbing pressure. Successful defense combines chin protection, arm extraction techniques, and positional escapes timed to the attacker's transition attempts, before the choke is closed. Once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
@@ -240,7 +240,7 @@ Defending the arm triangle from turtle requires early recognition and immediate 
 - Keep your chin tucked to your chest as the primary line of defense against the arm threading under your neck
 - Fight to extract your trapped arm from the choking configuration before the attacker can lock the figure-four grip
 - Use your turtle base structure as resistance against the squeeze while actively working escape sequences
-- Time explosive escapes to the moment the attacker transitions off turtle, when their base is most compromised
+- Time your escape to the moment the attacker transitions off turtle, when their base is most compromised: one try, and once both sides of your neck are pressed, tap
 - Create distance and face the attacker whenever possible, as the arm triangle requires side or back alignment to finish
 
 
@@ -273,14 +273,14 @@ Defending the arm triangle from turtle requires early recognition and immediate 
 - **When to use**: When the attacker begins walking over or driving you to your side to finish—their weight shift creates an opening for the sit-through
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Recover to closed guard where the arm triangle is far more difficult to finish and you have full guard defense options
-- **Risk**: If the attacker maintains the grip through the sit-through, you may end in a worse finishing position for them
+- **Risk**: If the attacker maintains the grip through the sit-through, you may end in a worse finishing position for them. If the choke closes on both sides of your neck, tap.
 
 ### 4. Explosive standup while grip is being established
 
 - **When to use**: When the attacker lifts their chest pressure slightly during the grip-locking phase, creating a momentary window to drive up to standing
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Break free from the turtle position entirely and reset to neutral standing where the arm triangle cannot be maintained
-- **Risk**: If the standup fails, the attacker may follow you up and finish standing or drag you back down with a tighter choke
+- **Risk**: If the standup fails, the attacker may follow you up and finish standing or drag you back down with a tighter choke. If the grip closes while you rise, stop rising; tap once both sides of your neck are pressed.
 
 
 
@@ -295,7 +295,7 @@ Defending the arm triangle from turtle requires early recognition and immediate 
 - Chin tuck combined with hand fighting to prevent the initial arm threading, forcing the attacker to abandon the attempt and return to standard turtle control
 - Swim the trapped arm forward and out of the choking configuration before the figure-four locks, removing the compression mechanism
 - Sit-through to closed guard timed to the attacker's transition off turtle, using their weight shift as the escape window
-- Explosive standup through the gap created when the attacker adjusts their grip, breaking the configuration entirely
+- Explosive standup through the gap created when the attacker adjusts their grip, before the figure-four is closed
 
 
 </section>
@@ -342,7 +342,7 @@ Successfully extract the trapped arm or prevent the choking arm from threading u
 ### 4. Flattening out face-down when feeling the choke pressure rather than maintaining turtle structure
 
 - **Consequence**: Removes the four-point base that provides structural resistance to the squeeze, making the finish significantly easier for the attacker
-- **Correction**: Maintain your turtle structure with knees under hips and hands posting. The four-point base is your best structural defense against the squeeze. If you must leave turtle, go to your side and face the attacker, never go flat.
+- **Correction**: Maintain your turtle structure with knees under hips and hands posting. The four-point base is your best structural defense against the squeeze. If you must leave turtle, go to your side and face the attacker, never go flat. Tap as soon as both sides of your neck are pressed.
 
 
 
@@ -361,10 +361,10 @@ Partner slowly initiates the arm triangle from turtle while you practice recogni
 Partner establishes the arm under the chin but pauses before locking the figure-four. Practice swimming the trapped arm forward and free with increasing resistance. Develop the timing and direction of the arm extraction motion. Partner gradually increases the speed of their grip lock to narrow your defensive window.
 
 **Phase 3: Escape Timing During Transitions** - Sit-throughs and standups during attacker's position changes
-Partner attempts the full sequence including the transition to side control. Practice timing sit-throughs and standup escapes to the moment they shift their weight for the transition. Develop the ability to feel the weight shift and explode into the escape at the optimal moment. Alternate between sit-through to guard and standup escapes.
+Partner attempts the full sequence including the transition to side control, with the grip closed and without squeezing. Practice timing sit-throughs and standup escapes to the moment they shift their weight for the transition. Develop the ability to feel the weight shift and explode into the escape at the optimal moment. Alternate between sit-through to guard and standup escapes.
 
 **Phase 4: Live Defense Integration** - Defending against full-speed arm triangle attempts
-Positional sparring from turtle bottom against a partner who mixes arm triangle attempts with back takes and other attacks. Develop the ability to distinguish arm triangle setups from other attacks in real time and apply the correct defensive response. Build confidence in the defensive sequence from recognition through escape at increasing intensity.
+Positional sparring from turtle bottom against a partner who mixes arm triangle attempts with back takes and other attacks. Develop the ability to distinguish arm triangle setups from other attacks in real time and apply the correct defensive response. Build confidence in the defensive sequence from recognition through escape at increasing intensity. Tap as soon as both sides of your neck are pressed.
 
 
 

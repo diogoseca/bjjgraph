@@ -252,7 +252,7 @@ Strategically, the bow and arrow choke serves as the premier gi-specific attack 
 
 - Strip the collar grip with two-on-one fighting and immediately transition to standard back escape sequences targeting hook removal
 
-- If collar grip is locked, grab the choking wrist with both hands and pull it away from your neck while simultaneously turning toward the attacker to close the angle
+- If the collar grip is locked but your neck is not yet pressed on both sides, one try: grab the choking wrist with both hands and pull it away from your neck while turning toward the attacker to close the angle; if it does not open at once, tap
 
 
 </section>

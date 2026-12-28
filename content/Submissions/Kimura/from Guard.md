@@ -224,11 +224,11 @@ The position operates on the principle that the figure-four grip isolates the sh
 
 - **Stack and Compress**: When the Kimura grip is secured, drive your weight forward and stack the attacker to compress their hip escape angle; without the perpendicular angle, the submission loses most of its mechanical power
 
-- **Arm Straightening Priority**: If caught in the figure-four, your immediate priority is straightening your trapped arm by driving it toward the mat; a straight arm cannot be rotated effectively at the shoulder
+- **Arm Straightening Priority**: If caught in the figure-four, your immediate priority is straightening your trapped arm by driving it toward the mat, before it turns; a straight arm cannot be rotated effectively at the shoulder. Once it turns and you cannot stop it, tap
 
 - **Grip the Attacker's Body**: Grab your own thigh, belt, or the attacker's body to create a defensive anchor that prevents the figure-four from generating rotational leverage; use your entire body as a counterweight
 
-- **Tap Early When Caught**: If the perpendicular angle is established, your elbow is pinned, and rotation has begun past 45 degrees, the submission is mechanically locked; tap immediately rather than risk catastrophic shoulder injury
+- **Tap Early When Caught**: If the perpendicular angle is established, your elbow is pinned, and the arm begins to turn and you cannot stop it at once, tap immediately rather than risk catastrophic shoulder injury
 
 
 ### Recognition Cues
@@ -250,13 +250,13 @@ The position operates on the principle that the figure-four grip isolates the sh
 ### Escape Paths
 
 
-- Strip the figure-four grip by driving your trapped hand toward the mat while using your free hand to peel opponent's top gripping hand off your wrist, then immediately recover posture with both hands on their hips
+- Before the arm turns, strip the figure-four grip by driving your trapped hand toward the mat while using your free hand to peel opponent's top gripping hand off your wrist, then immediately recover posture with both hands on their hips
 
-- Grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure
+- Before the arm turns, grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure
 
 - Before the arm turns, execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
 
-- Stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking
+- Before the arm turns, stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking
 
 
 </section>
@@ -270,7 +270,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 **Hip Bump Sweep to Kimura**: Execute hip bump sweep motion; when opponent posts their arm to prevent the sweep, capture the posted arm with Kimura grip and finish from the top position (side control or mount). This combination integrates sweeping and submission into one fluid sequence. (When to use: When opponent has good posture and base, making direct Kimura difficult from bottom. The sweep attempt creates the arm isolation opportunity.)
 
 
-**Butterfly Guard Kimura**: From butterfly guard with underhook control, transition to Kimura grip when opponent attempts to defend the underhook. Use butterfly hooks to elevate and off-balance while applying the shoulder lock. This variation maintains more dynamic control than closed guard version. (When to use: In open guard situations where closed guard is not available, or when transitioning from butterfly sweeps that have been defended.)
+**Butterfly Guard Kimura**: From butterfly guard with underhook control, transition to Kimura grip when opponent attempts to defend the underhook. Use butterfly hooks to elevate and off-balance with the lock closed, and turn the arm only once they have landed, slowly. This variation maintains more dynamic control than closed guard version. (When to use: In open guard situations where closed guard is not available, or when transitioning from butterfly sweeps that have been defended.)
 
 
 **Kimura Trap to Back Take**: When opponent defends the Kimura finish by rolling forward or turning into it, keep the figure-four grip closed without turning the arm and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt. (When to use: Against experienced opponents who know how to defend the basic Kimura by rolling or turning. The trap concept turns their defense into your offense.)
@@ -279,7 +279,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 **Triangle to Kimura Transition**: When opponent defends triangle choke by straightening their trapped arm, release the triangle and immediately transition to Kimura on the extended arm. The extended arm position makes it extremely difficult for them to defend the shoulder lock. (When to use: When triangle choke is defended with arm extension. The transition is seamless and capitalizes on their defensive posture.)
 
 
-**Reverse Kimura (Americana Mechanics from Guard)**: Apply the figure-four grip but rotate opponent's wrist toward their head instead of their lower back, creating external rotation pressure (the Americana arc). Less common from guard but effective when the standard Kimura internal-rotation angle is unavailable. (When to use: When opponent successfully defends the Kimura's internal rotation by pointing the hand toward the ceiling, or when the angle prevents standard Kimura application and the head-side arc is open.)
+**Reverse Kimura (Americana Mechanics from Guard)**: Apply the figure-four grip but rotate opponent's wrist toward their head instead of their lower back, creating external rotation pressure (the Americana arc). Less common from guard but effective when the standard Kimura internal-rotation angle is unavailable. Turn slowly here too and stop at the first firm resistance. (When to use: When opponent successfully defends the Kimura's internal rotation by pointing the hand toward the ceiling, or when the angle prevents standard Kimura application and the head-side arc is open.)
 
 
 

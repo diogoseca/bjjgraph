@@ -42,7 +42,7 @@
         "recovery_time": "3-7 days"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum application time in training",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum application time",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any verbal signal)",
       "Physical hand tap on partner's body or mat",
@@ -58,7 +58,7 @@
     "training_restrictions": [
       "Never apply full pressure during initial learning phases",
       "Never hold the choke past the tap signal under any circumstances",
-      "Never use competition speed or intensity in basic drilling",
+      "Never finish fast, neither in drilling nor in competition",
       "Never practice on partners with neck or circulation issues without instructor supervision",
       "Always ensure partner has clear access to tap with hands or feet"
     ]
@@ -187,7 +187,7 @@
       {
         "step_number": 5,
         "action": "Close the scissor and apply bilateral compression",
-        "description": "With both grips established deep past the collarbones, begin the finishing squeeze by pulling your elbows toward each other and driving them toward the mat on either side of the opponent's neck. Your forearms cross in front of their throat without pressing on it, with the bony edge of each wrist at the artery on its side. The squeeze comes from adducting your elbows, not from gripping harder with your fingers.",
+        "description": "With both grips established deep past the collarbones, begin the finishing squeeze by pulling your elbows toward each other and driving them toward the mat on either side of the opponent's neck. Your forearms cross in front of their throat without pressing on it, with the bony edge of each wrist at the artery on its side. The squeeze comes from adducting your elbows, not from gripping harder with your fingers. Go slowly and only until the slack is gone: the finish is the next step.",
         "timing": "2-3 seconds progressive squeeze"
       },
       {
@@ -207,13 +207,13 @@
       {
         "counter": "Defender bridges and shrimps toward posted leg to create space and disrupt weight distribution",
         "effectiveness": "Medium",
-        "your_response": "Use the posted leg as a base anchor, driving your foot into the mat to absorb the bridge while maintaining collar grip depth. Follow their hip movement to re-center your weight without releasing grips",
+        "your_response": "Use the posted leg as a base anchor, driving your foot into the mat to absorb the bridge. Follow their hip movement to re-center your weight, with the grips closed and without pulling on them",
         "targets_outcome": "Modified Mount/Top"
       },
       {
         "counter": "Defender tucks chin tightly and stiffens neck to prevent collar tightening around carotids",
         "effectiveness": "Medium",
-        "your_response": "Apply forehead pressure to their jaw to force chin elevation, or switch to an Ezekiel choke variation that works around the tucked chin by attacking the jawline instead of directly under the chin",
+        "your_response": "Apply forehead pressure to their jaw to force chin elevation, or switch to an Ezekiel choke with the sleeve under the chin, not across the jaw",
         "targets_outcome": "game-over"
       },
       {
@@ -274,7 +274,7 @@
       {
         "phase": "Phase 4: Live Chain Integration",
         "focus": "Integrating the choke into submission chains from Modified Mount",
-        "description": "Begin in Modified Mount with full resistance. Use the cross collar choke as part of a submission chain that includes armbar and americana threats. Practice reading which attack is available based on the defender's reactions and flowing between threats. Goal is to make the choke attempt dangerous even when it does not finish, because it opens other attacks."
+        "description": "Begin in Modified Mount with full resistance. Use the cross collar choke as part of a submission chain that includes armbar and americana threats. Practice reading which attack is available based on the defender's reactions and flowing between threats. Goal is to make the choke attempt dangerous even when it does not finish, because it opens other attacks. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -340,7 +340,7 @@
       },
       {
         "question": "They tuck the chin tight and stiffen the neck—how do you open the collar for your grip?",
-        "answer": "Against a deeply tucked chin, use your forehead or the crown of your head to press against their jaw from the side, creating a lever that forces the chin upward and opens the neck. Alternatively, use the collar drag approach where your first grip pulls the collar laterally to rotate their head, momentarily opening the far-side collar for deep insertion. You can also apply heavy cross-face pressure with your forearm to turn their head away, then feed the grip on the exposed side. The principle is creating asymmetric head movement that opens one collar side at a time rather than fighting the tuck directly.",
+        "answer": "Against a deeply tucked chin, use your forehead or the crown of your head to press against their jaw from the side, creating a lever that forces the chin upward and opens the neck. Alternatively, use the collar drag approach where your first grip turns their whole upper body, not only the head, momentarily opening the far-side collar for deep insertion. You can also apply heavy cross-face pressure with your forearm to turn their head away, then feed the grip on the exposed side. The principle is creating asymmetric head movement that opens one collar side at a time rather than fighting the tuck directly.",
         "safety_critical": false,
         "answer_line": "Head lever pries the jaw up",
         "distractors": {
@@ -487,20 +487,20 @@
         "when_to_use": "When the attacker commits both hands to collar work and their base control momentarily weakens",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers guard position where the cross collar choke is no longer viable from the attacker's current position",
-        "risk": "If the bridge fails, you have used significant energy and may have opened space that the attacker uses to advance to high mount"
+        "risk": "If the bridge fails, you have used significant energy and may have opened space that the attacker uses to advance to high mount. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Push the attacker's elbow across their centerline to disrupt the crossing angle of the forearms",
         "when_to_use": "When both grips are partially established but the elbows have not driven to the mat yet",
         "targets_outcome": "Modified Mount/Top",
-        "if_successful": "Breaks the X-pattern of the forearms, converting a blood choke into ineffective pressure that can be endured while working escapes",
+        "if_successful": "Breaks the X-pattern of the forearms and gives you a moment for one escape. If the pressure moves to your windpipe or closes both sides of your neck, tap",
         "risk": "Requires extending your arm to push the elbow, which can be captured for armbar if the attacker releases one collar grip"
       }
     ],
     "escape_paths": [
       "Two-on-one grip strip on the deepest collar grip followed by immediate hip escape toward the posted leg side to recover half guard before the attacker can re-establish the grip",
       "Bridge toward the posted leg side when the attacker commits forward weight for grip insertion, using the momentum shift to create space for hip escape to closed guard or half guard",
-      "Turn toward the attacker while framing on their hip to prevent re-mounting, transitioning to turtle position if necessary to escape the collar grip threat entirely"
+      "Turn toward the attacker while framing on their hip to prevent re-mounting, transitioning to turtle position if necessary to escape the collar grip threat entirely. Once both sides of your neck are pressed, tap"
     ],
     "favorable_outcomes": [
       {
@@ -605,12 +605,12 @@
       {
         "phase": "Phase 2: Escape Direction Training",
         "focus": "Developing hip escape mechanics specifically targeting the posted leg side",
-        "description": "Partner establishes Modified Mount and holds collar grips with light tension. Practice escaping toward the posted leg side using hip escapes and frames on the attacker's hip. Partner provides progressively increasing resistance to escape attempts while maintaining grip position. Focus on timing the escape to moments when the attacker's weight shifts forward for grip deepening."
+        "description": "Partner establishes Modified Mount and holds the collar grips without pulling on them. Practice escaping toward the posted leg side using hip escapes and frames on the attacker's hip. Partner provides progressively increasing resistance to escape attempts while maintaining grip position. Focus on timing the escape to moments when the attacker's weight shifts forward for grip deepening."
       },
       {
         "phase": "Phase 3: Full Defense Integration",
         "focus": "Combining grip stripping with positional escape under increasing resistance",
-        "description": "Partner actively attacks the Cross Collar Choke from Modified Mount with progressive resistance. Combine grip stripping, chin tucking, and hip escape sequences into fluid defensive chains. Practice recognizing when grip stripping has failed and transitioning immediately to positional escape rather than continuing a losing grip battle. Include tap recognition training where partner occasionally locks the choke fully to practice safe tapping reflexes."
+        "description": "Partner actively attacks the Cross Collar Choke from Modified Mount with progressive resistance. Combine grip stripping, chin tucking, and hip escape sequences into fluid defensive chains. Practice recognizing when grip stripping has failed and transitioning immediately to positional escape rather than continuing a losing grip battle. Include tap training: now and then the partner closes the choke slowly, and you tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

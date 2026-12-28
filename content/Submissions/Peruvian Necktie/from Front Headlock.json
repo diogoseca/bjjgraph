@@ -1,7 +1,7 @@
 {
   "name": "Peruvian Necktie from Front Headlock",
   "description": "The Peruvian Necktie from Front Headlock needs your forearm deep under the chin first. Pin the far arm, step a leg over their neck and sit to the side.",
-  "summary": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, driving their head into the choking forearm to seal both carotid arteries.",
+  "summary": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, keeping their head on the choking forearm to seal both carotid arteries.",
   "tags": [
     "bjj",
     "submission",
@@ -21,7 +21,7 @@
     "gi": 52,
     "nogi": 52
   },
-  "overview": "The Peruvian Necktie from front headlock is a devastating blood choke that combines forearm compression with leg-over-head pressure to attack both carotid arteries simultaneously. The front headlock provides the ideal launching position because you already control the opponent's head and can threaten guillotines, darces, and anacondas before committing to the necktie. This forces opponents into defensive patterns that expose them to the necktie setup.\n\nThe mechanic that distinguishes the Peruvian Necktie from other front headlock submissions is the leg thrown over the back of the opponent's neck. This leg acts as a force multiplier, driving the opponent's head downward into the choking forearm while a locked gable grip prevents escape. The opponent's own trapped arm creates a secondary compression point, effectively sealing both sides of the neck. The result is one of the tightest blood chokes available from any grappling position, with unconsciousness possible within seconds of a clean lock.\n\nStrategically, the Peruvian Necktie works best as part of a comprehensive front headlock attack system. Opponents defending guillotine attempts often keep their posture low and head tucked, which is precisely the posture that exposes them to the necktie. The grip transition from a standard front headlock to the Peruvian Necktie configuration is subtle enough that experienced defenders may not recognize the threat until the leg is already over their head, at which point escape options become severely limited. This submission punishes the most common front headlock defensive posture, making it an essential addition to any front headlock system.",
+  "overview": "The Peruvian Necktie from front headlock is a devastating blood choke that combines forearm compression with leg-over-head pressure to attack both carotid arteries simultaneously. The front headlock provides the ideal launching position because you already control the opponent's head and can threaten guillotines, darces, and anacondas before committing to the necktie. This forces opponents into defensive patterns that expose them to the necktie setup.\n\nThe mechanic that distinguishes the Peruvian Necktie from other front headlock submissions is the leg thrown over the back of the opponent's neck. This leg keeps the opponent's head down on the choking forearm while a locked gable grip prevents escape. It does not push: more force from the leg only bends the neck. The opponent's own trapped arm creates a secondary compression point, effectively sealing both sides of the neck. The result is one of the tightest blood chokes available from any grappling position, with unconsciousness possible within seconds of a clean lock.\n\nStrategically, the Peruvian Necktie works best as part of a comprehensive front headlock attack system. Opponents defending guillotine attempts often keep their posture low and head tucked, which is precisely the posture that exposes them to the necktie. The grip transition from a standard front headlock to the Peruvian Necktie configuration is subtle enough that experienced defenders may not recognize the threat until the leg is already over their head, at which point escape options become severely limited. This submission punishes the most common front headlock defensive posture, making it an essential addition to any front headlock system.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -45,7 +45,7 @@
         "recovery_time": "1-3 weeks"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum in training, NEVER snap or jerk",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum, NEVER snap or jerk",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any distress vocalization)",
       "Physical hand tap on opponent's body or mat",
@@ -62,7 +62,7 @@
       "If partner lost consciousness, call for medical assistance and monitor airway"
     ],
     "training_restrictions": [
-      "Never apply competition speed or intensity in training",
+      "Never close the choke fast, neither in training nor in competition",
       "Never spike or jerk the submission",
       "Always communicate before drilling this choke",
       "Beginners must drill under supervision only",
@@ -84,7 +84,7 @@
     },
     {
       "variation_name": "Sprawl Finish",
-      "description": "Instead of sitting through, maintain a heavy sprawl position with hips driving into the opponent's upper back while the leg over the head creates downward neck pressure. Finish by walking hips away from the opponent to stretch the neck rather than pulling with the grip.",
+      "description": "Instead of sitting through, maintain a heavy sprawl position with hips driving into the opponent's upper back while the leg over the neck only keeps the head down. Finish by walking hips slowly away from the opponent to take out the slack rather than pulling with the grip, and stop once both sides of the neck are closed.",
       "when_to_use": "When opponent is resisting the sit-through by driving forward, or when you want to maintain top position in case the choke fails."
     }
   ],
@@ -162,7 +162,7 @@
       "Control the far arm throughout setup to prevent the opponent from posturing, framing, or pulling their head free",
       "The leg must land across the back of the neck at cervical spine level, not across the skull where it provides no choking leverage",
       "Sit through at a 45-degree angle away from the trapped arm side so that both sides of the neck close",
-      "Pull the head toward your hip while driving the leg downward — these opposing forces create the compression that finishes the choke",
+      "Pull the head slowly toward your hip while the leg keeps it down — the forearm and their trapped arm close the neck; more force from the leg only bends it",
       "Maintain gable grip tightness throughout the finish — any slack in the grip allows blood flow and gives the opponent recovery time"
     ],
     "setup_requirements": [
@@ -200,19 +200,19 @@
       {
         "step_number": 5,
         "action": "Sit through at a 45-degree angle",
-        "description": "Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the opponent rather than straight back. Keep the gable grip closed as you sit, without pulling: their neck comes down with you, under your leg. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke.",
+        "description": "Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the opponent rather than straight back. Keep the gable grip closed as you sit, without pulling: their neck comes down with you, under your leg. The leg over their head acts as a fulcrum, preventing them from following your movement; do not push with it.",
         "timing": "2-3 seconds, lowered and not dropped"
       },
       {
         "step_number": 6,
         "action": "Apply finishing compression",
-        "description": "Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest. Your forearm compresses one carotid artery while their own trapped shoulder and arm compress the other. The leg keeps the head down, preventing any posture recovery. Squeeze progressively — never jerk or spike the pressure. Once both sides of the neck are closed, hold and add nothing.",
-        "timing": "2-4 seconds progressive squeeze"
+        "description": "Let the leg lie over the back of their head without pushing, and draw the gable grip slowly toward your chest. Your forearm compresses one carotid artery while their own trapped shoulder and arm compress the other. The leg keeps the head down, preventing any posture recovery. Squeeze progressively — never jerk or spike the pressure. Once both sides of the neck are closed, hold and add nothing.",
+        "timing": "3-5 seconds progressive squeeze"
       },
       {
         "step_number": 7,
         "action": "Refine angle if needed",
-        "description": "If they are still fighting, the choke is not closed yet: micro-adjust by walking your hips slightly further away from the opponent to take out the last slack. You can also reposition your calf higher or lower on their neck to find the optimal compression angle. One or two inches are enough. Let go at once at the tap, or if they go limp or quiet.",
+        "description": "If there is still slack, the choke is not closed yet: micro-adjust by walking your hips slowly a little further away from the opponent. You can also reposition your calf higher or lower on their neck to find the optimal compression angle. One or two inches are enough. Let go at once at the tap, or if they go limp or quiet.",
         "timing": "1-3 seconds adjustment"
       }
     ],
@@ -220,7 +220,7 @@
       {
         "counter": "Posture up explosively before leg is thrown over the head",
         "effectiveness": "High",
-        "your_response": "If they posture before the leg is over, immediately transition to a guillotine or snap their head back down and re-establish front headlock control. The posture attempt is only effective before the leg lands — once the leg is over, posturing tightens the choke.",
+        "your_response": "If they posture before the leg is over, immediately transition to a guillotine or bring their head back down with the weight of your chest and re-establish front headlock control. The posture attempt is only effective before the leg lands — once the leg is over, posturing tightens the choke.",
         "targets_outcome": "Front Headlock/Top"
       },
       {
@@ -251,7 +251,7 @@
       {
         "error": "Sitting straight back instead of at a 45-degree angle",
         "consequence": "Reduces the stretch across the carotid arteries and allows the opponent to follow your movement, relieving pressure and potentially escaping",
-        "correction": "Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — and both sides of the neck close."
+        "correction": "Sit to the choking arm side at a 45-degree angle. Your grip draws the head toward your hip, the leg only keeps it down, and both sides of the neck close."
       },
       {
         "error": "Failing to trap the opponent's far arm before locking the grip",
@@ -271,7 +271,7 @@
       {
         "error": "Applying the choke with a jerking or spiking motion instead of progressive squeeze",
         "consequence": "Risk of cervical spine injury to training partner, trachea damage, or neck muscle strain that can sideline them for weeks",
-        "correction": "Always apply pressure progressively over 2-4 seconds. Increase compression steadily and give your partner time to recognize the choke and tap before unconsciousness."
+        "correction": "Always apply pressure progressively over 3-5 seconds. Increase compression steadily and give your partner time to recognize the choke and tap before unconsciousness."
       }
     ],
     "training_progressions": [
@@ -283,25 +283,25 @@
       {
         "phase": "Phase 2: Leg Placement and Sit-Through",
         "focus": "Leg-over-head mechanics, sit-through angle, body coordination",
-        "description": "With the grip already locked, practice stepping the leg over the partner's head and sitting through at the correct 45-degree angle. Focus on calf placement across the neck base rather than the skull. Partner stays static while you refine the full sequence from grip to sit-through."
+        "description": "With the grip already locked, practice stepping the leg over the partner's head and sitting through at the correct 45-degree angle. Focus on calf placement across the neck base rather than the skull. Partner stays static while you refine the full sequence from grip to sit-through. Lower yourself slowly and stop before the squeeze."
       },
       {
         "phase": "Phase 3: Finishing Details Under Resistance",
         "focus": "Compression mechanics, angle adjustments, progressive pressure",
-        "description": "Partner provides moderate defensive resistance — posturing, grip fighting, and attempting to create space. Work the complete sequence from front headlock to finish, adjusting to their defensive reactions. Focus on when to commit to the necktie versus chain to another attack."
+        "description": "Partner provides moderate defensive resistance — posturing, grip fighting, and attempting to create space. Work the complete sequence from front headlock to finish, adjusting to their defensive reactions. Focus on when to commit to the necktie versus chain to another attack. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Live Integration and Chain Attacks",
         "focus": "Timing in live rolling, setups from submission chains, recognizing openings",
-        "description": "Integrate the Peruvian Necktie into live positional sparring starting from front headlock. Chain from guillotine and darce threats into the necktie when the opponent defends by keeping posture low. Practice recognizing the specific defensive posture that opens the necktie entry."
+        "description": "Integrate the Peruvian Necktie into live positional sparring starting from front headlock. Chain from guillotine and darce threats into the necktie when the opponent defends by keeping posture low. Practice recognizing the specific defensive posture that opens the necktie entry. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
       {
         "question": "What does the Peruvian Necktie attack, and how does the leg add to the choking mechanism?",
-        "answer": "The Peruvian Necktie primarily attacks both carotid arteries for a bilateral blood choke. The choking forearm compresses the near-side carotid, while the opponent's own trapped arm and shoulder compress the far-side carotid. The leg thrown over the back of the head acts as a force multiplier — it drives the opponent's head downward into the forearm and prevents them from posturing to relieve pressure. Without the leg, the choke relies solely on arm strength; with the leg, your entire body structure contributes to the compression.",
+        "answer": "The Peruvian Necktie primarily attacks both carotid arteries for a bilateral blood choke. The choking forearm compresses the near-side carotid, while the opponent's own trapped arm and shoulder compress the far-side carotid. The leg thrown over the back of the head keeps the opponent's head down on the forearm and prevents them from posturing to relieve pressure. Without the leg, the choke relies solely on arm strength; with the leg, your entire body structure contributes to the compression.",
         "safety_critical": false,
-        "answer_line": "Leg drives head into forearm",
+        "answer_line": "Leg keeps the head on the forearm",
         "distractors": {
           "plausible": [
             "Choke only crushes trachea",
@@ -329,7 +329,7 @@
       },
       {
         "question": "Why sit through at 45 degrees rather than straight back to finish the Peruvian Necktie?",
-        "answer": "Sitting at a 45-degree angle away from the trapped arm side creates opposing force vectors that maximize carotid compression. Your grip pulls the opponent's head toward your hip in one direction while the leg pushes their neck in the opposite direction. Sitting straight back allows the opponent to follow your movement and relieves the pressure on their neck. The 45-degree angle also positions your forearm optimally across the carotid rather than against the trachea, producing a cleaner blood choke with less discomfort but faster unconsciousness.",
+        "answer": "Sitting at a 45-degree angle away from the trapped arm side takes the slack out on both sides of the neck. Your grip draws the opponent's head slowly toward your hip, while the leg lies over the neck and only keeps the head down. Sitting straight back allows the opponent to follow your movement and relieves the pressure on their neck. The 45-degree angle also positions your forearm optimally across the carotid rather than against the trachea, producing a cleaner blood choke with less discomfort but faster unconsciousness.",
         "safety_critical": false,
         "answer_line": "45° angle closes both sides",
         "distractors": {
@@ -434,7 +434,7 @@
       },
       {
         "question": "Setting up the Peruvian necktie from front headlock, which three defenses should you expect?",
-        "answer": "The three most common defensive responses are: first, explosive posturing up before the leg lands, which is the highest-percentage escape and must be prevented by maintaining heavy chest pressure and snapping the head down before throwing the leg; second, sprawling the hips back to create distance and prevent the grip lock, which you counter by following their hip movement or chaining to a darce; third, forward rolling through the choke attempt to recover guard, which you counter by sprawling your hips back and letting the leg over the head act as a hook that jams the roll. Recognizing which defense the opponent favors allows you to preemptively address it during your setup.",
+        "answer": "The three most common defensive responses are: first, explosive posturing up before the leg lands, which is the highest-percentage escape and must be prevented by maintaining heavy chest pressure and keeping the head low before the leg goes over; second, sprawling the hips back to create distance and prevent the grip lock, which you counter by following their hip movement or chaining to a darce; third, forward rolling through the choke attempt to recover guard, which you prevent by sprawling your hips back before it starts. If they do roll, ease the leg and the grip and go with them, because their neck is between your leg and your arm. Recognizing which defense the opponent favors allows you to preemptively address it during your setup.",
         "safety_critical": false,
         "answer_line": "Posture up, sprawl back, or roll",
         "distractors": {
@@ -469,7 +469,7 @@
       "Posture up immediately when you feel the gable grip lock before the attacker can throw the leg over your head",
       "Keep at least one hand fighting the choking arm at the wrist or elbow to prevent the grip from tightening",
       "Never flatten to the mat — maintain your knees under your hips to preserve the base needed for escape movements",
-      "If the leg lands over your head, fight the grip immediately rather than trying to remove the leg first",
+      "If the leg lands over your head, fight the grip immediately rather than trying to remove the leg first. Once the sit-through begins, tap",
       "Use forward motion toward the attacker rather than pulling away, which tightens the choke"
     ],
     "recognition_cues": [
@@ -488,14 +488,14 @@
       },
       {
         "action": "Strip the gable grip with both hands before the choke sets",
-        "when_to_use": "When the attacker has locked the grip but has not yet thrown the leg over or when the choke is not yet tight after the sit-through",
+        "when_to_use": "When the attacker has locked the grip but has not yet thrown the leg over",
         "targets_outcome": "Front Headlock/Top",
         "if_successful": "Without the gable grip, the attacker cannot maintain sufficient compression to finish the choke and must reset their attack",
-        "risk": "Committing both hands to grip fighting removes your posting base, making you vulnerable to being flattened or having the attacker chain to a different submission"
+        "risk": "Committing both hands to grip fighting removes your posting base, making you vulnerable to being flattened or having the attacker chain to a different submission. Once the sit-through begins, tap."
       },
       {
         "action": "Forward roll through the choke to invert and recover guard",
-        "when_to_use": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes; if the choke already presses on both sides of your neck, tap instead of rolling",
+        "when_to_use": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through begins; if the choke already presses on both sides of your neck, tap instead of rolling",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Inverts the position and can recover to closed guard or half guard, completely escaping the choke threat",
         "risk": "If the attacker follows the roll and maintains the grip and leg position, the choke may tighten during the roll and result in a faster finish"
@@ -503,8 +503,8 @@
     ],
     "escape_paths": [
       "Posture up explosively and drive forward into the attacker before the leg lands, breaking the grip configuration and returning to standard front headlock battle",
-      "Forward roll through the choke attempt when the leg is over the head but before the sit-through completes, inverting to recover guard position",
-      "Circle away from the choking arm side while hand-fighting the grip to create enough angle to extract your head from the choking arm"
+      "Forward roll through the choke attempt when the leg is over the head but before the sit-through begins, inverting to recover guard position",
+      "Before the leg is over your head, circle away from the choking arm side while hand-fighting the grip to create enough angle to extract your head from the choking arm"
     ],
     "favorable_outcomes": [
       {
@@ -513,14 +513,14 @@
       },
       {
         "outcome": "Closed Guard/Top",
-        "how": "Forward roll through the choke attempt during the transition when the attacker commits to the sit-through, using their momentum to invert and pull them into your closed guard"
+        "how": "Forward roll through the choke attempt while the attacker shifts their weight and before the sit-through begins, using their momentum to invert and pull them into your closed guard"
       }
     ],
     "common_errors": [
       {
         "error": "Pulling head straight back to extract from the choke after the leg is over",
         "consequence": "Pulling back tightens the choke by stretching your neck directly into the compression — the attacker's grip and leg create opposing forces that pulling back amplifies",
-        "correction": "Move forward toward the attacker or roll through rather than pulling backward. Forward motion creates slack in the choke; backward motion tightens it."
+        "correction": "Move forward toward the attacker or roll through rather than pulling backward. Forward motion creates slack in the choke; backward motion tightens it. Once the sit-through begins, tap."
       },
       {
         "error": "Staying static after recognizing the setup instead of immediately reacting",
@@ -530,7 +530,7 @@
       {
         "error": "Ignoring the far arm trap and focusing only on the choking arm",
         "consequence": "Even if you weaken the choking arm pressure, the trapped arm against your neck maintains enough compression to sustain the choke",
-        "correction": "Work to free your far arm as part of your defensive sequence. If you can extract the far arm from the pinch, you eliminate one side of the bilateral compression and can survive long enough to escape."
+        "correction": "Work to free your far arm as part of your defensive sequence. If you can extract the far arm from the pinch, you eliminate one side of the bilateral compression and get time to escape. If both sides of your neck are pressed, tap."
       },
       {
         "error": "Flattening to the mat under pressure instead of maintaining knees under hips",
@@ -586,9 +586,9 @@
       },
       {
         "question": "Why does the forward roll escape work against the Peruvian Necktie and what makes it risky?",
-        "answer": "The forward roll works because the attacker commits their weight to the sit-through in one direction, and rolling forward exploits the gap in their pressure. If timed during the sit-through transition when the attacker's base is shifting, the roll can carry you through the choke and into an inverted position where you recover guard. The risk is significant: if the attacker anticipates the roll and sprawls their hips back or if the roll is too slow, the choke tightens during the rotation as your own forward momentum drives your neck deeper into the compression. The roll is only a last resort when posturing and grip fighting have already failed; if the choke already presses on both sides of your neck, tap instead of rolling.",
+        "answer": "The forward roll works because the attacker shifts their weight to one side before the sit-through, and rolling forward exploits the gap in their pressure. If timed in that moment, before the sit-through begins, the roll can carry you through the choke and into an inverted position where you recover guard. The risk is significant: if the attacker anticipates the roll and sprawls their hips back or if the roll is too slow, the choke tightens during the rotation as your own forward momentum drives your neck deeper into the compression. The roll is only a last resort when posturing and grip fighting have already failed; if the choke already presses on both sides of your neck, tap instead of rolling.",
         "safety_critical": false,
-        "answer_line": "Exploits gap during sit-through",
+        "answer_line": "Exploits gap before sit-through",
         "distractors": {
           "plausible": [
             "Rolling breaks the gable grip",
@@ -601,7 +601,7 @@
       },
       {
         "question": "You feel lightheaded during a Peruvian necktie in training — what do you do?",
-        "answer": "Tap immediately by any means available — hand tap, foot tap, or verbal signal. Lightheadedness indicates carotid compression is restricting blood flow to the brain, and unconsciousness can follow within seconds. Do not attempt to fight through lightheadedness hoping to escape, as you may lose consciousness before you can tap. After tapping, communicate to your partner that you felt lightheaded so they can adjust their training intensity. Take a brief rest before resuming training and monitor for any persistent symptoms like headache or dizziness.",
+        "answer": "Tap immediately by any means available — hand tap, foot tap, or verbal signal. Lightheadedness indicates carotid compression is restricting blood flow to the brain, and unconsciousness can follow within seconds. Do not attempt to fight through lightheadedness hoping to escape, as you may lose consciousness before you can tap. After tapping, communicate to your partner that you felt lightheaded so they can adjust their training intensity. Take a brief rest before resuming training and monitor for any persistent symptoms like headache or dizziness. It also means that the tap is late: tap already when both sides of your neck are pressed.",
         "safety_critical": true,
         "answer_line": "Tap at once by any means",
         "distractors": {
@@ -639,17 +639,17 @@
       {
         "phase": "Phase 2: Early Defense Drilling",
         "focus": "Posture up and grip fighting before leg lands",
-        "description": "Partner attempts the full Peruvian Necktie sequence at moderate speed. Practice explosive posture up and grip stripping when you recognize the setup cues. Reset and repeat, focusing on reaction speed and timing. Success is measured by preventing the leg from landing over your head."
+        "description": "Partner attempts the full Peruvian Necktie sequence at moderate speed. Practice explosive posture up and grip stripping when you recognize the setup cues. Reset and repeat, focusing on reaction speed and timing. Success is measured by preventing the leg from landing over your head. Your partner closes the choke slowly, and you tap once the sit-through begins."
       },
       {
         "phase": "Phase 3: Late Defense and Emergency Escapes",
         "focus": "Forward roll escape and grip breaking after leg is over head",
-        "description": "Partner establishes the full Peruvian Necktie position with leg over head but does not apply full choking pressure. Practice forward roll escape and grip stripping from this worst-case position. Learn to recognize when the choke is fully locked versus when escape is still possible."
+        "description": "Partner establishes the full Peruvian Necktie position with leg over head, but does not sit through and does not squeeze, and takes the leg off as soon as you roll. Practice forward roll escape and grip stripping from this worst-case position. Learn to recognize when the choke is fully locked versus when escape is still possible."
       },
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Defending the Peruvian Necktie within live front headlock exchanges",
-        "description": "Positional sparring starting from front headlock bottom. Partner can attack with any submission including the Peruvian Necktie. Practice identifying which attack is coming and applying the correct defensive response. Emphasis on distinguishing necktie from guillotine and darce setups in real time."
+        "description": "Positional sparring starting from front headlock bottom. Partner can attack with any submission including the Peruvian Necktie. Practice identifying which attack is coming and applying the correct defensive response. Emphasis on distinguishing necktie from guillotine and darce setups in real time. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

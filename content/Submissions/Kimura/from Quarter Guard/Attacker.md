@@ -85,7 +85,7 @@ description: "On top of Quarter Guard, your Kimura waits for their underhook or 
       "name": "Your opponent straightens their arm as you attempt the figure-four grip—what adjustment do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintain your wrist grip and use chest pressure to drive their arm back into the bent position by pressing your body weight forward. If they resist the rebend, transition to a straight armbar opportunity since their extended arm is now vulnerable to hyperextension attacks from your dominant quarter guard top position."
+        "text": "Keep your wrist grip and your weight on their shoulder, and do not press on the elbow of the straight arm. If the arm bends again, lock the figure-four. If it stays straight, change to a straight armbar from your dominant quarter guard top position, slowly, because the arm has hardly any way left."
       }
     },
     {
@@ -321,7 +321,7 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Quarter Guard?</p>
 
-- **Straighten the arm to prevent figure-four lock from closing** (Effectiveness: High) - Your Response: Maintain wrist grip and use chest pressure to drive the arm back into bent position, or transition to straight armbar since their extended arm is now vulnerable to hyperextension → Leads to [[Positions/Quarter Guard]]
+- **Straighten the arm to prevent figure-four lock from closing** (Effectiveness: High) - Your Response: Do not press on the elbow of a straight arm. Keep the wrist grip and your weight on their shoulder until the arm bends again, or change to a straight armbar, slowly, because a straight arm has hardly any way left → Leads to [[Positions/Quarter Guard]]
 - **Grab own shorts or belt with trapped hand to anchor wrist against rotation** (Effectiveness: Medium) - Your Response: Increase chest pressure to limit anchoring capability, then hold the figure-four still and peel the grip, or bump their gripping hand free with your knee; stop the moment it opens → Leads to [[Positions/Quarter Guard]]
 - **Bridge and roll toward the trapped arm to disrupt base and break grip** (Effectiveness: Medium) - Your Response: Widen base by stepping far leg out and dropping weight through chest onto upper body to flatten opponent back down, or follow the roll with the grip closed but without turning the arm, and finish slowly from the new angle once you both lie still → Leads to [[Positions/Half Guard]]
 - **Turn aggressively into attacker to reduce available rotational angle** (Effectiveness: Low) - Your Response: Increase crossface pressure to flatten them back or follow their turn with the grip closed but without turning the arm, and go on slowly once they stop → Leads to [[Positions/Half Guard]]
@@ -363,7 +363,7 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 ### 6. Rushing the rotation
 
 - **Consequence**: Risks serious shoulder injury to training partner including rotator cuff tears and labral damage requiring months of recovery
-- **Correction**: Apply rotation over three to five seconds minimum, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit
+- **Correction**: Apply rotation over three to five seconds minimum, in competition too, and stop at the first firm resistance, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit
 
 
 
@@ -385,10 +385,10 @@ Flow from quarter guard passing pressure into kimura setup with a cooperative pa
 Partner applies increasing resistance including straightening the arm, grabbing shorts, bridging toward trapped arm, and turning in while you keep the grip closed; complete the rotation only when the partner lies still, slowly, and stop at the first firm resistance
 
 **Chain Attacks** - Kimura as part of submission sequences
-Practice transitioning between kimura, americana, and armbar when opponents defend each submission, developing the ability to flow between attacks based on defensive reactions
+Practice transitioning between kimura, americana, and armbar when opponents defend each submission, developing the ability to flow between attacks based on defensive reactions. Only the changes are quick: no arm is turned fast
 
 **Live Application** - Competition timing and opportunity recognition
-Incorporate kimura attacks into live rolling from half guard and quarter guard positions, focusing on recognizing real-time opportunities and committing to attacks during transitions without hesitation
+Incorporate kimura attacks into live rolling from half guard and quarter guard positions, focusing on recognizing real-time opportunities and committing to attacks during transitions without hesitation. In live rounds too: turn slowly, stop at the first firm resistance, and let go at the tap
 
 
 
