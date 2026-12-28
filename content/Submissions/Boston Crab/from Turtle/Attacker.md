@@ -101,7 +101,7 @@ description: "A compression hold on the lower back, the Boston Crab from Turtle 
       "name": "In what competition formats is the Boston Crab typically illegal, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Boston Crab is prohibited in most IBJJF gi and no-gi competitions because it is classified as a spinal lock or cervical/spinal compression technique. IBJJF rules specifically ban techniques that apply pressure to the spine or neck vertebrae. It is also illegal in many grappling organizations' lower belt divisions. The technique is more commonly legal in catch wrestling competitions, some submission-only formats, and MMA contexts where spinal compression is permitted. Competitors should always verify specific rule sets before attempting this submission in competition."
+        "text": "The Boston Crab is forbidden in every IBJJF division, gi and no-gi, because it is a spinal lock, and the IBJJF allows no spinal lock without a choke. It is also illegal in many grappling organizations' lower belt divisions. The technique is more commonly legal in catch wrestling competitions, some submission-only formats, and MMA contexts where spinal compression is permitted. Competitors should always verify specific rule sets before attempting this submission in competition."
       }
     },
     {
