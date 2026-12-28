@@ -269,8 +269,9 @@ for (const [width, height] of [[1440, 900], [390, 631]]) {
       const b = card.querySelector("[data-choice-watch]")!.getBoundingClientRect(), m = card.querySelector("[data-choice-media]")!.getBoundingClientRect(), d = card.querySelector("[data-choice-watch] svg")!.getBoundingClientRect()
       const hit = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return !e || !card.contains(e) ? "not the card" : e.closest("[data-choice-watch]") ? "film" : e.closest("[data-choice-execute]") ? "move" : "nothing" }
       const xs = [b.left + 1, b.left + 22, b.right - 1], ys = [b.top + 1, b.top + 22, b.bottom - 1], x = m.left + m.width / 2, y = m.top + m.height / 2
-      return { inside: xs.flatMap(x => ys.map(y => hit(x, y))), past: [...ys.map(y => hit(b.left - 1, y)), ...xs.map(x => hit(x, b.top - 1)), ...xs.map(x => hit(x, b.bottom + 1))], middle: hit(x, y), x, y, drawn: d.left >= b.left && d.right <= b.right && d.top >= b.top && d.bottom <= b.bottom && d.width > 20 }
+      return { size: [b.width, b.height], corner: [m.right - b.right, m.bottom - b.bottom].map(Math.round), inside: xs.flatMap(x => ys.map(y => hit(x, y))), past: [...ys.map(y => hit(b.left - 1, y)), ...xs.map(x => hit(x, b.top - 1)), ...xs.map(x => hit(x, b.bottom + 1))], middle: hit(x, y), x, y, drawn: d.left >= b.left && d.right <= b.right && d.top >= b.top && d.bottom <= b.bottom && d.width > 20 }
     })
+    expect([at.size, at.corner], "44 by 44px, in the picture's lower corner").toEqual([[44, 44], [0, 0]])
     expect(at.inside, "the film's, at its edges and corners").toEqual(Array(9).fill("film")); expect(at.past, "a pixel past them is the move's").toEqual(Array(9).fill("move")); expect(at.drawn, "its sign is drawn inside them").toBe(true)
     expect(at.middle, "the middle of the picture is the move's").toBe("move"); await page.mouse.click(at.x, at.y)
     expect((await state(page)).commits, "...and plays it").toBe(before.commits + 1); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
