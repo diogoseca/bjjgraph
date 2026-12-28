@@ -163,6 +163,8 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-section-card[data-section-type=videos] :is(.section-body,.ng-section-body) { padding-top:14px; }
 .ng-section-card[data-section-type=videos] .section-subtitle { padding-right:32px; }
 .ng-reader :is([data-reader-media],[data-reader-game-media]) { position:relative!important;inset:auto!important;transform:none!important;width:100%!important;visibility:visible!important;opacity:1!important; }
+/* ...but not while the landing is still held (`_readerHold`): the film comes with the hand, at its final place. */
+[data-reader-pending]>[data-reader-game-media] { visibility:hidden!important; }
 .ng-reader [data-reader-media] [data-film-close] { display:none!important; }
 .ng-reader [data-reader-media-slot] { margin-bottom:12px; }
 .ng-reader [data-reader-media-slot]:empty { display:none; }
