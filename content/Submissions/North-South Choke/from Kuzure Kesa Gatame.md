@@ -96,7 +96,7 @@ The North-South Choke from Kuzure Kesa Gatame exploits the pre-existing chest pr
 
 The transition involves threading the choking arm under the opponent's neck while sliding the body toward their head in a smooth rotational movement. The key mechanical advantage of the Kuzure Kesa Gatame starting point is that the scarf hold arm positioning pre-loads the choking arm at the correct angle, requiring only a short rotational slide to establish shoulder compression against the carotid arteries. The bottom player experiences a seamless escalation from uncomfortable chest compression to arterial restriction without the positional breaks that typically allow defensive reactions during other North-South Choke setups.
 
-Finishing the choke requires precise shoulder placement deep into the pocket between the opponent's neck and near shoulder, combined with a decisive hip sprawl away from their body. This creates a fulcrum effect where the shoulder drives into the near-side carotid while the bicep and forearm compress the far-side carotid from below. The free arm controls the opponent's far-side arm or posts on the mat to prevent the roll escape, which remains the primary defensive response. Compared with standard side control entries, this one leaves a reduced defensive window, and the opponent's energy is already depleted from Kuzure Kesa Gatame pressure.
+Finishing the choke requires precise shoulder placement deep into the pocket between the opponent's neck and near shoulder, combined with a slow hip sprawl away from their body. This creates a fulcrum effect where the shoulder drives into the near-side carotid while the bicep and forearm compress the far-side carotid from below. The free arm controls the opponent's far-side arm or posts on the mat to prevent the roll escape, which remains the primary defensive response. Compared with standard side control entries, this one leaves a reduced defensive window, and the opponent's energy is already depleted from Kuzure Kesa Gatame pressure.
 
 **Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] · **From**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
@@ -162,9 +162,9 @@ Finishing the choke requires precise shoulder placement deep into the pocket bet
 
 - Use smooth rotational movement rather than lifting and repositioning to preserve pressure continuity
 
-- The shoulder is the primary choking mechanism, not arm squeeze - drive it deep into the carotid pocket between neck and near shoulder
+- The shoulder is the primary choking mechanism, not arm squeeze - lower it slowly into the carotid pocket between neck and near shoulder
 
-- Hip sprawl creates the finishing compression - squeeze by driving hips away from the opponent, not by arm strength alone
+- Hip sprawl creates the finishing compression - sprawl slowly, by moving the hips away and not by arm strength alone, until both sides of the neck are closed
 
 - Control the far arm before applying finishing pressure to eliminate the primary roll escape pathway
 
@@ -200,7 +200,7 @@ Finishing the choke requires precise shoulder placement deep into the pocket bet
 
 - **Keeping hips too close to the opponent when applying the finishing squeeze**
   - Consequence: Insufficient compression angle means the shoulder cannot drive deep enough into the carotid pocket, and the choke remains loose and ineffective
-  - Correction: Sprawl your hips decisively away from the opponent's body to create the fulcrum effect. The further your hips are from their body, the tighter the shoulder drives into the neck.
+  - Correction: Sprawl your hips slowly away from the opponent's body to create the fulcrum effect, and stop once both sides of the neck are closed.
 
 
 </section>
@@ -248,7 +248,7 @@ Finishing the choke requires precise shoulder placement deep into the pocket bet
 
 - Frame on the opponent's hip with your free arm and shrimp your hips away to create enough space to insert a knee and recover to half guard or closed guard before the choking position is established
 
-- Roll toward the choking arm side to relieve shoulder pressure, then use the momentum to work to turtle or initiate a scramble back to guard
+- Before both sides of your neck are pressed, roll toward the choking arm side to relieve shoulder pressure, then use the momentum to work to turtle or initiate a scramble back to guard
 
 - Extract the near arm from the trap and immediately establish dual frames on hip and shoulder to prevent any further transition toward north-south
 

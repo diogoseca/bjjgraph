@@ -33,7 +33,7 @@ description: "Defend against the Kimura from Twister Side Control. Recognition c
     {
       "@type": "HowToStep",
       "name": "Grip own leg or shorts with the trapped hand to create a static anchor preventing rotation",
-      "text": "When the figure-four is locked and rotation has begun but your hand can still reach your thigh or shorts If successful: Creates a stalemate where the attacker must break your grip before finishing, buying time for other defensive options",
+      "text": "At once when the figure-four locks, before the arm turns and while your hand can still reach your thigh or shorts If successful: Creates a stalemate where the attacker must break your grip before finishing, buying time for other defensive options",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the Kimura from Twister Side Control. Recognition c
       "name": "Defending the Kimura from twister side control, what options exist at each stage of the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Defense is stage-dependent. Before the grip: keep elbows tight and deny wrist access. During grip transition: fight the wrist grip immediately and exploit the attacker's reduced shoulder pressure to hip escape. With figure-four partially set: straighten the arm to break the angle or retract the elbow forcefully. With figure-four locked: grab your own shorts or thigh as a temporary anchor to stall rotation. During rotation: tap before injury occurs. The earlier you engage defensive action, the higher your success probability."
+        "text": "Defense is stage-dependent. Before the grip: keep elbows tight and deny wrist access. During grip transition: fight the wrist grip immediately and exploit the attacker's reduced shoulder pressure to hip escape. With figure-four partially set: straighten the arm to break the angle or retract the elbow forcefully. With figure-four locked: grab your own shorts or thigh as a temporary anchor to stall rotation. As soon as the arm turns and you cannot stop it: tap. The earlier you engage defensive action, the higher your success probability."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the Kimura from Twister Side Control. Recognition c
       "name": "When should you attempt to escape the position versus focus purely on defending the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal escape window is during the attacker's grip transition when they release shoulder pressure to hunt for your wrist. This brief moment reduces their positional control, making hip escape and re-guard attempts viable. If the figure-four is already locked, focus entirely on defending the submission through grip anchoring and arm straightening rather than attempting positional escape, as escape attempts from a locked Kimura typically accelerate the finish by creating additional space for the attacker's rotation."
+        "text": "The optimal escape window is during the attacker's grip transition when they release shoulder pressure to hunt for your wrist. This brief moment reduces their positional control, making hip escape and re-guard attempts viable. If the figure-four is already locked, focus entirely on defending the submission through grip anchoring and arm straightening rather than attempting positional escape, and tap as soon as the arm turns and you cannot stop it, as escape attempts from a locked Kimura typically accelerate the finish by creating additional space for the attacker's rotation."
       }
     }
   ]
@@ -262,10 +262,10 @@ Defending the Kimura from Twister Side Control requires early recognition that t
 
 ### 3. Grip own leg or shorts with the trapped hand to create a static anchor preventing rotation
 
-- **When to use**: When the figure-four is locked and rotation has begun but your hand can still reach your thigh or shorts
+- **When to use**: At once when the figure-four locks, before the arm turns and while your hand can still reach your thigh or shorts
 - **Targets**: [[Positions/Twister Control/Twister Side Control]]
 - **If successful**: Creates a stalemate where the attacker must break your grip before finishing, buying time for other defensive options
-- **Risk**: This is a temporary defense only; attacker can pry fingers, switch submissions, or wait for grip fatigue
+- **Risk**: This is a temporary defense only; attacker can pry fingers, switch submissions, or wait for grip fatigue. If your grip opens and the arm turns, tap
 
 ### 4. Bridge and hip escape during the grip transition to recover guard
 
@@ -286,7 +286,7 @@ Defending the Kimura from Twister Side Control requires early recognition that t
 
 - Grip fight to prevent figure-four, then hip escape during the control gap to recover half guard or closed guard
 - Bridge and turn into the attacker when they release shoulder pressure for wrist control, creating space to re-guard
-- Grab own leg or shorts as emergency anchor, then systematically work to break the figure-four by straightening the arm and creating space
+- Grab own leg or shorts as emergency anchor, then systematically work to break the figure-four by straightening the arm and creating space. If your grip opens and the arm turns, tap
 
 
 </section>
@@ -355,7 +355,7 @@ Partner attempts the Kimura setup at 50% resistance. Practice timing bridge and 
 Partner establishes a full figure-four grip from Twister Side Control. Practice gripping your own shorts or thigh as an anchor, then systematically working to straighten the arm and break the figure-four. Build the muscle memory for late-stage defense including knowing when to tap rather than risk injury. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 4: Full Resistance Positional Sparring** - Integrating all defensive layers under live conditions
-Positional rounds from Twister Side Control bottom at full resistance. Attacker pursues full submission chains including Kimura. Defender practices the complete defensive hierarchy: recognition, grip prevention, escape timing, emergency defense, and appropriate tapping. Track escape rate versus submission rate across training sessions.
+Positional rounds from Twister Side Control bottom at full resistance. Attacker pursues full submission chains including Kimura. Defender practices the complete defensive hierarchy: recognition, grip prevention, escape timing, emergency defense, and appropriate tapping. Track escape rate versus submission rate across training sessions. The attacker turns the arm slowly, and you tap as soon as you cannot stop it.
 
 
 

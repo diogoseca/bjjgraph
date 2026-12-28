@@ -101,7 +101,7 @@ description: "A compression hold on the lower back, the Boston Crab from Turtle 
       "name": "In what competition formats is the Boston Crab typically illegal, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Boston Crab is prohibited in most IBJJF gi and no-gi competitions because it is classified as a spinal lock or cervical/spinal compression technique. IBJJF rules specifically ban techniques that apply pressure to the spine or neck vertebrae. It is also illegal in many grappling organizations' lower belt divisions. The technique is more commonly legal in catch wrestling competitions, some submission-only formats, and MMA contexts where spinal compression is permitted. Competitors should always verify specific rule sets before attempting this submission in competition."
+        "text": "The Boston Crab is forbidden in every IBJJF division, gi and no-gi, because it is a spinal lock, and the IBJJF allows no spinal lock without a choke. It is also illegal in many grappling organizations' lower belt divisions. The technique is more commonly legal in catch wrestling competitions, some submission-only formats, and MMA contexts where spinal compression is permitted. Competitors should always verify specific rule sets before attempting this submission in competition."
       }
     },
     {
@@ -307,7 +307,7 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 ### 6. Using in competitions where rules prohibit spinal locks
 
 - **Consequence**: Immediate disqualification, potential point deductions or loss, violation of competition rules
-- **Correction**: Verify competition rules before attempting. IBJJF and many other organizations prohibit spinal compression submissions. Save this technique for no-gi competitions, catch wrestling, or MMA contexts where legal.
+- **Correction**: Verify competition rules before attempting. IBJJF and many other organizations prohibit spinal compression submissions. Save this technique for catch wrestling, MMA and other events whose rules allow it.
 
 ### 7. Dropping opponent or releasing explosively
 

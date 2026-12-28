@@ -57,7 +57,7 @@ description: "Baseball Bat Choke from Knee on Belly: while they fight your knee 
     {
       "@type": "HowToStep",
       "name": "Fine-tune finish pressure",
-      "text": "If they are still fighting, the choke is not closed yet. Make small adjustments: walk your hips slightly away from the opponent to take the last slack out of the collar, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. Let go of the collar at once at the tap, or if they go limp or quiet.",
+      "text": "If there is still slack in the collar, the choke is not closed yet. Make small adjustments, slowly: walk your hips slightly away from the opponent to take the last slack out of the collar, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. Let go of the collar at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -243,9 +243,9 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 - Secure the far-side collar grip first and deep, threading fingers behind the neck past the collar seam
 - Maintain knee pressure throughout grip insertion to prevent the opponent from sitting up or turning
 - The spin generates the choking force — do not try to squeeze with arms alone before completing rotation
-- Time the spin with the opponent's defensive movement for maximum tightening effect
+- Time the spin with the opponent's defensive movement and keep it slow: the spin tightens the collar by itself
 - Keep elbows tight during the spin to prevent grip slippage and maintain collar depth
-- Drop chest to mat on the far side after spinning to create maximum torsional pressure on the collar
+- Lower your chest to the mat on the far side after spinning; once both sides of the neck are closed, hold and add nothing
 
 
 </section>
@@ -279,7 +279,7 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 4. **Lock elbows tight to your body**: Before initiating the spin, clamp both elbows tight against your ribcage. This prevents grip slippage during rotation and ensures the collar tightening translates directly into carotid compression. If your elbows flare during the spin, the collar loosens and the choke fails. Think of welding your forearms to your torso. (Timing: Brief pause to confirm grip depth and elbow position)
 5. **Initiate controlled spin toward the far side**: Lift your knee off the opponent's belly and begin rotating your body toward the far side, spinning through north-south position. Your body travels over the opponent's head while your grips remain fixed on the collar. The rotation generates torsion through the gi fabric that cinches the choke. Keep your hips low and maintain forward pressure throughout the spin. (Timing: Smooth 1-2 second rotation, not explosive)
 6. **Complete spin and drop chest to mat**: Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Your body should be perpendicular or nearly opposite to the opponent's body. Settle your weight low and move your legs back slowly: the spin has already tightened the collar. Once both sides of the neck are closed, hold and add nothing. (Timing: Land first, then close it slowly)
-7. **Fine-tune finish pressure**: If they are still fighting, the choke is not closed yet. Make small adjustments: walk your hips slightly away from the opponent to take the last slack out of the collar, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. Let go of the collar at once at the tap, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
+7. **Fine-tune finish pressure**: If there is still slack in the collar, the choke is not closed yet. Make small adjustments, slowly: walk your hips slightly away from the opponent to take the last slack out of the collar, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. Let go of the collar at once at the tap, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -305,7 +305,7 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 
 - **Opponent strips the first collar grip before second grip is established** (Effectiveness: High) - Your Response: Immediately re-insert the grip deeper while increasing knee pressure. If they continue to fight the grip, threaten an armbar on the extended stripping arm to create a dilemma. The arm they use to strip is exposed. → Leads to [[Positions/Knee on Belly]]
 - **Opponent turns into you and closes the distance to prevent the spin** (Effectiveness: Medium) - Your Response: Use their forward movement to transition to a standard cross collar choke from the front or convert to an arm triangle setup. Their turning motion also exposes the back — switch to back take if both collar grips are compromised. → Leads to [[Positions/Knee on Belly]]
-- **Opponent hip escapes and recovers closed guard during the spin** (Effectiveness: Medium) - Your Response: If you feel them recovering guard during the spin, complete the rotation anyway — the baseball bat choke can finish from inside closed guard if the grips are deep. Alternatively, disengage one grip and work to pass guard and re-establish KOB. → Leads to [[Positions/Closed Guard]]
+- **Opponent hip escapes and recovers closed guard during the spin** (Effectiveness: Medium) - Your Response: If you feel them recovering guard during the spin, complete the rotation slowly anyway — the baseball bat choke can finish from inside closed guard if the grips are deep. Alternatively, disengage one grip and work to pass guard and re-establish KOB. → Leads to [[Positions/Closed Guard]]
 - **Opponent tucks chin and defends collar depth** (Effectiveness: Low) - Your Response: Maintain knee pressure and work the first grip incrementally deeper using small wrist rotations. A tucked chin without addressing the knee means they are absorbing maximum pressure. Their chin defense will fatigue faster than your grip insertion. → Leads to [[Positions/Knee on Belly]]
 
 
@@ -367,10 +367,10 @@ From established double collar grips on a stationary partner, practice the spin 
 Partner begins flat under Knee on Belly with moderate defensive reactions — pushing the knee, framing, turning. Attacker reads each reaction and inserts grips during defensive windows. No spin yet — drill ends at double grip confirmation. 3-minute rounds.
 
 **Full Technique with Progressive Resistance** - Combining pressure, grip insertion, and spin against increasing defense
-Complete the full Baseball Bat Choke sequence from KOB establishment through spin finish. Partner increases resistance each round from 25% to 75%. Focus on adapting grip timing to defensive intensity and maintaining composure when initial grips are contested.
+Complete the full Baseball Bat Choke sequence from KOB establishment through spin finish. Partner increases resistance each round from 25% to 75%. Focus on adapting grip timing to defensive intensity and maintaining composure when initial grips are contested. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Live Positional Sparring** - Applying the choke under full competition conditions from KOB
-Start from Knee on Belly with full resistance. Attacker attempts Baseball Bat Choke while partner uses all defensive tools. Reset after each attempt. Track success rate over 10 attempts to identify which phase of the technique breaks down under pressure.
+Start from Knee on Belly with full resistance. Attacker attempts Baseball Bat Choke while partner uses all defensive tools. Reset after each attempt. Track success rate over 10 attempts to identify which phase of the technique breaks down under pressure. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

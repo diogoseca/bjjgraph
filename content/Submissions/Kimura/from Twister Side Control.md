@@ -254,7 +254,7 @@ This variant integrates naturally into the broader Twister Side Control submissi
 
 - Bridge and turn into the attacker when they release shoulder pressure for wrist control, creating space to re-guard
 
-- Grab own leg or shorts as emergency anchor, then systematically work to break the figure-four by straightening the arm and creating space
+- Grab own leg or shorts as emergency anchor, then systematically work to break the figure-four by straightening the arm and creating space. If your grip opens and the arm turns, tap
 
 
 </section>

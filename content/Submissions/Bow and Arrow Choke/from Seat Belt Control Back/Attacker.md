@@ -45,13 +45,13 @@ description: "Seat Belt Control Back becomes a Bow and Arrow Choke when your top
     {
       "@type": "HowToStep",
       "name": "Drive full leg extension with collar pull",
-      "text": "Push your hooked leg straight with full hip drive while simultaneously pulling the collar grip toward your hip and pulling the pants grip in the opposite direction. This creates a scissoring action across the opponent's neck that compresses both carotid arteries. Arch your back slightly to add additional extension force. The collar should be taut across the side and front of the neck with no slack available for the opponent to insert defensive fingers.",
+      "text": "Push your hooked leg straight slowly while simultaneously pulling the collar grip toward your hip and pulling the pants grip in the opposite direction. This creates a scissoring action across the opponent's neck that compresses both carotid arteries. Arch your back slightly only if slack is left. The collar should be taut across the side and front of the neck with no slack available for the opponent to insert defensive fingers.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Squeeze and maintain finishing pressure",
-      "text": "With full extension achieved, squeeze your knees together slightly while maintaining the pulling tension on both the collar and pants grips. Keep your hips extended and your chest open, driving your shoulders toward the mat behind you. The choking pressure comes from the combination of the collar across the neck and the opposing extension forces pulling the body in two directions. Once the collar has closed both sides of the neck, stretch no further; keep that pressure and wait for the tap.",
+      "text": "With the collar tight, squeeze your knees together slightly while maintaining the pulling tension on both the collar and pants grips. Keep your hips extended and your chest open, driving your shoulders toward the mat behind you. The choking pressure comes from the combination of the collar across the neck and the opposing extension forces pulling the body in two directions. Once the collar has closed both sides of the neck, stretch no further; keep that pressure and wait for the tap.",
       "position": 6
     },
     {
@@ -281,7 +281,7 @@ Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a pr
 - Maintain chest-to-back connection during the grip transition phase to prevent opponent from creating turning space
 - Coordinate collar pull and leg extension simultaneously to create bilateral compression on both carotid arteries
 - Secure the pants grip before committing to extension - without lower body control the opponent can rotate free
-- Use incremental pressure rather than explosive jerking to maximize control and allow safe training
+- Use incremental pressure rather than explosive jerking to keep control and to leave them time to tap
 - Keep the choking collar taut across the throat throughout the sequence - any slack allows defensive hand insertion
 - Angle your pulling direction toward your own hip rather than straight back to optimize the choking vector across the neck
 
@@ -315,8 +315,8 @@ Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a pr
 2. **Secure pants grip at near-side knee**: Release your under-arm hand from the seat belt and reach down to grab your opponent's near-side pants at or just below the knee. Use a strong palm-down grip on the fabric. This grip serves two purposes: it prevents the opponent from turning into you and it provides the anchor point for leg extension that generates the choking leverage. Keep your collar grip hand active and taut during this transition. (Timing: 1-2 seconds)
 3. **Hook top leg behind opponent's near-side thigh**: Swing your top leg over and hook it behind your opponent's near-side thigh or behind their knee, threading your foot through to the far side. This leg will serve as the primary extension lever that forces the opponent's body to straighten while you pull the collar in the opposite direction. The hook placement should be deep enough that your opponent cannot simply lift their leg to clear it. (Timing: 1-2 seconds)
 4. **Begin controlled body extension**: Start extending your body away from your opponent by straightening your hips and legs while pulling the collar grip across their neck toward your far hip. Keep your bottom hook engaged to prevent them from turning. The initial extension should be gradual to confirm your grips are secure and properly placed before you extend any further. Feel for the collar tightening across the front of their throat as you create distance. (Timing: 2-3 seconds)
-5. **Drive full leg extension with collar pull**: Push your hooked leg straight with full hip drive while simultaneously pulling the collar grip toward your hip and pulling the pants grip in the opposite direction. This creates a scissoring action across the opponent's neck that compresses both carotid arteries. Arch your back slightly to add additional extension force. The collar should be taut across the side and front of the neck with no slack available for the opponent to insert defensive fingers. (Timing: 2-3 seconds)
-6. **Squeeze and maintain finishing pressure**: With full extension achieved, squeeze your knees together slightly while maintaining the pulling tension on both the collar and pants grips. Keep your hips extended and your chest open, driving your shoulders toward the mat behind you. The choking pressure comes from the combination of the collar across the neck and the opposing extension forces pulling the body in two directions. Once the collar has closed both sides of the neck, stretch no further; keep that pressure and wait for the tap. (Timing: 3-5 seconds sustained)
+5. **Drive full leg extension with collar pull**: Push your hooked leg straight slowly while simultaneously pulling the collar grip toward your hip and pulling the pants grip in the opposite direction. This creates a scissoring action across the opponent's neck that compresses both carotid arteries. Arch your back slightly only if slack is left. The collar should be taut across the side and front of the neck with no slack available for the opponent to insert defensive fingers. (Timing: 2-3 seconds)
+6. **Squeeze and maintain finishing pressure**: With the collar tight, squeeze your knees together slightly while maintaining the pulling tension on both the collar and pants grips. Keep your hips extended and your chest open, driving your shoulders toward the mat behind you. The choking pressure comes from the combination of the collar across the neck and the opposing extension forces pulling the body in two directions. Once the collar has closed both sides of the neck, stretch no further; keep that pressure and wait for the tap. (Timing: 3-5 seconds sustained)
 7. **Monitor for tap and execute release protocol**: Throughout the finish, actively monitor for any tap signal including verbal tap, hand tap, foot tap, or loss of consciousness indicators such as going limp or making gurgling sounds. Upon receiving any signal, immediately release the collar grip first, then release the pants grip and remove your leg hook. Allow your opponent's neck to return to neutral position and verify they are conscious and responsive before resetting. (Timing: Immediate upon tap signal)
 
 
@@ -342,7 +342,7 @@ Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a pr
 <p class="section-subtitle">How might your opponent defend against Bow and Arrow Choke from Seat Belt Control Back?</p>
 
 - **Opponent two-on-ones the collar grip hand before it reaches depth, stripping or blocking lapel access** (Effectiveness: High) - Your Response: Use your free hand to clear their blocking hand momentarily while driving your collar grip deeper in one smooth motion. Alternatively, switch to RNC attack to force them to choose between defending collar or defending neck. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
-- **Opponent turns into you during the grip transition phase when seat belt is partially released** (Effectiveness: Medium) - Your Response: Maintain bottom hook pressure and use your collar grip hand to cross-face, pushing their head away. If they complete the turn, accept the transition to mount or re-establish back control from the resulting scramble. → Leads to [[Positions/Closed Guard]]
+- **Opponent turns into you during the grip transition phase when seat belt is partially released** (Effectiveness: Medium) - Your Response: Maintain bottom hook pressure and keep the collar grip without pulling on it: their turn tightens it by itself. If they complete the turn, accept the transition to mount or re-establish back control from the resulting scramble. → Leads to [[Positions/Closed Guard]]
 - **Opponent strips the pants grip by straightening their leg or pushing your hand away** (Effectiveness: Medium) - Your Response: Re-grip immediately on the pants, belt, or any available gi material near their hip or thigh. Alternatively, use your leg hook to control their lower body independently while maintaining collar pressure. The collar grip alone can sometimes finish if the leg hook is deep enough. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
 - **Opponent tucks chin hard and uses both hands to create a frame between the collar and their neck** (Effectiveness: Low) - Your Response: Do not pull the collar across their jaw: ease the extension, take the collar lower on the neck when their hands move, and only then stretch again slowly. Never jerk the collar over the chin. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
 
@@ -378,7 +378,7 @@ Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a pr
 ### 5. Jerking or spiking the extension rather than applying smooth progressive pressure
 
 - **Consequence**: Explosive application risks neck injury to training partners, can cause jaw or TMJ damage, and is unnecessary since the position is mechanically dominant with controlled pressure
-- **Correction**: Apply extension pressure gradually over 3-5 seconds, allowing your partner time to recognize the choke and tap. The bow and arrow is a grinding choke that works through sustained pressure, not explosive force.
+- **Correction**: Apply extension pressure gradually over 3-5 seconds, allowing your partner time to recognize the choke and tap. The bow and arrow is a grinding choke that works through sustained pressure, not explosive force. Once both sides of the neck are closed, hold and add nothing.
 
 ### 6. Neglecting the bottom hook during the transition, allowing opponent to clear it and begin escape
 
@@ -399,13 +399,13 @@ Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a pr
 Practice transitioning from seat belt grip to deep cross-collar grip repeatedly without resistance. Partner holds still in back-exposed position while you drill the hand path from seat belt over-shoulder to far-side lapel. Focus on grip depth and maintaining chest pressure throughout the transition. Aim for 20 clean repetitions per side.
 
 **Phase 2: Full Sequence Drilling** - Complete grip-to-finish sequence with cooperative partner
-Drill the entire bow and arrow sequence from seat belt to finish with a cooperative partner who provides body weight but no active resistance. Practice collar grip, pants grip, leg hook placement, and controlled extension as one fluid movement. Focus on smooth transitions between each phase without pausing or losing position.
+Drill the entire bow and arrow sequence from seat belt to finish with a cooperative partner who provides body weight but no active resistance. Practice collar grip, pants grip, leg hook placement, and controlled extension as one fluid movement. Focus on smooth transitions between each phase without pausing or losing position. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 3: Progressive Resistance** - Finishing against increasing levels of defense
-Partner provides graduated resistance starting at 30% and building to 70% over multiple rounds. Partner defends collar grip, strips pants grip, and attempts turns at increasing intensity. Attacker practices recountering each defense while maintaining positional control. Identify which defensive responses give you the most difficulty.
+Partner provides graduated resistance starting at 30% and building to 70% over multiple rounds. Partner defends collar grip, strips pants grip, and attempts turns at increasing intensity. Attacker practices recountering each defense while maintaining positional control. Identify which defensive responses give you the most difficulty. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
-**Phase 4: Live Positional Sparring** - Full speed application from back control
-Start from established seat belt back control with full resistance. Attacker works to finish bow and arrow or chain to alternative submissions when defended. Defender uses full defensive repertoire. Track completion rates and identify common failure points for targeted drilling. Include rounds starting from turtle to practice the full back-take-to-bow-and-arrow chain.
+**Phase 4: Live Positional Sparring** - Live application from back control, with a slow finish
+Start from established seat belt back control with full resistance. Attacker works to finish bow and arrow or chain to alternative submissions when defended. Defender uses full defensive repertoire. Track completion rates and identify common failure points for targeted drilling. Include rounds starting from turtle to practice the full back-take-to-bow-and-arrow chain. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

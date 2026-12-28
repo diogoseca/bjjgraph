@@ -439,7 +439,7 @@ class Reader {
   }
   // The close of a page ends a request in flight (BGCLOSE-R1, F7: `_closePage`): no late render, no late address. A page
   // still loading leaves no path behind, so the next open of it loads it (`open`'s same-path return would keep the loading line).
-  /** AN ARTICLE STANDS UNDER ITS OWN PLACE'S NAME OR NOT AT ALL (v1.430.8). A landing names its place at once and asks for its article a
+  /** AN ARTICLE STANDS UNDER ITS OWN PLACE'S NAME OR NOT AT ALL (v1.430.13). A landing names its place at once and asks for its article a
    *  frame and a timer later (`_queueReader`: a hand must be up). Until then the reader holds the last place's page, and laid out for the
    *  new place its first lines came up under the new name: 0.15 to 0.3 s on a phone with a slow processor, one recorded picture of them on
    *  a slow line, fifteen once the film's file was there on arrival. Page and index step out of sight in the landing's own call, and come back

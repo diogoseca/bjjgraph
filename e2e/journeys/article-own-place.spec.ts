@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * AN ARTICLE STANDS UNDER ITS OWN PLACE'S NAME OR NOT AT ALL (v1.430.8). A landing names its place at once and asks for its article a frame
+ * AN ARTICLE STANDS UNDER ITS OWN PLACE'S NAME OR NOT AT ALL (v1.430.13). A landing names its place at once and asks for its article a frame
  * and a timer later (`_queueReader`). Until then the reader held the last place's page: on a phone with a slow processor its first lines
  * stood under the new name for 0.15 to 0.3 s, then went. Here the ask is held back, so that moment lasts as long as the test looks, and
  * EVERY animation frame from the landing on is read: is the article, or the index beside it, of another place and on the screen?

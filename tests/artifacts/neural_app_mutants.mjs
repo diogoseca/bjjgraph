@@ -42,7 +42,7 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
-  // LATE FILM (v1.430.8): a landing's film is there when you arrive, what the landing shows stands still from its first frame, and no article stands
+  // LATE FILM (v1.430.13): a landing's film is there when you arrive, what the landing shows stands still from its first frame, and no article stands
   // under another place's name. (The stylesheet's half of the held film, `--held` of reading.css, by hand: gone → "before the hand". What is
   // asked for on the way, over every dealt move: tests/artifacts/landing_file_mutants.mjs.)
   ['late-request-inherited', 'late-film.spec.ts', '390x631 the same place twice',
@@ -149,10 +149,18 @@ export const controls = [
     [['(this._wayRaf=requestAnimationFrame(Dn))', '(this._wayRaf=requestAnimationFrame(P=>{Dn(P),this.requestFrame("lights")}))']], 'the map falls asleep, lights or not'],
   ['lights-no-loop', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
     [['(this._wayRaf=requestAnimationFrame(Dn))', '0']], 'pictures in 2 s'],
-  ['lights-whole-line', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: within',
+  ['lights-whole-line', 'map-lights.spec.ts', '1280x800 /Positions/Open-Guard/Bottom: within',
     [['dt*Math.min(1,((ft<0?os.l:e)-H)/ft,((ht<0?0:et)-B)/ht)-V,', 'dt-V,']], 'ways on which no light was seen to run'],
-  ['lights-too-few', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: within',
+  ['lights-too-few', 'map-lights.spec.ts', '390x691 /Positions/Open-Guard/Bottom: within',
     [['/(2.5+12*', '/(.7+12*']], 'ways on which no light was seen to run'],
+  // THE PLACE A MOVE LEAVES, AND THE LANDING UNDER ITS CARD (v1.430.12): the glow comes back as the light arrives; every arrowhead at once
+  // while a card lies over the place (`still` is a local of the drawing, so the frame it was so in is noted, and asked)
+  ['glow-back-while-it-is-decided', 'camera-continuity.spec.ts', '1440px camera continuity.*every move of a hand',
+    [['H&&!this._replay&&this._exchangeAt()!==P&&(z=0)', '!1&&H&&P&&(z=0)']], 'and the place left behind is out'],
+  ['arrowheads-at-once-under-a-card', 'roll-motions.spec.ts', "1280x800.*a landing's moves are lit as one",
+    [['st=Math.min(st,it.t):Fe=!0)', 'st=Math.min(st,it.t):(Fe=!0,this._under=this.now))'],
+      ['=et?0:Math.max(0,Math.min(1,(this.now-Math.max(this._wayT||0,', '=this._under===this.now?1:et?0:Math.max(0,Math.min(1,(this.now-Math.max(this._wayT||0,']],
+    'no arrowhead on a line whose light travels'],
   ['lights-touch-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
     [['this._touchT=this.now,this.requestFrame("input")', 'this.requestFrame("input")']], 'a key: they run again'],
   ['lights-focus-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',

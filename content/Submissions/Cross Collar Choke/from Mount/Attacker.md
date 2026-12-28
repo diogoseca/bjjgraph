@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest drops forward."
+description: "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest comes slowly down."
 ---
 
 
@@ -51,7 +51,7 @@ description: "With the Cross Collar Choke from Mount, gravity helps you. Your hi
     {
       "@type": "HowToStep",
       "name": "Execute the choke finish",
-      "text": "Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing.",
+      "text": "Pull both elbows down and apart toward the mat while slowly bringing your chest forward beside their head, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing.",
       "position": 6
     },
     {
@@ -117,7 +117,7 @@ description: "With the Cross Collar Choke from Mount, gravity helps you. Your hi
       "name": "Cross Collar Choke, both grips set in an X: how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pull both elbows down toward the mat and apart from each other while simultaneously bringing your chest slowly forward beside the opponent's head. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to take out the last slack."
+        "text": "Pull both elbows down toward the mat and apart from each other while simultaneously bringing your chest slowly forward beside the opponent's head. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to take out the last slack. Once both sides of the neck are closed, hold and add nothing."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "With the Cross Collar Choke from Mount, gravity helps you. Your hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Mount Attacker",
-  "description": "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest drops forward.",
+  "description": "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest comes slowly down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -226,7 +226,7 @@ description: "With the Cross Collar Choke from Mount, gravity helps you. Your hi
 
 <section id="overview" class="content-section">
 
-The Cross Collar Choke from Mount leverages the dominant top position to establish deep bilateral collar grips that compress both carotid arteries simultaneously. From mount, gravity assists every phase of the attack — grip insertion becomes easier as your weight pins the opponent, and the finishing pressure benefits from dropping your chest forward. The key attacking challenge is maintaining mount stability while threading both hands into the collar, as each grip insertion temporarily compromises your base. Successful execution requires patient grip establishment, strategic weight shifting, and the ability to chain this choke with armbar threats to create an unsolvable offensive dilemma.
+The Cross Collar Choke from Mount leverages the dominant top position to establish deep bilateral collar grips that compress both carotid arteries simultaneously. From mount, gravity assists every phase of the attack — grip insertion becomes easier as your weight pins the opponent, and the finishing pressure benefits from bringing your chest slowly forward. The key attacking challenge is maintaining mount stability while threading both hands into the collar, as each grip insertion temporarily compromises your base. Successful execution requires patient grip establishment, strategic weight shifting, and the ability to chain this choke with armbar threats to create an unsolvable offensive dilemma.
 
 **From Position**: [[Positions/Mount]] (Top)
 
@@ -279,7 +279,7 @@ The Cross Collar Choke from Mount leverages the dominant top position to establi
 
 - Establish the first grip deep behind the neck before attempting the second — shallow grips create trachea pressure instead of carotid compression
 - Maintain heavy hips throughout grip insertion to prevent bridge escapes during the vulnerable setup phase
-- Use gravity to assist choking pressure by dropping chest weight forward and pulling elbows toward the mat
+- Use gravity for the choke by bringing your chest slowly forward beside their head and pulling elbows toward the mat
 - Create the armbar-choke dilemma by threatening collar access when elbows are tight and arm isolation when hands come up to defend
 - Time the second grip insertion during the opponent's defensive adjustment when their attention is occupied by the first hand
 - Keep knees squeezed against opponent's ribs during the finish to prevent hip escape and guard recovery
@@ -315,7 +315,7 @@ The Cross Collar Choke from Mount leverages the dominant top position to establi
 3. **Drop weight and apply cross-face pressure**: Lower your chest toward the opponent while maintaining the first grip, using the forearm pressure from your gripping arm across their jaw line to limit their defensive head movement and restrict their framing ability. (Timing: Immediate after first grip — maintain 3-5 seconds)
 4. **Create opening for second grip**: Use cross-face pressure from your first-grip forearm to force a defensive reaction that opens access to the opposite collar. The opponent turning their head or reaching to strip the first grip creates the window for the second hand. (Timing: 1-3 seconds — capitalize on opponent's reaction immediately)
 5. **Thread second collar grip**: Thread your second hand under the first arm and grip the opposite collar with four fingers inside and palm facing down, forming an X-shape with your forearms positioned across both sides of the opponent's neck. (Timing: 1-2 seconds — rapid insertion once the opening appears)
-6. **Execute the choke finish**: Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing. (Timing: 3-5 seconds gradual pressure increase)
+6. **Execute the choke finish**: Pull both elbows down and apart toward the mat while slowly bringing your chest forward beside their head, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing. (Timing: 3-5 seconds gradual pressure increase)
 7. **Maintain position and release on tap**: Maintain mount stability throughout the finish to prevent escape. Release both collar grips at once at any tap signal, or if they go limp or quiet, and disengage the controlling position to allow your partner space to recover circulation and breathing. (Timing: Immediate release — zero delay after tap)
 
 
@@ -362,12 +362,12 @@ The Cross Collar Choke from Mount leverages the dominant top position to establi
 ### 2. Sitting upright during the choke attempt instead of dropping chest weight forward
 
 - **Consequence**: Reduces finishing pressure dramatically and elevates the center of gravity, making you vulnerable to upa escapes and giving the opponent room to frame and strip grips
-- **Correction**: Drop your forehead toward the mat beside the opponent's head while finishing, using your body weight to amplify the compression through your forearms
+- **Correction**: Lower your forehead slowly toward the mat beside the opponent's head while finishing, and once both sides of the neck are closed, hold and add nothing
 
 ### 3. Squeezing with arm strength alone without engaging chest and shoulder weight into the choke
 
 - **Consequence**: Arms fatigue quickly and the compression is insufficient against a strong neck, leading to a failed attempt and grip exhaustion that reduces subsequent attack effectiveness
-- **Correction**: Drive your chest weight forward into your forearms and pull elbows toward the mat rather than squeezing inward — let skeletal structure and body weight generate the pressure
+- **Correction**: Bring your chest slowly forward over your forearms and pull elbows toward the mat rather than squeezing inward — let skeletal structure and body weight generate the pressure
 
 ### 4. Neglecting mount maintenance by lifting hips or loosening knee squeeze during grip insertion
 
@@ -401,10 +401,10 @@ Practice inserting the first grip deep behind the neck on a stationary partner. 
 Partner provides 50% resistance bridge and hip escape attempts while you practice the full grip sequence without losing mount. Focus on keeping hips heavy and knees squeezed while threading each grip. Reset immediately if mount is lost.
 
 **Phase 3: Finishing Mechanics and Pressure** - Choke completion with proper body mechanics and gradual pressure
-With both grips established, practice the finishing squeeze using chest weight and elbow-down mechanics. Partner taps at realistic pressure thresholds. Focus on the difference between carotid compression and trachea pressure — correct hand positioning until partner reports artery pressure rather than windpipe discomfort.
+With both grips established, practice the finishing squeeze using chest weight and elbow-down mechanics. Partner taps at realistic pressure thresholds. Focus on the difference between carotid compression and trachea pressure — correct hand positioning until partner reports artery pressure rather than windpipe discomfort. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
-**Phase 4: Live Integration with Chaining** - Full-speed application with defensive reactions and submission chains
-Apply the Cross Collar Choke in live rolling from mount. When the opponent defends by stripping grips, transition to Americana on the gripping arms. When they tuck elbows, return to collar access. Practice reading defensive patterns and flowing between choke and armbar threats at competition pace.
+**Phase 4: Live Integration with Chaining** - Live application with defensive reactions and submission chains, with a slow finish
+Apply the Cross Collar Choke in live rolling from mount. When the opponent defends by stripping grips, transition to Americana on the gripping arms. When they tuck elbows, return to collar access. Practice reading defensive patterns and flowing between choke and armbar threats. Take the arm locks slowly to the first firm resistance. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

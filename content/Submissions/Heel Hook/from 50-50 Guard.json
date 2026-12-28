@@ -51,7 +51,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive. Allow minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force. The heel hook lacks pain feedback before structural damage, making slow application a non-negotiable safety requirement.",
+    "application_speed": "EXTREMELY SLOW and progressive. Allow minimum 5-7 seconds from initial pressure until the slack is gone, in competition too. Stop there and hold. NEVER apply sudden rotational force. The heel hook lacks pain feedback before structural damage, making slow application a non-negotiable safety requirement.",
     "tap_signals": [
       "Verbal tap saying 'tap' clearly",
       "Physical hand tap on opponent or mat (minimum two taps)",
@@ -69,8 +69,8 @@
       "Report any joint discomfort to instructor immediately, even if it seems minor"
     ],
     "training_restrictions": [
-      "NEVER apply sudden or explosive rotational force in training",
-      "NEVER practice at competition speed with training partners",
+      "NEVER apply sudden or explosive rotational force, neither in training nor in competition",
+      "NEVER practice heel hooks at competition speed, and never speed up the turn of the heel, in competition either",
       "NEVER continue pressure if partner's leg begins rotating with the submission",
       "Always allow immediate tap access for both hands and verbal tap",
       "Only train with partners who have explicit experience with heel hook defense",
@@ -208,13 +208,13 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over 5-7 seconds in training, allowing the defender adequate time to recognize the submission and tap.",
-        "timing": "Minimum 5-7 seconds from initial rotation to full pressure in training"
+        "description": "Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over at least 5-7 seconds, in competition too, allowing the defender adequate time to recognize the submission and tap.",
+        "timing": "Minimum 5-7 seconds from initial rotation until the slack is gone"
       },
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap must come long before the torque reaches the limit of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, stop when the slack is gone and hold there without adding until the opponent taps or the referee intervenes.",
+        "description": "Continue the slow hip rotation with the heel tight against your chest, only until the slack is gone. Stop there, in training and in competition, and hold without adding until the opponent taps or the referee intervenes. The tap must come long before the torque reaches the limit of the knee ligaments.",
         "timing": "Immediate release upon any tap signal"
       }
     ],
@@ -228,13 +228,13 @@
       {
         "counter": "Two-on-one grip fighting to strip heel cup before rotation begins",
         "effectiveness": "High",
-        "your_response": "Deepen your heel grip by pulling the heel tighter against your chest. Use your legs to control their hip movement while securing the grip. If stripped, immediately re-establish grip or transition to alternative attack.",
+        "your_response": "Deepen your heel grip by pulling the heel tighter against your chest. Use your legs to control their hip movement while securing the grip, and do not turn the heel while their hands are on yours. If stripped, immediately re-establish grip or transition to alternative attack.",
         "targets_outcome": "50-50 Guard/Top"
       },
       {
         "counter": "Position reversal by matching inside position and sweeping to top",
         "effectiveness": "Medium",
-        "your_response": "Maintain heavy hip pressure and inside leg control to prevent inside position recovery. If they begin matching position, accelerate your attack sequence or transition to back take before they complete the reversal.",
+        "your_response": "Maintain heavy hip pressure and inside leg control to prevent inside position recovery. If they begin matching position, leave the heel and transition to back take before they complete the reversal. Never turn the heel faster to beat them to it.",
         "targets_outcome": "50-50 Guard/Top"
       },
       {
@@ -253,7 +253,7 @@
       {
         "error": "Applying sudden explosive rotational force instead of progressive pressure",
         "consequence": "Extreme injury risk to training partner. Knee ligaments can rupture in a fraction of a second under explosive rotation, and the defender has no time to tap.",
-        "correction": "Apply all rotational pressure through slow, progressive hip turning over a minimum of 5-7 seconds in training. Never jerk, crank, or explosively rotate. The finish should feel like steady pressure building, not a sudden pop."
+        "correction": "Apply all rotational pressure through slow, progressive hip turning over a minimum of 5-7 seconds, in competition too, and stop when the slack is gone. Never jerk, crank, or explosively rotate. The finish should feel like steady pressure building, not a sudden pop."
       },
       {
         "error": "Using arm strength to rotate the heel instead of hip turning mechanics",
@@ -280,7 +280,7 @@
       {
         "phase": "Phase 1: Mechanical Foundation",
         "focus": "Heel grip mechanics and rotation direction",
-        "description": "Practice the two-handed heel cup grip and rotational finishing mechanics on a compliant partner with zero resistance. Focus on proper hand placement, chest connection, and hip turning direction. Drill 50 repetitions per session to build muscle memory for the grip and rotation pattern."
+        "description": "Practice the two-handed heel cup grip and rotational finishing mechanics on a compliant partner with zero resistance. Focus on proper hand placement, chest connection, and hip turning direction, and stop every turn before the slack is gone. Drill 50 repetitions per session to build muscle memory for the grip and rotation pattern."
       },
       {
         "phase": "Phase 2: Positional Integration",
@@ -290,7 +290,7 @@
       {
         "phase": "Phase 3: Defensive Reactions",
         "focus": "Countering common defenses and chaining attacks",
-        "description": "Partner actively defends using heel hiding, grip fighting, and position reversal attempts at 50-60% intensity. Practice recognizing when to persist with the heel hook versus transitioning to kneebar, back take, or alternative leg entanglement. Develop submission chains through repetitive situational drilling."
+        "description": "Partner actively defends using heel hiding, grip fighting, and position reversal attempts at 50-60% intensity. Practice recognizing when to persist with the heel hook versus transitioning to kneebar, back take, or alternative leg entanglement. Develop submission chains through repetitive situational drilling. Do not turn the heel while they move."
       },
       {
         "phase": "Phase 4: Live Application",
@@ -421,7 +421,7 @@
       },
       {
         "question": "What competition strategy maximizes heel hook finishing rate from 50-50 under ADCC rules?",
-        "answer": "Under ADCC rules where heel hooks are legal, the optimal strategy is establishing inside position immediately upon entering 50-50, applying heavy hip pressure to prevent the opponent from sitting up, and attacking the heel within the first 10-15 seconds before the opponent establishes a strong defensive pattern. If the initial heel hook fails, chain rapidly to kneebar or transition to Saddle for better control. Avoid extended stalemates in 50-50 which allow the opponent to recover and may lead to referee restarts.",
+        "answer": "Under ADCC rules where heel hooks are legal, the optimal strategy is establishing inside position immediately upon entering 50-50, applying heavy hip pressure to prevent the opponent from sitting up, and attacking the heel within the first 10-15 seconds before the opponent establishes a strong defensive pattern. Only the grips are quick: the heel turns as slowly as in training. If the initial heel hook fails, chain rapidly to kneebar or transition to Saddle for better control. Avoid extended stalemates in 50-50 which allow the opponent to recover and may lead to referee restarts.",
         "safety_critical": false,
         "answer_line": "Get inside position, attack early",
         "distractors": {
@@ -436,7 +436,7 @@
       },
       {
         "question": "Why is the heel hook more dangerous than other joint locks, and how should that shape training?",
-        "answer": "The heel hook is more dangerous because rotation loads several knee ligaments at once, and they can fail with no warning pain. The heel hook can rupture the ACL, MCL, or LCL before the defender feels meaningful discomfort. This means the attacker bears primary responsibility for controlled application speed. Training must always use slow progressive pressure over 5-7 seconds minimum, and both partners must understand tap signals and release protocols.",
+        "answer": "The heel hook is more dangerous because rotation loads several knee ligaments at once, and they can fail with no warning pain. The heel hook can rupture the ACL, MCL, or LCL before the defender feels meaningful discomfort. This means the attacker bears primary responsibility for controlled application speed. Always use slow progressive pressure over 5-7 seconds minimum, in competition too, and stop when the slack is gone. In training, both partners must understand tap signals and release protocols.",
         "safety_critical": true,
         "answer_line": "Many ligaments at once, no warning",
         "distractors": {
@@ -472,7 +472,7 @@
       "Rotate your knee inward toward your opposite hip to mechanically hide the heel and reduce rotational vulnerability",
       "Assess inside position honestly within 3-5 seconds to determine whether reversal or extraction is the higher-percentage strategy",
       "Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning",
-      "Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position"
+      "As long as nobody holds your heel, maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position"
     ],
     "recognition_cues": [
       "Opponent establishes inside leg position with their shin pressing against the inside of your thigh, indicating they are setting up the attack framework",
@@ -494,26 +494,26 @@
         "when_to_use": "When the attacker has established one or both hands on your heel but has not yet begun rotational pressure",
         "targets_outcome": "50-50 Guard/Top",
         "if_successful": "Breaking the attacker's grip resets the submission sequence and creates a window for position recovery or counter-attack",
-        "risk": "Engaging in grip fighting while the heel is partially controlled requires careful timing since the attacker may accelerate rotation during the exchange"
+        "risk": "The attacker may begin the rotation during the exchange: at the first turn of the heel stop fighting the grip and tap"
       },
       {
         "action": "Leg extraction and escape to standing or guard recovery",
-        "when_to_use": "When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk",
+        "when_to_use": "When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk, as long as nobody holds your heel",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Complete disengagement from the leg entanglement eliminates the heel hook threat and allows re-engagement from a safer position",
         "risk": "Extraction requires temporarily releasing your own leg control, which may expose your heel during the extraction movement"
       },
       {
         "action": "Counter heel hook by matching inside position and attacking opponent's exposed heel",
-        "when_to_use": "When the attacker overcommits to their own attack and loses inside position parity, exposing their own heel in the process",
+        "when_to_use": "When the attacker overcommits to their own attack and loses inside position parity, exposing their own heel in the process, and your own heel is free",
         "targets_outcome": "50-50 Guard/Top",
         "if_successful": "Forces the attacker to abandon their attack to defend their own heel, potentially reversing the positional dynamic",
-        "risk": "Attempting counter-attacks while your own heel is exposed is extremely dangerous and should only be used when the attacker has clearly compromised their own defense"
+        "risk": "Attempting counter-attacks while your own heel is exposed is extremely dangerous: never do it, however open their heel is"
       }
     ],
     "escape_paths": [
       "Extract trapped leg by rotating knee inward, stripping attacker's grips with two-on-one fighting, then pushing their hips away to create space for full leg extraction and disengagement",
-      "Counter-entangle by matching inside position through aggressive hip movement and leg repositioning, then reverse to top 50-50 Guard to become the attacker",
+      "Once your heel is free, counter-entangle by matching inside position through aggressive hip movement and leg repositioning, then reverse to top 50-50 Guard to become the attacker",
       "Transition to Single Leg X-Guard by freeing outside leg and establishing a butterfly hook behind the attacker's knee, creating sweep opportunities from a more favorable entanglement"
     ],
     "favorable_outcomes": [
@@ -535,7 +535,7 @@
       {
         "error": "Straightening the trapped leg under pressure instead of rotating the knee inward",
         "consequence": "A straight leg exposes the heel and removes the mechanical protection that knee rotation provides. This makes the heel hook exponentially easier to finish.",
-        "correction": "Maintain a bent knee with inward rotation at all times. The knee rotation mechanically hides the heel and reduces the rotational torque that can reach the knee ligaments."
+        "correction": "Maintain a bent knee with inward rotation at all times. The turned knee hides the heel as long as nobody holds it. If your heel is held and begins to turn, tap: turning the knee does not take the force off the ligaments then."
       },
       {
         "error": "Delaying the tap when rotational pressure is already applied",
@@ -545,7 +545,7 @@
       {
         "error": "Remaining static on bottom without creating any hip movement or positional changes",
         "consequence": "Allows the attacker to fully settle their weight, establish inside control, and methodically expose the heel without interference.",
-        "correction": "Maintain constant hip mobility through shrimping, bridging, and directional changes. Even small hip adjustments prevent the attacker from settling and create micro-opportunities for escape or grip disruption."
+        "correction": "As long as nobody holds your heel, maintain constant hip mobility through shrimping, bridging, and directional changes. Even small hip adjustments prevent the attacker from settling and create micro-opportunities for escape or grip disruption."
       }
     ],
     "flashcards": [
@@ -581,7 +581,7 @@
       },
       {
         "question": "What defensive options are available against the heel hook from 50-50 Guard?",
-        "answer": "The primary defensive hierarchy is: first, hide the heel by rotating your knee inward to mechanically protect the joint. Second, strip the attacker's grips through two-on-one fighting before they establish a deep heel cup. Third, extract your leg from the entanglement if inside position recovery is not achievable within 3-5 seconds. Fourth, counter-attack by matching inside position and threatening the attacker's heel, but only after your own heel is fully defended.",
+        "answer": "The primary defensive hierarchy is: first, hide the heel by rotating your knee inward to mechanically protect the joint. Second, strip the attacker's grips through two-on-one fighting before they establish a deep heel cup. Third, extract your leg from the entanglement if inside position recovery is not achievable within 3-5 seconds. Fourth, counter-attack by matching inside position and threatening the attacker's heel, but only after your own heel is fully defended. If your heel is held and begins to turn, tap.",
         "safety_critical": false,
         "answer_line": "Hide heel, strip grips, extract",
         "distractors": {
@@ -611,7 +611,7 @@
       },
       {
         "question": "How do you decide whether to fight for position reversal or extract your leg and disengage?",
-        "answer": "Assess inside position within the first 3-5 seconds of the engagement. If you have inside position parity or can realistically recover it through immediate hip movement, fight for reversal by matching the attacker's position and sweeping to top. If the attacker has clear inside control that you cannot match quickly, immediately shift to leg extraction and escape to standing or guard recovery. Fighting for reversal without inside position wastes energy and increases submission risk.",
+        "answer": "Assess inside position within the first 3-5 seconds of the engagement. If you have inside position parity or can realistically recover it through immediate hip movement, fight for reversal by matching the attacker's position and sweeping to top. If the attacker has clear inside control that you cannot match quickly, shift to leg extraction and escape to standing or guard recovery at once, as long as nobody holds your heel. Fighting for reversal without inside position wastes energy and increases submission risk.",
         "safety_critical": false,
         "answer_line": "Assess inside position in 3-5 sec",
         "distractors": {
@@ -634,17 +634,17 @@
       {
         "phase": "Phase 2: Grips Under Pressure",
         "focus": "Stripping heel grips and preventing deep heel cup",
-        "description": "Partner establishes progressively deeper grips on your heel while you practice two-on-one grip fighting to strip their control. Start at 30% resistance and increase to 60%. Focus on timing your grip strips before the attacker can consolidate both hands on the heel."
+        "description": "Partner establishes progressively deeper grips on your heel, without ever turning it, while you practice two-on-one grip fighting to strip their control. Start at 30% resistance and increase to 60%. Focus on timing your grip strips before the attacker can consolidate both hands on the heel."
       },
       {
         "phase": "Phase 3: Escape and Counter Integration",
         "focus": "Complete defensive sequences with live resistance",
-        "description": "Combine heel defense, grip fighting, and escape or counter-attack options against a partner providing 50-70% resistance. Practice the full decision tree: defend heel, strip grips, assess position, then either reverse or extract. Include scenarios where tapping is the correct decision to reinforce safety awareness."
+        "description": "Combine heel defense, grip fighting, and escape or counter-attack options against a partner providing 50-70% resistance. Practice the full decision tree: defend heel, strip grips, assess position, then either reverse or extract. Nobody turns a heel: once both hands are closed on yours, tap and start again."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Surviving and escaping heel hooks in live rolling",
-        "description": "Start from 50-50 bottom against trusted training partners with heel hook experience. The attacker uses full technique at controlled speed while you apply the complete defensive framework. Debrief after each repetition to identify defensive gaps and refine timing."
+        "description": "Start from 50-50 bottom against trusted training partners with heel hook experience. The attacker turns the heel slowly and stops when the slack is gone, while you apply the complete defensive framework and tap as soon as the heel turns. Debrief after each repetition to identify defensive gaps and refine timing."
       }
     ],
     "clips": [

@@ -2775,7 +2775,7 @@ class Component extends DCLogic {
       } else { p.t += advance / segTime; advance = 0; }
     }
     const h = this.headPos(); this.camFocus = { x: h.x, y: h.y };
-    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, cb); }
+    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, () => { p.onArrive = null; cb(); }); }   // (null: it has led where it leads, `_exchangeAt`)
   }
 
   // ---------- narrative helpers ----------
@@ -17699,6 +17699,7 @@ class Component extends DCLogic {
     // PANE LAW: a round ending does NOT hide the pane (deckReady stays a data-readiness flag).
     this.applyDeckVisibility();
     this.pulse = null; this.optionIdxs = [];
+    this.focusIdx = this._lastFinish?.idx ?? this.currentPos;   // the lit place is where the roll ended (the last move's landing has no `enterLand`), not the one it left
     const map = {
       // round(hold x 1.5), owner (v1.168.0): "it's too fast in between game end and new roll".
       // The dead time is also LABELLED now — the announcer counts the last three seconds down,
@@ -20094,7 +20095,7 @@ class Component extends DCLogic {
     }
 
     el.toggleAttribute("data-land-ask", !!this._landAsk && !!this._landQ);
-    // A ROW THAT WAITS FOR ITS QUESTION STANDS IN THE LINE'S OWN SIZE, without words (v1.430.8). It was an ordinary empty card, and the
+    // A ROW THAT WAITS FOR ITS QUESTION STANDS IN THE LINE'S OWN SIZE, without words (v1.430.13). It was an ordinary empty card, and the
     // film under it went 11px down as the words came, 0.3 s after the hand. One row; a question that comes once the row has been seen is
     // cut to that row (`_fitAskLine`), also on a phone tall enough for two, and one that never comes (a deck all proven) leaves it standing.
     // ONE MARK, TWO STATES: "row" (it stood without words, and still does or they came into it), "" (any other quiet line). A press takes it off whole
@@ -23479,11 +23480,15 @@ class Component extends DCLogic {
       if (this.evRef.current) this.evRef.current.style.opacity = "0";
     }
   }
+  /** THE PLACE AN EXCHANGE IS AT: the move while it is played, then where it leads (after a miss that leaves you where you stood: that place).
+   *  Asked by the camera, which frames it, and by the resting glow, which no other place has meanwhile (`draw`). A light, yours or the
+   *  opponent's, is there a frame before `currentPos` is: until its callback has run, its own way says where. */
+  _exchangeAt() {
+    const ex = this._execution, p = this.pulse;
+    return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
+  }
   executionCameraTarget() {
-    const ex = this._execution;
-    const p = this.pulse;
-    const idx = !ex.result ? ex.idx : p && !p.done ? p.path[p.path.length - 1] : this.currentPos;
-    const n = this.nodes[idx];
+    const idx = this._exchangeAt(), n = this.nodes[idx];
     const target = this.rollCamTarget(this.pairMid(n), false, idx, true);
     return this._reader ? this._reader.frameExecution(target, n) : target;
   }
@@ -23938,6 +23943,7 @@ class Component extends DCLogic {
     this.executionEvent("Failed", act.t + " stuffed", "bad", "failed");
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: "failure" }]);   // OPP1: the chain begins at the miss
     this._chainLine("You go for " + act.t, "Your " + act.t + " failed", "bad");
+    this.focusIdx = this.currentPos;   // (a staged move was the lit one: you stand where you stood)
     this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend());
   }
 
@@ -23976,7 +23982,7 @@ class Component extends DCLogic {
     // OPP1: the chain begins at the miss: where he stood, his move, and where the miss leaves him if it moves him
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: out.result }].concat(dest !== this.currentPos ? [{ a: opt.idx, b: dest, who: "you", res: out.result }] : []));
     this._chainLine("You go for " + act.t, "Your " + act.t + (counter ? " was countered" : " failed") + (dest !== this.currentPos && this.nodes[dest] ? ": you go to " + this.graphName(this.nodes[dest]) : ""), "bad");
-    if (dest === this.currentPos) { this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
+    if (dest === this.currentPos) { this.focusIdx = dest; this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
     const held = this.submissionNode(this.nodes[dest]);
     if (held && r.role !== held.fromRole) this._askOnTheWay(dest, true);   // caught by the miss itself: the defence is the landing
     this.startTravel([opt.idx, dest], () => {
@@ -27288,7 +27294,11 @@ class Component extends DCLogic {
         dep = pu.path && pu.path[0] === fi
           ? Math.max(0, 1 - (pu.seg + (pu.t || 0)) * 1.4)   // leg 1: stream it into the light
           : 0;                                              // later legs: the light has left
-      }
+      // ...AND IT DOES NOT COME BACK WITH THE LIGHT'S ARRIVAL: the place you left shone again for as long as the move was decided, and
+      // until the landing, though the light and the camera were elsewhere (under the cards, for a move that lies above it on the map).
+      // Asked while a light that has arrived stands in `pulse`, which the landing clears: the exchange is over before it, for as long as
+      // the landing's own choices take to load
+      } else if (fi === drawFocus && pu && !this._replay && this._exchangeAt() !== fi) dep = 0;
       if (dep > 0.01) {
         const kR = this.REST_GLOW * (0.86 + 0.14 * Math.sin(this._amb() * 1.6)) * dep * dim;
         const col2 = this._mapFocusColor(cur);
@@ -27978,7 +27988,9 @@ class Component extends DCLogic {
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
-            const up = still ? 1 : wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
+            // (never `still ? 1`: a move's card may lie over the place in the frame it lands, and every arrowhead came at once, for one to
+            // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
+            const up = wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
             g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
             g.beginPath();

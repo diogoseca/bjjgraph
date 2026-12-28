@@ -85,7 +85,7 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
       "name": "What are the key indicators that the defender's shoulder is approaching its breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch for the defender's face showing visible distress, their body tensing or arching involuntarily, verbal sounds indicating pain, and resistance becoming frantic rather than technical and controlled. The arm will reach a point where further rotation meets hard anatomical resistance rather than muscular resistance. At this point the defender should tap immediately and you must be prepared to release instantly upon any signal."
+        "text": "Watch for the defender's face showing visible distress, their body tensing or arching involuntarily, verbal sounds indicating pain, and resistance becoming frantic rather than technical and controlled. The arm will reach a point where further rotation meets hard anatomical resistance rather than muscular resistance. Stop there at the latest: hold without adding, and release instantly upon any signal."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
       "name": "Your opponent straightens their arm as you attempt the wrist pin—what is the correct adjustment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately transition to a kimura attack by maintaining your grip on their wrist and switching your other hand to grip your own wrist from underneath their extended arm. The straightened arm actually improves your angle for the kimura because you can now drive the arm behind their back with superior leverage. This Americana-to-kimura chain is one of the highest-percentage submission sequences available from reverse kesa-gatame."
+        "text": "Immediately transition to a kimura attack by maintaining your grip on their wrist and switching your other hand to grip your own wrist from underneath their extended arm. The straightened arm actually improves your angle for the kimura because you can now bring the arm behind their back with little force: turn it slowly, and hold at the first firm resistance. This Americana-to-kimura chain is one of the highest-percentage submission sequences available from reverse kesa-gatame."
       }
     },
     {
@@ -304,7 +304,7 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 
 - **Straightening the arm to prevent figure-four establishment** (Effectiveness: High) - Your Response: Transition immediately to a kimura attack by maintaining wrist control and switching to a kimura grip on the straightened arm. The arm extension actually improves your kimura angle from this position. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
 - **Gripping own belt, lapel, or far hip to anchor the arm against isolation** (Effectiveness: Medium) - Your Response: Keep your chest weight on them, hold the lock still and peel their defensive grip finger by finger; stop the moment it opens. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
-- **Explosive bridge and hip escape to disrupt base and create space** (Effectiveness: Medium) - Your Response: Widen your base immediately and ride the bridge by staying connected rather than tensing against it. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission. → Leads to [[Positions/Closed Guard]]
+- **Explosive bridge and hip escape to disrupt base and create space** (Effectiveness: Medium) - Your Response: Widen your base immediately and ride the bridge by staying connected rather than tensing against it, without turning the arm until they lie flat again. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission. → Leads to [[Positions/Closed Guard]]
 - **Turning into the attacker to close distance and prevent rotational leverage** (Effectiveness: Low) - Your Response: Maintain arm control without turning the arm, and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn. → Leads to [[Positions/Closed Guard]]
 
 
@@ -329,7 +329,7 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 ### 3. Applying the rotation too quickly or explosively
 
 - **Consequence**: Serious risk of shoulder injury to training partner including rotator cuff tears, labral damage, or glenohumeral dislocation, plus reduced control that allows the defender to escape during fast movement
-- **Correction**: Apply rotation slowly over three to five seconds minimum and use no more than ten to twenty percent pressure in drilling to give the defender time to tap safely
+- **Correction**: Apply rotation slowly over three to five seconds minimum, in competition too, stop at the first firm resistance, and use no more than ten to twenty percent pressure in drilling to give the defender time to tap safely
 
 ### 4. Figure-four grip too loose with slack remaining in the configuration
 
@@ -360,16 +360,16 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 Practice establishing the figure-four grip from reverse kesa against a compliant partner. Focus on correct hand placement, wrist pin technique, and removing all slack from the configuration. Repeat fifty times per side with emphasis on smooth sequencing.
 
 **Positional Integration** - Maintaining chest pressure during submission execution
-Execute the full Americana sequence while a partner provides light resistance. Emphasis on keeping chest heavy throughout without lifting to chase the grip. Partner gives verbal feedback on pressure consistency during each phase of the attack.
+Execute the full Americana sequence while a partner provides light resistance, and stop every turn at the first firm resistance. Emphasis on keeping chest heavy throughout without lifting to chase the grip. Partner gives verbal feedback on pressure consistency during each phase of the attack.
 
 **Counter Recognition** - Responding to common defensive reactions in real time
-Partner randomly alternates between straightening the arm, gripping their belt, bridging, and turning in. Practice the correct response to each counter including transitioning to kimura, increasing pressure, and riding the bridge without losing position.
+Partner randomly alternates between straightening the arm, gripping their belt, bridging, and turning in. Practice the correct response to each counter: go to the kimura, make your chest heavier, or ride the bridge without losing position. The arm is not turned while the partner moves.
 
 **Live Application** - Timing and opportunity recognition under resistance
-Positional sparring starting from reverse kesa-gatame. Practice recognizing when the far arm becomes available and transitioning smoothly from position maintenance to Americana attack. Track success rate and identify the most common failure points.
+Positional sparring starting from reverse kesa-gatame. Practice recognizing when the far arm becomes available and transitioning smoothly from position maintenance to Americana attack. Track success rate and identify the most common failure points. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 **Competition Chains** - Submission chain integration with kimura and arm triangle
-Chain the Americana with kimura and arm triangle attacks in continuous flow. Partner defends one submission and you immediately transition to the next in sequence. Emphasis on seamless transitions between attacks without losing positional control.
+Chain the Americana with kimura and arm triangle attacks in continuous flow. Partner defends one submission and you immediately transition to the next in sequence. Emphasis on seamless transitions between attacks without losing positional control. Only the changes of grip are quick: no arm is turned fast or past the first firm resistance.
 
 
 

@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
+import { walk } from "../exchange-walk"
 
 /**
  * THREE MOTIONS OF A ROLL (v1.427.0), in a real browser: a press works during each of them as it does at rest, and nothing of them is
@@ -70,39 +71,29 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     expect([after.swept, after.sweep, after.chain], "nothing of the roll is left on the map").toEqual([false, false, false])
   })
 
+  // (three landings: Consolidate Mount and Mount to Knee on Belly land with the move's card still over the place for a frame or three, and
+  // until v1.430.12 every arrowhead stood there at full strength in those frames, under lights that had just left)
   test("a landing's moves are lit as one, and a line's arrowheads come after its own light", async ({ page }) => {
+    test.setTimeout(180_000)
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
     await handStands(j, page)
-    const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
-    await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-    await j.pick(name)
-    // a move that works, to its landing and 1.6 s on, in 1/30 s: which moves are lit, and how strongly each line's arrowheads are PAINTED
-    // (the opacity of the fill itself: one fill a line, in the lines' order, after the layer is wiped)
-    const { hand, seen } = await page.evaluate(async () => {
-      const a = (window as any).__neural, g = a._wayG, C = Object.getPrototypeOf(g), from = a.now
-      let k = 0, now: { b: number; o: number }[] = []
-      g.clearRect = function (...x: any[]) { k = 0; now = []; return C.clearRect.apply(this, x) }
-      g.fill = function (...x: any[]) { const w = a._ways[k++]; if (w) now.push({ b: w.n.idx, o: Number(/rgba\(.*, *([\d.]+)\)/.exec(this.fillStyle)?.[1] ?? 1) }); return C.fill.apply(this, x) }
-      for (let n = 0; n < 900 && !(a.ripples?.length && a.ripples[0].t0 > from); n++) { a.advance(1000 / 30); if (n % 5 === 0) await new Promise(requestAnimationFrame) }
-      const lights = a.ripples.slice(), t0 = lights[0]?.t0, seen: { t: number; lit: number; ways: { b: number; o: number; run: boolean }[] }[] = []
-      for (let n = 0; n < 50; n++) {
-        seen.push({ t: a.now - t0, lit: lights.filter((r: any) => r.done).length, ways: now.map((w) => ({ ...w, run: lights.some((q: any) => (a._pins?.get(q.b)?.k ?? q.b) === w.b && a.now >= q.t0 && a.now < q.t0 + q.dur) })) })   // (a number on the edge of the map has one line for the lights of all its moves, `_pins`)
-        a.advance(1000 / 30)
-      }
-      return { hand: lights.length, seen }
-    })
-    const running = seen.flatMap((f) => f.ways.filter((w) => w.run)), end = seen[seen.length - 1].ways, at1 = seen.find((f) => f.t >= 1)!.ways
-    expect(hand, "premise: a hand of moves").toBeGreaterThan(3)
-    expect(end.filter((w) => w.o > 0.2).length, "premise: arrowheads stand on the lines in the end").toBeGreaterThan(3)
-    expect(running.length, "premise: lines were painted while their light travelled").toBeGreaterThan(3)
-    const lit = seen.find((f) => f.lit === hand)?.t ?? 99
-    console.log(`${width}: ${hand} moves, all lit at ${lit.toFixed(2)} s; arrowheads painted under a travelling light: ${running.filter((w) => w.o > 0.02).length} of ${running.length}`)
-    // (0.7 s, and the 1/30 s of one frame: the first one after it)
-    expect.soft(lit, "every move is lit within 0.7 s of the landing").toBeLessThan(0.75)
-    expect.soft(running.filter((w) => w.o > 0.02).length, "no arrowhead on a line whose light travels").toBe(0)
-    expect.soft(Math.min(...at1.map((w) => w.o / (end.find((e) => e.b === w.b)?.o || w.o))), "which way each line leads can be read 1 s after the landing").toBeGreaterThan(0.9)
+    const first = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
+    for (const move of new Set<string>([first, "Consolidate Mount", "Mount to Knee on Belly"])) {
+      // the move works; to 1.6 s after its landing: which moves are lit, and how strongly each line's arrowheads are PAINTED
+      const { hand, to, frames } = await walk(page, j, "Mount", "top", move, 1.6), seen = frames.filter((f) => f.land != null)
+      const running = seen.flatMap((f) => f.heads.filter((w) => w.run)), end = seen.at(-1)!.heads, at1 = seen.find((f) => f.land! >= 1)!.heads, early = running.filter((w) => w.o > 0.02).length
+      expect(hand, "premise: a hand of moves").toBeGreaterThan(3)
+      expect(end.filter((w) => w.o > 0.2).length, "premise: arrowheads stand on the lines in the end").toBeGreaterThan(3)
+      expect(running.length, "premise: lines were painted while their light travelled").toBeGreaterThan(3)
+      const lit = seen.find((f) => f.arrived === hand)?.land ?? 99
+      console.log(`${width}: ${move}, to ${to}: ${hand} moves, all lit at ${lit.toFixed(2)} s; arrowheads painted under a travelling light: ${early} of ${running.length}`)
+      // (0.7 s, and the frame after it)
+      expect.soft(lit, `${move}: every move is lit within 0.7 s of the landing`).toBeLessThan(0.75)
+      expect.soft(early, `${move}: no arrowhead on a line whose light travels`).toBe(0)
+      expect.soft(Math.min(...at1.map((w) => w.o / (end.find((e) => e.b === w.b)?.o || w.o))), `${move}: which way each line leads can be read 1 s after the landing`).toBeGreaterThan(0.9)
+    }
   })
 
   test("after a real miss the failed arrow is drawn out, then the opponent's arrows one after the other", async ({ page }) => {

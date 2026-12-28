@@ -95,7 +95,7 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "name": "You can reach your shin but the loop still feels loose — what grip adjustment finishes the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pull your gripping hand deeper down your shin toward the instep and draw your knee closer to your head, shortening the loop so there is no slack; the tighter closed frame removes the space the opponent needs to relieve pressure."
+        "text": "Pull your gripping hand deeper down your shin toward the instep and draw your knee closer to your head, shortening the loop so there is no slack; the tighter closed frame removes the space the opponent needs to relieve pressure. Shorten it slowly, and once both sides of the neck are closed, hold and wait for the tap."
       }
     },
     {
@@ -335,8 +335,8 @@ As the attacker you are on the bottom, often already flattened, and your goal is
 
 - **Opponent postures and pulls their head out before the loop closes** (Effectiveness: High) - Your Response: Close the loop faster by connecting hand to shin earlier, or abandon to an underhook sweep if the head clears → Leads to [[Positions/Half Guard]]
 - **Opponent straightens and extracts the trapped crossface arm** (Effectiveness: Medium) - Your Response: Re-pin the wrist and switch to a lockdown to break their posture, threatening the Electric Chair instead → Leads to [[Positions/Half Guard]]
-- **Opponent drives forward and completes the pass before you finish** (Effectiveness: Medium) - Your Response: Maintain the head-and-arm frame and follow them, hunting the choke from the scramble before they settle → Leads to [[Positions/Side Control]]
-- **Opponent stacks and walks toward your head to relieve carotid pressure** (Effectiveness: Low) - Your Response: Follow the stack with your hips and keep drawing the knee to your head to maintain the compression angle → Leads to [[Positions/Half Guard]]
+- **Opponent drives forward and completes the pass before you finish** (Effectiveness: Medium) - Your Response: Keep the head-and-arm frame closed without squeezing and follow them; close the choke slowly only when you both lie still → Leads to [[Positions/Side Control]]
+- **Opponent stacks and walks toward your head to relieve carotid pressure** (Effectiveness: Low) - Your Response: Follow the stack with your hips and keep the loop closed, without drawing it tighter while they walk; close it slowly once they stand still → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -375,7 +375,7 @@ As the attacker you are on the bottom, often already flattened, and your goal is
 ### 6. Applying the choke explosively at full speed
 
 - **Consequence**: Risk of injuring your partner and a higher chance the opponent reacts before the loop seals
-- **Correction**: Apply progressively over three to five seconds, letting the compression build
+- **Correction**: Apply progressively over three to five seconds, letting the compression build. Once both sides of the neck are closed, hold and add nothing.
 
 
 
@@ -397,7 +397,7 @@ Isolate the hand-to-shin connection under light resistance, ensuring the loop se
 Have your partner pass your half guard at roughly fifty percent resistance while you hunt the choke specifically off their crossface and head-drop, learning to bait the flatten.
 
 **Live Integration** - Application
-Spar from bottom half guard at full resistance, finishing the Buggy Choke when available and transitioning to lockdown, the Electric Chair, or an underhook sweep when it is defended.
+Spar from bottom half guard at full resistance, finishing the Buggy Choke when available and transitioning to lockdown, the Electric Chair, or an underhook sweep when it is defended. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

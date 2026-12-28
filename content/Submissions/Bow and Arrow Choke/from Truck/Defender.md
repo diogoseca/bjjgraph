@@ -284,7 +284,7 @@ Defending the Bow and Arrow Choke from the Truck position requires addressing tw
 - **When to use**: When the opponent has established the collar grip but has not yet begun the extension phase. Use both hands to strip the collar grip before the opposing-force mechanism activates.
 - **Targets**: [[Positions/Twister Control/Truck]]
 - **If successful**: Collar grip is broken and the immediate choke threat is neutralized. You return to standard truck bottom defense.
-- **Risk**: Committing both hands to the collar strip leaves you completely vulnerable to calf slicer and twister. The attacker may release the collar and immediately attack the now-undefended lower body.
+- **Risk**: Committing both hands to the collar strip leaves you completely vulnerable to calf slicer and twister. The attacker may release the collar and immediately attack the now-undefended lower body. If the grip does not open before the extension closes both sides of your neck, tap.
 
 ### 4. Boot clearing and hip escape combination
 
@@ -305,7 +305,7 @@ Defending the Bow and Arrow Choke from the Truck position requires addressing tw
 
 - Granby roll during collar grip transition to escape truck and recover to open guard or closed guard
 - Two-on-one collar strip followed by immediate boot clearing and hip escape to half guard
-- Forward roll using trapped leg as pivot to end in deep half guard when lower body escape is blocked
+- Before the collar grip is deep, forward roll using trapped leg as pivot to end in deep half guard when lower body escape is blocked
 
 
 </section>
@@ -352,7 +352,7 @@ Prevent the collar grip from being established through persistent hand fighting.
 ### 4. Panicking and using explosive energy to fight the choke rather than defending systematically
 
 - **Consequence**: Rapid exhaustion within 15-20 seconds leaves you unable to execute any meaningful escape, and the attacker simply waits for you to tire before finishing the choke at will.
-- **Correction**: Breathe calmly and work systematically: chin tuck, collar fight, boot clear, escape. Save explosive energy for the moment an escape opportunity presents itself.
+- **Correction**: Breathe calmly and work systematically: chin tuck, collar fight, boot clear, escape. Save explosive energy for the moment an escape opportunity presents itself. Once both sides of your neck are pressed, tap.
 
 
 
@@ -368,13 +368,13 @@ Prevent the collar grip from being established through persistent hand fighting.
 Partner establishes truck and slowly reaches for the collar at 30% speed. Defender practices recognizing the reach, engaging chin tuck, and using the near hand to fight the collar-feeding hand. Focus on early detection and prevention. Twenty repetitions per side.
 
 **Phase 2: Escape Timing from Truck** - Executing granby roll and hip escape during grip transitions
-Partner establishes truck and attempts the collar grip at moderate speed. Defender practices identifying the transition window and executing the granby roll or hip escape when control is reduced during the grip change. Partner provides 50% resistance.
+Partner establishes truck and attempts the collar grip at moderate speed. Defender practices identifying the transition window and executing the granby roll or hip escape when control is reduced during the grip change. Partner provides 50% resistance. The partner holds the collar loosely while you roll.
 
 **Phase 3: Full Defense Under Pressure** - Complete defensive sequence against committed bow and arrow attacks
-Positional sparring from truck bottom against a partner working the full bow and arrow attack. Defender practices the complete defensive sequence: collar prevention, grip strip, boot clearing, and escape execution. Resistance increases from 50% to full effort over multiple rounds.
+Positional sparring from truck bottom against a partner working the full bow and arrow attack. Defender practices the complete defensive sequence: collar prevention, grip strip, boot clearing, and escape execution. Resistance increases from 50% to full effort over multiple rounds. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Multi-Threat Defense Integration** - Defending bow and arrow within the context of all truck threats
-Partner alternates between twister, calf slicer, and bow and arrow from truck. Defender must read which attack is coming and adjust defensive priorities accordingly. Develops the split-attention awareness needed to survive the truck's multi-threat system.
+Partner alternates between twister, calf slicer, and bow and arrow from truck. Defender must read which attack is coming and adjust defensive priorities accordingly. Develops the split-attention awareness needed to survive the truck's multi-threat system. The partner only takes the grips of the twister and the calf slicer: no spine is turned and no calf is pressed.
 
 
 

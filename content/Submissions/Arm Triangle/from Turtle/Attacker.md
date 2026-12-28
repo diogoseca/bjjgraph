@@ -379,13 +379,13 @@ Attacking the arm triangle from turtle requires a methodical approach that combi
 Practice the arm threading motion and figure-four lock on a compliant partner from turtle top. Focus on proper depth of the choking arm, correct arm-trapping mechanics using chest pressure, and clean grip transitions. Drill 20 repetitions per side with no resistance, emphasizing smooth mechanics and proper forearm placement across the carotid arteries.
 
 **Phase 2: Transition Drilling** - Flattening and side control transition
-With the grip already established, drill the transition from turtle to side control finishing position. Practice the walkover, the near-side drive, and the rolling entry. Partner provides light resistance to their base while you work on collapsing the turtle structure. Focus on maintaining grip integrity throughout the transition.
+With the grip already established, drill the transition from turtle to side control finishing position. Practice the walkover, the near-side drive, and the rolling entry. Partner provides light resistance to their base while you work on collapsing the turtle structure. Focus on maintaining grip integrity throughout the transition. The grip stays closed without squeezing while they turn.
 
 **Phase 3: Full Sequence with Resistance** - Complete setup-to-finish against graduated resistance
-Run the full sequence from establishing turtle top control through the finish with increasing partner resistance. Partner defends with chin tucks, standup attempts, and guard recovery. Develop the ability to read defensive reactions and choose the appropriate transition method. Start at 30% resistance and increase to 70% over multiple sessions.
+Run the full sequence from establishing turtle top control through the finish with increasing partner resistance. Partner defends with chin tucks, standup attempts, and guard recovery. Develop the ability to read defensive reactions and choose the appropriate transition method. Start at 30% resistance and increase to 70% over multiple sessions. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 4: Live Integration and Chain Attacks** - Incorporating arm triangle into turtle attack sequences
-Positional sparring from turtle top where you combine the arm triangle with back takes, anacondas, darces, and other turtle attacks. When opponents defend one attack, flow into the arm triangle as a secondary option. Develop the timing to recognize when the arm triangle opportunity presents itself during live exchanges; only the way to the grip may be quick.
+Positional sparring from turtle top where you combine the arm triangle with back takes, anacondas, darces, and other turtle attacks. When opponents defend one attack, flow into the arm triangle as a secondary option. Develop the timing to recognize when the arm triangle opportunity presents itself during live exchanges; only the way to the grip may be quick. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

@@ -235,7 +235,7 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 
 - Keep your elbow pinned tight to your ribcage to deny the rotational space needed for the submission to progress
 
-- Turn toward the attacker rather than away to relieve shoulder pressure without exposing your back
+- Turn toward the attacker before the arm turns, never away, because that exposes your back
 
 - Fight the controlling wrist grip with your free hand as the primary method of breaking the submission structure
 
@@ -243,7 +243,7 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 
 - Never try to simply power out by pulling your arm straight back, as this plays into the attacker's leverage angle
 
-- Stay calm and systematic—panicked explosive movements from standing positions create fall and injury risk for both practitioners
+- Stay calm and systematic, and once the arm turns and you cannot stop it, tap—panicked explosive movements from standing positions create fall and injury risk for both practitioners
 
 
 ### Recognition Cues
@@ -263,11 +263,11 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 ### Escape Paths
 
 
-- Strip the wrist grip with free hand, straighten arm, and circle away to re-establish neutral standing position
+- Before the arm turns, strip the wrist grip with your free hand, straighten arm, and circle away to re-establish neutral standing position
 
-- Turn into the attacker to relieve rotation, fight for underhook, and recover to front headlock defense or standing clinch
+- Before the arm turns, turn into the attacker, fight for underhook, and recover to front headlock defense or standing clinch
 
-- Drive forward to technical standup while keeping elbow pinned to ribs, using posture to eliminate their leverage angle
+- Before the arm turns, come forward steadily to technical standup while keeping elbow pinned to ribs, using posture to eliminate their leverage angle
 
 
 </section>
@@ -278,7 +278,7 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 ## Variations
 
 
-**Reverse Kimura from Front Headlock**: When controlling opponent in turtle or front headlock position, isolate the far arm and establish reverse Kimura grip. Use your head pressure and body weight to prevent forward movement while rotating the shoulder. This setup is extremely common in wrestling-based grappling. (When to use: When opponent turtles or you establish front headlock control during scrambles)
+**Reverse Kimura from Front Headlock**: When controlling opponent in turtle or front headlock position, isolate the far arm and establish reverse Kimura grip. Use your head pressure and body weight to prevent forward movement while you turn the shoulder slowly. This setup is extremely common in wrestling-based grappling. (When to use: When opponent turtles or you establish front headlock control during scrambles)
 
 
 **Reverse Kimura to Back Take Transition**: As opponent defends by turning into the lock to relieve shoulder pressure, keep your grip closed without turning the arm and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition. (When to use: When opponent successfully defends the submission by rotating toward you)
@@ -287,7 +287,7 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 **Standing Reverse Kimura from Overhook**: From standing clinch with overhook control, transition to reverse Kimura grip by threading your arm through and gripping your wrist. The overhook naturally sets up the arm position for reverse grip entry. Control their posture with your free hand on their head or collar. (When to use: During standing exchanges when you establish overhook control in clinch)
 
 
-**Reverse Kimura from Crucifix Position**: From crucifix control on the mat, one arm is already trapped. Apply reverse Kimura grip to the trapped arm while your legs control their body. This provides extremely secure control and high finishing percentage due to their limited defensive options. (When to use: When you achieve crucifix position from back control or scrambles)
+**Reverse Kimura from Crucifix Position**: From crucifix control on the mat, one arm is already trapped. Apply reverse Kimura grip to the trapped arm while your legs control their body. This provides extremely secure control. They may have no free hand to tap there: turn extra slowly, and listen for a tap by voice or foot. (When to use: When you achieve crucifix position from back control or scrambles)
 
 
 

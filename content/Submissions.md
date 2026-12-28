@@ -3135,7 +3135,7 @@ The North-South Choke from Kuzure Kesa Gatame keeps your chest on theirs as you 
 
 ### [[Submissions/North-South Choke/from North-South|North-South Choke from North-South]]
 
-The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.
+The North-South Choke from North-South feeds your near arm palm up under their neck. Set the shoulder at one side, lock your hands and lower your hips slowly.
 
 ### [[Submissions/North-South Choke/from Shoulder of Justice|North-South Choke from Shoulder of Justice]]
 

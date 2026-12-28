@@ -39,7 +39,7 @@ description: "To defend the Cross Collar Choke from Modified Mount, use both han
     {
       "@type": "HowToStep",
       "name": "Push the attacker's elbow across their centerline to disrupt the crossing angle of the forearms",
-      "text": "When both grips are partially established but the elbows have not driven to the mat yet If successful: Breaks the X-pattern of the forearms, converting a blood choke into ineffective pressure that can be endured while working escapes",
+      "text": "When both grips are partially established but the elbows have not driven to the mat yet If successful: Breaks the X-pattern of the forearms and gives you a moment for one escape. If the pressure moves to your windpipe or closes both sides of your neck, tap",
       "position": 4
     }
   ],
@@ -275,13 +275,13 @@ Defending the Cross Collar Choke from Modified Mount requires early recognition 
 - **When to use**: When the attacker commits both hands to collar work and their base control momentarily weakens
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Recovers guard position where the cross collar choke is no longer viable from the attacker's current position
-- **Risk**: If the bridge fails, you have used significant energy and may have opened space that the attacker uses to advance to high mount
+- **Risk**: If the bridge fails, you have used significant energy and may have opened space that the attacker uses to advance to high mount. Once both sides of your neck are pressed, tap.
 
 ### 4. Push the attacker's elbow across their centerline to disrupt the crossing angle of the forearms
 
 - **When to use**: When both grips are partially established but the elbows have not driven to the mat yet
 - **Targets**: [[Positions/Mount/Modified Mount]]
-- **If successful**: Breaks the X-pattern of the forearms, converting a blood choke into ineffective pressure that can be endured while working escapes
+- **If successful**: Breaks the X-pattern of the forearms and gives you a moment for one escape. If the pressure moves to your windpipe or closes both sides of your neck, tap
 - **Risk**: Requires extending your arm to push the elbow, which can be captured for armbar if the attacker releases one collar grip
 
 
@@ -296,7 +296,7 @@ Defending the Cross Collar Choke from Modified Mount requires early recognition 
 
 - Two-on-one grip strip on the deepest collar grip followed by immediate hip escape toward the posted leg side to recover half guard before the attacker can re-establish the grip
 - Bridge toward the posted leg side when the attacker commits forward weight for grip insertion, using the momentum shift to create space for hip escape to closed guard or half guard
-- Turn toward the attacker while framing on their hip to prevent re-mounting, transitioning to turtle position if necessary to escape the collar grip threat entirely
+- Turn toward the attacker while framing on their hip to prevent re-mounting, transitioning to turtle position if necessary to escape the collar grip threat entirely. Once both sides of your neck are pressed, tap
 
 
 </section>
@@ -359,10 +359,10 @@ Strip the attacker's collar grips through two-on-one grip fighting and re-establ
 Partner establishes Modified Mount and slowly feeds collar grips while you focus on recognizing the insertion and executing two-on-one grip strips. Start with zero resistance on the grip strip, building speed and timing as recognition improves. Drill 20 repetitions focusing on catching the grip before it passes the collarbone.
 
 **Phase 2: Escape Direction Training** - Developing hip escape mechanics specifically targeting the posted leg side
-Partner establishes Modified Mount and holds collar grips with light tension. Practice escaping toward the posted leg side using hip escapes and frames on the attacker's hip. Partner provides progressively increasing resistance to escape attempts while maintaining grip position. Focus on timing the escape to moments when the attacker's weight shifts forward for grip deepening.
+Partner establishes Modified Mount and holds the collar grips without pulling on them. Practice escaping toward the posted leg side using hip escapes and frames on the attacker's hip. Partner provides progressively increasing resistance to escape attempts while maintaining grip position. Focus on timing the escape to moments when the attacker's weight shifts forward for grip deepening.
 
 **Phase 3: Full Defense Integration** - Combining grip stripping with positional escape under increasing resistance
-Partner actively attacks the Cross Collar Choke from Modified Mount with progressive resistance. Combine grip stripping, chin tucking, and hip escape sequences into fluid defensive chains. Practice recognizing when grip stripping has failed and transitioning immediately to positional escape rather than continuing a losing grip battle. Include tap recognition training where partner occasionally locks the choke fully to practice safe tapping reflexes.
+Partner actively attacks the Cross Collar Choke from Modified Mount with progressive resistance. Combine grip stripping, chin tucking, and hip escape sequences into fluid defensive chains. Practice recognizing when grip stripping has failed and transitioning immediately to positional escape rather than continuing a losing grip battle. Include tap training: now and then the partner closes the choke slowly, and you tap as soon as both sides of your neck are pressed.
 
 
 
