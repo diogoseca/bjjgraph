@@ -49,7 +49,7 @@
   .ng-film-arrow svg{filter:drop-shadow(0 0 2px rgba(8,10,16,.95)) drop-shadow(0 0 6px rgba(8,10,16,.8));}
   @media (prefers-reduced-motion: reduce){.ng-film-arrow,.ng-film-arrow[data-off]{transition:none;}}
   .ng-optionrow::-webkit-scrollbar{height:0;display:none;}
-  [data-reader-pending]{visibility:hidden!important;}
+  [data-reader-pending]{visibility:hidden!important;--held:hidden;}   /* --held: reading.css shows a film whatever stands inline, but not a held landing's */
   .ng-logo,.ng-search{transition:background .14s,color .14s;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));}
   .ng-logo:hover,.ng-search:hover{background:rgba(255,255,255,.07)!important;color:#fff!important;}
   /* v1.254.0: the legend's key shows on the map alone (updateUiShift, the one writer). Hidden, never removed: visibility takes it out of

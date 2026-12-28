@@ -417,7 +417,7 @@ class Reader {
   // METER1 (the review of PR #479, F1): the wall's action is the game's, not reading. As reading, its press and its focus declined
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
-  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAction && path.includes(this.meterAction); }
+  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAct && path.includes(this.meterAct); }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -443,12 +443,12 @@ class Reader {
    *  frame and a timer later (`_queueReader`: a hand must be up). Until then the reader holds the last place's page, and laid out for the
    *  new place its first lines came up under the new name: 0.15 to 0.3 s on a phone with a slow processor, one recorded picture of them on
    *  a slow line, fifteen once the film's file was there on arrival. Page and index step out of sight in the landing's own call, and come back
-   *  as ANY page opens (`open` marks the request) or the landing asks for none (`skip`). Out of sight only: nothing is measured
-   *  differently, and the loading line is never put away. Asked at the landing (with the card put away nothing
-   *  else lays the reader out in that call: one frame), as a page opens, and by every layout. The mark `open` is for a page that is not a
+   *  as ANY page opens (`openedFor`, the request that stood then) or the landing asks for none (`skip`). Out of sight only: nothing is measured
+   *  differently, and the loading line is never put away (`body`: an article stands there). Asked at the landing (with the card put away nothing
+   *  else lays the reader out in that call: one frame), as a page opens, and by every layout. `openedFor` is for a page that is not a
    *  landing's: the practice card's "Show article" opens one while the last landing's request still stands. */
   turn() {
-    const q = this.app._readerQueued, late = q && !q.skip && !q.open && this.root.dataset.readerReady === "true" && cleanPath(q.path) !== this.path;
+    const q = this.app._readerQueued, late = q && !q.skip && q !== this.openedFor && this.body?.parentNode && cleanPath(q.path) !== this.path;
     for (const el of [this.articleEl, this.contents]) if (el) el.style.visibility = late ? "hidden" : "";
   }
   cancel() { this.abort?.abort(); this.renderSerial++; if (this.root.dataset.readerReady !== "true") this.path = null; }
@@ -497,8 +497,7 @@ class Reader {
     // the page's first article: its room is there and empty, and the words are said (role=status) but not shown (v1.422.0)
     this.sections = []; this.mediaSlot = null; this.leadCells = this.evened = 0; this.wallAt = null;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status", style: serial > 1 ? "" : "opacity:0" }, "Loading the complete article…"));
-    if (this.app._readerQueued) this.app._readerQueued.open = true;
-    this.turn();
+    this.turn(this.openedFor = this.app._readerQueued);
     this.sync();
     // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
     // keeps a failed fetch, which empties Explore's Principles and Learning lists for good, so the reader forgets the one it asked for,
@@ -634,7 +633,7 @@ class Reader {
       element("p", {}, "New pages open again on " + day(1, { day: "numeric", month: "long" }) + ". Pages you've opened this month stay open, and so does every page whose questions are answered."));
     if (cards) panel.append(element("p", { class: "ng-meter-own", "data-meter-cards": cards.join("/") }, ngMeterCardsLine(cards)));
     // the game's input (`gameInput`): its press, its focus and its keys are play, never reading, and its keys stay its own
-    const act = this.meterAction = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
+    const act = this.meterAct = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
     // its activation keys stay its own (the app reads Enter and Space as play); every other key, an answer's included, goes on
     listen(act, "keydown", event => { if (event.key === "Enter" || event.key === " ") event.stopPropagation(); });
     panel.append(act);
@@ -1422,7 +1421,7 @@ class Reader {
     // Once a landing's parts are out (`pub`), its film is told by the LANDING, not by the article on show: that one can still be the last
     // place's, where the landing's own opens after the 0.8 s, and its film passed for another place's as the hold began.
     const q = a._readerQueued, own = q?.pub && q.idx === a._landIdx;
-    const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : own ? host._ngMediaIdx === q.idx : host._ngMediaIdx === hit.idx && host._ngMediaRole === mediaRole);
+    const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : host._ngMediaIdx === (own ? q : hit).idx && (own || host._ngMediaRole === mediaRole));
     if (referencePath && !wants) a.pauseLandFilm();
     // D-368 (layout C, the video cards' approved A geometry): a game node's current card keeps the game's
     // media home, beside the question on a desktop and above it on a phone, under the Videos section's own
@@ -1607,7 +1606,7 @@ class Reader {
       if (!same || el.style.getPropertyPriority(key) !== priority) el.style.setProperty(key, value, priority);
     };
     try {
-      const a = this.app, H = window.innerHeight, W = window.innerWidth, free = a._paneLayout();
+      const a = this.app, { innerHeight: H, innerWidth: W } = window, free = a._paneLayout();
       const width = Math.max(240, Math.min(680, free.width - 24));
       const head = this.head;
       const reference = REFERENCE.test(this.path);
@@ -1784,8 +1783,8 @@ class Reader {
       // answers under the pointer.
       const hold = a._readerHold(this, W, H), pin = a._readerPin;
       this.turn();
-      // A hold that begins asks once more whose film stands there (`syncMedia`), before it remembers it.
-      if (pin && pin.film === undefined) this.syncMedia();
+      // A pin that begins (-1: `_readerHold`) asks once more whose film stands there (`syncMedia`), before it remembers it.
+      if (hold < 0) this.syncMedia();
       const moved = (el, key) => {
         if (!el) return;
         if (!this.gameHomes.has(el)) {
@@ -1825,9 +1824,8 @@ class Reader {
       // Its height is taken below (`mediaHeight`), once the home is unfolded and has its width: here, in the film's first layout, the
       // home may still be folded from a landing without one, and a pin that remembered 0px took its own film away in the next pass.
       if (pin) {
-        pin.film ??= homeMedia && this.media;
-        // Sticky: a hidden home measures 0, so re-testing the height would show the film again.
-        homeMedia = homeMedia && !pin.hid && this.media === pin.film && !(filmHeight() > pin.mh);
+        // Sticky: a hidden home measures 0, so re-testing the height would show the film again. The first pass that has a film names it.
+        homeMedia = homeMedia && !pin.hid && this.media === (pin.film ??= this.media) && !(filmHeight() > pin.mh);
         if (!homeMedia) pin.hid = true;
       }
       film = homeMedia;
