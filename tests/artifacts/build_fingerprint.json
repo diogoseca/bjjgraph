@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "8c72d6f00cec6c9d495d8eb5d9639d0658b52381",
-   "inputs": {
-    "tree": "9e287334cffff9eec6d97b00c585192f2f7914aa"
-   },
-   "package_version": "1.430.16",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-safety-5d75a3dce/pr-safety-5d75a3dce",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-errors-85b83be71/pr-errors-85b83be71",
   "content_provenance": {
-   "capture_git_head": "5d75a3dce3590ae0c23d70ba13981cb56e3edb10",
-   "capture_id": "610d624208034445b1dd04053db0dd6b",
+   "capture_git_head": "85b83be71e54a52da288c1df7ca91ce943cef9d9",
+   "capture_id": "27d867aa70484b6f82ab40b29bc4c318",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
    "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "0c7a9f913764fd0f8cb612a041e2a6448172eea6",
+   "content_tree": "6af898749f3ce3c939c7f1777309d98c7bb8ae90",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -44,12 +33,12 @@
     }
    },
    "output_identity": {
-    "files": 16349,
-    "sha256": "fc4e326c856fcf9c39664558d7ad2fe150fca8d6038eb1a0ad2b4aeeec9d07fa"
+    "files": 16350,
+    "sha256": "c30f0a7e22352f85394fe69e54ced368ac45e3ffa466bc9de74c92667725c4ea"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-safety/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-safety-5d75a3dce/pr-safety-5d75a3dce"
+    "/home/user/bjj-orchestrator/qz/cap-errors/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-errors-85b83be71/pr-errors-85b83be71"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -73,7 +62,7 @@
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved (its rows, and the counts a file moves by being there: _meta.outside_app plus the rows), and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 19,
+  "count": 20,
   "files": {
    "static/neural/app/belt-art.js": {
     "bytes": 8401,
@@ -86,6 +75,10 @@
    "static/neural/app/edge-line.js": {
     "bytes": 6279,
     "sha256": "db98a60d762bc1af6165c422a9116c2ed90bf8a1e54c73e01d7185651f49515c"
+   },
+   "static/neural/app/errors.js": {
+    "bytes": 375,
+    "sha256": "8a26131fee97abe8f1c732e99f4dd5900fda6ab8231d72de36f1d9314f59a0f3"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78707,
@@ -134,8 +127,8 @@
     "sha256": "9f3cef0cb808239a81b2e9f9bef12853aa0a157168523ada828234ecd35ca7ff"
    },
    "static/neural/app/neural.js": {
-    "bytes": 808030,
-    "sha256": "767d13a3c5ef2fa36f172f830b803ce028fd6ae682522c52c2065c81af59ce2a",
+    "bytes": 808255,
+    "sha256": "d07eae6cda5f5e3f9207588653750bb3493eb0d7f7e3205e73894b658fefdc28",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
@@ -182,7 +175,7 @@
   "css": 5,
   "gzip": 1,
   "html": 6121,
-  "js": 20,
+  "js": 21,
   "json_opaque": 4990,
   "json_semantic": 5,
   "text_opaque": 4604,
@@ -199,13 +192,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5094,
+  "static": 5095,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15784,
+  "files": 15785,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -221,7 +214,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5094
+  "static_files": 5095
  },
  "distinct_values": {
   "name=description": 4542,

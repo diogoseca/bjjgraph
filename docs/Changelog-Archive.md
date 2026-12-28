@@ -30124,3 +30124,17 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 **What else moves.** The library ends the page before with each page view (`$prev_pageview_duration`), so the time on a page is that page's own and no longer the whole visit's. `$pageleave` stays one, at the end of the visit. The two scripts that rank pages by page views read the pages opened in the app as well now.
 
 **Tests.** `tests/page_views.test.mjs` (three of eight red before) and `e2e/journeys/page-views.spec.ts`: search, a link in the text, a place on the map and a system each exactly one, with the address and title of the page opened; the first page, a roll begun at another place and a roll of three moves none. Rows `page-view-*`.
+
+## v1.431.0 — A failure on a visitor's device is told (28 Dec 2026)
+
+**A failure on a visitor's device reached nobody.** Now an uncaught error or a refused promise in the app's own files is one event, `neural_error_raised`, with its kind and its place: function, file with its version, line and column. A start that breaks is told as well. The app catches that one itself (`mountFailed`, the notice about saved progress), so no listener could have heard it.
+
+**The message never leaves the device.** A failed `JSON.parse` quotes the text it could not read, which may be the name of a list. Chromium writes the message into the stack too, so it is taken out first, and one line is sent: the first that names a file. That file must be the app's own, on bjjgraph.org or its preview. One pattern on that address leaves out browser extensions, the video player, the sign-in library, copies of the site and local servers.
+
+**Not told:** a file or an answer that did not arrive (offline, or the page was left), a browser under remote control, the same place twice, and anything after the fifth on one page load.
+
+**Two listeners in the first download, the rest in a file of its own** (`errors.js`), fetched only once something has failed. It hangs on no other late file, so a broken start is told although the reader never comes. It is asked for once: what fails before it is there waits on that request, and when it cannot be fetched nothing is asked again.
+
+**The privacy page** says so, in "Analytics data" and in its short box; its effective date is 28 December 2026.
+
+**Tests.** `tests/errors.test.mjs` (names planted in the message, on lines of their own and written like a place of ours; Chromium, Firefox and Safari stacks) and `e2e/journeys/errors.spec.ts` (the built site given out as bjjgraph.org inside the test browser, with failures planted in the served file). Rows `error-*`.
