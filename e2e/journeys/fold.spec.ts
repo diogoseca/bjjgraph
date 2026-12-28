@@ -96,7 +96,7 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
 })
 
 test("a question put away: its message has a place of its own, and nothing lies on it, whatever the video's width", async ({ page }) => {
-  const j = await article(page, [1000, 800], { stored: { bjj_fold: "moves" } })
+  const j = await article(page, [1280, 800], { stored: { bjj_fold: "moves" } })   // (two columns: at 1000 px there is one, and no right column to stand in)
   await near(page); await j.readerLayoutSettled()
   await j.clickByMouse("[data-land-close]", "the asking line's X")   // (on an open question the first X only folds it back to this line)
   await expect.poll(() => page.evaluate(() => (window as W).__neural.get("landCard", true)), { message: "premise: questions are put away" }).toBe(false)
@@ -109,6 +109,7 @@ test("a question put away: its message has a place of its own, and nothing lies 
     await j.readerLayoutSettled(); const s = await look(page)
     const label = await page.evaluate(() => { const q = (window as W).__neural._reader.gameSections.find((p: any) => p.part === "card").card.getBoundingClientRect(); return { l: Math.round(q.left), t: Math.round(q.top), r: Math.round(q.right), b: Math.round(q.bottom) } })
     expect([s.card, label.b > label.t], at + ": premise, the question is away, and its message there until it goes").toEqual([null, at !== "gone"]); expect(clash(s), at + ": nothing lies on anything").toEqual([])
+    if (at === "right") expect(s.film!.l, "premise: the video stands in the right column").toBeGreaterThan(label.l + 100)
     if (at !== "gone") expect([s.film!, ...s.tiles].filter((t) => over(t, label)), at + ": on its message").toEqual([])
   }
 })
