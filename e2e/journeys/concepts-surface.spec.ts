@@ -536,9 +536,8 @@ test("@curated Explore lists every authored principle, and opening one opens con
     page,
     "a technique row pushes the technique's own path",
   ).toHaveURL(pathRe(clickedId!.startsWith('Positions/') && !/\/(Top|Bottom)$/.test(clickedId!) ? clickedId! + '/Top' : clickedId!));
-  // Back is Quartz's: the SPA router soft-navigates on every popstate and the app reboots on the
-  // previous address — so the URL unwinds to the page, and the page re-opens from its path the
-  // way an arrival does (the arrival journeys below own what that boot shows).
+  // Back: the app opens the entry's page again itself (v1.430.6; until then Quartz's router
+  // answered and the app booted anew on the previous address). back-keeps-app.spec.ts owns the page.
   await page.goBack();
   await expect(page, "Back returns to the page the pane had open").toHaveURL(
     pathRe(target.id),

@@ -50,7 +50,7 @@ async function calm(page: Page, previous: { document: number, instance: number, 
   await expect(page.locator(READY)).toHaveAttribute('data-reader-path', path)
   await journey(page).advance(20000)
   const s = await snapshot(page)
-  // Quartz may replace the app inside this same document on Back/Forward.
+  // Quartz may replace the app inside this same document (its router's own navigations).
   // Counters are local to an app instance; track the actual object identity too.
   expect(s.document !== previous.document || s.instance !== previous.instance || s.journey > previous.journey,
     'navigation starts a fresh journey: ' + JSON.stringify({ previous, current: s })).toBe(true)
@@ -266,10 +266,11 @@ test('a shared list link opens its defending item without a catch', async ({ pag
   expect((await snapshot(page)).caught).toBe(0)
 })
 
-// B3c regression: hold the real flashcard index across Back to exercise the
+// B3c regression: hold the real flashcard index across a step that mounts a new app, to exercise the
 // naturally empty event stream before the landing card arrives. Reverting the
 // nullish empty-stream read reproduces beats.filter on unchanged base 45cf.
 // A new journey and cleared pressure are required BEFORE releasing the payload.
+// (v1.430.6: Back was that step; the app answers Back itself now, with its cards at hand, so the router's own navigation is it.)
 test('article links, Back and Forward start fresh journeys after a catch', async ({ page }) => {
   const { j, previous } = await caught(page)
   await expect(page.locator(READY)).toHaveAttribute('data-reader-path', '/' + ID + '/Defender')
@@ -281,6 +282,13 @@ test('article links, Back and Forward start fresh journeys after a catch', async
   const target = new URL((await link.getAttribute('href'))!, page.url()).pathname
   await j.clickByMouse('[data-arrival-article-link]', 'navigate through an authored article link')
   await calm(page, previous, target)
+  const there = await snapshot(page)
+  await page.goBack()
+  await calm(page, there)
+  const back = await snapshot(page)
+  expect([back.document, back.instance], 'Back is the same app').toEqual([there.document, there.instance])
+  await page.goForward()
+  await calm(page, back, target)
   const after = await snapshot(page)
   let releaseIndex!: () => void
   const indexGate = new Promise<void>(resolve => { releaseIndex = resolve })
@@ -290,18 +298,15 @@ test('article links, Back and Forward start fresh journeys after a catch', async
     await indexGate
     await route.continue()
   })
-  await page.goBack()
+  await page.evaluate(path => (window as any).spaNavigate(new URL(path, location.href)), '/' + ID + '/Defender')
   try {
     await expect(page.locator(READY)).toHaveAttribute('data-reader-path', '/' + ID + '/Defender')
     await expect.poll(() => indexHeld, 'the real index request is held').toBe(1)
     expect(await page.evaluate(() => !!(window as any).__neural.flashcards?.decks)).toBe(false)
     const waiting = await snapshot(page)
     expect(waiting.document !== after.document || waiting.instance !== after.instance || waiting.journey > after.journey,
-      'Back starts a fresh journey even before its deck arrives').toBe(true)
+      'the step starts a fresh journey even before its deck arrives').toBe(true)
     expect(waiting).toMatchObject({ pressure: false, vignette: false, remaining: null, caught: 0 })
   } finally { releaseIndex() }
   await calm(page, after)
-  const back = await snapshot(page)
-  await page.goForward()
-  await calm(page, back, target)
 })

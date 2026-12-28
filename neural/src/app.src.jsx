@@ -217,17 +217,20 @@ const NG_LAND_DECK_MIN_H = 236;
 // Two places hold these words, so a gate holds them equal: `scripts/check_page_titles.py` compares `_pageTitle("/")`
 // with the built root page's own head title, beside every node's.
 const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
-// App instances booted in this document (BGCLOSE). Quartz's router answers every Back and Forward by fetching the entry
-// and REMOUNTING the app, and the bundle stays resident across those, so this counts them: 1 is the document's own load.
+// App instances booted in this document (BGCLOSE). Quartz's router answers a step it is left with (`_step`: most are the
+// app's own since v1.430.6) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
+// across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
-// (`_pastRolls`), and Back and Forward mount a new instance (above): one press closed a roll and filed it, Back brought the
+// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.430.6 every step did: one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
 // leaving (`componentWillUnmount`) leaves its shelf here, with its owner; the next instance in this document takes it at
 // its boot when it is the SAME owner (`_takeShelf`), whole: the rolls, their states, their order. A sign-in or a sign-out
 // mounts another owner's instance, which takes nothing: the shelf is lost there exactly as before (the host replaced the
 // instance then too). Document memory only, never storage: a reload empties it, as before; nothing is stored or synced.
 let ngShelf = null;
+// a page of the site's own six kinds, not the kind's own list page: what the app opens as an article (an arrival's, a history step's)
+const NG_PAGE = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\/./i;
 const NG_LEGAL_PAGE = /^\/(privacy|terms|contact)(?:\.html|\/)?$/;
 const NG_LAYER_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const NG_LAYER_ORDER = ["film", "card", "hand"];
@@ -704,7 +707,6 @@ class Component extends DCLogic {
     this._renderLocalOnly();   // __ngDestroyed: removes the banner and its `online` listener
     clearTimeout(this._saveT); clearTimeout(this._flowSaveT);
     if (this._onAffiliateClick) document.removeEventListener("click", this._onAffiliateClick);
-    if (this._onNeuralPopstate) window.removeEventListener("popstate", this._onNeuralPopstate);
     this._invalidateCloudSync();
     if (typeof this._authUnsubscribe === "function") this._authUnsubscribe();
     this._authUnsubscribe = null;
@@ -1950,42 +1952,54 @@ class Component extends DCLogic {
     // needed. Synchronous (not deferred through after()) so the lit graph and the list are
     // the first thing the recipient sees, on the first frame.
     try { this._openSharedListFromUrl(); } catch (e) { console.warn("[neural] share link failed:", e); }
-    // METER1 (neural/src/meter.src.js): `?meter=on` turns the monthly allowance on for this visit, held on the window (Quartz
-    // remounts the app on Back/Forward, the page stays) and never stored, so a reload without it is off again.
+    // METER1 (neural/src/meter.src.js): `?meter=on` turns the monthly allowance on for this visit, held on the window (the router
+    // may mount a new app, the page stays) and never stored, so a reload without it is off again.
     if (/[?&]meter=on\b/.test(location.search)) window.__NG_METER_VISIT__ = 1;
     // arriving on a node's own page rolls there; Back/Forward walk the nodes you chose.
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
-      this._onNeuralPopstate = () => {
+      // BACK AND FORWARD ARE ANSWERED ONCE (v1.430.6). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
+      // 0.5 s the article, the hand and the map were gone, and the app built itself up as on a first visit, 1.4 to 2.7 s in all. Two
+      // listeners answered one step: the app's, and the static page's router (source/quartz/components/scripts/spa.inline.ts), which
+      // fetches the entry's page, morphs the body and so mounts the app anew.
+      // NOW THE ROUTER HAS THE ONE LISTENER, AND ASKS THIS FIRST: true, and the step is the app's, the router does nothing. (A listener
+      // here cannot stop it: both stand on `window`, which runs its own in the order they were added, capture or not, and the
+      // router's is there first. Built so at first, and measured: it still fetched.)
+      // WHAT IT TAKES: an entry the app can open whole from where it is, a page of the site's own six kinds (`NG_PAGE`), known to the
+      // graph or not, and the closed map (`ngMap`). WHAT IT LEAVES TO THE ROUTER, whole and as before: what only an arrival opens (the front page, a
+      // category, a legal page, a shared list, any other page), a step while an introduction stands (its end is the app's own,
+      // intro.src.js `stop`), and every step before this line has run or after the app has gone. And ONCE IT HAS A STEP, EVERY ONE AFTER IT
+      // (`_routed`, for this instance's life, which that step ends): the router never drops a page it has asked for, so its late answer
+      // to the entry left would come over the page opened here, with that entry's head. Pinned by back-keeps-app.spec.ts.
+      // UNDER A ROUTER THAT DOES NOT ASK (a tab whose page is older than its app) the app hears the step itself, after it: both answer, as they
+      // did until v1.430.6, and the roll is filed all the same.
+      let asked = false;
+      this._on(window, "popstate", () => { if (!asked) this._step(); asked = false; });
+      this._step = () => {
+        asked = true;
         if (!this._progressCurrent()) return;
         this._writeUrl();
-        // A HISTORY STEP FILES THE ROLL THAT WAS PLAYED, WHATEVER ENTRY IT LANDS ON (BGCLOSE-R2, F8; the reader of PR #446). The step
-        // remounts the app, and this visit's shelf goes on to the next instance (`_leaveShelf`), but only what is FILED goes: a step
-        // onto a node page filed the roll under way (below, `rollFromPosition` → `_closeRoll`), a step onto the closed map returned
-        // first and the roll was lost (close; Back; two moves; Forward: the shelf held the first roll only). `_closeRoll` is the one
-        // filing, with its own rule for what counts as played and its one stored effect (the day's count). It is idempotent (it
-        // empties the roll it files), so the node page's own filing that follows finds nothing and nothing is filed twice.
+        // A HISTORY STEP FILES THE ROLL THAT WAS PLAYED, WHATEVER ENTRY IT LANDS ON (BGCLOSE-R2, F8; the reader of PR #446), whoever
+        // answers it: a step the router takes ends this instance, and only what is FILED goes on to the next (`_leaveShelf`).
+        // `_closeRoll` is the one filing, with its own rule for what counts as played and its one stored effect (the day's count).
+        // It is idempotent (it empties the roll it files), so the filing in what follows finds nothing and nothing is filed twice.
         this._closeRoll();
-        // Onto the entry a closed page wrote (BGCLOSE-R1; the reader of PR #446): nothing for this instance to open. Quartz's router
-        // mounts the next app on it, whose boot stands the map alone (`_seedFromUrl`); opened here, "/" was read as an article and
-        // the reader's loading line showed for the ~0.3 s before that (`_readerIntent` still set from the page that was closed).
-        if (history.state?.ngMap) return;
-        if (history.state?.ngReading || this._readerIntent) { this._readArticle(location.pathname + location.hash, true, false); return; }
-        const hit = this._nodeAndRoleForPath(location.pathname);
-        if (hit.idx >= 0) {
-          // Restore the entry, including a hub URL, without pushing a role URL
-          // over it. Quartz is concurrently fetching this same history entry.
-          this._urlRestoring = true;
-          try { this.rollFromPosition(hit.idx, true, hit.role); }
-          finally { this._urlRestoring = false; }
-        }
-        // ...and Back onto a concept or system page re-opens that page, the same way arriving on
-        // it does. Without this the address bar said "Principles/Frames" and the pane showed
-        // whatever it was showing before.
-        else if (hit.idx < 0) this._seedPageFromUrl(location.pathname);
+        const map = history.state?.ngMap;
+        if (this._routed ||= !map && !NG_PAGE.test(location.pathname) || !!document.getElementById("ng-intro")) return;
+        // what stands over the page goes with it, as it did with the app: a film's theatre, a question, a dialog, a list's menu, the drawer
+        if (this._filmTheater) this.collapseClip(this._filmTheater.card);
+        this.closePlayConfirm(); this.closeModalIfOpen(); this.setDeckOpen(false);   // (the drawer's own close takes a list's menu with it)
+        this._legalPushNext = false;   // (a legal page's box, shut by the step: the entry it lands on is a page of its own already)
+        // the closed map: everything of a place left (`_leaveRollForReference`: the replay, the hand, the place stood on, and a practice
+        // session the shut drawer still held, which would write its own address here as the drawer opened next), and what a page of
+        // ideas or a system lit (`clearFocus`: no close's own, the shut drawer's only where one was open), then the page's own
+        // close at the address already there (its `_roam` guard is the reference law's, and nothing is read here); else the page,
+        // opened as a press opens it, without an entry
+        if (map) { this._leaveRollForReference(); this.clearFocus(); this._roam = false; this._closePage(); }
+        else this._readArticle(location.pathname + location.hash, true, false);
+        return true;
       };
-      this._on(window, "popstate", this._onNeuralPopstate);
     } catch (e) { /* non-fatal */ }
     // DECKS: boot from the MANIFEST, fetch each deck on demand (v1.80.4). The monolith was
     // 16.4MB raw / 4.4MB gzip of flashcards — every card for all 2,924 decks — pulled before
@@ -6935,7 +6949,7 @@ class Component extends DCLogic {
    *  (reader.src.js readingInteraction). A latch of its own was built and measured unreachable by any press, so it is not here. ON
    *  ARRIVAL there is no roll yet: the box holds the intro's hand-over instead (`_legalHold`, read in updateCamera), so the map plays its opening behind it
    *  and nothing is dealt; closing lets that same hand-over run, exactly as on "/", and the first landing PUSHES its address
-   *  (`_legalPushNext`, read in _syncUrl) so Back comes here again. Back itself needs nothing here: Quartz's router answers every
+   *  (`_legalPushNext`, read in _syncUrl) so Back comes here again. Back itself needs nothing here: Quartz's router answers this
    *  Back by fetching the page and morphing the body, which re-mounts the app, so Back onto /privacy is a fresh arrival (measured on dev:
    *  a Back between two node pages also hands over a new instance). Their one lifter is `_legalClosed`: every close goes through
    *  closeModal, and another surface taking the modal (openModal) ends the box the same way. */
@@ -15482,10 +15496,9 @@ class Component extends DCLogic {
    *  · A ROLL UNDER WAY is closed with it and filed in Last rolls exactly as free roam always filed it (`_closeRoll`,
    *    inside `_enterRoam`); nothing new is stored. A roll still STARTING (no landing yet: "Starting the roll") has nothing
    *    to file (`rollLog` is empty until its first landing), and is cancelled whole (`_bareMap`).
-   *  · THE ADDRESS is PUSHED, so the browser's Back brings the page back and Forward closes it again. Quartz's router
-   *    answers both by remounting the app on the entry it lands on: Back is a fresh arrival on the page, and Forward
-   *    boots on this entry, which carries `ngMap` so that the boot stands the map alone instead of dealing the root's
-   *    roll (`_seedFromUrl`). The title is the site's own (`_pageTitle` answers the root). Already at the root, only the
+   *  · THE ADDRESS is PUSHED, so the browser's Back brings the page back and Forward closes it again, both answered by this
+   *    app (`_step`): the entry carries `ngMap`, and a step onto it is this same close. A boot on it (a step the
+   *    router answers) reads the mark too, and stands the map alone instead of dealing the root's roll (`_seedFromUrl`). The title is the site's own (`_pageTitle` answers the root). Already at the root, only the
    *    title is written. A reload there does what the root does. On a share preview (/l/) the address stays, as for
    *    every push.
    *    Analytics hears nothing new: the address writer sends no event, here or anywhere.
@@ -15955,7 +15968,7 @@ class Component extends DCLogic {
     this.fx("url_fault", { kind: kind, path: String(path || "").slice(0, 200), error: (e && e.name) || String(e), n: this._urlFaults });
   }
   _syncUrl(idx, replace = false) {
-    if (this._readerIntent || this._urlRestoring) return; // reader/popstate own their canonical entry
+    if (this._readerIntent) return; // the reader owns its canonical entry
     if (this._legalPushNext) { this._legalPushNext = false; replace = false; }   // LEGAL3: Back from the first landing returns to the page
     const path = this._nodeUrlPath(idx); if (!path) return;
     this._pushUrl(path, { ngNode: this.nodes[idx].id }, replace);
@@ -16102,7 +16115,8 @@ class Component extends DCLogic {
    */
   _seedFromUrl(again = ++ngBoots > 1) {
     // THE CLOSED PAGE'S OWN ENTRY (BGCLOSE, v1.294.0): Forward, or Back, onto the entry a press on the bare map wrote
-    // (`_closePage`: `ngMap`). A history step remounts the app (above, `ngBoots`), so it is THIS boot that answers it, and
+    // (`_closePage`: `ngMap`), where the router answered the step (before `_step` is there, or as an introduction stands; else
+    // `_step` closes the page in place). It mounts the app anew (above, `ngBoots`), so it is THIS boot that answers, and
     // by default it would do what the root does: deal a roll at a start position and push that position's address over
     // the forward history. Instead the map stands alone, as the press left it: nothing is started (the reference
     // posture, `_refPage`: no seat, no hand, no roll until a node is pressed) and the board is in free roam.
@@ -16114,8 +16128,7 @@ class Component extends DCLogic {
     if (NG_LEGAL_PAGE.test(location.pathname)) return false;   // LEGAL3: the box owns this arrival (opened in boot, before the graph), not the reader
     if (/^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\/?$/i.test(location.pathname))
       return this._seedPageFromUrl(location.pathname);
-    const content = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i.test(location.pathname);
-    if (content) {
+    if (NG_PAGE.test(location.pathname)) {
       this._readerInitialPath = location.pathname + location.hash;
       // `readingFocus` is no longer read (D-338 retired Focus on reading; the key stays, §6.6).
       const hit = this._nodeAndRoleForPath(location.pathname);

@@ -42,6 +42,37 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
+  // BACK AND FORWARD KEEP THE APP (v1.430.6, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
+  ['back-both-answer', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
+    [['this._readArticle(location.pathname+location.hash,!0,!1),!0}', 'this._readArticle(location.pathname+location.hash,!0,!1),!1}']], 'nothing goes away, no second answer'],
+  ['back-router-late-page', 'back-keeps-app.spec.ts', 'a step the router is still fetching',
+    [['if(!(this._routed||(this._routed=', 'if(!(0||(this._routed=']], "the last entry's page, with its own head"],
+  ['back-story', 'introduction.spec.ts', 'Back while a story stands',
+    [['.test(location.pathname)||!!document.getElementById("ng-intro")', '.test(location.pathname)']], 'nothing of the story is left'],
+  ['back-map-mark-unread', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
+    [['let l=history.state?.ngMap;if(!(this._routed', 'let l=0;if(!(this._routed']], 'Forward'],
+  ['back-map-stays-lit', 'back-keeps-app.spec.ts', 'from a page of ideas Back',
+    [['this._leaveRollForReference(),this.clearFocus(),this._roam=!1', 'this._leaveRollForReference(),this._roam=!1']], 'the map alone, nothing lit'],
+  ['back-session-kept', 'back-keeps-app.spec.ts', 'a practice card open in the drawer',
+    [['this._leaveRollForReference(),this.clearFocus(),this._roam=!1', 'this.clearFocus(),this._roam=!1']], "the drawer opened again leaves the address the map's"],
+  ['back-dialog-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
+    [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closePlayConfirm(),this.setDeckOpen(!1),this._legalPushNext']], 'the dialog goes with the step'],
+  ['back-question-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
+    [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext']], 'the sheet goes with the step'],
+  ['back-drawer-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
+    [['this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closeModalIfOpen(),this._legalPushNext']], 'the dialog goes with the step'],
+  ['back-theatre-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
+    [['return this._filmTheater&&this.collapseClip(this._filmTheater.card),this.closePlayConfirm()', 'return this.closePlayConfirm()']], 'the theatre goes with the step'],
+  ['back-legal-entry', 'back-keeps-app.spec.ts', "a legal page.s box goes",
+    [['this.setDeckOpen(!1),this._legalPushNext=!1,', 'this.setDeckOpen(!1),']], "a roll's next landing adds no entry"],
+  ['back-answered-twice', 'back-keeps-app.spec.ts', "today.s router: the app.s answer",
+    [['"popstate",()=>{o||this._step(),o=!1}', '"popstate",()=>{this._step(),o=!1}']], 'one answer, and the roll filed'],
+  ['back-older-router-unheard', 'back-keeps-app.spec.ts', 'a router that asks nobody',
+    [['"popstate",()=>{o||this._step(),o=!1}', '"popstate",()=>{o=!1}']], 'one answer, and the roll filed'],
+  ['back-router-files', 'map-press-closes-page.spec.ts', '390x631.*a roll played, then Back onto a category',
+    [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl();let l=history.state']], "the new app's Last rolls holds the roll, once"],
+  ['back-shelf', 'map-press-closes-page.spec.ts', '390x631.*a roll played, then Back onto a category',
+    [['=this._pastRolls&&this._pastRolls.length?{owner:this._progressOwner', '=0&&this._pastRolls.length?{owner:this._progressOwner']], "the new app's Last rolls holds the roll, once"],
   // OPENC (v1.422.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
   // tests/camera_opening.test.mjs. By hand, in reader.js: the first article's line without its opacity 0 → WORDS.)
   ['open-board-not-held', 'opening-once.spec.ts', 'the front page, phone a slow reader',

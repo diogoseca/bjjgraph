@@ -404,6 +404,16 @@ test.describe("on a phone", () => {
     await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page)).toEqual(["drawn", "left 1 skip"])
     await page.goBack(); await expect(page).toHaveURL(/\/Positions\/Mount\/Top/)
   })
+
+  // A step while a story stands is the router's (v1.430.6): the story belongs to its app and ends with it, by its own way out. Mutant row back-story.
+  test("Back while a story stands: the entry before is there, and nothing of the story", async ({ page }) => {
+    await arrive(page, "/Positions/Mount/Top", "film")
+    await page.evaluate(() => { const at = location.href; history.replaceState({}, "", "/Principles/Frames"); history.pushState({}, "", at) })   // (an entry before this one, in the same document)
+    await expect(page.locator("[data-intro-offer] button")).toBeVisible({ timeout: 60_000 }); await page.locator("[data-intro-offer] button").scrollIntoViewIfNeeded(); await press(page, "[data-intro-offer] button"); await title(page, TITLES.film[0])
+    await page.goBack(); await expect(page).toHaveURL(/\/Principles\/Frames$/); await expect(page.locator("#ng-intro"), "nothing of the story is left").toHaveCount(0)
+    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", "/Principles/Frames", { timeout: 30_000 })
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { hand: a.optionsRef.current.querySelectorAll("[data-tech]").length, title: document.title === a._pageTitle(location.href), own: Object.prototype.hasOwnProperty.call(a, "_syncUrl") } }), "the app is its own again, on the page").toEqual({ hand: 0, title: true, own: false })
+  })
 })
 
 test.describe("at a desk", () => {

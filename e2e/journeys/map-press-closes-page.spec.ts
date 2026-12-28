@@ -134,10 +134,13 @@ const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
     return null
   } finally { a._hover = was }
 }, touch)
-/** Back and Forward mount a NEW app (Quartz morphs the page; the loader remounts). The app that is up is marked before the
- *  step, and the step is over when an app without the mark has booted. */
-const markApp = (page: Page) => page.evaluate(() => { (window as W).__neural.__bgcloseOld = true })
-const remounted = (page: Page) => expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__bgcloseOld && !!a.nodes && !!a.cam }), { message: "premise: the history step mounted a new app", timeout: 30000 }).toBe(true)
+/** Back and Forward are answered by the app that is up (v1.430.6; until then Quartz's router mounted a NEW app for each, and these
+ *  steps waited for it). The app is marked before the step, and the step is over when the marked app has heard it; what it shows is each
+ *  step's own claim. That no second app comes after it is back-keeps-app.spec.ts's, frame by frame. */
+const markApp = (page: Page) => page.evaluate(() => { const w = window as W; w.__neural.__bgcloseOld = true; w.__bgcloseHeard = false; addEventListener("popstate", () => { w.__bgcloseHeard = true }, { capture: true, once: true }) })
+const answered = (page: Page) => expect.poll(() => page.evaluate(() => { const w = window as W, a = w.__neural; return [w.__bgcloseHeard, !!a?.__bgcloseOld && !!a.nodes && !!a.cam] }), { message: "the history step is answered by the app that was up", timeout: 30000 }).toEqual([true, true])
+/** ...but a step onto what only an arrival opens (a category's page) is still the router's, and mounts a new app */
+const remounted = (page: Page) => expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__bgcloseOld && !!a.nodes && !!a.cam }), { message: "premise: the router mounted a new app", timeout: 30000 }).toBe(true)
 const NOTHING = { sections: 0, question: false, videos: false, hand: 0, index: false }
 const partsOf = (s: Awaited<ReturnType<typeof seen>>) => ({ sections: s.sections, question: s.question, videos: s.videos, hand: s.hand, index: s.index })
 
@@ -260,6 +263,12 @@ for (const size of SIZES) {
       await journey(page).readerLayoutSettled()
       return seen(page)
     }
+    /** THE WHOLE MAP AT REST LIES UNDER `someNode`'S LINE ON A PHONE: dragged up for real, so that a place stands where a touch may take it.
+     *  (Until v1.430.6 a step mounted a new app, whose first camera happened to show some there; now it leaves the map as a press does.) */
+    const raised = async (page: Page) => {
+      if (!size.touch) return
+      await page.mouse.move(200, 580); await page.mouse.down(); for (let y = 560; y >= 420; y -= 20) await page.mouse.move(200, y); await page.mouse.up(); await frames(page, 400)
+    }
     /** the map alone, on a remounted app whose opening is over (so "no roll" is said after the root's own boot would have dealt one) */
     const alone = async (page: Page, why: string) => {
       await expect.poll(async () => { await frames(page, 500); const s = await seen(page); return !!s && !s.intro && s.address === "/" }, { message: "premise: the app is mounted on the root's entry and its opening is over", timeout: 30000 }).toBe(true)
@@ -289,29 +298,30 @@ for (const size of SIZES) {
       const still = await seen(page)
       expect([partsOf(still), still.address, still.entries], "a second press changes nothing").toEqual([NOTHING, "/", shut.entries])
 
-      // BACK: the page and its address again (a fresh arrival on it: Back remounts the app)
-      await markApp(page); await page.goBack(); await remounted(page)
+      // BACK: the page and its address again
+      await markApp(page); await page.goBack(); await answered(page)
       const back = await whole(page, "Back brings the page back, whole, with its address")
       expect([back.address, back.title, back.videos, back.entries], "Back brings the page back, whole, with its address").toEqual([PAGE, PAGE_TITLE, true, shut.entries])
       // FORWARD: closed again, and the forward history kept (the root's own boot would deal a roll and push its address)
-      // ...and the app that is leaving reads nothing as it goes (BGCLOSE-R1: it opened "/" as an article for ~0.3 s, its loading line
-      // showing, until the next app mounted). Watched on the leaving reader's own root. Mutant R8: the popstate's closed-entry
-      // condition out → red at "the app that is leaving opens no article on its way out".
+      // ...and it reads nothing on the way (BGCLOSE-R1: it opened "/" as an article for ~0.3 s, its loading line
+      // showing). Watched on the reader's own root. Mutant R8: the popstate's closed-entry
+      // condition out → red at "the closed map's entry is never opened as an article".
       await page.evaluate(() => { const w = window as W, r = w.__neural._reader.root as HTMLElement; w.__bgFlash = []; new MutationObserver(() => w.__bgFlash.push(r.dataset.readerPath)).observe(r, { attributes: true, attributeFilter: ["data-reader-path"] }) })
-      await markApp(page); await page.goForward(); await remounted(page)
-      expect(await page.evaluate(() => (window as W).__bgFlash), "the app that is leaving opens no article on its way out").toEqual([])
+      await markApp(page); await page.goForward(); await answered(page)
+      expect(await page.evaluate(() => (window as W).__bgFlash), "the closed map's entry is never opened as an article").toEqual([])
       const fwd = await alone(page, "Forward closes it again")
       expect([fwd.title, fwd.entries, fwd.mark], "Forward closes it again: the root's title, no new entry").toEqual([SITE_TITLE, shut.entries, true])
 
       // A PRESS ON A NODE opens its page, as from free roam always
+      await raised(page)
       const node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn on the map and pressable there").not.toBeNull()
       await press(page, node!)
       const opened = await whole(page, "a press on a node opens its page")
       expect([opened.address !== "/", opened.mark, opened.entries], "a press on a node opens its page, on an entry of its own with no mark of the close").toEqual([true, false, shut.entries + 1])
-      await markApp(page); await page.goBack(); await remounted(page)
+      await markApp(page); await page.goBack(); await answered(page)
       await alone(page, "Back from there is the closed map again")
-      await markApp(page); await page.goForward(); await remounted(page)
+      await markApp(page); await page.goForward(); await answered(page)
       const restored = await whole(page, "Forward onto that page restores it")
       expect(restored.address, "Forward onto that page restores it").toBe(opened.address)
     })
@@ -367,8 +377,8 @@ for (const size of SIZES) {
       const shelfOf = () => page.evaluate(() => { const a = (window as W).__neural; return ((a && a._pastRolls) || []).map((r: W) => ({ ts: r.ts as number, states: (r.log || []).map((h: W) => h.key as string) })) })
       const filed = await shelfOf()
       expect([filed.length, filed[0]?.states], "premise: the close filed the roll with its states").toEqual([1, roll.states])
-      // BACK: a new app instance, the page where the roll stood as a fresh arrival, and Last rolls holding the roll
-      await markApp(page); await page.goBack(); await remounted(page)
+      // BACK: the page where the roll stood as a fresh arrival, and Last rolls holding the roll
+      await markApp(page); await page.goBack(); await answered(page)
       await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && !s.intro && s.address === roll.address && !s.roam }, { message: "premise: Back brings the page where the roll stood", timeout: 30000 }).toBe(true)
       expect(await shelfOf(), "after Back, Last rolls holds the roll the close filed: its states, its place on the shelf").toEqual(filed)
       expect((await seen(page)).states, "and Back does not resume the live roll: the page is a fresh arrival").toBeLessThanOrEqual(1)
@@ -378,8 +388,8 @@ for (const size of SIZES) {
       await expect(page.locator(`[data-roll-from="${filed[0].ts}"]`), "with its Roll from here").toHaveCount(1)
       await pressOn(page, ".ng-explorer-close", "shut the drawer")
       await frames(page, 800)
-      // FORWARD: the closed map, a new instance again, the shelf still held
-      await markApp(page); await page.goForward(); await remounted(page)
+      // FORWARD: the closed map again, the shelf still held
+      await markApp(page); await page.goForward(); await answered(page)
       await alone(page, "Forward is the closed map again")
       expect(await shelfOf(), "after Forward, Last rolls still holds it").toEqual(filed)
       // ROLL FROM HERE picks it up
@@ -472,10 +482,10 @@ for (const size of SIZES) {
       expect(node, "premise: a node is drawn on the map and pressable there").not.toBeNull()
       await press(page, node!)
       const opened = await whole(page, "a press on a node opens its page")
-      await markApp(page); await page.goBack(); await remounted(page)
+      await markApp(page); await page.goBack(); await answered(page)
       const alone1 = await alone(page, "the browser's Back onto the closed entry is the map alone, no roll dealt")
       expect([alone1.entries, alone1.mark], "no entry pushed over the forward history, the mark there").toEqual([opened.entries, true])
-      await markApp(page); await page.goForward(); await remounted(page)
+      await markApp(page); await page.goForward(); await answered(page)
       const fwd = await whole(page, "Forward is still the node's page")
       expect(fwd.address, "Forward is still the node's page").toBe(opened.address)
       void j
@@ -494,7 +504,7 @@ for (const size of SIZES) {
       await press(page, at!)
       await frames(page, 1500)
       expect(await shelfNow(page), "premise: the close filed the first roll").toEqual([a])
-      await markApp(page); await page.goBack(); await remounted(page)
+      await markApp(page); await page.goBack(); await answered(page)
       await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && !s.intro && !s.roam && s.hand > 0 }, { message: "premise: Back brings the page, a hand dealt", timeout: 30000 }).toBe(true)
       // the roll under way when the step comes, and the shelf as it stands: a roll that ended in this instance (a submission's
       // attempt ends the round, and the next roll begins) is filed by the instance itself, so it is on the shelf already
@@ -503,12 +513,24 @@ for (const size of SIZES) {
       expect(was[was.length - 1], "premise: the close's roll is on the shelf after Back").toEqual(a)
       await page.waitForTimeout(700)
       const before = await stored(page)
-      await markApp(page); await page.goForward(); await remounted(page)
+      await markApp(page); await page.goForward(); await answered(page)
       await alone(page, "Forward is the closed map")
       expect(await shelfNow(page), "Forward: Last rolls holds both rolls, in order: the roll under way at the step first, then what was there").toEqual([b, ...was])
       await page.waitForTimeout(700)
       const by = await storedBy(page, before)
       expect([by.days.length, by.days[0]?.[1] - by.days[0]?.[0], by.other], "and it stored what a filing stores: the day's count up by one, nothing else").toEqual([1, 1, []])
+    })
+    // THE SHELF ACROSS A NEW APP (F4, `_leaveShelf`), which until v1.430.6 every Back of this file walked through: now only a step the
+    // router answers does. Mutant rows back-router-files (the roll not filed when the router takes the step) and back-shelf (the shelf not left).
+    if (size.width === 390) test(`a roll played, then Back onto a category's page, which the router answers with a new app: filed once, and Last rolls goes with it (${size.width})`, async ({ page }) => {
+      const { j } = await arrived(page)
+      await markApp(page); await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions", location.href))); await remounted(page)
+      await page.evaluate((path) => (window as W).__neural._readArticle(path, true, true), PAGE); await whole(page, "premise: a place opened from the category")
+      const a = await twoMoves(page, j), was = await shelfNow(page); await page.waitForTimeout(700); const before = await stored(page)
+      await markApp(page); await page.goBack(); await remounted(page); await expect(page).toHaveURL(/\/Positions$/)
+      expect(await shelfNow(page), "the new app's Last rolls holds the roll, once").toEqual([a, ...was])
+      await page.waitForTimeout(700); const by = await storedBy(page, before)
+      expect([by.days.length, by.days[0]?.[1] - by.days[0]?.[0]], "the day's count is up by one").toEqual([1, 1])
     })
     if (size.width !== 1440) test(`from the closed map a node, a roll, Back onto the closed map files it; then two nodes, a roll, Back onto the first node's page files it once (${size.width})`, async ({ page }) => {
       const { j } = await arrived(page)
@@ -525,13 +547,14 @@ for (const size of SIZES) {
       const was = await shelfNow(page)   // a roll that ended in this instance is filed by it (see the journey above)
       await page.waitForTimeout(700)
       let before = await stored(page)
-      await markApp(page); await page.goBack(); await remounted(page)
+      await markApp(page); await page.goBack(); await answered(page)
       await alone(page, "Back onto the closed map is the map alone")
       const held = await shelfNow(page)
       expect(held, "Back onto the closed map: Last rolls holds that roll").toEqual([c, ...was])
       await page.waitForTimeout(700)
       let by = await storedBy(page, before)
       expect([by.days.length, by.days[0]?.[1] - by.days[0]?.[0], by.other], "and it stored what a filing stores: the day's count up by one, nothing else").toEqual([1, 1, []])
+      await raised(page)
       node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn on the closed map").not.toBeNull()
       await press(page, node!)
@@ -547,7 +570,7 @@ for (const size of SIZES) {
       const was2 = await shelfNow(page)
       await page.waitForTimeout(700)
       before = await stored(page)
-      await markApp(page); await page.goBack(); await remounted(page)
+      await markApp(page); await page.goBack(); await answered(page)
       await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && !s.intro && s.address === n2 }, { message: "premise: Back onto the first node's page", timeout: 30000 }).toBe(true)
       expect(await shelfNow(page), "Back onto a node page files the roll, and it is filed once").toEqual([d, ...was2])
       await page.waitForTimeout(700)

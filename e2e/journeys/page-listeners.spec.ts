@@ -10,7 +10,7 @@ import { journey } from "../dsl"
  * alone to keep a dead app: the reading stylesheet's link (spa-preserve, so it outlives its app; its `onload` kept the app,
  * and every app added another link) and the mount glue's `__ngRefs` (every ref every app made, read by nothing).
  *
- * What is read, by real navigation (Quartz's own router to a page, then Back: each mounts a new app):
+ * What is read, by real navigation (Quartz's own router to a page and back: each mounts a new app):
  *   - every listener on document and window that our own scripts added (`/static/neural/app/`, told by the script's address
  *     through CDP), keyed by where it was added (target, type, capture, the handler's code place): never two at one place,
  *     and the same places at the end as at the start (a page's own listeners and Quartz's are not ours, and not counted);
@@ -85,10 +85,11 @@ test.describe("1440x900", () => {
     expect(start.size, "premise: our listeners on document and window are read (a count that ran on nothing would read none)").toBeGreaterThanOrEqual(20)
     expect(await page.evaluate(() => !!(window as W).__neural._reader), "premise: the page's reader is up").toBe(true)
     await page.evaluate(() => { const a = (window as W).__neural; (window as W).__lkApp = new WeakRef(a); (window as W).__lkReader = new WeakRef(a._reader) })
-    for (const step of ["to a page", "Back"] as const) {
+    for (const step of ["to a page", "and back"] as const) {
       await page.evaluate(() => { (window as W).__neural.__lkOld = true })
       if (step === "to a page") await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Side-Control", location.href)))
-      else await page.goBack()
+      // (the browser's Back was the second step until v1.430.6; the app answers that one itself now and mounts nothing, so the router brings it back)
+      else await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Mount", location.href)))
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__lkOld && !!a.nodes && !!a.cam }), { message: `premise: ${step} mounted a new app`, timeout: 30_000 }).toBe(true)
       await page.evaluate(() => (window as W).__neural.advance(3000))
       const now = await ours()
