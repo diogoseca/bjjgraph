@@ -27,6 +27,7 @@ const M = [
   ["news", "intro", FILM, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
   ["told", "intro", FILM, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
+  ["works-overwritten", "intro", MOST, "what the move does is told", "if (this.hit) await this.nap(1500, true);", ""],   // (the place comes with the verdict, v1.433.0)
   ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.end);', ""],
   ["away", "intro", WRONG, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],

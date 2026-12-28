@@ -195,7 +195,10 @@ export class Intro {
     // (caught: the app lands the player in the opponent's attack first, and says so a moment later)
     const sub = a.submissionNode(at), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
     this.caught = caught;
-    if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") this.now("You are " + this.end);
+    if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") {
+      if (this.hit) await this.nap(1500, true);   // the place comes with the verdict (v1.433.0): what worked is read first, while its light travels
+      this.now("You are " + this.end);
+    }
     this.dev.pass(5); await this.nap(500, true); this.stand(true); this.run = false;
     await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : caught ? "caught" : this.hit === false ? "miss" : "hit"]));
   }
@@ -204,9 +207,9 @@ export class Intro {
   mount() {
     const a = this.app, root = this.root = el("div", this.calm ? "ngi-calm" : ""), style = this.style(CSS); root.id = "ng-intro";
     root.setAttribute("role", "region"); root.setAttribute("aria-label", "Introduction");
-    this.live = el("p", "ngi-sr"); this.live.setAttribute("aria-live", "polite");   // in the tree before the first words, or they are often missed
-    this.skip = el("button", "ngi-skip", "Skip"); this.skip.type = "button"; this.skip.setAttribute("aria-label", "Skip the introduction"); this.skip.onclick = () => this.leave("skip");
-    root.append(this.skip, this.live); (a.__ngRoot || document.body).append(root); this.hides = this.style("");
+    const live = this.live = el("p", "ngi-sr"), skip = this.skip = el("button", "ngi-skip", "Skip"); live.setAttribute("aria-live", "polite");   // in the tree before the first words, or they are often missed
+    skip.type = "button"; skip.setAttribute("aria-label", "Skip the introduction"); skip.onclick = () => this.leave("skip");
+    root.append(skip, live); (a.__ngRoot || document.body).append(root); this.hides = this.style("");
     this.undo.push(() => { root.remove(); style.remove(); this.hides.remove(); a._reader?.layout(); });
     a._reader?.layoutNow();   // asked for on an article, whose newcomer has a line above the cards: not under a story (reader.src.js)
     this.dev.stand(true); this.undo.push(() => this.dev.stand(false));

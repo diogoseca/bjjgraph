@@ -25,8 +25,8 @@ import { firstRollDay1 } from "./personas"
  *   - ladderState() @4121 defaults rank to 1 when "bjj-neural-owner:guest:ladder" is absent and never writes
  *     on read; ladderMove(1) @4130 emits ladder_up{rank:next,capped:next===st.rank} and persists
  *     {rank:next}. From baseline rank 1 → ladder_up{rank:2,capped:false}, store == {"rank":2}.
- *   - A submission finish reaches endRound("win") via the ty short-circuit in enterSuccess @4502
- *     / enterSuccessCal @4530 (`if (act.ty === "submissions") { ...; endRound("win", act.t) }`),
+ *   - A submission finish reaches endRound("win") via `enterSuccessCal`'s terminal
+ *     branch (its outcome is game-over),
  *     so the win arrives on the generic path with _beltTest still null.
  *
  * DEDUP (distinct but adjacent — cited per house rails):

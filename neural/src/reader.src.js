@@ -1260,6 +1260,11 @@ class Reader {
     if (key === "videos" && !this.ownsMedia()) return this.mediaHome;
     return tile || this.sections.find(s => s.type === key)?.card;
   }
+  // Said aloud and shown nowhere: emptied first, so that the same words are heard again.
+  say(words) {
+    const live = this.live; live.textContent = "";
+    requestAnimationFrame(() => live.textContent = words);
+  }
   notice(key, tile) {
     const a = this.app, home = this.noticeHome(key, tile), part = this.gameSections.find(s => s.part === key);
     const title = part ? part.title : key === "videos" ? "Video" : this.sections.find(s => s.card === home)?.title;
@@ -1267,8 +1272,7 @@ class Reader {
     if (!home || !title) return;
     // A screen reader hears the plain sentence once, from one live region that is always in the tree; the painted copy is not live.
     const said = title + " hidden. You can show it again in Settings.";
-    this.live.textContent = "";
-    requestAnimationFrame(() => { if (this.live) this.live.textContent = said; });
+    this.say(said);
     const box = element("div", { class: "ng-hidesec-notice", "data-hidesec-notice": key, "data-phase": "on" });
     const line = element("span", { class: "ng-hidesec-line" });
     // SET1: Settings opens on the group that holds this part's switch: the moves and the question card are the roll's, every

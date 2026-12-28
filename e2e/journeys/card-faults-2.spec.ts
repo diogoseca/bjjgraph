@@ -166,11 +166,14 @@ async function heldAfterMove(page: Page, during?: (last: Box) => Promise<void>, 
   expect([s.stands !== was.stands, s.roam, s.played, s.shown], "premise: a new place, the roll under way, no card on the screen").toEqual([true, false, true, 0])
   return { j, letGo, s }
 }
-/** the sum is never ready, and the bound of a landing's wait (1.5 s of the real clock) never comes, until `__sum` gives both back */
-const holdSum = (page: Page) => page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout
+/** the sum is never ready, and the bound of a landing's wait (1.5 s of the real clock, or longer: `_waitForOdds`) never comes, until
+ *  `__sum` gives both back */
+const holdSum = (page: Page) => page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout, wait = a._waitForOdds
   a._odds.ready = a._odds.finish = () => false; w.__bounds = 0
-  w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms === 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
-  w.__sum = () => { Object.assign(a._odds, { ready, finish }); w.setTimeout = timer; a._oddsLanding?.() } })
+  a._waitForOdds = (...x: unknown[]) => {
+    w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms! >= 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
+    try { return wait.apply(a, x) } finally { w.setTimeout = timer } }
+  w.__sum = () => { Object.assign(a._odds, { ready, finish }); delete a._waitForOdds; a._oddsLanding?.() } })
 const waits = async (page: Page, j: W) => {
   await expect.poll(async () => { await j.advance(300); return page.evaluate(() => !!(window as W).__neural._oddsLanding) }, { message: "premise: the landing waits for its win chances", timeout: 45_000, intervals: [20] }).toBe(true)
   expect(await page.evaluate(() => (window as W).__bounds), "premise: the wait's own bound is held back too").toBe(1)
@@ -196,6 +199,7 @@ async function goesOn(page: Page, j: W, was: Awaited<ReturnType<typeof now>>, le
   expect([s.roam, s.address, s.stands, s.states, s.cards], `${what}: the roll is still on, at its place and address`).toEqual([false, was.address, was.stands, was.states, was.cards])
   await letGo(); await until(page, j, false, `${what}: the hand arrives`)
   expect([(await now(page)).roam, (await now(page)).address], `${what}: and the roll with it`).toEqual([false, was.address])
+  await j.handTakesPress()
 }
 
 for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
@@ -217,6 +221,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
   test("a press begun while the hand is held and ended after it does nothing either; the next press on the bare map closes the page, as ever", async ({ page }) => {
     const { j, letGo, s } = await heldAfterMove(page), h = await hand(page, size.touch), at = await firstCard(page)
     expect(at.map, "premise: the press reaches the map behind the hidden card").toBe(true)
+    await j.handTakesPress()   // the hand is held for longer than its first 0.4 s, in which no press counts anyway (`_handNew`)
     await h.down(at)
     await letGo(); await until(page, j, false, "premise: the hand arrives under the press")
     const beats = await page.evaluate(() => (window as W).__neural.beats.length)
@@ -406,6 +411,9 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
     const { j, last } = await waitingAfterMove(page, async (j) => { await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(600) })
     // the article of the new place is laid out while this waits, and came under the press (2 of 40)
     await j.readerLayoutSettled()
+    // the question's own guard against a double click (0.5 s of the real clock) is over, as it is for any player by a verdict; the steps of the
+    // app's clock are quicker than that on a fast machine (1 of 1 red there since the hand comes with the verdict, v1.433.0)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._landTapGuard("land")), { message: "premise: the question's own guard is over" }).toBe(false)
     const up = await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), next = last.t + up
     expect(up, "premise: the pane is scrolled while it waits").toBeGreaterThan(40)
     // the pane stays scrolled while it waits, so some 20 px of the last hand's old place are left to the map, above the article
