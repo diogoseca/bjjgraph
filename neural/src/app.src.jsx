@@ -1402,7 +1402,6 @@ class Component extends DCLogic {
       const R = window.__NEURAL_RIG;
       if (R) for (const t in R) this.rig(t, R[t]);
     } catch (e) { /* a malformed rig must never stop the app booting */ }
-    this._foldG = ngFoldGroup(this);   // before the first frame, and before anything of this visit is stored (fold.src.js)
     this.canvas = this.canvasRef.current;
     this.ctx = this.canvas.getContext("2d");
     // THE LIGHTS' OWN LAYER (MAPL1, v1.417.0; painted at the end of `draw()`): a canvas like the map's, right over it and under
@@ -24548,9 +24547,9 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
-  /** The space above the moves in the group `moves` (fold.src.js): this window's row of the pick, or nothing: today's page. A low window has no
-   *  room for it, and a live catch keeps today's page: its question has a clock and is answered on the first screen. */
-  _fold() { return this._foldG === "moves" && this.H > 500 && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[this.W <= 640 ? "phone" : "pc"]; }
+  /** The space above the moves (fold.src.js): this window's row of the table, or nothing: the page as it was before v1.435.0. A low window has no
+   *  room for it, and a live catch keeps that page: its question has a clock and is answered on the first screen. */
+  _fold() { return this.H > 500 && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[this.W <= 640 ? "phone" : "pc"]; }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;

@@ -2034,12 +2034,6 @@ class Reader {
       if (pin) pin.mh ??= mediaHeight;
       const cardHeight = showCard ? rect(card).height : 0, handHeight = showHand ? rect(row).height : 0;
       const handoff = a._executionDock()?.reader;
-      // the first hand of a new device's first page stands: its draw is told, once (fold.src.js)
-      if (a._foldNew && hold <= 0 && handHeight > 99) {
-        const group = a._foldNew, loaded = !!window.posthog?.__loaded; a._foldNew = 0;
-        // two tabs opened at once can both draw: only the one whose group the device kept tells it, so no device counts in both
-        if (localStorage.getItem("bjj_fold") === group) a.track("neural_fold_drawn", { group, how: "auto", loaded, ...(loaded && { "$feature/fold": group }) }, { send_instantly: true });
-      }
       // Centred on the free area. (Its 10px/16px floor went with CARDWIDTH: every width above is at most the free width less 24.)
       let cardX = free.center - cardWidth / 2, cardY, gameHeight;
       {
