@@ -1838,7 +1838,13 @@ class Reader {
       // v1.253.0 (owner, 2026-11-09): "when it's just a one liner tease it should appear under the choices row" and take "as much width as
       // the choices row does": in columns, under an open Moves row, the asking line is the grid's width; opened, it takes the left column.
       const tease = column && asking && showHand ? grid : column;
-      let [beside, mediaWidth, askStep] = a.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, row, column, tease);
+      // THE GROUP `moves` (fold.src.js, v1.432.0): the video by itself under the moves (`alone`), and the question out of the moves' band, in a
+      // place of its own (`after`). An app from before the test has no `_fold`: today's page.
+      const fold = a._fold?.(), after = fold && fold.ask !== "moves", alone = fold && column && homeMedia && fold.video !== "right";
+      let [beside, mediaWidth, askStep] = a.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, after ? null : row, column, tease);
+      if (after && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
+      if (fold && card) card.style.display = after && asking && fold.ask === "off" ? "none" : "";
+      if (alone) { beside = false; mediaWidth = fold.video === "full" ? grid : Math.min(grid, 640); }
       const mediaLayout = homeMedia ? beside ? "side-by-side" : "stacked" : "none";
       if (game.dataset.mediaLayout !== mediaLayout) game.dataset.mediaLayout = mediaLayout;
       // WIDTH4: on a phone the film takes the grid's box too (WAS the viewport less 32, 4px inside the moves on each side at 390).
@@ -1875,13 +1881,18 @@ class Reader {
       const mediaHeight = homeMedia ? filmHeight() : 0;
       const cardHeight = showCard ? rect(card).height : 0, handHeight = showHand ? rect(row).height : 0;
       const handoff = a._executionDock()?.reader;
+      // the first hand of a new device's first page stands: its draw is told, once (fold.src.js)
+      if (a._foldNew && hold <= 0 && handHeight > 99) {
+        const group = a._foldNew, loaded = !!window.posthog?.__loaded; a._foldNew = 0;
+        a.track("neural_fold_drawn", { group, how: "auto", loaded, ...(loaded && { "$feature/fold": group }) }, { send_instantly: true });
+      }
       // Centred on the free area. (Its 10px/16px floor went with CARDWIDTH: every width above is at most the free width less 24.)
       let cardX = free.center - cardWidth / 2, cardY, gameHeight;
       {
         // D-338 (owner): Video, Moves, Questions, then the article, under the node band.
         // No header names a part; a closed one keeps its place as its label. An escape's
         // handoff keeps the hand's clicked rectangle, and the card below it stays put too.
-        const left = free.center - width / 2, step = deck ? 16 : a.isMobile() ? 8 : 12;
+        const left = free.center - width / 2, step = deck || fold ? 16 : a.isMobile() ? 8 : 12;
         const label = part => this.gameSections.find(s => s.part === part).card;
         // D-368: Moves follow the node band at the parts' own step (it used to sit under the lifted Videos
         // card): a zoomed roll-start pair reaches the band's edge, so 6px left camera-continuity no 2px clearance.
@@ -1914,7 +1925,10 @@ class Reader {
         // dropped the catch from `follows`, that test IS the closed-card film line's below (`!showCard`), so the two always fired
         // together; the later one moved the film under the label and the first left its height behind, above the label: 240px at
         // 390x844, 311px at 574x760, the film's height plus 20. It was the only thing the line did. Pinned by card-close-gap.spec.ts.
-        const follows = homeMedia && !beside && showCard;
+        const follows = homeMedia && !beside && showCard, filmTop = y;
+        let reach = 0;
+        // the group `moves`: the video under the moves, and the question's place under it
+        if (after && homeMedia) { position(home, column && !alone ? free.center + 12 : free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + (cardHeight || rect(label("card")).height ? step : 0); }
         if (pin) y = pin.cardY || (pin.cardY = y);
         cardY = y;
         if (column) cardX = free.center - grid / 2 + arrowLanes / 2;
@@ -1928,7 +1942,16 @@ class Reader {
         if (showCard) y += cardHeight + 3 * (a._landStackEl?.childElementCount || 0);
         else if (!label("card").hidden) { position(label("card"), free.center - grid / 2, y, grid); y += rect(label("card")).height; }
         if (questionFirst) { y += step; placeHand(); y -= step; }
-        if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
+        if (after) {
+          // An open question is as wide as one column, and the article goes on beside it from where it stood while it asked. With no question
+          // to show, a video in the right column has the article beside it.
+          if (column && cardHeight) {
+            if (asking) this.teaseDrop = [card, y - cardY];
+            const from = cardY + (this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0);
+            reach = from - y; y = from;
+          } else if (column && !alone) { y = filmTop; reach = mediaHeight; }
+        }
+        else if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
         else if (homeMedia && !showCard && !beside) {
           // The step after Moves is already in y; a painted label adds its own. None painted (the index carries it, or no card yet
           // on this landing), the film takes the place the label would: one step under Moves, never two.
@@ -1938,8 +1961,7 @@ class Reader {
         // U104: the film's cell. An asking question is a line in the Moves band, whose padding the row gives back as it opens, so
         // the film starts where the open card will, and taking the question up moves it nowhere. `reach` is how far the taller
         // cell runs past the shorter one, and each column carries on under its own.
-        let reach = 0;
-        if (column) {
+        if (column && !alone && !after) {
           // A closed question leaves its label, a row across the grid, so both cells start under it; from cardY the right column
           // ran up over the label and took its reopening press (D-338, at 1,024 to 1,349px, where no index sits beside it).
           // #346's review (finding 3): the asking line sits in the Moves band only while Moves is open (placeHand), so only then does

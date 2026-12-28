@@ -1394,6 +1394,7 @@ class Component extends DCLogic {
       const R = window.__NEURAL_RIG;
       if (R) for (const t in R) this.rig(t, R[t]);
     } catch (e) { /* a malformed rig must never stop the app booting */ }
+    this._foldG = ngFoldGroup(this);   // before the first frame, and before anything of this visit is stored (fold.src.js)
     this.canvas = this.canvasRef.current;
     this.ctx = this.canvas.getContext("2d");
     // THE LIGHTS' OWN LAYER (MAPL1, v1.417.0; painted at the end of `draw()`): a canvas like the map's, right over it and under
@@ -5828,11 +5829,11 @@ class Component extends DCLogic {
   }
   // The page owns SDK initialization/consent; callers own their property schema.
   // Keyless builds install no SDK. Never initialize it or opt a visitor in here.
-  track(event, props) {
+  track(event, props, options) {
     try {
       const ph = window.posthog;
       if (!ph || typeof ph.capture !== "function" || ph.has_opted_out_capturing?.() === true) return;
-      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}));
+      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}), options);
     } catch (e) { /* analytics must never break the app */ }
   }
   /** Deliberate browsing only: call at an input boundary, BEFORE navigation changes focus.
@@ -24534,6 +24535,9 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
+  /** The space above the moves in the group `moves` (fold.src.js): this window's row of the pick, or null for today's page. A low window has no
+   *  room for it, and a live catch keeps today's page: its question has a clock and is answered on the first screen. */
+  _fold() { return this._foldG === "moves" && this.H > 500 && !(this._defensePressure && this._layerOn("card")) ? NG_FOLD[this.W > 640 ? "pc" : "phone"] : null; }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24549,8 +24553,10 @@ class Component extends DCLogic {
     // the window's bottom if that is higher, and never below the old 144. It reads the window alone, never a card, so nothing moves
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
-    const height = this.H > 500 ? this.W <= 640 ? this._phoneCatch() ? this.H < 700 ? 80 : 144 : 186
+    let height = this.H > 500 ? this.W <= 640 ? this._phoneCatch() ? this.H < 700 ? 80 : 144 : 186
       : Math.max(144, Math.min(Math.round(this.H / 2), this.H - NG_LIVE_ANSWER_ROOM) - own) : 64;
+    // the group `moves`: all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
+    const f = this._fold(); if (f) height = Math.max(height, this.H - f.peek - NG_FOLD_HAND - own);
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender
