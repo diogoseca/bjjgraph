@@ -1526,10 +1526,9 @@ class Reader {
     // Home and PageUp never move the view down (D5-S2: at arrival the reader sits above the card).
     // Under the window's edge (it comes after the video, v1.435.0) PageDown turns one page and stops at it: it went there at once, past what nobody
     // had seen. And from its top edge PageUp and Home go on up: the moves and the video stand there.
-    const top = this.root.scrollTop, start = Math.max(0, card.offsetTop - 6), end = Math.max(start, card.offsetTop + card.offsetHeight + 12 - this.root.clientHeight);
-    const page = this.root.clientHeight, step = page * .85, above = top <= start;
-    this.root.scrollTop = event.key === "Home" ? above ? 0 : start : event.key === "End" ? end : event.key === "PageUp" ? Math.max(above ? 0 : start, top - step)
-      : card.offsetTop > top + page - 44 ? Math.min(start, top + step) : Math.max(start, Math.min(end, top + step));
+    const { root } = this, top = root.scrollTop, page = root.clientHeight, step = page * .85, at = card.offsetTop, start = Math.max(0, at - 6), end = Math.max(start, at + card.offsetHeight + 12 - page), up = top > start ? start : 0;
+    root.scrollTop = event.key === "Home" ? up : event.key === "End" ? end : event.key === "PageUp" ? Math.max(up, top - step)
+      : at > top + page - 44 ? Math.min(start, top + step) : Math.max(start, Math.min(end, top + step));
     event.preventDefault();
     return true;
   }
@@ -2084,13 +2083,13 @@ class Reader {
         // landing (it already did in a catch, so the answers stay on screen).
         // CARDGAP1 (owner, 2026-11-11, v1.256.3): "this big ass space between sections where the landcard used to be". A film-first
         // line stood here, `homeMedia && !beside && !follows`: placed the film, then `y += mediaHeight + 12`. Since U52 b (v1.241.0)
-        // dropped the catch from `follows`, that test IS the closed-card film line's below (`!showCard`), so the two always fired
+        // dropped the catch from `follows`, that test was the closed-card film line's below (`!showCard`), so the two always fired
         // together; the later one moved the film under the label and the first left its height behind, above the label: 240px at
         // 390x844, 311px at 574x760, the film's height plus 20. It was the only thing the line did. Pinned by card-close-gap.spec.ts.
-        const follows = homeMedia && !beside && showCard, filmTop = y;
         let reach = 0;
+        const placeFilm = () => { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; };
         // the video under the moves, and the question's place under it
-        if (fold && homeMedia) { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + (cardHeight || rect(label("card")).height ? step : 0); }
+        if (fold && homeMedia) { placeFilm(); if (cardHeight || rect(label("card")).height) y += step; }
         if (pin) y = pin.cardY || (pin.cardY = y);
         cardY = y;
         if (column) cardX = free.center - grid / 2 + arrowLanes / 2;
@@ -2113,12 +2112,11 @@ class Reader {
             reach = from - y; y = from;
           }
         }
-        else if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
-        else if (homeMedia && !showCard && !beside) {
-          // The step after Moves is already in y; a painted label adds its own. None painted (the index carries it, or no card yet
+        else if (homeMedia && !beside) {
+          // The step after Moves is already in y; a shown question, or a painted label, adds its own. None painted (the index carries it, or no card yet
           // on this landing), the film takes the place the label would: one step under Moves, never two.
-          const lead = rect(label("card")).height ? step : 0;
-          position(home, free.center - mediaWidth / 2, y + lead, mediaWidth); y += lead + mediaHeight;
+          if (showCard || rect(label("card")).height) y += step;
+          placeFilm();
         }
         // U104: the film's cell. An asking question is a line in the Moves band, whose padding the row gives back as it opens, so
         // the film starts where the open card will, and taking the question up moves it nowhere. `reach` is how far the taller
@@ -2149,7 +2147,7 @@ class Reader {
       // (D-501: that reloads a player), so what belongs to the question does, and only when the page's order changes.
       let last = home;
       for (const el of [card, this.gameSections[1].card, a._landStackEl, a._landNavEl]) if (el && el.parentElement === game) {
-        if (fold ? !stands(last, el) : stands(home, el)) { if (fold) last.after(el); else home.before(el); }
+        if (fold !== stands(fold ? last : home, el)) { if (fold) last.after(el); else home.before(el); }
         last = el;
       }
       const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;

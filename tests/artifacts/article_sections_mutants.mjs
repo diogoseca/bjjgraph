@@ -293,7 +293,7 @@ const mutants = [
   // D-352 (Delta 6): S2's media-home pin, the ready-means-laid-out fix, and N2's two gated D-347 fixes.
   ['d352-film-over-pin', 'reading-media-placement.spec.ts', '390px a film chunk landing after 2.6s', s => replace(s, 'homeMedia = homeMedia && !pin.hid && this.media === pin.film && h <= pin.mh;', 'homeMedia = homeMedia;')],
   ['d352-ready-before-layout', 'systems-surface.spec.ts', 'D-352: a reference page says ready only once', s => replace(s, '      // out of the game\'s header row; a frame later, a click aimed at "ready" hit the map instead.\n      this.layoutNow();\n', '      // out of the game\'s header row; a frame later, a click aimed at "ready" hit the map instead.\n')],
-  ['d352-home-clamp-lost', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'event.key === "Home" ? above ? 0 : start :', 'event.key === "Home" ? start :')],
+  ['d352-home-clamp-lost', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'event.key === "Home" ? up :', 'event.key === "Home" ? start :')],
   ['d352-hand-after-questions', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);', 'if (key === "hand") this.gameSections[1].card.after(el); else home.before(el);')],
   // D-353 (Delta 7 B1): a play settles the pin, as grading does.
   ['d353-play-keeps-pin', 'defending-landing.spec.ts', 'D-353: playing the pinned film', s => replace(s, '      if (name === "expandClip") this._readerPin = null;\n', '')],
@@ -615,7 +615,7 @@ const mutants = [
   // SET1 (v1.295.3): the film's switch is the Video row under Articles (one switch for both); retargeted onto its write, name-free.
   ['hidesec2-dead-switch', hidesec, 'the Video row under Articles is the one switch', s => s, null, t => replace(t, 'this.set("readerSection."+', 'this.set("landFilmX"+')],
   // CARDGAP1 (v1.256.3, run by hand there): the deleted film-first line back. Red at "one step under Moves" wherever the stage stacks.
-  ['cardgap-film-first-line', 'card-close-gap.spec.ts', '390x844 by mouse', s => replace(s, '        const follows = homeMedia && !beside && showCard, filmTop = y;\n', '        const follows = homeMedia && !beside && showCard, filmTop = y;\n        if (homeMedia && !beside && !follows) { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + 12; }\n')],
+  ['cardgap-film-first-line', 'card-close-gap.spec.ts', '390x844 by mouse', s => replace(s, '        let reach = 0;\n', '        let reach = 0;\n        if (homeMedia && !beside && !showCard) { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + 12; }\n')],
   ['hidesec2-card-close-keeps-pin', 'card-close-gap.spec.ts', 'a pinned landing', s => replace(s, '    if (result && name === "card" && on === false) this._readerPin = null;\n', '')],
   ['hidesec2-roam-keeps-message', hidesec, 'free roam takes a standing message.*1440', s => replace(s, '  if (putAway) app._putReaderAway = function (away) { if (away) reader.dropNotices(); return putAway.apply(this, arguments); };\n', '')],
   // #372's review: one control per fix (D1 to D6) and per branch it found uncovered (the key's Undo focus and focus hold, the raised

@@ -30233,4 +30233,12 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 
 **What follows from the order.** Tab, a screen reader and the contents list meet the parts as they stand: moves, video, question, article; where the question stands under the moves, in that order. The video's element never moves (that would reload a player), so the question's do. PageDown went to the question from the first screen on, and would have jumped there over the video: it turns one page and stops at the question, and from the question's top Home and PageUp go on up. "Answer for Points" opens the answers into view in every window, not only on a phone under 844 px: the line stands wherever the player has scrolled it, mostly low.
 
-**Tests.** `e2e/journeys/fold.spec.ts` (its control is the page a low window has), `tests/fold.test.mjs` with `tests/artifacts/fold_mutants.mjs`, rows `fold-*`.
+**What stands still.** The video now lies over the question and the text, and changes its height with the width and with its file's arrival, so what is read is held against it: the article's line from the window's upper third on (opening the drawer at 1152 took it up 207 px), an open question while its text is in the pane (34 px at 1440 with the drawer; 600 px down, out of the window, for a video that came late). Not at the 46 px that look out before a new place has its video: held there, the place came scrolled down by the video's height.
+
+**When a question counts as seen.** 60 px of its card on the screen, not 44: a page without a video shows 46 at arrival, its text cut off, and the clock ran. A letter key asks the same.
+
+**A second press.** Taking a question up scrolls the page to it, so a link of the article can come under a double click's second press: the article waits as long as the map does (`_landTapGuard`).
+
+**What it costs.** With the video across both columns the article's two columns end further apart at their foot (36 move pages at 1440: median 119 px, now 217).
+
+**Tests.** `e2e/journeys/fold.spec.ts` (its control is the page a low window has), `tests/fold.test.mjs` with `tests/artifacts/fold_mutants.mjs`, rows `fold-*`. The journeys that measured from the old order have their new places, each with the reason beside it; where a press is what a test is about, it scrolls there by the wheel or a finger first (`j.scrollTo`, `j.toArticle`).

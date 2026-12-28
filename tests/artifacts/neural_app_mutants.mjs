@@ -1238,7 +1238,7 @@ export const controls = [
   ['fold-steps-of-today', 'fold.spec.ts', 'a question put away: its message',
     [['x=U||$?16:', 'x=U?16:']], 'with no question the video looks out as far', null, 'reader.js'],
   ['fold-question-on-the-video', 'fold.spec.ts', '1280x800 the map, the moves and the video.s edge',
-    [['k+=ht+(at||S(I("card")).height?x:0)', '0']], 'the question comes after the video', null, 'reader.js'],
+    [['v+=gt};C&&W&&(at(),(ot||k(I("card")).height)&&', 'v+=gt};C&&W&&(at(),v-=gt,0&&']], 'the question comes after the video', null, 'reader.js'],
   ['fold-article-under-the-open-question', 'fold.spec.ts', '1280x800 a question taken up',
     [[':0);bt=P-k,k=P}}', ':0);bt=0*P}}']], 'the article beside it stays where it was', null, 'reader.js'],
   ['fold-line-without-its-width', 'fold.spec.ts', '1280x800 the map, the moves and the video.s edge',
@@ -1291,7 +1291,7 @@ export const controls = [
   ['fold-paging-jumps-to-the-question', 'fold.spec.ts', 'the paging keys turn the pages.*390x631',
     [['?Math.min(o,n+c):Math.max(o,Math.min(a,n+c))', '?o:Math.max(o,Math.min(a,n+c))']], 'a page at a time', null, 'reader.js'],
   ['fold-paging-stuck-at-the-question', 'fold.spec.ts', 'the paging keys turn the pages.*1280x800',
-    [['Math.max(d?0:o,n-c)', 'Math.max(o,n-c)']], 'from there PageUp goes on up', null, 'reader.js'],
+    [['.offsetHeight+12-a),y=o>h?h:0', '.offsetHeight+12-a),y=h']], 'from there PageUp goes on up', null, 'reader.js'],
   // THE LINE ABOVE THE CARDS (v1.434.0; first-line.spec.ts): whose it is, where it stands, what it says
   ['first-line-after-the-first-move', 'first-line.spec.ts', '1440x900 a new device reads one line',
     [['&&!s.commit&&!s.escape', '&&!s.escape']], "the next visit is today's page", null, 'reader.js'],
