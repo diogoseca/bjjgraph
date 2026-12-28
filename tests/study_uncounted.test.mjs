@@ -73,7 +73,7 @@ for (const frame of ["gi", "nogi"]) {
       playerRole: "top", currentPos: 0, prep: {}, _sharp: {}, _giMode: frame, aiSkill: 0, _qMod: 0, _combo: 0, flashcards: { decks: {} } });
     a.ingest(structuredClone(raw));
     a.rng = (tag) => { throw new Error("a study drew " + tag); };
-    let played = null; a.enterSuccessCal = (opt, out) => { played = out; }; a.enterSuccess = () => { played = "legacy"; };
+    let played = null; a.enterSuccessCal = (opt, out) => { played = out || "legacy"; };
     let canon = 0, listing = 0, finishes = 0, legacy = 0;
     const wrong = [];
     for (const n of a.nodes) {

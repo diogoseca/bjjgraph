@@ -30124,3 +30124,21 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 **What else moves.** The library ends the page before with each page view (`$prev_pageview_duration`), so the time on a page is that page's own and no longer the whole visit's. `$pageleave` stays one, at the end of the visit. The two scripts that rank pages by page views read the pages opened in the app as well now.
 
 **Tests.** `tests/page_views.test.mjs` (three of eight red before) and `e2e/journeys/page-views.spec.ts`: search, a link in the text, a place on the map and a system each exactly one, with the address and title of the page opened; the first page, a roll begun at another place and a roll of three moves none. Rows `page-view-*`.
+
+## v1.433.0 — The next cards come at the verdict (28 Dec 2026)
+
+**Found by pressing today's app.** After a move that landed, the needle stopped, the verdict was said, and then a second light travelled from the move to the place, rested, and only then the next cards came: 3.3 s after the verdict for the Pendulum Sweep. The light goes 175 of the map's units a second, so over the 1,110 moves dealt it is 0.6 s on its way at least, 1.6 s for the median and 4.6 s for one in ten, with 0.9 s of holding and resting on top. On a device that draws under 20 pictures a second the light crawls, and the cards waited for that too: 10.0 s after the verdict at 6 pictures a second (now 1.7 s).
+
+**The verdict ends the exchange** (`_moveLands`). The place is yours as the needle stops, so `enterLand(false)` runs there and its cards, film and article come in the order they had, pressable at once. Nothing before the verdict changes: light, needle, odds and dice. Three whole rolls were played on both builds with the same dice, seven landings of yours among them: the same 86 draws in the same order.
+
+**The light still travels, and nobody waits for it.** It is one of the landing's own lights (`ripples`) now. A press on a new card brings it home from where it is in 0.3 s (`clearTimers`), before the next one sets out at 0.38 s: no light is cut off or left lying, and the camera's steps are no longer than they were. "Transition lands" stands about as long as before, unless another line is written or the player goes elsewhere (`clearExecution`). `_legTime` is the one place that says how long a light takes.
+
+**What the second light had hidden.** Its time was when the landing's files came in. They are asked for as the needle sets off now, 1.08 s before the verdict (`_askLanding`). Where a move lands is drawn at the verdict only, so the first landing of its table is asked for: right for 96 of 100 landings. On the real clock a card takes a press 0.2 to 0.7 s after the verdict (3.6 to 3.9 s before), and 0.9 s after it with every file 4 s late.
+
+**Case by case.** Changed: a move that lands, also in a submission of yours and in a capstone (whose "moves left" no longer writes over the move's own line); a study (the opponent Off), which has no needle: its cards come as the move lands; reduced motion: no light, the cards at once. As they were: the round's last move (the light travels and the round ends), a finish, a loss, entering a submission, a miss, a counter, the opponent's turn, an escape, a page opened with no move before it.
+
+**The introduction** says "Your ... works" and then "You are in ... now". With the place there at the verdict both fell into one instant and the first was never seen, so it stands 1.5 s, about the light's own way.
+
+**Tests.** `e2e/journeys/cards-at-the-verdict.spec.ts`, on the app's own clock: within 0.2 s of the verdict on a phone and a computer, in a study and with reduced motion (3.3 s before); three quick presses, going elsewhere, the round's last move; a capstone in `content-capstone.spec.ts`. `tests/landing_file_ahead.test.mjs` over every dealt move. Rows `verdict-*`, `works-overwritten` and in `landing_file_mutants.mjs`.
+
+**Payload.** @@PAYLOAD@@

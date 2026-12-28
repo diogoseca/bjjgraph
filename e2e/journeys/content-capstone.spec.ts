@@ -229,6 +229,28 @@ test.describe("Content capstones", () => {
     );
   });
 
+  test("a capstone's move that lands: its next cards come with the verdict (v1.433.0), and the line is the move's", async ({ page }) => {
+    const j = journey(page);
+    await j.boot("/", { initialState: capstoneReadyBlob() });
+    await j.land("Mount Top");
+    await openTrack(page);
+    await page.locator(`[data-capstone="${WHITE.id}"] button`).click();
+    await j.advanceUntil("belt_test_start", 20000);
+    await awaitCapstoneHand(j);
+    const move = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => !o.threat && o.node.ty === "transitions").node.t);
+    await j.rig("resolve", [0]); await j.rig("outcome", Array(9).fill(0));
+    await j.pick(move);
+    const read = () => page.evaluate(() => {
+      const a = (window as any).__neural, line = a.evRef.current, at = (b: string) => a.beats.filter((x: any) => x.beat === b).pop()?.t ?? null;
+      return { live: !!a._beltTest, moves: a.moveCount, now: a.now, verdict: at("sweep_land"), hand: a.optionIdxs.length > 0 && !a._execution, line: line.style.opacity === "0" ? "" : line.textContent };
+    });
+    let s = await read();
+    for (let i = 0; i < 300 && !(s.moves === 1 && s.hand); i += 1) { await j.advance(40); await page.waitForTimeout(8); s = await read(); }
+    expect([s.live, s.moves, s.hand], "premise: the capstone goes on, one move landed, its hand dealt").toEqual([true, 1, true]);
+    expect(s.now - s.verdict, "s from the verdict to the next hand").toBeLessThan(0.2);
+    expect(s.line, "what the move did is said, not how many are left").toContain("Transition lands");
+  });
+
   test("the capstone opponent only submits with the selected track vocabulary", async ({
     page,
   }) => {

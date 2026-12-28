@@ -759,6 +759,10 @@ class Component extends DCLogic {
     this._chainEnd(false);   // OPP1: every way elsewhere ends the opponent's chain (its lifters, `_chainOn`)
     this._chainBackTo = null;
     if (this._rewardAfter != null) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
+    // A LANDING'S LIGHTS THAT ARE STILL ON THEIR WAY (`ripples`; the light of the move that landed can take seconds, `_moveLands`) HURRY HOME
+    // from where they are, in 0.3 s: at a press the last one is there as the next sets out from that place (0.38 s, the hold in
+    // `updateTravel`). One light after the other, none cut off, none left lying (v1.433.0)
+    for (const r of this.ripples || []) { const f = 0.3 / (r.t0 + r.dur - this.now); if (f > 0 && f < 1) { r.t0 = this.now - (this.now - r.t0) * f; r.dur *= f; } }
     (this._timers || []).forEach((t) => { if (t.id) clearTimeout(t.id); }); this._timers = []; this._retireCamOpen(); this._camOpenManual = this._ownSeat() && this._camOpenManual;
     if (this.endZoom) { this.endZoom = false; this.hideCenter(); if (this.evRef.current) this.evRef.current.style.opacity = "0"; }
   }
@@ -2746,6 +2750,11 @@ class Component extends DCLogic {
     const ay = ly(a), by = ly(b);
     return { x: a.x + (b.x - a.x) * tt, y: ay + (by - ay) * tt, col: this.lerpCol(this._mapColor(a), this._mapColor(b), tt) };
   }
+  /** How long the light takes from one node to another, in seconds: 175 of the map's units a second, 0.6 s at least, `cap` at most. */
+  _legTime(i, k, cap) {
+    const a = this.nodes[i], b = this.nodes[k];
+    return Math.max(0.6, Math.min(cap || 99, Math.hypot(b.x - a.x, b.y - a.y) / 175)) / this.cfg().signalSpeed;
+  }
   updateTravel(dt) {
     const p = this.pulse; if (!p || p.done) return;
     // edge anticipation: hold the pulse for a beat while the chosen edge tenses
@@ -2753,14 +2762,9 @@ class Component extends DCLogic {
       const h = this.headPos(); this.camFocus = { x: h.x, y: h.y }; this._live("travel"); return;   // the edge tenses on the wall clock, paused or not
     }
     if (dt > 0) this._live("travel");   // a pulse that runs (a held one stands where it is)
-    const speedMul = this.cfg().signalSpeed;
-    const speed = 175 * speedMul;
-    const minSegTime = 0.6 / speedMul;
     let advance = dt, guard = 0;
     while (advance > 0 && p.seg < p.path.length - 1 && guard++ < 40) {
-      const a = this.nodes[p.path[p.seg]], b = this.nodes[p.path[p.seg + 1]];
-      const segLen = Math.hypot(b.x - a.x, b.y - a.y) || 1;
-      const segTime = Math.max(minSegTime, p.cap ? Math.min(p.cap / speedMul, segLen / speed) : segLen / speed);
+      const segTime = this._legTime(p.path[p.seg], p.path[p.seg + 1], p.cap);
       const left = (1 - p.t) * segTime;
       if (advance >= left) {
         advance -= left; p.t = 0;
@@ -22789,17 +22793,18 @@ class Component extends DCLogic {
   startLandRipple(centerIdx, neighborIdxs) {
     if (!this.nodes[centerIdx]) return;
     const to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion();
-    this.ripples = still ? [] : to.map((b, i) => ({ a: centerIdx, b, t0: this.now + i * Math.min(0.04, 0.2 / (to.length - 1)), dur: 0.5, done: false }));
     if (still) for (const i of to) this.flare(i, 0, 1);
-    else this._wayT = this.now + 0.6;
+    else {   // (beside the light that is still on its way here from the move that landed: `_moveLands`)
+      this.ripples = (this.ripples || []).filter((r) => r.k).concat(to.map((b, i) => ({ a: centerIdx, b, t0: this.now + i * Math.min(0.04, 0.2 / (to.length - 1)), dur: 0.5 })));
+      this._wayT = this.now + 0.6;
+    }
   }
   updateRipples() {
-    if (!this.ripples || !this.ripples.length) return;
+    if (!this.ripples?.length) return;
     for (const r of this.ripples) {
-      if (!r.done && this.now >= r.t0 + r.dur) { r.done = true; this.flare(r.b, 0, 1); }
+      if (!r.done && this.now >= r.t0 + r.dur) { r.done = true; this.flare(r.b, r.k, 1); }
     }
-    const last = this.ripples[this.ripples.length - 1];
-    if (this.now - (last.t0 + last.dur) > 1.9) this.ripples = []; else this._live("ripple");
+    if (this.ripples.every((r) => this.now - r.t0 - r.dur > 1.9)) this.ripples = []; else this._live("ripple");
   }
   enterLand(first, arriving = false, catchArrival = null) {
     if (catchArrival && catchArrival.journey !== this._journeyId) return;
@@ -22856,7 +22861,8 @@ class Component extends DCLogic {
     this._qMod = 0; // a new arrival forgives the last exchange's wrong answer
     this.fx("land", { position: pos ? pos.t : null, first: !!first });
     if (!first) this.decaySharp(); // sharpness fades as the roll moves on
-    if (this._beltTest) this.setEvent("Content capstone", Math.max(0, (this.maxMoves || 0) - (this.moveCount || 0)) + " moves left", "info");
+    // (not over the line of a move that lands this very moment, `_moveLands`)
+    if (this._beltTest && this._chainSaidAt !== this.now) this.setEvent("Content capstone", Math.max(0, (this.maxMoves || 0) - (this.moveCount || 0)) + " moves left", "info");
     // a staged EXCHANGE keeps the CHOSEN node as the focus: the graph names the technique the
     // card is about, and the camera holds it (v1.132.0) — everything else is the seat's landing
     this._chainEnd();   // OPP1: the landing is a moment he can act
@@ -23485,8 +23491,9 @@ class Component extends DCLogic {
   }
   // Lifters: hand teardown, arrival, opponent handoff/defense, reset/restage and unmount.
   // The status never preserves a pick closure, live hand or stale worker-owned card.
+  // (Or the line of a move that has landed, which outlives it by its light's way: `_moveLands`. Whoever goes elsewhere takes it along.)
   clearExecution() {
-    const ex = this._execution; if (!ex) return;
+    const ex = this._execution || this._evExecution; if (!ex) return;
     this._execution = null;
     // D-326: the held reward shows once the move lands. A microtask, so a
     // startExecution that clears its predecessor keeps holding it.
@@ -23580,6 +23587,7 @@ class Component extends DCLogic {
     //   you act       -> "You go for Y"         + graph "ATTACKING Y"
     this.executionEvent("You go for", act.t, "info", "executing");
     this.activeMove = { idx: opt.idx, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
+    if (this._studyRoll) this._askLanding(opt);   // it will land (`_studyLand`)
     // v1.134.0 (owner): committing the technique you are already STANDING ON must not rewind the
     // camera to its origin and travel back — the execution happens here, in place.
     this.startTravel(opt.idx === this.focusIdx ? [opt.idx, opt.idx] : [this.currentPos, opt.idx], () => {
@@ -23836,6 +23844,14 @@ class Component extends DCLogic {
   // ── P3 impact contrast: commit → 0.38s hold → 0.7s needle sweep vs a band sized to
   // moveChance → detonation (in band) or 90ms hit-stop + recoil (out). The resolve draw
   // happens at sweep start, so the needle's landing IS the verdict — no second dice roll. ──
+  /** THE PLACE A MOVE LANDS IN IS ASKED FOR AS SOON AS IT IS KNOWN TO LAND (v1.433.0): as the needle sets off, 1.08 s before the verdict its
+   *  cards come with (they used to have the second light's whole way for it, `_moveLands`); for a study, which always lands, at the press.
+   *  WHERE is drawn at the verdict only, so this asks for the first landing of its table: the only one for 961 of the 1,110 moves dealt, and
+   *  96 of 100 landings. Any other is asked for as it lands. A finish, and the round's last move, land nowhere. */
+  _askLanding(opt) {
+    const act = this._actOf(opt);
+    if (act.ty !== "submissions" && (this._studyRoll || this.moveCount + 1 < this.maxMoves)) this._askOnTheWay(this._tableLanding(act, this.playerRole, opt.idx, this.currentPos));
+  }
   tensionSweep(opt) {
     if (this._studyRoll) { this._studyLand(opt); return; }   // OFF1: a study rolls no dice (no needle, no `resolve` draw)
     const act = this._actOf(opt);
@@ -23844,6 +23860,7 @@ class Component extends DCLogic {
     if (odds) { const pct = Math.round(chance * 100); odds.textContent = pct + "%"; odds.style.color = this.choiceOddsColor(pct, false); }
     const roll = this.rng("resolve");
     const success = roll < chance;
+    if (success) this._askLanding(opt);
     this.fx("sweep_start", { technique: act.t, band: Math.round(chance * 100) });
     const sweep = this._sweep = { idx: opt.idx, t0: this.now, hold: 0.38, dur: 0.7, band: chance, roll: roll };
     sweep.timer = this.after(1.08, () => {
@@ -23869,7 +23886,7 @@ class Component extends DCLogic {
     this.flare(opt.idx);
     const rows = ((act.cal && act.cal.outcomes) || []).filter((o) => o.result === "success");
     const out = rows.find((o) => o.to !== "game-over") || rows[0] || null;
-    return out ? this.enterSuccessCal(opt, out) : this.enterSuccess(opt);
+    return this.enterSuccessCal(opt, out);
   }
   // ── A STUDY ENDS QUIETLY ON A FINISH (OFF1; U218 b, point 2: "lands, shows its page and cards, and ends the roll quietly:
   // 'You finish with X'. Not a win"). None of `endRound`: no verdict, no ladder, no victory cascade or slow motion, no
@@ -23931,29 +23948,37 @@ class Component extends DCLogic {
     // has already moved, skips consecutive duplicates, and is not reached at all on a
     // stay-put miss. See _noteFlow.
     this._noteFlow(act, success);
-    if (!out) { return success ? this.enterSuccess(opt) : this.enterFail(opt); }  // no cal -> legacy path
-    return success ? this.enterSuccessCal(opt, out) : this.enterFailCal(opt, out);
+    return success ? this.enterSuccessCal(opt, out) : out ? this.enterFailCal(opt, out) : this.enterFail(opt);   // (no cal -> no outcome)
   }
 
-  enterSuccess(opt) {
-    const act = this.nodes[opt.idx];
-    this.fx("impact_success", { technique: act.t });
-    const dest = opt.res >= 0 ? opt.res : this.currentPos;
-    if (act.ty === "submissions") {
-      this.flare(opt.idx);
-      if (this._studyRoll) { this._studyFinish(act.t, opt.idx); return; }   // OFF1: a study's finish is quiet
-      this.endRound("win", act.t, opt.idx);   // the finishing node, for the film (see endRound)
-      return;
-    }
+  /** THE VERDICT ENDS THE EXCHANGE (v1.433.0): your move landed, so the place is yours and its hand comes as the needle stops, pressable
+   *  at once. Until then a second light travelled on from the move to the place, rested, and only then the cards came: 1.5 s after the
+   *  verdict at least, 2.5 s for the median move and over 5 s for one in ten (the light goes 175 of the map's units a second), and
+   *  longer still where a device draws under 20 pictures a second, for the light then crawls. Found by pressing today's app.
+   *  THE LIGHT STILL TRAVELS, over a map that is already the landing's, and nobody waits for it: it is one of the landing's own lights
+   *  (`ripples`), so the map has its names, its mark and its camera from the first frame. The next press brings it home
+   *  (`clearTimers`). Reduced motion: none. The line "Transition lands" stays for as long as it stood before.
+   *  THE ROUND'S LAST MOVE has no hand to bring: its light travels and the round ends, as ever. */
+  _moveLands(opt, dest, role) {
+    const act = this.nodes[opt.idx], way = [opt.idx, dest];
     this.executionEvent("Transition lands", act.t, "good", "landed");
-    this.startTravel([opt.idx, dest], () => {
+    const there = () => {
       const before = this.myVal(this.nodes[this.currentPos]);
-      this.applyRoleByAction(act.t, act.ty, true);
+      if (role) this.playerRole = role; else this.applyRoleByAction(act.t, act.ty, true);
       this.flashFx(this.myVal(this.nodes[dest]) - before);
       this.currentPos = dest; this.moveCount++; this._lastActor = "you";
-      if (!this._studyRoll && this.moveCount >= this.maxMoves) this.after(0.8, () => this.endRound("reset"));   // OFF1: a study has no budget
-      else this.after(0.5, () => this.enterLand(false));
-    });
+    };
+    if (!this._studyRoll && this.moveCount + 1 >= this.maxMoves) {   // OFF1: a study has no budget
+      this.startTravel(way, () => { there(); this.after(0.8, () => this.endRound("reset")); });
+      return;
+    }
+    there();
+    const dur = this._legTime(...way);
+    if (!this._reducedMotion()) this.ripples = [{ a: opt.idx, b: dest, t0: this.now, dur, k: this.ARRIVE_BLOOM }];
+    this._evExecution = null; this._chainSaidAt = this.now;   // the landing keeps the line (`enterLand`) ...
+    this.after(dur + 0.88, () => { if (this._evExecution === act) this.clearExecution(); });
+    this.enterLand(false);
+    this._evExecution = act;   // ... and it is the move's until another line is written (`setEvent`)
   }
 
   enterFail(opt) {
@@ -23966,27 +23991,17 @@ class Component extends DCLogic {
     this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend());
   }
 
-  // calibrated success: travel to the outcome's real target position (fallback to legacy resultPos)
+  // calibrated success: to the outcome's real target position. A move with no table (`out` null; the corpus deals none) does what its name
+  // says: a submission finishes, any other leads where its card says (legacy `resultPos`)
   enterSuccessCal(opt, out) {
     const act = this.nodes[opt.idx];
     this.fx("impact_success", { technique: act.t, to: out && out.to });
-    const r = this.resolveOutcomeTo(out.to);
+    const r = out ? this.resolveOutcomeTo(out.to) : { idx: -1, terminal: act.ty === "submissions" };
     // a finish is the roll's LAST node — the one arrival that never produces a landing, so it
     // takes the arrival bloom here or nowhere (v1.114.0).
     if (r.terminal) { this.flare(opt.idx, this.ARRIVE_BLOOM); if (this._studyRoll) this._studyFinish(act.t, opt.idx); else this.endRound("win", act.t, opt.idx); return; }
     const dest = r.idx >= 0 ? this.canonicalState(r.idx, r.role || this.playerRole) : (opt.res >= 0 ? opt.res : this.currentPos);
-    this.executionEvent("Transition lands", act.t, "good", "landed");
-    if (this._studyRoll || this.moveCount + 1 < this.maxMoves) this._askOnTheWay(dest);
-    this.startTravel([opt.idx, dest], () => {
-      const before = this.myVal(this.nodes[this.currentPos]);
-      if (r.role) this.playerRole = r.role;
-      else if (this.nodes[dest].ty === "submissions") this.playerRole = this.submissionNode(this.nodes[dest]).fromRole;
-      else this.applyRoleByAction(act.t, act.ty, true);
-      this.flashFx(this.myVal(this.nodes[dest]) - before);
-      this.currentPos = dest; this.moveCount++; this._lastActor = "you";
-      if (!this._studyRoll && this.moveCount >= this.maxMoves) this.after(0.8, () => this.endRound("reset"));   // OFF1: a study has no budget
-      else this.after(0.5, () => this.enterLand(false));
-    });
+    this._moveLands(opt, dest, r.role || this.submissionNode(this.nodes[dest])?.fromRole);
   }
   // calibrated failure/counter: travel to the regress target first (so a counter visibly puts you
   // in a worse spot), then hand initiative to the opponent; stay-put failures go straight to defense.
@@ -27017,7 +27032,7 @@ class Component extends DCLogic {
     ctx.globalCompositeOperation = "source-over";
 
     // landing ripple: a slow pulse travels each connecting edge to the option nodes
-    if (this.ripples && this.ripples.length) {
+    if (this.ripples?.length) {
       ctx.globalCompositeOperation = "lighter";
       for (const r of this.ripples) {
         const a = this.nodes[r.a], b = this.nodes[r.b];

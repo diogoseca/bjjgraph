@@ -42,6 +42,32 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
+  // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
+  // (What is asked for ahead: tests/artifacts/landing_file_mutants.mjs. The introduction's words: intro_journey_mutants.mjs, `works-overwritten`.)
+  ['verdict-cards-after-the-light', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['this.after(a+.88,()=>{this._evExecution===i&&this.clearExecution()}),this.enterLand(!1)', 'this.after(a+.88,()=>{this._evExecution===i&&this.clearExecution()}),this.after(a+.5,()=>this.enterLand(!1))']], 's from the verdict to a card that takes a press'],
+  ['verdict-no-light', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['this._reducedMotion()||(this.ripples=[', '1||(this.ripples=[']], "s from the verdict to the light's arrival"],
+  ['verdict-light-put-out-by-the-landing', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['(this.ripples||[]).filter(n=>n.k).concat(', '[].concat(']], "s from the verdict to the light's arrival"],
+  ['verdict-line-gone-with-the-landing', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['this._evExecution=null,this._chainSaidAt=this.now,this.after(', 'this._evExecution=null,this.after(']], "the verdict's line stands while the cards come"],
+  ['verdict-line-never-goes', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['this._evExecution===i&&this.clearExecution()', '0']], 'the line stays until after the light has come, and then goes'],
+  ['verdict-light-left-at-a-press', 'cards-at-the-verdict.spec.ts', '390x631 three quick presses',
+    [['for(let t of this.ripples||[]){', 'for(let t of []){']], 'the last light runs home, it is not cut off'],
+  ['verdict-light-cut-at-a-press', 'cards-at-the-verdict.spec.ts', '390x631 three quick presses',
+    [['=.3/(t.t0+t.dur-this.now)', '=.001/(t.t0+t.dur-this.now)']], 'the last light runs home, it is not cut off'],
+  ['verdict-light-late-at-a-press', 'cards-at-the-verdict.spec.ts', '390x631 three quick presses',
+    [['=.3/(t.t0+t.dur-this.now)', '=.45/(t.t0+t.dur-this.now)']], 'before the next light sets out'],
+  ['verdict-line-left-elsewhere', 'cards-at-the-verdict.spec.ts', 'elsewhere while the light travels',
+    [['let t=this._execution||this._evExecution;t&&', 'let t=this._execution;t&&']], 'another place: no light under way, no line'],
+  ['verdict-light-under-reduced-motion', 'cards-at-the-verdict.spec.ts', 'reduced motion',
+    [['this._reducedMotion()||(this.ripples=[', '0||(this.ripples=[']], 'lights on their way'],
+  ['verdict-a-hand-after-the-last-move', 'cards-at-the-verdict.spec.ts', "the round.s last move",
+    [['if(!this._studyRoll&&this.moveCount+1>=this.maxMoves)', 'if(0)']], 'no card to press'],
+  ['verdict-capstone-line-over-the-move', 'content-capstone.spec.ts', 'a capstone.s move that lands',
+    [['this._beltTest&&this._chainSaidAt!==this.now&&', 'this._beltTest&&']], 'what the move did is said, not how many are left'],
   // LATE FILM (v1.430.13): a landing's film is there when you arrive, what the landing shows stands still from its first frame, and no article stands
   // under another place's name. (The stylesheet's half of the held film, `--held` of reading.css, by hand: gone → "before the hand". What is
   // asked for on the way, over every dealt move: tests/artifacts/landing_file_mutants.mjs.)

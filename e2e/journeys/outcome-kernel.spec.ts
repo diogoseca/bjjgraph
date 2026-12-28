@@ -15,7 +15,7 @@ import { journey } from "../dsl"
  * authored counter mass never reached the player.
  *
  * Every claim here is measured through the app's OWN `resolve()`, not a re-implementation: the four
- * things it calls after choosing (enterSuccessCal / enterFailCal / enterSuccess / enterFail) are
+ * things it calls after choosing (enterSuccessCal / enterFailCal / enterFail) are
  * stubbed for the duration, so the function under test runs whole and moves nothing. The stubs are
  * restored in the same evaluate, and `_combo = 0` pins momentumSkew() to 0 so the authored weights
  * ARE the live weights.
@@ -37,12 +37,11 @@ const SWEEP = (GRID: number) => {
   const a = (window as any).__neural
   const combo0 = a._combo
   a._combo = 0 // momentumSkew() === 0 → authored weights are the live weights
-  const keys = ["enterSuccessCal", "enterFailCal", "enterSuccess", "enterFail"]
+  const keys = ["enterSuccessCal", "enterFailCal", "enterFail"]
   const saved = keys.map((k) => [k, a[k]] as [string, any])
   let got: any = null
   a.enterSuccessCal = (_o: any, out: any) => { got = out }
   a.enterFailCal = (_o: any, out: any) => { got = out }
-  a.enterSuccess = () => { got = null }
   a.enterFail = () => { got = null }
   const rig0 = a._rig
   const beats0 = (a.beats || []).length
@@ -154,7 +153,7 @@ test("resolve makes EXACTLY ONE outcome draw, on either branch, and the opponent
       const tot = o.reduce((s: number, x: any) => s + Math.max(0, +x.probability || 0), 0)
       return tot > 0 && Math.max(0, +o[o.length - 1].probability || 0) / tot > 0.05
     })
-    const keys = ["enterSuccessCal", "enterFailCal", "enterSuccess", "enterFail"]
+    const keys = ["enterSuccessCal", "enterFailCal", "enterFail"]
     const saved = keys.map((k) => [k, a[k]] as [string, any])
     let got: any = null
     for (const k of keys) a[k] = (_o: any, out: any) => { got = out || null }

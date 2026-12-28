@@ -11,12 +11,14 @@ import { fileURLToPath } from "node:url";
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
 const Y = "a move of yours that lands", X = "a miss the opponent answers", H = "the opponent's turn", E = "the round's last move", P = "a player who shows neither", S = "in and out of a submission", W = "in one place an article";
 const CLEAR = "this._readerWas = this._readerQueued; this._readerQueued = null;";
-const TO = "this._askOnTheWay(dest);\n    this.startTravel([opt.idx, dest], () => {\n      const before", LAST = "if (this._studyRoll || this.moveCount + 1 < this.maxMoves) this._askOnTheWay(dest)";
+const TO = "this._tableLanding(act, this.playerRole, opt.idx, this.currentPos))", LAST = "act.ty !== \"submissions\" && (this._studyRoll || this.moveCount + 1 < this.maxMoves)", ASK = "if (success) this._askLanding(opt);";
 const M = {
   control: [null, "this._askOnTheWay(actualDest);", "this._askOnTheWay(actualDest );"],
-  "yours-not-asked": [Y, TO, TO.replace("dest", "-1")],
-  "yours-where-you-stood": [Y, TO, TO.replace("dest", "this.currentPos")],
-  "yours-the-other-side": [Y, TO, TO.replace("dest", "this.nodes[dest].pi")],
+  "yours-not-asked": [Y, TO, "-1)"],
+  "yours-where-you-stood": [Y, TO, "this.currentPos)"],
+  "yours-the-other-side": [Y, TO, "this.nodes[" + TO.slice(0, -1) + "].pi)"],
+  "yours-asked-at-the-verdict": [Y, ASK, ""],
+  "your-miss-asks": [Y, ASK, "this._askLanding(opt);"],
   "every-miss-asks": [X, "if (held && r.role !== held.fromRole) this._askOnTheWay(dest, true)", "this._askOnTheWay(dest, true)"],
   "caught-by-the-miss-not-asked": [X, "if (held && r.role !== held.fromRole) this._askOnTheWay(dest, true)", ""],
   "his-move-not-asked": [H, "this._askOnTheWay(actualDest)", "0"],
@@ -24,8 +26,9 @@ const M = {
   "his-move-asks-the-move": [H, "this._askOnTheWay(actualDest)", "this._askOnTheWay(actualDest), this._askOnTheWay(def)"],
   "his-finish-not-asked": [H, "this._prefetchDefendDeck(def); this._askOnTheWay(def, true);", "this._prefetchDefendDeck(def);"],
   "an-alias-asks-for-itself": [H, "const i = this.canonicalState(idx), n = this.nodes[i],", "const i = idx, n = this.nodes[i],"],
-  "last-move-asks": [E, LAST, LAST.replace("if (this._studyRoll || this.moveCount + 1 < this.maxMoves) ", "")],
+  "last-move-asks": [E, LAST, "act.ty !== \"submissions\""],
   "a-study-does-not": [E, LAST, LAST.replace("this._studyRoll || ", "")],
+  "a-study-asks-late": [E, "if (this._studyRoll) this._askLanding(opt);", ""],
   "his-last-move-asks": [E, "if (this.moveCount + 1 < this.maxMoves) this._askOnTheWay(actualDest)", "this._askOnTheWay(actualDest)"],
   "asked-with-nothing-shown": [P, "if (n && (card || this._layerOn(\"film\"))) this.ngContentFor(n);", "if (n) this.ngContentFor(n);"],
   "questions-not-asked": [Y, "caught ? this._prefetchDefendDeck(i) : this._prefetchLandDeck(i);", ""],

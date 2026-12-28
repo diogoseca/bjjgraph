@@ -454,7 +454,7 @@ draw) uses the whole table at this ruleset's rate (GI1), its success less your d
 `momentumSkew()` scales counter rows down inside the miss branch, so "too fast to capitalise" reads
 as written.
 
-**Initiative is asymmetric, and it is the shipped rule.** A success returns to `enterLand(false)` —
+**Initiative is asymmetric, and it is the rule.** A success runs `enterLand(false)` at the verdict:
 you move again. A miss that moves you costs a ply and hands over the turn; a miss that leaves you
 in place costs nothing. `opponentDefend` always ends by handing the board back, so the opponent
 never keeps initiative.
