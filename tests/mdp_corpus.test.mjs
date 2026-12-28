@@ -187,7 +187,7 @@ test('live routing replay covers every legal entry, outcome row and defense dest
         for(const success of [true,false]){
           const all=opt.node.cal?.outcomes||[],filtered=all.filter(row=>(row.result==='success')===success),rows=filtered.length?filtered:all;
           const weights=rows.map(row=>Math.max(0,+row.probability||0)*(row.result==='counter'?1-a0.momentumSkew():1)),total=weights.reduce((x,y)=>x+y,0);
-          if(!rows.length){const a=fork(snapshot);run(a,()=>success?a.enterSuccess(opt):a.enterFail(opt));matches(endpoint(a,request),action.branches,kind+' fallback');counts.outcomes++;continue;}
+          if(!rows.length){const a=fork(snapshot);run(a,()=>success?a.enterSuccessCal(opt,null):a.enterFail(opt));matches(endpoint(a,request),action.branches,kind+' fallback');counts.outcomes++;continue;}
           let before=0;
           for(const [i,row]of rows.entries()){
             if(!weights[i])continue;

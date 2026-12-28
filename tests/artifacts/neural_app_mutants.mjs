@@ -42,6 +42,57 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
+  // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
+  // (What is asked for ahead: tests/artifacts/landing_file_mutants.mjs. The introduction's words: intro_journey_mutants.mjs, `works-overwritten`.)
+  ['verdict-cards-after-the-light', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['()=>this._lineGoes()),this.enterLand(!1)', '()=>this._lineGoes()),this.after(3,()=>this.enterLand(!1))']], 's from the verdict to a card that takes a press'],
+  ['verdict-no-light', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['this._reducedMotion()||(this.ripples=[', '1||(this.ripples=[']], "s from the verdict to the light's arrival"],
+  ['verdict-light-put-out-by-the-landing', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['(this.ripples||[]).filter(n=>n.k).concat(', '[].concat(']], "s from the verdict to the light's arrival"],
+  ['verdict-line-gone-with-the-landing', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['!this._evExecution&&!(this.now-this._chainSaidAt<=1)&&this._hideLine()', '!(this.now-this._chainSaidAt<=1)&&this._hideLine()']], "the verdict's line stands while the cards come"],
+  // (a landing whose hand waits for its win chances runs twice: what the second run took from the first)
+  ['verdict-line-gone-with-the-wait', 'cards-at-the-verdict.spec.ts', 'the hand waits for its win chances',
+    [['let t=this._execution;t&&', 'let t=this._execution||this._evExecution;t&&'], ['this._evExecution===t&&this._lineGoes()', 'this._lineGoes()']], 'the line stands while the hand waits'],
+  ['verdict-wait-as-short-as-any', 'cards-at-the-verdict.spec.ts', 'a sum that takes 2.5 s',
+    [['+(this._evExecution?.ms||0)', '']], 'no card comes with a dash'],
+  ['verdict-a-held-finger-plays', 'cards-at-the-verdict.spec.ts', 'a finger that was down before the cards came',
+    [['w<(this._handNew||0)&&S.detail&&v(S.target)', 'w<0&&S.detail&&v(S.target)']], 'a finger that was down before the hand stood plays no card of it'],
+  ['verdict-the-cards-deaf-for-longer', 'cards-at-the-verdict.spec.ts', 'a finger that was down before the cards came',
+    [['(this._handNew=performance.now()+', '(this._handNew=performance.now()+600+']], 'for 0.4 s and no longer'],
+  ['verdict-a-key-waits-too', 'cards-at-the-verdict.spec.ts', 'a finger that was down before the cards came',
+    [['w<(this._handNew||0)&&S.detail&&v(S.target)', 'w<(this._handNew||0)&&S.type==="click"&&v(S.target)']], 'a key plays at once'],
+  ['verdict-a-film-opens-unseen', 'cards-at-the-verdict.spec.ts', "a press on a card.s film button",
+    [['w<(this._handNew||0)&&S.detail&&v(S.target)', 'w<(this._handNew||0)&&S.detail&&v(S.target)&&!S.target.closest("[data-choice-watch]")']], 'nobody can have aimed at it yet'],
+  ['verdict-the-film-button-dead', 'cards-at-the-verdict.spec.ts', "a press on a card.s film button",
+    [['w<(this._handNew||0)&&S.detail&&v(S.target)', '(w<(this._handNew||0)||S.target.closest("[data-choice-watch]"))&&S.detail&&v(S.target)']], '0.4 s after the cards came the film opens'],
+  ['verdict-the-question-clock-after-the-light', 'cards-at-the-verdict.spec.ts', 'a question that comes with the cards',
+    [['_clockGate(){return!this._landAsk&&', '_clockGate(){return!this._evExecution&&!this._landAsk&&']], "s from the verdict to the question's running clock"],
+  ['verdict-the-clock-of-a-question-not-reached', 'cards-at-the-verdict.spec.ts', 'the page with its question under the video',
+    [['&&(!this._landQ||!!this._landQ.seen)}', '}']], 'a question nobody has seen has no clock'],
+  ['verdict-a-press-without-a-pointer-refused', 'cards-at-the-verdict.spec.ts', 'a press of assistive software',
+    [['w=S.type==="pointerdown"?(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp:void 0', 'w=S.type==="pointerdown"?(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp:w']], 'Answer for Points opens the question'],
+  ['verdict-a-held-press-never-ends', 'cards-at-the-verdict.spec.ts', 'also after a press that began while the hand was still coming',
+    [['w=S.type==="pointerdown"?(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp:void 0', 'w=S.type==="pointerdown"?(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp:w<0?w:void 0']], 'the next press has nothing to do with it'],
+  ['verdict-not-said-aloud', 'cards-at-the-verdict.spec.ts', 'a screen reader hears once',
+    [['this._reader?.say(i.t+" landed"),', '']], 'heard, once'],
+  ['verdict-line-never-goes', 'cards-at-the-verdict.spec.ts', '390x631 a move that lands',
+    [['()=>this._lineGoes())', '()=>0)']], 'the line stays until after the light has come, and then goes'],
+  ['verdict-light-left-at-a-press', 'cards-at-the-verdict.spec.ts', '390x631 three quick presses',
+    [['for(let t of this.ripples||[]){', 'for(let t of []){']], 'the last light runs home, it is not cut off'],
+  ['verdict-light-cut-at-a-press', 'cards-at-the-verdict.spec.ts', '390x631 three quick presses',
+    [['=(t.t0+t.dur-this.now)/.3', '=(t.t0+t.dur-this.now)/.001']], 'the last light runs home, it is not cut off'],
+  ['verdict-light-late-at-a-press', 'cards-at-the-verdict.spec.ts', '390x631 three quick presses',
+    [['=(t.t0+t.dur-this.now)/.3', '=(t.t0+t.dur-this.now)/.45']], 'before the next light sets out'],
+  ['verdict-line-left-elsewhere', 'cards-at-the-verdict.spec.ts', 'elsewhere while the light travels',
+    [[',this._lineGoes()}_cancelTimer(', '}_cancelTimer(']], 'another place: no light under way, no line'],
+  ['verdict-light-under-reduced-motion', 'cards-at-the-verdict.spec.ts', 'reduced motion',
+    [['this._reducedMotion()||(this.ripples=[', '0||(this.ripples=[']], 'lights on their way'],
+  ['verdict-a-hand-after-the-last-move', 'cards-at-the-verdict.spec.ts', "the round.s last move",
+    [['if(!this._studyRoll&&this.moveCount+1>=this.maxMoves)', 'if(0)']], 'no card to press'],
+  ['verdict-capstone-line-over-the-move', 'content-capstone.spec.ts', 'a capstone.s move that lands',
+    [['this._beltTest&&!this._evExecution&&', 'this._beltTest&&']], 'what the move did is said, not how many are left'],
   // LATE FILM (v1.430.13): a landing's film is there when you arrive, what the landing shows stands still from its first frame, and no article stands
   // under another place's name. (The stylesheet's half of the held film, `--held` of reading.css, by hand: gone → "before the hand". What is
   // asked for on the way, over every dealt move: tests/artifacts/landing_file_mutants.mjs.)
@@ -304,7 +355,8 @@ export const controls = [
   ['u47-arrives-shown', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
     [['i||(this._landAsk=!this.deckShown&&!this._landOptedIn(),this._landPage=null', 'i||(this._landAsk=!1,this._landPage=null']], 'the arriving question offers Answer for Points'],   // APTS-R4: the first assertion an arriving shown card fails; the claim used to match only through the code frame
   ['u47-asking-clock-runs', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(1440\\)',
-    [['_clockGate(){return!this._landAsk&&', '_clockGate(){return ']], 'an arriving question has no running clock'],
+    // (two conditions hold it since v1.432.0: a question that asks is not `seen` either, `_landView`; one alone survives)
+    [['_clockGate(){return!this._landAsk&&', '_clockGate(){return '], ['s.answered||this._landAsk||this._readerIntent&&!e||', 's.answered||this._readerIntent&&!e||']], 'an arriving question has no running clock'],
   ['u47-asking-pages', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(1440\\)',
     [['_landPageTo(e){let t=this._landEl;if(!t||this._landAsk||', '_landPageTo(e){let t=this._landEl;if(!t||']], 'an asking question cannot grade, page or charge time'],
   ['u47-reveal-keeps-answers-inert', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
@@ -908,9 +960,9 @@ export const controls = [
   ['fault2-lift-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun before the hand is dealt',
     [['&&!a&&!d&&!this._mapWaits(_)){', '&&!a&&!d){']], 'the roll is still on, at its place and address'],
   ['fault2-finger-plays-the-hidden-card', 'card-faults-2.spec.ts', 'G0, 390x631, touch a press begun while the hand is held and ended after it',
-    [['==="pointerdown"&&(b=(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a")))', '==="pointerdown"&&(b=!1)']], 'and no card was played by it'],
+    [['(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp', 'S.timeStamp']], 'and no card was played by it'],
   ['fault2-enter-refused', 'card-faults-2.spec.ts', 'G0, 390x631, touch while the hand is held a drag still pans',
-    [['b&&S.detail&&v(S.target)', 'b&&v(S.target)']], 'Enter on a card then plays it'],
+    [['w<(this._handNew||0)&&S.detail&&v(S.target)', 'w<(this._handNew||0)&&S.type==="click"&&v(S.target)']], 'Enter on a card then plays it'],
   ['fault2-take-up-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click on Answer for Points',
     [['return this._onHand(t)||this._landTapGuard("land")', 'return this._onHand(t)']], 'the question is still open, the page and the address as they were'],
   ['fault2-close-not-guarded', 'card-faults-2.spec.ts', "G2, 1440x900, mouse the card's own X waits as the map does",
@@ -918,7 +970,7 @@ export const controls = [
   ['fault2-held-press-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a press begun inside the guard',
     [['return this._onHand(t)||this._landTapGuard("land")', 'return this._onHand(t)']], 'the question is still open, the page and the address as they were'],
   ['fault2-hand-waits-too', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse only the map waits',
-    [['==="pointerdown"&&(b=(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a")))', '==="pointerdown"&&(b=this._landTapGuard("land"))']], 'the move is played'],
+    [['(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp', 'this._landTapGuard("land")?-1:S.timeStamp']], 'the move is played'],
   // THE HAND'S PLACE, NOT THE MAP (v1.430.1). Two rows went with the rule they broke, a map that takes no press while the hand's mark is on:
   // fault2-map-deaf-with-no-hand and fault2-map-deaf-while-a-hand-stands. What such a mark can still cost is a press on the row's own strip: fault2-cards-not-asked.
   ['fault2-whole-map-waits', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch a press beside the hand and the question while they are held',
@@ -945,9 +997,9 @@ export const controls = [
   // Retry is let through twice, by its cause (no cards are coming) and as a button that was there when the press began: with either one alone
   // it still works, so a row takes both away. The second one alone has no journey that sees it.
   ['fault2-retry-swallowed', 'card-faults-2.spec.ts', 'G0, while the cards come, 1280x800, mouse the choices of a finish could not load',
-    [['return!!this._waitingSubmission&&!this._waitingSubmission.failed', 'return!!this._waitingSubmission'], ['(b=(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a")))', '(b=this._handHeld()||this._cardsComing())']], 'Retry takes the press'],
+    [['return!!this._waitingSubmission&&!this._waitingSubmission.failed', 'return!!this._waitingSubmission'], ['(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp', 'this._handHeld()||this._cardsComing()?-1:S.timeStamp']], 'Retry takes the press'],
   ['fault2-retry-swallowed-touch', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch the choices of a finish could not load',
-    [['return!!this._waitingSubmission&&!this._waitingSubmission.failed', 'return!!this._waitingSubmission'], ['(b=(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a")))', '(b=this._handHeld()||this._cardsComing())']], 'Retry takes the press'],
+    [['return!!this._waitingSubmission&&!this._waitingSubmission.failed', 'return!!this._waitingSubmission'], ['(this._handHeld()||this._cardsComing())&&!(v(S.target)&&S.target.closest("button,a"))?-1:S.timeStamp', 'this._handHeld()||this._cardsComing()?-1:S.timeStamp']], 'Retry takes the press'],
   ['fault2-failed-choices-wait', 'card-faults-2.spec.ts', 'G0, while the cards come, 1280x800, mouse beside choices that could not load',
     [['return!!this._waitingSubmission&&!this._waitingSubmission.failed', 'return!!this._waitingSubmission']], 'no hand comes by itself, and the press closes the page'],
   ['fault2-cards-not-asked', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a Principle opened while the hand is held',

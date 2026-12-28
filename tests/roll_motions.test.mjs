@@ -224,7 +224,7 @@ function exchange() {
 test("a roll that ends on its last move: the place that move landed on is the lit one, and the place it left stays out", () => {
   const { a, n, run, glow, move } = exchange(), rest = glow(n), end = a.endRound; let over = 0; a.maxMoves = 2; assert.ok(rest > 0.05);
   a.endRound = function (...x) { end.apply(this, x); over = a.now; };
-  a._execution = { idx: move.idx, card: null, camera: true, result: true }; a.enterSuccess(move); const dest = a.nodes[a.pulse.path[1]]; assert.notEqual(dest.idx, n.idx, "premise: it leads elsewhere");
+  a._execution = { idx: move.idx, card: null, camera: true, result: true }; a.enterSuccessCal(move, null); const dest = a.nodes[a.pulse.path[1]]; assert.notEqual(dest.idx, n.idx, "premise: it leads elsewhere");
   let read = 0, after = 0;
   run(() => { read++; assert.equal(glow(n), 0, `the place it left, ${over ? "after the round's end" : "before it"}`); if (over) { after++; assert.ok(glow(dest) > 0.7 * rest, "the place it landed on"); } return over && a.now > over + 1; });
   assert.ok(read > 60 && after > 30, `read ${read}, ${after} after the end`);
@@ -232,7 +232,7 @@ test("a roll that ends on its last move: the place that move landed on is the li
 
 test("a finish: the submission is the lit one at the round's end, not the place it was played from", () => {
   const { a, n, glow } = exchange(), sub = a.optionsFor(n.idx).find((o) => o.node.ty === "submissions"), m = a.nodes[sub.idx], rest = glow(n);
-  a._execution = { idx: sub.idx, card: null, camera: true, result: true }; a.pulse = { path: [n.idx, sub.idx], seg: 1, t: 0, done: true }; a.enterSuccess(sub);
+  a._execution = { idx: sub.idx, card: null, camera: true, result: true }; a.pulse = { path: [n.idx, sub.idx], seg: 1, t: 0, done: true }; a.enterSuccessCal(sub, null);
   assert.equal(a._lastFinish.idx, sub.idx, "premise: the round is over"); a.now += 1.2;   // (the map is dim for 1.1 s while a finish burns)
   assert.equal(glow(n), 0, "the place it was played from"); assert.ok(glow(m) > 0.7 * rest, "the finish");
 });

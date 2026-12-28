@@ -235,8 +235,8 @@ included (v1.218.1). Its face rises 1/12 of its
 height and settles (`_placeOnTable`, 0.44 s, none under reduced motion); its holder never moves.
 The execution handoff retains the measured row position and game height through its result;
 the same dock supplies fixed-layout callers. Resizing or reading releases the reservation.
-It keeps the displayed odds and shows Executing, then the actual Landed, Failed or Countered
-result. Submission entry shows Entering and remains deterministic; it does not acquire a roll
+It keeps the displayed odds and shows Executing, then Failed or Countered; what lands brings
+its hand. Submission entry shows Entering and remains deterministic; it does not acquire a roll
 or a new interpretation of its printed odds. The existing sweep lasts **1.08 seconds** and
 uses the same probability and conditional outcome draws. Its band and needle use the drawn
 orb coordinate, and its progress pauses with its verdict timer.
@@ -453,7 +453,7 @@ draw) uses the whole table at this ruleset's rate (GI1), its success less your d
 `momentumSkew()` scales counter rows down inside the miss branch, so "too fast to capitalise" reads
 as written.
 
-**Initiative is asymmetric, and it is the shipped rule.** A success returns to `enterLand(false)` —
+**Initiative is asymmetric, and it is the rule.** A success runs `enterLand(false)` at the verdict:
 you move again. A miss that moves you costs a ply and hands over the turn; a miss that leaves you
 in place costs nothing. `opponentDefend` always ends by handing the board back, so the opponent
 never keeps initiative.
