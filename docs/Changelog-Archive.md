@@ -30007,14 +30007,14 @@ The IBJJF changes its rules on 1 January 2027. The straight foot lock becomes il
 
 **The source.** The federation's page of the changes, https://ibjjf.com/rule-changes-2027, with the old and the new wording side by side and the whole table of illegal moves, and the rule book of November 2026 (page 29, the same table), at https://ibjjf.com/books-videos.
 
-**What changed.** 40 sentences on 28 pages. Every one names the federation, and the new rule carries its date, so that it is true before the day and after it.
+**What changed.** 41 sentences on 28 pages. Every one names the federation, and the new rule carries its date, so that it is true before the day and after it.
 - Straight foot lock (13): from blue belt and from the Adult division up.
 - Outside Heel Hook (8) said "prohibited for white and blue belts in most IBJJF competitions". The table opens the heel hook to one column only: brown and black belts, Adult, no-gi. Four more places on Honey Hole, Inside Ashi-Garami to Honey Hole and Inside Heel Hook from Inside Sankaku had left out the word Adult, which would send a Master into a disqualification.
 - Flying Kneebar (2), Toe Hold from Outside Ashi and from 50-50: purple belts were left out of the ban. Counter Rotation from Toe Hold called the toe hold legal "across nearly every ruleset".
 - Wrist Lock: "available to every belt from white up" was the opposite of the table, which closes it to white belts and to everybody up to 17.
 - Twister (1) and Boston Crab (4): a spinal lock without a choke is forbidden in every division, gi and no-gi, not in some.
 - Pull Guard from Ground: jumping to closed guard on a standing opponent is forbidden to white belts and up to 15 years, not "at most belt levels".
-- Guard Pull and Pull Guard from Ground (3 cards): when both pull guard, the referee counts 20 seconds and then penalizes both, never the one who sat second; a guard puller without a grip commits a foul, and there is no advantage for forcing a stand-up.
+- Guard Pull and Pull Guard from Ground (3 cards): when both pull guard, the referee counts 20 seconds and then penalizes both, never the one who sat second; the first to come on top gets an advantage; a guard puller without a grip commits a foul, and there is no advantage for forcing a stand-up.
 
 **Looked for and not found.** From the same day blue and purple belts may turn toward the foot that is not attacked in the straight foot lock; no page says they may not. No text of the app, no template and none of the pages written by hand names a rule of the federation. All 650,289 sentences of the authored pages were walked for a rule word beside a federation, a belt or a division: 379 different ones, each read.
 
