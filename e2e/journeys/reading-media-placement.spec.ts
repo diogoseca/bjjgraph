@@ -141,7 +141,7 @@ for (const [path, width, fixture] of [
     // reopen around a live player, the Resume press, and, with no moveBefore, the pause-before-append move that rebinds only
     // on Resume): a playing clip now lives in the theater, never in the host the reader closes or moves. Kept: closing and
     // reopening Videos keeps the host and starts nothing. `pauseLandFilm` keeps its own pin below; `resumeFilm` and
-    // `_landFilmMoved` now serve no state a press can reach (tests/artifacts/video_theater_mutants.json, retired rows).
+    // _landFilmMoved now serve no state a press can reach (tests/artifacts/video_theater_mutants.json, retired rows).
     const events = await page.evaluate(() => (window as any).__mediaEvents.length)
     await page.locator('[data-section-toggle=videos]').scrollIntoViewIfNeeded()
     await j.clickByMouse('[data-section-toggle=videos]', 'close a seatless article\'s videos')
