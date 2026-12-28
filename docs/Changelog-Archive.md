@@ -30125,7 +30125,7 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 
 **Tests.** `tests/page_views.test.mjs` (three of eight red before) and `e2e/journeys/page-views.spec.ts`: search, a link in the text, a place on the map and a system each exactly one, with the address and title of the page opened; the first page, a roll begun at another place and a roll of three moves none. Rows `page-view-*`.
 
-## v1.435.0 — A failure on a visitor's device is told (28 Dec 2026)
+## v1.431.0 — A failure on a visitor's device is told (28 Dec 2026)
 
 **A failure on a visitor's device reached nobody.** Now an uncaught error or a refused promise in the app's own files is one event, `neural_error_raised`, with its kind and its place: function, file with its version, line and column. A start that breaks is told as well. The app catches that one itself (`mountFailed`, the notice about saved progress), so no listener could have heard it.
 

@@ -1,4 +1,4 @@
-// A FAILURE ON A VISITOR'S DEVICE REACHES US (v1.435.0): what of it is told, and what never is. The rule is one function,
+// A FAILURE ON A VISITOR'S DEVICE REACHES US (v1.431.0): what of it is told, and what never is. The rule is one function,
 // `ngTellError` (neural/src/errors.src.js); who hands it a failure is the bundle's entry (neural/build/build.mjs), pressed in a
 // browser by e2e/journeys/errors.spec.ts.
 // THE MESSAGE NEVER LEAVES THE DEVICE: a failed JSON.parse quotes the text it could not read, which may be a list's name. So the
@@ -15,7 +15,7 @@ async function page({ track, webdriver = false } = {}) {
   const { ngTellError } = await import("../neural/src/errors.src.js?page=" + n++);
   return { sent, tell: (v) => ngTellError(v, track || ((name, props) => { sent.push([name, props]); })) };
 }
-const OURS = "https://bjjgraph.org/static/neural/app/neural.js?v=1.435.0", PLACE = `at Be.openDossier (${OURS}:12:3456)`;
+const OURS = "https://bjjgraph.org/static/neural/app/neural.js?v=1.431.0", PLACE = `at Be.openDossier (${OURS}:12:3456)`;
 /** an error as Chromium writes it: its name and message first, then a line a frame */
 const failed = (frames, message = "x is not a function", name = "TypeError") => Object.assign(new Error(message), { name, stack: `${name}: ${message}\n${frames.map((f) => "    " + f).join("\n")}` });
 
@@ -72,7 +72,7 @@ test("the same failure once, and five on one page at most", async () => {
 });
 
 test("only from the live site and its preview, and never from a browser under remote control", async () => {
-  const at = (host) => failed([`at f (${host}/static/neural/app/reader.js?v=1.435.0:1:2)`]);
+  const at = (host) => failed([`at f (${host}/static/neural/app/reader.js?v=1.431.0:1:2)`]);
   const told = async (host, opts) => { const { sent, tell } = await page(opts); tell({ error: at(host) }); return sent.length; };
   for (const host of ["https://bjjgraph.org", "https://dev.bjjgraph.pages.dev", "https://1a2b3c4d.bjjgraph.pages.dev"]) assert.equal(await told(host), 1, host);
   for (const host of ["http://localhost:8133", "http://bjjgraph:8080", "https://bjjgraph.org.example.test", "https://notbjjgraph.org", "https://example.test"]) assert.equal(await told(host), 0, host);

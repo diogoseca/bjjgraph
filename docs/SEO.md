@@ -169,7 +169,7 @@ before with each one (`$prev_pageview_*`, its time included); `$pageleave` stays
 
 | Event | Trigger |
 |-------|---------|
-| `neural_error_raised` | An uncaught error or a refused promise in one of the app's own files, or a start that broke (v1.435.0). Each place once, five a page load at most |
+| `neural_error_raised` | An uncaught error or a refused promise in one of the app's own files, or a start that broke (v1.431.0). Each place once, five a page load at most |
 
 It carries `kind` (the error's name) and `at` (function, file with its version, line and column, as the browser writes them). The
 message is never sent: a failed `JSON.parse` quotes the text it could not read. Only from bjjgraph.org and its preview, never from a

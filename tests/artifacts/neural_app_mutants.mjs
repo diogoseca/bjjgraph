@@ -723,7 +723,7 @@ export const controls = [
   ['page-view-of-a-roll-begun', 'page-views.spec.ts', 'a roll begun at another place',
     [['(this._chosen||!e.ngNode)&&window', 'window']],
     'a roll begun is no page view'],
-  // a failure on a visitor's device is told (v1.435.0): the entry's listeners and the start's own catch, then errors.js, which judges
+  // a failure on a visitor's device is told (v1.431.0): the entry's listeners and the start's own catch, then errors.js, which judges
   ['error-unheard', 'errors.spec.ts', 'a failure in the app.s own file',
     [['window.addEventListener("error",bn);', ';']], 'a failure in our file is one event'],
   ['error-promise-unheard', 'errors.spec.ts', 'a failure in the app.s own file',

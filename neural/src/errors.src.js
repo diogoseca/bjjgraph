@@ -1,4 +1,4 @@
-// A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.435.0). Until now it reached nobody. This file is fetched only once something has failed:
+// A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.431.0). Until now it reached nobody. This file is fetched only once something has failed:
 // two listeners in the bundle's entry (neural/build/build.mjs, `__ngFailed`) ask for it and hand it what they heard, and the entry hands
 // it a start that broke as well, which its own catch would otherwise keep to itself. The event: `neural_error_raised`, docs/SEO.md.
 //

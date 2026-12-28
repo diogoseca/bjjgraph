@@ -378,7 +378,7 @@ function mountNeural(boot) {
     }
     ;(window).__neural = inst
     const mounting = inst.componentDidMount ? inst.componentDidMount() : null
-    // a start that breaks is caught here, so no listener hears it: it is handed on (v1.435.0)
+    // a start that breaks is caught here, so no listener hears it: it is handed on (v1.431.0)
     if (mounting && typeof mounting.catch === "function") mounting.catch((error) => { __ngFailed({ error }); boot.host.mountFailed(inst) })
     return inst
   } catch (e) {
@@ -434,7 +434,7 @@ const __progressHost = ngProgressCreateHost({
     }
   }
 })
-// A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.435.0): from here on, before the app is mounted. What is told of it, and what never, is
+// A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.431.0): from here on, before the app is mounted. What is told of it, and what never, is
 // errors.src.js, which nobody downloads until something has failed. It is asked for ONCE: what fails before it is here waits on the
 // same promise and is told then, and when it cannot be fetched (offline) nothing happens and nothing is asked again.
 let __ngErrors
@@ -490,7 +490,7 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
 });
 
-// A failure on a visitor's device (v1.435.0): asked for by the entry's two listeners once something has failed, by nobody else.
+// A failure on a visitor's device (v1.431.0): asked for by the entry's two listeners once something has failed, by nobody else.
 await build({
   entryPoints: [R("src/errors.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/errors.js"), logLevel: "info",

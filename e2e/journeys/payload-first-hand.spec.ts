@@ -117,7 +117,7 @@ const BANNED_ON_BOOT = [
   /\/belt-art\.js(\?|$)/,   // v1.401.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
   /\/intro(-\w+)?\.js(\?|$)/,   // v1.430.0: the introduction, for a newcomer alone: measured by itself, in the last test of this file
   /\/edge-line\.js(\?|$)/,   // v1.427.0: the marks for the linked dots out of sight, with it
-  /\/errors\.js(\?|$)/,   // v1.435.0: asked for only once something has failed, so a first visit that fails anywhere is red here
+  /\/errors\.js(\?|$)/,   // v1.431.0: asked for only once something has failed, so a first visit that fails anywhere is red here
 ]
 
 test("@curated a first-time visitor reaches a playable hand inside the payload budget", async ({

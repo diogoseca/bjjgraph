@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 
 /**
- * A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.435.0). A failure in the app's own files is one event, `neural_error_raised`, with its
+ * A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.431.0). A failure in the app's own files is one event, `neural_error_raised`, with its
  * kind and its place, and not one word of its message. Another file's failure is none, and neither is one on any address but the
  * live site and its preview, or in a browser under remote control. A start that breaks is told too: the app catches that one itself.
  *
