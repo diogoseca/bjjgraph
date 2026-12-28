@@ -41,11 +41,26 @@ for (const { size, touch, verb } of [PHONE, PC]) test.describe(`${size.width}x${
     expect(at.h, "one line of text").toBeLessThan(30); expect(at.t, "under the map's share").toBeGreaterThanOrEqual(s.band - 1); expect(at.b, "over the row's title").toBeLessThanOrEqual(s.title[1]); expect(at.r, "inside the screen").toBeLessThanOrEqual(size.width - 8)
     expect(Math.abs(at.l - s.title[0]), "it begins where the title does").toBeLessThanOrEqual(1); expect(s.cards[0]![3], "the cards are on the first screen").toBeLessThanOrEqual(size.height)
     expect(await line.evaluate((e) => [e.closest("[aria-live],[role=status],[role=alert]"), e.contains(document.activeElement), (e as HTMLElement).tabIndex >= 0]), "no live region, and no focus").toEqual([null, false, false])
-    const other = await page.context().newPage(); await open(other, { played: true }); const today = await look(other); await other.close()
-    expect([today.line, today.badges], "premise: somebody who has played has neither").toEqual([null, ["Suggested"]]); expect(without(s), "everything stands where it stands for them").toEqual(without(today))
     await press(page, touch); await j.advance(400); await expect(line, "gone with the press").toHaveCount(0)
     await page.evaluate(() => (window as W).__neural._flushSave()); await open(page, { keep: true }); const again = await look(page)
     expect([again.line, again.badges], "the next visit is today's page").toEqual([null, ["Suggested"]])
+    // last, for it marks the device as one that has played everything
+    await open(page, { played: true }); const today = await look(page)
+    expect([today.line, today.badges], "premise: somebody who has played has neither").toEqual([null, ["Suggested"]]); expect(without(s), "everything stands where it stands for them").toEqual(without(today))
+  })
+
+  test("from the press to the next hand no frame has the line over an empty row, and the new hand comes without it", async ({ page }) => {
+    const j = await open(page); await page.evaluate(() => { const a = (window as W).__neural; a.rig("resolve", [0.999]); a.rig("outcome", [0]) })
+    await page.evaluate(() => {
+      const w = window as W, S: any[] = w.__S = []
+      const look = () => { const n = document.querySelectorAll(".ng-optionrow [data-tech]").length, l = document.querySelector(".ng-start-line")?.getBoundingClientRect(), s = { n, line: l ? Math.round(l.top) : null, badges: [...document.querySelectorAll("[data-choice-recommended]")].map((b) => b.textContent).filter(Boolean).join() }; if (JSON.stringify(s) !== JSON.stringify(S.at(-1))) S.push(s); requestAnimationFrame(look) }
+      requestAnimationFrame(look)
+    })
+    await page.waitForTimeout(100); await press(page, touch)
+    await expect.poll(async () => { await j.advance(40); return page.evaluate(() => { const S = (window as W).__S, e = S.findIndex((s: W) => !s.n); return e > 0 && S.slice(e).some((s: W) => s.n && s.badges) }) }, { message: "premise: the hand goes and the next one comes", timeout: 20_000, intervals: [20] }).toBe(true)
+    const S: { n: number; line: number | null; badges: string }[] = await page.evaluate(() => (window as W).__S), gone = S.findIndex((s) => !s.n)
+    expect(S[0], "premise: the line stood over the first hand").toMatchObject({ badges: "Start here" }); expect(new Set(S.slice(0, gone).map((s) => s.line)).size, "it does not move while it stands").toBe(1)
+    expect(S.slice(gone).filter((s) => s.line != null || /Start/.test(s.badges)), "no line and no Start here once the cards are gone").toEqual([])
   })
 
   test("a page without a side says what a press does, and no more", async ({ page }) => {

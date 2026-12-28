@@ -1224,6 +1224,7 @@ class Reader {
   beginPlay() {
     if (!this.intent && !this.interacting) return;
     const a = this.app;
+    this.startLine?.remove();   // with the cards it stands over, not a frame after them (the next layout says the same)
     this.leaveReading();
     // A finish can clear the hand before the next tick. Record the deliberate
     // start here so that a one-action roll is still eligible for its history.

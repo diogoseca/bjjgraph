@@ -172,7 +172,7 @@ for (const size of SIZES) {
       const errors: string[] = []; page.on("pageerror", (e) => errors.push(e.message)); page.on("console", (m) => { if (m.type() === "error" && /TypeError|ReferenceError|not a function/.test(m.text())) errors.push(m.text()) })
       let release!: () => void, asked = 0; const held = new Promise<void>((r) => { release = r }), j = journey(page)
       await j.boot(path, { unready: true, beforeNavigate: async () => { await page.route("**/static/neural/app/reader.js*", async (route) => { asked ||= Date.now(); await held; await (fail ? route.abort() : route.continue()) }) } })
-      await page.waitForFunction(() => (window as W).__neural?.nodes?.length > 1000)
+      await expect.poll(() => errors.length ? errors : page.evaluate(() => (window as W).__neural?.nodes?.length > 1000), { message: "the app starts without its reader", timeout: 40_000 }).toBe(true)
       if (path === "/") await rigMount(page); else { await j.rig("ai-skill", [0.5]); await j.rig("max-moves", [0.5]) }
       if (fail) { release(); await expect.poll(async () => { await j.advance(200); return page.evaluate(() => !!(window as W).__neural._readerFailed) }, { message: "premise: the reader is refused", timeout: 20_000, intervals: [20] }).toBe(true) }
       for (let k = 0; k < 40; k++) await j.advance(100)
@@ -195,11 +195,12 @@ for (const size of SIZES) {
       await press(page, size.touch, at!); for (let k = 0; k < 40; k++) await j.advance(100)
       expect(await page.evaluate(() => (window as W).__neural.beats.some((b: W) => b.beat === "node_tapped") || (window as W).__neural.currentPos), "premise: the press reached the map").toBeTruthy()
       // the roll begun from the map, and its landing: a move of the hand it dealt
-      await page.evaluate((i) => (window as W).__neural.rollFromPosition(i, false), at!.i); for (let k = 0; k < 30; k++) await j.advance(100)
-      expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList?.[0]; if (o) a._optPick(o); return !!o }), "premise: a hand was dealt, and a move of it played").toBe(true)
+      await j.rig("resolve", [0]); await j.rig("outcome", [0]); await page.evaluate((i) => (window as W).__neural.rollFromPosition(i, false), at!.i); for (let k = 0; k < 30; k++) await j.advance(100)
+      // (a move, not a finish: a finish ends the roll and lands nowhere)
+      expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList?.find((o: W) => o.node.ty === "transitions"); if (o) a._optPick(o); return !!o }), "premise: a hand was dealt, and a move of it played").toBe(true)
       // (on a place's own page the clock stands while it is read, and it is the reader that ends that: without one the move waits, as it always has)
       const count = () => page.evaluate(() => (window as W).__neural.beats.filter((b: W) => b.beat === "land").length), lands = await count()
-      if (path === "/") await expect.poll(async () => { await j.advance(200); return count() }, { message: "premise: it lands", intervals: [20] }).toBeGreaterThan(lands); else await j.advance(4000)
+      if (path === "/") await expect.poll(async () => { await j.advance(200); return count() }, { message: "premise: it lands", timeout: 20_000, intervals: [20] }).toBeGreaterThan(lands); else await j.advance(4000)
       await page.keyboard.press("Escape"); await j.advance(500)
       if (!fail) {
         expect(await reader(), "premise: still no reader, with everything pressed").toBe(false); await page.waitForTimeout(Math.max(0, 3000 - (Date.now() - asked))); release()
