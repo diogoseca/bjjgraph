@@ -275,7 +275,7 @@ export const controls = [
   // U16's account, card spacing, scrolled input, handoff and restoration controls remain.
   // Run at 1cf59ba38 (answerpts round 2): all six killed at the claims named here.
   ['d370-band-186-in-catch', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
-    [['this.W<=640?this._phoneCatch()?this.H<700?80:144:186:Math.max(144,', 'this.W<=640?186:Math.max(144,']], 'D-433 short live catch uses the smaller band'],
+    [['this.W<=640?this._phoneCatch()?i<700?80:144:186:Math.max(144,', 'this.W<=640?186:Math.max(144,']], 'D-433 short live catch uses the smaller band'],
   // RETIRED (v1.242.0): u16-account-hidden. Its claim, U16 b's account kept visible on the map during a
   // phone catch, went with the corner chip: owner U46 b put the account in the drawer as the badge, so no
   // account sits on the map to hide; D-433 now claims the same reserve against a raised share cue (SIDE-R2 M6).
@@ -286,7 +286,7 @@ export const controls = [
   ['u16-scrolled-answer-inert', 'defending-landing.spec.ts', 'D-433: in a catch at 390x631',
     [["_mcAnswer(e,t,s,i,n,r,o){", "_mcAnswer(e,t,s,i,n,r,o){if(this._reader?.root.scrollTop>0&&this._mc?.surface===\"panic\")return;"]], 'the scrolled escape answer receives its real mouse click'],
   ['u16-band-restoration-lost', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
-    [['this.W<=640?this._phoneCatch()?this.H<700?80:144:186:Math.max(144,', 'this.W<=640?80:Math.max(144,']], 'the result transition restores the usual 186px band'],
+    [['this.W<=640?this._phoneCatch()?i<700?80:144:186:Math.max(144,', 'this.W<=640?80:Math.max(144,']], 'the result transition restores the usual 186px band'],
   ['u16-band-ends-at-pick', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
     [['this.isMobile()&&!!this._defensePressure&&this._layerOn("card")', 'this.isMobile()&&!!this._defensePressure&&this._landMode==="defense"&&this._layerOn("card")']],
     'at the pick the small band holds'],
@@ -311,7 +311,9 @@ export const controls = [
     [['i.inert=!1,this.fx("land_q_taken_up"', 'this.fx("land_q_taken_up"']], "Answer for Points shows today's card, with no reveal control inside it"],
   // U34 a's per-card cover, reintroduced at paging: the shown card must stay shown.
   ['u47-paging-asks-again', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(1440\\)',
-    [['this._landPage=n,this._armPagedLandClock(),this._readStop()', 'this._landPage=n,this._landAsk=!0,this._armPagedLandClock(),this._readStop()']], 'the shown card stays shown across paging, with its own window'],
+    [['this._landPage=n,this._offTick(),this._armPagedLandClock(),this._readStop()', 'this._landPage=n,this._landAsk=!0,this._offTick(),this._armPagedLandClock(),this._readStop()']], 'the shown card stays shown across paging, with its own window'],
+  ['fold-clock-late-on-a-turned-page', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(1440\\)',
+    [['this._landPage=n,this._offTick(),', 'this._landPage=n,']], 'its clock begins with the press'],
   ['u47-question-tap-dead', 'covered-card.spec.ts', 'U47 d tapping the question itself shows the card.*\\(390\\)',
     [['u.append(b," ",x),u.addEventListener("click",()=>this._landReveal());', 'u.append(b," ",x);']], 'a tap on the question shows the card'],
   // U52 b: the phone's two-line cut is _fitAskLine's (the CSS clamp is gone).
