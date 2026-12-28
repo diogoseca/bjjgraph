@@ -1860,9 +1860,10 @@ class Reader {
       // the video and took the text up with it (207px at 1152): there its upper third is where the hold begins. And A QUESTION TAKEN UP IS BEING
       // READ AS SOON AS ITS HEAD STANDS IN THE PANE (`open`): the same shrinking video took it up by 34px at 1440, and a video that came late, over
       // it, took it 600px down, out of the window. It is the line then: it is the first thing in the pane that is read.
+      // (its text, 60px of it, as `_landView` has it: held at the 46px that look out before a landing's video is in, the place came scrolled by 240px)
       const fold = !!a._fold?.();
       const now = performance.now(); if (this.late === 1) this.late = (this.evened = rect(art).top < innerHeight / 3) && now + 1500;
-      const late = now < this.late, qa = fold && a._landQ && !a._landAsk && a._landEl, qy = qa?.offsetWidth ? rect(qa).top : -1, open = qy >= top && qy < innerHeight;
+      const late = now < this.late, qa = fold && a._landQ && !a._landAsk && a._landEl, qy = qa?.offsetWidth ? rect(qa).top : -1, open = qy >= top && qy < innerHeight - 60;
       keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && (late || open || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
         ? (was = this.heldY, this.held) : open ? (was = this.heldY = qy, qa) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
       style(art, "--article-width", grid);

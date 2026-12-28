@@ -146,6 +146,7 @@ test.describe("Esc closes the open article, 1440x900", () => {
     await page.evaluate(() => { const a = (window as W).__neural; (window as W).__escWindow = 1; a.__escMark = 1; (window as W).__escCanvas = a.canvas; (window as W).__escCtx = a.ctx })
 
     // the video player is above the page: Esc closes it, and only it
+    await j.scrollTo(PLAY, { what: "the move's own video" })   // v1.435.0: in the article, under the first screen
     await j.clickByMouse(PLAY, "the move's own video")
     await expect(page.locator(THEATER), "premise: the player is open").toHaveCount(1)
     await page.locator(THEATER).evaluate(async (d) => { await Promise.all(d.getAnimations().map((x) => x.finished)) })

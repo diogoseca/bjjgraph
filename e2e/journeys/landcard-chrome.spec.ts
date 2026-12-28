@@ -59,6 +59,11 @@ test("the question corner keeps its close button and count; capture belongs to t
   await j.dismissReward();
   await seedFilm(page);
   await page.waitForTimeout(300);
+  // the seat's name, and its star, are placed frame by frame and never under a control, so a fresh frame first: a player's app draws every
+  // frame, the harness draws when pumped. Asked before the question is taken up: since v1.435.0 the page scrolls down to it, over the map
+  await j.advance(34);
+  await expect(page.locator('[data-seat-star][data-list-add="Positions/Mount"]')).toHaveCount(1);
+  await expect(page.locator('[data-seat-star][data-list-add="Positions/Mount"]')).toBeVisible();
   await j.openQuestion(); // U47 d: the deck count shows on the card, once the question is taken up
   // D-338: Questions follows Videos and Moves and can start below the fold; scroll to it first.
   await page.locator(".ng-landcard").evaluate(e => e.scrollIntoView({ block: "nearest" }));
@@ -81,12 +86,6 @@ test("the question corner keeps its close button and count; capture belongs to t
   expect(m.countBelow).toBe(true);
   expect(m.hit).toBe(true);
   expect(m.stars).toBe(0);
-  // v1.280.0 (POSNAME): the seat's name, and its star, are placed frame by frame and never under a control; the frame this
-  // test last pumped was drawn while the reader still scrolled the card over the node band (probed: nothing covers it now,
-  // and one fresh frame places the name and its star). A player's app draws every frame; the harness draws when pumped
-  await j.advance(34);
-  await expect(page.locator('[data-seat-star][data-list-add="Positions/Mount"]')).toHaveCount(1);
-  await expect(page.locator('[data-seat-star][data-list-add="Positions/Mount"]')).toBeVisible();
 });
 
 test("the clip hover is a hint, not a flash", async ({ page }) => {

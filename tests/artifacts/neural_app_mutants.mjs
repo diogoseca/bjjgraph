@@ -1239,6 +1239,9 @@ export const controls = [
     [['&&(!this._landQ||!!this._landQ.seen)', '']], '17 seconds on'],
   ['fold-clock-at-the-edge', 'fold.spec.ts', 'a question below the window.*390x631',
     [['up:i.top<a-60', 'up:i.top<a']], 'its edge alone starts no clock'],
+  // the question's edge looks out at the foot until a landing's video is in: held there, the new place came scrolled down by the video's height
+  ['fold-edge-held-for-a-late-video', 'fold.spec.ts', 'a question below the window.*390x631',
+    [['<innerHeight-60', '<innerHeight']], 'premise: under the window', null, 'reader.js'],
   // a page without a video shows 46px of its question's card at arrival, its text cut off: at 44 the clock ran for a question nobody could read
   ['fold-clock-at-the-46-px', 'opening-once.spec.ts', 'the front page: UNSEEN',
     [['up:i.top<a-60', 'up:i.top<a-44']], 'CLOCK: none before the question is seen'],

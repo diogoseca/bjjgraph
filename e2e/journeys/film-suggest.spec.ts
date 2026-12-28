@@ -78,6 +78,7 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
     await expect(page.locator(FILM + " [data-film-close]"), "nothing to dismiss: no ✕").toHaveCount(0)
     expect(await box(page, NONE), "the no-video card is the size of a one-clip card").toEqual(control)
 
+    await j.scrollTo(SUGGEST, { what: "Suggest a video" })   // v1.435.0: 46px of the film stand on the first screen
     await j.clickByMouse(SUGGEST, "Suggest a video")
     await expect(page.locator("[data-feedback-title]"), "Suggest a video opens Feedback").toHaveText("Feedback")
     const ctx = page.locator("[data-feedback-ctx]")
