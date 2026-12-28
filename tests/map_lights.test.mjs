@@ -16,6 +16,9 @@
 //     wiped · the scale not set
 // (24 Dec, with the dots out of sight on the map's edge, EDGE1: as many on every way · under a control · dealt out anew · out and in
 //  swapped, run again: RED)
+// ONE LIGHT IN FROM EACH DIRECTION (v1.434.1): of more than twelve ways in only the busiest of each 15 degrees carries lights, and every line stays.
+//  Eight mutants, 28 Dec, all RED: a light on every way in · the rule at small places too · the least busy instead · the rare ways out dark too ·
+//  no light under a resting mouse · the slices by the camera · the slice round 0 degrees twice as wide · none in from anywhere)
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { installEdgeLine } from "../neural/src/edge-line.src.js";
 import { test } from "node:test";
@@ -57,6 +60,7 @@ function recorder(log, sets) {
 }
 
 const place = (a, slug, role) => a.nodes.find((n) => n.ty === "positions" && n.role === role && String(n.posId).toLowerCase() === slug);
+const RUBBER = (a) => place(a, "rubber-guard", "bottom"), SIDE = (a) => place(a, "side-control", "top");
 /** the app standing on a node; `at(now)` draws a frame and gives back what the map and the lights' layer were told */
 function stand(pick, [W, H] = SIZES[1], more = () => {}) {
   const a = new Component({}), map = [], lights = [];
@@ -75,12 +79,13 @@ function stand(pick, [W, H] = SIZES[1], more = () => {}) {
 }
 /** what the wire says of a place and a side: the moves played from it, and the moves that land on it. A listed move that starts
  *  elsewhere is dealt no card here, so it is no way out (v1.427.1, tests/lit_moves.test.mjs); where a miss of it lands here, it is a way in */
-function wire(a, slug, role) {
-  const rs = a._rulesetMask(), src = WIRE.nodes, at = new Map(a.nodes.map((n) => [n.id, n])), out = new Set(), into = new Set();
+function wire(a, slug, role, hand) {
+  const rs = a._rulesetMask(), src = WIRE.nodes, at = new Map(a.nodes.map((n) => [n.id, n])), out = new Set(), into = new Map();
   const hub = src.find((h) => h.ty === "positions" && String(h.posId || "").toLowerCase() === slug);
   const starts = (m) => (!m.fromPositionId || m.fromPositionId === hub.posId || (m.alsoFrom || []).includes(hub.posId)) && !(m.absentAt?.gi || []).includes(hub.posId);
-  for (const [i] of hub.cal.ew) if (starts(src[i]) && (src[i].fromRole === "bottom" ? "bottom" : "top") === role && rs[at.get(src[i].id).idx]) out.add(src[i].id);
-  for (const h of src) for (const o of h.cal?.outcomes || []) if (o[1] > 0 && WIRE.toTab[o[0]] === slug + "/" + role && rs[at.get(h.id).idx] && !out.has(h.id)) into.add(h.id);
+  if (hand) for (const o of hand) out.add(a.nodes[o.idx].id);   // (over all places: some deal a move that has no share in the wire)
+  else for (const [i] of hub.cal.ew) if (starts(src[i]) && (src[i].fromRole === "bottom" ? "bottom" : "top") === role && rs[at.get(src[i].id).idx]) out.add(src[i].id);
+  for (const h of src) for (const o of h.cal?.outcomes || []) if (o[1] > 0 && WIRE.toTab[o[0]] === slug + "/" + role && rs[at.get(h.id).idx] && !out.has(h.id)) into.set(h.id, Math.max(o[1], into.get(h.id) || 0));   // (and how often it leads here)
   return { out, into };
 }
 /** the neighbours the map drew a lit line to this frame (419 of the graph's 6,089 directed edges have no line on the map, 7 of them ways
@@ -91,6 +96,20 @@ const drawn = (f, frame) => { const ends = frame.map.filter((d) => d.op === "str
  *  place; and everything a line speaks for: a number's dots have one line between them (it counts dots linked by a line that is no way, too) */
 const standsAt = (a, m) => { const e = a._pins?.get(m.idx); return e ? [e.wx, e.wy] : [m.x, a._LY(m)]; }, meets = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < 1e-6;
 const speaksFor = (a, w) => (a._pins?.get(w.n.idx)?.of.filter((q) => q.w > 0).map((q) => a.nodes[q.k]) ?? [w.n]).map((m) => m.id);
+/** the ways in that ought to carry lights, by the wire's shares and the graph's own places: up to twelve, each; of more, the busiest from each 15 degrees
+ *  (`best`: its share there; two may be equally busy) */
+function sectors(f, into) {
+  const { a, n } = f, at = new Map(a.nodes.map((m) => [m.id, m])), by = new Map(), of = (id) => (into.size > 12 ? Math.floor(Math.atan2(at.get(id).y - n.y, at.get(id).x - n.x) * 12 / Math.PI) : id);
+  for (const [id, share] of into) by.set(of(id), Math.max(share, by.get(of(id)) || 0));
+  return { by, of };
+}
+/** what is wrong with the ways in that carry lights, in words */
+function lightsIn(f, into) {
+  const lit = f.a._ways.filter((w) => w.k < 0).map((w) => w.n.id), { by, of } = sectors(f, into), bad = [], got = new Map();
+  for (const id of lit) { if (!into.has(id)) bad.push(`${id}: a light in, and no way in`); else { got.set(of(id), (got.get(of(id)) || 0) + 1); if (into.get(id) !== by.get(of(id))) bad.push(`${id}: a busier way in comes from there`); } }
+  for (const k of by.keys()) if (got.get(k) !== 1) bad.push(`${got.get(k) || "no"} lights in from ${into.size > 12 ? `${15 * k} degrees on` : k}`);
+  return bad;
+}
 /** each way's shapes on the layer: the fills in order against the ways in order (one fill a way; a way too short to see has none),
  *  each shape by its middle's distance along the line THE MAP drew this frame to that neighbour, and where its point points */
 function along(f, frame) {
@@ -122,12 +141,12 @@ function ran(p, q) {
 for (const size of SIZES) for (const [slug, role] of [["rubber-guard", "bottom"], ["side-control", "top"], ["mount", "bottom"]])
   test(`${size.join("x")}, ${slug} ${role}: lights run out on the wire's ways out, in on its ways in, and stand on no other line`, () => {
     const f = stand((a) => place(a, slug, role), size), want = wire(f.a, slug, role), one = f.at(10), lines = drawn(f, one);
-    for (const k of ["out", "into"]) want[k] = new Set([...want[k]].filter((id) => lines.has(id)));
+    want.out = new Set([...want.out].filter((id) => lines.has(id))); want.into = new Map([...want.into].filter(([id]) => lines.has(id)));
     assert.ok(want.out.size && want.into.size, "premise: the wire has ways out and ways in here, and the map draws them");
     const p = along(f, one), q = along(f, f.at(10.05));
     assert.deepEqual([...f.a._ways.filter((w) => w.k > 0).flatMap((w) => speaksFor(f.a, w))].sort(), [...want.out].sort(), "the ways out");
-    assert.deepEqual([...f.a._ways.filter((w) => w.k < 0).flatMap((w) => speaksFor(f.a, w))].sort(), [...want.into].sort(), "the ways in");
-    for (const id of new Set([...want.out, ...want.into])) {
+    assert.deepEqual(lightsIn(f, want.into), [], "the ways in");
+    for (const id of new Set([...want.out, ...want.into.keys()])) {
       const s = p.get(id); if (!s) continue;
       assert.ok(q.has(id), "it is lit on the next frame too");
       if (s.L > 60) assert.equal(ran(s, q.get(id)), want.out.has(id) ? 1 : -1, `${id}: the lights run ${want.out.has(id) ? "out" : "in"}`);
@@ -138,9 +157,34 @@ for (const size of SIZES) for (const [slug, role] of [["rubber-guard", "bottom"]
     assert.ok(f.a.adj[f.n.idx].length > want.out.size + want.into.size, "premise: some lines are neither, and none of those is in the ways");
   });
 
+test("every place: a light on each way in where there are up to twelve, one from every direction where there are more; and on each way out", () => {
+  const f = stand(SIDE, SIZES[0]), { a } = f, bad = []; let few = 0, many = 0, spared = 0, most = 0;
+  for (const n of a.nodes.filter((m) => m.ty === "positions" && (m.role === "top" || m.role === "bottom") && a._rulesetMask()[m.idx])) {
+    f.n = n; Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, playerRole: n.role }); a.cam = { ...a.cam, cx: n.x, cy: n.y }; f.at(a.now + 10); const lines = drawn(f, f.at(a.now + 10));
+    const want = wire(a, String(n.posId).toLowerCase(), n.role, a.optionsFor(n.idx, n.role)), into = new Map([...want.into].filter(([id]) => lines.has(id))), out = a._ways.filter((w) => w.k > 0).flatMap((w) => speaksFor(a, w));
+    if (into.size > 12) { many++; spared += into.size - a._ways.filter((w) => w.k < 0).length; } else if (into.size) few++; most = Math.max(most, a._ways.filter((w) => w.k < 0).length);
+    bad.push(...lightsIn(f, into).map((s) => `${n.t}: ${s}`)); if (String([...want.out].filter((id) => lines.has(id)).sort()) !== String(out.sort())) bad.push(`${n.t}: the ways out`);
+  }
+  assert.deepEqual(bad.slice(0, 20), []); assert.ok(most <= 24, `${most} lights in at once`); assert.ok(few > 100 && many > 15 && spared > 1000, `premise: ${few} places with few ways in, ${many} with many, ${spared} lines at rest`);
+});
+test("which ways in carry lights stays as it is while the map stands, under a slow drag and over a zoom", () => {
+  for (const [slug, role] of [["side-control", "top"], ["half-guard", "bottom"], ["mount", "bottom"]]) for (const size of SIZES) {
+    const f = stand((a) => place(a, slug, role), size), { a } = f, lit = () => a._ways.filter((w) => w.k < 0).map((w) => w.n.idx).sort().join(), home = a.cam.vw, px = home / a.W, first = (f.at(10), lit()), other = new Set(); let t = 10;
+    assert.ok(first.split(",").length > 10, "premise: more than ten of them");
+    for (let i = 0; i < 40; i++) { f.at(t += 0.7); if (lit() !== first) other.add("the map stands"); }
+    for (let i = 0; i < 80; i++) { a.cam.cx += Math.cos(i / 13) * 2 * px; a.cam.cy += Math.sin(i / 9) * px; f.at(t += 1 / 60); if (lit() !== first) other.add("a drag"); }
+    for (let i = 0; i < 80; i++) { a.cam.vw = home * Math.exp(1.2 * Math.sin(i / 13)); f.at(t += 1 / 60); if (lit() !== first) other.add("a zoom"); }
+    assert.deepEqual([...other], [], `${size.join("x")} ${slug} ${role}`);
+  }
+});
+test("a resting mouse on a dot gives the way in from it its own lights, beside the others", () => {
+  const f = stand(SIDE), { a } = f; f.at(10); const lit = () => new Set(a._ways.filter((w) => w.k < 0).map((w) => w.n.idx)), was = lit();
+  const n = a.nodes[a.adj[f.n.idx].find((k) => a._rulesetMask()[k] && !was.has(k) && a._way(k, f.n.idx) > 0 && !(a._way(f.n.idx, k) > 0))]; assert.ok(n, "premise: a way in without a light");
+  a._hoverLit = () => n.idx; f.at(11); assert.deepEqual([...lit()].filter((k) => !was.has(k)), [n.idx]); assert.equal(lit().size, was.size + 1); a._hoverLit = () => -1; f.at(12); assert.deepEqual(lit(), was);
+});
+
 /** how far along a way, from the place, the screen goes (or the line ends) */
 const reach = (f, s) => Math.min(s.L, ...[[s.ux, f.a.W / 2], [s.uy, f.a.H / 2]].map(([u, half]) => half / Math.abs(u)));
-const RUBBER = (a) => place(a, "rubber-guard", "bottom"), SIDE = (a) => place(a, "side-control", "top");
 /** arrowheads: on every way, pointing the way it runs, and the same two seconds later */
 function stands(f, now, why) {
   const p = along(f, f.at(now)), q = along(f, f.at(now + 2));
@@ -214,7 +258,8 @@ test("each picture sets the layer's scale itself, as the map's frame does: a can
   assert.ok(one.length > 100); assert.deepEqual(two.map((v) => +v.toFixed(3)), one.map((v) => +(2 * v).toFixed(3)), "at two pixels a point every corner is twice as far");
 });
 test("gi and no-gi: a way the ruleset hides has no light", () => {
-  const f = stand((a) => { a._giMode = "gi"; a._hydrateGiMode = () => {}; return place(a, "closed-guard", "bottom"); }), ids = () => { f.at(10); return new Set(f.a._ways.flatMap((w) => speaksFor(f.a, w))); };
+  // (a place with fewer than thirteen ways in, each with its light: elsewhere a line may lose it to a busier one of the other ruleset)
+  const f = stand((a) => { a._giMode = "gi"; a._hydrateGiMode = () => {}; return place(a, "de-la-riva-guard", "bottom"); }), ids = () => { f.at(10); return new Set(f.a._ways.flatMap((w) => speaksFor(f.a, w))); };
   const gi = ids(); f.a._giMode = "nogi"; const no = ids(), gone = [...gi].filter((id) => !no.has(id));
   assert.ok(gone.length >= 3, `premise: ways only the gi has (${gone.length})`);
   for (const id of gone) assert.equal(WIRE.nodes.find((n) => n.id === id).cal.avail.nogi, false, `${id} is not in the no-gi game`);
