@@ -164,11 +164,11 @@ The finishing mechanic involves a controlled spin away from the opponent after s
 
 - The spin generates the choking force — do not try to squeeze with arms alone before completing rotation
 
-- Time the spin with the opponent's defensive movement for maximum tightening effect
+- Time the spin with the opponent's defensive movement and keep it slow: the spin tightens the collar by itself
 
 - Keep elbows tight during the spin to prevent grip slippage and maintain collar depth
 
-- Drop chest to mat on the far side after spinning to create maximum torsional pressure on the collar
+- Lower your chest to the mat on the far side after spinning; once both sides of the neck are closed, hold and add nothing
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -188,7 +188,7 @@ The finishing mechanic involves a controlled spin away from the opponent after s
 
 - **Complete spin and drop chest to mat**: Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Y...
 
-- **Fine-tune finish pressure**: If they are still fighting, the choke is not closed yet. Make small adjustments: walk your hips slig...
+- **Fine-tune finish pressure**: If there is still slack in the collar, the choke is not closed yet. Make small adjustments, slowly: ...
 
 
 ### Common Mistakes
@@ -226,7 +226,7 @@ The finishing mechanic involves a controlled spin away from the opponent after s
 
 - Turn toward the attacker to close collar access rather than turning away which exposes the far collar
 
-- Use the spin transition as an escape window — the moment the knee lifts, hip escape aggressively
+- Use the spin transition as an escape window — the moment the knee lifts, hip escape at once, as long as the grips are not both deep
 
 - Recognize the point of no return: once both deep grips are set and the spin begins, tap immediately
 
@@ -254,9 +254,9 @@ The finishing mechanic involves a controlled spin away from the opponent after s
 
 - Two-on-one grip strip on the first collar grip followed by immediate hip escape to half guard before regripping
 
-- Hip escape and guard recovery during the spin transition when knee pressure is momentarily released
+- Hip escape and guard recovery during the spin transition when knee pressure is momentarily released and the grips are not both deep
 
-- Turn into the attacker and sit up to establish an underhook, closing the collar access angle completely
+- Before the grips are deep, turn into the attacker and sit up to establish an underhook, closing the collar access angle completely
 
 
 </section>

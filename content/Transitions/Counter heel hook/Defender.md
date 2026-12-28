@@ -26,20 +26,20 @@ description: "Meeting a Counter heel hook while attacking from the top of 50-50 
     },
     {
       "@type": "HowToStep",
-      "name": "Abandon your heel hook attack entirely and extract your heel by straightening your leg and pulling back while tucking your heel behind your opposite knee",
+      "name": "Abandon your heel hook attack entirely and extract your heel with the knee slightly bent, tucking your foot behind your opposite knee",
       "text": "When opponent has already secured primary grip on your heel and is working to establish figure-four - full defensive commitment required If successful: Your heel becomes inaccessible, neutralizing the counter completely and allowing you to reset or transition to passing",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Transition to belly-down position by rotating your entire body away from opponent's counter grips while maintaining your own offensive control",
-      "text": "When opponent has partial grips but hasn't established full breaking angle - your rotation prevents them from completing the counter while potentially improving your own attack If successful: You remove your heel from danger while creating a stronger finishing angle for your own attack from belly-down",
+      "name": "Let their heel go and turn to your belly, away from the counter grips, before those are closed",
+      "text": "Only while no grip on your heel is closed. Once one is, turning your body turns your own knee: tap instead If successful: You take your heel out of danger and can work for a safer angle on their legs from there",
       "position": 3
     },
     {
       "@type": "HowToStep",
-      "name": "Accelerate your own heel hook finish to beat the counter, committing fully to finishing before opponent can apply their breaking pressure",
-      "text": "Only when you have significantly deeper grips than opponent and are confident you can finish 2-3 seconds before their counter reaches breaking pressure If successful: You finish your submission before counter becomes dangerous, ending the exchange on your terms",
+      "name": "Let their heel go and pull your leg out of the 50-50 while they shift their body toward your heel",
+      "text": "As they move their hips to reach your heel and before their grip closes. Once it is closed and your heel turns, tap If successful: You leave the entanglement and go on defending from Ashi Garami with your heel hidden",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Meeting a Counter heel hook while attacking from the top of 50-50 
       "name": "When is it acceptable to race the counter heel hook rather than defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only when you have a clearly dominant grip position - your figure-four is fully locked with breaking angle established, while opponent has only initial contact on your heel without their secondary grip. Even then, this is a high-risk decision appropriate only in competition with stakes that justify the bilateral injury risk. In training, always default to defending the counter rather than racing."
+        "text": "Never. Even with your own figure-four fully locked you cannot know how fast they turn your heel, and a heel turned in a hurry tears the knee before anybody can tap. Let their heel go, turn your knee in and strip their grip before it closes, in competition too. If it is locked and your heel turns, tap."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Meeting a Counter heel hook while attacking from the top of 50-50 
       "name": "How does knee rotation defend against the counter heel hook mechanically?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rotating your knee inward toward your centerline aligns your knee joint with the direction of any applied rotational force, removing the torque angle that causes ligament damage. It also retracts your heel closer to your body, making it harder for opponent to maintain their cupping grip. The combination of reduced grip surface area and eliminated breaking angle makes the heel hook mechanically ineffective even if opponent maintains some grip contact."
+        "text": "Rotating your knee inward toward your centerline aligns your knee joint with the direction of any applied rotational force, removing the torque angle that causes ligament damage. It also retracts your heel closer to your body, making it harder for opponent to maintain their cupping grip. This works only before their grip is closed. Once it is locked and the heel turns, do not turn with it: tap."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Meeting a Counter heel hook while attacking from the top of 50-50 
       "name": "They lock a figure-four on your heel in 50-50 and start rotating. What is your immediate action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately. Once a figure-four grip is locked with rotational pressure initiated, the window for safe defense has closed. Knee ligament damage occurs in under 2 seconds from this position. No grip strip or positional escape can reliably prevent injury faster than the submission finishes. Protecting your training longevity is always more valuable than avoiding a tap in practice."
+        "text": "Tap immediately. Once a figure-four grip is locked with rotational pressure initiated, the window for safe defense has closed. Knee ligament damage occurs in under 2 seconds from this position. No grip strip or positional escape can reliably prevent injury faster than the submission finishes. A healthy knee is always worth more than avoiding a tap."
       }
     },
     {
@@ -180,7 +180,7 @@ description: "Meeting a Counter heel hook while attacking from the top of 50-50 
 
 Defending the Counter Heel Hook means you were the original attacker from 50-50 Guard Top, pursuing a heel hook, and your opponent has turned the tables by attacking your heel in return. This is one of the most dangerous exchanges in modern leg lock grappling because both practitioners are simultaneously threatening knee ligament damage. Your primary objective shifts from finishing your original attack to protecting your own heel while maintaining positional control.
 
-The defender in this scenario faces a critical decision point: continue racing to finish the original heel hook, abandon the attack to focus entirely on defending the counter, or transition to a position that neutralizes the counter while maintaining offensive options. The correct choice depends on grip depth, heel exposure, and whether your opponent has already secured their figure-four configuration on your heel. Recognizing the counter early is far more effective than attempting to defend it once grips are established.
+The defender in this scenario faces a critical decision point: abandon the attack to focus entirely on defending the counter, or transition to a position that neutralizes the counter. Racing them to the finish is not a choice: a heel turned in a hurry injures before anybody can tap, and both knees are at risk. The correct choice depends on grip depth, heel exposure, and whether your opponent has already secured their figure-four configuration on your heel. Recognizing the counter early is far more effective than attempting to defend it once grips are established.
 
 Strategically, the best defense against a counter heel hook begins before it happens - maintaining heel awareness even while attacking. Elite competitors keep their heel tucked or their knee rotated defensively throughout their own offensive sequences. When the counter does materialize, speed of recognition and willingness to abandon your attack determine whether you escape cleanly or find yourself in a submission race where both knees are at risk.
 
@@ -236,7 +236,7 @@ Strategically, the best defense against a counter heel hook begins before it hap
 - Willingness to abandon your attack: Ego attachment to finishing your original heel hook while being countered leads to double submission scenarios and injury
 - Grip priority reversal: When counter is detected, immediately shift from offensive grips to stripping opponent's grips on your heel before they establish figure-four
 - Positional retreat over mutual destruction: Transitioning to a safe position is superior to racing heel hooks where both practitioners risk knee damage
-- Knee rotation as primary defense: Rotating your knee inward toward your centerline removes the breaking angle from any heel hook grip, buying time for further defense
+- Knee rotation as primary defense: Rotating your knee inward before their grip closes hides the heel and buys time for further defense. Once the grip is locked and the heel turns, tap
 
 
 </section>
@@ -254,26 +254,26 @@ Strategically, the best defense against a counter heel hook begins before it hap
 - **If successful**: You neutralize the counter and return to neutral 50-50 position where you can re-establish your own attack or disengage
 - **Risk**: If grip strip fails, opponent may advance to deeper heel control while you've abandoned your original attack
 
-### 2. Abandon your heel hook attack entirely and extract your heel by straightening your leg and pulling back while tucking your heel behind your opposite knee
+### 2. Abandon your heel hook attack entirely and extract your heel with the knee slightly bent, tucking your foot behind your opposite knee
 
 - **When to use**: When opponent has already secured primary grip on your heel and is working to establish figure-four - full defensive commitment required
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
 - **If successful**: Your heel becomes inaccessible, neutralizing the counter completely and allowing you to reset or transition to passing
 - **Risk**: Straightening your leg to extract exposes you to kneebar if opponent recognizes the opening and transitions
 
-### 3. Transition to belly-down position by rotating your entire body away from opponent's counter grips while maintaining your own offensive control
+### 3. Let their heel go and turn to your belly, away from the counter grips, before those are closed
 
-- **When to use**: When opponent has partial grips but hasn't established full breaking angle - your rotation prevents them from completing the counter while potentially improving your own attack
+- **When to use**: Only while no grip on your heel is closed. Once one is, turning your body turns your own knee: tap instead
 - **Targets**: [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **If successful**: You remove your heel from danger while creating a stronger finishing angle for your own attack from belly-down
+- **If successful**: You take your heel out of danger and can work for a safer angle on their legs from there
 - **Risk**: If rotation is incomplete, opponent can follow your movement and establish even deeper control on your heel
 
-### 4. Accelerate your own heel hook finish to beat the counter, committing fully to finishing before opponent can apply their breaking pressure
+### 4. Let their heel go and pull your leg out of the 50-50 while they shift their body toward your heel
 
-- **When to use**: Only when you have significantly deeper grips than opponent and are confident you can finish 2-3 seconds before their counter reaches breaking pressure
+- **When to use**: As they move their hips to reach your heel and before their grip closes. Once it is closed and your heel turns, tap
 - **Targets**: [[Positions/Ashi Garami]]
-- **If successful**: You finish your submission before counter becomes dangerous, ending the exchange on your terms
-- **Risk**: Highest risk option - if you misjudge grip depth, both practitioners apply simultaneous breaking pressure with catastrophic knee injury potential for both
+- **If successful**: You leave the entanglement and go on defending from Ashi Garami with your heel hidden
+- **Risk**: If you are late, the leg stays caught. Never try to finish your own heel hook first instead: that puts both knees at risk
 
 
 
@@ -287,7 +287,7 @@ Strategically, the best defense against a counter heel hook begins before it hap
 
 ### → [[Positions/Ashi Garami/50-50 Guard]]
 
-Strip opponent's heel grips through aggressive two-on-one grip fighting combined with knee rotation. Once their counter grips are broken, you return to neutral 50-50 where you can reset your offense, attempt a different attack, or extract to standing. Key is prioritizing grip strips over maintaining your own attack.
+Strip opponent's heel grips before they are closed, with two-on-one grip fighting and knee rotation. Once their counter grips are broken, you return to neutral 50-50 where you can reset your offense, attempt a different attack, or extract to standing. Key is prioritizing grip strips over maintaining your own attack.
 
 ### → [[Positions/Ashi Garami]]
 
@@ -306,17 +306,17 @@ If opponent commits heavily to the counter and shifts their body position, use t
 ### 1. Continuing to attack opponent's heel while ignoring the counter being established on your own heel
 
 - **Consequence**: Both practitioners end up in simultaneous heel hook race with extremely high bilateral knee injury risk, often resulting in double tap or worse, double injury
-- **Correction**: The moment you recognize a counter attempt, immediately assess whether to defend or race. In training, always default to defending. In competition, only race if your grip advantage is overwhelming and clear
+- **Correction**: The moment you recognize a counter attempt, let their heel go and defend your own, in competition too. Never race them, however deep your own grip is
 
 ### 2. Attempting to defend the counter using only arm strength to strip grips without engaging knee rotation
 
 - **Consequence**: Arm-only grip fighting fails against a properly configured figure-four because the grip structure is too strong for isolated hand fighting
-- **Correction**: Combine knee rotation inward with grip stripping. The knee rotation removes breaking angle and reduces grip effectiveness, making your hand fighting dramatically more successful
+- **Correction**: Combine knee rotation inward with grip stripping. Do both before their grip is closed. Once a figure-four is locked and your heel turns, tap
 
 ### 3. Delaying defensive response because you believe you can finish your attack first
 
 - **Consequence**: Heel hook finishes happen in under 2 seconds once breaking pressure is applied. Underestimating opponent's finishing speed results in knee ligament damage before you complete your own finish
-- **Correction**: Unless your grip advantage is overwhelming and obvious, abandon your attack immediately upon recognizing the counter. Ego-driven racing is the leading cause of heel hook injuries in training
+- **Correction**: Abandon your attack immediately upon recognizing the counter, however good your own grip is. Racing is how both knees get hurt
 
 ### 4. Straightening your leg to extract heel without protecting against the kneebar transition
 
@@ -337,13 +337,13 @@ If opponent commits heavily to the counter and shifts their body position, use t
 Partner slowly initiates counter heel hook from 50-50 bottom while you practice recognizing the cues and executing immediate knee rotation defense. Focus on identifying the moment opponent shifts from defense to counter-offense. No live resistance - build pattern recognition.
 
 **Week 3-4** - Grip stripping under pressure
-Partner establishes progressively deeper grips on your heel while you practice two-on-one grip strips combined with knee rotation. Start with partner at 30% grip strength, increase to 70%. Drill the specific hand fighting sequences that break figure-four and gable grip configurations.
+Partner establishes progressively deeper grips on your heel while you practice two-on-one grip strips combined with knee rotation. Start with partner at 30% grip strength, increase to 70%. Drill the specific hand fighting sequences that break figure-four and gable grip configurations. Your partner only holds the grip and never turns the heel.
 
 **Week 5-6** - Defensive transitions and positional escapes
-Practice the full defensive sequence: recognize counter, defend heel, strip grips, transition to safe position. Include belly-down rotation, heel extraction, and 50-50 reset options. Partner provides 50-60% resistance and varies their counter timing.
+Practice the full defensive sequence: recognize counter, defend heel, strip grips, transition to safe position. Include the turn to your belly before their grip closes, heel extraction, and 50-50 reset options. Partner provides 50-60% resistance and varies their counter timing.
 
 **Week 7+** - Live 50-50 exchanges with decision making
-Full speed 50-50 positional sparring where both practitioners attack and defend heel hooks. Focus on making correct real-time decisions about whether to race, defend, or transition. Establish clear tap protocols and emphasize safety. Review decision-making after each round.
+Live 50-50 positional sparring where both practitioners attack and defend heel hooks. A closed grip on a heel ends the exchange: nobody turns it. Focus on making correct real-time decisions about whether to defend or transition. Establish clear tap protocols and emphasize safety. Review decision-making after each round.
 
 
 

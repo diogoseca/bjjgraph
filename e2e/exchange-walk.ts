@@ -2,7 +2,7 @@ import { expect, type Page } from "@playwright/test"
 import type { journey } from "./dsl"
 
 /**
- * A MOVE PLAYED FROM THE HAND TO ITS LANDING, READ FRAME BY FRAME (v1.430.7). One move can keep a rule that its neighbours in the same
+ * A MOVE PLAYED FROM THE HAND TO ITS LANDING, READ FRAME BY FRAME (v1.430.12). One move can keep a rule that its neighbours in the same
  * hand break: where a move lies on the map decides where the camera goes, and its card may lie over the place it lands on. So a claim
  * about an exchange is asked of a whole hand (camera-continuity.spec.ts) or of the moves that broke it (roll-motions.spec.ts).
  *

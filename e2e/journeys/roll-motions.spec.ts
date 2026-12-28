@@ -72,7 +72,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
   })
 
   // (three landings: Consolidate Mount and Mount to Knee on Belly land with the move's card still over the place for a frame or three, and
-  // until v1.430.7 every arrowhead stood there at full strength in those frames, under lights that had just left)
+  // until v1.430.12 every arrowhead stood there at full strength in those frames, under lights that had just left)
   test("a landing's moves are lit as one, and a line's arrowheads come after its own light", async ({ page }) => {
     test.setTimeout(180_000)
     const j = journey(page)

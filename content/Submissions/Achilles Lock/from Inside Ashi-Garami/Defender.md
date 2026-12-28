@@ -351,7 +351,7 @@ Partner sets the capture at three different heights without finishing. Call out 
 Start with their arm threaded but their knees still open. Rotate the knee and extract before they close the pinch, resetting on each failure.
 
 **Resistance** - The roll
-Start with the capture fully set and the knees pinched. Boot-and-roll toward the trapped side against live resistance, and tap immediately if the extension begins.
+Start with the capture fully set and the knees pinched. Boot-and-roll toward the trapped side against live resistance. Your partner holds the capture and does not extend while you roll. Tap immediately if you feel the extension begin.
 
 
 

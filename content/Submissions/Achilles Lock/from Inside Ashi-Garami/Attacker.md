@@ -50,8 +50,8 @@ description: "Capturing the foot, placing the blade on the tendon, and extending
     },
     {
       "@type": "HowToStep",
-      "name": "Extend slowly to the tap",
-      "text": "Drive the hips forward and the shoulders back as one unit over three to five seconds, arching only as far as the tap requires. Stop the instant resistance changes character, and release the extension before the grip.",
+      "name": "Extend slowly, then hold",
+      "text": "Bring the hips forward and the shoulders back as one unit over three to five seconds. Stop at the first firm resistance, hold there and wait for the tap. Then release the extension before the grip.",
       "position": 6
     }
   ],
@@ -297,7 +297,7 @@ Your finish is decided by the order you do things in, not by how hard you extend
 3. **Reach under the heel**: Thread your finishing arm under their Achilles so your forearm crosses the back of the ankle and your hand cups the heel. Keep the elbow tight to your ribs so the arm cannot be stripped.
 4. **Seat the blade on the tendon**: Rotate the forearm so the sharp radial edge sits directly on the Achilles tendon rather than in the soft belly of the calf. This is the single detail that separates a finish from a squeeze, and it must be confirmed before any extension.
 5. **Lock the structure**: Close a figure four or grip your own biceps to fix the blade in place, then bring your shoulders back over your hips so the arm cannot slide during the extension.
-6. **Extend slowly to the tap**: Drive the hips forward and the shoulders back as one unit over three to five seconds, arching only as far as the tap requires. Stop the instant resistance changes character, and release the extension before the grip.
+6. **Extend slowly, then hold**: Bring the hips forward and the shoulders back as one unit over three to five seconds. Stop at the first firm resistance, hold there and wait for the tap. Then release the extension before the grip.
 
 
 </section>
@@ -321,8 +321,8 @@ Your finish is decided by the order you do things in, not by how hard you extend
 
 <p class="section-subtitle">How might your opponent defend against Achilles Lock from Inside Ashi-Garami?</p>
 
-- **Rotating the knee inward to turn the heel away from the blade** (Effectiveness: High) - Your Response: Follow the rotation with your hips and switch to a toe hold, or re-pinch the knees before they complete the turn. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **Boot-and-roll — driving the free foot into your hip and rolling toward the trapped side** (Effectiveness: High) - Your Response: Sit up into them and drop the outside leg to block the roll, keeping the blade seated throughout. → Leads to [[Positions/Closed Guard]]
+- **Rotating the knee inward to turn the heel away from the blade** (Effectiveness: High) - Your Response: Follow the rotation with your hips without extending, and switch to a toe hold once they lie still, or re-pinch the knees before they complete the turn. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
+- **Boot-and-roll — driving the free foot into your hip and rolling toward the trapped side** (Effectiveness: High) - Your Response: Sit up into them and drop the outside leg to block the roll, keeping the blade in place but without extending while they move. → Leads to [[Positions/Closed Guard]]
 - **Sitting up and hand-fighting the finishing arm before it locks** (Effectiveness: Medium) - Your Response: Break their posture back down with your outside leg across their hip, then rebuild the grip from a lying position. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
 
 
@@ -376,7 +376,7 @@ With a static partner, seat the blade on the tendon and have them confirm out lo
 Partner works only to slide the foot below your hip line and to rotate the knee. Your task is to keep the capture high and the knees closed for a full minute.
 
 **Resistance** - The slow ramp
-Live application against a defending partner with the explicit rule that the extension takes at least three seconds. A faster finish counts as a failed repetition regardless of the tap.
+Live application against a defending partner with the explicit rule that the extension takes at least three seconds and stops at the first firm resistance. A faster finish counts as a failed repetition regardless of the tap.
 
 **Integration** - Chaining
 From live ashi garami, attack the Achilles and switch to a toe hold or re-enter the entanglement when the knee rotates, so the finish sits inside a chain rather than standing alone.

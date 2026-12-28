@@ -204,7 +204,7 @@ From a strategic standpoint, the Loop Choke pairs naturally with other closed gu
 
 - Maintain the deep collar grip even if the initial turning attempt is defended - the grip itself is a persistent threat
 
-- Use the self-tightening nature of the loop to your advantage - opponent resistance increases choking pressure
+- The loop tightens by itself when the opponent moves or resists: pull nothing while they move, and close it slowly
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -290,7 +290,7 @@ From a strategic standpoint, the Loop Choke pairs naturally with other closed gu
 
 - Stand up explosively from closed guard when feeling the initial collar grip insertion, using the standing motion to break the guard open and create enough distance to make the turning motion impossible
 
-- Drive weight forward and walk your knees toward the opponent's hips to flatten them, then use the stacking pressure to strip the collar grip while their mobility is compromised by your weight
+- Before the loop closes, drive weight forward and walk your knees toward the opponent's hips to flatten them, then use the stacking pressure to strip the collar grip while their mobility is compromised by your weight
 
 
 </section>
@@ -304,7 +304,7 @@ From a strategic standpoint, the Loop Choke pairs naturally with other closed gu
 **Standard Collar Drag Loop Choke**: The classic entry where the bottom player breaks posture, feeds a deep cross-collar grip, secures head control, and turns to create the loop. This is the fundamental version that all other variations build upon, relying on posture breaking and timing to establish the grip before the opponent can defend. (When to use: Use as the primary entry when you have successfully broken the opponent's posture in closed guard and they are focused on recovering base rather than defending the collar.)
 
 
-**Loop Choke off Guard Break Attempt**: When the opponent stands up or postures aggressively to break the closed guard, the bottom player uses their upward motion to insert the deep collar grip, then opens the guard and follows the opponent's retreat with the turning motion. The opponent's own guard-breaking movement creates the space and momentum for the choke. (When to use: Effective against opponents who stand up to break closed guard. Their elevation and backward movement creates ideal collar access and makes the turning motion easier to execute as they are already creating distance.)
+**Loop Choke off Guard Break Attempt**: When the opponent stands up or postures aggressively to break the closed guard, the bottom player uses their upward motion to insert the deep collar grip, then opens the guard and follows the opponent's retreat with the turning motion. The opponent's own guard-breaking movement creates the space, and it tightens the collar by itself: pull nothing on the way, and close the choke slowly once they are still. (When to use: Effective against opponents who stand up to break closed guard. Their elevation and backward movement creates ideal collar access and makes the turning motion easier to execute as they are already creating distance.)
 
 
 **Cross Collar to Loop Choke Transition**: Begin by threatening a standard cross collar choke from closed guard using a deep grip. When the opponent defends by posturing up or stripping the second hand, convert the existing deep collar grip into the loop choke by securing head control and initiating the turn. The cross collar threat forces a defensive reaction that opens the loop choke pathway. (When to use: Best against opponents who are experienced at defending cross collar chokes from guard. Their habitual defensive posturing against the cross collar creates the exact reaction needed for the loop choke entry.)

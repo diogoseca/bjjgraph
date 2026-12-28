@@ -45,7 +45,7 @@ description: "The Cross Collar Choke from Body Triangle lets your legs hold them
     {
       "@type": "HowToStep",
       "name": "Set the choking angle",
-      "text": "With both grips secured, position your wrists against the sides of the opponent's neck targeting the carotid arteries. Ensure the pressure is directed to the sides of the neck rather than the front of the throat. Tighten both grips by twisting your fists.",
+      "text": "With both grips secured, position your wrists against the sides of the opponent's neck targeting the carotid arteries. Ensure the pressure is directed to the sides of the neck rather than the front of the throat. Twist your fists slowly, and only until the slack is gone.",
       "position": 5
     },
     {
@@ -87,7 +87,7 @@ description: "The Cross Collar Choke from Body Triangle lets your legs hold them
       "name": "What role does the body triangle squeeze play during the cross collar choke finishing sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The body triangle squeeze restricts the opponent's diaphragm and compresses their ribcage, creating breathing difficulty that compounds with the blood choke. This dual pressure forces the opponent to address two simultaneous threats and often accelerates the tap. Maintaining or increasing the squeeze during the choke prevents the opponent from settling into calm defense."
+        "text": "The body triangle squeeze restricts the opponent's diaphragm and compresses their ribcage, creating breathing difficulty that compounds with the blood choke. This dual pressure forces the opponent to address two simultaneous threats and often accelerates the tap. During the choke itself keep the triangle closed without squeezing harder: the collar does the choking."
       }
     },
     {
@@ -238,7 +238,7 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 - Keep chest-to-back pressure constant to prevent the defender from creating space to turn and face you
 - Finish by pulling elbows toward your hips while expanding your chest, creating a scissoring action across both carotids
 - Chain collar attacks with RNC threats so every defensive response opens a different submission
-- Maintain the body triangle squeeze throughout the choking sequence to compound breathing restriction with blood choke pressure
+- Keep the body triangle closed throughout the choking sequence, without squeezing harder: the collar does the choking
 
 
 </section>
@@ -270,7 +270,7 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 2. **Feed the first deep collar grip**: With your choking-side hand, reach over the opponent's shoulder and feed four fingers deep inside the cross-side collar, gripping the fabric near the back of the neck. Pull the collar tight against their neck to eliminate slack. (Timing: 2-4 seconds for grip insertion)
 3. **Consolidate first grip and set angle**: Once the first grip is deep, pull your elbow down toward your hip to take up slack in the collar. Adjust your hip angle slightly to position yourself for the second hand entry. Use the body triangle squeeze to distract the defender. (Timing: 1-3 seconds for adjustment)
 4. **Work the second collar grip**: Bring your other hand over or under the opponent's opposite shoulder and feed four fingers inside the collar on the other side. This creates the crossed configuration with both hands gripping opposite collars, forming an X across the throat. (Timing: 3-6 seconds depending on opponent's hand fighting)
-5. **Set the choking angle**: With both grips secured, position your wrists against the sides of the opponent's neck targeting the carotid arteries. Ensure the pressure is directed to the sides of the neck rather than the front of the throat. Tighten both grips by twisting your fists. (Timing: 1-2 seconds for final positioning)
+5. **Set the choking angle**: With both grips secured, position your wrists against the sides of the opponent's neck targeting the carotid arteries. Ensure the pressure is directed to the sides of the neck rather than the front of the throat. Twist your fists slowly, and only until the slack is gone. (Timing: 1-2 seconds for final positioning)
 6. **Execute the finish**: Pull both elbows back toward your hips while simultaneously expanding your chest forward into the opponent's back. This scissoring action presses your wrists and forearms on both carotid arteries. Keep the body triangle closed, without squeezing harder. Once both sides of the neck are closed, hold and wait for the tap; let go of the collar at once when it comes, or if they go limp or quiet. (Timing: 3-5 seconds for progressive application)
 
 
@@ -297,8 +297,8 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 
 - **Defender strips collar grips by two-on-one grip fighting before choke is set** (Effectiveness: High) - Your Response: Immediately switch to RNC attempt when hands come off your wrists, as grip fighting exposes the neck. Alternate between collar and RNC threats to keep defender reactive. → Leads to [[Positions/Back Control/Body Triangle]]
 - **Defender tucks chin deep and hunches shoulders to block collar access** (Effectiveness: Medium) - Your Response: Use the body triangle squeeze to force them to address breathing, which loosens chin tuck. Alternatively, switch to bow and arrow by grabbing the collar from the bottom up rather than over the shoulder. → Leads to [[Positions/Back Control/Body Triangle]]
-- **Defender turns toward you to face you and escape back control entirely** (Effectiveness: Medium) - Your Response: Use your body triangle to prevent the turn. If they begin turning, switch to armbar as their arm becomes exposed, or transition to mounted triangle if they fully face you. → Leads to [[Positions/Closed Guard]]
-- **Defender reaches back to attack the body triangle lock while you work collar grips** (Effectiveness: Low) - Your Response: Their hands attacking your legs means their neck is completely undefended. Accelerate collar grip insertion and immediately apply the choke. This is a favorable exchange for the attacker. → Leads to [[Positions/Back Control/Body Triangle]]
+- **Defender turns toward you to face you and escape back control entirely** (Effectiveness: Medium) - Your Response: Use your body triangle to prevent the turn. If they begin turning, do not hold them by the collar: switch to armbar as their arm becomes exposed, or transition to mounted triangle if they fully face you. → Leads to [[Positions/Closed Guard]]
+- **Defender reaches back to attack the body triangle lock while you work collar grips** (Effectiveness: Low) - Your Response: Their hands attacking your legs means their neck is completely undefended. Take the collar grips quickly and close the choke slowly. This is a favorable exchange for the attacker. → Leads to [[Positions/Back Control/Body Triangle]]
 
 
 </section>
@@ -327,7 +327,7 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 ### 4. Releasing body triangle squeeze pressure while focusing on collar grip work
 
 - **Consequence**: Removes the breathing restriction that forces defensive errors, allowing opponent to calmly address collar grips without urgency
-- **Correction**: Maintain or increase body triangle squeeze throughout the entire collar attack sequence to keep the defender under compounding pressure
+- **Correction**: Keep the body triangle closed throughout the entire collar attack sequence, without squeezing harder once the choke closes
 
 ### 5. Attempting to finish with arm strength alone by squeezing hands together
 
@@ -353,13 +353,13 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 Practice feeding deep collar grips from body triangle on a compliant partner. Focus on four-finger insertion depth, slack removal, and proper wrist positioning against the carotid arteries. No resistance, pure technique repetition.
 
 **Phase 2: Finishing Mechanics** - Elbow retraction and chest expansion finish
-With both grips established on a compliant partner, practice the finishing motion of pulling elbows toward hips while expanding chest. Develop the feeling of mechanical advantage over muscular effort. Partner provides tap feedback on choke quality.
+With both grips established on a compliant partner, practice the finishing motion of pulling elbows toward hips while expanding chest. Develop the feeling of mechanical advantage over muscular effort. Partner provides tap feedback on choke quality. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 3: Grips Integration** - Working past active hand defense
-Partner actively defends collar grips with two-on-one defense and chin tucks. Practice overcoming grip defense while maintaining body triangle control. Introduce RNC switching when collar access is denied.
+Partner actively defends collar grips with two-on-one defense and chin tucks. Practice overcoming grip defense while maintaining body triangle control. Introduce RNC switching when collar access is denied. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 4: Live Submission Chains** - Attack cycling from body triangle, with a slow squeeze
-Full resistance sparring from established body triangle. Chain cross collar choke with RNC and bow and arrow attempts based on defensive reactions. Focus on reading opponent responses and selecting the highest-percentage attack in real time.
+Full resistance sparring from established body triangle. Chain cross collar choke with RNC and bow and arrow attempts based on defensive reactions. Focus on reading opponent responses and selecting the highest-percentage attack in real time. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

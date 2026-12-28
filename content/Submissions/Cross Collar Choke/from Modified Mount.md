@@ -265,7 +265,7 @@ From a strategic standpoint, this choke functions as a high-percentage finishing
 
 - Bridge toward the posted leg side when the attacker commits forward weight for grip insertion, using the momentum shift to create space for hip escape to closed guard or half guard
 
-- Turn toward the attacker while framing on their hip to prevent re-mounting, transitioning to turtle position if necessary to escape the collar grip threat entirely
+- Turn toward the attacker while framing on their hip to prevent re-mounting, transitioning to turtle position if necessary to escape the collar grip threat entirely. Once both sides of your neck are pressed, tap
 
 
 </section>

@@ -21,7 +21,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
     {
       "@type": "HowToStep",
       "name": "Forward roll escape before hip control is established",
-      "text": "Immediately upon recognizing the leg has crossed your shoulder and before the attacker sits up and grips your far hip If successful: You clear the omoplata entanglement entirely and land in the attacker's closed guard or recover to a neutral standing position",
+      "text": "Immediately upon recognizing the leg has crossed your shoulder and before the attacker sits up and grips your far hip. Once your shoulder is under pressure, do not roll: tap If successful: You clear the omoplata entanglement entirely and land in the attacker's closed guard or recover to a neutral standing position",
       "position": 1
     },
     {
@@ -33,7 +33,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
     {
       "@type": "HowToStep",
       "name": "Turn into attacker and stack to relieve shoulder pressure",
-      "text": "When the omoplata is partially set but the attacker has not fully committed to the forward lean finish If successful: You compress the attacker's legs and create space to extract your shoulder, recovering to their guard or a scramble position",
+      "text": "When the omoplata is partially set but the attacker has not leaned forward yet; once your shoulder is under pressure, tap If successful: You compress the attacker's legs and create space to extract your shoulder, recovering to their guard or a scramble position",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
       "name": "Omoplata defense: when do you tap to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel your shoulder being forced toward the end of your comfortable range and you cannot stop it. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training."
+        "text": "Tap immediately when you feel your shoulder being forced toward the end of your comfortable range and you cannot stop it. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
       "name": "Omoplata transition: what is your best defense, and when?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most effective defense during the transition is the forward roll, executed before the attacker establishes far hip control. As soon as you recognize the leg swinging over your head, tuck your chin, commit your weight forward, and roll over your trapped shoulder. The roll must be initiated before the attacker sits up and grips your hip — once hip control is established, the roll becomes blocked and your best escape window closes. Timing is the decisive factor in this defense."
+        "text": "The most effective defense during the transition is the forward roll, executed before the attacker establishes far hip control. As soon as you recognize the leg swinging over your head, tuck your chin, commit your weight forward, and roll over your trapped shoulder. The roll must be initiated before the attacker sits up and grips your hip — once hip control is established, the roll becomes blocked and your best escape window closes. Timing is the decisive factor in this defense. Once your shoulder is under pressure, do not roll: tap."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
       "name": "Omoplata defense: what mistake most often causes injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most dangerous mistake is attempting to explosively posture up or muscle out against a fully locked omoplata with hip control. When the attacker has tight leg control and your shoulder is already loaded under rotational pressure, a sudden forceful postural change can spike the rotational force on the shoulder joint, causing acute injury to the rotator cuff or labrum. Instead, focus on incremental positional improvements or accept the tap if escape options have genuinely closed."
+        "text": "The most dangerous mistake is attempting to explosively posture up or muscle out against a fully locked omoplata with hip control. When the attacker has tight leg control and your shoulder is already loaded under rotational pressure, a sudden forceful postural change can spike the rotational force on the shoulder joint, causing acute injury to the rotator cuff or labrum. Tap instead. Small positional improvements belong before the shoulder is loaded."
       }
     },
     {
@@ -262,9 +262,9 @@ Defending the omoplata from armbar control demands early recognition that the at
 - Recognize the transition early by feeling for the leg swing and hip rotation — every second of delay reduces your escape options significantly
 - Keep your trapped arm close to your body and avoid reaching away, which deepens the shoulder entanglement and accelerates the finish
 - Maintain an upright posture with your free hand posted on the mat to resist being flattened face-down by the attacker's forward pressure
-- The forward roll is your highest-percentage escape but only works before the attacker establishes far hip control — timing is everything
+- The forward roll is your highest-percentage escape but only before the attacker establishes far hip control and before your shoulder is under pressure; after that, tap
 - Never attempt to explosively muscle out of a locked omoplata, as this spikes rotational force on the shoulder and risks acute injury
-- If escape options have closed and the shoulder is loaded under pressure, tap early and decisively to protect long-term shoulder health
+- As soon as the shoulder is loaded under pressure and you cannot stop it, tap early and decisively to protect long-term shoulder health
 
 
 </section>
@@ -279,7 +279,7 @@ Defending the omoplata from armbar control demands early recognition that the at
 
 ### 1. Forward roll escape before hip control is established
 
-- **When to use**: Immediately upon recognizing the leg has crossed your shoulder and before the attacker sits up and grips your far hip
+- **When to use**: Immediately upon recognizing the leg has crossed your shoulder and before the attacker sits up and grips your far hip. Once your shoulder is under pressure, do not roll: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You clear the omoplata entanglement entirely and land in the attacker's closed guard or recover to a neutral standing position
 - **Risk**: If the attacker has already established hip control, the roll is blocked and you end up flattened with the omoplata tighter than before
@@ -293,7 +293,7 @@ Defending the omoplata from armbar control demands early recognition that the at
 
 ### 3. Turn into attacker and stack to relieve shoulder pressure
 
-- **When to use**: When the omoplata is partially set but the attacker has not fully committed to the forward lean finish
+- **When to use**: When the omoplata is partially set but the attacker has not leaned forward yet; once your shoulder is under pressure, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You compress the attacker's legs and create space to extract your shoulder, recovering to their guard or a scramble position
 - **Risk**: Turning the wrong direction can deepen the shoulder rotation and accelerate the finish against you
@@ -308,9 +308,9 @@ Defending the omoplata from armbar control demands early recognition that the at
 
 <p class="section-subtitle">How do you escape Omoplata from Armbar Control?</p>
 
-- Forward roll before hip control is established, using momentum to clear the shoulder entanglement and recover posture in the attacker's guard
+- Forward roll before hip control is established and before your shoulder is under pressure, using momentum to clear the shoulder entanglement and recover posture in the attacker's guard
 - Posture up and extract arm during the transition phase when the attacker is moving from armbar to omoplata and their leg control is loose
-- Turn into attacker and stack their legs to compress the omoplata structure and create space for shoulder extraction
+- Before they lean forward, turn into attacker and stack their legs to compress the omoplata structure and create space for shoulder extraction
 
 
 </section>
@@ -323,7 +323,7 @@ Defending the omoplata from armbar control demands early recognition that the at
 
 ### → [[Positions/Closed Guard]]
 
-Execute the forward roll escape before the attacker establishes far hip control, using momentum to clear the omoplata entanglement and land in their closed guard where you can reset to a neutral passing situation
+Execute the forward roll escape before the attacker establishes far hip control and before your shoulder is under pressure, using momentum to clear the omoplata entanglement and land in their closed guard where you can reset to a neutral passing situation
 
 
 
@@ -343,12 +343,12 @@ Execute the forward roll escape before the attacker establishes far hip control,
 ### 2. Attempting the forward roll without checking whether the attacker has established hip control first
 
 - **Consequence**: If the attacker has hip control, the forward roll is blocked and the rolling attempt flattens you face-down with the omoplata significantly tighter
-- **Correction**: Assess whether your far hip is free before committing to the roll. If hip control is established, switch to a posture-based defense or turn-in escape instead
+- **Correction**: Assess whether your far hip is free before committing to the roll. If hip control is established, do not roll: turn in once if your shoulder is not under pressure yet, otherwise tap
 
 ### 3. Pulling trapped arm back forcefully against a locked omoplata entanglement
 
 - **Consequence**: Can worsen shoulder position by deepening internal rotation, increases acute injury risk to the rotator cuff, and may re-expose the arm to armbar attack
-- **Correction**: Keep the arm close to your body and focus on postural escape movements rather than arm extraction. Address the body position first, and the arm will follow naturally
+- **Correction**: Keep the arm close to your body and focus on postural escape movements rather than arm extraction. Address the body position first, and the arm will follow naturally. If the shoulder is already under pressure, tap
 
 ### 4. Reaching with free arm behind you instead of posting for base
 
@@ -369,10 +369,10 @@ Execute the forward roll escape before the attacker establishes far hip control,
 Partner performs the armbar-to-omoplata transition at slow speed while you practice identifying the cues: leg lift, hip rotation, grip change. React by immediately bending your arm, posting your free hand, and preparing for escape. Repeat 15-20 times per side with zero resistance to build recognition speed.
 
 **Phase 2: Escape Timing Drills** - Developing the forward roll escape with proper timing
-Partner completes the omoplata transition at moderate speed. Practice the forward roll escape during the critical window before hip control is established. Partner provides feedback on timing — too early, too late, or correct. Perform 10-15 repetitions per round with 30% resistance, focusing on the moment hip control would be established.
+Partner completes the omoplata transition at moderate speed. Practice the forward roll escape during the critical window before hip control is established. Partner provides feedback on timing — too early, too late, or correct. Perform 10-15 repetitions per round with 30% resistance, focusing on the moment hip control would be established. Roll only before your shoulder is under pressure; once it is, tap.
 
 **Phase 3: Full Defense Under Progressive Resistance** - Integrating all defensive options against live attacks
-Start from armbar control bottom against escalating resistance from 50% to 75%. Partner attacks with the full armbar-to-omoplata chain while you apply appropriate defenses — posture recovery, forward roll, turn-in escape — based on the phase of attack. Alternate between partners for 3-minute rounds, building decision-making under genuine submission pressure.
+Start from armbar control bottom against escalating resistance from 50% to 75%. Partner attacks with the full armbar-to-omoplata chain while you apply appropriate defenses — posture recovery, forward roll, turn-in escape — based on the phase of attack. Alternate between partners for 3-minute rounds, building decision-making under genuine submission pressure. The attacker leans slowly, and you tap as soon as your shoulder is under pressure and you cannot stop it.
 
 
 

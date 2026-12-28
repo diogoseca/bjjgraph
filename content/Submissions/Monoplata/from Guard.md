@@ -232,7 +232,7 @@ Emerging from the rubber guard and omoplata systems of modern no-gi grappling, t
 
 - **Jerking or spiking the shoulder lock during application**
   - Consequence: HIGH RISK of severe shoulder injury including dislocation or rotator cuff tear
-  - Correction: ALWAYS apply pressure slowly and progressively over minimum 5-7 seconds. Communication with partner is essential. This is not a submission to finish quickly.
+  - Correction: ALWAYS apply pressure slowly and progressively over minimum 5-7 seconds, in competition too, and hold at the first firm resistance. Communication with partner is essential. This is not a submission to finish quickly.
 
 - **Failing to control opponent's wrist during setup**
   - Consequence: Opponent can hand fight and extract their arm before you secure the figure-four
@@ -258,7 +258,7 @@ Emerging from the rubber guard and omoplata systems of modern no-gi grappling, t
 
 - Address the threat progressively earlier in the sequence - prevention is far superior to late-stage escape
 
-- If caught in the figure-four, prioritize straightening your arm and stacking before the perpendicular angle is achieved
+- If caught in the figure-four, make one try to straighten your arm before their hips push; stacking belongs before the lock, because after it your weight loads your own shoulder
 
 - Tap immediately if the figure-four is locked, angle is set, and hip extension begins - explosive escape risks severe shoulder injury
 
@@ -284,7 +284,7 @@ Emerging from the rubber guard and omoplata systems of modern no-gi grappling, t
 
 - Arm retraction to posture recovery: Pull your elbow sharply back to your ribs while driving your chest forward and hips back, breaking the arm isolation before any leg configuration is established. This is the highest-percentage escape at the earliest stage.
 
-- Stack and pass: Drive your weight forward onto the attacker while circling your trapped arm's elbow tight to your body. Use the forward pressure to collapse their guard structure and step your knee through to initiate a guard pass, extracting your arm as you transition to side control.
+- Stack and pass, only before the figure-four is locked: Drive your weight forward onto the attacker while circling your trapped arm's elbow tight to your body. Use the forward pressure to collapse their guard structure and step your knee through to initiate a guard pass, extracting your arm as you transition to side control.
 
 - Forward roll escape: When the figure-four is partially locked but the attacker's free leg has not blocked your far hip, perform a controlled forward roll over your trapped shoulder. Tuck your chin and roll through to your knees, immediately posturing to face the opponent. This must be executed before hip extension begins.
 

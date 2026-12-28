@@ -257,7 +257,7 @@ The finishing sequence follows standard omoplata mechanics once the leg clears t
 
 - **Incomplete hip switch leaving the body at a diagonal rather than perpendicular**
   - Consequence: The shoulder pressure is applied at a weak angle, allowing the opponent to posture up and extract the arm with minimal effort
-  - Correction: Commit fully to the hip rotation. Use your free leg to push off the mat and drive your hips all the way through until you are sitting perpendicular to the opponent. Your belly button should point at right angles to their spine.
+  - Correction: Commit fully to the hip rotation. Use your free leg to push off the mat and bring your hips all the way round, without a jerk, until you are sitting perpendicular to the opponent. Your belly button should point at right angles to their spine.
 
 - **Failing to control the far hip immediately after the leg clears**
   - Consequence: Opponent forward rolls out of the omoplata before you can establish the finishing position, escaping cleanly or reversing to top position
@@ -279,11 +279,11 @@ The finishing sequence follows standard omoplata mechanics once the leg clears t
 
 - Recognize the leg swing initiation and immediately begin posturing up before the leg clears the shoulder
 
-- If the leg clears the shoulder, prioritize forward rolling before the attacker establishes far hip control
+- If the leg clears the shoulder, roll forward before the attacker establishes far hip control and before your shoulder is under pressure; after that, tap
 
 - Never allow your body to go flat to the mat once the omoplata position is established - stay on your knees or base
 
-- When trapped in the omoplata, protect the shoulder by turning the elbow inward and stacking weight toward the attacker
+- When trapped in the omoplata and your shoulder is not under pressure yet, turn the elbow inward and make one try to pull the arm out; once it is under pressure, tap
 
 - Tap early - the omoplata attacks a vulnerable joint with limited range and injuries happen quickly
 
@@ -305,11 +305,11 @@ The finishing sequence follows standard omoplata mechanics once the leg clears t
 ### Escape Paths
 
 
-- Forward roll through the omoplata before hip control is established, then recover posture and re-engage from top
+- Forward roll through the omoplata before hip control is established and before your shoulder is under pressure, then recover posture and re-engage from top
 
 - Limp arm extraction by rotating the elbow inward and withdrawing the arm while the attacker is still completing the hip switch
 
-- Stack and drive into the attacker to collapse the perpendicular angle and pass to closed guard or side control
+- Before they sit up, stack and drive into the attacker to collapse the perpendicular angle and pass to closed guard or side control
 
 
 </section>

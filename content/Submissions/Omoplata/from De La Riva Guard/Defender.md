@@ -27,7 +27,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
     {
       "@type": "HowToStep",
       "name": "Forward roll escape before hip control is established",
-      "text": "When the leg has cleared your shoulder but the attacker has not yet gripped your far hip or sat up to the finishing position. The 1-2 second window after the leg swing. If successful: You roll through and can re-establish top position or at minimum reset to a neutral guard engagement",
+      "text": "When the leg has cleared your shoulder but the attacker has not yet gripped your far hip or sat up to the finishing position. The 1-2 second window after the leg swing. Once your shoulder is under pressure, do not roll: tap. If successful: You roll through and can re-establish top position or at minimum reset to a neutral guard engagement",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
     {
       "@type": "HowToStep",
       "name": "Turn elbow inward and limp arm extraction",
-      "text": "When caught in the omoplata but the wrist control is not yet secured. Rotate your elbow toward your own body to reduce the shoulder rotation angle and pull the arm free. If successful: Arm is extracted and you can re-establish guard passing position",
+      "text": "When caught in the omoplata but the wrist control is not yet secured and your shoulder is not under pressure yet. Rotate your elbow toward your own body to reduce the shoulder rotation angle and pull the arm free. If successful: Arm is extracted and you can re-establish guard passing position",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
       "name": "What is the safest way to tap to the omoplata from De La Riva Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and immediately using your free hand on the opponent's body or the mat, accompanied by a verbal tap. Do not wait until maximum pain to tap, as the shoulder joint reaches its injury threshold quickly once the finishing pressure is applied. If your hands are trapped, use a foot tap or verbal signal. Tapping early preserves your shoulder for continued practice. The omoplata can cause rotator cuff tears and labrum damage that require months of recovery or surgery."
+        "text": "Tap clearly and immediately using your free hand on the opponent's body or the mat, accompanied by a verbal tap. Do not wait for pain to tap, as the shoulder joint reaches its injury threshold quickly once the finishing pressure is applied. If your hands are trapped, use a foot tap or verbal signal. Tapping early preserves your shoulder for continued practice. The omoplata can cause rotator cuff tears and labrum damage that require months of recovery or surgery."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
       "name": "When is the optimal time to attempt a forward roll escape from the omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal forward roll window is the 1-2 seconds after the attacker's leg clears your shoulder but before they grip your far hip and sit up to the perpendicular finishing position. Rolling earlier (while the leg is still swinging) can work but risks getting tangled. Rolling later (after hip control is established) is usually blocked by the far hip grip. Read the attacker's hip control hand - if it has not yet reached your far hip, the roll is still available."
+        "text": "The optimal forward roll window is the 1-2 seconds after the attacker's leg clears your shoulder but before they grip your far hip and sit up to the perpendicular finishing position. Rolling earlier (while the leg is still swinging) can work but risks getting tangled. Rolling later (after hip control is established) is usually blocked by the far hip grip, and it loads your shoulder: tap instead. Read the attacker's hip control hand - if it has not yet reached your far hip, the roll is still available."
       }
     },
     {
@@ -211,7 +211,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
 
 <section id="overview" class="content-section">
 
-Defending the omoplata from De La Riva Guard starts with recognizing the leg swing threat and keeping your elbows tight when engaging the DLR player. The critical defensive window occurs during the hip switch before the attacker establishes the perpendicular seat position and far hip control. Early posture recovery and arm extraction are far more effective than attempting to escape once the omoplata is fully locked. Forward roll escapes become necessary when prevention fails, but require careful timing to avoid being swept or giving up the back. Understanding the stages of the omoplata from DLR allows you to match the correct defensive response to each phase of the attack.
+Defending the omoplata from De La Riva Guard starts with recognizing the leg swing threat and keeping your elbows tight when engaging the DLR player. The critical defensive window occurs during the hip switch before the attacker establishes the perpendicular seat position and far hip control. Early posture recovery and arm extraction are far more effective than attempting to escape once the omoplata is fully locked. Forward roll escapes become necessary when prevention fails, but require careful timing to avoid being swept or giving up the back. Once your shoulder is under pressure, do not roll: tap. Understanding the stages of the omoplata from DLR allows you to match the correct defensive response to each phase of the attack.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
@@ -286,9 +286,9 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 
 - Keep elbows tight when engaging DLR guard to deny the arm extension that opens the omoplata entry
 - Recognize the leg swing initiation and immediately begin posturing up before the leg clears the shoulder
-- If the leg clears the shoulder, prioritize forward rolling before the attacker establishes far hip control
+- If the leg clears the shoulder, roll forward before the attacker establishes far hip control and before your shoulder is under pressure; after that, tap
 - Never allow your body to go flat to the mat once the omoplata position is established - stay on your knees or base
-- When trapped in the omoplata, protect the shoulder by turning the elbow inward and stacking weight toward the attacker
+- When trapped in the omoplata and your shoulder is not under pressure yet, turn the elbow inward and make one try to pull the arm out; once it is under pressure, tap
 - Tap early - the omoplata attacks a vulnerable joint with limited range and injuries happen quickly
 
 
@@ -311,7 +311,7 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 
 ### 2. Forward roll escape before hip control is established
 
-- **When to use**: When the leg has cleared your shoulder but the attacker has not yet gripped your far hip or sat up to the finishing position. The 1-2 second window after the leg swing.
+- **When to use**: When the leg has cleared your shoulder but the attacker has not yet gripped your far hip or sat up to the finishing position. The 1-2 second window after the leg swing. Once your shoulder is under pressure, do not roll: tap.
 - **Targets**: [[Positions/De La Riva Guard]]
 - **If successful**: You roll through and can re-establish top position or at minimum reset to a neutral guard engagement
 - **Risk**: If the attacker follows the roll, they may take your back. If you roll too late, the hip grip prevents completion.
@@ -321,11 +321,11 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 - **When to use**: When the attacker is still completing the hip switch and has not fully achieved the perpendicular position. Drive your weight into them before they can sit up.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Collapses the omoplata position and allows you to establish inside the opponent's closed guard or half guard
-- **Risk**: If the attacker has a strong position, stacking may increase shoulder pressure and accelerate the submission
+- **Risk**: If the attacker has a strong position, stacking may increase shoulder pressure and accelerate the submission. If your shoulder comes under pressure, tap.
 
 ### 4. Turn elbow inward and limp arm extraction
 
-- **When to use**: When caught in the omoplata but the wrist control is not yet secured. Rotate your elbow toward your own body to reduce the shoulder rotation angle and pull the arm free.
+- **When to use**: When caught in the omoplata but the wrist control is not yet secured and your shoulder is not under pressure yet. Rotate your elbow toward your own body to reduce the shoulder rotation angle and pull the arm free.
 - **Targets**: [[Positions/De La Riva Guard]]
 - **If successful**: Arm is extracted and you can re-establish guard passing position
 - **Risk**: Requires flexibility and timing. If wrist is already controlled, extraction becomes very difficult.
@@ -340,9 +340,9 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 
 <p class="section-subtitle">How do you escape Omoplata from De La Riva Guard?</p>
 
-- Forward roll through the omoplata before hip control is established, then recover posture and re-engage from top
+- Forward roll through the omoplata before hip control is established and before your shoulder is under pressure, then recover posture and re-engage from top
 - Limp arm extraction by rotating the elbow inward and withdrawing the arm while the attacker is still completing the hip switch
-- Stack and drive into the attacker to collapse the perpendicular angle and pass to closed guard or side control
+- Before they sit up, stack and drive into the attacker to collapse the perpendicular angle and pass to closed guard or side control
 
 
 </section>
@@ -355,7 +355,7 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 
 ### → [[Positions/De La Riva Guard]]
 
-Successfully retract the arm before the leg clears the shoulder, or complete a forward roll escape that resets to the standard DLR guard passing engagement
+Successfully retract the arm before the leg clears the shoulder, or complete a forward roll before your shoulder is under pressure, which resets to the standard DLR guard passing engagement
 
 ### → [[Positions/Closed Guard]]
 
@@ -379,7 +379,7 @@ Stack into the attacker during the hip switch, collapsing the omoplata angle and
 ### 2. Attempting to posture out of the omoplata after the attacker has established far hip control and perpendicular position
 
 - **Consequence**: The omoplata is fully locked at this stage. Posturing attempts only increase the shoulder rotation and accelerate the submission. You risk injury by fighting a locked submission.
-- **Correction**: If the attacker has hip control and is perpendicular, your best option is the forward roll or tap. Do not try to muscle out of a fully established omoplata. Tap and reset.
+- **Correction**: If the attacker has hip control and is perpendicular, do not roll and do not try to muscle out of a fully established omoplata. Tap and reset.
 
 ### 3. Rolling forward without tucking the chin and controlling the landing
 
@@ -389,7 +389,7 @@ Stack into the attacker during the hip switch, collapsing the omoplata angle and
 ### 4. Panicking and pulling the trapped arm straight back instead of rotating the elbow inward
 
 - **Consequence**: Pulling straight back against the omoplata increases shoulder rotation and can cause acute injury. The lever mechanics work against direct retraction.
-- **Correction**: Always rotate the elbow inward toward your own centerline first, then withdraw the arm along the reduced-tension angle. The inward rotation shortens the lever and reduces the shoulder stress before extraction.
+- **Correction**: Always rotate the elbow inward toward your own centerline first, then withdraw the arm along the reduced-tension angle. The inward rotation shortens the lever and reduces the shoulder stress before extraction. If the shoulder is already under pressure, tap instead.
 
 
 
@@ -405,13 +405,13 @@ Stack into the attacker during the hip switch, collapsing the omoplata angle and
 Partner drills the omoplata entry from DLR at 30% speed. Practice recognizing the hook release and arm pull, then retract and posture before the leg clears. Build the reflex of elbow-tight posture when engaging DLR. 15 repetitions per round.
 
 **Phase 2: Forward Roll Mechanics** - Controlled forward roll escape technique
-Start from the omoplata position already established (leg over shoulder, no hip control yet). Drill the forward roll with chin tucked, controlled landing, and immediate turn to face the opponent. Partner follows at 30% to build awareness of the back take threat. 10 repetitions per side.
+Start from the omoplata position already established (leg over shoulder, no hip control yet). Drill the forward roll with chin tucked, controlled landing, and immediate turn to face the opponent. Partner follows at 30%, without leaning on the shoulder, to build awareness of the back take threat. 10 repetitions per side.
 
 **Phase 3: Escape Under Resistance** - Combining recognition with escape under increasing pressure
 Partner attacks the omoplata from DLR at 50-70% resistance. Practice the full defensive sequence: recognize, attempt arm retraction, if caught attempt forward roll, if blocked attempt limp arm. Build decision-making for which escape to use based on the attacker's control level. Roll only before your shoulder is under pressure; once it is, tap.
 
 **Phase 4: Live Positional Sparring** - Full resistance defense in context
-Positional sparring starting from DLR with the top player focused on omoplata defense. Attacker has full offensive freedom from DLR. Defender practices integrating omoplata defense into their overall DLR passing strategy. Track escape success rate and identify most common failure points.
+Positional sparring starting from DLR with the top player focused on omoplata defense. Attacker has full offensive freedom from DLR. Defender practices integrating omoplata defense into their overall DLR passing strategy. Track escape success rate and identify most common failure points. The attacker leans slowly, and you tap as soon as your shoulder is under pressure and you cannot stop it.
 
 
 

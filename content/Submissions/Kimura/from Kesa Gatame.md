@@ -267,9 +267,9 @@ From a strategic standpoint, the Kimura from Kesa Gatame creates a powerful subm
 
 - Bridge and turn into opponent when head control is released during grip transition, recovering to half guard or closed guard
 
-- Break defensive grip anchor and shrimp away to recover guard before rotation reaches dangerous range
+- Before the figure-four is closed, shrimp your hips out and recover guard while your hands stay clasped
 
-- Turn face-down toward opponent during early rotation phase to relieve shoulder pressure and work toward turtle position
+- Before the arm turns, turn face-down toward opponent and work toward turtle position; if it turns and you cannot stop it, tap
 
 
 </section>

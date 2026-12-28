@@ -285,14 +285,14 @@ Defending against the North-South Choke requires early recognition and immediate
 - **When to use**: When opponent has committed to the choke side and their base has narrowed during the setup transition
 - **Targets**: [[Positions/North-South]]
 - **If successful**: Escapes to turtle position where the choke setup is disrupted
-- **Risk**: Opponent may take your back from turtle, or catch you mid-turn with the choke
+- **Risk**: Opponent may take your back from turtle, or catch you mid-turn with the choke. Once both sides of your neck are pressed, tap.
 
 ### 4. Fight the grip and hip escape to recover guard
 
 - **When to use**: When the arm has threaded under your neck but the grip is not yet secured - last viable defense window
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Recover to closed guard and escape the submission threat entirely
-- **Risk**: Very narrow timing window; if grip locks before you clear, the choke finishes
+- **Risk**: Very narrow timing window; if the grip locks before you clear, tap
 
 
 
@@ -372,10 +372,10 @@ Partner slowly performs the North-South Choke setup while you call out each reco
 Partner maintains North-South pressure while you practice creating forearm frames against their chest and maintaining them during weight shifts. Build the habit of keeping frames active whenever in North-South bottom. Add chin tuck and shoulder shrug defensive posture.
 
 **Phase 3: Timed Escape Sequences** - Executing escapes during the setup window
-Partner performs the full choke setup at increasing speeds while you practice frame-and-hip-escape defense during the early setup phase, and grip fighting during the arm threading phase. Progressively increase partner's resistance and speed until you can defend against full-speed attempts.
+Partner performs the full choke setup at increasing speeds while you practice frame-and-hip-escape defense during the early setup phase, and grip fighting during the arm threading phase. Progressively increase partner's resistance and speed until you can defend against full-speed attempts. Your partner goes fast only up to the grip and closes the choke slowly; tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defensive Sparring** - Integrating recognition and defense under full resistance
-Positional sparring starting from North-South bottom against a partner actively hunting the choke. Practice reading which attack is coming and choosing the appropriate defensive response. Include rounds where the partner mixes in kimura and positional transitions to develop complete defensive decision-making.
+Positional sparring starting from North-South bottom against a partner actively hunting the choke. Practice reading which attack is coming and choosing the appropriate defensive response. Include rounds where the partner mixes in kimura and positional transitions to develop complete defensive decision-making. Tap as soon as both sides of your neck are pressed.
 
 
 

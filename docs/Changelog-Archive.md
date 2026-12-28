@@ -30001,7 +30001,46 @@ Pages were renamed, merged and cut all year, most of them between February and J
 
 **Tests.** `tests/page_sources_test.py`, class `Addresses`: thirteen cases, thirteen mutants of the gate and the emitter, each red on the case named in its header. Three neighbours had to learn of the new file: `tests/redirect_targets_test.py`, `tests/postprocessor_contract_test.py`, and the model of the host in `tests/redirect_fallback.test.mjs`, which gave every target a folder, `/terms` too.
 
-## v1.430.7 — The place a move leaves goes dark and stays dark, and a landing's arrowheads wait for its lights (LANDING, 28 Dec 2026)
+## v1.430.5 — What the pages say about the IBJJF rules is true from 1 January 2027 (RULES, 28 Dec 2026)
+
+The IBJJF changes its rules on 1 January 2027. The straight foot lock becomes illegal for 16 and 17 year olds of every belt and for white belts, Adult to Master 8. Our pages called it "legal at every IBJJF belt level" or "legal in every ruleset", on Straight Footlock, Ankle Lock Finish, Straight Ankle Lock, Achilles Lock, Achilles Lock from Inside Ashi-Garami and Ankle Lock from X-Guard. A white belt who trusted them would be disqualified.
+
+**The source.** The federation's page of the changes, https://ibjjf.com/rule-changes-2027, with the old and the new wording side by side and the whole table of illegal moves, and the rule book of November 2026 (page 29, the same table), at https://ibjjf.com/books-videos.
+
+**What changed.** 41 sentences on 28 pages. Every one names the federation, and the new rule carries its date, so that it is true before the day and after it.
+- Straight foot lock (13): from blue belt and from the Adult division up.
+- Outside Heel Hook (8) said "prohibited for white and blue belts in most IBJJF competitions". The table opens the heel hook to one column only: brown and black belts, Adult, no-gi. Four more places on Honey Hole, Inside Ashi-Garami to Honey Hole and Inside Heel Hook from Inside Sankaku had left out the word Adult, which would send a Master into a disqualification.
+- Flying Kneebar (2), Toe Hold from Outside Ashi and from 50-50: purple belts were left out of the ban. Counter Rotation from Toe Hold called the toe hold legal "across nearly every ruleset".
+- Wrist Lock: "available to every belt from white up" was the opposite of the table, which closes it to white belts and to everybody up to 17.
+- Twister (1) and Boston Crab (4): a spinal lock without a choke is forbidden in every division, gi and no-gi, not in some.
+- Pull Guard from Ground: jumping to closed guard on a standing opponent is forbidden to white belts and up to 15 years, not "at most belt levels".
+- Guard Pull and Pull Guard from Ground (3 cards): when both pull guard, the referee counts 20 seconds and then penalizes both, never the one who sat second; the first to come on top gets an advantage; a guard puller without a grip commits a foul, and there is no advantage for forcing a stand-up.
+
+**Looked for and not found.** From the same day blue and purple belts may turn toward the foot that is not attacked in the straight foot lock; no page says they may not. No text of the app, no template and none of the pages written by hand names a rule of the federation. All 650,289 sentences of the authored pages were walked for a rule word beside a federation, a belt or a division: 379 different ones, each read.
+
+One answer line changes (Ankle Lock Finish: "Allowed in more competitions" in place of "Legal in every ruleset"). No question, key, name, number, share or edge moves, so no player's record moves. No gate reads a rule book: the next change of rules has to be looked for again.
+
+## v1.430.11 — The last submission pages read whole: legs, arms and necks (page texts, 28 Dec 2026)
+
+v1.427.4 named 55 submission pages that had only been searched and never read from the first word to the last. They are read now, both sides, every card with its wrong choices, and with them the move page Counter heel hook: 56 pages. 1,098 texts change on 51 of them. Five needed nothing: Baratoplata from Crackhead Control, Arm Triangle from Hindulotine, Cross Collar Choke from Invisible Collar, and the two guillotines from Hindulotine. With this, all 287 submission pages have been read whole, without the 62 overview pages of the families. No name of a page, address, edge, probability or outcome changes, no question changes, and every card keeps its key, so a player's record stays with it.
+
+**Signs that were read the wrong way.** Wrist Lock said to stop "the instant resistance ends", and a card of Omoplata from De La Riva called the sudden loss of resistance a mark on the way to the tap. The resistance ends when something has given way. Both say now: stop where it begins to resist firmly. Four choke pages named a red face, bulging eyes or slow movements as the proof of a good choke, one of them as "no reason to stop". That is the moment before somebody passes out. The proof is now pressure on both sides of the neck and no slack.
+
+**Counter heel hook taught a race.** Both hold a heel, and the page told the reader to turn faster. It says now: hide your own heel first; once they hold it, free it, and tap if it turns. Three defender options of this page have other names. They are plain text there and no card hangs on them.
+
+**Force on the head and the spine.** Peruvian Necktie ordered the leg to push the head down, although one of its own cards says that this only bends the neck; the leg now only keeps the head where it is. Short Choke from Gift Wrap drove the shoulder into the back of the head in nine places. Triangle from Open Guard pulled the head down before the angle was cut, went "past the breaking point" on the way to an omoplata, and counted a pressed spine as a success for the player who stacks. Weight on a straight arm to bend it again (Kimura from Quarter Guard) is weight on the shoulder now.
+
+**While somebody moves, the grip is closed and nothing is pulled.** Turns, rolls, falls, throws and lifts with the lock or the choke on: on the standing Kimura, the Reverse Kimura, the Monoplata, the Bow and Arrow and the Loop Choke pages the finish begins again, slowly, only when both lie still.
+
+**The caught player.** Rolls, bridges and turns stand before the lock or the second collar grip now, and after it the answer is the tap. Rolling Omoplata told the reader to roll while the hips already press on the shoulder, which the same card calls the danger.
+
+**An end for every step and drill that presses**, and a slow finish in competition too: the same two corrections as in v1.427.3 and v1.427.4, on the pages they had not reached.
+
+**Cards.** 30 answer lines and 9 wrong choices have other words. Every changed sentence was read by a second reader, who read the pages whole as well.
+
+**Not in this change.** The 62 overview pages of the families are not corrected here.
+
+## v1.430.12 — The place a move leaves goes dark and stays dark, and a landing's arrowheads wait for its lights (LANDING, 28 Dec 2026)
 
 Two faults while the map travels to a landing, found by pressing today's app.
 

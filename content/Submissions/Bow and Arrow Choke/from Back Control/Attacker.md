@@ -57,7 +57,7 @@ description: "Bow and Arrow Choke from Back Control: hooks and seatbelt come fir
     {
       "@type": "HowToStep",
       "name": "Complete the finish or transition",
-      "text": "If the opponent taps, immediately release all grips and pressure. If they defend by tucking the chin or fighting the collar, maintain position and regrip deeper into the collar, pulling material through to tighten the loop. If the choke stalls, consider transitioning to an armbar by releasing the leg grip and throwing your leg over their face while maintaining collar tension, using their extended defensive arm as the target.",
+      "text": "If the opponent taps, immediately release all grips and pressure. If they defend by tucking the chin or fighting the collar, maintain position and regrip deeper into the collar, pulling material through to tighten the loop. If the choke stalls, consider transitioning to an armbar by releasing the leg grip and bringing your leg over their face, with the collar in your hand but without pulling, using their extended defensive arm as the target.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "Bow and Arrow Choke from Back Control: hooks and seatbelt come fir
       "name": "Seatbelt to Collar Grip, they turn toward you: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you have already established the collar grip, maintain it and use your remaining hook to slow their rotation. Pull the collar tight to prevent them from completing the turn, as the collar itself becomes a rotation check. If the collar is not yet secured, abandon the bow and arrow attempt and re-establish the seatbelt to maintain back control, as losing the back is a far worse outcome than missing one submission attempt. Position retention always takes priority over submission attempts."
+        "text": "If you have already established the collar grip, maintain it and use your remaining hook to slow their rotation. Do not pull on the collar to stop the turn: it tightens by itself as they rotate, and a pull twists the neck. If the collar is not yet secured, abandon the bow and arrow attempt and re-establish the seatbelt to maintain back control, as losing the back is a far worse outcome than missing one submission attempt. Position retention always takes priority over submission attempts."
       }
     }
   ]
@@ -204,7 +204,7 @@ description: "Bow and Arrow Choke from Back Control: hooks and seatbelt come fir
 
 <section id="overview" class="content-section">
 
-Attacking with the Bow and Arrow Choke from back control requires methodical grip establishment before committing to the finish. The attack begins from a position of complete dominance with hooks and seatbelt control already secured. Your primary challenge is establishing the deep collar grip across the opponent's neck without losing positional control. Once the collar is secured, the transition to the finishing position involves controlling the opponent's far leg and extending your body to create the two-directional pull that compresses the carotid arteries. The key insight is that this choke should never be rushed. Patient grip establishment followed by decisive commitment to the finish yields far higher success rates than hurried attempts that sacrifice positional control.
+Attacking with the Bow and Arrow Choke from back control requires methodical grip establishment before committing to the finish. The attack begins from a position of complete dominance with hooks and seatbelt control already secured. Your primary challenge is establishing the deep collar grip across the opponent's neck without losing positional control. Once the collar is secured, the transition to the finishing position involves controlling the opponent's far leg and extending your body to create the two-directional pull that compresses the carotid arteries. The key insight is that this choke should never be rushed. Patient grip establishment followed by a slow, steady finish yields far higher success rates than hurried attempts that sacrifice positional control.
 
 **From Position**: [[Positions/Back Control]] (Top)
 
@@ -278,7 +278,7 @@ Attacking with the Bow and Arrow Choke from back control requires methodical gri
 4. **Begin sliding to perpendicular angle**: With the collar in one hand and the far leg in the other, begin rotating your body toward a perpendicular angle relative to the opponent. Your choking-side leg extends along their back to block their hip movement, while your body transitions from behind them to beside them. Maintain tension on both grips throughout this rotation to prevent any slack in the choke and keep the opponent's posture broken. (Timing: 2-3 seconds for rotation)
 5. **Establish finishing position with leg extension**: Plant your far foot on the mat and extend your choking-side leg across the opponent's torso or hip, creating a brace point. Your body should now be roughly perpendicular to the opponent's body with your back approaching or touching the mat. The opponent's body is stretched between your collar grip pulling their neck and your leg grip pulling their lower body in the opposite direction, creating the characteristic bow shape. (Timing: 2-3 seconds for position establishment)
 6. **Apply progressive finishing pressure**: Pull the collar grip toward your chest while simultaneously pulling the leg grip away from you and extending your legs to straighten the opponent's body. The two opposing forces compress the collar material deep into the carotid arteries. Apply pressure progressively over 3-5 seconds, squeezing your elbows toward your ribcage and arching slightly. When the collar is closed on both sides of the neck, stretch no further: hold and wait for the tap. Release at once when it comes, or if they go limp or quiet. (Timing: 3-5 seconds progressive application)
-7. **Complete the finish or transition**: If the opponent taps, immediately release all grips and pressure. If they defend by tucking the chin or fighting the collar, maintain position and regrip deeper into the collar, pulling material through to tighten the loop. If the choke stalls, consider transitioning to an armbar by releasing the leg grip and throwing your leg over their face while maintaining collar tension, using their extended defensive arm as the target. (Timing: Varies based on opponent response)
+7. **Complete the finish or transition**: If the opponent taps, immediately release all grips and pressure. If they defend by tucking the chin or fighting the collar, maintain position and regrip deeper into the collar, pulling material through to tighten the loop. If the choke stalls, consider transitioning to an armbar by releasing the leg grip and bringing your leg over their face, with the collar in your hand but without pulling, using their extended defensive arm as the target. (Timing: Varies based on opponent response)
 
 
 </section>
@@ -344,7 +344,7 @@ Attacking with the Bow and Arrow Choke from back control requires methodical gri
 ### 6. Holding the choke in a stalled position without adjusting grip depth when the opponent survives the initial squeeze
 
 - **Consequence**: Wastes energy and grip strength on an ineffective choke while the opponent works to strip grips and escape the position
-- **Correction**: If the choke does not produce a tap within 5-7 seconds, adjust by walking the collar deeper, changing the angle of pull, or transitioning to an armbar or back retake rather than grinding a shallow grip.
+- **Correction**: If both sides of the neck are closed, hold and add nothing. If they are not and no tap comes within 5-7 seconds, adjust by walking the collar deeper, changing the angle of pull, or transitioning to an armbar or back retake rather than grinding a shallow grip.
 
 
 
@@ -363,13 +363,13 @@ Practice feeding the collar grip from the seatbelt position with a stationary pa
 Drill the complete transition: collar grip, hip slide, leg grab, perpendicular rotation, and finishing extension with a compliant partner. Emphasize maintaining control at each checkpoint before progressing to the next step. Practice 10 full repetitions per side.
 
 **Phase 3: Progressive Resistance** - Executing against increasing defensive resistance
-Partner provides graduated resistance (25%, 50%, 75%) focusing on common defenses: grip stripping, chin tucking, turning in, and blocking the leg grab. Attacker practices adjusting technique in real-time to overcome each defensive layer.
+Partner provides graduated resistance (25%, 50%, 75%) focusing on common defenses: grip stripping, chin tucking, turning in, and blocking the leg grab. Attacker practices adjusting technique in real-time to overcome each defensive layer. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 4: Chain Integration** - Combining with RNC and armbar as back attack system
 Practice the bow and arrow as part of a three-attack system from back control. Drill transitioning between RNC attempt, bow and arrow setup, and armbar based on the opponent's defensive reactions. Flow between attacks without resetting position.
 
 **Phase 5: Live Application** - Execution in sparring, with a slow squeeze
-Specific sparring starting from back control. Attacker must use bow and arrow as primary attack with RNC and armbar as secondary options. Focus on reading defensive reactions, timing the collar entry, and committing decisively to the finish. Track success rate over 10 rounds.
+Specific sparring starting from back control. Attacker must use bow and arrow as primary attack with RNC and armbar as secondary options. Focus on reading defensive reactions, timing the collar entry, and finishing slowly. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet. Track success rate over 10 rounds.
 
 
 

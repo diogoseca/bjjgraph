@@ -387,10 +387,10 @@ for (const viewport of VIEWPORTS) {
       expect(landed, "the exchange landed inside the sampled window").toBeGreaterThan(0);
     });
 
-    // EVERY MOVE OF A HAND (v1.430.7). The test above plays one move, which leads the camera sideways. Most lie above or below the place they
+    // EVERY MOVE OF A HAND (v1.430.12). The test above plays one move, which leads the camera sideways. Most lie above or below the place they
     // are played from, and no calm camera keeps both over the cards (at 1440 px it would have to pull back 3.7 times, in the middle of 129
     // moves of ten hands): the place you leave slides under them. So the rule is asked of where the light is (`lightRule`): that lies above
-    // the cards, and the place you left is out. Until v1.430.7 its glow came back as the light arrived at the move, and shone until the
+    // the cards, and the place you left is out. Until v1.430.12 its glow came back as the light arrived at the move, and shone until the
     // landing, 2 s, for six of these ten moves under the cards.
     test("every move of a hand: the camera keeps its bounds, where the light is lies above the cards, and the place left behind is out", async ({ page }) => {
       test.setTimeout(300_000);

@@ -93,7 +93,7 @@ description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy whil
       "name": "Your opponent clasps their hands together as you establish the figure-four—what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, so hold it still, without pulses, and stop the moment the hands come apart."
+        "text": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart while the figure-four stays still, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, so hold it still, without pulses, and stop the moment the hands come apart."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy whil
       "name": "How does the Kimura finish from Kesa Gatame differ mechanically from side control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The perpendicular body angle in Kesa Gatame creates a different rotational platform. Instead of rotating the arm while positioned parallel to the opponent, you drive the rotation through your torso and hips from a perpendicular angle, generating force through core rotation rather than shoulder and arm strength. The pre-loaded arm trap under your armpit also means the elbow is already close to your body, creating a tighter fulcrum from the start. This angle often makes the finish faster and harder to defend."
+        "text": "The perpendicular body angle in Kesa Gatame creates a different rotational platform. Instead of rotating the arm while positioned parallel to the opponent, you drive the rotation through your torso and hips from a perpendicular angle, generating force through core rotation rather than shoulder and arm strength. The pre-loaded arm trap under your armpit also means the elbow is already close to your body, creating a tighter fulcrum from the start. From this angle the lock is tight sooner and harder to defend, so turn all the more slowly."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy whil
       "name": "How do you know when you have reached the point of no escape for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when the figure-four is fully locked, the opponent's elbow is pinned against your torso, and you have begun rotation past the neutral shoulder position. Once the hand passes behind the opponent's hip line and begins traveling toward their opposite shoulder, defensive gripping becomes nearly impossible and the structural limit of the shoulder is rapidly approaching. At this point, the submission is essentially secured and only a tap should follow."
+        "text": "The point of no escape occurs when the figure-four is fully locked, the opponent's elbow is pinned against your torso, and you have begun rotation past the neutral shoulder position. Once the hand passes behind the opponent's hip line and begins traveling toward their opposite shoulder, defensive gripping becomes nearly impossible and the structural limit of the shoulder is rapidly approaching. You do not have to turn that far: hold at the first firm resistance, which comes earlier in a stiff shoulder, and wait for the tap."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy whil
       "name": "What are the key safety considerations when applying the Kimura from Kesa Gatame in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply rotation slowly and progressively over 3-5 seconds minimum, never jerking or spiking the movement. Monitor your partner's reactions constantly for signs of distress. Ensure they have at least one hand free to tap at all times. Release immediately upon any tap signal—verbal, hand, foot, or any distress sound. Return the arm to neutral gently rather than releasing suddenly. The shoulder joint can sustain catastrophic damage within fractions of a second once the structural limit is reached, making controlled application essential."
+        "text": "Apply rotation slowly and progressively over 3-5 seconds minimum, in competition too, never jerking or spiking the movement, and stop at the first firm resistance. Monitor your partner's reactions constantly for signs of distress. Ensure they have at least one hand free to tap at all times. Release immediately upon any tap signal—verbal, hand, foot, or any distress sound. Return the arm to neutral gently rather than releasing suddenly. The shoulder joint can sustain catastrophic damage within fractions of a second once the structural limit is reached, making controlled application essential."
       }
     }
   ]
@@ -321,10 +321,10 @@ Attacking the Kimura from Kesa Gatame leverages the position's built-in arm isol
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Kesa Gatame?</p>
 
-- **Opponent clasps hands together in ball-and-socket or S-grip to prevent figure-four separation and arm rotation** (Effectiveness: High) - Your Response: Use your knee or hip to pry the grip apart by wedging between their hands, or transition to an Americana by reversing the rotational direction while maintaining wrist control → Leads to [[Positions/Side Control/Kesa Gatame]]
-- **Opponent straightens their arm forcefully to prevent the elbow bend required for Kimura rotation** (Effectiveness: Medium) - Your Response: Transition immediately to an armbar by shifting your hips over the straightened arm, or switch to an Americana which works with the extended arm angle → Leads to [[Positions/Side Control/Kesa Gatame]]
-- **Opponent bridges and turns into you during the grip transition when head control is momentarily released** (Effectiveness: Medium) - Your Response: Accept the turn and flow to mount position, maintaining the figure-four grip which becomes a mounted Kimura opportunity with even greater finishing leverage → Leads to [[Positions/Side Control/Kesa Gatame]]
-- **Opponent shrimps away explosively and recovers guard during the grip change window** (Effectiveness: Low) - Your Response: Follow their hip movement and maintain the figure-four grip, continuing the Kimura from inside their closed guard where it remains a viable attack → Leads to [[Positions/Closed Guard]]
+- **Opponent clasps hands together in ball-and-socket or S-grip to prevent figure-four separation and arm rotation** (Effectiveness: High) - Your Response: Hold the figure-four still, wedge your knee or hip between their hands to pry the grip apart and stop the moment it opens, or transition to an Americana by reversing the rotational direction while maintaining wrist control → Leads to [[Positions/Side Control/Kesa Gatame]]
+- **Opponent straightens their arm forcefully to prevent the elbow bend required for Kimura rotation** (Effectiveness: Medium) - Your Response: Transition immediately to an armbar by shifting your hips over the straightened arm, or switch to an Americana which works with the extended arm angle, both slowly, because a straight arm has hardly any way left → Leads to [[Positions/Side Control/Kesa Gatame]]
+- **Opponent bridges and turns into you during the grip transition when head control is momentarily released** (Effectiveness: Medium) - Your Response: Accept the turn and flow to mount position, keeping the figure-four grip closed without turning the arm, which becomes a mounted Kimura opportunity with even greater finishing leverage → Leads to [[Positions/Side Control/Kesa Gatame]]
+- **Opponent shrimps away explosively and recovers guard during the grip change window** (Effectiveness: Low) - Your Response: Follow their hip movement with the figure-four grip closed and without turning the arm, and go on slowly from inside their closed guard once you both lie still → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -358,7 +358,7 @@ Attacking the Kimura from Kesa Gatame leverages the position's built-in arm isol
 ### 5. Rushing the rotation speed to finish before opponent can mount a defense
 
 - **Consequence**: Jerky application increases injury risk and often allows opponent to find defensive grip during momentary slack between movements
-- **Correction**: Apply steady progressive rotation at training-appropriate speed, maintaining constant pressure that eliminates slack and gives partner time to tap safely
+- **Correction**: Apply steady progressive rotation over 3-5 seconds minimum, in competition too, maintaining constant pressure that eliminates slack and gives partner time to tap safely
 
 ### 6. Neglecting posted leg position during the finishing sequence
 
@@ -379,13 +379,13 @@ Attacking the Kimura from Kesa Gatame leverages the position's built-in arm isol
 Practice the grip change from Kesa Gatame headlock to figure-four Kimura grip with a cooperative partner. Focus on maintaining chest pressure throughout the transition. Perform 20 reps each side, gradually increasing partner resistance over sessions until the transition feels automatic.
 
 **Phase 2: Rotational Mechanics** - Hip-driven finishing rotation using torso rather than arms
-With figure-four already established, practice the finishing rotation using hip movement and core engagement rather than arm strength. Partner provides moderate resistance. Focus on keeping elbow pinned to body and applying smooth progressive pressure. 15 reps each side with emphasis on controlled speed.
+With figure-four already established, practice the finishing rotation using hip movement and core engagement rather than arm strength. Partner provides moderate resistance. Focus on keeping elbow pinned to body and applying smooth progressive pressure that stops at the first firm resistance. 15 reps each side with emphasis on controlled speed.
 
 **Phase 3: Counter and Chain Drilling** - Recognizing and responding to common defensive reactions
-Partner alternates between three defenses: clasping hands, straightening arm, and bridging into you. Practice recognizing each defense and transitioning to the appropriate counter (grip break, Americana or armbar switch, mount transition). 5-minute flow rounds building reaction speed.
+Partner alternates between three defenses: clasping hands, straightening arm, and bridging into you. Practice recognizing each defense and transitioning to the appropriate counter (grip break, Americana or armbar switch, mount transition). 5-minute flow rounds building reaction speed. Only the changes are quick: no arm is turned fast.
 
 **Phase 4: Live Positional Sparring** - Full application under realistic resistance from Kesa Gatame
-Start in Kesa Gatame with full resistance. Top player works Kimura attacks and submission chains while bottom player defends and escapes freely. 3-minute rounds alternating roles. Focus on recognizing openings and timing the grip transition to coincide with opponent's defensive lapses.
+Start in Kesa Gatame with full resistance. Top player works Kimura attacks and submission chains while bottom player defends and escapes freely. 3-minute rounds alternating roles. Focus on recognizing openings and timing the grip transition to coincide with opponent's defensive lapses. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

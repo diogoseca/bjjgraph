@@ -21,7 +21,7 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker to relieve shoulder rotation pressure",
-      "text": "As soon as you feel rotational pressure beginning on your shoulder, before the grip tightens fully If successful: Relieves shoulder pressure and may create scramble opportunity, though attacker may follow rotation for back take",
+      "text": "As soon as you feel the grip close, before the arm turns; once the arm turns and you cannot stop it, tap If successful: Relieves shoulder pressure and may create scramble opportunity, though attacker may follow rotation for back take",
       "position": 1
     },
     {
@@ -33,13 +33,13 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
     {
       "@type": "HowToStep",
       "name": "Drive forward explosively to stand up and posture while keeping elbow tight",
-      "text": "When attacker's weight is relatively light or during a transition moment before they settle their base If successful: Standing posture removes most of the attacker's leverage and makes the reverse Kimura mechanically difficult to finish",
+      "text": "When attacker's weight is relatively light or before they settle their base, and the arm is not turning yet. Stand up steadily, without a jerk If successful: Standing posture removes most of the attacker's leverage and makes the reverse Kimura mechanically difficult to finish",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Sit to guard by pulling attacker into your closed guard or half guard",
-      "text": "When standing defense is failing and you need to change the positional dynamics to remove their standing leverage If successful: Changes the angle and removes their standing base advantage, creating guard recovery opportunities",
+      "text": "When the grip is locked but the arm is not turning yet, and you need to remove their standing leverage. Sit down close to them, so that your weight never hangs on the arm; once the arm turns and you cannot stop it, tap If successful: Changes the angle and removes their standing base advantage, creating guard recovery opportunities",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
       "name": "Why is turning away from the attacker the worst mistake when defending a Reverse Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning away from the attacker exposes your back completely, which is exactly the secondary attack the attacker is hoping for. The reverse Kimura naturally creates a dilemma: if you stay, the shoulder lock progresses; if you turn away, the attacker follows your rotation with their grip still intact and transitions directly to back control. Back control is arguably a worse position than the original submission threat because it opens up rear naked choke, additional Kimura attempts, and other attacks. Always turn toward the attacker to relieve shoulder pressure while keeping your back protected."
+        "text": "Turning away from the attacker exposes your back completely, which is exactly the secondary attack the attacker is hoping for. The reverse Kimura naturally creates a dilemma: if you stay, the shoulder lock progresses; if you turn away, the attacker follows your rotation with their grip still intact and transitions directly to back control. Back control is arguably a worse position than the original submission threat because it opens up rear naked choke, additional Kimura attempts, and other attacks. Always turn toward the attacker to relieve shoulder pressure while keeping your back protected. And once the arm turns and you cannot stop it, tap."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
       "name": "Which grip-breaking target should you prioritize against an established Reverse Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Target the wrist-on-wrist connection where the attacker grips their own wrist. This is the weakest structural point of any figure-four lock. Use your free hand to peel or pry at this connection while simultaneously keeping your elbow tight to your body to limit rotational space. Attack the grip with your fingers working under their hand at the wrist junction rather than trying to pull your trapped arm free. Two-on-one grip fighting at this connection point is far more efficient than trying to overpower the entire figure-four structure by muscling your arm out."
+        "text": "Target the wrist-on-wrist connection where the attacker grips their own wrist. This is the weakest structural point of any figure-four lock. Use your free hand to peel or pry at this connection while simultaneously keeping your elbow tight to your body to limit rotational space. Attack the grip with your fingers working under their hand at the wrist junction rather than trying to pull your trapped arm free. Two-on-one grip fighting at this connection point is far more efficient than trying to overpower the entire figure-four structure by muscling your arm out. Once the arm turns and you cannot stop it, tap."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
       "name": "Caught in a standing Reverse Kimura, what is your safety priority before attempting any escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The immediate safety priority is stabilizing your base and controlling the potential for uncontrolled falls. Standing shoulder locks carry dual injury risks: the submission itself and the fall. Plant your feet in a wide athletic stance, keep your knees bent, and maintain your center of gravity low. Only then begin your escape sequence. If you feel yourself losing balance during the escape attempt, communicate verbally with your partner and control the descent to the ground rather than fighting the fall. An uncontrolled fall with a locked shoulder submission can cause catastrophic injury."
+        "text": "The immediate safety priority is stabilizing your base and controlling the potential for uncontrolled falls. Standing shoulder locks carry dual injury risks: the submission itself and the fall. Plant your feet in a wide athletic stance, keep your knees bent, and maintain your center of gravity low. If the arm is already turning and you cannot stop it, tap. Otherwise begin your escape sequence now. If you feel yourself losing balance during the escape attempt, communicate verbally with your partner and control the descent to the ground rather than fighting the fall. An uncontrolled fall with a locked shoulder submission can cause catastrophic injury."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
       "name": "How does recovering upright posture change the mechanics of the Reverse Kimura defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When you achieve upright standing posture with your torso vertical, the attacker loses most of their leverage for the reverse Kimura. The submission relies on the attacker having a downward angle or perpendicular body position relative to your arm to generate effective rotation. Standing upright changes the force vectors so that the attacker must now lift your arm rather than rotate it, which requires significantly more strength. Additionally, your standing base gives you the mobility to circle, change angles, and use your full body weight to resist rotation—advantages that disappear when you are bent over or grounded."
+        "text": "When you achieve upright standing posture with your torso vertical, the attacker loses most of their leverage for the reverse Kimura. The submission relies on the attacker having a downward angle or perpendicular body position relative to your arm to generate effective rotation. Standing upright changes the force vectors so that the attacker must now lift your arm rather than rotate it, which requires significantly more strength. Additionally, your standing base gives you the mobility to circle, change angles, and use your full body weight to resist rotation—advantages that disappear when you are bent over or grounded. Stand up before the arm turns; once it turns and you cannot stop it, tap."
       }
     }
   ]
@@ -156,7 +156,7 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
 
 <section id="overview" class="content-section">
 
-Defending the Reverse Kimura requires understanding its unique grip mechanics and the specific dangers posed by the reversed figure-four configuration. Unlike the standard Kimura where the attacker's forearm sits behind your arm, the Reverse Kimura places the forearm in front, which changes the direction of escape and the timing window for defensive reactions. The primary danger is that this grip can finish more abruptly than a standard Kimura because the reversed leverage angle accelerates internal rotation once the shoulder reaches its mechanical limit. Defense begins with early recognition—feeling the attacker thread their arm in front of yours and grip their own wrist is the critical moment where prevention is easiest. Once the grip is locked, your defensive priority shifts to preventing rotation by keeping your elbow tight to your body and fighting to straighten the arm or turn into the attacker. The reverse Kimura is most commonly encountered from standing, front headlock, and turtle positions, so familiarity with positional escapes from those contexts is essential. Successful defense often results in returning to a neutral standing position or recovering guard, but poorly timed escapes—particularly turning away from the attacker—can expose the back and create worse problems than the original submission threat.
+Defending the Reverse Kimura requires understanding its unique grip mechanics and the specific dangers posed by the reversed figure-four configuration. Unlike the standard Kimura where the attacker's forearm sits behind your arm, the Reverse Kimura places the forearm in front, which changes the direction of escape and the timing window for defensive reactions. The primary danger is that this grip can finish more abruptly than a standard Kimura because the reversed leverage angle accelerates internal rotation once the shoulder reaches its mechanical limit. Defense begins with early recognition—feeling the attacker thread their arm in front of yours and grip their own wrist is the critical moment where prevention is easiest. Once the grip is locked, your defensive priority shifts to preventing rotation by keeping your elbow tight to your body and fighting to straighten the arm or turn into the attacker; once the arm turns and you cannot stop it, tap. The reverse Kimura is most commonly encountered from standing, front headlock, and turtle positions, so familiarity with positional escapes from those contexts is essential. Successful defense often results in returning to a neutral standing position or recovering guard, but poorly timed escapes—particularly turning away from the attacker—can expose the back and create worse problems than the original submission threat.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
@@ -189,11 +189,11 @@ Defending the Reverse Kimura requires understanding its unique grip mechanics an
 
 - Recognize the reverse grip entry early and fight the grip before it locks—prevention is far easier than escape
 - Keep your elbow pinned tight to your ribcage to deny the rotational space needed for the submission to progress
-- Turn toward the attacker rather than away to relieve shoulder pressure without exposing your back
+- Turn toward the attacker before the arm turns, never away, because that exposes your back
 - Fight the controlling wrist grip with your free hand as the primary method of breaking the submission structure
 - Maintain posture and stand up whenever possible—the reverse Kimura loses leverage when you achieve an upright position
 - Never try to simply power out by pulling your arm straight back, as this plays into the attacker's leverage angle
-- Stay calm and systematic—panicked explosive movements from standing positions create fall and injury risk for both practitioners
+- Stay calm and systematic, and once the arm turns and you cannot stop it, tap—panicked explosive movements from standing positions create fall and injury risk for both practitioners
 
 
 </section>
@@ -208,7 +208,7 @@ Defending the Reverse Kimura requires understanding its unique grip mechanics an
 
 ### 1. Turn into the attacker to relieve shoulder rotation pressure
 
-- **When to use**: As soon as you feel rotational pressure beginning on your shoulder, before the grip tightens fully
+- **When to use**: As soon as you feel the grip close, before the arm turns; once the arm turns and you cannot stop it, tap
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: Relieves shoulder pressure and may create scramble opportunity, though attacker may follow rotation for back take
 - **Risk**: If attacker reads the turn, they can follow your rotation to establish back control with hooks
@@ -222,14 +222,14 @@ Defending the Reverse Kimura requires understanding its unique grip mechanics an
 
 ### 3. Drive forward explosively to stand up and posture while keeping elbow tight
 
-- **When to use**: When attacker's weight is relatively light or during a transition moment before they settle their base
+- **When to use**: When attacker's weight is relatively light or before they settle their base, and the arm is not turning yet. Stand up steadily, without a jerk
 - **Targets**: [[Positions/Standing Position]]
 - **If successful**: Standing posture removes most of the attacker's leverage and makes the reverse Kimura mechanically difficult to finish
 - **Risk**: If attacker maintains the grip during standup, they may have submission control from a standing position which carries fall risk
 
 ### 4. Sit to guard by pulling attacker into your closed guard or half guard
 
-- **When to use**: When standing defense is failing and you need to change the positional dynamics to remove their standing leverage
+- **When to use**: When the grip is locked but the arm is not turning yet, and you need to remove their standing leverage. Sit down close to them, so that your weight never hangs on the arm; once the arm turns and you cannot stop it, tap
 - **Targets**: [[Positions/Standing Position]]
 - **If successful**: Changes the angle and removes their standing base advantage, creating guard recovery opportunities
 - **Risk**: Attacker may maintain the grip and continue the submission from top position, though their leverage is reduced
@@ -244,9 +244,9 @@ Defending the Reverse Kimura requires understanding its unique grip mechanics an
 
 <p class="section-subtitle">How do you escape Reverse Kimura from Standing Position?</p>
 
-- Strip the wrist grip with free hand, straighten arm, and circle away to re-establish neutral standing position
-- Turn into the attacker to relieve rotation, fight for underhook, and recover to front headlock defense or standing clinch
-- Drive forward to technical standup while keeping elbow pinned to ribs, using posture to eliminate their leverage angle
+- Before the arm turns, strip the wrist grip with your free hand, straighten arm, and circle away to re-establish neutral standing position
+- Before the arm turns, turn into the attacker, fight for underhook, and recover to front headlock defense or standing clinch
+- Before the arm turns, come forward steadily to technical standup while keeping elbow pinned to ribs, using posture to eliminate their leverage angle
 
 
 </section>
@@ -259,11 +259,11 @@ Defending the Reverse Kimura requires understanding its unique grip mechanics an
 
 ### → [[Positions/Standing Position]]
 
-Strip the reverse grip by attacking the wrist connection with your free hand, straighten your arm explosively, and circle away to neutral standing position before the attacker can re-establish control
+Strip the reverse grip by attacking the wrist connection with your free hand, straighten your arm steadily, and circle away to neutral standing position before the attacker can re-establish control
 
 ### → [[Positions/Front Headlock]]
 
-Turn into the attacker to relieve shoulder pressure, fight for an underhook on the near side, and use the scramble to recover to a front headlock defensive position where you can work standard front headlock escapes
+Before the arm turns, turn into the attacker, fight for an underhook on the near side, and use the scramble to recover to a front headlock defensive position where you can work standard front headlock escapes
 
 
 
@@ -278,7 +278,7 @@ Turn into the attacker to relieve shoulder pressure, fight for an underhook on t
 ### 1. Turning away from the attacker to escape the shoulder lock
 
 - **Consequence**: Exposes the back completely, allowing attacker to follow rotation and establish back control with hooks—a far worse position than the original submission threat
-- **Correction**: Always turn toward the attacker to relieve pressure. Turning into them removes the rotational angle and makes it harder for them to follow you to the back.
+- **Correction**: Always turn toward the attacker to relieve pressure. Turning into them removes the rotational angle and makes it harder for them to follow you to the back. If the arm is already turning and you cannot stop it, tap.
 
 ### 2. Trying to power the arm straight back against the figure-four grip
 
@@ -298,7 +298,7 @@ Turn into the attacker to relieve shoulder pressure, fight for an underhook on t
 ### 5. Dropping to knees or flattening out under pressure rather than maintaining athletic stance
 
 - **Consequence**: Removes your ability to stand and posture, gives attacker weight advantage from top, and limits defensive mobility
-- **Correction**: Maintain your feet under you and keep an athletic base. If forced down, immediately work to recover your knees under your hips and fight back to standing rather than accepting a grounded position.
+- **Correction**: Maintain your feet under you and keep an athletic base. If forced down, immediately work to recover your knees under your hips and come back to standing, as long as the arm is not turning.
 
 
 
@@ -317,10 +317,10 @@ Partner slowly attempts to establish the reverse Kimura grip from standing, fron
 Partner establishes the reverse Kimura grip at moderate depth but does not apply rotational pressure. Defender practices stripping the wrist connection with the free hand, turning into the attacker, and recovering posture. Alternate between standing and grounded scenarios. Build confidence in the grip-breaking mechanics before adding resistance.
 
 **Phase 3: Defense Under Pressure** - Defending with progressive rotational pressure and realistic resistance
-Partner establishes reverse Kimura and applies slow, progressive rotational pressure at 50-70% intensity. Defender must use the full defensive sequence: stabilize base, fight the grip, turn appropriately, and escape to neutral. Partner follows defensive movements to simulate the back take threat when defender turns. Tap early and reset when caught—build defensive timing through repetition rather than toughing through dangerous positions.
+Partner establishes reverse Kimura and holds it without turning the arm while you move. Then the partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn. Defender must use the full defensive sequence: stabilize base, fight the grip, turn appropriately, and escape to neutral. Partner follows defensive movements to simulate the back take threat when defender turns. Tap early and reset when caught—build defensive timing through repetition rather than toughing through dangerous positions.
 
 **Phase 4: Live Defensive Scenarios** - Defending reverse Kimura attempts during live rolling conditions
-Start from positions where reverse Kimura is likely (standing clinch, front headlock, turtle bottom). Partner attacks with full commitment while defender works all defensive tools at realistic pace. Review after each round to identify where recognition failed or escape timing was late. Integrate reverse Kimura defense into normal rolling awareness.
+Start from positions where reverse Kimura is likely (standing clinch, front headlock, turtle bottom). Partner attacks with full commitment while defender works all defensive tools at realistic pace. Review after each round to identify where recognition failed or escape timing was late. Integrate reverse Kimura defense into normal rolling awareness. The attacker turns the arm slowly, and you tap as soon as you cannot stop it.
 
 
 

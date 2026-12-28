@@ -111,7 +111,7 @@ export const controls = [
     [['dt*Math.min(1,((ft<0?os.l:e)-H)/ft,((ht<0?0:et)-B)/ht)-V,', 'dt-V,']], 'ways on which no light was seen to run'],
   ['lights-too-few', 'map-lights.spec.ts', '390x691 /Positions/Open-Guard/Bottom: within',
     [['/(2.5+12*', '/(.7+12*']], 'ways on which no light was seen to run'],
-  // THE PLACE A MOVE LEAVES, AND THE LANDING UNDER ITS CARD (v1.430.7): the glow comes back as the light arrives; every arrowhead at once
+  // THE PLACE A MOVE LEAVES, AND THE LANDING UNDER ITS CARD (v1.430.12): the glow comes back as the light arrives; every arrowhead at once
   // while a card lies over the place (`still` is a local of the drawing, so the frame it was so in is noted, and asked)
   ['glow-back-while-it-is-decided', 'camera-continuity.spec.ts', '1440px camera continuity.*every move of a hand',
     [['H&&!this._replay&&this._exchangeAt()!==P&&(z=0)', '!1&&H&&P&&(z=0)']], 'and the place left behind is out'],

@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from North-South | BJJ Submission | BJJ Graph"
-description: "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips."
+description: "The North-South Choke from North-South feeds your near arm palm up under their neck. Set the shoulder at one side, lock your hands and lower your hips slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The North-South Choke from North-South feeds your near arm palm up
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from North-South",
-  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
+  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Set the shoulder at one side, lock your hands and lower your hips slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -204,7 +204,7 @@ Strategically, the North-South Choke creates a powerful dilemma when combined wi
 
 - **Squeezing with arm strength instead of using hip drop and body rotation**
   - Consequence: Fatigues your arms rapidly, produces a weaker choke that experienced opponents can endure, and telegraphs the finish attempt
-  - Correction: Drop your hips toward the mat and rotate your torso away from the opponent to generate choking pressure through body structure and leverage
+  - Correction: Lower your hips slowly toward the mat and rotate your torso away from the opponent to generate choking pressure through body structure and leverage
 
 
 </section>

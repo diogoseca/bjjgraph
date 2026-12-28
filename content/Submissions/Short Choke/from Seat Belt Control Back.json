@@ -41,7 +41,7 @@
         "recovery_time": "2-5 days with rest"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum in training",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum",
     "tap_signals": [
       "Verbal tap or verbal signal",
       "Physical hand tap on partner or mat",
@@ -60,7 +60,7 @@
       "Never continue pressure after tap signal",
       "Never practice on partners with neck injuries or medical conditions",
       "Always ensure partner can tap with at least one hand",
-      "Never use competition speed during initial learning phases"
+      "Never close the choke fast, neither in training nor in competition"
     ]
   },
   "from_positions": [
@@ -180,7 +180,7 @@
       {
         "step_number": 4,
         "action": "Feed the lapel across the front of the throat",
-        "description": "Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should create a band of pressure across the front of the throat, not ride up onto the jaw or chin.",
+        "description": "Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should lie under the chin and press on the two sides of the neck, not on the front of the throat, and not ride up onto the jaw or chin.",
         "timing": "1-2 seconds to position the lapel correctly across the arteries"
       },
       {
@@ -193,7 +193,7 @@
         "step_number": 6,
         "action": "Apply finishing pressure through body mechanics",
         "description": "Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet.",
-        "timing": "2-4 seconds of steady squeeze until the tap; if limp, let go"
+        "timing": "3-5 seconds of slow squeeze, then hold for the tap; if limp, let go"
       },
       {
         "step_number": 7,
@@ -212,7 +212,7 @@
       {
         "counter": "Chin tuck combined with shoulder shrug to block lapel feed across the throat",
         "effectiveness": "Medium",
-        "your_response": "Use the over-arm to pry the chin up by cupping under the jaw or pulling the forehead back, then redirect the lapel under the chin while their posture is momentarily disrupted.",
+        "your_response": "Use the over-arm to lift the chin a little by cupping under the jaw, never by pulling the forehead back, then redirect the lapel under the chin while their posture is momentarily disrupted.",
         "targets_outcome": "Seat Belt Control Back/Top"
       },
       {
@@ -224,7 +224,7 @@
       {
         "counter": "Hands inside the lapel to create a frame preventing the collar from tightening against the neck",
         "effectiveness": "Low",
-        "your_response": "Use chest pressure and the finishing squeeze to compress their defensive frame. Their fingers inside the collar actually help transmit pressure to the neck once you apply body mechanics.",
+        "your_response": "Use chest pressure and the finishing squeeze to compress their defensive frame. Their fingers inside the collar actually help transmit pressure to the neck once you apply body mechanics. Press slowly, and stop once both sides of the neck are closed.",
         "targets_outcome": "Seat Belt Control Back/Top"
       }
     ],
@@ -237,7 +237,7 @@
       {
         "error": "Feeding the lapel above the chin onto the jaw instead of across the throat at carotid level",
         "consequence": "Creates a jaw crank rather than a blood choke, which is painful but does not produce unconsciousness and gives the opponent time to mount a grip-fighting defense",
-        "correction": "Aim the lapel feed at the Adam's apple level. Pull the collar material downward as you feed it across to ensure it slides under the chin and sits against the carotid arteries."
+        "correction": "Feed the lapel under the chin. Pull the collar material downward as you feed it across, so that it lies below the jaw and presses on the two sides of the neck, not on the Adam's apple."
       },
       {
         "error": "Gripping the collar too far from the neck with extended arms rather than a compact grip",
@@ -252,7 +252,7 @@
       {
         "error": "Attempting to finish with arm strength by squeezing biceps rather than using body mechanics",
         "consequence": "Grip fatigues within seconds, the choke loosens as forearms tire, and the opponent gains time to mount a defensive response while you exhaust your arms",
-        "correction": "Finish by expanding your chest, pulling elbows back toward your ribs, and driving hips forward. The choking pressure should come from your torso expanding against the trapped collar, not from arm muscle contraction."
+        "correction": "Finish by expanding your chest, pulling elbows back toward your ribs, and driving hips forward. The choking pressure should come from your torso expanding against the trapped collar, not from arm muscle contraction. Do it slowly, and stop once both sides of the neck are closed."
       },
       {
         "error": "Telegraphing the collar grip by visibly reaching for the lapel with an extended arm",
@@ -269,17 +269,17 @@
       {
         "phase": "Phase 2 - Positional Integration",
         "focus": "Combining back control maintenance with choke entry",
-        "description": "From established seat belt back control with hooks, practice the full sequence of threatening RNC, transitioning to collar grip, and finishing the choke. Partner provides light defensive reactions but does not actively escape. Focus on maintaining hooks and chest pressure throughout the grip transition."
+        "description": "From established seat belt back control with hooks, practice the full sequence of threatening RNC, transitioning to collar grip, and finishing the choke. Partner provides light defensive reactions but does not actively escape. Focus on maintaining hooks and chest pressure throughout the grip transition. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 3 - Defensive Resistance",
         "focus": "Executing against active grip fighting and chin defense",
-        "description": "Partner actively defends with two-on-one grip fighting, chin tucking, and shoulder shrugging. Practice overcoming each defensive response with the appropriate counter. Work at 50-70% speed with increasing intensity. Include chain attacks where blocked Short Choke flows back to RNC attempts."
+        "description": "Partner actively defends with two-on-one grip fighting, chin tucking, and shoulder shrugging. Practice overcoming each defensive response with the appropriate counter. Work at 50-70% speed with increasing intensity. Include chain attacks where blocked Short Choke flows back to RNC attempts. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4 - Live Positional Sparring",
-        "focus": "Full-speed application from back control",
-        "description": "Begin in seat belt back control with full resistance from partner. Work the complete attack system including RNC threats, Short Choke entries, and transitions between the two. Reset when position is lost or submission is achieved. Track success rate and identify patterns in defensive responses."
+        "focus": "Live application from back control",
+        "description": "Begin in seat belt back control with full resistance from partner. Work the complete attack system including RNC threats, Short Choke entries, and transitions between the two. Reset when position is lost or submission is achieved. Track success rate and identify patterns in defensive responses. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -300,7 +300,7 @@
       },
       {
         "question": "How do you confirm the Short Choke is on the carotids and not crushing the windpipe?",
-        "answer": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and pressure on both sides of the neck, without coughing. Do not wait until they feel dizzy: that comes just before they pass out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat.",
+        "answer": "A correctly positioned blood choke gives pressure on both sides of the neck, without coughing. Do not wait for a red face or for dizziness: they come just before somebody passes out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat.",
         "safety_critical": true,
         "answer_line": "Pressure at both sides, no gagging",
         "distractors": {
@@ -345,7 +345,7 @@
       },
       {
         "question": "They jam fingers inside the collar against their neck: how do you finish the Short Choke?",
-        "answer": "Apply progressive finishing pressure through chest expansion and elbow retraction rather than trying to out-muscle their defensive fingers. Their fingers actually transmit pressure to the neck as the collar tightens, making their defense counterproductive once sufficient force is applied. Drive your hips forward while expanding your chest to generate compressive force that overwhelms the finger defense. If their fingers create enough space to delay the finish, consider switching to an armbar attack on the arm they extended to defend.",
+        "answer": "Apply progressive finishing pressure through chest expansion and elbow retraction rather than trying to out-muscle their defensive fingers. Their fingers actually transmit pressure to the neck as the collar tightens, making their defense counterproductive once sufficient force is applied. Drive your hips slowly forward while expanding your chest, and stop once both sides of the neck are closed. If their fingers create enough space to delay the finish, consider switching to an armbar attack on the arm they extended to defend.",
         "safety_critical": false,
         "answer_line": "Expand chest, retract elbows",
         "distractors": {
@@ -457,7 +457,7 @@
       "Prioritize collar control over chin tucking when you detect the attacker reaching for lapel material, since chin defense does not stop collar-based chokes",
       "Strip the collar grip at the hand before the lapel crosses the throat, using two-on-one grip fighting on the attacker's gripping hand",
       "Exploit the attacker's grip transition window when they release the seat belt to reach for the collar, as this creates a momentary reduction in back control",
-      "Maintain active hip movement to prevent the attacker from settling into a stable finishing position even if the collar grip is initially secured",
+      "Maintain active hip movement to prevent the attacker from settling into a stable finishing position even if the collar grip is initially secured. Once the choke tightens, do not move any more: tap",
       "Keep elbows tight to your body to prevent arm isolation while defending the collar, since extending arms to fight grips can expose armbar entries"
     ],
     "recognition_cues": [
@@ -479,21 +479,21 @@
         "when_to_use": "When you cannot reach the attacker's gripping hand but detect the collar being manipulated. Pulling your own collar tight reduces available material for the feed.",
         "targets_outcome": "Seat Belt Control Back/Top",
         "if_successful": "Denies the attacker sufficient collar material to complete the choke, stalling the attack and forcing them to try a different submission",
-        "risk": "Static chin-tuck defense is only a temporary measure and does not address the underlying back control problem"
+        "risk": "Static chin-tuck defense is only a temporary measure and does not address the underlying back control problem. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Explosive hip escape during the grip transition to exploit the momentary loss of seat belt control",
         "when_to_use": "The instant you feel the seat belt grip break as the attacker releases the over-arm to reach for the collar. This window lasts only 1-2 seconds.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escape back control entirely during the transition window, recovering to guard or half guard position",
-        "risk": "If the escape fails, you are now in back control without having addressed the collar grip, potentially in a worse defensive position"
+        "risk": "If the escape fails, you are now in back control without having addressed the collar grip, potentially in a worse defensive position. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Turn toward the choking side to face the attacker and reduce collar leverage",
         "when_to_use": "When the lapel has already been partially fed but not yet secured with a secondary grip. Turning reduces the effective angle of the collar choke.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Converts the back control situation into a face-to-face position where the collar choke loses mechanical advantage",
-        "risk": "Turning exposes you to mount if the attacker follows the rotation and establishes top position during the transition"
+        "risk": "Turning exposes you to mount if the attacker follows the rotation and establishes top position during the transition. Once both sides of your neck are pressed, tap."
       }
     ],
     "escape_paths": [
@@ -524,7 +524,7 @@
       {
         "error": "Panicking and bridging explosively once the collar pressure is felt on the throat",
         "consequence": "Explosive bridging against a secured collar choke often tightens the choke by driving your neck into the lapel. The attacker rides the bridge and the choke gets worse.",
-        "correction": "Stay calm and address the grip systematically. If the collar is already across the throat, focus on creating space between the lapel and your neck by pulling the gripping hand forward, not by bridging backward into the choke."
+        "correction": "Stay calm and address the grip systematically. If the collar is already across the throat, focus on creating space between the lapel and your neck by pulling the gripping hand forward, not by bridging backward into the choke. Once both sides of your neck are pressed, tap."
       },
       {
         "error": "Extending both arms forward to push away the choking pressure at the collar line",
@@ -565,9 +565,9 @@
       },
       {
         "question": "What defensive options are available at each stage of the Short Choke attempt?",
-        "answer": "Early stage when attacker reaches for collar: two-on-one grip strip on the reaching hand, or explosive hip escape through the opened seat belt. Middle stage when lapel is being fed across: pull your own collar tight to deny material, or turn toward the choking side to reduce leverage angle. Late stage when choke is locked with secondary grip: emergency frame against the forearms and bridge toward the open side to create any possible space. The earlier you intervene, the higher your success probability, with late-stage defense having less than 15% effectiveness.",
+        "answer": "Early stage when attacker reaches for collar: two-on-one grip strip on the reaching hand, or explosive hip escape through the opened seat belt. Middle stage when lapel is being fed across: pull your own collar tight to deny material, or turn toward the choking side to reduce leverage angle. Late stage when the choke is locked with the secondary grip: tap. The earlier you intervene, the higher your success probability, with late-stage defense having less than 15% effectiveness.",
         "safety_critical": false,
-        "answer_line": "Strip the grip early, frame late",
+        "answer_line": "Strip grip early, tap once locked",
         "distractors": {
           "plausible": [
             "Wait and defend only late-stage",
@@ -595,7 +595,7 @@
       },
       {
         "question": "When should you attempt to escape back control versus focusing purely on collar grip defense?",
-        "answer": "Attempt the escape during the grip transition window when the attacker breaks their seat belt to reach for the collar. This 1-2 second window represents a significant reduction in back control structure. If you miss this window and the collar grip is established, shift to pure grip defense first to prevent the choke from being completed, then work your escape once the choking threat is neutralized. Never attempt an escape while the choke is actively tightening, as the movement may accelerate unconsciousness.",
+        "answer": "Attempt the escape during the grip transition window when the attacker breaks their seat belt to reach for the collar. This 1-2 second window represents a significant reduction in back control structure. If you miss this window and the collar grip is established, shift to pure grip defense first to prevent the choke from being completed, then work your escape once the choking threat is neutralized. Never attempt an escape while the choke is actively tightening, as the movement may accelerate unconsciousness. If both sides of your neck are pressed, tap.",
         "safety_critical": true,
         "answer_line": "Escape in the grip transition window",
         "distractors": {
@@ -618,17 +618,17 @@
       {
         "phase": "Phase 2 - Grip Defense Mechanics",
         "focus": "Two-on-one collar grip stripping technique",
-        "description": "Partner establishes a collar grip at various stages of the Short Choke setup. Defender practices stripping the grip using two-on-one technique with controlled resistance. Focus on hand placement, grip breaking angles, and timing. Progress from static grips to dynamic grip fighting."
+        "description": "Partner establishes a collar grip at various stages of the Short Choke setup. Defender practices stripping the grip using two-on-one technique with controlled resistance. Focus on hand placement, grip breaking angles, and timing. Progress from static grips to dynamic grip fighting. Your partner holds the collar without pulling it tight."
       },
       {
         "phase": "Phase 3 - Escape Integration",
         "focus": "Combining grip defense with back escape sequences",
-        "description": "Partner attempts the full Short Choke sequence with moderate resistance. Defender practices the complete defensive protocol: recognition, grip strip or collar defense, then immediate escape attempt during the disrupted back control. Work at increasing speed and intensity, tracking success rates."
+        "description": "Partner attempts the full Short Choke sequence with moderate resistance. Defender practices the complete defensive protocol: recognition, grip strip or collar defense, then immediate escape attempt during the disrupted back control. Work at increasing speed and intensity, tracking success rates. Your partner closes the choke slowly, and you tap as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Phase 4 - Live Defensive Sparring",
         "focus": "Full-speed defense against complete back attack system",
-        "description": "Start in seat belt back control with full resistance. Attacker uses the complete RNC and Short Choke two-threat system. Defender must recognize and defend both attacks while working escape sequences. Reset on submission or successful escape. Focus on staying calm under pressure and making correct defensive reads."
+        "description": "Start in seat belt back control with full resistance. Attacker uses the complete RNC and Short Choke two-threat system. Defender must recognize and defend both attacks while working escape sequences. Reset on submission or successful escape. Focus on staying calm under pressure and making correct defensive reads. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

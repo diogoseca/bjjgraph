@@ -51,13 +51,13 @@ description: "For the Heel Hook from 50-50 Guard, you first win inside position 
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure",
-      "text": "Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over 5-7 seconds in training, allowing the defender adequate time to recognize the submission and tap.",
+      "text": "Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over at least 5-7 seconds, in competition too, allowing the defender adequate time to recognize the submission and tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with progressive pressure",
-      "text": "Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap must come long before the torque reaches the limit of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, stop when the slack is gone and hold there without adding until the opponent taps or the referee intervenes.",
+      "text": "Continue the slow hip rotation with the heel tight against your chest, only until the slack is gone. Stop there, in training and in competition, and hold without adding until the opponent taps or the referee intervenes. The tap must come long before the torque reaches the limit of the knee ligaments.",
       "position": 7
     }
   ],
@@ -277,8 +277,8 @@ Attacking the heel hook from 50-50 Guard requires winning the inside position ba
 3. **Isolate and expose the heel**: Use two-on-one grip fighting to strip the defender's hands away from their own heel. Attack their wrist control with your dominant hand while your other hand works to access the heel. The defender will try to tuck their heel close to their body by rotating their knee inward, so you must control their ankle alignment to prevent this defensive rotation. (Timing: 5-10 seconds of persistent grip fighting)
 4. **Establish two-handed heel cup grip**: Once the heel is exposed, secure a deep two-handed grip with one hand cupping the heel bone itself and the other hand wrapping around the ankle or Achilles tendon area. Pull the heel tight against your chest or sternum to create a solid connection point. The depth of this grip directly determines your finishing power and control. (Timing: Secure within 1-2 seconds of heel exposure)
 5. **Clear remaining defensive grips**: Before initiating the finish, ensure the defender cannot strip your heel grip by clearing any remaining hand control they have on your wrists or forearms. Use shoulder pressure or brief grip adjustments to strip their defensive grips. This step prevents the common failure pattern where the defender breaks your grip mid-rotation. (Timing: 1-3 seconds, do not rush this step)
-6. **Apply controlled rotational pressure**: Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over 5-7 seconds in training, allowing the defender adequate time to recognize the submission and tap. (Timing: Minimum 5-7 seconds from initial rotation to full pressure in training)
-7. **Complete the finish with progressive pressure**: Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap must come long before the torque reaches the limit of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, stop when the slack is gone and hold there without adding until the opponent taps or the referee intervenes. (Timing: Immediate release upon any tap signal)
+6. **Apply controlled rotational pressure**: Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over at least 5-7 seconds, in competition too, allowing the defender adequate time to recognize the submission and tap. (Timing: Minimum 5-7 seconds from initial rotation until the slack is gone)
+7. **Complete the finish with progressive pressure**: Continue the slow hip rotation with the heel tight against your chest, only until the slack is gone. Stop there, in training and in competition, and hold without adding until the opponent taps or the referee intervenes. The tap must come long before the torque reaches the limit of the knee ligaments. (Timing: Immediate release upon any tap signal)
 
 
 </section>
@@ -303,8 +303,8 @@ Attacking the heel hook from 50-50 Guard requires winning the inside position ba
 <p class="section-subtitle">How might your opponent defend against Heel Hook from 50-50 Guard?</p>
 
 - **Heel hiding by rotating knee inward and tucking heel close to body** (Effectiveness: High) - Your Response: If heel hiding is established within 3-5 seconds, transition to kneebar or back take rather than forcing the heel exposure. If partially hidden, use ankle control to prevent full rotation and work to re-expose. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Two-on-one grip fighting to strip heel cup before rotation begins** (Effectiveness: High) - Your Response: Deepen your heel grip by pulling the heel tighter against your chest. Use your legs to control their hip movement while securing the grip. If stripped, immediately re-establish grip or transition to alternative attack. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Position reversal by matching inside position and sweeping to top** (Effectiveness: Medium) - Your Response: Maintain heavy hip pressure and inside leg control to prevent inside position recovery. If they begin matching position, accelerate your attack sequence or transition to back take before they complete the reversal. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Two-on-one grip fighting to strip heel cup before rotation begins** (Effectiveness: High) - Your Response: Deepen your heel grip by pulling the heel tighter against your chest. Use your legs to control their hip movement while securing the grip, and do not turn the heel while their hands are on yours. If stripped, immediately re-establish grip or transition to alternative attack. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Position reversal by matching inside position and sweeping to top** (Effectiveness: Medium) - Your Response: Maintain heavy hip pressure and inside leg control to prevent inside position recovery. If they begin matching position, leave the heel and transition to back take before they complete the reversal. Never turn the heel faster to beat them to it. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Leg extraction and escape to standing or closed guard** (Effectiveness: Medium) - Your Response: Tighten your leg triangle around their trapped leg immediately when you feel extraction attempts. Drive hips forward to close the gap. If extraction succeeds, follow into top position or pursue the back take. → Leads to [[Positions/Closed Guard]]
 
 
@@ -324,7 +324,7 @@ Attacking the heel hook from 50-50 Guard requires winning the inside position ba
 ### 2. Applying sudden explosive rotational force instead of progressive pressure
 
 - **Consequence**: Extreme injury risk to training partner. Knee ligaments can rupture in a fraction of a second under explosive rotation, and the defender has no time to tap.
-- **Correction**: Apply all rotational pressure through slow, progressive hip turning over a minimum of 5-7 seconds in training. Never jerk, crank, or explosively rotate. The finish should feel like steady pressure building, not a sudden pop.
+- **Correction**: Apply all rotational pressure through slow, progressive hip turning over a minimum of 5-7 seconds, in competition too, and stop when the slack is gone. Never jerk, crank, or explosively rotate. The finish should feel like steady pressure building, not a sudden pop.
 
 ### 3. Using arm strength to rotate the heel instead of hip turning mechanics
 
@@ -357,13 +357,13 @@ Attacking the heel hook from 50-50 Guard requires winning the inside position ba
 <p class="section-subtitle">How do you train Heel Hook from 50-50 Guard (Attacker)?</p>
 
 **Phase 1: Mechanical Foundation** - Heel grip mechanics and rotation direction
-Practice the two-handed heel cup grip and rotational finishing mechanics on a compliant partner with zero resistance. Focus on proper hand placement, chest connection, and hip turning direction. Drill 50 repetitions per session to build muscle memory for the grip and rotation pattern.
+Practice the two-handed heel cup grip and rotational finishing mechanics on a compliant partner with zero resistance. Focus on proper hand placement, chest connection, and hip turning direction, and stop every turn before the slack is gone. Drill 50 repetitions per session to build muscle memory for the grip and rotation pattern.
 
 **Phase 2: Positional Integration** - Inside position to heel exposure sequence
 Drill the complete sequence from inside position establishment through heel exposure to grip acquisition with a partner providing 30% resistance. Focus on the transition between each phase without rushing. Partner provides progressive resistance on grip fighting only.
 
 **Phase 3: Defensive Reactions** - Countering common defenses and chaining attacks
-Partner actively defends using heel hiding, grip fighting, and position reversal attempts at 50-60% intensity. Practice recognizing when to persist with the heel hook versus transitioning to kneebar, back take, or alternative leg entanglement. Develop submission chains through repetitive situational drilling.
+Partner actively defends using heel hiding, grip fighting, and position reversal attempts at 50-60% intensity. Practice recognizing when to persist with the heel hook versus transitioning to kneebar, back take, or alternative leg entanglement. Develop submission chains through repetitive situational drilling. Do not turn the heel while they move.
 
 **Phase 4: Live Application** - Full sparring integration with safety protocols
 Apply the heel hook from 50-50 in live rolling with trusted training partners who have heel hook defense experience. Maintain strict safety protocols with slow application speed. Focus on recognizing entry opportunities from scrambles and guard passing exchanges rather than pre-set positions.

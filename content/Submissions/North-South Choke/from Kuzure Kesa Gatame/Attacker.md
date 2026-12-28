@@ -95,7 +95,7 @@ description: "From Kuzure Kesa Gatame, your near arm goes deep under the neck. T
       "name": "Why does the hip sprawl finish the north-south choke, and what happens if your hips stay close?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hip sprawl creates a fulcrum effect where the body acts as a lever. As the hips move away, the shoulder is driven deeper into the carotid pocket, and the arm wrap tightens against the far-side carotid. With hips close, there is insufficient leverage to generate meaningful compression - the choke feels tight from the attacker's perspective but lacks the mechanical advantage needed for arterial restriction. The sprawl converts body weight into directed choking pressure rather than relying on muscular arm squeeze."
+        "text": "The hip sprawl creates a fulcrum effect where the body acts as a lever. As the hips move away, the shoulder is driven deeper into the carotid pocket, and the arm wrap tightens against the far-side carotid. With hips close, there is insufficient leverage to generate meaningful compression - the choke feels tight from the attacker's perspective but lacks the mechanical advantage needed for arterial restriction. The sprawl converts body weight into directed choking pressure rather than relying on muscular arm squeeze. Sprawl slowly, and stop once both sides of the neck are closed."
       }
     },
     {
@@ -236,8 +236,8 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 - Maintain constant chest-to-chest contact throughout the transition to prevent any defensive windows from opening
 - Thread the choking arm deep under the neck before committing to the north-south slide - shallow placement lands on the chin
 - Use smooth rotational movement rather than lifting and repositioning to preserve pressure continuity
-- The shoulder is the primary choking mechanism, not arm squeeze - drive it deep into the carotid pocket between neck and near shoulder
-- Hip sprawl creates the finishing compression - squeeze by driving hips away from the opponent, not by arm strength alone
+- The shoulder is the primary choking mechanism, not arm squeeze - lower it slowly into the carotid pocket between neck and near shoulder
+- Hip sprawl creates the finishing compression - sprawl slowly, by moving the hips away and not by arm strength alone, until both sides of the neck are closed
 - Control the far arm before applying finishing pressure to eliminate the primary roll escape pathway
 
 
@@ -322,7 +322,7 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 ### 3. Keeping hips too close to the opponent when applying the finishing squeeze
 
 - **Consequence**: Insufficient compression angle means the shoulder cannot drive deep enough into the carotid pocket, and the choke remains loose and ineffective
-- **Correction**: Sprawl your hips decisively away from the opponent's body to create the fulcrum effect. The further your hips are from their body, the tighter the shoulder drives into the neck.
+- **Correction**: Sprawl your hips slowly away from the opponent's body to create the fulcrum effect, and stop once both sides of the neck are closed.
 
 ### 4. Attempting to finish with arm squeeze strength instead of shoulder pressure and hip mechanics
 
@@ -353,13 +353,13 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 Practice the choking arm thread from Kuzure Kesa Gatame on a fully cooperative partner. Focus on feeding the arm deep under the neck, finding the carotid pocket with your shoulder, and understanding the correct sprawl angle. No resistance, no finishing pressure. 20 repetitions per side.
 
 **Phase 2: Transition Flow** - Full sequence from MSH to choke finish
-Drill the complete transition from settled Kuzure Kesa Gatame through the rotational slide to north-south alignment and into the finishing position. Partner provides zero resistance but maintains realistic body positioning. Focus on maintaining constant chest contact throughout the movement and arriving in proper finishing position.
+Drill the complete transition from settled Kuzure Kesa Gatame through the rotational slide to north-south alignment and into the finishing position. Partner provides zero resistance but maintains realistic body positioning. Focus on maintaining constant chest contact throughout the movement and arriving in proper finishing position. Stop there, before the squeeze.
 
 **Phase 3: Progressive Resistance** - Executing against increasing defensive intensity
-Partner begins at 30% resistance, increasing to 70% over multiple rounds. Partner uses specific defenses: framing on hip, bridging, near-arm extraction. Attacker practices reading defensive reactions and adjusting the entry accordingly. Emphasize timing the thread with moments of reduced defensive activity.
+Partner begins at 30% resistance, increasing to 70% over multiple rounds. Partner uses specific defenses: framing on hip, bridging, near-arm extraction. Attacker practices reading defensive reactions and adjusting the entry accordingly. Emphasize timing the thread with moments of reduced defensive activity. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 4: Positional Sparring Integration** - Live application from Kuzure Kesa Gatame start
-Start in Kuzure Kesa Gatame with full resistance. Attacker must read the situation to determine when the North-South Choke entry is available versus other attacks. Practice chaining with americanas and kimuras when the choke entry is defended. Rounds of 3 minutes with reset on escape or submission.
+Start in Kuzure Kesa Gatame with full resistance. Attacker must read the situation to determine when the North-South Choke entry is available versus other attacks. Practice chaining with americanas and kimuras when the choke entry is defended. Rounds of 3 minutes with reset on escape or submission. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 
