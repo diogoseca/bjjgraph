@@ -165,6 +165,19 @@ None while the library is still loading: its own first page view is of the page 
 before with each one (`$prev_pageview_*`, its time included); `$pageleave` stays one a visit. Pinned by
 `tests/page_views.test.mjs` and `e2e/journeys/page-views.spec.ts`.
 
+### Failures on a visitor's device
+
+| Event | Trigger |
+|-------|---------|
+| `neural_error_raised` | An uncaught error or a refused promise in one of the app's own files, or a start that broke (v1.431.0). Each place once, five a page load at most |
+
+It carries `kind` (the error's name) and `at` (function, file with its version, line and column, as the browser writes them). The
+message is never sent: a failed `JSON.parse` quotes the text it could not read. Only from bjjgraph.org and its preview, never from a
+browser under remote control, and not for a file or an answer that did not arrive. Two listeners in `neural/build/build.mjs` fetch
+`errors.js` (`neural/src/errors.src.js`) once something has failed. Pinned by `tests/errors.test.mjs` and `e2e/journeys/errors.spec.ts`.
+To find the place: check out the commit whose `package.json` has that version, run `npm run dev:neural:app`, and open the file of
+that name in `neural/dist/` at the line and column. Method names survive the build. No source map is built or served.
+
 ### Deliberate exploration
 
 `_trackExplore()` observes explicit navigation inputs, before focus changes. Each accepted

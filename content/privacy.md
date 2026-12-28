@@ -15,7 +15,7 @@ description: How BJJGraph collects, uses, stores, and protects your data.
 }
 </script>
 
-**Effective date: 23 December 2026**
+**Effective date: 28 December 2026**
 
 This Privacy Policy explains how **BJJGraph** ("BJJGraph", "we", "us") collects, uses, stores, and shares information when you use the website at [bjjgraph.org](https://bjjgraph.org) (the "Service"). BJJGraph is an educational Brazilian Jiu-Jitsu knowledge graph and training tool. The Service is currently in **beta** and under active development.
 
@@ -24,7 +24,7 @@ If you have any questions about this policy or your data, contact us at **[suppo
 ## In short
 
 - **What we keep.** Without an account, your progress stays in this browser, and it reaches us only if someone signs in on it. If you sign in (with Google, or with email and password), we keep your account details and sync your training progress to our database so it follows you.
-- **Analytics.** We use PostHog to see how the site is used: the pages you visit, what you click (with the text of what you clicked), anything you type into Feedback, your device and browser, and your IP address with an approximate location. It recognises a returning browser.
+- **Analytics.** We use PostHog to see how the site is used: the pages you visit, what you click (with the text of what you clicked), anything you type into Feedback, a report of the error if something on the page fails, your device and browser, and your IP address with an approximate location. It recognises a returning browser.
 - **Others who help run the site.** Supabase (accounts), Cloudflare (hosting and visit counts), Google (sign-in, fonts and YouTube videos), Bunny.net, jsDelivr and GitHub. The full policy below lists what each one receives.
 - **What we do not do.** We do not sell your personal data, and we do not use it for third-party advertising.
 - **Your rights.** To see, correct, export or delete your data, or to delete your account, email **[support@bjjgraph.org](mailto:support@bjjgraph.org)**.
@@ -75,6 +75,7 @@ We use **PostHog** to understand how the Service is used. PostHog collects, on o
 - **Your IP address** and the **approximate location** derived from it (we do not store precise location)
 - **Interaction events**, such as picking a move, answering a flashcard, or clicking an affiliate link, and the text of any feedback you send
 - **Clicks on the page**, recorded automatically, with the text of what was clicked
+- If something on the page fails, a report of the error: what failed, where in our code, on which page, and with which device and browser.
 
 Sometimes we show visitors different versions of a screen, picked at random, to learn which one works better. Which version you got is kept in your browser and sent with the usage events above.
 

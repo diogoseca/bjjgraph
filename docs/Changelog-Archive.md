@@ -30150,3 +30150,17 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 **Tests.** `tests/fold.test.mjs` (the draw, the shares, the table) with the mutants of `tests/artifacts/fold_mutants.mjs`, and `e2e/journeys/fold.spec.ts` with the rows `fold-*` of `tests/artifacts/neural_app_mutants.mjs`. A film opened is counted by the library's own click capture, so whatever opens one carries `data-film-play` now, a move card's button too, and the journey presses every control around the films to see that nothing else does. The button's corner, edge by edge, is `video-cards.spec.ts` at 1440x900 and 390x631, with three mutants in `tests/artifacts/video_cards_mutants.py`.
 
 **In the introduction** the frame of the opponent's way (`_viewRect` in `intro.src.js`) had no test, because on the journey's phone the app's own frame is as good. Measured in all three tellings at 1280x800 and 1280x640, it matters in `film` alone: at 1280x800 its highest orb rests 51 px under the upper bar, and 22 without it (47 and 38 in the lower window). That is a journey of its own now, and the mutant `way` is back in the list. A film opened from a card during a story can be closed there: a story let no press and no key through but its step's own, so the film's X did nothing and Escape ended the story under it. Escape closes the film first now, and the story after.
+
+## v1.431.0 — A failure on a visitor's device is told (28 Dec 2026)
+
+**A failure on a visitor's device reached nobody.** Now an uncaught error or a refused promise in the app's own files is one event, `neural_error_raised`, with its kind and its place: function, file with its version, line and column. A start that breaks is told as well. The app catches that one itself (`mountFailed`, the notice about saved progress), so no listener could have heard it.
+
+**The message never leaves the device.** A failed `JSON.parse` quotes the text it could not read, which may be the name of a list. Chromium writes the message into the stack too, so it is taken out first, and one line is sent: the first that names a file. That file must be the app's own, on bjjgraph.org or its preview. One pattern on that address leaves out browser extensions, the video player, the sign-in library, copies of the site and local servers.
+
+**Not told:** a file or an answer that did not arrive (offline, or the page was left), a browser under remote control, the same place twice, and anything after the fifth on one page load.
+
+**Two listeners in the first download, the rest in a file of its own** (`errors.js`), fetched only once something has failed. It hangs on no other late file, so a broken start is told although the reader never comes. It is asked for once: what fails before it is there waits on that request, and when it cannot be fetched nothing is asked again.
+
+**The privacy page** says so, in "Analytics data" and in its short box; its effective date is 28 December 2026.
+
+**Tests.** `tests/errors.test.mjs` (names planted in the message, on lines of their own and written like a place of ours; Chromium, Firefox and Safari stacks) and `e2e/journeys/errors.spec.ts` (the built site given out as bjjgraph.org inside the test browser, with failures planted in the served file). Rows `error-*`.

@@ -196,6 +196,8 @@ DEFERRED = (
     "app/edge-line.js",
     # The belt lessons and the collection, drawn (v1.429.0): imported when Master the game first opens (`_ensureCorridor`).
     "app/corridor.js",
+    # v1.431.0: what is told of a failure on a visitor's device, imported once something has failed.
+    "app/errors.js",
 )
 
 # Ordinary worker JavaScript, shared between two independently created workers.
