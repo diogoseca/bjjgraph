@@ -239,7 +239,7 @@ Elite practitioners chain this omoplata threat with triangle and sweep entries f
 
 - **Swing leg over opponent's shoulder and back**: Complete the leg transition by swinging your lasso leg over the opponent's shoulder and across their...
 
-- **Sit up and secure hip control**: Explosively sit up using your planted foot and core strength, transitioning from supine to upright p...
+- **Sit up and secure hip control**: Sit up at once but smoothly, without a jerk, using your planted foot and core strength, transitionin...
 
 - **Consolidate position before finishing**: Before applying finishing pressure, ensure your hips are heavy and directly behind the opponent's sh...
 
@@ -255,7 +255,7 @@ Elite practitioners chain this omoplata threat with triangle and sweep entries f
 
 - **Sitting up too slowly after completing the leg transition**
   - Consequence: Opponent recovers posture, stacks weight onto you, or extracts their arm before you establish control, turning the attempt into a positional regression
-  - Correction: The sit-up must be explosive and immediate once the leg crosses their back. Use your planted foot and core to drive upward aggressively—this is the most time-sensitive phase of the technique.
+  - Correction: Sit up at once when the leg has crossed their back, in one smooth motion and without a jerk, because the shoulder is already under your leg. Use your planted foot and core to come up.
 
 - **Failing to control the far hip immediately after sitting up**
   - Consequence: Opponent executes the forward roll escape, which is the highest-percentage defense against the omoplata, landing in a dominant top position
@@ -279,11 +279,11 @@ Elite practitioners chain this omoplata threat with triangle and sweep entries f
 
 - Protect the trapped arm by keeping the elbow tight to your body and resisting the sleeve grip that prevents extraction
 
-- The forward roll escape is your highest-percentage late-stage defense but requires commitment and timing before hip control is established
+- The forward roll escape is your highest-percentage late-stage defense but requires commitment and timing before hip control is established and before your shoulder is under pressure
 
 - Never allow the attacker to consolidate seated position with hip control—attack the space between their sit-up and hip grab
 
-- Stack your weight forward when possible to prevent the attacker's hip pivot from gaining momentum
+- Before the leg crosses your back, stack your weight forward to prevent the attacker's hip pivot from gaining momentum
 
 
 ### Recognition Cues
@@ -303,11 +303,11 @@ Elite practitioners chain this omoplata threat with triangle and sweep entries f
 ### Escape Paths
 
 
-- Forward roll escape executed in the window after attacker sits up but before far hip control is secured, rolling over the trapped shoulder to escape the leg position
+- Forward roll escape executed in the window after attacker sits up but before far hip control is secured and before your shoulder is under pressure, rolling over the trapped shoulder to escape the leg position
 
 - Posture recovery and arm extraction during the hip pivot phase before the leg crosses over the back, using strong base and elbow retraction to pull free of the transition
 
-- Turn into the attacker by rotating toward them after the leg crosses your back but before they consolidate, reducing shoulder rotation angle and creating scramble opportunity
+- Turn into the attacker by rotating toward them after the leg crosses your back but before they consolidate and before your shoulder is under pressure, reducing shoulder rotation angle and creating scramble opportunity
 
 
 </section>

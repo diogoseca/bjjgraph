@@ -405,7 +405,7 @@ test.describe("on a phone", () => {
     await page.goBack(); await expect(page).toHaveURL(/\/Positions\/Mount\/Top/)
   })
 
-  // A step while a story stands is the router's (v1.430.6): the story belongs to its app and ends with it, by its own way out. Mutant row back-story.
+  // A step while a story stands is the router's (v1.430.14): the story belongs to its app and ends with it, by its own way out. Mutant row back-story.
   test("Back while a story stands: the entry before is there, and nothing of the story", async ({ page }) => {
     await arrive(page, "/Positions/Mount/Top", "film")
     await page.evaluate(() => { const at = location.href; history.replaceState({}, "", "/Principles/Frames"); history.pushState({}, "", at) })   // (an entry before this one, in the same document)

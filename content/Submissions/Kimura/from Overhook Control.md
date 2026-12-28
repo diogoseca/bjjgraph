@@ -269,7 +269,7 @@ Finishing the Kimura from overhook control often requires different body mechani
 
 - Guard pull recovery - use the grip transition window to retract your arm while simultaneously closing your guard around the attacker, pulling them into closed guard where finishing mechanics are neutralized
 
-- Body rotation escape - turn your entire body toward the attacker to reduce the rotational angle on your shoulder, creating space to extract your arm or forcing them to release for a back take attempt
+- Body rotation escape - before the arm is turned, turn your entire body toward the attacker to reduce the rotational angle on your shoulder, creating space to extract your arm or forcing them to release for a back take attempt; once the turn begins, tap
 
 
 </section>
@@ -286,7 +286,7 @@ Finishing the Kimura from overhook control often requires different body mechani
 **Turtle Top Overhook Kimura**: From turtle control with overhook on the near arm, slide your free hand under their arm to capture their wrist while keeping your chest heavy on their upper back. Finish by sprawling your hips away from their body while driving their wrist toward their opposite hip. The turtle position limits their escape options since they cannot easily rotate or pull guard. (When to use: When controlling turtle and opponent is defending back takes by keeping elbows tight but leaves one arm vulnerable to your overhook)
 
 
-**Half Guard Top Overhook Kimura**: From top half guard where you have established an overhook on their underhook attempt, pin their wrist to the mat with your free hand, then transition to the figure-four by releasing the overhook grip behind their back. Use your top pressure and crossface to prevent them from following your grip transition with a hip escape. Finish by stepping your trapped leg free while applying rotation. (When to use: When passing half guard and opponent commits to an underhook that you counter with an overhook, creating the Kimura opportunity before completing the pass)
+**Half Guard Top Overhook Kimura**: From top half guard where you have established an overhook on their underhook attempt, pin their wrist to the mat with your free hand, then transition to the figure-four by releasing the overhook grip behind their back. Use your top pressure and crossface to prevent them from following your grip transition with a hip escape. Step your trapped leg free with the grip closed and the arm still, and only then turn it slowly. (When to use: When passing half guard and opponent commits to an underhook that you counter with an overhook, creating the Kimura opportunity before completing the pass)
 
 
 

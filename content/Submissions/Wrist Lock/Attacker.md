@@ -77,7 +77,7 @@ description: "Your Wrist Lock from Closed Guard punishes a straight, planted han
       "name": "Standard wrist lock: which way do you bend the wrist to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You bend it in flexion — folding the opponent's palm and fingers down toward the inside of their own forearm until the carpal joint reaches end range. The standard mão de vaca is a flexion lock, not an extension lock."
+        "text": "You bend it in flexion — folding the opponent's palm and fingers down toward the inside of their own forearm until you feel the first firm resistance, and you hold there for the tap. The standard mão de vaca is a flexion lock, not an extension lock."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Your Wrist Lock from Closed Guard punishes a straight, planted han
       "name": "How can a defended Kimura or Americana be converted into a wrist lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent buries their hand in a defensive grip on their belt, gi, or your body, their wrist is already bent. Using your figure-four frame, you fold that bent wrist further into flexion, turning the shoulder attack into a wrist finish."
+        "text": "When the opponent buries their hand in a defensive grip on their belt, gi, or your body, their wrist is already bent. Hold the shoulder lock still and, using your figure-four frame, fold that bent wrist slowly further into flexion, turning the shoulder attack into a wrist finish."
       }
     }
   ]
@@ -230,7 +230,7 @@ description: "Your Wrist Lock from Closed Guard punishes a straight, planted han
 </aside>
 <section id="overview" class="content-section">
 
-As the attacker, your job is to recognize a straight, planted, or gripping hand and convert it into a wrist lock with as little movement as possible. The wrist lock is a flexion attack: you bend the opponent's palm down toward the inside of their own forearm until the carpal joint reaches its end range. The single most important detail is that you must control the elbow line so the opponent cannot relieve the lock by bending their arm or rotating their shoulder. Pin their palm flat against a solid surface — most often your own sternum or the mat — then drive their fingertips toward their wrist crease while keeping their forearm from following. Because the wrist has almost no range, success is about precision and stability rather than power, and a posturing opponent who is pushing hard into you is actually feeding their own wrist into the lock.
+As the attacker, your job is to recognize a straight, planted, or gripping hand and convert it into a wrist lock with as little movement as possible. The wrist lock is a flexion attack: you bend the opponent's palm down toward the inside of their own forearm until you feel the first firm resistance, and hold there for the tap. The single most important detail is that you must control the elbow line so the opponent cannot relieve the lock by bending their arm or rotating their shoulder. Pin their palm flat against a solid surface — most often your own sternum or the mat — then drive their fingertips toward their wrist crease while keeping their forearm from following. Because the wrist has almost no range, success is about precision and stability rather than power, and a posturing opponent who is pushing hard into you is actually feeding their own wrist into the lock.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
@@ -285,7 +285,7 @@ As the attacker, your job is to recognize a straight, planted, or gripping hand 
 - Trap the palm flat against a solid base — your sternum, hip, or the mat — so it cannot escape the pressure
 - Control the elbow line; if the elbow can travel, the opponent escapes by bending the arm and the lock dies
 - Use minimal motion and your whole body, not just your hands, to fold the wrist
-- A posting, stiff-armed opponent pre-loads their own wrist — let their pressure shorten your finish
+- A posting, stiff-armed opponent pre-loads their own wrist — their pressure shortens your finish, so fold slowly
 - Keep the opponent's fingers and palm together; a splayed hand can sometimes slip the angle
 - Apply slowly and progressively because the joint has almost no margin before injury
 
@@ -371,7 +371,7 @@ As the attacker, your job is to recognize a straight, planted, or gripping hand 
 
 ### 3. Relying on hand and finger strength alone
 
-- **Consequence**: A strong opponent out-muscles your grip, you fatigue, and the wrist never reaches end range
+- **Consequence**: A strong opponent out-muscles your grip, you fatigue, and the wrist never comes to the first firm resistance
 - **Correction**: Pin the palm to a solid base and drive the fold with chest, hips, or torso rotation instead of just your hands
 
 ### 4. Failing to pin the palm flat
@@ -382,7 +382,7 @@ As the attacker, your job is to recognize a straight, planted, or gripping hand 
 ### 5. Applying with a sudden snap
 
 - **Consequence**: The small wrist joint has almost no margin and a snap risks a serious sprain or fracture even on a tapping partner
-- **Correction**: Apply slowly over two to three seconds and release instantly on the tap to keep training safe
+- **Correction**: Apply slowly over two to three seconds, in competition too, stop at the first firm resistance and release instantly on the tap
 
 
 
@@ -401,10 +401,10 @@ Drill identifying a posting or gripping hand from closed guard and naming the fl
 Practice pinning the partner's palm flat to your sternum and trapping the elbow line, holding the controlled position without finishing to ingrain the structure.
 
 **Pressure calibration** - Safe, progressive finishing
-Apply gradual flexion with a cooperative partner who taps early, building feel for the very short range and the immediate release timing.
+Apply gradual flexion with a cooperative partner who taps early, building feel for the very short range and the immediate release timing. Stop at the first firm resistance.
 
 **Live from closed guard** - Application under resistance
-Spar from closed guard hunting the wrist lock against a posturing partner, finishing or abandoning under progressive resistance while respecting tap signals.
+Spar from closed guard hunting the wrist lock against a posturing partner, finishing or abandoning under progressive resistance while respecting tap signals. In live rounds too: fold slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

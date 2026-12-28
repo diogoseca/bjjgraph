@@ -4,7 +4,7 @@ import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
- * BACK AND FORWARD ARE ANSWERED ONCE, BY THE APP THAT IS UP (v1.430.6)
+ * BACK AND FORWARD ARE ANSWERED ONCE, BY THE APP THAT IS UP (v1.430.14)
  *
  * Found by pressing today's app: Mount, a link to Reverse Mount, Back. The page of Mount stood after 3 to 22 ms; at 190 to 250 ms the
  * article, the hand and the map were all gone, the map built itself up as on a first visit, and the article was back at 1.3 to 1.5 s.
@@ -61,6 +61,8 @@ const own = (page: Page, path: string) => page.evaluate(async (path) => {
   const d = new DOMParser().parseFromString(await (await fetch(path)).text(), "text/html").head, at = (q: string, a: string) => d.querySelector(q)?.getAttribute(a)
   return { title: d.querySelector("title")!.textContent!.trim(), canonical: at("link[rel=canonical]", "href"), description: at("meta[name=description]", "content"), shared: at('meta[property="og:url"]', "content"), data: [...d.querySelectorAll('script[type="application/ld+json"]')].map((e) => e.textContent!.length) }
 }, path)
+/** the address of one of the open page's own sections, some way down */
+const section = (page: Page) => page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] [data-source-id]")].filter((e) => /^H[23]$/.test(e.tagName) && e.getClientRects().length)[2]?.dataset.sourceId)
 const up = async (page: Page, path: string) => { await expect(page.locator(READY)).toHaveAttribute("data-reader-path", path, { timeout: 30_000 }); await page.evaluate(() => (window as W).__neural.advance(3000)) }
 /** Esc has closed the page: the address is the map's */
 const shut = (page: Page) => expect.poll(() => page.evaluate(() => [location.pathname, !!history.state?.ngMap])).toEqual(["/", true])
@@ -104,7 +106,8 @@ for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { n
       expect([rest.at === from.at, rest.on > 0 && rest.on < size.width], `${dir}: ...and comes to the place, which is on the screen`).toEqual([false, true])
     }
     expect((await cam()).at, "the way there and back ends where it began").toBe(stood.at)
-    expect(await page.evaluate(() => history.length), "no entry added, none lost").toBe(entries); expect(errors).toEqual([])
+    expect(await page.evaluate(() => history.length), "no entry added, none lost").toBe(entries)
+    await step(page, "goBack", MOUNT); expect(await head(page), "back once more, after another page's head: the arrival's own again").toEqual(first); expect(errors).toEqual([])
   })
 
   test("a page closed to the bare map: Back is the page, Forward the map alone, in the same app", async ({ page }) => {
@@ -136,7 +139,7 @@ test("from a page of ideas Back onto the closed map leaves the map alone: its li
 })
 
 // A PAGE OF IDEAS LIGHTS ITS TECHNIQUES AND DIMS THE REST OF THE MAP, and the page after it is another page: whichever way it comes, by Back or
-// by a link of the article's own (whose lights stayed before v1.430.6 too), the lights go with the page that lit them.
+// by a link of the article's own (whose lights stayed before v1.430.14 too), the lights go with the page that lit them.
 for (const [kind, path] of [["an idea", "/Principles/Frames"], ["a system", "/Systems/10th-Planet-Half-Guard-Bottom-System"]] as const) for (const way of ["Back", "a link"] as const)
   test(`from the page of ${kind}, ${way} onto a place: its lights go with it`, async ({ page }) => {
     const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT); await open(page, path); await up(page, path)
@@ -154,7 +157,7 @@ test("a page comes back at its top: from another page, from the closed map, from
   const top = () => page.evaluate(() => Math.round((window as W).__neural._reader.root.scrollTop)), down = async () => { await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 700 }); await expect.poll(top, "premise: read some way down").toBeGreaterThan(500) }
   await down(); await open(page, "/Positions/Side-Control/Top"); await up(page, "/Positions/Side-Control/Top"); await step(page, "goBack", MOUNT); expect(await top(), "from another page").toBe(0)
   await down(); await page.keyboard.press("Escape"); await shut(page); await step(page, "goBack", MOUNT); expect(await top(), "from the closed map").toBe(0)
-  const id = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] [id]")].filter((e) => /^H[23]$/.test(e.tagName) && e.getClientRects().length)[2]?.id)
+  const id = await section(page)
   await page.evaluate((id) => { location.hash = id! }, id); await expect.poll(top, "premise: the section is some way down").toBeGreaterThan(100); await page.waitForTimeout(800)
   await step(page, "goBack", MOUNT); expect(await top(), "from one of its own sections").toBe(0)
   await step(page, "goForward", MOUNT); expect(await top(), "and Forward is at the section again").toBeGreaterThan(100)
@@ -242,7 +245,7 @@ for (const older of [true, false]) test(`${older ? "a router that asks nobody" :
 
 test("a step within the page, to one of its sections and back: the same app, the page whole", async ({ page }) => {
   const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT)
-  const id = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] [id]")].filter((e) => /^H[23]$/.test(e.tagName) && e.getClientRects().length)[2]?.id); expect(id, "premise: the page has sections").toBeTruthy()
+  const id = await section(page); expect(id, "premise: the page has sections").toBeTruthy()
   await arm(page); await page.evaluate((id) => { location.hash = id }, id); await expect(page).toHaveURL(new RegExp("#" + id)); await page.waitForTimeout(1500)
   expect(await page.evaluate(() => { const { frames, asked, nav } = (window as W).__step; return { frames, asked, nav } }), "to the section").toEqual(KEPT)
   expect(await step(page, "goBack", MOUNT), "and back").toEqual(KEPT); expect(new URL(page.url()).hash).toBe("")

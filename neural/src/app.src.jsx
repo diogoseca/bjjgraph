@@ -218,11 +218,11 @@ const NG_LAND_DECK_MIN_H = 236;
 // with the built root page's own head title, beside every node's.
 const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
 // App instances booted in this document (BGCLOSE). Quartz's router answers a step it is left with (`_step`: most are the
-// app's own since v1.430.6) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
+// app's own since v1.430.14) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
 // across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
-// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.430.6 every step did: one press closed a roll and filed it, Back brought the
+// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.430.14 every step did: one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
 // leaving (`componentWillUnmount`) leaves its shelf here, with its owner; the next instance in this document takes it at
 // its boot when it is the SAME owner (`_takeShelf`), whole: the rolls, their states, their order. A sign-in or a sign-out
@@ -1961,7 +1961,7 @@ class Component extends DCLogic {
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
-      // BACK AND FORWARD ARE ANSWERED ONCE (v1.430.6). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
+      // BACK AND FORWARD ARE ANSWERED ONCE (v1.430.14). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
       // 0.5 s the article, the hand and the map were gone, and the app built itself up as on a first visit, 1.4 to 2.7 s in all. Two
       // listeners answered one step: the app's, and the static page's router (source/quartz/components/scripts/spa.inline.ts), which
       // fetches the entry's page, morphs the body and so mounts the app anew.
@@ -1975,7 +1975,7 @@ class Component extends DCLogic {
       // (`_routed`, for this instance's life, which that step ends): the router never drops a page it has asked for, so its late answer
       // to the entry left would come over the page opened here, with that entry's head. Pinned by back-keeps-app.spec.ts.
       // UNDER A ROUTER THAT DOES NOT ASK (a tab whose page is older than its app) the app hears the step itself, after it: both answer, as they
-      // did until v1.430.6, and the roll is filed all the same.
+      // did until v1.430.14, and the roll is filed all the same.
       let asked = false;
       this._on(window, "popstate", () => { if (!asked) this._step(); asked = false; });
       this._step = () => {
@@ -1998,12 +1998,12 @@ class Component extends DCLogic {
         // session the shut drawer still held, which would write its own address here as the drawer opened next), and what a page of
         // ideas or a system lit (`clearFocus`: no close's own, the shut drawer's only where one was open), then the page's own
         // close at the address already there (its `_roam` guard is the reference law's, and nothing is read here); else the page,
-        // opened as a press opens it, without an entry, and at its top (the reader keeps its place for a page it still holds: one
-        // that was closed, or left for one of its own sections)
+        // opened as a press opens it, without an entry, and at its top (the reader keeps its place on the page it holds, one that was
+        // closed or left for one of its own sections: so it forgets which one that is)
         const r = this._reader, at = location.pathname;
         if (map) { this._leaveRollForReference(); this.clearFocus(); this._roam = false; this._closePage(); this._ownHead(); }
         else {
-          if (r) r.root.scrollTop = r.placeTop = 0;
+          if (r) r.path = null;
           this._readArticle(at + location.hash, true, false).then(() => { if (at === location.pathname) this._ownHead(this._reader?.cache.get(this._reader.path)); });
         }
         return true;
@@ -2797,7 +2797,7 @@ class Component extends DCLogic {
       } else { p.t += advance / segTime; advance = 0; }
     }
     const h = this.headPos(); this.camFocus = { x: h.x, y: h.y };
-    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, cb); }
+    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, () => { p.onArrive = null; cb(); }); }   // (null: it has led where it leads, `_exchangeAt`)
   }
 
   // ---------- narrative helpers ----------
@@ -17720,6 +17720,7 @@ class Component extends DCLogic {
     // PANE LAW: a round ending does NOT hide the pane (deckReady stays a data-readiness flag).
     this.applyDeckVisibility();
     this.pulse = null; this.optionIdxs = [];
+    this.focusIdx = this._lastFinish?.idx ?? this.currentPos;   // the lit place is where the roll ended (the last move's landing has no `enterLand`), not the one it left
     const map = {
       // round(hold x 1.5), owner (v1.168.0): "it's too fast in between game end and new roll".
       // The dead time is also LABELLED now — the announcer counts the last three seconds down,
@@ -18111,12 +18112,14 @@ class Component extends DCLogic {
    * THE HAND ON THE TABLE TAKES ITS NUMBERS AGAIN: an answer, a deck that came in, the momentum. The numbers change, the cards keep
    * their places; the slot then offers "Sort by win chance" if that is no longer the order they lie in.
    */
-  refreshChoiceValues() {
+  refreshChoiceValues(dealt) {
     if (this.__ngDestroyed || this._execution || !(this._optionCards || []).some(c => !c.opt.threat)) return;
     if (this._handOld()) return;
     // INSIDE A HYDRATION BURST (FGHYD1) the decks that are loaded keep changing: hold this for the burst's trailing restart.
-    // Explicit changes come through `_gameValueChanged` and are never held.
-    if (this._residencyHold && !this._valueRefreshForced) { this._residencyHold.dirty = true; return; }
+    // Explicit changes come through `_gameValueChanged` and are never held, and neither is a hand's own deal (`dealt`): its numbers are read
+    // already and stand on the cards, but "Suggested" is written by the paint alone, and a hand dealt just after a deck had come in went
+    // without it until the burst was over, a quarter of a second or more (winbar-retired.spec.ts, "while a deck comes in").
+    if (this._residencyHold && !this._valueRefreshForced && !dealt) { this._residencyHold.dirty = true; return; }
     // Grade transactions call several odds refreshers. One microtask reads the completed transaction, never a half-updated record.
     if (this._choiceValueQueued) return;
     const queued = this._choiceValueQueued = {};
@@ -18279,7 +18282,7 @@ class Component extends DCLogic {
     this.fitChoiceTitles();
     this._observeChoiceMedia();
     this._syncEdgeFade(el);
-    this.refreshChoiceValues();
+    this.refreshChoiceValues(1);
     return own;
   }
   /**
@@ -19205,6 +19208,18 @@ class Component extends DCLogic {
     const done = Math.min((this.prep && this.prep[key]) || 0, total);
     return { total: total, done: done, full: total > 0 && done >= total };
   }
+  /** THE LANDING'S OWN FILE (its article's parts, its film) IS ASKED FOR ON THE WAY THERE. It used to be asked for at the landing, and a
+   *  film whose file comes more than 0.8 s after the card's first layout is left out until the player acts (D-352 S2): on a phone with a
+   *  slow line and a slow processor that was most landings after a move. The journey is 1.5 s or more, and its end is already drawn.
+   *  ONE FILE, OF THE ONE PLACE THAT IS KNOWN, NOTHING GUESSED: each caller stands after the draw that names the place, and a journey
+   *  that ends in no landing (the round's last move) does not call. An escape is drawn on arrival, so it asks at its verdict.
+   *  The side is the node's own: a destination is already the player's orb of its pair (`_seatMember`), so the key is the landing's.
+   *  Pinned by tests/landing_file_ahead.test.mjs, over every dealt move, against the file the landing reads. */
+  _askOnTheWay(idx, caught) {
+    const i = this.canonicalState(idx), n = this.nodes[i], card = this._layerOn("card");
+    if (n && card) caught ? this._prefetchDefendDeck(i) : this._prefetchLandDeck(i);   // its questions, of the half its card will show
+    if (n && (card || this._layerOn("film"))) this.ngContentFor(n);
+  }
   ngContentFor(node) {
     return this._ngc(node.ty === "positions" ? this.deckKeyFor(node).key : node.t);
   }
@@ -19582,7 +19597,7 @@ class Component extends DCLogic {
     if (!tx) return;
     const full = tx.dataset.full || (tx.dataset.full = tx.textContent);
     tx.textContent = full;
-    const max = (this.isMobile() && innerHeight >= 700 ? 2 : 1) * parseFloat(getComputedStyle(qt).lineHeight) + 1;
+    const max = (this.isMobile() && innerHeight >= 700 && !qt.closest("[data-land-ask=row]") ? 2 : 1) * parseFloat(getComputedStyle(qt).lineHeight) + 1;
     if (qt.getBoundingClientRect().height <= max) return;
     let lo = 0, hi = full.length;
     while (lo < hi) {
@@ -19920,6 +19935,8 @@ class Component extends DCLogic {
     }
     // A late film/question backfill preserves the current landing's reader.
     const sameLanding = this._landIdx === node.idx;
+    // Its row has been seen without words ("row"), so it stays the row it is (below).
+    const old = sameLanding && this._landEl, waited = old && !old.hasAttribute("data-reader-pending") && old.getAttribute("data-land-ask");
     // APTS-R4: keyboard focus on the old card or its arrows is not dropped when the next landing asks (below).
     const kept = this._landSurfaces().some((s) => s.contains(document.activeElement));
     if (sameLanding) this.clearLandCard(true, this._landFilmEl?._ngMediaRole === (this._landPerspSide(node) || this.playerRole));
@@ -20099,11 +20116,21 @@ class Component extends DCLogic {
     }
 
     el.toggleAttribute("data-land-ask", !!this._landAsk && !!this._landQ);
+    // A ROW THAT WAITS FOR ITS QUESTION STANDS IN THE LINE'S OWN SIZE, without words (v1.430.13). It was an ordinary empty card, and the
+    // film under it went 11px down as the words came, 0.3 s after the hand. One row; a question that comes once the row has been seen is
+    // cut to that row (`_fitAskLine`), also on a phone tall enough for two, and one that never comes (a deck all proven) leaves it standing.
+    // ONE MARK, TWO STATES: "row" (it stood without words, and still does or they came into it), "" (any other quiet line). A press takes it off whole
+    // (`_landReveal`), so nothing of the row stays on the opened card: a mark of its own had left the card a bottom edge of 7px.
+    if (this._landAsk && !this._landQ && (waited || wantQ && (!this.flashcards || warmKind === "pool" || /ding$/.test(this.deckStatus(key))))) {
+      el.setAttribute("data-land-ask", "row");
+      el.classList.add("ng-land-deck"); (this.__ngRoot || document.body).classList.add("ng-has-land-deck");   // the step above it is a deck's (reader.src.js), as every line's
+      const w = document.createElement("div"); w.setAttribute("data-land-wait", ""); w.innerHTML = '<div style="cursor:auto"><span data-land-ask-text>&nbsp;</span></div>'; el.appendChild(w);
+    } else if (waited && this._landAsk) el.setAttribute("data-land-ask", "row");
     // Ordinary landings and panic drills share question chrome. The article, film and
     // hand retain their own lifetimes and preferences.
     this._landCardChrome(el, node, key, this._landPerspSide(node));
     this._updateLandDeck();
-    if (kept && el.hasAttribute("data-land-ask")) {
+    if (kept && this._landQ && el.hasAttribute("data-land-ask")) {
       // A held landing (D-351) is hidden until its article publishes it and cannot take focus yet: retry per frame,
       // only while focus is still on the page (never taking it back from anything the player chose), ~2s at most.
       const go = el.querySelector("[data-land-ask-go]");
@@ -20251,8 +20278,13 @@ class Component extends DCLogic {
     // D-351: the request names its landing, and the reader holds that landing's card and hand
     // until this article renders. One request per landing (a rebuilt card, a backfill, keeps it),
     // and every way of opening no article marks it skipped, which releases the hold at once.
-    const p = this._readerInitialPath || path, prev = this._readerQueued;
-    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now() };
+    // A LANDING BEGINS WITHOUT ONE (`enterLand`, `enterDefense` clear it). Until they did, two landings running in the same place shared a
+    // request, so a pin the first had taken (`_readerHold`: `pin.q !== q` lifts it) held the second one's film back, its file long there.
+    // BUT ITS WAIT GOES ON from the last landing's, in the same place (`_readerWas`; `at`, where `_readerHold` starts to count): an article
+    // that is slow or never comes had its 0.8 s there, and the next hand comes at once, with a pin of its own. It was held again each time.
+    const p = this._readerInitialPath || path, prev = this._readerQueued, was = this._readerWas;
+    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now(), at: was?.path === p && was.t0 };
+    this._reader?.turn();   // the last place's article never stands under this one's name (reader.src.js)
     requestAnimationFrame(() => setTimeout(() => {
       if (this.__ngDestroyed || this._readerIntent || this._reader?.interacting || request !== this._readerQueued || !request.path ||
         !this.optionsRef.current?.querySelector("[data-tech]") && !this._urlSeeded) { request.skip = true; this._reader?.layout(); return; }
@@ -20338,7 +20370,9 @@ class Component extends DCLogic {
     }
     if (F && hold <= 0) F.done = true;
     const held = !!this.optionsRef.current?.hasAttribute("data-reader-pending");
-    for (const el of [this.optionsRef.current, this._landStackEl, this._landNavEl, this._handCloseEl]) el?.toggleAttribute("data-reader-pending", hold > 0);
+    // The film's place waits with them: on a phone it stands under the hand and the question, and moved with each of their heights while
+    // they were still hidden. What a landing shows stands still from its first frame.
+    for (const el of [this.optionsRef.current, this._landStackEl, this._landNavEl, this._handCloseEl, r.mediaHome]) el?.toggleAttribute("data-reader-pending", hold > 0);
     // D-354: the game-value activation refuses a hidden hand (_gameValuePlayable), and a pending hand is
     // hidden, so an activation that came while the hold kept it pending went idle with nothing to retry it:
     // the Win chance never started. Publication starts it (idempotent once loading, loaded or failed).
@@ -20355,7 +20389,7 @@ class Component extends DCLogic {
    *  page is pressed: the front page deals a roll by itself, and whoever reads "/" with scripts on would find some place's canonical link. */
   _ownHead(page) {
     const h = document.head, c = h.querySelector("link[rel=canonical]");
-    if (page?.head) { h.querySelectorAll(NG_HEAD).forEach((e) => e.remove()); h.append(...page.head); }
+    if (page?.head) { h.querySelectorAll(NG_HEAD).forEach((e) => e.remove()); h.insertAdjacentHTML("beforeend", page.head); }
     else if (c) c.href = new URL(location.pathname, c.href);   // (on the host the page names, also on a preview)
   }
   _readArticle(path, intent = true, push = true, surface) {
@@ -20383,8 +20417,11 @@ class Component extends DCLogic {
     const request = this._readerRequest = { path, intent, push };
     if (!this._readerLoad) this._readerLoad = import(this._appAsset("reader.js") + (this._readerRetry ? "&retry=" + this._readerRetry : ""))
       .then((m) => { if (!this.__ngDestroyed) return m.installReader(this); })
-      // each page the reader keeps, with its own part of its head (`_ownHead`)
-      .then(() => { const r = this._reader, own = r?.extract; if (r) r.extract = (d) => ({ ...own(d), head: [...d.head.querySelectorAll(NG_HEAD)].map((e) => document.adoptNode(e)) }); })
+      // each page the reader keeps, with its own part of its head (`_ownHead`); the arrival's it has already, off this document
+      .then(() => {
+        const r = this._reader, own = r?.extract, head = (d) => [...d.head.querySelectorAll(NG_HEAD)].map((e) => e.outerHTML).join("");
+        if (r) { r.cache.forEach((p) => { p.head = head(document); }); r.extract = (d) => ({ ...own(d), head: head(d) }); }
+      })
       .catch((error) => {
         this._readerFailed = true;
         this._afterFirstHand();   // nothing will lay the landing out now (`_readerAwaited`)
@@ -20829,7 +20866,8 @@ class Component extends DCLogic {
     // the Moves band and the article's columns. The line
     // is fitted to one line by its ResizeObserver, a frame after its width changes, so a pane slide read a wrapped line, 17px taller:
     // the columns flipped between passes and the reader's line jumped 11.8px on Mount Bottom at 1440. Size and fit it here first.
-    if (ask && column) {
+    // On a phone too (it was the columns' alone): the film stands right under the line, and moved up a row of text a frame after it came.
+    if (ask) {
       if (card.style.width !== tease + "px") card.style.setProperty("width", tease + "px", "important");
       const qt = card.querySelector("[data-land-ask-text]").parentNode;
       if (qt.clientWidth !== qt._fitW) this._fitAskLine(qt, qt._fitW = qt.clientWidth);
@@ -22831,6 +22869,7 @@ class Component extends DCLogic {
     this._flushLandSkipDebt(); // a new arrival settles the previous landing's deferred verdict
     // the hand comes sorted, with its numbers (`_waitForOdds`); a staged defence deals none yet
     if (this._stagedDefense == null && this._waitForOdds(first ? 0 : 1, () => this.enterLand(first, arriving, catchArrival))) return;
+    this._readerWas = this._readerQueued; this._readerQueued = null; // the last landing's article request goes with it, and the pin that hangs on it (`_queueReader`)
     this._prefetchLandDeck(this.currentPos); // idempotent; covers outcome landings' render window
     this._qMod = 0; // a new arrival forgives the last exchange's wrong answer
     this.fx("land", { position: pos ? pos.t : null, first: !!first });
@@ -23478,11 +23517,15 @@ class Component extends DCLogic {
       if (this.evRef.current) this.evRef.current.style.opacity = "0";
     }
   }
+  /** THE PLACE AN EXCHANGE IS AT: the move while it is played, then where it leads (after a miss that leaves you where you stood: that place).
+   *  Asked by the camera, which frames it, and by the resting glow, which no other place has meanwhile (`draw`). A light, yours or the
+   *  opponent's, is there a frame before `currentPos` is: until its callback has run, its own way says where. */
+  _exchangeAt() {
+    const ex = this._execution, p = this.pulse;
+    return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
+  }
   executionCameraTarget() {
-    const ex = this._execution;
-    const p = this.pulse;
-    const idx = !ex.result ? ex.idx : p && !p.done ? p.path[p.path.length - 1] : this.currentPos;
-    const n = this.nodes[idx];
+    const idx = this._exchangeAt(), n = this.nodes[idx];
     const target = this.rollCamTarget(this.pairMid(n), false, idx, true);
     return this._reader ? this._reader.frameExecution(target, n) : target;
   }
@@ -23537,7 +23580,7 @@ class Component extends DCLogic {
     if (opt.node.ty === "submissions" && opt.action !== "finish") {
       const sub = this.submissionNode(opt.node);
       this._pendingIntent = { actor: "you", idx: sub.idx, via: sub.idx, kind: "entry" };
-      this._prefetchLandDeck(sub.idx);
+      this._prefetchLandDeck(sub.idx); this._askOnTheWay(sub.idx);
       this.executionEvent("You go for", sub.t, "info", "entering");
       this.activeMove = { idx: sub.idx, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
       this.startTravel([this.currentPos, sub.idx], () => {
@@ -23937,6 +23980,7 @@ class Component extends DCLogic {
     this.executionEvent("Failed", act.t + " stuffed", "bad", "failed");
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: "failure" }]);   // OPP1: the chain begins at the miss
     this._chainLine("You go for " + act.t, "Your " + act.t + " failed", "bad");
+    this.focusIdx = this.currentPos;   // (a staged move was the lit one: you stand where you stood)
     this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend());
   }
 
@@ -23950,6 +23994,7 @@ class Component extends DCLogic {
     if (r.terminal) { this.flare(opt.idx, this.ARRIVE_BLOOM); if (this._studyRoll) this._studyFinish(act.t, opt.idx); else this.endRound("win", act.t, opt.idx); return; }
     const dest = r.idx >= 0 ? this.canonicalState(r.idx, r.role || this.playerRole) : (opt.res >= 0 ? opt.res : this.currentPos);
     this.executionEvent("Transition lands", act.t, "good", "landed");
+    if (this._studyRoll || this.moveCount + 1 < this.maxMoves) this._askOnTheWay(dest);
     this.startTravel([opt.idx, dest], () => {
       const before = this.myVal(this.nodes[this.currentPos]);
       if (r.role) this.playerRole = r.role;
@@ -23974,7 +24019,9 @@ class Component extends DCLogic {
     // OPP1: the chain begins at the miss: where he stood, his move, and where the miss leaves him if it moves him
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: out.result }].concat(dest !== this.currentPos ? [{ a: opt.idx, b: dest, who: "you", res: out.result }] : []));
     this._chainLine("You go for " + act.t, "Your " + act.t + (counter ? " was countered" : " failed") + (dest !== this.currentPos && this.nodes[dest] ? ": you go to " + this.graphName(this.nodes[dest]) : ""), "bad");
-    if (dest === this.currentPos) { this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
+    if (dest === this.currentPos) { this.focusIdx = dest; this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
+    const held = this.submissionNode(this.nodes[dest]);
+    if (held && r.role !== held.fromRole) this._askOnTheWay(dest, true);   // caught by the miss itself: the defence is the landing
     this.startTravel([opt.idx, dest], () => {
       if (arrival.journey !== this._journeyId) return;
       const before = this.myVal(this.nodes[this.currentPos]);
@@ -24183,6 +24230,7 @@ class Component extends DCLogic {
     const again = () => this.enterDefense(sub.idx, catchArrival);
     if (this.waitForSubmissionChoices(sub, again) || this._waitForOdds(0, again)) return;
     this._chainEnd();   // OPP1: the drill starts here (after any wait for its choices, above): a moment he can act
+    this._readerWas = this._readerQueued; this._readerQueued = null;   // a landing of its own (`_queueReader`)
     this._declineLandQ("defense"); // the rush owns the screen — the landing question stands down, free
     this.clearLandCard();
     const live = this._isLiveCatch(sub, catchArrival);
@@ -24266,6 +24314,7 @@ class Component extends DCLogic {
         if (this._studyRoll || this.rng("escape") < chance) {   // OFF1: a study's escape lands, with no draw and no tap-out
           const landed = this.canonicalState(opt.res, opt.destinationRole);
           const stillCaught = !!this.submissionNode(this.nodes[landed]);
+          this._askOnTheWay(landed);
           this.fx(stillCaught ? "defense_survived" : "escape", { via: this.choiceLabel(opt) });
           const before = this.myVal(this.nodes[this.currentPos]);
           this.playerRole = opt.destinationRole; // authored destination is already defender-relative
@@ -24381,6 +24430,7 @@ class Component extends DCLogic {
       this._chainOn([{ a: state.idx, b: idx, who: "opp" }]);   // OPP1
       if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + this.choiceLabel(response), "bad");
       this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
+      this._askOnTheWay(idx);
       this.startTravel([state.idx, idx], () => {
         if (arrival.journey !== this._journeyId) return;
         this.playerRole = role; this.currentPos = idx; this.moveCount++; this._lastActor = "opp";
@@ -24400,7 +24450,7 @@ class Component extends DCLogic {
       // "Defending", not "Attacking": the verb is YOURS, and the opponent is the one attacking.
       // This branch and the positional one below disagreed with each other.
       this.activeMove = { idx: def, verb: "Defending", col: { r: 255, g: 110, b: 110 } };
-      this._prefetchDefendDeck(def);   // travel + 0.3s is the window; the drill must not wait on it
+      this._prefetchDefendDeck(def); this._askOnTheWay(def, true);   // travel + 0.3s is the window; the drill must not wait on it
       const arrival = this._catchProvenance();
       this._chainOn([{ a: this.currentPos, b: def, who: "opp" }]);   // OPP1
       if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + this.nodes[def].t, "bad");
@@ -24450,6 +24500,7 @@ class Component extends DCLogic {
     if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + defNode.t, "bad");
     this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
     const arrival = this._catchProvenance();
+    if (this.moveCount + 1 < this.maxMoves) this._askOnTheWay(actualDest);
     this.startTravel(path, () => {
       if (arrival.journey !== this._journeyId) return;
       const nd = actualDest;
@@ -27280,7 +27331,11 @@ class Component extends DCLogic {
         dep = pu.path && pu.path[0] === fi
           ? Math.max(0, 1 - (pu.seg + (pu.t || 0)) * 1.4)   // leg 1: stream it into the light
           : 0;                                              // later legs: the light has left
-      }
+      // ...AND IT DOES NOT COME BACK WITH THE LIGHT'S ARRIVAL: the place you left shone again for as long as the move was decided, and
+      // until the landing, though the light and the camera were elsewhere (under the cards, for a move that lies above it on the map).
+      // Asked while a light that has arrived stands in `pulse`, which the landing clears: the exchange is over before it, for as long as
+      // the landing's own choices take to load
+      } else if (fi === drawFocus && pu && !this._replay && this._exchangeAt() !== fi) dep = 0;
       if (dep > 0.01) {
         const kR = this.REST_GLOW * (0.86 + 0.14 * Math.sin(this._amb() * 1.6)) * dep * dim;
         const col2 = this._mapFocusColor(cur);
@@ -27970,7 +28025,9 @@ class Component extends DCLogic {
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
-            const up = still ? 1 : wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
+            // (never `still ? 1`: a move's card may lie over the place in the frame it lands, and every arrowhead came at once, for one to
+            // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
+            const up = wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
             g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
             g.beginPath();

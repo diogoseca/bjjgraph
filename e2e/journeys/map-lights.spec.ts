@@ -7,12 +7,16 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  * sleeping (SLEEP1). IN PRODUCTION MODE, as map-sleeps.spec.ts: no DSL boot, a real loop, the network hermetic.
  *
  * THE CLAIM ON EVERY LINE: within any one second a light is seen to run the right way for 6 px or more, on every way out and in
- * that shows 14 px of its line, at Rubber Guard Bottom (9 ways) and Side Control Top (235), at 390x691 and 1280x800. Read twice
+ * that shows 14 px of its line, at Rubber Guard Bottom (12 ways) and Open Guard Bottom (39), at 390x691 and 1280x800. Read twice
  * from each picture: `u`, where the app sets a light down, counted only if the layer is painted there and nothing of the page or
- * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (235 lines leave one point),
+ * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (all lines leave one point),
  * `paintByWay` gives every way a colour of its own through the map's one colour seam (`_mapColor`); the painter, its places, sizes
  * and strengths are the app's. WHICH lines are ways out and in is judged against the wire in tests/map_lights.test.mjs, with the
  * rest of what needs no browser (25 mutants of it, listed there).
+ * OPEN GUARD BOTTOM, NOT SIDE CONTROL TOP (28 Dec 2026): since the ways to dots out of sight share the screen's edge (v1.426.0) the map draws
+ * 19 to 31 ways at Side Control, not 235, and neither fault of a missing light showed there any more: `lights-whole-line` and
+ * `lights-too-few` were both green. Looked for at 14 places and both sizes, on two maps: only Open Guard Bottom shows both, the whole
+ * line on the computer (4 ways without a light for a second), too few on the phone (1 to 3). The app as it is keeps 9 px or more there.
  * Eight seconds are read here; a scan of 120 s at the four screens (22 Dec 2026, 236,600 seconds of a way) found none under 11 px.
  *
  * MUTANTS (tests/artifacts/neural_app_mutants.mjs, `lights-*`), each RED at the claim named:
@@ -20,15 +24,15 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   lights-layer-takes-press the layer without pointer-events none   → "what a press at the place meets"
  *   lights-wake-the-map      the lights' loop asks the map to draw   → "the map falls asleep, lights or not"
  *   lights-no-loop           painted with the map's frames only      → "pictures in 2 s"
- *   lights-whole-line        spread over the whole line              → "ways on which no light was seen to run"
- *   lights-too-few           one light or none on a rare way         → the same
+ *   lights-whole-line        spread over the whole line              → "ways on which no light was seen to run" (1280x800)
+ *   lights-too-few           one light or none on a rare way         → the same (390x691)
  *   lights-touch-unheard     a touch does not count                  → "a key: they run again"
  *   lights-focus-unheard     the window in front again, nothing runs → "the window in front again: they run"
  *   lights-over-names        a name's box is no hindrance            → "pixels of a light on a name"
  *   lights-while-travelling  lit while a move travels                → "a light or an arrowhead while the move travels"
  */
 type W = Window & { __neural: any; [k: string]: any }
-const RUBBER = "/Positions/Rubber-Guard/Bottom", SIDE = "/Positions/Side-Control/Top"
+const RUBBER = "/Positions/Rubber-Guard/Bottom", SIDE = "/Positions/Side-Control/Top", OPEN = "/Positions/Open-Guard/Bottom"
 const PHONE = { width: 390, height: 691 }, DESK = { width: 1280, height: 800 }
 
 async function open(browser: Browser, viewport: { width: number; height: number }, path: string, reducedMotion: "reduce" | "no-preference" = "no-preference") {
@@ -82,7 +86,7 @@ async function read(page: Page, at: number[], still = false) {
     a._zz = null; const raf = window.requestAnimationFrame; let loop: any = null, tick = performance.now()
     window.requestAnimationFrame = (fn: any) => { loop = fn; return 0 }
     // where the app sets each shape down, one path a way in the order of `_ways`: on the bare map, and painted (it may lie under
-    // another way's: 235 lines leave Side Control within a phone's width)
+    // another way's: all lines leave one point)
     const g = a._wayG, begin = g.beginPath, move = g.moveTo, to = g.lineTo; let line = -1, set: { l: number; u: number; v: number }[] = []   // (`u`, `v`: the middle of its three corners)
     g.beginPath = function () { line++; return begin.call(this) }
     const corner = (c: any, u: number, v: number) => { const q = c.getTransform().transformPoint({ x: u, y: v }), e = set[set.length - 1]; e.u += q.x / 3; e.v += q.y / 3 }
@@ -131,7 +135,7 @@ function followed(w: Way, by: "u" | "own") {
 }
 
 const SEES = 14   // px of its line a player can see: under it (a stub behind a name or a control) there is no room for a light
-for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const) for (const path of [RUBBER, SIDE])
+for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const) for (const path of [RUBBER, OPEN])
   test(`${name} ${path}: within any one second, on every way drawn, a light is seen to run the right way`, async ({ browser }) => {
     const page = await open(browser, viewport, path), ways = await read(page, Array.from({ length: 161 }, (_, i) => i / 20)), judged = ways.filter((w) => w.seen >= SEES), all: number[] = [], own: number[] = [], bad: string[] = []
     for (const w of judged) {

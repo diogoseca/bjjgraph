@@ -197,7 +197,7 @@ The 3-4 mount also allows the attacker to use their posted leg to drive forward 
 
 - **Insert first collar grip**: With your posted-leg-side hand, reach across to grip their far collar at the level of their neck cre...
 
-- **Consolidate first grip and control**: Once the first grip is set deep, pull the collar tight across their throat to remove all slack from ...
+- **Consolidate first grip and control**: Once the first grip is set deep, pull the collar close around the side of their neck, not across the...
 
 - **Create opening for second grip**: Drive your forehead or temple into the side of their jaw to rotate their chin away, exposing the nea...
 
@@ -221,7 +221,7 @@ The 3-4 mount also allows the attacker to use their posted leg to drive forward 
 
 - **Sitting upright during the finishing sequence instead of driving weight forward**
   - Consequence: Creates space for the opponent to bridge, reduces choking leverage through poor angle, and elevates center of gravity making sweeps easier
-  - Correction: Drop your chest toward the opponent's face during the finish, keeping elbows tight to your body and weight driving forward and down through their sternum
+  - Correction: Lower your chest during the finish, not onto their face, keeping elbows tight to your body and bringing your weight slowly forward
 
 
 </section>
@@ -243,7 +243,7 @@ The 3-4 mount also allows the attacker to use their posted leg to drive forward 
 
 - Time escape attempts to the moment the attacker reaches for the second grip, when their posting ability is most compromised
 
-- Bridge toward the posted leg side when the attacker commits both hands to collar work, exploiting the reduced base stability
+- Bridge toward the posted leg side when the attacker reaches for the second grip and not after it is set, exploiting the reduced base stability
 
 - Never extend arms fully against the mounted opponent as this creates armbar and Americana vulnerabilities
 
@@ -265,7 +265,7 @@ The 3-4 mount also allows the attacker to use their posted leg to drive forward 
 ### Escape Paths
 
 
-- Bridge toward posted leg side when attacker commits both hands to collar grips, driving through to achieve full reversal to closed guard
+- Bridge toward posted leg side when the attacker reaches for the second grip, before it is set, driving through to achieve full reversal to closed guard
 
 - Elbow escape toward the lighter side during grip transitions, inserting knee shield to recover half guard before the choke is fully set
 

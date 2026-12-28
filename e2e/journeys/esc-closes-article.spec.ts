@@ -203,7 +203,7 @@ test.describe("Esc closes the open article, 1440x900", () => {
     const late = await view(page)
     expect([Math.abs(late.vw - rest.vw) / rest.vw < 0.002, late.out], "the whole map stays after the camera's lease has ended").toEqual([true, 0])
 
-    // Back brings the page back whole; Forward closes it again (the app that is up answers each step, as for the map press: v1.430.6)
+    // Back brings the page back whole; Forward closes it again (the app that is up answers each step, as for the map press: v1.430.14)
     await page.evaluate(() => { (window as W).__neural.__escOld = true })
     await page.goBack()
     await expect.poll(async () => { await frames(page, 300); const n = await page.evaluate(() => { const a = (window as W).__neural; return !!a && a.__escOld && !!a.nodes && !!a.cam }); if (!n) return false; const t = await seen(page); return !!t && t.address === PATH && t.sections > 3 && !t.roam }, { message: "Back brings the page back whole, at its address", timeout: 30000 }).toBe(true)

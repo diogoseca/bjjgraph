@@ -30001,7 +30001,101 @@ Pages were renamed, merged and cut all year, most of them between February and J
 
 **Tests.** `tests/page_sources_test.py`, class `Addresses`: thirteen cases, thirteen mutants of the gate and the emitter, each red on the case named in its header. Three neighbours had to learn of the new file: `tests/redirect_targets_test.py`, `tests/postprocessor_contract_test.py`, and the model of the host in `tests/redirect_fallback.test.mjs`, which gave every target a folder, `/terms` too.
 
-## v1.430.6 — Back and Forward keep the app: one answer to a step (28 Dec 2026)
+## v1.430.5 — What the pages say about the IBJJF rules is true from 1 January 2027 (RULES, 28 Dec 2026)
+
+The IBJJF changes its rules on 1 January 2027. The straight foot lock becomes illegal for 16 and 17 year olds of every belt and for white belts, Adult to Master 8. Our pages called it "legal at every IBJJF belt level" or "legal in every ruleset", on Straight Footlock, Ankle Lock Finish, Straight Ankle Lock, Achilles Lock, Achilles Lock from Inside Ashi-Garami and Ankle Lock from X-Guard. A white belt who trusted them would be disqualified.
+
+**The source.** The federation's page of the changes, https://ibjjf.com/rule-changes-2027, with the old and the new wording side by side and the whole table of illegal moves, and the rule book of November 2026 (page 29, the same table), at https://ibjjf.com/books-videos.
+
+**What changed.** 41 sentences on 28 pages. Every one names the federation, and the new rule carries its date, so that it is true before the day and after it.
+- Straight foot lock (13): from blue belt and from the Adult division up.
+- Outside Heel Hook (8) said "prohibited for white and blue belts in most IBJJF competitions". The table opens the heel hook to one column only: brown and black belts, Adult, no-gi. Four more places on Honey Hole, Inside Ashi-Garami to Honey Hole and Inside Heel Hook from Inside Sankaku had left out the word Adult, which would send a Master into a disqualification.
+- Flying Kneebar (2), Toe Hold from Outside Ashi and from 50-50: purple belts were left out of the ban. Counter Rotation from Toe Hold called the toe hold legal "across nearly every ruleset".
+- Wrist Lock: "available to every belt from white up" was the opposite of the table, which closes it to white belts and to everybody up to 17.
+- Twister (1) and Boston Crab (4): a spinal lock without a choke is forbidden in every division, gi and no-gi, not in some.
+- Pull Guard from Ground: jumping to closed guard on a standing opponent is forbidden to white belts and up to 15 years, not "at most belt levels".
+- Guard Pull and Pull Guard from Ground (3 cards): when both pull guard, the referee counts 20 seconds and then penalizes both, never the one who sat second; the first to come on top gets an advantage; a guard puller without a grip commits a foul, and there is no advantage for forcing a stand-up.
+
+**Looked for and not found.** From the same day blue and purple belts may turn toward the foot that is not attacked in the straight foot lock; no page says they may not. No text of the app, no template and none of the pages written by hand names a rule of the federation. All 650,289 sentences of the authored pages were walked for a rule word beside a federation, a belt or a division: 379 different ones, each read.
+
+One answer line changes (Ankle Lock Finish: "Allowed in more competitions" in place of "Legal in every ruleset"). No question, key, name, number, share or edge moves, so no player's record moves. No gate reads a rule book: the next change of rules has to be looked for again.
+
+## v1.430.11 — The last submission pages read whole: legs, arms and necks (page texts, 28 Dec 2026)
+
+v1.427.4 named 55 submission pages that had only been searched and never read from the first word to the last. They are read now, both sides, every card with its wrong choices, and with them the move page Counter heel hook: 56 pages. 1,098 texts change on 51 of them. Five needed nothing: Baratoplata from Crackhead Control, Arm Triangle from Hindulotine, Cross Collar Choke from Invisible Collar, and the two guillotines from Hindulotine. With this, all 287 submission pages have been read whole, without the 62 overview pages of the families. No name of a page, address, edge, probability or outcome changes, no question changes, and every card keeps its key, so a player's record stays with it.
+
+**Signs that were read the wrong way.** Wrist Lock said to stop "the instant resistance ends", and a card of Omoplata from De La Riva called the sudden loss of resistance a mark on the way to the tap. The resistance ends when something has given way. Both say now: stop where it begins to resist firmly. Four choke pages named a red face, bulging eyes or slow movements as the proof of a good choke, one of them as "no reason to stop". That is the moment before somebody passes out. The proof is now pressure on both sides of the neck and no slack.
+
+**Counter heel hook taught a race.** Both hold a heel, and the page told the reader to turn faster. It says now: hide your own heel first; once they hold it, free it, and tap if it turns. Three defender options of this page have other names. They are plain text there and no card hangs on them.
+
+**Force on the head and the spine.** Peruvian Necktie ordered the leg to push the head down, although one of its own cards says that this only bends the neck; the leg now only keeps the head where it is. Short Choke from Gift Wrap drove the shoulder into the back of the head in nine places. Triangle from Open Guard pulled the head down before the angle was cut, went "past the breaking point" on the way to an omoplata, and counted a pressed spine as a success for the player who stacks. Weight on a straight arm to bend it again (Kimura from Quarter Guard) is weight on the shoulder now.
+
+**While somebody moves, the grip is closed and nothing is pulled.** Turns, rolls, falls, throws and lifts with the lock or the choke on: on the standing Kimura, the Reverse Kimura, the Monoplata, the Bow and Arrow and the Loop Choke pages the finish begins again, slowly, only when both lie still.
+
+**The caught player.** Rolls, bridges and turns stand before the lock or the second collar grip now, and after it the answer is the tap. Rolling Omoplata told the reader to roll while the hips already press on the shoulder, which the same card calls the danger.
+
+**An end for every step and drill that presses**, and a slow finish in competition too: the same two corrections as in v1.427.3 and v1.427.4, on the pages they had not reached.
+
+**Cards.** 30 answer lines and 9 wrong choices have other words. Every changed sentence was read by a second reader, who read the pages whole as well.
+
+**Not in this change.** The 62 overview pages of the families are not corrected here.
+
+## v1.430.12 — The place a move leaves goes dark and stays dark, and a landing's arrowheads wait for its lights (LANDING, 28 Dec 2026)
+
+Two faults while the map travels to a landing, found by pressing today's app.
+
+**The place you leave shone under the cards.** The rule "nothing lit under the cards" (`camera-continuity.spec.ts`) had only ever been asked of one move, which leads the camera sideways. Six of the ten moves of Mount Top's hand broke it: Mount to Armbar, Mount to Modified Mount, S-Mount Transition, Consolidate Mount, Mount to 3-4 Mount, Mounted Triangle.
+
+The camera was not at fault. The move, while it is played, and the landing always stood over 120 px clear of the cards. But most moves lie above or below the place they are played from. Over 129 moves of the ten most visited hands, a camera that kept both above the cards would have to pull back 3.7 times in the middle case at 1440 px (one in ten: 10.6 times), and twice on a phone. Filmed side by side, that turned the map to dots at every exchange. Rejected.
+
+What was at fault was the light. The place you leave drains into the travelling light, as v1.114.1 meant it to. When that light reached the move, the glow came back on the old place and stayed for about two seconds, until the landing, because an arrived light counted as no light. Now the resting glow asks where the exchange is (`_exchangeAt`, the question the camera already asked): the move while it is played, then the place it leads to, and your own place again when a miss leaves you there. Three smaller holes went with it: one frame in which a light, yours or the opponent's, had arrived and its callback had not run, in which the camera was aimed back as well; the wait of a landing in a submission for its choices, up to a slow connection's length; and an exchange during which the player drags the map.
+
+Where no landing follows, the lit place moves by itself. A roll that ends on its last move, or with a finish, lit the place it had left again for the whole of the round's end; now it is the place the move landed on, or the submission. And a staged move that misses had been the lit one, so for 1.25 s neither it nor your place glowed; your place does.
+
+**Every arrowhead at once, for one to three frames.** The arrowheads wait for the landing's lights (v1.427.0), except where the lights stand still, and they stand still under a card. For a frame or three the played card still lies over the place it lands on (High Mount, Knee on Belly), so all of them were painted at full strength under lights that had just left. The exception is gone: at rest, and under reduced motion, the clock is long past and gives full strength by itself.
+
+**The tests walk whole hands.** `e2e/exchange-walk.ts` plays a move from the hand to its landing and reads every frame; what is lit is read off the paint. `camera-continuity.spec.ts` asks it of all ten moves of Mount Top's hand, with the motion bounds; `roll-motions.spec.ts` of three landings. All 129 moves of the ten hands were read once with it, at 1440 px and on a phone: nothing lit under the cards, no place left behind lit again, no arrowhead before its light, and no step of the camera over 68 px (the bound is 120). Not asked, and said there: the first 0.7 s, in which the glow drains while the camera already goes, and the bloom of the move, which fades by itself once the light has gone on.
+
+**Three tests that measured too early.** `article-sections` measured while a submission's late choices held the line being read (v1.428.0, 1.5 s), so the 32 px it asked for came out as 0; it ends that hold first. `card-faults-2` pressed "the bare map" on a number of the edge line, which shows more map and closes nothing; a notice lying there had hidden that. A number is no bare map now, and the press waits for the article to stand. `landing-deck-answers` waited 400 ms for a pool that the held article delays by 800; it waits for the question itself.
+
+**Two light rows aimed anew.** `lights-whole-line` and `lights-too-few` were looked for at fifty-six places and sizes. Open Guard, bottom, shows both, each at its own size.
+
+**Mutants.** `roll_motions_mutants.mjs`: twelve rows new. `neural_app_mutants.mjs`: `glow-back-while-it-is-decided`, `arrowheads-at-once-under-a-card`, and the two light rows.
+
+## v1.430.13 — What a landing shows stands still from its first frame, and its film is there when you arrive (28 Dec 2026)
+
+A film whose file comes more than 0.8 s after a landing's card is left out until the player acts (D-352 S2): nothing may open over a hand that is already up. That rule stays. Every animation frame of 48 landings of played rolls (390x691 and 1440x900, slow and fast 4G, a processor 4 and 2 times slower), before this change and with it:
+
+| of 48 landings | before | with it |
+|---|---|---|
+| no film 5 s after the landing | 10 | 0 |
+| the film stood there before the hand | 23 | 0 |
+| the film moved after it had appeared | 4 | 1, by one pixel |
+| the last place's article under the new place's name | 38 | 0 |
+
+The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause not known. The hand comes as soon as it did: at a place new to that roll, 885 ms after the landing before (30 landings), 898 ms now (33), by the median.
+
+**The film's file was asked for at the landing.** It holds the article's parts and the film's address, about 5 KB, and the journey to the landing takes 1.5 s or more with its end already drawn. `_askOnTheWay` asks as the journey begins: your move that lands, a miss that puts you in a submission, your entry to one, his escape, his finish, his move. An escape of yours is drawn on arrival, so it asks at its verdict, 0.7 s before the landing. One file, of the one place that is known: a miss he answers, the round's last move, and a player who shows neither the card nor the film ask for nothing.
+
+**A landing in the same place inherited the last one's hold.** The late landing is pinned (`_readerPin`) until the next request for an article, and `_queueReader` handed back the same request when the place was the same: after an exchange that left you where you stood the film was held back, its file long there. `enterLand` and `enterDefense` begin without a request now, so it is one a landing; a card rebuilt within its landing still keeps it. The wait goes on from the last landing's, though (`_readerWas`, `at`): an article that is slow or never comes is waited for once in a place, 0.8 s, and the next hands there come at once, each with a pin of its own.
+
+**A landing held in its film's first layout lost it.** The pin remembers how tall its film is, so that no taller one opens over the hand (`pin.mh`). It took that height before the film's place was unfolded: 0 px, so the next pass took the film away for having grown. The height is taken in the same pass, once the place is open and has its width.
+
+**A landing whose article opened late lost its film.** The reader told a film's place by the article on show, and long tasks can push the landing's own article past the 0.8 s: the hold then began over the last place's, and the film passed for another place's. Once a landing's parts are out (`pub`) its film is told by the landing itself, until a page opens (`openedFor`), and a hold that begins asks once more (`syncMedia`) before it remembers. Over another place's article, opened beside the board, the landing's film is folded away, as before. A film of another place stays out, also over that place's own article.
+
+**Another place's article stood under the new name.** A landing names its place at once and asks for its article a frame and a timer later (`_queueReader`: a hand must be up first). Until then the reader held the last place's page. `turn` in reader.src.js puts it and its index out of sight in the landing's own call, until any page opens or the landing asks for none.
+
+**The film stood there before the hand, and moved.** A held landing hides its hand, question and arrows; the film's place was not among them and was seen moving with their heights, by up to 125 px. It waits with them now (`_readerHold`), and the stylesheet's `visibility: visible` for a film there gives way meanwhile (`--held`). The question's line is cut to its row in the pass that places the film under it: on a phone it was cut a frame later, by its observer, and a line as long as five rows had put the film 70 px too low.
+
+**A question that comes after the hand moved the film too.** Its row was a thin empty card until the words came. Its file is asked for on the way now, with the film's, of the half of the place the card will show. A row that still waits stands in the size of the line it becomes (`data-land-ask="row"`: the line's own styles, no words, and the step of a deck above it). It is one row: a question that comes into it once it has been seen is cut to that row, also on a phone tall enough for two, and where nothing is left to ask the row stays as it stood. One row on a tall phone is new for Answer for Points: its 44 px target hung below its label only on wide and on short screens, so 8 px of it lay over the cards above. It hangs there too now, and a press takes the mark off with the line, so the opened card's edge is as thin below as above. LEFT: a question already taken up brings its whole card at once, of a height nobody knows before.
+
+**A hand dealt just after a deck had come in had no suggested card.** For 250 ms after a deck the hand's refreshes are held back (`_residencyHold`, FGHYD1), the deal's own among them. The Win % is drawn with the card, "Suggested" only by the paint that was refused. That is older than this change, but the next place's questions come in before the deal now, so a test that hurries the clock met it every time (`winbar-retired.spec.ts`: 10 of 10, 0 of 10 before). In real time nobody saw it: 0 of 96 landings, before this change and with it; the 3 of 96 dealt inside the hold, in both, were still waiting for their article and came up painted 0.9 to 1.0 s after the deal. The deal is not held back any more (`refreshChoiceValues(1)`).
+
+**Tests.** `tests/landing_file_ahead.test.mjs` (8) runs every dealt move, every one of his answers and every submission's entries and escapes to their landing, and compares the file asked for before it with the file that landing reads; it also takes three landings in one place through `enterLand` and `enterDefense` with an article that never comes: 0.8 s, 0, 0. `tests/artifacts/landing_file_mutants.mjs` holds 28 mutants, each red at the claim it breaks. `e2e/journeys/late-film.spec.ts` (25) plays the four causes at two sizes, an article that never comes, a late film of another place, and the film that stands still, the question in time, late, and with nothing left to ask, at three. `e2e/journeys/article-own-place.spec.ts` (6) holds the new article back and reads every frame from the landing on, for a move, a move with the card put away, and a new roll. On the app before this change 26 of the first 29 of those browser tests were red, the nine of the still film at their first claim (the film before the hand); that a late question moves it is shown by the row `late-row-an-empty-card`, today's app with that part of the change alone taken out. Nineteen rows in `neural_app_mutants.mjs` (`late-*`) take the parts away one by one, each red at its claim, and so is the stylesheet without `--held`, by hand.
+
+**Payload.** The first download: 402,277 to 402,680 B gzipped (+403). The files loaded after the first hand: 623,410 to 623,532 B, 4 under their ceiling (reader.js 55,959 to 56,069, reading.css 13,428 to 13,440); seven more names only the reader uses are shortened in it.
+
+## v1.430.14 — Back and Forward keep the app: one answer to a step (28 Dec 2026)
 
 Found by pressing today's app. From Mount to Reverse Mount and Back, the page of Mount stood after 3 to 34 ms. Then everything went: at 0.2 to 0.5 s there was no article, no hand and no map, the map built itself up as on a first visit, and the article was back after 1.4 to 2.7 s. On a phone and on a computer, on every kind of page, Forward the same.
 
@@ -30013,8 +30107,18 @@ Found by pressing today's app. From Mount to Reverse Mount and Back, the page of
 
 **What stays the router's**, whole and as before: the front page, a category's page, a legal page, a shared list, any other page; a step while an introduction stands; a page without the app. **And once it has a step, every one after it** (`_routed`). It never drops a page it has asked for, so its late answer to the entry left came over the page the app had opened meanwhile, and left that entry's canonical link on it.
 
-**What stays as it was.** The step files the roll that was played, once, whoever answers it (F8); Last rolls goes with a new app where one comes (`_leaveShelf`). Title and address are the entry's; canonical link and page data are the document's, as after a press on the map. The page comes back at its top.
+**What stays as it was.** The step files the roll that was played, once, whoever answers it (F8); Last rolls goes with a new app where one comes (`_leaveShelf`). The page comes back at its top, from another page, from the closed map or from one of its own sections, and Forward goes to the section again.
+
+**The head is the entry's own**: title, address, canonical link, description, shared card and page data (`_ownHead`). The reader keeps each page's part of its head beside its words, so nothing is asked for twice. Only a step puts it in place. A press on the map, or a roll that lands, leaves the canonical link as it was, as before: the front page deals a roll by itself, and would else name some place as its address to whoever reads it with scripts on. The closed map gets its own canonical link, the site's root; its description and page data stay those of the page that was closed, where a new app brought the front page's.
+
+**What a page lit goes with it.** A page of ideas or a system rings its techniques and dims the rest of the map. Only the closed map and the drawer's own close put that out, so a place that came next, by Back or by a link of the article, stood on a map still dimmed around the idea's techniques. The link did that before this version too. Every page opened on purpose puts it out now (`_readArticle`); a list lit on a phone stays, for it is no page's.
+
+**Settings open over a seat the new ruleset does not have**, and a step: closing Settings begins a new roll there, which the step would have left at once and counted all the same. The step leaves the seat itself, so none begins.
 
 **What a step no longer counts.** Each step was a new arrival to the app, so `neural_coldstart_step` was sent three or four times for it. It is a first arrival's now. No page view was ever sent for a step, and none is.
 
-**Tests.** `e2e/journeys/back-keeps-app.spec.ts` looks in every frame after a step for the article, the map and the app. Specs that waited for the new app to know that Back was done ask for the same app now (`map-press-closes-page`, `esc-closes-article`, `reading-mode`, `defending-arrivals`). Those that used Back to get a second app get it from the router (`page-listeners`, `map-row-way`), and so do the held flashcard index of `defending-arrivals` and the shelf's way to a new app in `map-press-closes-page`. `introduction.spec.ts` steps back while a story stands. The whole map at rest lies low on a phone, so that spec drags it up before it presses a place. Mutants: rows `back-` of `tests/artifacts/neural_app_mutants.mjs`; the router's own line is no part of the bundle, so its broken versions stand in the spec (a router that asks nobody, an app that says no, throws, or has no answer).
+**Tests.** `e2e/journeys/back-keeps-app.spec.ts` looks in every frame after a step for the article, the map and the app. Specs that waited for the new app to know that Back was done ask for the same app now (`map-press-closes-page`, `esc-closes-article`, `reading-mode`, `defending-arrivals`). Those that used Back to get a second app get it from the router (`page-listeners`, `map-row-way`), and so do the held flashcard index of `defending-arrivals` and the shelf's way to a new app in `map-press-closes-page`. `introduction.spec.ts` steps back while a story stands. The whole map at rest lies low on a phone, so that spec drags it up before it presses a place. Mutants: rows `back-` of `tests/artifacts/neural_app_mutants.mjs`; the router's own line is no part of the bundle, so its broken versions stand in the spec (a router that asks nobody, an app that says no, throws, or has no answer). The race `reading-mode` held for every Back, the page's HTML held and then the new app's graph, is held there for a step that is still the router's. A belt test left by a step is over with nothing written, a shared list is the router's, and twelve steps leave as many listeners as two (`page-listeners`).
+
+**Not covered:** the browser's own back-forward cache, which keeps a page whole when the site is left and entered again. The test browser did not keep the page, with Playwright's switch against it taken away too, so the test of that way walks through a new load.
+
+**Payload.** The first download: 402,680 to 403,033 B gzipped (+353). The files loaded after the first hand: 623,532 to 623,526 B, 10 under their ceiling: the reader's `extract` keeps its name in the build, for the app wraps it, and `wallPress` is shortened in its place.

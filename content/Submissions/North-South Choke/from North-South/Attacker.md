@@ -51,7 +51,7 @@ description: "The North-South Choke from North-South hides its setup under chest
     {
       "@type": "HowToStep",
       "name": "Drop Hips and Rotate",
-      "text": "Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength.",
+      "text": "Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength. Go only until the slack is gone: the finish is the next step.",
       "position": 6
     },
     {
@@ -109,7 +109,7 @@ description: "The North-South Choke from North-South hides its setup under chest
       "name": "What is the most common north-south choke finishing error, and how does it affect the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is squeezing with arm strength instead of using hip drop and body rotation. This produces a weaker choke that experienced opponents can endure for extended periods, fatigues your arms rapidly, and often degrades into a tracheal crush rather than a clean blood choke. The correction is to drop your hips toward the mat on the far side and rotate your torso away from the opponent, generating choking pressure through structural leverage rather than muscular effort."
+        "text": "The most common finishing error is squeezing with arm strength instead of using hip drop and body rotation. This produces a weaker choke that experienced opponents can endure for extended periods, fatigues your arms rapidly, and often degrades into a tracheal crush rather than a clean blood choke. The correction is to lower your hips slowly toward the mat on the far side and rotate your torso away from the opponent, generating choking pressure through structural leverage rather than muscular effort."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking with the North-South Choke from the standard North-South position leve
 3. **Thread the Choking Arm**: Feed your near arm underneath the opponent's neck with your palm facing upward, reaching across to the far side. The arm should slide deep under the neck so your bicep and forearm make solid contact with the far-side carotid artery. Keep your elbow tight and your wrist straight to maximize the choking surface area against the neck. (Timing: 2-4 seconds)
 4. **Drive Shoulder Pressure**: At the same time lower your shoulder on the choking side slowly onto the near side of the neck, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape. (Timing: 1-2 seconds)
 5. **Secure the Grip**: Lock your choking hand by grabbing your own wrist, clasping a gable grip, or gripping your own bicep on the free arm. The grip should be tight and positioned so that pulling your arms together drives the forearm deeper into the far-side carotid. Your free hand can post on the mat for base or control the opponent's far arm. (Timing: 1-2 seconds)
-6. **Drop Hips and Rotate**: Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength. (Timing: 2-3 seconds)
+6. **Drop Hips and Rotate**: Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength. Go only until the slack is gone: the finish is the next step. (Timing: 2-3 seconds)
 7. **Apply Progressive Squeeze**: Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Once both sides of the neck are closed, turn and drop no further: hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
@@ -330,7 +330,7 @@ Attacking with the North-South Choke from the standard North-South position leve
 ### 3. Squeezing with arm strength instead of using hip drop and body rotation
 
 - **Consequence**: Fatigues your arms rapidly, produces a weaker choke that experienced opponents can endure, and telegraphs the finish attempt
-- **Correction**: Drop your hips toward the mat and rotate your torso away from the opponent to generate choking pressure through body structure and leverage
+- **Correction**: Lower your hips slowly toward the mat and rotate your torso away from the opponent to generate choking pressure through body structure and leverage
 
 ### 4. Failing to control the opponent's near arm before initiating the choke
 
@@ -345,7 +345,7 @@ Attacking with the North-South Choke from the standard North-South position leve
 ### 6. Allowing hips to remain high during the finishing sequence
 
 - **Consequence**: Leaves slack in the choke and gives the opponent space to turn their head or create frames, preventing the bilateral carotid compression needed for the finish
-- **Correction**: Drive your hips down toward the mat on the far side during the finish - your hip drop is what eliminates the final slack and completes the squeeze
+- **Correction**: Lower your hips slowly toward the mat on the far side during the finish - this takes out the final slack. Once both sides of the neck are closed, go no lower
 
 
 
@@ -367,10 +367,10 @@ With a cooperative partner, practice threading the arm under the neck with prope
 Combine all elements with light resistance. Focus on the hip drop and rotation that finishes the choke, applying slow progressive pressure. Partner taps early to build proper sensitivity to pressure application speed. Drill the full sequence from control to finish repeatedly.
 
 **Phase 4: Live Application** - Timing, setups, and countering defensive reactions
-Positional sparring starting from North-South with progressively increasing resistance. Work on reading defensive reactions and choosing between the choke, kimura, and positional transitions. Develop timing for the choke entry during opponent's exhalations or weight shifts.
+Positional sparring starting from North-South with progressively increasing resistance. Work on reading defensive reactions and choosing between the choke, kimura, and positional transitions. Develop timing for the choke entry during opponent's exhalations or weight shifts. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 5: Competition Chains** - Attack chains and dilemma creation
-Full sparring with emphasis on creating the kimura-to-choke and choke-to-kimura attack chains from North-South. Practice recognizing which attack is available based on opponent's defensive posture and switching between them fluidly without losing position.
+Full sparring with emphasis on creating the kimura-to-choke and choke-to-kimura attack chains from North-South. Practice recognizing which attack is available based on opponent's defensive posture and switching between them fluidly without losing position. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

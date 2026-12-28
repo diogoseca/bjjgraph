@@ -196,7 +196,7 @@ Strategically, the Americana from 3-4 Mount functions as the centerpiece of a su
 
 
 - **Lifting own elbow off the mat during figure-four setup, creating slack in the grip**
-  - Consequence: Slack in the figure-four allows the opponent to retract their arm, strip the grip, or create rotational space that prevents the submission from reaching the breaking point
+  - Consequence: Slack in the figure-four allows the opponent to retract their arm, strip the grip, or create rotational space that makes the lock useless
   - Correction: Keep both elbows squeezed tight together throughout the figure-four—the grip should feel like a solid clamp with zero space between your elbows and the opponent's arm
 
 - **Not pinning the wrist to the mat before threading the arm under the elbow**
@@ -253,7 +253,7 @@ Strategically, the Americana from 3-4 Mount functions as the centerpiece of a su
 
 - Bridge toward the attacking side combined with arm retraction to disrupt the setup and create space for elbow escape
 
-- Grab own lapel to anchor against rotation, then use the attacker's grip-stripping attempts as windows for bridging and turning to recover guard
+- Grab own lapel to anchor against rotation, then use the attacker's grip-stripping attempts as windows for bridging and turning to recover guard; if your grip opens and the hand moves on, tap
 
 
 </section>
@@ -270,7 +270,7 @@ Strategically, the Americana from 3-4 Mount functions as the centerpiece of a su
 **Bait Americana from Cross-Collar Threat**: Threaten a cross-collar choke or Ezekiel to force the opponent to bring their hands to their neck, then redirect to pin the near-side wrist as it extends during the choke defense. The choke threat creates the arm exposure needed for the Americana setup. (When to use: When the opponent keeps elbows tight defending arm attacks and you need to generate a reaction to expose the near arm)
 
 
-**High-Elbow Americana Finish**: Modified finish where you drive the opponent's elbow higher toward their head before initiating the rotation, increasing the shoulder rotation angle and reducing the available space for defensive grip anchoring. Particularly effective against flexible opponents. (When to use: When the opponent has flexible shoulders and the standard paint-the-mat angle generates insufficient tap pressure at normal range)
+**High-Elbow Americana Finish**: Modified finish where you drive the opponent's elbow higher toward their head before initiating the rotation, increasing the shoulder rotation angle and reducing the available space for defensive grip anchoring. Particularly effective against flexible opponents. At this angle the shoulder comes to its end sooner: turn even more slowly and stop at the first firm resistance. (When to use: When the opponent has flexible shoulders and the standard paint-the-mat angle generates insufficient tap pressure at normal range)
 
 
 

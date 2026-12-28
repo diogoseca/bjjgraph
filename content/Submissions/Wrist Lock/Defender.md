@@ -27,7 +27,7 @@ description: "A stiff hand planted inside Closed Guard invites the Wrist Lock. B
     {
       "@type": "HowToStep",
       "name": "Posture, drive forward, and start to stack or pass to take the angle away",
-      "text": "When your guard-passing position is strong and you can pressure forward off the trapped hand If successful: You break the opponent's attacking frame and continue toward passing the guard",
+      "text": "When your guard-passing position is strong and your palm is not pinned flat yet; never drive your weight onto a pinned hand If successful: You break the opponent's attacking frame and continue toward passing the guard",
       "position": 2
     },
     {
@@ -53,7 +53,7 @@ description: "A stiff hand planted inside Closed Guard invites the Wrist Lock. B
       "name": "Wrist Lock, hand trapped: what is your most reliable escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bend your elbow and retract the whole arm toward your body. The wrist lock dies when the elbow bends, because your forearm then follows your hand and the joint unloads instead of reaching end range."
+        "text": "Bend your elbow and retract the whole arm toward your body. The wrist lock dies when the elbow bends, because your forearm then follows your hand and the joint unloads instead of reaching end range. One try, at once; if the wrist folds and you cannot stop it, tap."
       }
     },
     {
@@ -209,11 +209,11 @@ As the defender, you are usually the top player posturing inside closed guard wi
 - **When to use**: The instant you feel the opponent pin your palm and begin folding it
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You free the wrist, keep your hand, and stay in top position inside the guard
-- **Risk**: Reacting late lets the fold reach end range before the elbow can travel
+- **Risk**: Reacting late lets the fold reach end range before the elbow can travel. Then tap
 
 ### 2. Posture, drive forward, and start to stack or pass to take the angle away
 
-- **When to use**: When your guard-passing position is strong and you can pressure forward off the trapped hand
+- **When to use**: When your guard-passing position is strong and your palm is not pinned flat yet; never drive your weight onto a pinned hand
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You break the opponent's attacking frame and continue toward passing the guard
 - **Risk**: Driving into a deep wrist lock can accelerate the finish if the hand is already sealed
@@ -236,8 +236,8 @@ As the defender, you are usually the top player posturing inside closed guard wi
 <p class="section-subtitle">How do you escape Wrist Lock?</p>
 
 - Bend the elbow and pull the whole arm back to recover a free, mobile hand
-- Posture and drive forward to pass and remove the opponent's attacking angle
-- Tap early and reset if the wrist is genuinely sealed at end range
+- Before the palm is pinned flat, posture and drive forward to pass and remove the opponent's attacking angle
+- Tap early and reset as soon as the wrist folds and you cannot stop it
 
 
 </section>
@@ -250,7 +250,7 @@ As the defender, you are usually the top player posturing inside closed guard wi
 
 ### → [[Positions/Closed Guard]]
 
-Recognize the wrist attack early, posture and drive your weight forward off the trapped hand to break the opponent's attacking frame, and continue working to open and pass the closed guard.
+Recognize the wrist attack early and, before the palm is pinned flat, posture and drive your weight forward to break the opponent's attacking frame, and continue working to open and pass the closed guard.
 
 ### → [[Positions/Closed Guard]]
 
@@ -295,10 +295,10 @@ Bend your elbow and retract the trapped hand before the fold loads, freeing the 
 Drill from closed guard top recognizing when a cooperative partner pins your posting hand and begins folding it, practicing the early-warning read before any real pressure is applied.
 
 **Elbow-bend escape** - Freeing the trapped hand
-Practice bending the elbow and retracting the whole arm the instant the palm is pinned, building the reflex to unload the wrist by moving the arm rather than fighting the joint.
+Practice bending the elbow and retracting the whole arm the instant the palm is pinned, building the reflex to unload the wrist by moving the arm rather than fighting the joint. The partner pins the hand but does not fold the wrist.
 
 **Live retention vs counter** - Decision-making under resistance
-Spar from closed guard top against a partner hunting the wrist lock, choosing in real time whether to retract, posture and pass, or tap, while respecting safety on the small joint.
+Spar from closed guard top against a partner hunting the wrist lock, choosing in real time whether to retract, posture and pass, or tap, while respecting safety on the small joint. The attacker folds slowly, and you tap as soon as you cannot stop it.
 
 
 

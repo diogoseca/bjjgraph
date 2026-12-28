@@ -67,7 +67,7 @@ The Ankle Lock Finish from Ushiro Ashi-Garami represents a critical submission p
 
 This transition capitalizes on the opponent's compromised defensive position during their inversion attempt. The reversed hip orientation changes the angles available for breaking mechanics, requiring specific grip adjustments and body positioning to generate effective submission pressure. The attacker must recognize the optimal moment to commit to the finish versus continuing to follow positional transitions.
 
-Strategically, the Ankle Lock Finish serves as a high-percentage option when heel hook access is compromised by the opponent's defensive hand fighting or when ruleset restrictions limit heel hook application. The straight ankle lock provides a legal submission across all major competition formats while maintaining offensive pressure that prevents the opponent from completing their escape sequence. Success requires precise timing, proper grip establishment, and coordinated breaking mechanics that account for the reversed entanglement geometry.
+Strategically, the Ankle Lock Finish serves as a high-percentage option when heel hook access is compromised by the opponent's defensive hand fighting or when ruleset restrictions limit heel hook application. The straight ankle lock is allowed in more competitions than the heel hook (in the IBJJF, from 1 January 2027, only from blue belt and from 18 years up), and it keeps up offensive pressure that prevents the opponent from completing their escape sequence. Success requires precise timing, proper grip establishment, and coordinated breaking mechanics that account for the reversed entanglement geometry.
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 **Success Rate**: 38%

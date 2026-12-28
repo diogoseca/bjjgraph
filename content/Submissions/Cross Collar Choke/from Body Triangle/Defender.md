@@ -39,7 +39,7 @@ description: "Under the Cross Collar Choke from Body Triangle, keep a hand guard
     {
       "@type": "HowToStep",
       "name": "Frame on the choking arm: insert your forearm across the attacker's forearm to block the finishing motion",
-      "text": "When both collar grips are set and the attacker begins pulling elbows back to finish the choke If successful: Prevents the choke from tightening to a finishing level, creating time to work grip strips",
+      "text": "One try, when both collar grips are set and the elbows begin to pull back, before both sides of your neck are pressed If successful: Prevents the choke from tightening to a finishing level, creating time to work grip strips",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Under the Cross Collar Choke from Body Triangle, keep a hand guard
       "name": "What defensive options are available once both collar grips are already set deep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once both grips are set, your options are limited but not zero. Frame your forearm across the attacker's forearm to block the finishing motion. Attempt to peel the most recently set grip using two-on-one technique. Turn aggressively into the attacker to change the choking angle. If the elbows are already retracting and pressure is building on your carotid arteries, tap immediately rather than risking unconsciousness."
+        "text": "Once both grips are set, your options are limited but not zero. Frame your forearm across the attacker's forearm to block the finishing motion. Peel the most recently set grip using two-on-one technique, or turn into the attacker to change the choking angle. Make one try, at once. As soon as both sides of your neck are pressed, tap rather than risking unconsciousness."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Under the Cross Collar Choke from Body Triangle, keep a hand guard
       "name": "How does your body angle affect the effectiveness of the cross collar choke being applied to you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning your torso toward the attacker's body reduces the scissoring angle of their crossed wrists against your carotid arteries, making the choke significantly less effective. Staying flat or angled away maximizes the attacker's mechanical advantage and choke tightness. Even a partial turn of 30-45 degrees disrupts the collar alignment and buys time for grip fighting. Use this angle change in combination with grip strips rather than relying on turning alone."
+        "text": "Turning your torso toward the attacker's body reduces the scissoring angle of their crossed wrists against your carotid arteries, making the choke significantly less effective. Staying flat or angled away maximizes the attacker's mechanical advantage and choke tightness. Even a partial turn of 30-45 degrees disrupts the collar alignment and buys time for grip fighting. Use this angle change in combination with grip strips rather than relying on turning alone. Once both sides of your neck are pressed, tap."
       }
     }
   ]
@@ -273,14 +273,14 @@ Defending the cross collar choke from body triangle is one of the most demanding
 - **When to use**: When the attacker commits both hands to collar work, reducing their ability to control your upper body
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escapes back control entirely and recovers to a guard position
-- **Risk**: If the body triangle holds during the turn, you may expose your neck to a different choking angle
+- **Risk**: If the body triangle holds during the turn, you may expose your neck to a different choking angle. Once both sides of your neck are pressed, tap.
 
 ### 4. Frame on the choking arm: insert your forearm across the attacker's forearm to block the finishing motion
 
-- **When to use**: When both collar grips are set and the attacker begins pulling elbows back to finish the choke
+- **When to use**: One try, when both collar grips are set and the elbows begin to pull back, before both sides of your neck are pressed
 - **Targets**: [[Positions/Back Control/Body Triangle]]
 - **If successful**: Prevents the choke from tightening to a finishing level, creating time to work grip strips
-- **Risk**: Late-stage defense with lower success rate than early grip prevention
+- **Risk**: Late-stage defense with lower success rate than early grip prevention. Once both sides of your neck are pressed, tap.
 
 
 
@@ -293,7 +293,7 @@ Defending the cross collar choke from body triangle is one of the most demanding
 <p class="section-subtitle">How do you escape Cross Collar Choke from Body Triangle?</p>
 
 - Strip collar grips early using two-on-one defense, then work to clear body triangle through hip movement and figure-four lock attacks
-- Turn into the attacker by rotating toward them, using the turn to disrupt collar alignment and recover to closed guard or half guard
+- Turn into the attacker by rotating toward them, using the turn to disrupt collar alignment and recover to closed guard or half guard. Once both sides of your neck are pressed, tap
 - Attack the body triangle lock by pushing the foot out from behind the knee, removing positional control before addressing collar grips
 
 
@@ -341,7 +341,7 @@ Strip both collar grips through disciplined hand fighting, forcing the attacker 
 ### 4. Failing to tap early when the blood choke is locked and tightening
 
 - **Consequence**: Blood chokes cause unconsciousness within seconds of full application, making late taps dangerous to your health
-- **Correction**: Recognize when both collar grips are set deep with proper wrist positioning and tap immediately if you cannot prevent the finishing motion.
+- **Correction**: Recognize when both collar grips are set deep with proper wrist positioning, and tap as soon as both sides of your neck are pressed.
 
 
 
@@ -357,10 +357,10 @@ Strip both collar grips through disciplined hand fighting, forcing the attacker 
 Partner establishes body triangle and works collar grips at 30% speed. Practice recognizing grip insertion early and applying two-on-one strips. Focus on timing and hand positioning rather than strength.
 
 **Phase 2: Defensive Positioning Under Pressure** - Chin tuck, shoulder positioning, and breathing management
-Partner applies body triangle with moderate squeeze and works collar grips at 50% intensity. Practice maintaining defensive posture while managing breathing restriction. Develop comfort under compounding pressure.
+Partner applies body triangle with moderate squeeze and works collar grips at 50% intensity. Practice maintaining defensive posture while managing breathing restriction. Learn to stay calm under the triangle, never by enduring the choke: tap as soon as both sides of your neck are pressed.
 
 **Phase 3: Escape Integration** - Combining collar defense with escape attempts
-Partner attacks at 70% intensity. Practice defending collar grips while simultaneously working to clear body triangle or turn into attacker. Develop the ability to address both the submission threat and positional escape concurrently.
+Partner attacks at 70% intensity. Practice defending collar grips while simultaneously working to clear body triangle or turn into attacker. Develop the ability to address both the submission threat and positional escape concurrently. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defense Rounds** - Full resistance defensive rounds from body triangle
 Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full speed up to the grip, closing every choke slowly. Practice defending the attack chain, tapping as soon as both sides of your neck are pressed, making intelligent defensive choices, and finding escape opportunities under realistic conditions.

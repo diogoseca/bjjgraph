@@ -75,7 +75,7 @@ description: "A tucked chin alone does not stop the Short Choke from Seat Belt C
       "name": "What defensive options are available at each stage of the Short Choke attempt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early stage when attacker reaches for collar: two-on-one grip strip on the reaching hand, or explosive hip escape through the opened seat belt. Middle stage when lapel is being fed across: pull your own collar tight to deny material, or turn toward the choking side to reduce leverage angle. Late stage when choke is locked with secondary grip: emergency frame against the forearms and bridge toward the open side to create any possible space. The earlier you intervene, the higher your success probability, with late-stage defense having less than 15% effectiveness."
+        "text": "Early stage when attacker reaches for collar: two-on-one grip strip on the reaching hand, or explosive hip escape through the opened seat belt. Middle stage when lapel is being fed across: pull your own collar tight to deny material, or turn toward the choking side to reduce leverage angle. Late stage when the choke is locked with the secondary grip: tap. The earlier you intervene, the higher your success probability, with late-stage defense having less than 15% effectiveness."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "A tucked chin alone does not stop the Short Choke from Seat Belt C
       "name": "When should you attempt to escape back control versus focusing purely on collar grip defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Attempt the escape during the grip transition window when the attacker breaks their seat belt to reach for the collar. This 1-2 second window represents a significant reduction in back control structure. If you miss this window and the collar grip is established, shift to pure grip defense first to prevent the choke from being completed, then work your escape once the choking threat is neutralized. Never attempt an escape while the choke is actively tightening, as the movement may accelerate unconsciousness."
+        "text": "Attempt the escape during the grip transition window when the attacker breaks their seat belt to reach for the collar. This 1-2 second window represents a significant reduction in back control structure. If you miss this window and the collar grip is established, shift to pure grip defense first to prevent the choke from being completed, then work your escape once the choking threat is neutralized. Never attempt an escape while the choke is actively tightening, as the movement may accelerate unconsciousness. If both sides of your neck are pressed, tap."
       }
     }
   ]
@@ -250,7 +250,7 @@ Defending the Short Choke from Seat Belt Control Back requires recognizing the c
 - Prioritize collar control over chin tucking when you detect the attacker reaching for lapel material, since chin defense does not stop collar-based chokes
 - Strip the collar grip at the hand before the lapel crosses the throat, using two-on-one grip fighting on the attacker's gripping hand
 - Exploit the attacker's grip transition window when they release the seat belt to reach for the collar, as this creates a momentary reduction in back control
-- Maintain active hip movement to prevent the attacker from settling into a stable finishing position even if the collar grip is initially secured
+- Maintain active hip movement to prevent the attacker from settling into a stable finishing position even if the collar grip is initially secured. Once the choke tightens, do not move any more: tap
 - Keep elbows tight to your body to prevent arm isolation while defending the collar, since extending arms to fight grips can expose armbar entries
 
 
@@ -276,21 +276,21 @@ Defending the Short Choke from Seat Belt Control Back requires recognizing the c
 - **When to use**: When you cannot reach the attacker's gripping hand but detect the collar being manipulated. Pulling your own collar tight reduces available material for the feed.
 - **Targets**: [[Positions/Back Control/Seat Belt Control Back]]
 - **If successful**: Denies the attacker sufficient collar material to complete the choke, stalling the attack and forcing them to try a different submission
-- **Risk**: Static chin-tuck defense is only a temporary measure and does not address the underlying back control problem
+- **Risk**: Static chin-tuck defense is only a temporary measure and does not address the underlying back control problem. Once both sides of your neck are pressed, tap.
 
 ### 3. Explosive hip escape during the grip transition to exploit the momentary loss of seat belt control
 
 - **When to use**: The instant you feel the seat belt grip break as the attacker releases the over-arm to reach for the collar. This window lasts only 1-2 seconds.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escape back control entirely during the transition window, recovering to guard or half guard position
-- **Risk**: If the escape fails, you are now in back control without having addressed the collar grip, potentially in a worse defensive position
+- **Risk**: If the escape fails, you are now in back control without having addressed the collar grip, potentially in a worse defensive position. Once both sides of your neck are pressed, tap.
 
 ### 4. Turn toward the choking side to face the attacker and reduce collar leverage
 
 - **When to use**: When the lapel has already been partially fed but not yet secured with a secondary grip. Turning reduces the effective angle of the collar choke.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Converts the back control situation into a face-to-face position where the collar choke loses mechanical advantage
-- **Risk**: Turning exposes you to mount if the attacker follows the rotation and establishes top position during the transition
+- **Risk**: Turning exposes you to mount if the attacker follows the rotation and establishes top position during the transition. Once both sides of your neck are pressed, tap.
 
 
 
@@ -345,7 +345,7 @@ Strip the collar grip early through aggressive two-on-one hand fighting, forcing
 ### 3. Panicking and bridging explosively once the collar pressure is felt on the throat
 
 - **Consequence**: Explosive bridging against a secured collar choke often tightens the choke by driving your neck into the lapel. The attacker rides the bridge and the choke gets worse.
-- **Correction**: Stay calm and address the grip systematically. If the collar is already across the throat, focus on creating space between the lapel and your neck by pulling the gripping hand forward, not by bridging backward into the choke.
+- **Correction**: Stay calm and address the grip systematically. If the collar is already across the throat, focus on creating space between the lapel and your neck by pulling the gripping hand forward, not by bridging backward into the choke. Once both sides of your neck are pressed, tap.
 
 ### 4. Extending both arms forward to push away the choking pressure at the collar line
 
@@ -366,13 +366,13 @@ Strip the collar grip early through aggressive two-on-one hand fighting, forcing
 Partner establishes seat belt back control and alternates between RNC attempts and Short Choke setups at low speed. Defender practices distinguishing between the two attacks by feel and calls out which attack is coming. No escape attempts yet, purely developing recognition.
 
 **Phase 2 - Grip Defense Mechanics** - Two-on-one collar grip stripping technique
-Partner establishes a collar grip at various stages of the Short Choke setup. Defender practices stripping the grip using two-on-one technique with controlled resistance. Focus on hand placement, grip breaking angles, and timing. Progress from static grips to dynamic grip fighting.
+Partner establishes a collar grip at various stages of the Short Choke setup. Defender practices stripping the grip using two-on-one technique with controlled resistance. Focus on hand placement, grip breaking angles, and timing. Progress from static grips to dynamic grip fighting. Your partner holds the collar without pulling it tight.
 
 **Phase 3 - Escape Integration** - Combining grip defense with back escape sequences
-Partner attempts the full Short Choke sequence with moderate resistance. Defender practices the complete defensive protocol: recognition, grip strip or collar defense, then immediate escape attempt during the disrupted back control. Work at increasing speed and intensity, tracking success rates.
+Partner attempts the full Short Choke sequence with moderate resistance. Defender practices the complete defensive protocol: recognition, grip strip or collar defense, then immediate escape attempt during the disrupted back control. Work at increasing speed and intensity, tracking success rates. Your partner closes the choke slowly, and you tap as soon as both sides of your neck are pressed.
 
 **Phase 4 - Live Defensive Sparring** - Full-speed defense against complete back attack system
-Start in seat belt back control with full resistance. Attacker uses the complete RNC and Short Choke two-threat system. Defender must recognize and defend both attacks while working escape sequences. Reset on submission or successful escape. Focus on staying calm under pressure and making correct defensive reads.
+Start in seat belt back control with full resistance. Attacker uses the complete RNC and Short Choke two-threat system. Defender must recognize and defend both attacks while working escape sequences. Reset on submission or successful escape. Focus on staying calm under pressure and making correct defensive reads. Tap as soon as both sides of your neck are pressed.
 
 
 

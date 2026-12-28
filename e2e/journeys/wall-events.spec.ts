@@ -5,7 +5,7 @@ import { journey } from "../dsl"
 /**
  * WALLEV1 (v1.404.0): the allowance's wall says what happens at it, through the app's one capture path (`track`, app.src.jsx)
  * and its `neural_<noun>_<verb>` naming. neural/src/meter.src.js ("WALLEV1") says what is sent and why; the reader sends it
- * (neural/src/reader.src.js, `wallSeen` and `wallPress`).
+ * (neural/src/reader.src.js, wallSeen and wallPress).
  *   neural_wall_shown   once per page the reader opens and shows walled; a re-render of the same open sends nothing
  *   neural_wall_action  once per press of a control on the wall, `action` naming the control
  * Both carry exactly: variant "neural" (every app event's), surface, signed_in, section, used, limit; the action adds `action`.

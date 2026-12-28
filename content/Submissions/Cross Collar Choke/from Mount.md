@@ -116,7 +116,7 @@ description: "The Cross Collar Choke from Mount sets one grip deep behind the ne
 
 The Cross Collar Choke from Mount combines the mechanical advantage of the mount position with bilateral carotid compression through cross collar grips to create one of the highest-percentage gi submissions in Brazilian Jiu-Jitsu. Unlike executing this choke from closed guard where the attacker must generate upward force against gravity, the mount variation benefits from gravity naturally assisting grip depth and finishing pressure. The attacker's elevated position allows chest weight to drive directly into the forearms, amplifying the scissoring action across both carotid arteries.
 
-The primary tactical sequence involves establishing the first collar grip deep on the far side while maintaining mount stability through heavy hips and squeezed knees. The second hand threads under the first arm to grip the opposite collar, forming an X with the forearms across the opponent's neck. The finishing mechanic relies on pulling the elbows apart and downward toward the mat while dropping chest weight forward, producing bilateral compression that causes unconsciousness within 4-8 seconds when properly applied.
+The primary tactical sequence involves establishing the first collar grip deep on the far side while maintaining mount stability through heavy hips and squeezed knees. The second hand threads under the first arm to grip the opposite collar, forming an X with the forearms across the opponent's neck. The finishing mechanic relies on pulling the elbows apart and downward toward the mat while bringing the chest slowly forward, producing bilateral compression that causes unconsciousness within 4-8 seconds when properly applied.
 
 From a strategic standpoint, the Cross Collar Choke creates a powerful dilemma tree from mount. When the opponent defends collar grips by bringing hands to their neck, their elbows flare and armbars become available. When they keep elbows tight to prevent arm isolation, the collar remains accessible for choke entries. This binary forces the bottom player into progressively narrower defensive choices, making the Cross Collar Choke the centerpiece of systematic mount offense in gi competition.
 
@@ -198,7 +198,7 @@ From a strategic standpoint, the Cross Collar Choke creates a powerful dilemma t
 
 - Maintain heavy hips throughout grip insertion to prevent bridge escapes during the vulnerable setup phase
 
-- Use gravity to assist choking pressure by dropping chest weight forward and pulling elbows toward the mat
+- Use gravity for the choke by bringing your chest slowly forward beside their head and pulling elbows toward the mat
 
 - Create the armbar-choke dilemma by threatening collar access when elbows are tight and arm isolation when hands come up to defend
 
@@ -222,7 +222,7 @@ From a strategic standpoint, the Cross Collar Choke creates a powerful dilemma t
 
 - **Thread second collar grip**: Thread your second hand under the first arm and grip the opposite collar with four fingers inside an...
 
-- **Execute the choke finish**: Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forwar...
+- **Execute the choke finish**: Pull both elbows down and apart toward the mat while slowly bringing your chest forward beside their...
 
 - **Maintain position and release on tap**: Maintain mount stability throughout the finish to prevent escape. Release both collar grips at once ...
 
@@ -236,11 +236,11 @@ From a strategic standpoint, the Cross Collar Choke creates a powerful dilemma t
 
 - **Sitting upright during the choke attempt instead of dropping chest weight forward**
   - Consequence: Reduces finishing pressure dramatically and elevates the center of gravity, making you vulnerable to upa escapes and giving the opponent room to frame and strip grips
-  - Correction: Drop your forehead toward the mat beside the opponent's head while finishing, using your body weight to amplify the compression through your forearms
+  - Correction: Lower your forehead slowly toward the mat beside the opponent's head while finishing, and once both sides of the neck are closed, hold and add nothing
 
 - **Squeezing with arm strength alone without engaging chest and shoulder weight into the choke**
   - Consequence: Arms fatigue quickly and the compression is insufficient against a strong neck, leading to a failed attempt and grip exhaustion that reduces subsequent attack effectiveness
-  - Correction: Drive your chest weight forward into your forearms and pull elbows toward the mat rather than squeezing inward — let skeletal structure and body weight generate the pressure
+  - Correction: Bring your chest slowly forward over your forearms and pull elbows toward the mat rather than squeezing inward — let skeletal structure and body weight generate the pressure
 
 
 </section>

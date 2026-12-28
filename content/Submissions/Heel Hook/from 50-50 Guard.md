@@ -186,7 +186,7 @@ This submission carries extreme injury risk because knee ligaments can rupture b
 
 - **Apply controlled rotational pressure**: Turn your entire body including hips and shoulders in the direction of the heel hook rotation while ...
 
-- **Complete the finish with progressive pressure**: Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap mu...
+- **Complete the finish with progressive pressure**: Continue the slow hip rotation with the heel tight against your chest, only until the slack is gone....
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ This submission carries extreme injury risk because knee ligaments can rupture b
 
 - **Applying sudden explosive rotational force instead of progressive pressure**
   - Consequence: Extreme injury risk to training partner. Knee ligaments can rupture in a fraction of a second under explosive rotation, and the defender has no time to tap.
-  - Correction: Apply all rotational pressure through slow, progressive hip turning over a minimum of 5-7 seconds in training. Never jerk, crank, or explosively rotate. The finish should feel like steady pressure building, not a sudden pop.
+  - Correction: Apply all rotational pressure through slow, progressive hip turning over a minimum of 5-7 seconds, in competition too, and stop when the slack is gone. Never jerk, crank, or explosively rotate. The finish should feel like steady pressure building, not a sudden pop.
 
 - **Using arm strength to rotate the heel instead of hip turning mechanics**
   - Consequence: Insufficient finishing power and rapid grip fatigue. Arms alone cannot generate the sustained rotational force needed to finish against a properly defending opponent.
@@ -226,7 +226,7 @@ This submission carries extreme injury risk because knee ligaments can rupture b
 
 - Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning
 
-- Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
+- As long as nobody holds your heel, maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
 
 
 ### Recognition Cues
@@ -250,7 +250,7 @@ This submission carries extreme injury risk because knee ligaments can rupture b
 
 - Extract trapped leg by rotating knee inward, stripping attacker's grips with two-on-one fighting, then pushing their hips away to create space for full leg extraction and disengagement
 
-- Counter-entangle by matching inside position through aggressive hip movement and leg repositioning, then reverse to top 50-50 Guard to become the attacker
+- Once your heel is free, counter-entangle by matching inside position through aggressive hip movement and leg repositioning, then reverse to top 50-50 Guard to become the attacker
 
 - Transition to Single Leg X-Guard by freeing outside leg and establishing a butterfly hook behind the attacker's knee, creating sweep opportunities from a more favorable entanglement
 
