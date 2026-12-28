@@ -299,22 +299,19 @@ for (const region of ["poster", "statistics", "border"] as const) {
   })
 }
 
-test("dragging the hand across a card never commits or opens its video", async ({ page }) => {
+// From the title and from the middle of the picture: a browser drags an image itself, and the row stopped there after some 30 px.
+for (const [from, part] of [["title", ".ngchoice-title"], ["picture", "[data-choice-media] img"]]) test(`dragging the hand across a card never commits or opens its video, from its ${from}`, async ({ page }) => {
   await boot(page)
-  const before = await state(page), left = () => page.evaluate(() => (window as any).__neural.optionsRef.current.scrollLeft)
-  // from the title and from the middle of the picture: a browser drags an image itself, and the row stopped there after some 30 px
-  await page.locator(`${CARD} [data-choice-media] img`).evaluate(async (i: HTMLImageElement) => { i.onerror = null; i.src = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360"><rect width="480" height="360" fill="#345"/></svg>'); await i.decode() })   // (the harness serves no pictures)
-  for (const part of [".ngchoice-title", "[data-choice-media]"]) {
-    const r = (await page.locator(`${CARD} ${part}`).boundingBox())!, was = await left()
-    await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2)
-    await page.mouse.down()
-    await page.mouse.move(r.x + r.width / 2 - 120, r.y + r.height / 2, { steps: 12 })
-    await page.mouse.up()
-    expect(await state(page), part).toEqual(before)
-    await expect(page.locator(".ng-video-theater")).toHaveCount(0)
-    await expect.poll(async () => await left() - was, { message: part + ": the row follows the hand all the way" }).toBeGreaterThan(100)
-    await page.evaluate(() => { (window as any).__neural.optionsRef.current.scrollLeft = 0 })
-  }
+  if (from === "picture") await page.locator(`${CARD} ${part}`).evaluate(async (i: HTMLImageElement) => { i.onerror = null; i.src = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360"><rect width="480" height="360" fill="#345"/></svg>'); await i.decode(); i.style.visibility = "" })   // (the harness serves no pictures, and the app hides one that did not come)
+  const before = await state(page), left = () => page.evaluate(() => (window as any).__neural.optionsRef.current.scrollLeft), was = await left(), r = (await page.locator(`${CARD} ${part}`).boundingBox())!, x = r.x + r.width / 2, y = r.y + r.height / 2
+  expect(await page.evaluate(([x, y, part, card]) => { const e = document.elementFromPoint(+x, +y); return !!e && e === document.querySelector(card + " " + part) || !!e?.closest(card + " .ngchoice-title") }, [x, y, part, CARD]), `premise: the press lies on the ${from}`).toBe(true)
+  await page.mouse.move(x, y)
+  await page.mouse.down()
+  await page.mouse.move(x - 120, y, { steps: 12 })
+  expect(await left() - was, "the row follows the hand all the way").toBeGreaterThan(100)
+  await page.mouse.up()
+  expect(await state(page)).toEqual(before)
+  await expect(page.locator(".ng-video-theater")).toHaveCount(0)
 })
 
 test.describe("by touch", () => {
