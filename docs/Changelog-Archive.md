@@ -30000,3 +30000,32 @@ Pages were renamed, merged and cut all year, most of them between February and J
 **The gate.** `validate:page-sources` (`scripts/check_page_sources.py`) fails when a published address has neither a page nor a rule, when a new page is not recorded (`--update` adds it), when a move ends at no page or would hide one, when a gone address answers again or has no reason. It asks the emitter's own rules through the port of Cloudflare's matcher. It compares with the record and not with Git, since CI's checkout has no history. Its first run found six moves that would have hidden a folder page (`/Submissions/Neck-Crank/` and five more); those families have no page of their own but a list, and the rows went back.
 
 **Tests.** `tests/page_sources_test.py`, class `Addresses`: thirteen cases, thirteen mutants of the gate and the emitter, each red on the case named in its header. Three neighbours had to learn of the new file: `tests/redirect_targets_test.py`, `tests/postprocessor_contract_test.py`, and the model of the host in `tests/redirect_fallback.test.mjs`, which gave every target a folder, `/terms` too.
+
+## v1.430.10 — Every list of sabotage rows is asked whether its rows still find their place (28 Dec 2026)
+
+Tests only; no line of the app changes.
+
+A sabotage row breaks the app in one way and asks that one test goes red at one claim. Most of our lists were run once, by hand, on the day their claim was written. The app moves on, and a row whose text has left the app breaks nothing: the claim looks held, and nobody holds it. One list, the browser rows of `tests/artifacts/neural_app_mutants.mjs`, has been asked by a unit test since v1.424.3. Nobody asked the other 33.
+
+**What was found.** 85 rows in 18 of those 33 lists no longer found their text. Ten more still changed the app, but the words they wait for had left their test, so no run could have counted them.
+
+**The test.** `tests/mutant_lists.test.mjs`, in `test:units`, asks every list on the app as it is built today, without a browser. A runner answers `--places` (`tests/artifacts/_places.mjs`, `_places.py`), a list that is only data is read. It names each row whose text stands nowhere, or at more than one place, and each file of that folder with "mutant" in its name that nobody asks. Six sabotages of the test itself are each named: a text gone and a text there twice (runner), a text gone (data), a retired row counted as live, a runner that answers for no row, a list nobody asks.
+
+**The rows.**
+
+| list | aimed again or taken in | removed, with the reason in the list |
+|---|---|---|
+| article sections | 12 | 2 |
+| belt row | 2 | |
+| Practice, first list | 10 | 5 (two of them still applied and proved nothing: they break a lock that locks nothing since v1.270.0) |
+| Practice, second list | 6 | 5 |
+| drawer, keyboard | 4 | 3 |
+| drawer, the Path's visit | 4 | 2 |
+| drawer, two rounds of mends | 5 | 1 |
+| page titles, Settings, theater, move cards | 1 each | |
+| free roam | 11, now in the main table | |
+| the seal, and four lists of August | 19, now in the main table | 20 |
+
+**How far they are proven.** The unit rows were run: all 24 of the belt row's list, the two aimed again among them, and the two of Practice's first list, each red at its claim. The browser rows, those aimed again and those taken in, change the built app at exactly one place each; when this was written they had not yet been run against their journeys.
+
+**What it does not see.** Whether a row still turns its test red. That is a run of the list, and stays one.
