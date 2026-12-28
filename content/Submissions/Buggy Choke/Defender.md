@@ -183,7 +183,7 @@ description: "Defend the Buggy Choke while passing half guard: keep your head up
 
 <section id="overview" class="content-section">
 
-As the defender you are the top player passing half guard, and the Buggy Choke punishes the most common flattening pass when you drop your head and leave your crossface arm extended across the bottom player's neck. Your defense is built on prevention: keep your head and posture up, keep the crossface elbow tight rather than reaching, and recognize the entry the instant the bottom player chambers their knee toward their own head and hunts for their shin. If the loop is forming, extract the trapped arm and posture out before it closes; once the knee is drawn to their head, escape windows shrink dramatically, so early recognition is everything.
+As the defender you are the top player passing half guard, and the Buggy Choke punishes the most common flattening pass when you drop your head and leave your crossface arm extended across the bottom player's neck. Your defense is built on prevention: keep your head and posture up, keep the crossface elbow tight rather than reaching, and recognize the entry the instant the bottom player chambers their knee toward their own head and hunts for their shin. If the loop is forming, extract the trapped arm and posture out before it closes; once the knee is drawn to their head, escape windows shrink dramatically, so early recognition is everything. If the loop is closed and both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
@@ -277,7 +277,7 @@ As the defender you are the top player passing half guard, and the Buggy Choke p
 - **When to use**: When you feel pressure but the loop is incomplete and your head is still mobile
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: You clear the legs and settle into side control, ending the threat
-- **Risk**: Driving forward into a nearly-sealed loop tightens the choke and can cost you the match
+- **Risk**: Driving forward into a nearly-sealed loop tightens the choke and can cost you the match. Once both sides of your neck are pressed, tap.
 
 
 
@@ -338,7 +338,7 @@ Posture up and pull your head free before the loop seals, defusing the choke and
 ### 4. Recognizing the choke too late, after the loop has sealed
 
 - **Consequence**: Once the hand-to-shin loop is closed there is almost no slack and the tap or the nap follows
-- **Correction**: Drill recognition of the knee-to-head cue so you defend at the entry, not after the seal
+- **Correction**: Drill recognition of the knee-to-head cue so you defend at the entry, not after the seal. If the loop has sealed and both sides of your neck are pressed, tap.
 
 
 
@@ -357,7 +357,7 @@ From a paused position with the bottom player partway into the entry, study the 
 Under light resistance, repeatedly extract the trapped crossface arm and posture out before your partner can seal the hand-to-shin loop, building the reflex to free the arm early.
 
 **Live Pass with Buggy Defense** - Integration
-Pass half guard at full resistance against a partner hunting the Buggy Choke, keeping your head up and arm tight, and either defusing the choke or completing the pass to side control.
+Pass half guard at full resistance against a partner hunting the Buggy Choke, keeping your head up and arm tight, and either defusing the choke or completing the pass to side control. Tap as soon as both sides of your neck are pressed.
 
 
 

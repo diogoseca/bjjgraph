@@ -64,6 +64,7 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
     expect(seen.bands, "one share of the map in every frame, the first one's").toEqual([s.band]); expect(seen.moves, "...and one place for the moves").toHaveLength(1)
     expect(Math.abs(s.film!.t - (size[1] - pick.peek)), "the video peeks out as far as the pick says: " + s.film!.t).toBeLessThanOrEqual(1); expect(s.name!.b, "...far enough to read its name").toBeLessThanOrEqual(size[1])
     expect([s.film!.l, s.film!.r], "the video is as wide as the page's box, which the moves share").toEqual([Math.min(s.first.l, s.film!.l), s.film!.r]); expect(Math.abs(s.film!.l - s.first.l)).toBeLessThanOrEqual(1); if (!phone) expect(s.film!.r - s.film!.l).toBeGreaterThan(800)
+    expect(s.card!.r - s.card!.l, "the asking line has its place's whole width").toBeGreaterThan(phone ? 340 : 880)
     expect(s.asking, "premise: the question asks").toBe(true); expect(s.card!.t, "the question comes after the video").toBeGreaterThanOrEqual(s.film!.b); expect(Math.min(...s.tiles.map((t) => t.t)), "...and the article after the question").toBeGreaterThanOrEqual(s.card!.b); expect(clash(s), "nothing lies on anything").toEqual([])
     const t = await told(page); expect(t, "told once").toHaveLength(1); expect(t[0][1], "the draw's words, and its exposure").toEqual({ variant: "neural", app_version: t[0][1].app_version, group: "moves", how: "auto", loaded: true, "$feature/fold": "moves" }); expect(t[0][2], "it does not wait in the library").toEqual({ send_instantly: true })
   })

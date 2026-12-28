@@ -238,7 +238,7 @@ At competition level, this submission serves as a critical complement to heel ho
 
 - **Attempting the calf slicer with the opponent's leg nearly straight**
   - Consequence: Insufficient folding angle means the compression cannot generate enough force to elicit a tap, wasting energy and position
-  - Correction: Only attempt the calf slicer when the opponent's knee is bent at 90 degrees or tighter. If their leg is too straight, use hip pressure and foot control to bend it first.
+  - Correction: Only attempt the calf slicer when the opponent's knee is bent at 90 degrees or tighter. If their leg is too straight, leave the slicer and take another attack: a leg that is bent by force against their push snaps shut over your shin.
 
 
 </section>
@@ -260,7 +260,7 @@ At competition level, this submission serves as a critical complement to heel ho
 
 - Fight grips on your foot immediately when the opponent releases heel hook control to transition to calf slicer
 
-- Tap early and decisively when the fold is locked and compression is increasing—calf injuries have long recovery times
+- Tap early and decisively as soon as the fold is locked, before the compression builds—calf injuries have long recovery times
 
 - Accept that defending one submission may expose another and manage the dilemma rather than trying to eliminate all threats simultaneously
 
@@ -286,7 +286,7 @@ At competition level, this submission serves as a critical complement to heel ho
 
 - Strip the opponent's grips from your foot using two-on-one grip fighting, then use the free moment to begin leg extraction from the saddle
 
-- Frame with the free leg on the opponent's hips to create separation, then extract the trapped leg through the space created
+- Before the fold is locked, frame with the free leg on the opponent's hips to create separation, then extract the trapped leg through the space created
 
 
 </section>

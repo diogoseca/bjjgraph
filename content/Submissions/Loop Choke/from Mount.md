@@ -183,7 +183,7 @@ Prized by pressure passers for letting them strangle an opponent with their own 
 
 - The loop configuration creates a self-tightening mechanism as opponent resists
 
-- Timing the finish with opponent's defensive movements increases effectiveness
+- Take the second grip while they are busy defending, and close the choke slowly once they lie still
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -213,7 +213,7 @@ Prized by pressure passers for letting them strangle an opponent with their own 
 
 - **Rising too high in mount while attempting the choke, sacrificing base and stability**
   - Consequence: Opponent can easily bridge and roll, escaping mount and potentially reversing position
-  - Correction: Maintain low center of gravity with hips heavy on opponent's torso. Your chest should lower toward their head as you finish, not rise away from them. Think of driving your weight through the choke rather than pulling upward.
+  - Correction: Maintain low center of gravity with hips heavy on opponent's torso. Your chest should lower toward their head as you finish, not rise away from them. Bring your weight down slowly rather than pulling upward.
 
 - **Pulling both grips in the same direction or straight down rather than creating diagonal opposing vectors**
   - Consequence: Choke doesn't tighten properly and opponent can defend or escape
@@ -243,7 +243,7 @@ Prized by pressure passers for letting them strangle an opponent with their own 
 
 - Never panic or waste energy on unfocused defensive movements - channel effort into specific grip stripping or bridge timing
 
-- Accept that turning into the attacker may concede back exposure, but a scramble is preferable to a locked-in choke
+- Accept that turning into the attacker may concede back exposure, but a scramble is preferable to a locked-in choke; once both sides of your neck are pressed, tap
 
 
 ### Recognition Cues
@@ -269,7 +269,7 @@ Prized by pressure passers for letting them strangle an opponent with their own 
 
 - Bridge explosively when the attacker reaches for grips, timing the upa to the moment their posting hand leaves the mat, and follow through to closed guard or scramble to turtle
 
-- Turn into the attacker to collapse the choke angle, then use the body-to-body contact to work toward turtle position and reset from a neutral scramble
+- Before the loop closes, turn into the attacker to collapse the choke angle, then use the body-to-body contact to work toward turtle position and reset from a neutral scramble
 
 
 </section>
@@ -286,7 +286,7 @@ Prized by pressure passers for letting them strangle an opponent with their own 
 **Cross Collar to Loop Choke Combination**: Begin by threatening a standard cross collar choke from mount. When opponent defends by pulling on your wrists or tucking their chin, transition to the loop choke using the same deep collar grip as the foundation. This combination uses their defensive reaction to set up the loop. (When to use: Effective against opponents who are well-versed in defending cross collar chokes from mount. Their defensive grips on your wrists can actually help you establish the loop configuration.)
 
 
-**Modified Mount Loop Choke**: From modified mount (also called technical mount) where one knee is across opponent's chest and the other is posted, the loop choke can be applied with the posted leg providing excellent base. This position naturally creates the angle needed for diagonal choking vectors. (When to use: When opponent is turning to their side to escape mount, modified mount provides the perfect position to maintain control while finishing the loop choke. The turning motion often makes the collar grip deeper.)
+**Modified Mount Loop Choke**: From modified mount (also called technical mount) where one knee is across opponent's chest and the other is posted, the loop choke can be applied with the posted leg providing excellent base. This position naturally creates the angle needed for diagonal choking vectors. (When to use: When opponent is turning to their side to escape mount, modified mount provides the perfect position to maintain control. The turning motion often makes the collar grip deeper, so pull nothing while they turn, and close the choke slowly once they are still.)
 
 
 **Gift Wrap to Loop Choke**: If you've established gift wrap control from mount (trapping opponent's arm across their own body), you can use this control to help feed the deep collar grip while their defensive capability is compromised. The trapped arm prevents effective collar defense. (When to use: Excellent against defensive opponents who typically use their arms to prevent collar attacks. The gift wrap removes their primary defensive tool.)

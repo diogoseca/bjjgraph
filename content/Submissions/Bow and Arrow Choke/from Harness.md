@@ -105,7 +105,7 @@ description: "From Harness, the Bow and Arrow Choke sends your choking hand deep
 
 The Bow and Arrow Choke from Harness is one of the highest-percentage gi submissions in Brazilian Jiu-Jitsu, combining the dominant control of the seatbelt grip with the devastating mechanical leverage of a cross-collar choke amplified by full-body extension. From the harness position, the attacker already possesses superior upper body control with one arm over the shoulder and one under the armpit. The transition to the Bow and Arrow begins when the choking-side hand releases its grip to feed deep into the opponent's far-side lapel, establishing the collar grip that will compress the carotid arteries.
 
-What distinguishes the harness entry from other Bow and Arrow setups is the seamless grip transition. The seatbelt configuration provides a stable platform where the attacker can release one hand to secure the collar while the remaining underhook arm maintains positional control. Once the collar grip is established, the free hand hooks under the opponent's far-side knee or pants leg, and the attacker falls to the choking-arm side while extending the opponent's body in opposite directions — the collar pulling toward the head while the leg hook stretches toward the feet. This creates the characteristic bow-and-arrow shape that generates tremendous choking pressure through skeletal leverage rather than muscular effort.
+What distinguishes the harness entry from other Bow and Arrow setups is the seamless grip transition. The seatbelt configuration provides a stable platform where the attacker can release one hand to secure the collar while the remaining underhook arm maintains positional control. Once the collar grip is established, the free hand hooks under the opponent's far-side knee or pants leg, and the attacker falls to the choking-arm side with the collar grip closed and without pulling on it. Only when both lie on their side does the attacker slowly extend the opponent's body in opposite directions — the collar pulling toward the head while the leg hook stretches toward the feet. This creates the characteristic bow-and-arrow shape that generates tremendous choking pressure through skeletal leverage rather than muscular effort.
 
 Strategically, this submission capitalizes on common defensive reactions to back control. When opponents prioritize defending the rear naked choke by fighting the choking arm, they often neglect collar defense, creating the opening for the lapel grip. The Bow and Arrow from Harness is particularly effective because the attacker maintains back control throughout the setup, giving them the option to abandon the attempt and return to standard back attacks if the collar grip is defended. Elite competitors have built entire finishing systems around the collar grip from back control.
 
@@ -247,7 +247,7 @@ Strategically, this submission capitalizes on common defensive reactions to back
 
 - Prevent the leg hook by keeping knees bent and close together, making it difficult for the attacker to thread their arm under the far knee
 
-- If the collar grip and leg hook are both established, fight the collar grip as priority — the extension cannot generate finishing pressure without the collar being properly seated
+- If the collar grip and leg hook are both established, fight the collar grip as priority — the extension cannot generate finishing pressure without the collar being properly seated. Once both sides of your neck are pressed, tap
 
 
 ### Recognition Cues
@@ -273,7 +273,7 @@ Strategically, this submission capitalizes on common defensive reactions to back
 
 - Strip the collar grip with two-on-one control and immediately re-establish rear naked choke defense in standard harness position
 
-- If caught in the full extension, fight the collar grip while rolling toward the attacker to reduce the extension angle, then work to pull the gripping hand below your chin line
+- If the extension begins and the collar is not yet closed on both sides, one try: roll toward the attacker to reduce the extension angle and pull the gripping hand below your chin line. Once both sides of your neck are pressed, tap
 
 
 </section>
@@ -284,10 +284,10 @@ Strategically, this submission capitalizes on common defensive reactions to back
 ## Variations
 
 
-**Standard Harness to Bow and Arrow**: From established seatbelt grip, the choking-side hand releases to feed deep into the far-side lapel while the underhook arm maintains positional control. Once the collar grip is secured four fingers deep, the free hand hooks under the far knee, and the attacker falls to the choking-arm side while extending the opponent's body. (When to use: When opponent is focused on defending the rear naked choke and neglects collar defense, providing a clear path to the far-side lapel.)
+**Standard Harness to Bow and Arrow**: From established seatbelt grip, the choking-side hand releases to feed deep into the far-side lapel while the underhook arm maintains positional control. Once the collar grip is secured four fingers deep, the free hand hooks under the far knee, and the attacker falls to the choking-arm side without pulling on the collar, and slowly extends the opponent's body once both lie on their side. (When to use: When opponent is focused on defending the rear naked choke and neglects collar defense, providing a clear path to the far-side lapel.)
 
 
-**Roll-Through Bow and Arrow**: Instead of falling to the side, the attacker rolls over the choking-arm shoulder while maintaining the collar grip and leg hook. This rolling variation generates momentum that helps break through defensive frames and creates the extension angle more dynamically. The roll lands the attacker on their back with the opponent stretched perpendicular across their body. (When to use: When opponent is resisting the standard side-fall by bracing with their arms or when the attacker needs to generate additional breaking pressure against a strong defensive posture.)
+**Roll-Through Bow and Arrow**: Instead of falling to the side, the attacker rolls over the choking-arm shoulder while maintaining the collar grip and leg hook. Roll slowly, with the collar grip closed and without pulling on it: the roll tightens the collar by itself. It lands the attacker on their back with the opponent perpendicular across their body, and only there does the slow extension begin. (When to use: When opponent is resisting the standard side-fall by bracing with their arms or when they keep a strong defensive posture.)
 
 
 **Near-Side Lapel Feed**: Rather than reaching directly for the far lapel, the attacker pulls the near-side lapel across the opponent's throat and feeds it to the choking hand. This variation is useful when the far lapel is tucked or difficult to access, and it changes the choking angle; keep the lapel at the sides of the neck and off the windpipe. (When to use: When the far-side lapel is tightly defended or tucked into the belt, making the standard cross-collar grip inaccessible.)

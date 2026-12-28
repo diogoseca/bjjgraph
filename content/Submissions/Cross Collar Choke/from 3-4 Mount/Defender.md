@@ -75,7 +75,7 @@ description: "Defend the cross collar choke from 3-4 mount with proven grip-stri
       "name": "What defensive actions are available at each stage of the cross collar choke setup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the first grip: maintain collar control with both hands, keep elbows tight, and use frames to prevent collar access. During first grip insertion: immediately apply two-on-one grip stripping with bent arms. Between first and second grip: bridge toward the posted leg side to exploit compromised base, or shrimp to create escape angle. After both grips are set: tuck chin hard, bridge and roll as a desperation attempt, or tap if the choke is locked. Defensive effectiveness drops dramatically at each stage, making early prevention essential."
+        "text": "Before the first grip: maintain collar control with both hands, keep elbows tight, and use frames to prevent collar access. During first grip insertion: immediately apply two-on-one grip stripping with bent arms. Between first and second grip: bridge toward the posted leg side to exploit compromised base, or shrimp to create escape angle. After both grips are set: tuck the chin and do not bridge, because it tightens the collar; once both sides of your neck are pressed, tap. Defensive effectiveness drops dramatically at each stage, making early prevention essential."
       }
     },
     {
@@ -261,7 +261,7 @@ Defending the cross collar choke from 3-4 mount requires immediate recognition o
 - Keep elbows tight to your body to maintain structural frames that prevent the attacker from closing distance to the neck
 - Protect your neck by tucking your chin to your chest and maintaining at least one hand near the collar line at all times
 - Time escape attempts to the moment the attacker reaches for the second grip, when their posting ability is most compromised
-- Bridge toward the posted leg side when the attacker commits both hands to collar work, exploiting the reduced base stability
+- Bridge toward the posted leg side when the attacker reaches for the second grip and not after it is set, exploiting the reduced base stability
 - Never extend arms fully against the mounted opponent as this creates armbar and Americana vulnerabilities
 
 
@@ -287,7 +287,7 @@ Defending the cross collar choke from 3-4 mount requires immediate recognition o
 - **When to use**: The moment the attacker reaches for the second collar with their free hand, eliminating their ability to post against the bridge
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Full reversal to guard position or top position, completely neutralizing the choke threat
-- **Risk**: If the bridge fails, you have expended significant energy and the attacker may consolidate both grips during your recovery
+- **Risk**: If the bridge fails, you have expended significant energy and the attacker may consolidate both grips during your recovery. Once both grips are set, a bridge tightens the collar: do not bridge, and tap once both sides of your neck are pressed.
 
 ### 3. Frame on biceps and shrimp escape toward the lighter side to create distance and recover guard
 
@@ -301,7 +301,7 @@ Defending the cross collar choke from 3-4 mount requires immediate recognition o
 - **When to use**: As a continuous defense throughout the choke attempt, particularly when the attacker uses head pressure to expose the collar
 - **Targets**: [[Positions/Mount/3-4 Mount]]
 - **If successful**: Attacker cannot complete the choke and may abandon the attempt or switch to a different submission
-- **Risk**: Passive defense that does not improve position; attacker may switch to arm attacks while you focus on neck protection
+- **Risk**: Passive defense that does not improve position; attacker may switch to arm attacks while you focus on neck protection. Once both sides of your neck are pressed, tap.
 
 
 
@@ -313,7 +313,7 @@ Defending the cross collar choke from 3-4 mount requires immediate recognition o
 
 <p class="section-subtitle">How do you escape Cross Collar Choke from 3-4 Mount?</p>
 
-- Bridge toward posted leg side when attacker commits both hands to collar grips, driving through to achieve full reversal to closed guard
+- Bridge toward posted leg side when the attacker reaches for the second grip, before it is set, driving through to achieve full reversal to closed guard
 - Elbow escape toward the lighter side during grip transitions, inserting knee shield to recover half guard before the choke is fully set
 
 
@@ -327,7 +327,7 @@ Defending the cross collar choke from 3-4 mount requires immediate recognition o
 
 ### → [[Positions/Closed Guard]]
 
-Execute a well-timed bridge and roll when the attacker commits both hands to collar work, exploiting the reduced posting ability to achieve a full reversal to closed guard
+Execute a well-timed bridge and roll when the attacker reaches for the second grip, before it is set, exploiting the reduced posting ability to achieve a full reversal to closed guard
 
 
 
@@ -347,12 +347,12 @@ Execute a well-timed bridge and roll when the attacker commits both hands to col
 ### 2. Waiting until both collar grips are set before attempting any defensive action
 
 - **Consequence**: Once both collar grips are consolidated and deep, stripping them becomes nearly impossible; the choke will likely finish within seconds before any escape succeeds
-- **Correction**: Begin defensive action immediately when you feel the first hand entering the collar; the window for effective prevention closes rapidly after the first grip is set deep
+- **Correction**: Begin defensive action immediately when you feel the first hand entering the collar; the window for effective prevention closes rapidly after the first grip is set deep. Once both sides of your neck are pressed, tap.
 
 ### 3. Panicking and bridging directly upward when the choke pressure begins
 
 - **Consequence**: Straight upward bridges from mount are easily absorbed; the energy expenditure accelerates the choke's effectiveness by increasing blood pressure and oxygen demand
-- **Correction**: Bridge at a 45-degree angle toward the posted leg side, targeting the weakest point of the attacker's base; combine the bridge with a turn toward the lighter side
+- **Correction**: Bridge earlier, while they reach for the second grip, at a 45-degree angle toward the posted leg side, targeting the weakest point of the attacker's base; combine the bridge with a turn toward the lighter side. When the choke pressure is on, do not bridge: once both sides of your neck are pressed, tap.
 
 ### 4. Neglecting chin position and allowing the chin to be turned away from the incoming second grip
 
@@ -373,13 +373,13 @@ Execute a well-timed bridge and roll when the attacker commits both hands to col
 Partner attempts to insert first collar grip at 25% speed while defender practices collar control, hand fighting, and frame maintenance. Focus on recognizing the cross-body reach and intercepting it before the hand enters the collar. 20 repetitions per side with role switching.
 
 **Escape Timing Development** - Identifying and exploiting the second-grip window for bridges
-Partner establishes first collar grip and pauses before attempting the second. Defender practices the bridge toward the posted leg side during the second grip insertion at 50% resistance. Focus on timing the bridge to the exact moment the free hand leaves the mat for the collar.
+Partner establishes first collar grip and pauses before attempting the second. Defender practices the bridge toward the posted leg side during the second grip insertion at 50% resistance. Focus on timing the bridge to the exact moment the free hand leaves the mat for the collar. Your partner holds the first grip without pulling while you bridge.
 
 **Progressive Resistance Defense** - Applying all defensive tools against increasing intensity
-Start with 25% resistance and build to 75% across rounds. Partner attempts the full cross collar choke sequence while defender uses all available defenses: grip stripping, bridging, framing, and chin tuck. Track which defense stage most frequently fails to identify training priorities.
+Start with 25% resistance and build to 75% across rounds. Partner attempts the full cross collar choke sequence while defender uses all available defenses: grip stripping, bridging, framing, and chin tuck. Track which defense stage most frequently fails to identify training priorities. Tap as soon as both sides of your neck are pressed.
 
 **Competition Simulation Sparring** - Defending under realistic pressure with mixed attacks
-Full resistance positional sparring from 3-4 mount bottom. Bottom player scores for successful escapes, top player scores for submission or position advancement. Two-minute rounds with the choke as a genuine threat combined with other attacks to simulate competition pressure.
+Full resistance positional sparring from 3-4 mount bottom. Bottom player scores for successful escapes, top player scores for submission or position advancement. Two-minute rounds with the choke as a genuine threat combined with other attacks to simulate competition pressure. Tap as soon as both sides of your neck are pressed.
 
 
 

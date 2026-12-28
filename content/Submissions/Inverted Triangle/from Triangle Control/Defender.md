@@ -200,7 +200,7 @@ description: "Stopping the Inverted Triangle from Triangle Control hinges on the
 
 <section id="overview" class="content-section">
 
-Defending the inverted triangle from triangle control requires recognizing the transition early and responding before the new leg configuration is locked. The most dangerous moment occurs during the attacker's hip rotation, when the standard defensive positioning is no longer effective and the new choking angle has not yet been fully established. Successful defense depends on exploiting the brief instability during the transition rather than waiting for the inverted triangle to be locked, at which point escape becomes extremely difficult due to bilateral carotid compression from an unexpected angle. The defender must understand that the window for effective defense is narrow and exists primarily during the reconfiguration phase, making early recognition the single most important defensive skill.
+Defending the inverted triangle from triangle control requires recognizing the transition early and responding before the new leg configuration is locked. The most dangerous moment occurs during the attacker's hip rotation, when the standard defensive positioning is no longer effective and the new choking angle has not yet been fully established. Successful defense depends on exploiting the brief instability during the transition rather than waiting for the inverted triangle to be locked, at which point escape becomes extremely difficult due to bilateral carotid compression from an unexpected angle. The defender must understand that the window for effective defense is narrow and exists primarily during the reconfiguration phase, making early recognition the single most important defensive skill. Once it is locked and both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
@@ -308,7 +308,7 @@ Defending the inverted triangle from triangle control requires recognizing the t
 - **When to use**: When the inverted lock is partially established but not yet fully tightened, walk your knees toward the side the attacker rotated to
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Circling toward the inverted side reduces the choking angle and creates an opportunity to stack and pass through the weakened triangle
-- **Risk**: Moving in the wrong direction can tighten the inverted angle and accelerate the submission
+- **Risk**: Moving in the wrong direction can tighten the inverted angle and accelerate the submission. Once both sides of your neck are pressed, stop and tap.
 
 
 
@@ -350,7 +350,7 @@ Exploit the transition window during the attacker's hip rotation by either extra
 ### 1. Waiting for the inverted figure-four to be fully locked before attempting any defensive action
 
 - **Consequence**: Once the inverted lock is secured with the arm across the throat, escape becomes extremely difficult and the bilateral carotid compression can produce unconsciousness rapidly
-- **Correction**: React during the transition phase when the attacker's legs are reconfiguring. The window between the standard lock release and the inverted lock completion is your primary escape opportunity—this is when the attacker is most vulnerable.
+- **Correction**: React during the transition phase when the attacker's legs are reconfiguring. The window between the standard lock release and the inverted lock completion is your primary escape opportunity—this is when the attacker is most vulnerable. Once it is locked and both sides of your neck are pressed, tap.
 
 ### 2. Pulling away from the attacker rather than driving forward during the transition
 
@@ -365,7 +365,7 @@ Exploit the transition window during the attacker's hip rotation by either extra
 ### 4. Continuing to defend against the standard triangle angle after the attacker has already rotated to the inverted position
 
 - **Consequence**: Your defensive frames and shoulder positioning are oriented in the wrong direction, providing zero protection against the inverted compression vector while wasting time and energy
-- **Correction**: When you recognize the inverted transition, immediately reassess the threat direction and adjust your defensive structure to address the new angle. Defending the wrong direction is worse than no defense at all.
+- **Correction**: When you recognize the inverted transition, immediately reassess the threat direction and adjust your defensive structure to address the new angle. Defending the wrong direction is worse than no defense at all. If the new lock is already closed on both sides of your neck, tap.
 
 
 
@@ -384,10 +384,10 @@ Partner initiates the inverted triangle transition slowly from triangle control.
 Partner performs the inverted transition at moderate speed. Practice each defensive option—posture explosion, arm extraction, and forward drive—individually during the transition window. Focus on timing the defense to the exact moment the legs are loosest. Gradually increase the partner's transition speed as your timing improves.
 
 **Phase 3: Decision-Making Under Pressure** - Selecting the correct defensive option based on live conditions
-Positional sparring starting from triangle control. The attacker can attempt either the standard triangle finish or the inverted transition. Defend both threats, choosing the appropriate defensive technique based on what the attacker initiates. Builds the ability to read and react rather than relying on a single pre-planned defense.
+Positional sparring starting from triangle control. The attacker can attempt either the standard triangle finish or the inverted transition. Defend both threats, choosing the appropriate defensive technique based on what the attacker initiates. Builds the ability to read and react rather than relying on a single pre-planned defense. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Full Integration Sparring** - Applying inverted triangle defense in live rolling
-During regular sparring, actively seek triangle control positions and practice defending both standard and inverted triangle attempts with full resistance. Evaluate which defensive options work best against different body types and skill levels. Refine timing and technique selection based on accumulated live experience.
+During regular sparring, actively seek triangle control positions and practice defending both standard and inverted triangle attempts with full resistance. Evaluate which defensive options work best against different body types and skill levels. Refine timing and technique selection based on accumulated live experience. Tap as soon as both sides of your neck are pressed.
 
 
 

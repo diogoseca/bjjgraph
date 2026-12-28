@@ -1,7 +1,7 @@
 {
   "name": "North-South Choke from North-South",
   "summary": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while lowering the shoulder onto the near carotid to compress both arteries and force a rapid tap.",
-  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
+  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Set the shoulder at one side, lock your hands and lower your hips slowly.",
   "tags": [
     "bjj",
     "submission",
@@ -67,7 +67,7 @@
       "Always ensure partner has clear tap access with at least one hand",
       "Never hold the choke after partner taps or goes limp",
       "Beginners should practice the position and grip placement only, without applying choking pressure",
-      "Apply progressive pressure in training - never use competition-level squeeze speed"
+      "Never close the choke fast, neither in training nor in competition - apply progressive pressure"
     ]
   },
   "from_positions": [
@@ -201,7 +201,7 @@
       {
         "step_number": 6,
         "action": "Drop Hips and Rotate",
-        "description": "Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength.",
+        "description": "Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength. Go only until the slack is gone: the finish is the next step.",
         "timing": "2-3 seconds"
       },
       {
@@ -251,7 +251,7 @@
       {
         "error": "Squeezing with arm strength instead of using hip drop and body rotation",
         "consequence": "Fatigues your arms rapidly, produces a weaker choke that experienced opponents can endure, and telegraphs the finish attempt",
-        "correction": "Drop your hips toward the mat and rotate your torso away from the opponent to generate choking pressure through body structure and leverage"
+        "correction": "Lower your hips slowly toward the mat and rotate your torso away from the opponent to generate choking pressure through body structure and leverage"
       },
       {
         "error": "Failing to control the opponent's near arm before initiating the choke",
@@ -266,7 +266,7 @@
       {
         "error": "Allowing hips to remain high during the finishing sequence",
         "consequence": "Leaves slack in the choke and gives the opponent space to turn their head or create frames, preventing the bilateral carotid compression needed for the finish",
-        "correction": "Drive your hips down toward the mat on the far side during the finish - your hip drop is what eliminates the final slack and completes the squeeze"
+        "correction": "Lower your hips slowly toward the mat on the far side during the finish - this takes out the final slack. Once both sides of the neck are closed, go no lower"
       }
     ],
     "training_progressions": [
@@ -288,12 +288,12 @@
       {
         "phase": "Phase 4: Live Application",
         "focus": "Timing, setups, and countering defensive reactions",
-        "description": "Positional sparring starting from North-South with progressively increasing resistance. Work on reading defensive reactions and choosing between the choke, kimura, and positional transitions. Develop timing for the choke entry during opponent's exhalations or weight shifts."
+        "description": "Positional sparring starting from North-South with progressively increasing resistance. Work on reading defensive reactions and choosing between the choke, kimura, and positional transitions. Develop timing for the choke entry during opponent's exhalations or weight shifts. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 5: Competition Chains",
         "focus": "Attack chains and dilemma creation",
-        "description": "Full sparring with emphasis on creating the kimura-to-choke and choke-to-kimura attack chains from North-South. Practice recognizing which attack is available based on opponent's defensive posture and switching between them fluidly without losing position."
+        "description": "Full sparring with emphasis on creating the kimura-to-choke and choke-to-kimura attack chains from North-South. Practice recognizing which attack is available based on opponent's defensive posture and switching between them fluidly without losing position. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -359,7 +359,7 @@
       },
       {
         "question": "What is the most common north-south choke finishing error, and how does it affect the submission?",
-        "answer": "The most common finishing error is squeezing with arm strength instead of using hip drop and body rotation. This produces a weaker choke that experienced opponents can endure for extended periods, fatigues your arms rapidly, and often degrades into a tracheal crush rather than a clean blood choke. The correction is to drop your hips toward the mat on the far side and rotate your torso away from the opponent, generating choking pressure through structural leverage rather than muscular effort.",
+        "answer": "The most common finishing error is squeezing with arm strength instead of using hip drop and body rotation. This produces a weaker choke that experienced opponents can endure for extended periods, fatigues your arms rapidly, and often degrades into a tracheal crush rather than a clean blood choke. The correction is to lower your hips slowly toward the mat on the far side and rotate your torso away from the opponent, generating choking pressure through structural leverage rather than muscular effort.",
         "safety_critical": false,
         "answer_line": "Hip drop and torso rotation",
         "distractors": {
@@ -419,9 +419,9 @@
       },
       {
         "question": "In competition, your opponent turns to their side to defend the north-south choke—how do you finish?",
-        "answer": "When the opponent turns to their side, follow their rotation by walking your base to maintain your chest alignment over their upper body. Use your free hand to control their far hip or shoulder to prevent further turning. Increase the hip drop on the far side to eliminate slack created by their rotation. If they turn enough to threaten guard recovery, you must decide quickly whether to commit to the choke with maximum hip drop or abandon and consolidate side control. The window for finishing narrows as they turn, so be decisive.",
+        "answer": "When the opponent turns to their side, follow their rotation by walking your base to maintain your chest alignment over their upper body, with the grip closed and without dropping your hips any further. Use your free hand to control their far hip or shoulder to prevent further turning. Once the turn has stopped, take out the slack with a slow hip drop on the far side. If they turn enough to threaten guard recovery, let the choke go and consolidate side control.",
         "safety_critical": false,
-        "answer_line": "Follow rotation, drop hips more",
+        "answer_line": "Follow first, lower hips when still",
         "distractors": {
           "plausible": [
             "Add more downward chest weight",
@@ -502,14 +502,14 @@
         "when_to_use": "When opponent has committed to the choke side and their base has narrowed during the setup transition",
         "targets_outcome": "North-South/Top",
         "if_successful": "Escapes to turtle position where the choke setup is disrupted",
-        "risk": "Opponent may take your back from turtle, or catch you mid-turn with the choke"
+        "risk": "Opponent may take your back from turtle, or catch you mid-turn with the choke. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Fight the grip and hip escape to recover guard",
         "when_to_use": "When the arm has threaded under your neck but the grip is not yet secured - last viable defense window",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Recover to closed guard and escape the submission threat entirely",
-        "risk": "Very narrow timing window; if grip locks before you clear, the choke finishes"
+        "risk": "Very narrow timing window; if the grip locks before you clear, tap"
       }
     ],
     "escape_paths": [
@@ -645,12 +645,12 @@
       {
         "phase": "Phase 3: Timed Escape Sequences",
         "focus": "Executing escapes during the setup window",
-        "description": "Partner performs the full choke setup at increasing speeds while you practice frame-and-hip-escape defense during the early setup phase, and grip fighting during the arm threading phase. Progressively increase partner's resistance and speed until you can defend against full-speed attempts."
+        "description": "Partner performs the full choke setup at increasing speeds while you practice frame-and-hip-escape defense during the early setup phase, and grip fighting during the arm threading phase. Progressively increase partner's resistance and speed until you can defend against full-speed attempts. Your partner goes fast only up to the grip and closes the choke slowly; tap as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Integrating recognition and defense under full resistance",
-        "description": "Positional sparring starting from North-South bottom against a partner actively hunting the choke. Practice reading which attack is coming and choosing the appropriate defensive response. Include rounds where the partner mixes in kimura and positional transitions to develop complete defensive decision-making."
+        "description": "Positional sparring starting from North-South bottom against a partner actively hunting the choke. Practice reading which attack is coming and choosing the appropriate defensive response. Include rounds where the partner mixes in kimura and positional transitions to develop complete defensive decision-making. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

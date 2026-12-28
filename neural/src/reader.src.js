@@ -417,7 +417,7 @@ class Reader {
   // METER1 (the review of PR #479, F1): the wall's action is the game's, not reading. As reading, its press and its focus declined
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
-  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAction && path.includes(this.meterAction); }
+  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAct && path.includes(this.meterAct); }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -439,6 +439,18 @@ class Reader {
   }
   // The close of a page ends a request in flight (BGCLOSE-R1, F7: `_closePage`): no late render, no late address. A page
   // still loading leaves no path behind, so the next open of it loads it (`open`'s same-path return would keep the loading line).
+  /** AN ARTICLE STANDS UNDER ITS OWN PLACE'S NAME OR NOT AT ALL (v1.430.13). A landing names its place at once and asks for its article a
+   *  frame and a timer later (`_queueReader`: a hand must be up). Until then the reader holds the last place's page, and laid out for the
+   *  new place its first lines came up under the new name: 0.15 to 0.3 s on a phone with a slow processor, one recorded picture of them on
+   *  a slow line, fifteen once the film's file was there on arrival. Page and index step out of sight in the landing's own call, and come back
+   *  as ANY page opens (`openedFor`, the request that stood then) or the landing asks for none (`skip`). Out of sight only: nothing is measured
+   *  differently, and the loading line is never put away (`body`: an article stands there). Asked at the landing (with the card put away nothing
+   *  else lays the reader out in that call: one frame), as a page opens, and by every layout. `openedFor` is for a page that is not a
+   *  landing's: the practice card's "Show article" opens one while the last landing's request still stands. */
+  turn() {
+    const q = this.app._readerQueued, late = q && !q.skip && q !== this.openedFor && this.body?.parentNode && cleanPath(q.path) !== this.path;
+    for (const el of [this.articleEl, this.contents]) if (el) el.style.visibility = late ? "hidden" : "";
+  }
   cancel() { this.abort?.abort(); this.renderSerial++; if (this.root.dataset.readerReady !== "true") this.path = null; }
   async open({ path, intent, push }) {
     const url = new URL(path, location.href);
@@ -485,6 +497,7 @@ class Reader {
     // the page's first article: its room is there and empty, and the words are said (role=status) but not shown (v1.422.0)
     this.sections = []; this.mediaSlot = null; this.leadCells = this.evened = 0; this.wallAt = null;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status", style: serial > 1 ? "" : "opacity:0" }, "Loading the complete article…"));
+    this.turn(this.openedFor = this.app._readerQueued);
     this.sync();
     // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
     // keeps a failed fetch, which empties Explore's Principles and Learning lists for good, so the reader forgets the one it asked for,
@@ -620,7 +633,7 @@ class Reader {
       element("p", {}, "New pages open again on " + day(1, { day: "numeric", month: "long" }) + ". Pages you've opened this month stay open, and so does every page whose questions are answered."));
     if (cards) panel.append(element("p", { class: "ng-meter-own", "data-meter-cards": cards.join("/") }, ngMeterCardsLine(cards)));
     // the game's input (`gameInput`): its press, its focus and its keys are play, never reading, and its keys stay its own
-    const act = this.meterAction = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
+    const act = this.meterAct = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
     // its activation keys stay its own (the app reads Enter and Space as play); every other key, an answer's included, goes on
     listen(act, "keydown", event => { if (event.key === "Enter" || event.key === " ") event.stopPropagation(); });
     panel.append(act);
@@ -1405,7 +1418,11 @@ class Reader {
       this.place(this.mediaHome);
       this.media = host; this.mediaOrigin = host.parentElement; this.mediaNext = host.nextSibling;
     }
-    const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : host._ngMediaIdx === hit.idx && host._ngMediaRole === mediaRole);
+    // Once a landing's parts are out (`pub`), its film is told by the LANDING, not by the article on show: that one can still be the last
+    // place's, where the landing's own opens after the 0.8 s, and its film passed for another place's as the hold began. Only until a page
+    // opens (`openedFor`): over another one, opened beside the board, the film of this landing is folded away.
+    const q = a._readerQueued, own = q?.pub && q !== this.openedFor;
+    const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : host._ngMediaIdx === (own ? q : hit).idx && (own || host._ngMediaRole === mediaRole));
     if (referencePath && !wants) a.pauseLandFilm();
     // D-368 (layout C, the video cards' approved A geometry): a game node's current card keeps the game's
     // media home, beside the question on a desktop and above it on a phone, under the Videos section's own
@@ -1590,7 +1607,7 @@ class Reader {
       if (!same || el.style.getPropertyPriority(key) !== priority) el.style.setProperty(key, value, priority);
     };
     try {
-      const a = this.app, H = window.innerHeight, W = window.innerWidth, free = a._paneLayout();
+      const a = this.app, { innerHeight: H, innerWidth: W } = window, free = a._paneLayout();
       const width = Math.max(240, Math.min(680, free.width - 24));
       const head = this.head;
       const reference = REFERENCE.test(this.path);
@@ -1766,6 +1783,9 @@ class Reader {
       // Videos lift and the film's move wait until they settle: a late article used to move live
       // answers under the pointer.
       const hold = a._readerHold(this, W, H), pin = a._readerPin;
+      this.turn();
+      // A pin that begins (-1: `_readerHold`) asks once more whose film stands there (`syncMedia`), before it remembers it.
+      if (hold < 0) this.syncMedia();
       const moved = (el, key) => {
         if (!el) return;
         if (!this.gameHomes.has(el)) {
@@ -1802,11 +1822,11 @@ class Reader {
       // HIDESEC2: the video's message holds the film's place while it stands: the film's home, width and column, at its own height.
       const note = this.noticeMap.get("videos")?.home === home ? this.noticeMap.get("videos").box : null;
       const filmHeight = () => note && !film ? rect(note).height : a.currentFilmHeight?.() ?? rect(this.media).height;
+      // Its height is taken below (`mediaHeight`), once the home is unfolded and has its width: here, in the film's first layout, the
+      // home may still be folded from a landing without one, and a pin that remembered 0px took its own film away in the next pass.
       if (pin) {
-        const h = homeMedia ? filmHeight() : 0;
-        if (!("film" in pin)) { pin.film = homeMedia && this.media; pin.mh = h; }
-        // Sticky: a hidden home measures 0, so re-testing the height would show the film again.
-        homeMedia = homeMedia && !pin.hid && this.media === pin.film && h <= pin.mh;
+        // Sticky: a hidden home measures 0, so re-testing the height would show the film again. The first pass that has a film names it.
+        homeMedia = homeMedia && !pin.hid && this.media === (pin.film ??= this.media) && !(filmHeight() > pin.mh);
         if (!homeMedia) pin.hid = true;
       }
       film = homeMedia;
@@ -1837,7 +1857,8 @@ class Reader {
       const column = grid > 800 && H > 500 ? (grid - 24) / 2 : 0;
       // v1.253.0 (owner, 2026-11-09): "when it's just a one liner tease it should appear under the choices row" and take "as much width as
       // the choices row does": in columns, under an open Moves row, the asking line is the grid's width; opened, it takes the left column.
-      const tease = column && asking && showHand ? grid : column;
+      // Outside the columns it hands the line's own width over too: the film stands right under it, so it is fitted before anything is placed.
+      const tease = asking ? column ? showHand ? grid : column : Math.min(cap || 520, free.width - 32) : column;
       // THE GROUP `moves` (fold.src.js, v1.432.0): the video by itself under the moves (`alone`), and the question out of the moves' band, in a
       // place of its own (`after`). An app from before the test has no `_fold`: today's page.
       const fold = a._fold?.(), after = fold && fold.ask !== "moves", alone = fold && column && homeMedia && fold.video !== "right";
@@ -1867,7 +1888,12 @@ class Reader {
       // Unchanged: an asking line keeps its own width (U52 b). Gone: the 390px face beside its film outside the columns, which no
       // window reaches: the film goes beside the question only from 1,152px free on a window over 500px tall, and there the grid
       // (902px, or 878px and more beside the 200px index) always takes columns.
-      if (card) style(card, "width", column ? asking ? tease : column - arrowLanes : asking ? Math.min(cap || 520, free.width - 32) : grid - arrowLanes, "important");
+      if (card && !asking) style(card, "width", (column || grid) - arrowLanes, "important");   // an asking line's is `filmLayout`'s
+      // ...but in the group `moves` the line stands in a place of its own, and `filmLayout` was handed no row to fit it to: its width, and its one line
+      if (after && asking) {
+        style(card, "width", tease, "important"); const line = card.querySelector("[data-land-ask-text]").parentNode;
+        if (line.clientWidth !== line._fitW) a._fitAskLine(line, line._fitW = line.clientWidth);
+      }
       const cardWidth = rect(card)?.width || 0;
       style(home, "width", mediaWidth, "important");
       // Videos supplies its natural content height (A: ~241px desktop, ~220px
@@ -1879,6 +1905,7 @@ class Reader {
       // re-read here, after the home's width changes, or a stale data-off leaves Next dead to the mouse.
       if (film) a._syncFilmEdges?.();
       const mediaHeight = homeMedia ? filmHeight() : 0;
+      if (pin) pin.mh ??= mediaHeight;
       const cardHeight = showCard ? rect(card).height : 0, handHeight = showHand ? rect(row).height : 0;
       const handoff = a._executionDock()?.reader;
       // the first hand of a new device's first page stands: its draw is told, once (fold.src.js)

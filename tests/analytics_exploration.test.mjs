@@ -42,7 +42,7 @@ function fixture() {
   a.rsAllowsIdx = i => a.rsAllows(a.nodes[i]);
   a.posNodeForId = id => id === "mount" ? 0 : -1;
   a._readerLoad = Promise.resolve();
-  a._reader = { path: "/Positions/Mount/Top", on: () => true, open: r => opened.push(r) };
+  a._reader = { path: "/Positions/Mount/Top", on: () => true, turn: noop, open: r => opened.push(r) };
   a.optionsRef = { current: null }; // a class field, which Object.create leaves out; no hand on screen, so the map holds no press (`_handHeld`, v1.416.3)
   a._declineLandQ = a._leaveRollForReference = a.setDeckOpen = noop;
   a.noteChallenges = noop; // challenge module is outside this analytics fixture

@@ -303,7 +303,7 @@ Strategically, the inverted triangle adds a critical dimension to the triangle s
 **Momentum-Based Switch from Stack Defense**: When the opponent attempts to stack by driving forward, use their forward momentum to assist your hip rotation. As they push into you, redirect the force laterally by swinging your hips, using their drive as the catalyst for the inverted reconfiguration. The opponent's own energy assists the transition. (When to use: When the opponent is actively stacking or driving forward into the triangle, creating momentum that can be redirected into the inverted angle)
 
 
-**Arm-Pull Assisted Inversion**: Initiate the transition by pulling the opponent's trapped arm forcefully across their own throat while simultaneously rotating your hips. The arm pull breaks their defensive structure and the combined rotation creates immediate choking pressure before the inverted figure-four is even fully locked. (When to use: When you have a strong grip on the opponent's trapped wrist or sleeve and they are focused on defending the choke rather than extracting their arm)
+**Arm-Pull Assisted Inversion**: Begin by guiding the opponent's trapped arm across to the other side while you rotate your hips. The arm breaks their defensive structure. Lock the inverted figure-four completely before you add any pressure. (When to use: When you have a strong grip on the opponent's trapped wrist or sleeve and they are focused on defending the choke rather than extracting their arm)
 
 
 

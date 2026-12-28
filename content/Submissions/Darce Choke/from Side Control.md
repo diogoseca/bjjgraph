@@ -317,7 +317,7 @@ The same family is taught from front headlock and half-guard exchanges. This ent
 **Side Control D'Arce**: Use the opening made by a turn or frame to thread under the armpit and around the neck, connect the figure-four, and adjust your angle while containing the head and arm. (When to use: A Side Control exchange exposes the armpit-to-neck channel)
 
 
-**Marce Choke (Rolling D'Arce)**: Keep the D'Arce head-and-arm connection, move hip to hip, and roll onto the shoulder to finish with the grip close to your torso and the elbows closing. (When to use: The shoulder-roll angle is available without losing the trapped arm; usable in gi and more common in no-gi)
+**Marce Choke (Rolling D'Arce)**: Keep the D'Arce head-and-arm connection, move hip to hip, and roll slowly onto the shoulder with the grip closed and close to your torso. Close the elbows for the finish only when you both lie still. (When to use: The shoulder-roll angle is available without losing the trapped arm; usable in gi and more common in no-gi)
 
 
 **Turn-In Entry**: Follow an opponent turning toward you while keeping their shoulder and head contained, then thread the choking arm through the available opening. (When to use: The opponent turns toward the passer during Side Control recovery)

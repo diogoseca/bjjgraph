@@ -211,7 +211,7 @@ The technique requires excellent timing, spatial awareness, and flexibility, as 
 
 - **Rolling too explosively or with excessive speed**
   - Consequence: Partner cannot tap in time, leading to serious shoulder injuries; also causes loss of control during the roll
-  - Correction: Practice the rolling motion slowly in isolation. Focus on smooth, controlled movement with gradual acceleration. Always telegraph the technique in training and give your partner time to recognize the position.
+  - Correction: Practice the rolling motion slowly in isolation. Focus on smooth, controlled movement, and never roll faster because you hold an arm. Always telegraph the technique in training and give your partner time to recognize the position.
 
 - **Failing to maintain arm control during the roll**
   - Consequence: Opponent extracts their arm mid-roll, leaving you inverted and vulnerable to passing or counterattack
@@ -239,9 +239,9 @@ The technique requires excellent timing, spatial awareness, and flexibility, as 
 
 - Posture maintenance - keep your head up and spine aligned to resist being broken down once the leg crosses your head
 
-- Turn into the attacker - rotating your body toward the attacker reduces shoulder torque and creates escape angles
+- Turn into the attacker - before their hips press, rotating your body toward the attacker reduces shoulder torque and creates escape angles
 
-- Roll-through awareness - a controlled forward roll can escape the omoplata while potentially achieving top position
+- Roll-through awareness - before the shoulder is under pressure, a controlled forward roll can escape the omoplata while potentially achieving top position
 
 - Grip defense - grab your own belt, lapel, or pants to prevent the arm extension required for the submission finish
 
@@ -265,11 +265,11 @@ The technique requires excellent timing, spatial awareness, and flexibility, as 
 ### Escape Paths
 
 
-- Forward roll escape - execute a controlled forward roll to escape the shoulder pressure, potentially achieving top position or creating a scramble
+- Forward roll escape - before your shoulder is under pressure, execute a controlled forward roll, potentially achieving top position or creating a scramble; once the pressure is on, tap
 
-- Turn-in escape - rotate your body toward the attacker to reduce shoulder torque, then work to extract your arm while their angle is compromised
+- Turn-in escape - rotate your body toward the attacker before their hips press on your shoulder, then work to extract your arm while their angle is compromised
 
-- Posture and stack - drive your weight forward and upward to prevent the attacker from maintaining perpendicular hip pressure on your shoulder
+- Posture and stack - before their hips press, drive your weight forward and upward against their hips, never onto their neck, to prevent the attacker from maintaining perpendicular hip pressure on your shoulder
 
 
 </section>
@@ -292,7 +292,7 @@ The technique requires excellent timing, spatial awareness, and flexibility, as 
 **Rolling Omoplata from Reverse De La Riva**: From reverse De La Riva when opponent drives their weight forward, use your RDLR hook to off-balance them while rolling backward toward their posted arm. The RDLR position provides excellent momentum for the roll. (When to use: Against pressure passing attempts from RDLR; uses opponent's forward pressure against them)
 
 
-**Double Rolling Omoplata (Consecutive Rolls)**: If the first roll doesn't fully capture the shoulder, maintain arm control and execute a second roll to adjust your angle. This addresses situations where spatial awareness or initial positioning was slightly off. (When to use: When the first roll gets you close but not perfectly positioned; requires excellent control maintenance)
+**Double Rolling Omoplata (Consecutive Rolls)**: If the first roll doesn't fully capture the shoulder, keep the arm without pressing on the shoulder and roll slowly a second time to adjust your angle; if the arm does not come with you, let it go. This addresses situations where spatial awareness or initial positioning was slightly off. (When to use: When the first roll gets you close but not perfectly positioned; requires excellent control maintenance)
 
 
 

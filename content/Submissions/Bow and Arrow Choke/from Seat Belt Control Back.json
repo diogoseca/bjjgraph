@@ -64,7 +64,7 @@
     ],
     "training_restrictions": [
       "Apply choke pressure smoothly and progressively - never spike or jerk the collar grip",
-      "Never use competition-speed finishing in training rolls",
+      "Never finish fast, neither in training rolls nor in competition",
       "Always maintain verbal communication with training partner throughout the sequence",
       "Never continue applying pressure after any tap signal is received",
       "Beginners must drill grip transitions and body positioning before attempting the full finish under resistance",
@@ -156,7 +156,7 @@
       "Maintain chest-to-back connection during the grip transition phase to prevent opponent from creating turning space",
       "Coordinate collar pull and leg extension simultaneously to create bilateral compression on both carotid arteries",
       "Secure the pants grip before committing to extension - without lower body control the opponent can rotate free",
-      "Use incremental pressure rather than explosive jerking to maximize control and allow safe training",
+      "Use incremental pressure rather than explosive jerking to keep control and to leave them time to tap",
       "Keep the choking collar taut across the throat throughout the sequence - any slack allows defensive hand insertion",
       "Angle your pulling direction toward your own hip rather than straight back to optimize the choking vector across the neck"
     ],
@@ -195,13 +195,13 @@
       {
         "step_number": 5,
         "action": "Drive full leg extension with collar pull",
-        "description": "Push your hooked leg straight with full hip drive while simultaneously pulling the collar grip toward your hip and pulling the pants grip in the opposite direction. This creates a scissoring action across the opponent's neck that compresses both carotid arteries. Arch your back slightly to add additional extension force. The collar should be taut across the side and front of the neck with no slack available for the opponent to insert defensive fingers.",
+        "description": "Push your hooked leg straight slowly while simultaneously pulling the collar grip toward your hip and pulling the pants grip in the opposite direction. This creates a scissoring action across the opponent's neck that compresses both carotid arteries. Arch your back slightly only if slack is left. The collar should be taut across the side and front of the neck with no slack available for the opponent to insert defensive fingers.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Squeeze and maintain finishing pressure",
-        "description": "With full extension achieved, squeeze your knees together slightly while maintaining the pulling tension on both the collar and pants grips. Keep your hips extended and your chest open, driving your shoulders toward the mat behind you. The choking pressure comes from the combination of the collar across the neck and the opposing extension forces pulling the body in two directions. Once the collar has closed both sides of the neck, stretch no further; keep that pressure and wait for the tap.",
+        "description": "With the collar tight, squeeze your knees together slightly while maintaining the pulling tension on both the collar and pants grips. Keep your hips extended and your chest open, driving your shoulders toward the mat behind you. The choking pressure comes from the combination of the collar across the neck and the opposing extension forces pulling the body in two directions. Once the collar has closed both sides of the neck, stretch no further; keep that pressure and wait for the tap.",
         "timing": "3-5 seconds sustained"
       },
       {
@@ -221,7 +221,7 @@
       {
         "counter": "Opponent turns into you during the grip transition phase when seat belt is partially released",
         "effectiveness": "Medium",
-        "your_response": "Maintain bottom hook pressure and use your collar grip hand to cross-face, pushing their head away. If they complete the turn, accept the transition to mount or re-establish back control from the resulting scramble.",
+        "your_response": "Maintain bottom hook pressure and keep the collar grip without pulling on it: their turn tightens it by itself. If they complete the turn, accept the transition to mount or re-establish back control from the resulting scramble.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -261,7 +261,7 @@
       {
         "error": "Jerking or spiking the extension rather than applying smooth progressive pressure",
         "consequence": "Explosive application risks neck injury to training partners, can cause jaw or TMJ damage, and is unnecessary since the position is mechanically dominant with controlled pressure",
-        "correction": "Apply extension pressure gradually over 3-5 seconds, allowing your partner time to recognize the choke and tap. The bow and arrow is a grinding choke that works through sustained pressure, not explosive force."
+        "correction": "Apply extension pressure gradually over 3-5 seconds, allowing your partner time to recognize the choke and tap. The bow and arrow is a grinding choke that works through sustained pressure, not explosive force. Once both sides of the neck are closed, hold and add nothing."
       },
       {
         "error": "Neglecting the bottom hook during the transition, allowing opponent to clear it and begin escape",
@@ -278,17 +278,17 @@
       {
         "phase": "Phase 2: Full Sequence Drilling",
         "focus": "Complete grip-to-finish sequence with cooperative partner",
-        "description": "Drill the entire bow and arrow sequence from seat belt to finish with a cooperative partner who provides body weight but no active resistance. Practice collar grip, pants grip, leg hook placement, and controlled extension as one fluid movement. Focus on smooth transitions between each phase without pausing or losing position."
+        "description": "Drill the entire bow and arrow sequence from seat belt to finish with a cooperative partner who provides body weight but no active resistance. Practice collar grip, pants grip, leg hook placement, and controlled extension as one fluid movement. Focus on smooth transitions between each phase without pausing or losing position. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 3: Progressive Resistance",
         "focus": "Finishing against increasing levels of defense",
-        "description": "Partner provides graduated resistance starting at 30% and building to 70% over multiple rounds. Partner defends collar grip, strips pants grip, and attempts turns at increasing intensity. Attacker practices recountering each defense while maintaining positional control. Identify which defensive responses give you the most difficulty."
+        "description": "Partner provides graduated resistance starting at 30% and building to 70% over multiple rounds. Partner defends collar grip, strips pants grip, and attempts turns at increasing intensity. Attacker practices recountering each defense while maintaining positional control. Identify which defensive responses give you the most difficulty. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
-        "focus": "Full speed application from back control",
-        "description": "Start from established seat belt back control with full resistance. Attacker works to finish bow and arrow or chain to alternative submissions when defended. Defender uses full defensive repertoire. Track completion rates and identify common failure points for targeted drilling. Include rounds starting from turtle to practice the full back-take-to-bow-and-arrow chain."
+        "focus": "Live application from back control, with a slow finish",
+        "description": "Start from established seat belt back control with full resistance. Attacker works to finish bow and arrow or chain to alternative submissions when defended. Defender uses full defensive repertoire. Track completion rates and identify common failure points for targeted drilling. Include rounds starting from turtle to practice the full back-take-to-bow-and-arrow chain. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -429,8 +429,8 @@
       },
       {
         "question": "How do you finish the bow and arrow against a strong chin tuck and hand frames?",
-        "answer": "Against a determined chin tuck with hand frames, increase pressure systematically rather than explosively. First, ensure your collar grip has maximum depth by working your fingers deeper whenever the opponent shifts their defense. Second, increase leg extension gradually to build cumulative pressure that fatigues their defensive grip over 15-30 seconds. Third, use your pants grip to control their hip angle, preventing them from turning to relieve pressure. Fourth, consider walking your hips slightly away to increase the distance and therefore the extension force. The bow and arrow rewards patience - sustained pressure breaks defensive structure more reliably than explosive attempts.",
-        "answer_line": "Gradual sustained pressure",
+        "answer": "Against a determined chin tuck with hand frames, increase pressure systematically rather than explosively. First, ensure your collar grip has maximum depth by working your fingers deeper whenever the opponent shifts their defense. Second, do not pull the collar across their jaw or their hands: ease the extension and wait. Third, use your pants grip to control their hip angle, preventing them from turning to relieve pressure. Fourth, take the collar lower on the neck when their hands move, stretch again slowly only then, and hold once both sides of the neck are closed. The bow and arrow rewards patience, not force.",
+        "answer_line": "Wait, lower the collar, then stretch",
         "distractors": {
           "plausible": [
             "Strip their frames with both hands",
@@ -472,7 +472,7 @@
   "defender": {
     "name": "from Seat Belt Control Back Defender",
     "description": "Defend against the Bow and Arrow Choke from Seat Belt back control. Recognition cues, grip prevention, and escape techniques to survive this dangerous gi choke.",
-    "overview": "Defending the Bow and Arrow Choke from Seat Belt Control Back requires early recognition and systematic grip prevention rather than late-stage escape attempts. Once the attacker secures a deep cross-collar grip, obtains pants control, and hooks the leg, defensive options narrow dramatically and the choke becomes extremely difficult to survive. The defender's strategy must focus on three sequential priorities: first, preventing the collar grip from reaching depth by controlling the attacker's transitioning hand; second, stripping the pants grip if the collar is obtained; and third, turning into the attacker to recover guard before the extension phase completes the choke. Understanding the attacker's grip transition sequence allows the defender to identify and exploit the most vulnerable moments in the attack, particularly the brief window when the seat belt is partially released to obtain the collar.",
+    "overview": "Defending the Bow and Arrow Choke from Seat Belt Control Back requires early recognition and systematic grip prevention rather than late-stage escape attempts. Once the attacker secures a deep cross-collar grip, obtains pants control, and hooks the leg, defensive options narrow dramatically and the choke becomes extremely difficult to survive. The defender's strategy must focus on three sequential priorities: first, preventing the collar grip from reaching depth by controlling the attacker's transitioning hand; second, stripping the pants grip if the collar is obtained; and third, turning into the attacker to recover guard before the extension phase begins. Understanding the attacker's grip transition sequence allows the defender to identify and exploit the most vulnerable moments in the attack, particularly the brief window when the seat belt is partially released to obtain the collar.",
     "key_principles": [
       "Defend the collar grip early - once the cross-collar grip reaches depth behind the neck, finishing becomes nearly inevitable",
       "Protect the neck with chin-to-chest positioning and one hand always guarding the collar line against grip insertion",
@@ -506,10 +506,10 @@
       },
       {
         "action": "Turn into the attacker by rotating your body toward them, driving your inside shoulder toward the mat",
-        "when_to_use": "As a last resort when both grips are established but before full extension is applied - the rotation disrupts the choking angle",
+        "when_to_use": "As the last try when both grips are established and the extension has not begun - the rotation disrupts the choking angle",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Rotating to face the attacker can recover closed guard or half guard, eliminating the back control position entirely",
-        "risk": "If the attacker maintains the collar grip during the turn, you may end up in a cross-collar choke from guard or give up mount"
+        "risk": "If the attacker maintains the collar grip during the turn, you may end up in a cross-collar choke from guard or give up mount. Once both sides of your neck are pressed, tap."
       }
     ],
     "escape_paths": [
@@ -541,12 +541,12 @@
       {
         "error": "Extending your body in the same direction as the attacker's extension rather than curling inward",
         "consequence": "Extending your body assists the attacker's choking mechanics by adding your own body extension to theirs, accelerating carotid compression and reducing your defensive time window",
-        "correction": "Curl your body inward by tucking your chin, bringing your knees toward your chest, and rounding your shoulders forward. This fetal positioning creates resistance against the extension force and buys time for grip-fighting defense."
+        "correction": "Curl your body inward by tucking your chin, bringing your knees toward your chest, and rounding your shoulders forward. This fetal positioning creates resistance against the extension force and buys time for grip-fighting defense. That is for the time before the collar is closed; once both sides of your neck are pressed, tap."
       },
       {
         "error": "Ignoring the pants grip and focusing only on the collar when both are being established",
         "consequence": "The pants grip provides the attacker with the anchor and leverage needed to generate extension force. Ignoring it means even successful collar defense can be overcome through pure mechanical extension pressure",
-        "correction": "If you cannot prevent the collar grip, immediately address the pants grip as your secondary defense. Without pants control, the attacker cannot generate the full extension needed to finish, giving you more time to work the collar defense."
+        "correction": "If you cannot prevent the collar grip, immediately address the pants grip as your secondary defense. Without pants control, the attacker cannot generate the full extension needed to finish, giving you more time to work the collar defense. The collar alone can sometimes finish: once both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -597,7 +597,7 @@
       },
       {
         "question": "Bow and arrow: their collar grip is deep but the leg hook is not set — what do you do?",
-        "answer": "With the collar secured but no leg hook, your best options are: first, aggressively strip the pants grip to prevent the attacker from establishing the extension anchor; second, immediately begin turning your body toward the attacker to disrupt the choking angle before they can set the leg hook; third, use your near-side hand to block the attacker's leg from swinging over and hooking behind your thigh. Without the leg hook, the attacker cannot generate full extension force, which significantly reduces the choke's finishing power and buys time for further defense.",
+        "answer": "With the collar secured but no leg hook, your best options are: first, aggressively strip the pants grip to prevent the attacker from establishing the extension anchor; second, immediately begin turning your body toward the attacker to disrupt the choking angle before they can set the leg hook; third, use your near-side hand to block the attacker's leg from swinging over and hooking behind your thigh. Without the leg hook, the attacker cannot generate full extension force, which significantly reduces the choke's finishing power and buys time for further defense. Once both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Strip pants, block leg hook",
         "distractors": {
@@ -612,7 +612,7 @@
       },
       {
         "question": "Why is curling your body inward more effective than extending when defending the Bow and Arrow?",
-        "answer": "Curling inward counters the attacker's extension mechanics by creating resistance in the opposite direction. The bow and arrow generates choking pressure through the distance created between the attacker's collar pull and the leg extension pushing your body the other way. By tucking your chin, pulling your knees toward your chest, and rounding your shoulders forward, you reduce the effective distance the attacker can create. This fetal positioning also makes it harder for the attacker to maintain the leg hook and creates a tighter body position from which to initiate turning escapes.",
+        "answer": "Curling inward counters the attacker's extension mechanics by creating resistance in the opposite direction. The bow and arrow generates choking pressure through the distance created between the attacker's collar pull and the leg extension pushing your body the other way. By tucking your chin, pulling your knees toward your chest, and rounding your shoulders forward, you reduce the effective distance the attacker can create. This fetal positioning also makes it harder for the attacker to maintain the leg hook and creates a tighter body position from which to initiate turning escapes. That is for the time before the collar is closed; once both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Reduces the extension distance",
         "distractors": {
@@ -640,12 +640,12 @@
       {
         "phase": "Phase 3: Late-Stage Escape",
         "focus": "Turning escapes after grips are partially established",
-        "description": "Partner establishes collar grip and pants grip but applies only moderate extension pressure. Defender practices stripping the pants grip and turning into the attacker to recover guard before full extension locks the choke. Builds confidence in late-stage defensive options and develops the timing for turn-in escapes under pressure."
+        "description": "Partner establishes collar grip and pants grip but does not extend while you move. Defender practices stripping the pants grip and turning into the attacker to recover guard before full extension locks the choke. Builds confidence in late-stage defensive options and develops the timing for turn-in escapes under pressure."
       },
       {
         "phase": "Phase 4: Full Resistance Defense",
         "focus": "Complete defensive sequence against live attacks",
-        "description": "Full positional sparring starting from seat belt back control. Attacker works toward bow and arrow at full speed and intensity. Defender applies complete defensive protocol from early recognition through late-stage escapes. Track which defensive responses succeed most frequently and refine timing and technique based on results."
+        "description": "Full positional sparring starting from seat belt back control. Attacker works toward the grips of the bow and arrow at full speed and extends slowly. Defender applies complete defensive protocol from early recognition through late-stage escapes. Track which defensive responses succeed most frequently and refine timing and technique based on results. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

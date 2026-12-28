@@ -27,7 +27,7 @@ description: "The Calf Slicer from Twister Side Control comes fast once a shin i
     {
       "@type": "HowToStep",
       "name": "Hip escape while fighting the fold to extract the trapped leg from the entanglement",
-      "text": "When the attacker releases shoulder pressure to focus on the leg attack, creating space for hip movement that was previously unavailable If successful: You extract the trapped leg and recover to closed guard or half guard, completely neutralizing the calf slicer and improving your overall position",
+      "text": "When the attacker releases shoulder pressure to focus on the leg attack, creating space for hip movement that was previously unavailable, and your foot is not held yet If successful: You extract the trapped leg and recover to closed guard or half guard, completely neutralizing the calf slicer and improving your overall position",
       "position": 2
     },
     {
@@ -248,7 +248,7 @@ Defending the calf slicer from twister side control requires early recognition a
 
 ### 2. Hip escape while fighting the fold to extract the trapped leg from the entanglement
 
-- **When to use**: When the attacker releases shoulder pressure to focus on the leg attack, creating space for hip movement that was previously unavailable
+- **When to use**: When the attacker releases shoulder pressure to focus on the leg attack, creating space for hip movement that was previously unavailable, and your foot is not held yet
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You extract the trapped leg and recover to closed guard or half guard, completely neutralizing the calf slicer and improving your overall position
 - **Risk**: Hip escape during leg entanglement is technically demanding and may fail if the attacker maintains any shoulder control
@@ -258,7 +258,7 @@ Defending the calf slicer from twister side control requires early recognition a
 - **When to use**: As a last resort when the shin is already positioned and the attacker is reaching for your foot — buying time while looking for a better escape
 - **Targets**: [[Positions/Twister Control/Twister Side Control]]
 - **If successful**: Stalls the submission attempt, forcing the attacker to strip your grip before they can finish, which may open opportunities for other escapes
-- **Risk**: Only delays the inevitable if the attacker can strip your grip — not a permanent solution and ties up both your hands defensively
+- **Risk**: Only delays the inevitable: if the attacker strips your grip and holds the foot, tap at once — and it ties up both your hands defensively
 
 
 
@@ -272,7 +272,7 @@ Defending the calf slicer from twister side control requires early recognition a
 
 - Straighten the trapped leg and use the extension to push the attacker's shin away from behind the knee, then work standard twister side control escapes before the attacker resets
 - Hip escape during the attacker's transition phase when shoulder pressure is reduced, extracting the trapped leg to recover half guard or closed guard
-- Roll toward the attacker to collapse their base and disrupt the compression angle, then use the scramble to recover turtle or guard position
+- Before your foot is held, roll toward the attacker to collapse their base, then use the scramble to recover turtle or guard position
 
 
 </section>
@@ -334,7 +334,7 @@ Partner slowly sets up the calf slicer from twister side control while you pract
 Practice the primary defensive movements against a partner providing moderate resistance. Drill leg straightening reps, hip escape from the entanglement, and grabbing your own foot to prevent attacker control. Focus on building the specific muscle memory and timing for each defensive response at the appropriate stage of the submission.
 
 **Defensive Sparring** - Defending under realistic live conditions
-Begin positional sparring rounds from established twister side control with the attacker actively pursuing the calf slicer at full speed. Track how frequently you recognize the attack early, how often your defensive responses succeed, and when you need to tap. Identify patterns in what works and refine your defensive timing and technique selection based on live feedback.
+Begin positional sparring rounds from established twister side control with the attacker actively pursuing the calf slicer, fast up to the grip and then folding slowly. Tap as soon as the shin is set and your foot is held. Track how frequently you recognize the attack early, how often your defensive responses succeed, and when you need to tap. Identify patterns in what works and refine your defensive timing and technique selection based on live feedback.
 
 
 

@@ -75,7 +75,7 @@ description: "With someone on your back, strip the collar grip of the Bow and Ar
       "name": "Bow and Arrow, they drop a hook: what does that give your escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the attacker releases one hook to reach for the far leg, their lower body control is temporarily reduced from two hooks to one. This creates a window where your hip movement is less restricted, making it possible to turn into the attacker and recover guard. Once both grips are established and the attacker reaches the perpendicular finishing position, their mechanical advantage is overwhelming and escape becomes extremely difficult. The hook release is often your last realistic opportunity for a successful escape."
+        "text": "When the attacker releases one hook to reach for the far leg, their lower body control is temporarily reduced from two hooks to one. This creates a window where your hip movement is less restricted, making it possible to turn into the attacker and recover guard. Once both grips are established and the attacker reaches the perpendicular finishing position, their mechanical advantage is overwhelming: tap there. The hook release is often your last realistic opportunity for a successful escape."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "With someone on your back, strip the collar grip of the Bow and Ar
       "name": "Bow and Arrow, grip locked and you can't strip it: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Curl your body forward into a compact ball with knees drawn toward your chest, chin tucked firmly to your sternum, and both hands controlling the choking wrist with a two-on-one grip. This shortened body position reduces the attacker's bow-and-arrow leverage by denying the extension they need to generate maximum compression. Simultaneously use hip movement to prevent the attacker from establishing the perpendicular angle. Never bridge or extend your spine, as this assists the attacker's finishing mechanics."
+        "text": "Curl your body forward into a compact ball with knees drawn toward your chest, chin tucked firmly to your sternum, and both hands controlling the choking wrist with a two-on-one grip. This shortened body position reduces the attacker's bow-and-arrow leverage by denying the extension they need to generate maximum compression. Simultaneously use hip movement to prevent the attacker from establishing the perpendicular angle. Never bridge or extend your spine, as this assists the attacker's finishing mechanics. That is one try: once both sides of your neck are pressed, tap."
       }
     }
   ]
@@ -181,7 +181,7 @@ description: "With someone on your back, strip the collar grip of the Bow and Ar
 
 <section id="overview" class="content-section">
 
-Defending the Bow and Arrow Choke from back control requires recognizing the attack early and addressing it at each stage of development. The defense is most effective before the collar grip is established, becomes significantly harder once the grip is locked, and is nearly impossible once the attacker reaches the perpendicular finishing position with both grips secured. Your defensive strategy must focus on preventing the collar grip, fighting the grip if established, and denying the transition to the finishing angle. Understanding the attack's progression allows you to deploy the right defense at each stage rather than wasting energy on defenses that are inappropriate for the current threat level. The critical window for escape is during the attacker's transition from seatbelt to collar, when their control is temporarily reduced.
+Defending the Bow and Arrow Choke from back control requires recognizing the attack early and addressing it at each stage of development. The defense is most effective before the collar grip is established, becomes significantly harder once the grip is locked, and is nearly impossible once the attacker reaches the perpendicular finishing position with both grips secured: tap there. Your defensive strategy must focus on preventing the collar grip, fighting the grip if established, and denying the transition to the finishing angle. Understanding the attack's progression allows you to deploy the right defense at each stage rather than wasting energy on defenses that are inappropriate for the current threat level. The critical window for escape is during the attacker's transition from seatbelt to collar, when their control is temporarily reduced.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
@@ -269,7 +269,7 @@ Defending the Bow and Arrow Choke from back control requires recognizing the att
 - **When to use**: When the attacker releases one hook to grab your far leg, creating a momentary reduction in lower body control
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escape back control entirely by turning to face the attacker, recovering closed guard and neutralizing the choke threat
-- **Risk**: If the turn is too slow, the attacker may maintain the collar grip and finish a cross collar choke variation from the new angle
+- **Risk**: If the turn is too slow, the attacker may maintain the collar grip and finish a cross collar choke variation from the new angle. If both sides of your neck are pressed while you turn, tap.
 
 ### 3. Chin tuck with shoulder shrug to block collar depth
 
@@ -297,7 +297,7 @@ Defending the Bow and Arrow Choke from back control requires recognizing the att
 
 - Turn into the attacker during the hook release phase to recover guard before the perpendicular finish is established
 - Strip the collar grip with two-on-one fighting and immediately transition to standard back escape sequences targeting hook removal
-- If collar grip is locked, grab the choking wrist with both hands and pull it away from your neck while simultaneously turning toward the attacker to close the angle
+- If the collar grip is locked but your neck is not yet pressed on both sides, one try: grab the choking wrist with both hands and pull it away from your neck while turning toward the attacker to close the angle; if it does not open at once, tap
 
 
 </section>
@@ -339,12 +339,12 @@ Successfully strip the collar grip before it is locked deep and return to standa
 ### 3. Waiting too long to defend, only reacting once the choke is fully locked with both grips and the perpendicular angle established
 
 - **Consequence**: At this stage the mechanical advantage is overwhelmingly in the attacker's favor and no defense is reliably effective against a properly applied bow and arrow
-- **Correction**: React at the first recognition cue: seatbelt hand releasing, collar material moving, or hip sliding. Early defense at the grip stage is far more effective than late defense at the finishing stage.
+- **Correction**: React at the first recognition cue: seatbelt hand releasing, collar material moving, or hip sliding. Early defense at the grip stage is far more effective than late defense at the finishing stage. Once both sides of your neck are pressed, tap.
 
 ### 4. Bridging or extending the spine when the choke is being applied, which assists the attacker's finishing leverage
 
 - **Consequence**: Bridging stretches your body into the bow shape the attacker needs, increasing compression on the carotid arteries and accelerating the submission
-- **Correction**: Curl forward and bring your knees toward your chest to shorten your body and reduce the attacker's leverage. Stay compact rather than extended.
+- **Correction**: Curl forward and bring your knees toward your chest to shorten your body and reduce the attacker's leverage. Stay compact rather than extended. That is for the time before the choke is closed; once both sides of your neck are pressed, tap.
 
 
 
@@ -363,7 +363,7 @@ Partner attempts the bow and arrow entry from back control at slow speed. Defend
 Partner establishes back control and attempts collar grip repeatedly. Defender practices two-on-one wrist control, collar strip timing, and chin tuck defense. Partner provides moderate resistance on grip but allows strip to succeed with correct technique. 15 repetitions per side.
 
 **Phase 3: Escape Timing** - Turning in during the hook release window
-Partner goes through the full bow and arrow sequence at moderate speed. Defender specifically practices timing the turn-in escape during the hook release phase. Focus on recognizing the exact moment lower body control decreases and committing to the rotation immediately.
+Partner goes through the full bow and arrow sequence at moderate speed. Defender specifically practices timing the turn-in escape during the hook release phase. Focus on recognizing the exact moment lower body control decreases and committing to the rotation immediately. Your partner holds the collar without pulling while you turn.
 
 **Phase 4: Full Defense Sparring** - Live defense against committed bow and arrow attempts
 Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and the tap if caught deep. Track successful escapes over 10 rounds.

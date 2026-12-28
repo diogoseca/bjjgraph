@@ -27,19 +27,19 @@ description: "Stopping a Standing Kimura, pinch your elbow to your ribs and pull
     {
       "@type": "HowToStep",
       "name": "Counter-rotation toward trapped arm with back exposure management",
-      "text": "When the figure-four grip is established but rotation has not yet reached critical angle. Spin toward your trapped arm to relieve rotational pressure and create space to extract. If successful: Relieves shoulder pressure and may create sufficient space to extract arm entirely. Can reset to neutral standing or transition to your own offensive opportunity.",
+      "text": "When the figure-four grip is established but the arm is not turning yet. Turn toward your trapped arm to create space to extract. Once it turns and you cannot stop it, tap. If successful: Relieves shoulder pressure and may create sufficient space to extract arm entirely. Can reset to neutral standing or transition to your own offensive opportunity.",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Controlled guard pull to closed guard",
-      "text": "When the Kimura grip is locked and standing escape options are diminishing. Pull guard deliberately rather than being taken down on attacker's terms. If successful: Removes all standing fall risk and places you in closed guard where you have superior defensive tools including hip control, frame creation, and grip breaking leverage from the mat.",
+      "text": "When the Kimura grip is locked and standing escape options are diminishing. Pull guard deliberately rather than being taken down on attacker's terms, and sit down close to them so that your weight never hangs on the arm. If successful: Removes all standing fall risk and places you in closed guard where you have superior defensive tools including hip control, frame creation, and grip breaking leverage from the mat.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Aggressive forward pressure drive through attacker's stance",
-      "text": "When attacker has established grip but is positioned with a narrow or compromised base. Drive explosively into them to disrupt their leverage angle and potentially break the grip through positional chaos. If successful: Disrupts attacker's base and leverage angle, potentially breaking their grip or forcing them to release to defend the forward pressure. Can create scramble opportunities.",
+      "text": "When attacker has established grip but the arm is not turning yet and their base is narrow or compromised. Drive into them steadily, with your elbow close to your ribs, to disrupt their leverage angle. Once the arm turns and you cannot stop it, tap. If successful: Disrupts attacker's base and leverage angle, potentially breaking their grip or forcing them to release to defend the forward pressure. Can create scramble opportunities.",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Stopping a Standing Kimura, pinch your elbow to your ribs and pull
       "name": "The standing figure-four is locked and your elbow rising; retraction failed. What is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediate priority is lowering your base by bending your knees deeply and widening your stance to prevent being lifted onto your toes, which eliminates your defensive structure entirely. Simultaneously begin counter-rotating toward your trapped arm side to reduce the rotational leverage available to the attacker. Do not waste energy on further arm retraction attempts - the locked figure-four is mechanically too strong to break with pulling force alone. Instead, prepare for either a controlled guard pull (highest safety margin) or an aggressive forward drive to disrupt the attacker's base. The critical error at this stage is continuing to fight the grip with strength rather than transitioning to positional escape strategies."
+        "text": "Immediate priority is lowering your base by bending your knees deeply and widening your stance to prevent being lifted onto your toes, which eliminates your defensive structure entirely. Simultaneously begin counter-rotating toward your trapped arm side to reduce the rotational leverage available to the attacker. Do not waste energy on further arm retraction attempts - the locked figure-four is mechanically too strong to break with pulling force alone. Instead, prepare for either a controlled guard pull (highest safety margin) or a steady forward drive to disrupt the attacker's base. If the arm turns and you cannot stop it, tap. The critical error at this stage is continuing to fight the grip with strength rather than transitioning to positional escape strategies."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Stopping a Standing Kimura, pinch your elbow to your ribs and pull
       "name": "Why is the standing Kimura more dangerous than on the ground, and how should defense change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The standing Kimura is more dangerous for four compounding reasons: (1) gravity assists rotational pressure when the elbow is elevated, accelerating submission speed beyond ground-based versions, (2) the defender cannot brace against the mat with their back or hips to resist rotation, removing the primary ground-based defensive tool, (3) fall risk from standing height introduces head trauma, cervical spine, and impact fracture dangers that don't exist on the ground, and (4) the defender must split attention between balance maintenance and arm defense, reducing the cognitive resources available for either task. These factors mean defensive urgency must be dramatically higher - tap earlier, transition to guard faster, and never attempt to tough out a locked standing Kimura the way you might endure a ground version while working an escape."
+        "text": "The standing Kimura is more dangerous for four compounding reasons: (1) gravity assists rotational pressure when the elbow is elevated, accelerating submission speed beyond ground-based versions, (2) the defender cannot brace against the mat with their back or hips to resist rotation, removing the primary ground-based defensive tool, (3) fall risk from standing height introduces head trauma, cervical spine, and impact fracture dangers that don't exist on the ground, and (4) the defender must split attention between balance maintenance and arm defense, reducing the cognitive resources available for either task. These factors mean defensive urgency must be dramatically higher - tap earlier, transition to guard faster, and never attempt to tough out a locked Kimura, standing or on the ground."
       }
     },
     {
@@ -178,7 +178,7 @@ description: "Stopping a Standing Kimura, pinch your elbow to your ribs and pull
 
 <section id="overview" class="content-section">
 
-Defending the Kimura from Standing demands early recognition and immediate action because the standing environment amplifies both the submission danger and the risk of uncontrolled falls. Unlike ground-based Kimura defense where the mat provides bracing and friction, standing defense must account for balance disruption, gravity-assisted rotation, and the attacker's ability to combine shoulder lock pressure with takedown threats. The defender faces a cascading dilemma: defending the shoulder rotation opens vulnerability to trips and takedowns, while defending the takedown exposes the shoulder to increased rotational pressure. Successful defense requires understanding the critical windows where intervention is most effective. The highest percentage defensive moment occurs before the figure-four grip is fully locked - once the attacker establishes a tight figure-four with elbow elevation, defensive options narrow dramatically. Defenders must prioritize arm retraction and elbow pinning in the early phase, then shift to counter-rotation, guard pulling, or explosive forward pressure if the grip is established. Advanced defenders treat the standing Kimura as a positional problem rather than purely a submission defense, recognizing that escaping to closed guard or neutral standing resets the engagement entirely. The willingness to sacrifice standing position by pulling guard is often the highest percentage escape, converting a dangerous standing submission scenario into a manageable ground position where the defender has more defensive tools available.
+Defending the Kimura from Standing demands early recognition and immediate action because the standing environment amplifies both the submission danger and the risk of uncontrolled falls. Unlike ground-based Kimura defense where the mat provides bracing and friction, standing defense must account for balance disruption, gravity-assisted rotation, and the attacker's ability to combine shoulder lock pressure with takedown threats. The defender faces a cascading dilemma: defending the shoulder rotation opens vulnerability to trips and takedowns, while defending the takedown exposes the shoulder to increased rotational pressure. Successful defense requires understanding the critical windows where intervention is most effective. The highest percentage defensive moment occurs before the figure-four grip is fully locked - once the attacker establishes a tight figure-four with elbow elevation, defensive options narrow dramatically. Defenders must prioritize arm retraction and elbow pinning in the early phase, then shift to counter-rotation, guard pulling, or steady forward pressure if the grip is established and the arm does not turn yet. Once it turns and you cannot stop it, tap. Advanced defenders treat the standing Kimura as a positional problem rather than purely a submission defense, recognizing that escaping to closed guard or neutral standing resets the engagement entirely. The willingness to sacrifice standing position by pulling guard is often the highest percentage escape, converting a dangerous standing submission scenario into a manageable ground position where the defender has more defensive tools available.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
@@ -229,7 +229,7 @@ Defending the Kimura from Standing demands early recognition and immediate actio
 
 - **Early recognition and prevention** - Identify wrist isolation attempts before the figure-four grip locks, making defense exponentially easier by addressing the threat at its earliest stage
 - **Elbow connection to ribs** - Keep elbows tight to your torso as the primary defensive structure, denying the attacker the arm extension needed to construct the Kimura grip
-- **Counter-rotation toward trapped arm** - When caught, rotate your body toward the side of the trapped arm to reduce rotational leverage and create back take vulnerability for the attacker to manage
+- **Counter-rotation toward trapped arm** - When caught and before the arm turns, rotate your body toward the side of the trapped arm to reduce rotational leverage and create back take vulnerability for the attacker to manage
 - **Willingness to pull guard** - Recognize that pulling guard to closed guard or half guard is a legitimate high-percentage escape that removes the standing danger and fall risk entirely
 - **Grip fighting before grip establishment** - Aggressively strip wrist control attempts using two-on-one grip breaks, circular wrist rotations, and explosive retraction before the figure-four materializes
 - **Base maintenance under pressure** - Widen stance and lower center of gravity when shoulder pressure is applied to prevent being lifted onto toes and losing defensive structure
@@ -254,21 +254,21 @@ Defending the Kimura from Standing demands early recognition and immediate actio
 
 ### 2. Counter-rotation toward trapped arm with back exposure management
 
-- **When to use**: When the figure-four grip is established but rotation has not yet reached critical angle. Spin toward your trapped arm to relieve rotational pressure and create space to extract.
+- **When to use**: When the figure-four grip is established but the arm is not turning yet. Turn toward your trapped arm to create space to extract. Once it turns and you cannot stop it, tap.
 - **Targets**: [[Positions/Standing Position]]
 - **If successful**: Relieves shoulder pressure and may create sufficient space to extract arm entirely. Can reset to neutral standing or transition to your own offensive opportunity.
 - **Risk**: Over-rotation exposes your back, allowing attacker to transition to back take. Must manage rotation speed and keep awareness of back exposure throughout.
 
 ### 3. Controlled guard pull to closed guard
 
-- **When to use**: When the Kimura grip is locked and standing escape options are diminishing. Pull guard deliberately rather than being taken down on attacker's terms.
+- **When to use**: When the Kimura grip is locked and standing escape options are diminishing. Pull guard deliberately rather than being taken down on attacker's terms, and sit down close to them so that your weight never hangs on the arm.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Removes all standing fall risk and places you in closed guard where you have superior defensive tools including hip control, frame creation, and grip breaking leverage from the mat.
 - **Risk**: Attacker maintains Kimura grip through guard pull and may immediately begin passing with submission control. Must establish closed guard quickly and begin grip fighting on the ground.
 
 ### 4. Aggressive forward pressure drive through attacker's stance
 
-- **When to use**: When attacker has established grip but is positioned with a narrow or compromised base. Drive explosively into them to disrupt their leverage angle and potentially break the grip through positional chaos.
+- **When to use**: When attacker has established grip but the arm is not turning yet and their base is narrow or compromised. Drive into them steadily, with your elbow close to your ribs, to disrupt their leverage angle. Once the arm turns and you cannot stop it, tap.
 - **Targets**: [[Positions/Standing Position]]
 - **If successful**: Disrupts attacker's base and leverage angle, potentially breaking their grip or forcing them to release to defend the forward pressure. Can create scramble opportunities.
 - **Risk**: If attacker absorbs the drive and maintains grip, they can use your forward momentum for sacrifice throw or controlled descent into dominant ground position with Kimura intact.
@@ -348,13 +348,13 @@ When the Kimura grip is locked and standing defense is deteriorating, deliberate
 Partner slowly performs wrist capture and figure-four construction from standing clinch. Defender practices recognizing the wrist isolation attempt and executing explosive arm retraction with elbow pinch to ribs. Focus on developing the reflex to retract immediately upon feeling wrist control rather than waiting until the grip locks. Drill two-on-one grip breaks at 20% speed with progressive increase. 50+ repetitions per session building recognition speed.
 
 **Phase 2: Grip-Locked Defense Protocols** - Defensive responses after figure-four is established
-Partner establishes full Kimura grip from standing at 30-40% control. Defender practices counter-rotation, base adjustment (lowering and widening), and controlled guard pull transitions. Emphasize the decision point: when to counter-rotate for standing escape versus when to pull guard for positional reset. Partner provides slow, progressive rotation so defender learns to recognize the point where guard pull becomes necessary. Drill safety-first tap timing.
+Partner establishes full Kimura grip from standing at 30-40% control. Defender practices counter-rotation, base adjustment (lowering and widening), and controlled guard pull transitions. Emphasize the decision point: when to counter-rotate for standing escape versus when to pull guard for positional reset. Partner holds the lock without turning the arm while you move. Then the partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 3: Dynamic Defense with Resistance** - Defending against committed attacks with takedown threats
 Partner holds the standing Kimura grip without turning the arm and works at 50-70% intensity with trips, forward drives, and controlled descent attempts. Defender chains defensive options: attempt arm retraction, transition to counter-rotation, forward drive to disrupt base, or pull guard when other options fail. Develop the ability to flow between defensive layers without freezing or panicking. Partner varies attack speed and direction to build adaptive defense.
 
 **Phase 4: Live Situational Defense Sparring** - Full-speed defense from standing engagement
-Specific sparring rounds where partner is tasked with achieving standing Kimura while defender works complete defense chain. Full resistance with standing safety protocols enforced. Track which defensive responses succeed most frequently and identify personal defensive timing. Build comfort with early tap decisions when defense fails rather than risking injury. Integrate defense into broader standing strategy including pre-emptive grip fighting to prevent Kimura entries entirely.
+Specific sparring rounds where partner is tasked with achieving standing Kimura while defender works complete defense chain. Full resistance with standing safety protocols enforced. Track which defensive responses succeed most frequently and identify personal defensive timing. Build comfort with early tap decisions when defense fails rather than risking injury. The partner turns the arm slowly, and you tap as soon as you cannot stop it. Integrate defense into broader standing strategy including pre-emptive grip fighting to prevent Kimura entries entirely.
 
 
 
