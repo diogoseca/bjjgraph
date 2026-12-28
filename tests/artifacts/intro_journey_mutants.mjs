@@ -99,6 +99,8 @@ const M = [
   ["again", "intro", "a story that breaks in the middle", "one landing, no second beginning", "if (this.first && a.currentPos == null)", "if (this.first)"],
   ["attack", "intro", "an attack and its finish played elsewhere", "no story over a player's game", "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
   ["way", "intro", "film: the opponent's way", "keeps clear of the film's upper bar", "if (!this.run) return r;", "return r;"],
+  ["filmpress", "intro", "a film opened from a card", "its X closes it", " || a._filmTheater || ", " || "],
+  ["filmkeys", "intro", "a film opened from a card", "Escape closes the film", "if (a._filmTheater) return;", ""],
   ["result", "intro", FILM, "the place one is in now has its name", "if (at) a.pulse = null; a.endZoom = false;", "if (at) a.pulse = null;"],
 ];
 

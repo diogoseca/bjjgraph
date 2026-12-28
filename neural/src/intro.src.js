@@ -249,12 +249,14 @@ export class Intro {
     const listen = (type, fn) => { addEventListener(type, fn, { capture: true, passive: false }); this.undo.push(() => removeEventListener(type, fn, { capture: true })); };
     // ONLY WHAT THE STEP ASKS FOR TAKES A PRESS: a tap on the map in the middle would seat the player somewhere else. `free` names the
     // part whose turn it is; the browser's own scrolling is left alone.
+    // A film opened from a card's button is the app's, over the story: its presses and its keys are its own, and Escape closes it first.
     for (const type of ["pointerdown", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
-      if (root.contains(e.target) || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-hand-close],[data-land-close]")) return;
+      if (root.contains(e.target) || a._filmTheater || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-hand-close],[data-land-close]")) return;
       e.stopImmediatePropagation(); if (type === "click" || type === "wheel" && this.free === "") e.preventDefault();
       if (type === "click" && this.anywhere) this.go?.();
     });
     listen("keydown", (e) => {
+      if (a._filmTheater) return;
       const mine = root.contains(e.target) && e.target.closest("button"), next = e.key === "Enter" || e.key === " ";
       if (e.key === "Tab" || e.ctrlKey || e.metaKey || e.altKey || mine && next) return;
       // the cards keep the app's keys, while they are asked for

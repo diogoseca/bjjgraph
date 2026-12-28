@@ -1185,6 +1185,20 @@ export const controls = [
     [['ot&&J){c(A,"width",Ct,"important");', 'ot&&J){']], "the asking line has its place's whole width", null, 'reader.js'],
   ['fold-article-on-the-label', 'fold.spec.ts', 'a question put away: its message',
     [['K&&H&&!yt&&!v(I("card")).height', 'K&&H&&!yt']], 'on its message', null, 'reader.js'],
+  ['fold-clock-of-an-unseen-question', 'fold.spec.ts', 'a question below the window.*1280x800',
+    [['&&(!this._landQ||!!this._landQ.seen)', '']], '17 seconds on'],
+  ['fold-clock-at-the-edge', 'fold.spec.ts', 'a question below the window.*390x631',
+    [['up:i.top<a-44', 'up:i.top<a']], 'its edge alone starts no clock'],
+  ['fold-band-follows-the-bars', 'fold.spec.ts', 'the line being read.*390x631',
+    [['Math.abs(this.H-this._foldH)>120', 'this.H!==this._foldH']], 'the window 60 px higher'],
+  ['fold-band-of-another-width', 'fold.spec.ts', 'the line being read.*1280x800',
+    [['this._foldW!==this.W||', '!this._foldW||']], 'a window of 1300x860'],
+  ['fold-band-of-another-height', 'fold.spec.ts', 'the line being read.*1280x800',
+    [['||Math.abs(this.H-this._foldH)>120', '']], 'a window of 1300x1000'],
+  ['fold-told-by-the-tab-that-lost', 'fold.spec.ts', 'two tabs opened at once',
+    [['localStorage.getItem("bjj_fold")===g&&', '']], 'nothing told', null, 'reader.js'],
+  ['fold-told-without-moves', 'fold.spec.ts', 'the library still on its way',
+    [['&&Xt>99', '']], 'has no moves, and counts nobody', null, 'reader.js'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

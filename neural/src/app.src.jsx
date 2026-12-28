@@ -18484,7 +18484,7 @@ class Component extends DCLogic {
         watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = watch.dataset.filmPlay = "";   // `data-film-play`: on whatever opens a film, and on nothing else (docs/SEO.md)
         watch.setAttribute("aria-label", "Play video: " + this.choiceLabel(job.card._choiceOpt));
         watch.innerHTML = '<svg viewBox="0 0 28 23" aria-hidden="true"><rect x="6" y="5.5" width="16" height="12" rx="2.5"/><path d="M12.2 8.8v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg>';   // a screen, in the picture's corner (choice-value.css)
-        media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+        media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer">';   // not draggable: a drag of the row begins on a picture too
         media.firstChild.onerror = e => { e.currentTarget.style.visibility = "hidden"; };
         media.firstChild.src = "https://i.ytimg.com/vi/" + clip.id + "/hqdefault.jpg";
         watch.addEventListener("click", e => { e.stopPropagation(); this._openChoiceWatch(clip, target, watch); });
@@ -23042,13 +23042,17 @@ class Component extends DCLogic {
   // question card is actually visible (`_landHidden()` asks the holders). An arm requested
   // before that parks in `_cwArm` and fires from `_engage`/`_tickDecision` the moment both
   // are true. The pressure itself is untouched — once engaged, the full window runs.
+  // AND IT BEGINS WHEN THE QUESTION FIRST STANDS ON THE SCREEN (v1.432.0): `q.seen`, which `_offTick` sets in the first frame that finds
+  // 44 px of the card there, its text. Where the question comes after the video (the group `moves`, fold.src.js) it lies under the window's edge as a place is
+  // reached: its 9 seconds ran out down there, and a card nobody saw was written as missed. Unseen, it has no clock, so no warning and no
+  // miss, and a move played past it is a free skip as ever; scrolled to, its whole time runs from there.
   _engage() {
     if (this._readerIntent) return;
     if (!this._engaged) { this._engaged = true; this.fx("engaged", {}); }
     this._tryArmClock();
   }
   _clockGate() {
-    return !this._landAsk && !this._readerIntent && (this._landMode !== "defense" || this._defensePressure) && !!this._engaged && !this.deckShown && !!this._landEl && !this._landHidden();
+    return !this._landAsk && !this._readerIntent && (this._landMode !== "defense" || this._defensePressure) && !!this._engaged && !this.deckShown && !!this._landEl && !this._landHidden() && (!this._landQ || !!this._landQ.seen);
   }
   _tryArmClock() {
     if (!this._cwArm || !this._clockGate()) return;
@@ -23143,7 +23147,7 @@ class Component extends DCLogic {
     const v = this._reader ? this._reader.root.getBoundingClientRect() : null;
     const top = Math.max(0, v ? v.top : 0), bot = Math.min(innerHeight, v ? v.bottom : innerHeight);
     const on = r.bottom > top + 0.5 && r.top < bot - 0.5;
-    if (!answers) return { on, all: false };
+    if (!answers) return { on, all: false, up: r.top < bot - 44 };   // up: its text, not only its edge (`q.seen`; the text ends 48 to 56 px down)
     const ans = [...(el.querySelector("[data-land-q]")?.lastElementChild?.querySelectorAll("button") || [])].filter((b) => b.getClientRects().length);
     return { on, all: ans.every((b) => { const a = b.getBoundingClientRect(); return a.top >= top - 0.5 && a.bottom <= bot + 0.5; }) };
   }
@@ -23170,7 +23174,7 @@ class Component extends DCLogic {
   _offTick() {
     const q = this._landQ, v = this._landView();
     if (!v || q.gone || v.skip) return; // SHORT5: a frame that cannot see the card never counts it as seen, nor as gone
-    if (v.on) { q.seen = true; return; }
+    if (v.on) { if (v.up) q.seen = true; return; }   // v1.432.0: an edge over the window's bottom is not a question a player has seen
     if (!q.seen) return;
     q.gone = true;
     this._declineLandQ("off_screen");
@@ -23257,7 +23261,7 @@ class Component extends DCLogic {
     // reading gesture declined it as it happened (reader.src.js readingInteraction).
     if (this._reader?.interacting) { this._declineLandQ("reading", true); return; }
     if (this._cwArm) this._tryArmClock(); // the card can become visible after engagement
-    // (SLEEP1) its gate (`_clockGate`) opens only by an engagement, the drawer shut, a card mounted or shown: a waker each, so an
+    // (SLEEP1) its gate (`_clockGate`) opens only by an engagement, the drawer shut, a card mounted, shown or scrolled to: a waker each, so an
     // arm still waiting keeps no frame going (with the drawer open it would keep the map awake as long as the drawer)
     const d = this._decision;
     if (!d || d.remaining == null || this._checkpoint) return; // Q002 lives on: the checkpoint quiz is untimed — and so is every HAND now (v1.133.0); this window times the QUESTION only
@@ -24620,10 +24624,14 @@ class Component extends DCLogic {
     // the window's bottom if that is higher, and never below the old 144. It reads the window alone, never a card, so nothing moves
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
-    let height = this.H > 500 ? this.W <= 640 ? this._phoneCatch() ? this.H < 700 ? 80 : 144 : 186
-      : Math.max(144, Math.min(Math.round(this.H / 2), this.H - NG_LIVE_ANSWER_ROOM) - own) : 64;
-    // the group `moves`: all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
-    const f = this._fold(); if (f) height = Math.max(height, this.H - f.peek - 256 - own);   // 256: that row, 224 px, and the 16 px over and under it
+    // The group `moves` keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
+    // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar.
+    const f = this._fold(); if (f && (this._foldW !== this.W || Math.abs(this.H - this._foldH) > 120)) { this._foldW = this.W; this._foldH = this.H; }
+    const H = f ? this._foldH : this.H;
+    let height = H > 500 ? this.W <= 640 ? this._phoneCatch() ? H < 700 ? 80 : 144 : 186
+      : Math.max(144, Math.min(Math.round(H / 2), H - NG_LIVE_ANSWER_ROOM) - own) : 64;
+    // ...and takes all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
+    if (f) height = Math.max(height, H - f.peek - 256 - own);   // 256: that row, 224 px, and the 16 px over and under it
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender

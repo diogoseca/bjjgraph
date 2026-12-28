@@ -52,6 +52,8 @@ MUTANTS = [
      VIDEO, CORNER, DRAG),
     ("film_small_target", CSS, "top:86px; width:44px; height:44px;", "top:86px; width:30px; height:25px;",
      VIDEO, CORNER, DRAG),
+    ("picture_dragged", APP, 'decoding="async" draggable="false" referrerpolicy', 'decoding="async" referrerpolicy',
+     VIDEO, DRAG, WATCH),
     ("film_on_the_answers", CSS, "{ top:46px; right:calc(50% - 22px); }", "{ top:86px; }",
      HIDDEN, r"film button has its own animation", r"a sweep turns each card back down"),
     ("face_dead_zone", APP, 'card.addEventListener("click", () => this.activateOption(opt, onPick, card));',

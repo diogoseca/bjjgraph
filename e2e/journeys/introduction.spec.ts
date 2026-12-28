@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { journey, collectConsoleErrors } from "../dsl"
+import { openChoiceVideo } from "../fixtures/video-cards"
 
 /**
  * THE INTRODUCTION IN THE BROWSER (v1.430.0): neural/src/intro.src.js and its three tellings. What is drawn, kept and counted is
@@ -354,6 +355,16 @@ test.describe("on a phone", () => {
     await arrive(page, "/", "map"); await title(page, TITLES.map[0]); await press(page, GO.map[1]); await title(page, TITLES.map[1])
     for (const height of [691, 560]) { await page.setViewportSize({ width: 390, height }); await page.waitForTimeout(400); await expect(page.locator("#ng-intro"), "390 x " + height).toHaveCount(1) }
     await page.setViewportSize({ width: 631, height: 390 }); await givenBack(page); expect(await sent(page)).toEqual(["drawn", "step 1", "left 2 resized"]); expect(await key(page)).toMatchObject({ d: 1 })
+  })
+
+  test("a film opened from a card of a story is closed by its X, and Escape closes the film first, the story after", async ({ page }) => {
+    await arrive(page, "/", "light"); for (const n of [1, 2]) { await title(page, TITLES.light[n - 1]); await press(page, GO.light[n]) }
+    await title(page, TITLES.light[2]); await press(page, ".ngi-side:nth-child(1)"); await title(page, TITLES.light[3])
+    const film = page.locator(".ng-video-theater"), move = await page.evaluate(() => { const a = (window as W).__neural; return a._optList.find((o: any) => !o.threat).node.t }), still = async () => page.evaluate(async () => { const d = document.querySelector(".ng-video-theater"); if (d) await Promise.all(d.getAnimations().map((a) => a.finished)) })
+    await onScreen(page, "4"); await expect.poll(() => page.evaluate((move) => { const e = document.querySelector(`[data-tech="${move}"] [data-choice-media]`)!, r = e.getBoundingClientRect(); return e.contains(document.elementFromPoint(r.left + 20, r.top + 20)) }, move), { message: "premise: the hand stands", timeout: 15_000 }).toBe(true)
+    await openChoiceVideo(page, move); await still(); await press(page, ".ng-video-theater .ngClipX"); await expect(film, "its X closes it").toHaveCount(0); await title(page, TITLES.light[3])
+    await press(page, `[data-tech="${move}"] [data-film-play]`); await expect(film).toHaveCount(1); await still(); await page.keyboard.press("Escape")
+    await expect(film, "Escape closes the film").toHaveCount(0); await expect(page.locator("#ng-intro"), "...and the story stays").toHaveCount(1); await page.keyboard.press("Escape"); await givenBack(page)
   })
 
   test("what was played in the story is no reason to end it, and what was played elsewhere since is", async ({ page }) => {

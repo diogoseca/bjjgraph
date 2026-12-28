@@ -301,11 +301,29 @@ for (const region of ["poster", "statistics", "border"] as const) {
 
 test("dragging the hand across a card never commits or opens its video", async ({ page }) => {
   await boot(page)
-  const before = await state(page), r = (await page.locator(`${CARD} .ngchoice-title`).boundingBox())!
-  await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2)
-  await page.mouse.down()
-  await page.mouse.move(r.x + r.width / 2 - 45, r.y + r.height / 2, { steps: 8 })
-  await page.mouse.up()
-  expect(await state(page)).toEqual(before)
-  await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+  const before = await state(page), left = () => page.evaluate(() => (window as any).__neural.optionsRef.current.scrollLeft)
+  // from the title and from the middle of the picture: a browser drags an image itself, and the row stopped there after some 30 px
+  await page.locator(`${CARD} [data-choice-media] img`).evaluate(async (i: HTMLImageElement) => { i.onerror = null; i.src = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360"><rect width="480" height="360" fill="#345"/></svg>'); await i.decode() })   // (the harness serves no pictures)
+  for (const part of [".ngchoice-title", "[data-choice-media]"]) {
+    const r = (await page.locator(`${CARD} ${part}`).boundingBox())!, was = await left()
+    await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2)
+    await page.mouse.down()
+    await page.mouse.move(r.x + r.width / 2 - 120, r.y + r.height / 2, { steps: 12 })
+    await page.mouse.up()
+    expect(await state(page), part).toEqual(before)
+    await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+    await expect.poll(async () => await left() - was, { message: part + ": the row follows the hand all the way" }).toBeGreaterThan(100)
+    await page.evaluate(() => { (window as any).__neural.optionsRef.current.scrollLeft = 0 })
+  }
+})
+
+test.describe("by touch", () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 631 } })
+  test("a tap on the film's button opens the film, and one on the picture plays the move", async ({ page }) => {
+    await boot(page); const before = await state(page), tap = async (sel: string) => { const r = (await page.locator(sel).boundingBox())!; await page.touchscreen.tap(r.x + r.width / 2, r.y + r.height / 2) }
+    await page.locator(CARD).evaluate(card => card.scrollIntoView({ inline: "start", block: "nearest" })); await tap(`${CARD} [data-choice-watch]`)
+    await expect(page.locator(".ng-video-theater")).toHaveCount(1); expect(await state(page), "no move was played").toEqual(before)
+    await page.locator(".ng-video-theater").evaluate(async d => { await Promise.all(d.getAnimations().map(a => a.finished)) }); await tap(".ng-video-theater .ngClipX"); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+    await tap(`${CARD} [data-choice-media]`); expect((await state(page)).commits, "the picture plays the move").toBe(before.commits + 1); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+  })
 })

@@ -411,8 +411,8 @@ catch covers only its question; native Moves remain separate and untimed. U37: t
 next-step overlay inside a video player.
 
 The clock times the QUESTION, never the hand (v1.133.0). `decisionSec` (the "Answer time" slider, 5–15s, flat) arms when the player presses **Answer for Points**
-(`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), on arrival
-once the player has engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
+(`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), once
+44px of it show and the player engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
 3…2…1" in the announcer). Expiry (`_expireLandQ`) reveals the answer as a MISS — correct option
 highlighted, a failed SRS review, −4% and momentum broken (a later card: its smaller step) — and
 the hand stays

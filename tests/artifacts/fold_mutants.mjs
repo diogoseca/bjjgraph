@@ -1,7 +1,7 @@
 // Mutants of the space above the moves (v1.432.0): each is applied to a copy of neural/src and tests/fold.test.mjs is run on it. A mutant is
 // killed only if the test it NAMES is red; the copy unchanged must be green.
 //   node tests/artifacts/fold_mutants.mjs [words of a name]     (two at a time; nothing in the tree is touched)
-// What the reader does with the pick has its rows in fold_journey_mutants.mjs, which need a browser.
+// What the reader does with the pick has its rows in neural_app_mutants.mjs (`fold-*`), which need a browser.
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -29,10 +29,10 @@ const M = [
   ["any value but today is the new page", 4, APP, 'this._foldG === "moves" &&', '(this._foldG ?? "today") !== "today" &&'],
   ["a look link is kept", 5, DRAW, "if (look) return look[1];", 'if (look) { s.setItem("bjj_fold", look[1]); return look[1]; }'],
   ["a look link is ignored on a drawn device", 5, DRAW, "if (look) return look[1];", 'if (look && !s.getItem("bjj_fold")) return look[1];'],
-  ["the video peeks out more", 6, APP, "this.H - f.peek -", "this.H - 2 * f.peek -"],
+  ["the video peeks out more", 6, APP, "height, H - f.peek -", "height, H - 2 * f.peek -"],
   ["the moves are taken for lower than they are", 6, APP, "- 256 - own);", "- 224 - own);"],
   ["the top of the map is forgotten", 6, APP, "- 256 - own);", "- 256);"],
-  ["less map than today in a low window", 6, APP, "height = Math.max(height, this.H - f.peek", "height = Math.min(1e9, this.H - f.peek"],
+  ["less map than today in a low window", 6, APP, "height = Math.max(height, H - f.peek", "height = Math.min(1e9, H - f.peek"],
   ["a low window gets it too", 6, APP, 'this._foldG === "moves" && this.H > 500 &&', 'this._foldG === "moves" &&'],
   ["a live catch loses its first screen", 6, APP, ' && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[', " && NG_FOLD["],
   ["everybody gets it", 6, APP, 'this._foldG === "moves" && this.H', "this.H"],

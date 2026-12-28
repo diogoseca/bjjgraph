@@ -256,7 +256,7 @@ was) or `moves` (a larger map, the current video at the window's lower edge, the
 
 | Event | When |
 |-------|------|
-| `neural_fold_drawn` | Once per device, as the first hand of that first page stands. `group`; `how`: always `auto`; `loaded`: the library was there already; false means the event waited in the page's queue and is lost if the page closes first |
+| `neural_fold_drawn` | Once per device, as the first hand of that first page stands. Two tabs opened at once: only one whose group the device kept. `group`; `how`: always `auto`; `loaded`: the library was there already; false means the event waited in the page's queue and is lost if the page closes first |
 
 **In PostHog's Experiments** the exposure event is `neural_fold_drawn` with the filters `how` = `auto` and `loaded` = true: those draws, and no
 others, carry `$feature/fold: <group>` (baseline `today`). What the groups are compared by are events that were there before: `neural_move_picked` (the
