@@ -247,6 +247,8 @@ export const controls = [
     [['et(g,o);for(let l of g){let{', 'for(let l of g)l.u=l.s;for(let l of g){let{']], 'two marks touch', null, 'edge-line.js'],
   ['edge-under-the-drawer', 'edge-line.spec.ts', "1280x800, the drawer open: the map's left edge",
     [['z=t._paneLayout(!0).left', 'z=0']], 'one line, beside the drawer', null, 'edge-line.js'],
+  ['edge-marks-on-the-first-moves-line', 'edge-line.spec.ts', '390x691, a newcomer: no mark stands on the line',
+    [[':l>12&&J(e)}', ':l>12&&!e.el.matches(".ng-start-line")&&J(e)}']], 'no mark on the line, and none touches it', null, 'edge-line.js'],
   ['edge-slides-under-reduced-motion', 'edge-line.spec.ts', '390x691, reduced motion: a mark never slides',
     [['(t._reducedMotion()?1:1-Math.exp(-14*', '(0?1:1-Math.exp(-14*']], 'px between two frames of one camera', null, 'edge-line.js'],
   // WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1, `_plays`): every listed move lit again, dealt or not. (Seven more of the source,
