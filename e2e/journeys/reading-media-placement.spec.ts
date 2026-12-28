@@ -288,8 +288,7 @@ test('same-seat hydration retains the host; a role change retires it', async ({ 
 // phone order): U52 b puts the question straight after Moves, and the current card follows its backs.
 // #346's review, finding 3 (reproduced before the fix: a 19px jump at 1,024, 1,100 and 1,151px). With Moves closed the asking line
 // is not in the Moves band, so the film started on the question, which opens downward. v1.435.0: the film is over the question, so the page scrolls to the
-// opened card and the film keeps its place on the page. Control: film-ask-step-without-moves
-// (tests/artifacts/article_sections_mutants.mjs).
+// opened card and the film keeps its place on the page. (Its control, film-ask-step-without-moves, went with the film beside the question.)
 test('#346 review, finding 3: with Moves closed, taking the question up moves the film nowhere (1100x900)', async ({ page }) => {
   await page.setViewportSize({ width: 1100, height: 900 })
   const j = journey(page)

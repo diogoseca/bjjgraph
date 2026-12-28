@@ -477,8 +477,8 @@ for (const [width, label, offset] of [[720, 'just under', 2], [720, 'clipped by'
 
 // DASH-R4 (review finding 1): at the arrival the stage (node band, Moves, the question) owns the reader's top. Opening
 // Explore at 1152 flips the film from beside the question to above it and shortens the stage; on R3 the place anchor
-// then scrolled the reader 53px and pulled the Moves row over the current node. VIDEO1 intentionally moves the
-// question to a 6px painted gap as the free pane narrows; the reader and Moves must still hold their place.
+// then scrolled the reader 53px and pulled the Moves row over the current node. Since v1.435.0
+// the film is over the question at every width, one step from both; the reader and Moves must still hold their place.
 // responsive-ask-gap-doubled kills the replacement gap assertions here and in article-sections.spec.ts.
 test('U59 c: at 1152x900 opening Explore at the arrival keeps the reader and Moves anchored', async ({ page }) => {
   const j = await boot(page, 1152, 900)

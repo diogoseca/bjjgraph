@@ -294,7 +294,7 @@ const mutants = [
   ['d352-film-over-pin', 'reading-media-placement.spec.ts', '390px a film chunk landing after 2.6s', s => replace(s, 'homeMedia = homeMedia && !pin.hid && this.media === pin.film && h <= pin.mh;', 'homeMedia = homeMedia;')],
   ['d352-ready-before-layout', 'systems-surface.spec.ts', 'D-352: a reference page says ready only once', s => replace(s, '      // out of the game\'s header row; a frame later, a click aimed at "ready" hit the map instead.\n      this.layoutNow();\n', '      // out of the game\'s header row; a frame later, a click aimed at "ready" hit the map instead.\n')],
   ['d352-home-clamp-lost', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'event.key === "Home" ? up :', 'event.key === "Home" ? start :')],
-  ['d352-hand-after-questions', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);', 'if (key === "hand") this.gameSections[1].card.after(el); else home.before(el);')],
+  ['d352-hand-after-questions', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);', 'if (key === "hand") home.after(el); else home.before(el);')],
   // D-353 (Delta 7 B1): a play settles the pin, as grading does.
   ['d353-play-keeps-pin', 'defending-landing.spec.ts', 'D-353: playing the pinned film', s => replace(s, '      if (name === "expandClip") this._readerPin = null;\n', '')],
   // D-368 (layout C) invariants. A: the video card column-wide in the Videos section, lifted above Moves (the
@@ -383,9 +383,10 @@ const mutants = [
   // Closing a tile re-sorts the tiles before it, which is the one thing a close must not do.
   ['columns-close-reorders', 'article-dashboard.spec.ts', 'closing a tile moves nothing', s => replace(s, 'body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held;', 'body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held; if (!shown && !held) this.body.prepend(this.body.lastElementChild);')],
   // The block first in the source, not the one nearest the reader's top: the source order no longer runs down the page.
-  ['line-dom-first', 'article-dashboard.spec.ts', 'opening Explore keeps the line', s => replace(s, 'return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line;', 'return y >= top - 0.5 && !line ? (was = this.heldY = y, e) : line;')],
+  ['line-dom-first', 'article-dashboard.spec.ts', 'opening Explore (keeps the line|holds the place)', s => replace(s, 'return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line;', 'return y >= top - 0.5 && !line ? (was = this.heldY = y, e) : line;')],
   // The anchor on the grid's width again: the grid stands still through most of a slide while the stage grows.
-  ['line-keyed-on-grid', 'article-dashboard.spec.ts', 'at 1152x900 opening Explore keeps the line', s => replace(s, '(this.gridW = free.width)', '(this.gridW = grid)')],
+  // RETIRED (v1.435.0): line-keyed-on-grid. The video is as wide as the grid and stands over the text, so where the grid stands still nothing under it
+  // moves either; only the page of a live catch or a story, with the video beside the question, still tells the two apart.
   // U97 b: the index back at 1,152, and never.
   ['index-from-1152', 'article-order.spec.ts', 'U97 at 1349px', s => replace(s, 'free.width >= 1350', 'free.width >= 1152')],
   ['index-never', 'article-order.spec.ts', 'U97 at 1350px', s => replace(s, 'free.width >= 1350', 'free.width >= 1e4')],
@@ -504,7 +505,8 @@ const mutants = [
   // #346's review (v1.252.1). Finding 2: a tile sortColumns skips keeps neither of its column styles.
   // RETIRED (U131 b2, HIDESEC2): closed-tile-keeps-column-margin. Its journey (#346 finding 2) is retired with the Hidden sections fold it measured.
   // Finding 3: with Moves closed the film starts on the question.
-  ['film-ask-step-without-moves', 'reading-media-placement.spec.ts', 'finding 3', s => replace(s, '(showHand && askStep != null ? step + 3 : 0)', '(askStep != null ? step + 3 : 0)')],
+  // RETIRED (v1.435.0): film-ask-step-without-moves and tease-drop-moves-closed. Both are about the video beside the question, which only a live catch and
+  // a story still have, on a computer: with the moves closed there, nothing holds the video's height at the press. UNGUARDED.
   // v1.253.0 (owner, 2026-11-09): the one-line tease spans the choices row, and the film keeps its place under it as the question opens.
   ['tease-column-width', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'asking ? column ? showHand ? grid : column :', 'asking ? column ? column :')],
   // RETIRED (v1.435.0): tease-drop-lost, tease-drop-asking-only. The film stands over the question now, so no tease line drops it; the drop is left
@@ -527,7 +529,6 @@ const mutants = [
   // v1.263.1 (CARDWIDTH): the 70 beside the index went with the right-lane rule (Previous is on its own side), so the guard is the
   // 22 floor for both arrows now; retargeted onto it.
   ['prev-climbs-over-choices', 'deck-arrows-index.spec.ts', 'Previous stays on the face', s => replace(s, 'Math.max(22, Math.min(cardHeight - 22, middle))', 'Math.min(cardHeight - 22, middle)')],
-  ['tease-drop-moves-closed', 'tease-width.spec.ts', 'Moves closed', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = showCard && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;')],
   // #354's review, round 7 (finding 1): a closed control only ever opens, and the parts' look is painted on every layout pass.
   // BGCLOSE (v1.294.0): retargeted. `toggle` no longer asks restoreLanding (gone); the rule it pins is unchanged: it only ever opens.
   ['stale-label-turns-off', 'index-reveal.spec.ts', 'never turns the card layer off', s => replace(s, 'if (!this.on(part)) a.setLayer(part, true, "reader");\n    else { this.sync(); return; }', 'a.setLayer(part, !this.on(part), "reader");')],
