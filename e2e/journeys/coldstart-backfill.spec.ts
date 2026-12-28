@@ -170,6 +170,7 @@ test("cold start: the deck payload landing mid-turn gives the CURRENT state its 
   // canvas hit-tests above it, and a keyboard-driven assertion masks that entirely).
   await cardSettled(page);
   // U47 d: the backfilled question asks first; Answer for Points, where it sits, shows its answers.
+  await j.scrollTo("[data-land-ask-go]"); // v1.435.0: it asks under the film, below the first screen
   await j.clickByMouse("[data-land-ask-go]", "the backfilled question's Answer for Points");
   await j.tapGuardSettled(); // the double-tap guard: a deliberate answer comes after it
   await cardSettled(page);

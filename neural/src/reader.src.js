@@ -1854,12 +1854,14 @@ class Reader {
       // (`evened`), or the right one goes down alone (303px) and the tiles after it change sides. Asked once, here: a player who
       // starts to scroll a second later has seen the board as it is.
       // v1.435.0: with a tall video over the question the article is being read before its head has reached the top, and the pane, opening, shrank
-      // the video and took the text up with it (207px at 1152): there its upper third is where the hold begins.
+      // the video and took the text up with it (207px at 1152): there its upper third is where the hold begins. And A QUESTION TAKEN UP IS BEING
+      // READ AS SOON AS ITS HEAD STANDS IN THE PANE (`open`): the same shrinking video took it up by 34px at 1440, and a video that came late, over
+      // it, took it 600px down, out of the window. It is the line then: it is the first thing in the pane that is read.
       const fold = !!a._fold?.();
       const now = performance.now(); if (this.late === 1) this.late = (this.evened = rect(art).top < innerHeight / 3) && now + 1500;
-      const late = now < this.late;
-      keep = (this.gridW - (this.gridW = free.width) || late) && (late || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
-        ? (was = this.heldY, this.held) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
+      const late = now < this.late, qa = fold && a._landQ && !a._landAsk && a._landEl, qy = qa?.offsetWidth ? rect(qa).top : -1, open = qy >= top && qy < innerHeight;
+      keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && (late || open || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
+        ? (was = this.heldY, this.held) : open ? (was = this.heldY = qy, qa) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
       style(art, "--article-width", grid);
       // Owner (2026-11-06, replacing U59 c's rows and U65 b's pairing): two columns, "never a big gap following the
       // previous section". In reading order each open tile goes to the column that is shorter now, and a tie goes left.
@@ -1963,7 +1965,7 @@ class Reader {
         homeMedia = homeMedia && !pin.hid && this.media === (pin.film ??= this.media) && !(filmHeight() > pin.mh);
         if (!homeMedia) pin.hid = true;
       }
-      film = homeMedia;
+      this.filmed = film = homeMedia;
       if (note) homeMedia = true;
       let start = Math.max(6, showCard || showHand || homeMedia ? this.gameTop ?? 64 : 0);
       if (chrome) start += chrome.offset;

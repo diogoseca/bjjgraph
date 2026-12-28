@@ -1446,6 +1446,44 @@ export class Journey {
     return this.clickByMouse(selector, what)
   }
 
+  /** BRING ONE THING OF THE PAGE ONTO THE SCREEN THE WAY A PLAYER DOES (v1.435.0: the film and the question lie under the moves, so on most
+   *  windows both start below the first screen). By mouse the wheel, by touch a finger that drags the page up, both from a point of the reading
+   *  column that is on the screen (its cards, its question, its text; over the bare map a wheel zooms). Never `scrollIntoView`, which moves the page
+   *  without the page hearing of it. It stops as soon as the target stands whole on the screen, or its head does where it is taller, and does not wait
+   *  for anything to slide back: a press after it lands on what a player would press. Fails when the page cannot be scrolled that far. */
+  async scrollTo(selector: string, { touch = false, what = selector, air = 12 } = {}) {
+    const where = () => this.page.evaluate(([sel, air]) => {
+      const a = (window as W).__neural, el = document.querySelector(sel as string) as HTMLElement | null, r = el?.getBoundingClientRect()
+      if (!r || r.width < 1 || r.height < 1) return null
+      const low = innerHeight - (air as number), room = innerHeight * .6, by = Math.ceil(Math.min(r.bottom, r.top + room) - low)
+      // from where: the lowest point of the column that the reader owns, so the finger has the way up before it
+      const hosts = [a.optionsRef?.current, a._landEl, a._landFilmEl, a._reader?.articleEl].filter((e: Element | null) => e?.isConnected)
+      let from: { x: number; y: number } | null = null
+      for (let y = innerHeight - 24; y > 80 && !from; y -= 14) for (const fx of [.5, .4, .6, .25, .75]) {
+        const e = document.elementFromPoint(innerWidth * fx, y)
+        if (e && hosts.some((h: Element) => h.contains(e)) && !e.closest("iframe")) { from = { x: innerWidth * fx, y }; break }
+      }
+      return { by, from, top: a._reader?.root?.scrollTop ?? 0 }
+    }, [selector, air] as const)
+    for (let i = 0, last = -1; ; i++) {
+      const at = await where()
+      expect(at, `${what}: on the page`).not.toBeNull()
+      if (at!.by <= 0) return this
+      expect(at!.from, `${what}: a point of the reading column to scroll from`).not.toBeNull()
+      expect(i < 14 && at!.top !== last, `${what}: the page scrolls until it stands on the screen (${at!.by} px to go)`).toBe(true); last = at!.top
+      const { x, y } = at!.from!
+      if (touch) {
+        const c = await this.page.context().newCDPSession(this.page), up = Math.min(at!.by + 16, y - 60), n = 8   // the first px are the browser's to tell a drag from a press
+        await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] })
+        for (let k = 1; k <= n; k++) await c.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: y - up * k / n }] })
+        await this.page.waitForTimeout(120)   // held still: no throw
+        await c.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: y - up }] })
+        await c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await c.detach()
+      } else { await this.page.mouse.move(x, y); await this.page.mouse.wheel(0, Math.min(at!.by, 480)) }
+      await this.readerLayoutSettled()
+    }
+  }
+
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
     if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
