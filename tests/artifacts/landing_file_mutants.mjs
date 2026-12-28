@@ -1,6 +1,6 @@
 // Mutants of the landing's file, asked for on the way there: each is one change of app.src.jsx, run through LANDING_FILE_APP, and must turn
 // the NAMED test of tests/landing_file_ahead.test.mjs red; only that test is run on it. A neutral control runs first, on every test, and
-// must stay green. The two lines that clear a landing's request are e2e/journeys/late-film.spec.ts's.
+// must stay green. What a player sees of a landing's own request is e2e/journeys/late-film.spec.ts's.
 //   node tests/artifacts/landing_file_mutants.mjs [id ...]
 import { spawnSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -9,7 +9,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
-const Y = "a move of yours that lands", X = "a miss the opponent answers", H = "the opponent's turn", E = "the round's last move", P = "a player who shows neither", S = "in and out of a submission";
+const Y = "a move of yours that lands", X = "a miss the opponent answers", H = "the opponent's turn", E = "the round's last move", P = "a player who shows neither", S = "in and out of a submission", W = "in one place an article";
+const CLEAR = "this._readerWas = this._readerQueued; this._readerQueued = null;";
 const TO = "this._askOnTheWay(dest);\n    this.startTravel([opt.idx, dest], () => {\n      const before", LAST = "if (this._studyRoll || this.moveCount + 1 < this.maxMoves) this._askOnTheWay(dest)";
 const M = {
   control: [null, "this._askOnTheWay(actualDest);", "this._askOnTheWay(actualDest );"],
@@ -35,6 +36,11 @@ const M = {
   "entry-not-asked": [S, " this._askOnTheWay(sub.idx);", ""],
   "his-escape-not-asked": [S, "      this._askOnTheWay(idx);\n", ""],
   "your-escape-not-asked": [S, "          this._askOnTheWay(landed);\n", ""],
+  "a-landing-keeps-the-last-request": [W, CLEAR + " // the last landing's", "// the last landing's"],
+  "a-defence-keeps-the-last-request": [W, CLEAR + "   // a landing of its own", "// a landing of its own"],
+  "a-landing-waits-again": [W, CLEAR + " // the last landing's", "this._readerQueued = null; // the last landing's"],
+  "a-defence-waits-again": [W, CLEAR + "   // a landing of its own", "this._readerQueued = null;   // a landing of its own"],
+  "every-landing-waits-again": [W, "at: was?.path === p && was.t0", "at: 0"],
   "your-escape-guessed": [S, "      this.startTravel([subIdx, opt.res], () => {", "      this._askOnTheWay(opt.res);\n      this.startTravel([subIdx, opt.res], () => {"],
 };
 const ALL = readFileSync(join(ROOT, "tests/landing_file_ahead.test.mjs"), "utf8").match(/^test\(/gm).length;

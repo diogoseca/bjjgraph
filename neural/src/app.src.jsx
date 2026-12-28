@@ -19573,7 +19573,7 @@ class Component extends DCLogic {
     if (!tx) return;
     const full = tx.dataset.full || (tx.dataset.full = tx.textContent);
     tx.textContent = full;
-    const max = (this.isMobile() && innerHeight >= 700 && !qt.closest("[data-land-row]") ? 2 : 1) * parseFloat(getComputedStyle(qt).lineHeight) + 1;
+    const max = (this.isMobile() && innerHeight >= 700 && !qt.closest("[data-land-ask=row]") ? 2 : 1) * parseFloat(getComputedStyle(qt).lineHeight) + 1;
     if (qt.getBoundingClientRect().height <= max) return;
     let lo = 0, hi = full.length;
     while (lo < hi) {
@@ -19911,8 +19911,8 @@ class Component extends DCLogic {
     }
     // A late film/question backfill preserves the current landing's reader.
     const sameLanding = this._landIdx === node.idx;
-    // Its row has been seen without words, so it stays the row it is (below).
-    const old = sameLanding && this._landEl, waited = !!old && !old.hasAttribute("data-reader-pending") && (old.getAttribute("data-land-ask") === "wait" || old.hasAttribute("data-land-row"));
+    // Its row has been seen without words ("wait", then "row"), so it stays the row it is (below).
+    const old = sameLanding && this._landEl, waited = !!old && !old.hasAttribute("data-reader-pending") && !!old.getAttribute("data-land-ask");
     // APTS-R4: keyboard focus on the old card or its arrows is not dropped when the next landing asks (below).
     const kept = this._landSurfaces().some((s) => s.contains(document.activeElement));
     if (sameLanding) this.clearLandCard(true, this._landFilmEl?._ngMediaRole === (this._landPerspSide(node) || this.playerRole));
@@ -20095,12 +20095,13 @@ class Component extends DCLogic {
     // A ROW THAT WAITS FOR ITS QUESTION STANDS IN THE LINE'S OWN SIZE, without words (v1.430.8). It was an ordinary empty card, and the
     // film under it went 11px down as the words came, 0.3 s after the hand. One row; a question that comes once the row has been seen is
     // cut to that row (`_fitAskLine`), also on a phone tall enough for two, and one that never comes (a deck all proven) leaves it standing.
+    // ONE MARK, THREE STATES: "wait" (no words yet), "row" (the words came into it), "" (any other quiet line). A press takes it off whole
+    // (`_landReveal`), so nothing of the row stays on the opened card: a mark of its own had left the card a bottom edge of 7px.
     if (this._landAsk && !this._landQ && (waited || wantQ && (!this.flashcards || warmKind === "pool" || /ding$/.test(this.deckStatus(key))))) {
       el.setAttribute("data-land-ask", "wait");
       el.classList.add("ng-land-deck"); (this.__ngRoot || document.body).classList.add("ng-has-land-deck");   // the step above it is a deck's (reader.src.js), as every line's
       const w = document.createElement("div"); w.setAttribute("data-land-wait", ""); w.innerHTML = '<div style="cursor:auto"><span data-land-ask-text>&nbsp;</span></div>'; el.appendChild(w);
-    }
-    if (waited) el.setAttribute("data-land-row", "");
+    } else if (waited && this._landAsk) el.setAttribute("data-land-ask", "row");
     // Ordinary landings and panic drills share question chrome. The article, film and
     // hand retain their own lifetimes and preferences.
     this._landCardChrome(el, node, key, this._landPerspSide(node));
@@ -20255,8 +20256,10 @@ class Component extends DCLogic {
     // and every way of opening no article marks it skipped, which releases the hold at once.
     // A LANDING BEGINS WITHOUT ONE (`enterLand`, `enterDefense` clear it). Until they did, two landings running in the same place shared a
     // request, so a pin the first had taken (`_readerHold`: `pin.q !== q` lifts it) held the second one's film back, its file long there.
-    const p = this._readerInitialPath || path, prev = this._readerQueued;
-    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now() };
+    // BUT ITS WAIT GOES ON from the last landing's, in the same place (`_readerWas`; `at`, where `_readerHold` starts to count): an article
+    // that is slow or never comes had its 0.8 s there, and the next hand comes at once, with a pin of its own. It was held again each time.
+    const p = this._readerInitialPath || path, prev = this._readerQueued, was = this._readerWas;
+    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now(), at: was?.path === p && was.t0 };
     this._reader?.turn();   // the last place's article never stands under this one's name (reader.src.js)
     requestAnimationFrame(() => setTimeout(() => {
       if (this.__ngDestroyed || this._readerIntent || this._reader?.interacting || request !== this._readerQueued || !request.path ||
@@ -22826,7 +22829,7 @@ class Component extends DCLogic {
     this._flushLandSkipDebt(); // a new arrival settles the previous landing's deferred verdict
     // the hand comes sorted, with its numbers (`_waitForOdds`); a staged defence deals none yet
     if (this._stagedDefense == null && this._waitForOdds(first ? 0 : 1, () => this.enterLand(first, arriving, catchArrival))) return;
-    this._readerQueued = null; // the last landing's article request goes with it, and the pin that hangs on it (`_queueReader`)
+    this._readerWas = this._readerQueued; this._readerQueued = null; // the last landing's article request goes with it, and the pin that hangs on it (`_queueReader`)
     this._prefetchLandDeck(this.currentPos); // idempotent; covers outcome landings' render window
     this._qMod = 0; // a new arrival forgives the last exchange's wrong answer
     this.fx("land", { position: pos ? pos.t : null, first: !!first });
@@ -24182,7 +24185,7 @@ class Component extends DCLogic {
     const again = () => this.enterDefense(sub.idx, catchArrival);
     if (this.waitForSubmissionChoices(sub, again) || this._waitForOdds(0, again)) return;
     this._chainEnd();   // OPP1: the drill starts here (after any wait for its choices, above): a moment he can act
-    this._readerQueued = null;   // a landing of its own (`_queueReader`)
+    this._readerWas = this._readerQueued; this._readerQueued = null;   // a landing of its own (`_queueReader`)
     this._declineLandQ("defense"); // the rush owns the screen — the landing question stands down, free
     this.clearLandCard();
     const live = this._isLiveCatch(sub, catchArrival);

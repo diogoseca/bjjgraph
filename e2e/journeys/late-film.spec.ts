@@ -22,7 +22,7 @@ import { journey } from "../dsl"
  * The film that stands still, by hand in the sources: its place left out of the held parts, or the stylesheet's rule for a held one gone →
  * "before the hand"; the question's line fitted by its observer alone on a phone → "has the line at its one row", at 390x631.
  * The row that waits: drawn as an ordinary empty card (the film 42, 11 and 22px off), or in the line's size without a deck's step above it
- * (4, 8 and 8px) → "in the same place", every "the question late"; the finished line left its two rows on a phone tall enough for them →
+ * (4, 8 and 8px) → "in the same place", every "the question late"; its mark left on the card a press opens → "as thin below as above"; the finished line left its two rows on a phone tall enough for them →
  * the same at 390x844; no row kept once nothing is left to ask → "with nothing left to ask".
  */
 const HOME = "Mount Top", MOVE = "Gift Wrap"   // it fails and leaves you in Mount; his Trap and Roll fails and does so too
@@ -86,6 +86,35 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     const s = await exchange(j, page, 0.5)
     expect([s.place, s.has], "premise: you stand in the same place, its file there").toEqual(["Mount|Top", true])
     await expect.poll(async () => { await j.advance(50); const s = await look(page); return [s.pinned, s.film] }, { message: "the second landing shows its film" }).toEqual([false, true])
+  })
+
+  test("an article that never comes holds the hand back once: the next landings in the same place show it at once, with their film", async ({ page }) => {
+    test.setTimeout(90_000)
+    const j = journey(page)
+    await logAsks(page)
+    await j.boot("/", { beforeNavigate: async () => {
+      await page.route("**/static/neural/content/*.json", (route) => route.continue())
+      await page.route((u) => /^\/(Positions|Transitions|Submissions)\//.test(u.pathname), (route) => route.abort())
+    } })
+    // how long each landing is asked to wait at the most (`_readerHold`: the ms left, on every layout)
+    await page.evaluate(() => {
+      const w = window as any, a = w.__neural, hold = a._readerHold; w.__waits = {}
+      a._readerHold = function (...x: any[]) { const ms = hold.apply(this, x), n = a.beats.filter((b: any) => b.beat === "land").length; w.__waits[n] = Math.max(w.__waits[n] || 0, Math.round(ms)); return ms }
+    })
+    const waited = (s: { lands: number }) => page.evaluate((n) => { const a = (window as any).__neural; return { wait: (window as any).__waits[n] as number, article: a._reader.root.dataset.readerReady as string } }, s.lands)
+    const handUp = () => expect.poll(async () => { await j.advance(50); return page.evaluate(() => { const h = (window as any).__neural.optionsRef.current; return !!h.querySelector("[data-tech]") && !h.hasAttribute("data-reader-pending") && getComputedStyle(h).visibility }) }, { message: "the hand is up" }).toBe("visible")
+    await j.land(HOME); await handUp()
+    const first = await waited(await look(page))
+    expect(first.article, "premise: the article does not come").not.toBe("true")
+    expect(first.wait, "premise: the first landing waits for it").toBeGreaterThan(500)
+    for (const nth of ["second", "third"]) {
+      const s = await exchange(j, page, 0.5); await handUp()
+      expect([s.place, s.has], "premise: you stand in the same place, its film's file there").toEqual(["Mount|Top", true])
+      const now = await waited(s)
+      expect(now.article, "premise: the article still does not come").not.toBe("true")
+      expect(now.wait, `the ${nth} landing there does not wait for it again`).toBe(0)
+      await expect.poll(async () => { await j.advance(50); return (await look(page)).film }, { message: `the ${nth} landing shows its film` }).toBe(true)
+    }
   })
 
   test("the file of the place you land in is asked for before you land, and no other place's", async ({ page }) => {
@@ -285,5 +314,11 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390
     expect(link.taken, "Answer for Points takes no press from the choices").toBe(0)
     expect(link.height, "and keeps its 44px").toBeGreaterThanOrEqual(44)
     if (width < 700) expect(link.over, "and ends above the film").toBeLessThanOrEqual(0.5)
+    // PRESSED, nothing of the row stays on the card: its edge below was 7px, the room the line had kept for its link
+    await j.openQuestion()
+    const card = () => page.evaluate(() => { const e = (window as any).__neural._landEl, s = getComputedStyle(e); return { asking: e.hasAttribute("data-land-ask"), answers: e.querySelectorAll("[data-land-mc-opt]").length > 1, top: s.borderTopWidth, bottom: s.borderBottomWidth } })
+    await expect.poll(async () => { await j.advance(50); const c = await card(); return [c.asking, c.answers] }, { message: "premise: the press opens the question" }).toEqual([false, true])
+    const c = await card()
+    expect(c.bottom, "the opened card's edge is as thin below as above").toBe(c.top)
   })
 })

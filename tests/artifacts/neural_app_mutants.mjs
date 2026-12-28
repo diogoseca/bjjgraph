@@ -46,7 +46,14 @@ export const controls = [
   // under another place's name. (The stylesheet's half of the held film, `--held` of reading.css, by hand: gone → "before the hand". What is
   // asked for on the way, over every dealt move: tests/artifacts/landing_file_mutants.mjs.)
   ['late-request-inherited', 'late-film.spec.ts', '390x631 the same place twice',
-    [['return;this._readerQueued=null,this._prefetchLandDeck(this.currentPos)', 'return;this._prefetchLandDeck(this.currentPos)']], 'the second landing shows its film'],
+    [['return;this._readerWas=this._readerQueued,this._readerQueued=null,this._prefetchLandDeck(this.currentPos)', 'return;this._prefetchLandDeck(this.currentPos)']], 'the second landing shows its film'],
+  ['late-hand-held-again-in-the-same-place', 'late-film.spec.ts', '390x631 an article that never comes',
+    [['&&t.t0}', '&&0}']], 'the second landing there does not wait for it again'],
+  ['late-row-mark-left-on-the-opened-card', 'late-film.spec.ts', '390x631, every frame .* the question late$',
+    [['e.style.animation="none",e.removeAttribute("data-land-ask");', 'e.style.animation="none",e.toggleAttribute("data-land-row",!!e.getAttribute("data-land-ask")),e.removeAttribute("data-land-ask");']], "the opened card's edge is as thin below as above",
+    [['.ng-landcard:is([data-land-ask=row],', '.ng-landcard:is([data-land-row],[data-land-ask=row],']]],
+  ['late-film-over-another-article', 'article-own-place.spec.ts', '390x631 a move.s landing',
+    [['=t?.pub&&t!==this.', '=t?.pub&&1!==this.']], "and the landing's film is folded away while another place's article is read", null, 'reader.js'],
   ['late-file-asked-on-arrival', 'late-film.spec.ts', '390x631 the file of the place you land in',
     [['_askOnTheWay(t,e){', '_askOnTheWay(t,e){return;']], 'asked for before the landing'],
   ['late-film-before-the-hand', 'late-film.spec.ts', '390x631, every frame .* the question in time',
@@ -58,15 +65,15 @@ export const controls = [
   ['late-row-without-a-decks-step', 'late-film.spec.ts', '390x631, every frame .* the question late$',
     [['"data-land-ask","wait"),M.classList.add("ng-land-deck"),(this.__ngRoot||document.body).classList.add("ng-has-land-deck")', '"data-land-ask","wait")']], 'every frame shows it in the same place'],
   ['late-row-grows-to-two-lines', 'late-film.spec.ts', '390x844, every frame .* the question late$',
-    [['&&!t.closest("[data-land-row]")?2:1', '?2:1']], 'every frame shows it in the same place'],
+    [['&&!t.closest("[data-land-ask=row]")?2:1', '?2:1']], 'every frame shows it in the same place'],
   ['late-row-gone-with-nothing-to-ask', 'late-film.spec.ts', '390x631, every frame .* with nothing left to ask',
     [['(o||m&&(!this.flashcards', '(m&&(!this.flashcards']], 'every frame shows it in the same place'],
   ['late-row-link-over-the-cards', 'late-film.spec.ts', '390x844, every frame .* the question late$', [], 'Answer for Points takes no press from the choices',
-    [['[data-land-row] [data-land-ask-go]{position:relative;margin:-5px -6px -23px;padding:5px 6px 23px}', '']]],
+    [['[data-land-ask=row] [data-land-ask-go]{position:relative;margin:-5px -6px -23px;padding:5px 6px 23px}', '']]],
   ['late-pin-measures-a-folded-film', 'late-film.spec.ts', '390x631 a landing held in its film.s first layout',
     [['&&!(s()>t.mh)', '&&!(s()>(t.mh??=s()))']], 'every pass after it shows the same film in the same place', null, 'reader.js'],
   ['late-film-told-by-the-article', 'late-film.spec.ts', '390x631 a move.s landing whose article opens after',
-    [['=t?.pub&&t.idx===e._landIdx,', '=!1&&t?.pub&&t.idx===e._landIdx,']], 'its film is shown over the last place\'s article', null, 'reader.js'],
+    [['=t?.pub&&t!==this.', '=!1&&t?.pub&&t!==this.']], 'its film is shown over the last place\'s article', null, 'reader.js'],
   ['late-film-not-asked-again', 'late-film.spec.ts', '390x631 a film of the place you left',
     [['t<0&&this.syncMedia()', '!1&&t<0&&this.syncMedia()']], 'the film does not show', null, 'reader.js'],
   ['late-article-of-the-last-place', 'article-own-place.spec.ts', '390x631 a move.s landing',
@@ -295,7 +302,7 @@ export const controls = [
   // U52 b: the phone's two-line cut is _fitAskLine's (the CSS clamp is gone).
   // VIDEO3's desktop one-line control lives in video_theater_mutants.json.
   ['u47-phone-trim-lost', 'covered-card.spec.ts', 'U47 d a long question is cut.*390x844',
-    [['t.textContent=s;let i=(this.isMobile()&&innerHeight>=700&&!e.closest("[data-land-row]")?2:1)', 't.textContent=s;return;let i=(this.isMobile()&&innerHeight>=700&&!e.closest("[data-land-row]")?2:1)']], 'U47 d: a long question is cut to two lines on a phone'],
+    [['t.textContent=s;let i=(this.isMobile()&&innerHeight>=700&&!e.closest("[data-land-ask=row]")?2:1)', 't.textContent=s;return;let i=(this.isMobile()&&innerHeight>=700&&!e.closest("[data-land-ask=row]")?2:1)']], 'U47 d: a long question is cut to two lines on a phone'],
   ['u47-desktop-offer-lost', 'covered-card.spec.ts', 'U47 d a long question is cut.*1440x900',
     [['u.append(b," ",x),u.addEventListener("click",()=>this._landReveal())', 'u.append(b," ",...this.isMobile()?[x]:[]),u.addEventListener("click",()=>this._landReveal())']], "Answer for Points ends the question's line"],
   ['u47-reveal-keeps-asking-face', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
@@ -306,7 +313,7 @@ export const controls = [
     [['this._armPagedLandClock()),this._updateLandDeck(),this._reader?.layoutNow(),this._dockLandCard(t)', 'this._armPagedLandClock()),this._updateLandDeck(),this._dockLandCard(t)']], 'the first queued layout moves no published answer'],
   // APTS-R4 (1): a short phone trims the asking line to ONE line, so the link is on screen at arrival at 390x631.
   ['u52b-short-phone-two-lines', 'covered-card.spec.ts', 'U52 b at 390x631 Answer for Points is on screen at arrival \\(short question\\)',
-    [['let i=(this.isMobile()&&innerHeight>=700&&!t.closest("[data-land-row]")?2:1)*parseFloat(', 'let i=2*parseFloat(']], 'U52 b at 390x631 Answer for Points is on screen and hit-testable at arrival'],
+    [['let i=(this.isMobile()&&innerHeight>=700&&!t.closest("[data-land-ask=row]")?2:1)*parseFloat(', 'let i=2*parseFloat(']], 'U52 b at 390x631 Answer for Points is on screen and hit-testable at arrival'],
   // U52 b (a) and (b): after one take-up in this tab, and with the pane open, a landing shows its card directly.
   ['u52b-opt-in-forgotten', 'covered-card.spec.ts', 'U52 b after one take-up, later landings show the full card',
     [['i||(this._landAsk=!this.deckShown&&!this._landOptedIn(),', 'i||(this._landAsk=!this.deckShown,']], 'U52 b after one take-up, later landings show the full card'],

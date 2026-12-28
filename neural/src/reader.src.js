@@ -1419,8 +1419,9 @@ class Reader {
       this.media = host; this.mediaOrigin = host.parentElement; this.mediaNext = host.nextSibling;
     }
     // Once a landing's parts are out (`pub`), its film is told by the LANDING, not by the article on show: that one can still be the last
-    // place's, where the landing's own opens after the 0.8 s, and its film passed for another place's as the hold began.
-    const q = a._readerQueued, own = q?.pub && q.idx === a._landIdx;
+    // place's, where the landing's own opens after the 0.8 s, and its film passed for another place's as the hold began. Only until a page
+    // opens (`openedFor`): over another one, opened beside the board, the film of this landing is folded away.
+    const q = a._readerQueued, own = q?.pub && q !== this.openedFor;
     const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : host._ngMediaIdx === (own ? q : hit).idx && (own || host._ngMediaRole === mediaRole));
     if (referencePath && !wants) a.pauseLandFilm();
     // D-368 (layout C, the video cards' approved A geometry): a game node's current card keeps the game's

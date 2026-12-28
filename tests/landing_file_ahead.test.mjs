@@ -169,3 +169,37 @@ test("in and out of a submission: your entry, his escape from yours, and your ow
 });
 
 test("wherever the file was asked for ahead, the landing's questions were too", () => assert.ok(pairs > 3000, `positive coverage: ${pairs} journeys`));
+
+/** The real first lines of a landing (`enterLand` or `enterDefense`, stopped right after the line that lets the last request go), the real
+ *  `_queueReader`, and the real `_readerHold` asked every 50 ms until it lets the hand out, with an article that never comes. */
+function landings(t, door, times) {
+  let T = 1000; const a = app().a, STOP = new Error("stop"), clock = t.mock.method(performance, "now", () => T), timers = t.mock.method(globalThis, "setTimeout", () => 0);
+  const kept = { raf: globalThis.requestAnimationFrame, location: globalThis.location };
+  globalThis.requestAnimationFrame = () => 0; globalThis.location = { href: "https://x.test/", origin: "https://x.test" };
+  try {
+    const el = () => { const on = new Set(); return { hasAttribute: (k) => on.has(k), toggleAttribute: (k, v) => { v ? on.add(k) : on.delete(k); }, querySelector: () => ({}) }; };
+    const sub = door === "enterDefense" && a.nodes.find((n) => n.ty === "submissions" && n.fromRole === "top" && !n.isFam), n = sub ? a.nodes[sub.pi >= 0 ? sub.pi : sub.idx] : a.nodes.find((q) => q.ty === "positions" && q.t === "Mount Top");
+    for (const k of ["_flushLandSkipDebt", "_afterFirstHand", "releaseCamera"]) a[k] = () => {};
+    Object.assign(a, { optionsRef: { current: el() }, currentPos: n.idx, playerRole: n.role, _handShown: () => true, _filmPending: () => false, _waitForOdds: () => false, waitForSubmissionChoices: () => false, rsAllowsIdx: () => true });
+    a[sub ? "_declineLandQ" : "_prefetchLandDeck"] = () => { throw STOP; };
+    const real = Component.prototype[door], path = a._articlePath(n, null), out = [];
+    const r = a._reader = { turn() {}, layout() {}, sync() {}, path, mediaHome: el(), root: { dataset: { readerReady: "false" } } };
+    for (let i = 0; i < times; i++) {
+      assert.throws(() => real.call(a, sub ? sub.idx : false), STOP, "premise: the landing got as far as its first lines");
+      a._landIdx = n.idx; a._landEl = {}; a._queueReader(n, null);
+      const since = T; while (a._readerHold(r, 390, 631) > 0) T += 50;
+      out.push({ wait: T - since, request: a._readerQueued, pin: a._readerPin?.q }); T += 6000;
+    }
+    return out;
+  } finally { clock.mock.restore(); timers.mock.restore(); Object.assign(globalThis, { requestAnimationFrame: kept.raf, location: kept.location }); }
+}
+
+test("in one place an article that never comes is waited for once, and every landing has a request of its own", (t) => {
+  for (const door of ["enterLand", "enterDefense"]) {
+    const L = landings(t, door, 3);
+    assert.equal(L[0].wait, 800, `${door}: the first landing waits its 0.8 s`);
+    assert.deepEqual(L.slice(1).map((l) => l.wait), [0, 0], `${door}: the next two show their hand at once`);
+    assert.equal(new Set(L.map((l) => l.request)).size, 3, `${door}: three landings, three requests`);
+    assert.deepEqual(L.map((l) => l.pin === l.request), [true, true, true], `${door}: each held by a pin of its own, never by the last one's`);
+  }
+});

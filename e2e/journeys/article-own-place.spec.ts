@@ -76,9 +76,13 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 631, true]] as c
     for (let i = 0; i < 60 && !(await frames(page)).n; i++) await j.advance(250)
     await looked(j, page)
     await opens(page)
+    const film = () => page.evaluate(() => { const f = (window as any).__neural._landFilmEl; return !!f?.isConnected && !f.hidden && f.getClientRects().length > 0 })
+    await expect.poll(film, { message: "premise: the landing's film is there" }).toBe(true)
     // the practice card's "Show article" asks so (master-list.src.js): no intent, no landing, the last landing's request still standing
     const path = await page.evaluate(() => { const a = (window as any).__neural, p = a._nodeUrlPath(a.nodes.findIndex((n: any) => n.ty === "positions" && n.t === "Side Control Top")); a._readArticle(p, false, false); return p })
     await expect.poll(() => now(page), { message: "an article opened beside the board shows" }).toMatchObject({ ready: "true", own: false, path, article: "visible", high: true })
+    await j.readerLayoutSettled()
+    expect(await film(), "and the landing's film is folded away while another place's article is read").toBe(false)
   })
 
   test("with the card put away: no frame shows the article of the place you left", async ({ page }) => {
