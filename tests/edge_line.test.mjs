@@ -1,5 +1,5 @@
-// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0): a dot linked to the place you stand on that is out of sight stands
-// on the edge its line leaves by; dots that would touch are one number (edge-line.src.js, a file that comes after the first hand and hangs
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0; only the ways out since v1.434.1): a move you can make from here whose dot
+// is out of sight stands on the edge its line leaves by; dots that would touch are one number (edge-line.src.js, a file that comes after the first hand and hangs
 // itself on the app; `_edge` and `pin` in app.src.jsx are its places in a frame). The real wire through the real
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
@@ -16,7 +16,9 @@
 //   names and light: a move's name over a mark · a mark reported as a name · the numbers over the light · the light at the marks, or nothing
 //     lent after it · the lights on a way as many as before, under a control, dealt anew by a drag, out and in swapped, to the true place ·
 //     a number's arrowheads after the light to its strongest dot alone
-//   a number's line: no floor (0.80 px, 0.04 to 0.10) · as strong as all its ways, whosever · no light where none has a way of this half · that light the wrong way
+//   (v1.434.1: the ways in and their numbers are gone, and with them the mutants of the two kinds in one number, of the floor under a number's line
+//   and of the way its lights run. New, each RED on 28 Dec: a mark for every linked dot, for a listed move without a card, for the places a move is
+//   played from · a number's line as strong as its strongest move alone)
 //   the graph: places not given back, nor after a frame that threw, nor size and strength · the stand-in of a held dot left behind, or
 //     made with the dot as its prototype · the press picks at the true place
 //   the boxes over the map: kept until the next frame · measured twice a frame
@@ -67,7 +69,8 @@ const SCREENS = {
   "390x691": [390, 691, [B(12, 296, 378, 520), B(11, 527, 369, 553), B(12, 569, 378, 793)]],
   "1280x800": [1280, 800, [B(360, 330, 930, 560), B(360, 575, 930, 1200)]],
 };
-const PLACES = [["side-control", "top"], ["rubber-guard", "bottom"], ["mount", "bottom"]];
+// three places whose hand is large: most of its moves are out of sight, some of them in numbers, some alone
+const PLACES = [["side-control", "top"], ["closed-guard", "bottom"], ["half-guard", "top"]];
 
 let GRAPH = null;   // the wire ingested once: every stand below has its own app on the same nodes (a frame gives their places back: tested)
 function stand(slug, role, size, more = () => {}, install = installEdgeLine) {
@@ -111,10 +114,14 @@ function region(f) {
   const seen = (X, Y) => X >= a.pane && X <= W && Y >= 0 && Y <= (X > x && X < y ? t : H);
   return { seen, x, y, t: Math.max(0, t), lines: { v: [a.pane, W, x, y], h: [0, H, Math.max(0, t)] } };
 }
+/** the ways out of the place, which alone have marks: the moves its hand deals; of a move, where it can lead, by the wire's own shares (a place it is
+ *  played from and led back to is a way in) */
+const outs = (f) => { const { a, n } = f, w = (x, y) => a._edgeW.get(x * a.nodes.length + y) > 0; return new Set(n.ty === "positions" ? a.optionsFor(n.idx, n.role).map((o) => o.idx) : a.adj[n.idx].filter((k) => w(n.idx, k) && !w(k, n.idx))); };
 /** THE RULE, on one frame: every fault it finds, in words */
 function faults(f, r) {
-  const { a } = f, g = region(f), out = [], hidden = r.linked.filter((n) => !g.seen(...r.px(n))), held = new Set(r.marks.flatMap((m) => m.of.map((q) => q.k)));
+  const { a } = f, g = region(f), out = [], mine = f.mine ||= outs(f), hidden = r.linked.filter((n) => mine.has(n.idx) && !g.seen(...r.px(n))), held = new Set(r.marks.flatMap((m) => m.of.map((q) => q.k)));
   if (!r.marks.length) return hidden.length ? ["no mark at all"] : [];
+  if ([...held].some((k) => !mine.has(k))) out.push("a mark for what is no way out");
   const said = r.marks.reduce((s, m) => s + m.count, 0); if (said !== hidden.length || hidden.some((n) => !held.has(n.idx))) out.push(`the marks stand for ${said} of ${hidden.length}`);
   r.marks.forEach((m, i) => {
     if (!(m.v ? g.lines.v : g.lines.h).some((c) => Math.abs(m.c - c) < 0.01)) out.push(`a mark on no edge (${m.v ? "x" : "y"} ${m.c})`);
@@ -123,17 +130,18 @@ function faults(f, r) {
     for (const q of r.marks.slice(i + 1)) if (touch(m, q)) out.push(`two marks touch: ${[m, q].map((z) => Object.values(z.box).map(Math.round)).join(" / ")}`);
     for (const b of a.small) if (hit(m.box, b)) out.push("a mark on a button");
     if (m.count > 1) for (const b of a.cards) if (hit(m.box, b, 0.6)) out.push("a number under a card");
-    const c = a._lastPosCand; if (c?.at && hit(m.box, c[c.at])) out.push("a mark on the place's own name");
+    // (in the frame a name comes back onto the screen with its place, nobody knows its box yet: as since v1.428.0)
+    const c = a._lastPosCand; if (c?.at && f.named && hit(m.box, c[c.at])) out.push("a mark on the place's own name");
     for (const b of a._lastNameBoxes || []) if (b.w !== "star" && hit(m.box, b)) out.push(`a mark on a name (${b.w})`);
-    for (const n of r.linked) { const [x, y] = r.px(n); if (!held.has(n.idx) && x > m.box.l && x < m.box.r && y > m.box.t && y < m.box.b) out.push("a mark over a dot that is on the screen"); }
-    if (new Set(m.of.map((q) => !!q.out)).size > 1) out.push("one number for moves of yours and others");
+    for (const n of r.linked) { const [x, y] = r.px(n); if (!held.has(n.idx) && x > m.box.l && x < m.box.r && y > m.box.t && y < m.box.b && x > a.pane && x < f.W && y > 0 && !a.cards.some((b) => x > b.l && x < b.r && y > b.t)) out.push("a mark over a dot that is on the screen"); }
   });
+  f.named = !!a._lastPosCand?.at;
   return out;
 }
 const tally = (all) => Object.entries(all.reduce((m, s) => ((m[s.replace(/-?\d+(\.\d+)?/g, "#")] ??= [0, s])[0]++, m), {})).map(([, [n, s]]) => `${n}x ${s}`);
 
 for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
-  test(`${size}, ${slug} ${role}: at rest one line of marks on each edge, every dot out of sight counted once`, () => {
+  test(`${size}, ${slug} ${role}: at rest one line of marks on each edge, every move out of sight counted once, nothing else`, () => {
     const f = stand(slug, role, size), r = f.rest();
     assert.ok(r.marks.length > 2 && r.marks.some((m) => m.count > 1), "premise: dots are out of sight here, and some share a number");
     assert.deepEqual(tally(faults(f, r)), []);
@@ -156,25 +164,45 @@ test("a dot on the visible map is where it is, and only a dot out of sight is he
 test("your likeliest move there keeps a dot of its own", () => {
   let looked = 0;   // (Rubber Guard, bottom, on a phone: every move its hand deals is on the screen)
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of [...PLACES, ["closed-guard", "bottom"], ["half-guard", "top"]]) {
-    const f = stand(slug, role, size), r = f.rest(), lines = new Map(); for (const m of r.marks) for (const q of m.of) if (q.out) { const k = `${m.v} ${m.c} ${m.id}`, b = lines.get(k); if (!b || q.w > b.w) lines.set(k, { w: q.w, count: m.count }); }
+    const f = stand(slug, role, size), r = f.rest(), lines = new Map(); for (const m of r.marks) for (const q of m.of) { const k = `${m.v} ${m.c} ${m.id}`, b = lines.get(k); if (!b || q.w > b.w) lines.set(k, { w: q.w, count: m.count }); }
     looked += lines.size;
     for (const [k, b] of lines) assert.equal(b.count, 1, `${size} ${slug}: on the line ${k} the likeliest move shares a number`);
   }
   assert.ok(looked > 25, `premise: ${looked} lines hold moves of yours`);
 });
-test("a move of yours is one the hand deals, on every edge; a listed move without a card stands with the rest, and counts there", () => {
-  // (Triangle Escape Position, bottom: five moves listed, one card. The wire's own shares say what is listed, the hand what is dealt)
-  let dealt = 0, listed = 0; const bad = [];
-  for (const size of Object.keys(SCREENS)) for (const [slug, role] of [...PLACES, ["triangle-escape-position", "bottom"], ["closed-guard", "bottom"], ["half-guard", "top"]]) {
-    const f = stand(slug, role, size), { a, n } = f, hand = new Set(a.optionsFor(n.idx, role).map((o) => o.idx)); f.a.cam.vw /= 2.5; const r = f.rest(); assert.ok(hand.size, `premise: ${slug} has a hand`);
-    for (const m of r.marks) for (const q of m.of) { const card = hand.has(q.k), share = a._edgeW.get(n.idx * a.nodes.length + q.k) > 0; if (card) dealt++; else if (share) listed++;
-      if (!!m.out !== card) bad.push(`${size} ${slug}: ${a.nodes[q.k].t}, ${card ? "a card" : share ? "listed, no card" : "no move from here"}, stands with ${m.out ? "yours" : "the rest"}`); }
+test("only a move the hand deals has a mark, on every edge: none for a way in, nor for a listed move without a card", () => {
+  // (Triangle Escape Position, bottom: five moves listed, one card. The wire's own shares say what is listed, the hand what is dealt. Until v1.434.1 the two
+  // others had a number too, outlined: read as moves you can make, and in the way of those)
+  let dealt = 0, listed = 0, into = 0; const bad = [];
+  for (const size of Object.keys(SCREENS)) for (const [slug, role] of [...PLACES, ["triangle-escape-position", "bottom"], ["mount", "bottom"], ["back-control", "bottom"]]) {
+    const f = stand(slug, role, size), { a, n } = f, hand = new Set(a.optionsFor(n.idx, role).map((o) => o.idx)); f.a.cam.vw /= 2.5; const r = f.rest(), g = region(f); assert.ok(hand.size, `premise: ${slug} has a hand`);
+    for (const q of r.linked.filter((q) => !g.seen(...r.px(q)))) { const card = hand.has(q.idx), share = a._edgeW.get(n.idx * a.nodes.length + q.idx) > 0; if (card) dealt++; else if (share) listed++; else into++;
+      if (a._pins.has(q.idx) !== card) bad.push(`${size} ${slug}: ${q.t}, ${card ? "a card, without a mark" : share ? "listed without a card, and a mark" : "no move from here, and a mark"}`); }
   }
-  assert.ok(dealt > 60 && listed > 20, `premise: ${dealt} dealt and ${listed} listed without a card are out of sight`); assert.deepEqual(tally(bad), []);
+  assert.ok(dealt > 60 && listed > 20 && into > 500, `premise: ${dealt} dealt, ${listed} listed without a card and ${into} others are out of sight`); assert.deepEqual(tally(bad), []);
+});
+test("a way in keeps its line to its own dot off the screen, its strength and its lights, as in a map without marks", () => {
+  let into = 0; const bad = [];
+  // (Rubber Guard, bottom: on a phone every move of its hand is on the screen, so nothing at all is held there)
+  for (const size of Object.keys(SCREENS)) for (const [slug, role] of [...PLACES, ["rubber-guard", "bottom"], ["mount", "bottom"]]) {
+    const [f, g] = [installEdgeLine, () => {}].map((install) => stand(slug, role, size, undefined, install)), mine = outs(f), see = region(f), r = f.rest(); g.rest();
+    const said = (z) => { const { a } = z, ends = z.map.filter((d) => d.op === "stroke" && d.style?.ends); return (q) => { const L = ends.find((d) => Math.hypot(d.path[1][0] - q.x, d.path[1][1] - a._LY(q)) < 1e-6), w = a._ways.find((w) => w.n.idx === q.idx); return JSON.stringify([L && [L.width, L.style.stops], w && [w.x, w.y, w.k, w.r]]); }; }, [one, two] = [said(f), said(g)];
+    for (const q of r.linked.filter((q) => !mine.has(q.idx) && !see.seen(...r.px(q)))) { into++; if (one(q) !== two(q) || !one(q).startsWith("[[")) bad.push(`${size} ${slug}: ${q.t}: ${one(q)}, without marks ${two(q)}`); }
+  }
+  assert.ok(into > 500, `premise: ${into} of them out of sight`); assert.deepEqual(tally(bad), []);
+});
+test("on a move's own page the marks are for where it leads, and for no place it is played from", () => {
+  let held = 0, from = 0, pages = 0; const bad = [];
+  for (const size of Object.keys(SCREENS)) {
+    const f = stand("side-control", "top", size, (a) => { a.ctx = blank(); }), { a } = f, moves = a.nodes.filter((q) => q.ty !== "positions" && a._rulesetMask()[q.idx] && a.adj[q.idx].length > 3).filter((_, i) => i % 40 === 0);
+    for (const n of moves) { Object.assign(a, { focusIdx: n.idx }); f.n = n; f.mine = null; a.cam = { ...a.cam, cx: n.x, cy: n.y + (f.H - a.cards[0].t) / 2 * a.cam.vw / f.W }; for (let i = 0; i < 6; i++) f.frame(0.4); const r = f.frame(0.4), see = region(f); pages++;
+      held += a._pins.size; from += r.linked.filter((q) => !outs(f).has(q.idx) && !see.seen(...r.px(q))).length; bad.push(...faults(f, r).map((s) => `${size} ${n.t}: ${s}`)); }
+  }
+  assert.ok(pages > 60 && held > 30 && from > 20, `premise: ${pages} pages, ${held} landings held, ${from} others out of sight`); assert.deepEqual(tally(bad), []);
 });
 test("the graph's own places are given back, also after a frame that failed", () => {
   const f = stand("side-control", "top", "390x631"), { a } = f, at = () => a.nodes.map((n) => [n.x, n.y, n.r, n.rep, n.rSite, n.pin || 0, n.was || 0]), was = at(); f.rest();
-  assert.ok(a._pins.size > 20, "premise: dots are held"); assert.deepEqual(at(), was);
+  assert.ok(a._pins.size > 10, `premise: ${a._pins.size} dots are held`); assert.deepEqual(at(), was);
   const draw = a._drawLight; a._drawLight = () => { throw Error("a frame that fails"); }; assert.throws(() => f.frame(), /a frame that fails/); a._drawLight = draw; f.frame();
   assert.deepEqual(at(), was);
 });
@@ -194,34 +222,25 @@ test("after a landing a number's arrowheads wait for the last light on its line,
   let under = 0, whole = 0;
   for (let t = 0; t < 1.05; t += 0.02) {
     a.now = 20 + t; lights.length = f.map.length = 0; a.draw(); const fills = lights.filter((d) => d.op === "fill"); assert.equal(fills.length, a._ways.length);
-    a._ways.forEach((w, i) => { const m = a._pins.get(w.n.idx); if (!m?.out || m.of.length < 2 || !fills[i].path.length) return; const ink = +/,\s*([\d.e-]+)\)$/.exec(fills[i].style)[1], on = a.ripples.filter((r) => m.of.some((q) => q.k === r.b));
+    a._ways.forEach((w, i) => { const m = a._pins.get(w.n.idx); if (!m?.of[1] || !fills[i].path.length) return; const ink = +/,\s*([\d.e-]+)\)$/.exec(fills[i].style)[1], on = a.ripples.filter((r) => m.of.some((q) => q.k === r.b));
       assert.ok(on.length === m.of.length, "premise: a light to each of its dots"); const run = on.filter((r) => a.now < r.t0 + r.dur - 1e-9).length;
       if (run && t > 0.6) under++; if (run) assert.equal(ink, 0, `${run} of ${on.length} lights on the line of ${m.of.length} at ${t.toFixed(2)} s, and arrowheads`); else if (t > 1.01 && ink > 0.3) whole++; });
   }
   assert.ok(under > 2 && whole, `premise: read with a light still under way after 0.6 s (${under}), and whole in the end (${whole})`);
 });
-test("a number's line stands for all its ways: plainly seen, at rest and in a drag, never brighter than yours, and with lights that run the way they lead", () => {
-  // (1440x900 and 390x691; the strength is the line's own: its width in px and the ink at its two ends. Which way, by the graph's data: a way of your half first; else what
-  // most of them do on the place's other half or in your list, a move that runs both ways being a move from here; else none, and no light says one)
-  const WIDE = [1440, 900, [B(277, 420, 1244, 640), B(277, 650, 1244, 1200)]]; let seen = 0, side = 0, bare = 0; const bad = [];
-  for (const size of [WIDE, "390x691"]) for (const [slug, role] of [...PLACES, ["triangle-escape-position", "bottom"], ["standing-position", "top"], ["closed-guard", "top"]]) {
-    const lights = [], f = stand(slug, role, size, (a) => { a._wayG = recorder(lights); }), { a, n } = f, NN = a.nodes.length, E = (x, y) => a._edgeW.get(x * NN + y) > 0, where = `${f.W} ${slug}`; f.rest();
-    const line = (m) => { const x = (m.x - f.W / 2) * a.cam.vw / f.W + a.cam.cx, y = (m.y - f.H / 2) * a.cam.vw / f.W + a.cam.cy, d = f.map.find((d) => d.op === "stroke" && d.style?.ends && Math.hypot(d.path[1][0] - x, d.path[1][1] - y) < 1e-6); return d && [d.width * f.W / a.cam.vw, ...d.style.stops]; };
-    const strong = (r, what) => { const all = r.marks.filter((m) => m.count > 1).map((m) => [m, line(m)]), best = Math.max(...f.map.filter((d) => d.op === "stroke" && d.style?.ends).map((d) => d.style.stops[1]));
-      for (const [m, L] of all) { if (!L || L[0] < 1.3 || L[1] < 0.06 || L[2] < 0.2) bad.push(`${where}, ${what}: the line of ${m.count} is ${L?.map((v) => v.toFixed(2)).join(" / ")}`);
-        if (!m.out && L) { if (L[2] >= best) bad.push(`${where}, ${what}: the line of ${m.count} others is the brightest`); for (const [q, Q] of all) if (q.out && Q && Q[2] < L[2]) bad.push(`${where}, ${what}: ${m.count} others outshine your ${q.count}`); } } return all.length; };
-    const home = { ...a.cam }; seen += strong(f.frame(), "at rest");
-    for (let i = 0; i < 40; i++) { const u = i / 40 * 6.283; a.cam.cx += Math.cos(u) * 12 * home.vw / f.W; a.cam.cy += Math.sin(2 * u) * 5 * home.vw / f.W; strong(f.frame(), "in a drag"); }
-    a.cam = home; const r = f.rest(), numbers = r.marks.filter((m) => m.count > 1), lit = new Set(); a.now += 20; a.startLandRipple(n.idx, a.optionsFor(n.idx, role).map((o) => o.idx)); const t0 = a.now;
-    for (let t = 0; t <= 1.001; t += 0.04) { a.now = t0 + t; lights.length = 0; a.draw(); const fills = lights.filter((d) => d.op === "fill"); a._ways.forEach((w, i) => { if (fills[i].path.length && +/,\s*([\d.e-]+)\)$/.exec(fills[i].style)[1] > 0.4) lit.add(w.n.idx); }); }
-    if (slug === "side-control") side += numbers.length;
-    for (const m of numbers) {
-      const other = m.of.map(({ k }) => (E(n.pi, k) || E(n.idx, k) ? 1 : E(k, n.pi) ? -1 : 0)), most = other.reduce((t, v) => t + v, 0), way = m.out ? 1 : m.of.some(({ k }) => E(k, n.idx)) ? -1 : other.some(Boolean) ? (most < 0 ? -1 : 1) : 0, w = a._ways.find((q) => q.n.idx === m.k);
-      if (!way) bare++; if ((w?.k || 0) !== way) bad.push(`${where}: the lights of ${m.count} run ${w ? w.k : "nowhere"}, its moves ${way}`); if (way && !lit.has(m.k)) bad.push(`${where}: no light on the line of ${m.count} within a second`);
+test("a number's line stands for all its moves: their shares together, whichever of them it runs to, and lights that run out along it", () => {
+  // (the strength is the line's own: its width in px and the ink at its two ends, against a line's law of one share in the likeliest's, `rel`)
+  const WIDE = [1440, 900, [B(277, 420, 1244, 640), B(277, 650, 1244, 1200)]]; let seen = 0, more = 0; const bad = [];
+  for (const size of [WIDE, "390x691", "1280x800"]) for (const [slug, role] of [...PLACES, ["mount", "top"], ["standing-position", "top"], ["closed-guard", "top"], ["back-control", "bottom"]]) {
+    const f = stand(slug, role, size), { a, n } = f, r = f.rest(), hand = a._plays(n.idx), where = `${f.W} ${slug}`;
+    for (const m of r.marks.filter((q) => q.count > 1)) {
+      const x = (m.x - f.W / 2) * a.cam.vw / f.W + a.cam.cx, y = (m.y - f.H / 2) * a.cam.vw / f.W + a.cam.cy, d = f.map.find((d) => d.op === "stroke" && d.style?.ends && Math.hypot(d.path[1][0] - x, d.path[1][1] - y) < 1e-6), own = m.of.map((q) => hand.get(q.k) / hand.top);
+      const rel = Math.min(1, own.reduce((t, v) => t + v, 0)), w = a._ways.find((q) => q.n.idx === m.k); seen++; if (rel > Math.max(...own) + 0.02) more++;
+      if (!d || Math.abs(d.width * f.W / a.cam.vw - (0.8 + 1.4 * rel)) > 1e-6 || Math.abs(d.style.stops[1] - (0.10 + 0.28 * rel)) > 1e-3) bad.push(`${where}: the line of ${m.count} is ${d && (d.width * f.W / a.cam.vw).toFixed(2)} px, its moves ${rel.toFixed(2)}`);
+      if (w?.k !== 1 || Math.abs(w.r - Math.sqrt(rel)) > 1e-9) bad.push(`${where}: the lights of ${m.count} run ${w ? `${w.k}, ${w.r.toFixed(2)} busy` : "nowhere"}`);
     }
-    if (slug === "side-control") assert.ok(numbers.every((m) => a._ways.some((w) => w.n.idx === m.k)), `${where}: ${numbers.filter((m) => a._ways.some((w) => w.n.idx === m.k)).length} of ${numbers.length} numbers have lights`);
   }
-  assert.ok(seen > 100 && side > 30 && bare > 0 && bare < 5, `premise: ${seen} numbers, ${side} at Side Control, ${bare} of finishes that lead neither here nor away`); assert.deepEqual(tally(bad), []);
+  assert.ok(seen > 12 && more > 8, `premise: ${seen} numbers, ${more} of them stronger than their strongest move`); assert.deepEqual(tally(bad), []);
 });
 test("the place's own name is written where it is without the marks, in every frame of a drag and of a zoom", () => {
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
@@ -248,7 +267,7 @@ test("a number is drawn alone: none of its dots under it; a mark of one is its d
 test("a mark stands where the line of what it stands for leaves the map, and speaks for the strongest of them", () => {
   let looked = 0;
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
-    const f = stand(slug, role, size), r = f.rest(), g = region(f), { a, n } = f, w = (k) => a._way(n.idx, k) || a._way(k, n.idx);
+    const f = stand(slug, role, size), r = f.rest(), g = region(f), { a, n } = f, w = (k) => a._way(n.idx, k);
     for (const m of r.marks) {
       assert.equal(w(m.k), Math.max(...m.of.map((q) => w(q.k))), `${size} ${slug}: the strongest of ${m.count} leads`);
       // where each line leaves the visible map, by a walk in thousandths (beside the cards of a computer a line may pass under them, come out and leave again)
@@ -256,7 +275,7 @@ test("a mark stands where the line of what it stands for leaves the map, and spe
         const [x, y] = r.px(a.nodes[q.k]), at = (u) => [r.me[0] + (x - r.me[0]) * u, r.me[1] + (y - r.me[1]) * u]; let near = 1e9;
         for (let u = 0; u < 1; u += 1e-3) if (g.seen(...at(u)) && !g.seen(...at(u + 1e-3))) near = Math.min(near, Math.hypot(at(u)[0] - m.x, at(u)[1] - m.y));
         return near; })); looked++;
-      assert.ok(d < (m.out ? 125 : 90), `${size} ${slug}: ${m.count} at ${Math.round(m.x)}, ${Math.round(m.y)}, ${Math.round(d)} px from where a line of its own leaves`);
+      assert.ok(d < 125, `${size} ${slug}: ${m.count} at ${Math.round(m.x)}, ${Math.round(m.y)}, ${Math.round(d)} px from where a line of its own leaves`);
     }
   }
   assert.ok(looked > 90, `premise: ${looked} marks looked at`);
@@ -308,7 +327,7 @@ test("all of a number takes a press, whatever dot lies under it", () => {
       if (a._pins.get(a._pickAt(x, y)[0]) !== m.m) bad.push(`${size} ${slug}: ${m.count}`);
     }
   }
-  assert.ok(looked > 300 && under > 5, `premise: ${looked} presses, ${under} with another dot nearer than the number's middle`); assert.deepEqual(tally(bad), []);
+  assert.ok(looked > 150 && under > 5, `premise: ${looked} presses, ${under} with another dot nearer than the number's middle`); assert.deepEqual(tally(bad), []);
 });
 test("a pointer on the bare map, on a dot of its own and on a number: nothing, the dot, the number", () => {
   const f = stand("side-control", "top", "1280x800"), r = f.rest(), { a } = f; a.canvas = { getBoundingClientRect: () => ({ left: 0, top: 0, width: f.W, height: f.H }) }; a._starAt = () => null;
@@ -388,7 +407,7 @@ test("after any drag every mark stands within a second, and the map sleeps", () 
       for (let i = 1; i <= n; i++) { a.cam.cx = at.cx + dx * i / n; a.cam.cy = at.cy + dy * i / n; a.camTarget = { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw }; go.wake(); go.run(1); }
       const left = go.run(100), marks = read(f).marks; moved += marks.length; worst = Math.max(worst, left); if (!go.asleep) late.push(`drag ${d}: still drawing after 1.7 s (${a._fr.why})`); else if (left > 60) late.push(`drag ${d}: ${left} frames`);
     } } finally { go.end(); console.error = error; }
-    assert.deepEqual(said, [], "no frame failed"); assert.ok(moved > 200, "premise: marks were there"); assert.deepEqual(late, [], size);
+    assert.deepEqual(said, [], "no frame failed"); assert.ok(moved > 90, `premise: ${moved} marks were there`); assert.deepEqual(late, [], size);
   }
 });
 /** the map's own input on a wrap that is no page: `press(type, x, y)`, a finger on the map (its target the canvas) */
@@ -476,6 +495,8 @@ test("numbers pressed one after the other never show more map than the wheel doe
   for (const [slug, role] of [...PLACES, ["back-control", "bottom"]]) {
     const f = stand(slug, role, "1280x800"), { a } = f; a._viewRect = () => ({ left: 0, right: f.W, width: f.W, top: 16, bottom: 318, height: 302 }); a.holdCamera = () => {};
     for (let i = 0; i < 12; i++) { const m = f.rest().marks.find((q) => q.count > 1); if (!m) break; const vw = a.cam.vw; a._edgeShow(m.m); assert.ok(a.camTarget.vw >= vw - 1e-9, "never less map than before"); a.cam = { ...a.camTarget }; most = Math.max(most, a.cam.vw / a.graphW); if (a.cam.vw < 2 * vw - 1e-9) stop++; }
+    // (so far out every move is on the screen, unless the place stands at its side: there the limit is met)
+    for (const dx of [-0.49, 0.49]) { a.cam = { vw: 1.6 * a.graphW, cx: f.n.x + dx * 1.6 * a.graphW, cy: a._LY(f.n) + 250 * 1.6 * a.graphW / f.W }; for (const m of f.rest().marks.filter((q) => q.count > 1)) { a._edgeShow(m.m); most = Math.max(most, a.camTarget.vw / a.graphW); if (a.camTarget.vw < 3.2 * a.graphW - 1e-9) stop++; } }
   }
   assert.ok(most <= 2.6 + 1e-9, `${most.toFixed(2)} graph widths`); assert.ok(stop, "premise: a press came where twice as much map is past the limit");
 });
@@ -511,13 +532,13 @@ test("a frame drawn again at the same instant is the same picture: a mark slides
 });
 test("a held dot's true place is kept in a plain object: a dot that is another object's prototype is slow to read in the whole frame", () => {
   const f = stand("side-control", "top", "390x691", (a) => { a._drawChain = () => { kept = a.nodes.filter((n) => n.was).map((n) => n.was); }; }); let kept = []; f.rest();
-  assert.ok(kept.length > 100, `premise: ${kept.length} kept`); assert.deepEqual([...new Set(kept.map((w) => Object.getPrototypeOf(w) === Object.prototype))], [true]);
+  assert.ok(kept.length > 10, `premise: ${kept.length} kept`); assert.deepEqual([...new Set(kept.map((w) => Object.getPrototypeOf(w) === Object.prototype))], [true]);
 });
 test("the light lies over the numbers, and stands clear where the dots truly are, not at their marks", () => {
   for (const size of ["390x691", "1280x800"]) {
     let f, seen; f = stand("side-control", "top", size, (a) => { a._drawLight = (_ctx, F) => { seen = { at: f?.map.length, held: [...a._pins].map(([k, m]) => [k, a.nodes[k].x, F.LY(a.nodes[k]), m.wx, m.wy, a.nodes[k].pin || 0]) }; }; a._drawChain = (_ctx, F) => { seen.after = [...a._pins].filter(([k, m]) => Math.hypot(a.nodes[k].x - m.wx, F.LY(a.nodes[k]) - m.wy) > 1e-6).length; }; });
     f.rest(); f.frame(); const { a } = f, texts = f.map.map((d, i) => [d, i]).filter(([d]) => d.op === "text" && a._marks.some((m) => m.of[1] && String(m.of.length) === d.s && Math.abs(m.x - d.x) < 1e-6));
-    assert.ok(texts.length > 1 && seen.held.length > 20, `premise: ${texts.length} numbers, ${seen.held.length} dots held`);
+    assert.ok(texts.length > 1 && seen.held.length > 10, `premise: ${texts.length} numbers, ${seen.held.length} dots held`);
     assert.deepEqual(texts.filter(([, i]) => i >= seen.at).map(([d]) => d.s), [], `${size}: numbers written over the light`);
     assert.deepEqual(seen.held.filter(([k, x, y, , , pin]) => { const n = a.nodes[k]; return pin || Math.hypot(n.x - x, a._LY(n) - y) > 1e-9; }).length, 0, `${size}: dots the light would look for at their marks`);
     assert.equal(seen.after, 0, `${size}: dots that what is written after the light no longer finds at their marks`);

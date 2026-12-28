@@ -2,11 +2,13 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
 
 /**
  * ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0), in the page as a player has it: the real cards, buttons, drawer and
- * hand. A dot linked to the place you stand on that is out of sight stands on the edge its line leaves by; dots that would touch are
- * one number. The rule itself, frame by frame against the wire, needs no browser: tests/edge_line.test.mjs (73 mutants). Here:
+ * hand. A move with a card in the hand whose dot is out of sight stands on the edge its line leaves by; dots that would touch are one
+ * number. Nothing else has a mark (v1.434.1: until then the ways in and the listed moves without a card had numbers too, and those were
+ * read as moves). The rule itself, frame by frame against the wire, needs no browser: tests/edge_line.test.mjs. Here:
  *   at rest and in EVERY frame the map draws under a real drag, at 390x631, 390x691 and 1280x800, Side Control Top (the busiest
- *   place) and Rubber Guard Bottom: one line on each edge, no two marks touching, none under a card or a button (asked of the page
- *   itself, `elementFromPoint`), none on a name, and every dot out of sight counted once;
+ *   place) and Closed Guard Bottom (31 cards, marks on every edge): one line on each edge, no two marks touching, none under a card or a
+ *   button (asked of the page itself, `elementFromPoint`), none on a name, every move out of sight counted once, and none for a dot
+ *   that has no card in the hand;
  *   the same at 1440x900 and 1920x950, where the article's index stands beside the cards: no dot in plain sight is moved;
  *   what a press on a dot and on a number does; reduced motion; the drawer open, and every frame of its opening and shutting; the map
  *   asleep again after all of it;
@@ -23,10 +25,11 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   edge-under-a-button              marks do not keep off the buttons        → "a number under"
  *   edge-not-packed-on-the-way       not packed again while they slide        → "two marks touch"
  *   edge-under-the-drawer            the screen's edge under an open drawer   → "one line, beside the drawer"
+ *   edge-ways-in-marked              a mark for every linked dot, as before v1.434.1 → "a mark for a dot without a card"
  *   edge-slides-under-reduced-motion a mark slides all the same               → "px between two frames of one camera"
  */
 type W = Window & { __neural: any; [k: string]: any }
-const SIDE = "/Positions/Side-Control/Top", RUBBER = "/Positions/Rubber-Guard/Bottom"
+const SIDE = "/Positions/Side-Control/Top", GUARD = "/Positions/Closed-Guard/Bottom"
 const SIZES = { "390x631": { width: 390, height: 631 }, "390x691": { width: 390, height: 691 }, "1280x800": { width: 1280, height: 800 },
   // (from 1350 px of free width on the article's index stands beside the cards: as tall as a card, and none)
   "1440x900": { width: 1440, height: 900 }, "1920x950": { width: 1920, height: 950 } } as const
@@ -59,11 +62,13 @@ function watch() {
     const marks = [...new Set<any>(a._pins.values())], left = a._paneLayout(true).left, top = (x: number, y: number) => { const e = document.elementFromPoint(x + box.left, y + box.top); return e === cv || !!e?.closest("[data-seat-star]") }
     const held = marks.flatMap((m) => m.of.map((q: any) => q.k)), at = (n: any) => [(n.x - a.cam.cx) * sc + a.W / 2, (a._LY(n) - a.cam.cy) * sc + a.H / 2]
     if (new Set(held).size !== held.length) bad.push("a dot counted twice")
-    // every linked dot off the screen is held; one in plain sight never is (the cards are one box, so a gap between two of them is not the map)
-    const c = a.__cards()
+    // every move of the hand whose dot is off the screen is held, and nothing that has no card; one in plain sight never is (the cards are one box, so a
+    // gap between two of them is not the map)
+    const c = a.__cards(), mine = new Set([...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((e) => e.getAttribute("data-tech"))), card = (k: number) => mine.has(a.nodes[k].t)
+    if (!mine.size) bad.push("premise: no card on the page"); if (held.some((k) => !card(k))) bad.push("a mark for a dot without a card")
     for (const k of new Set<number>(a.adj[a.focusIdx])) {
       if (!ok[k] || k === f.pi) continue; const [x, y] = at(a.nodes[k]), off = x < left || x > a.W || y < 0 || y > a.H
-      if (off && !held.includes(k)) bad.push("a dot off the screen without a mark")
+      if (off && card(k) && !held.includes(k)) bad.push("a move off the screen without a mark")
       if (!off && held.includes(k) && top(x, y) && !(c && x > c.l && x < c.r && y > c.t - 12)) bad.push("a dot in plain sight held")
     }
     const lines = new Map<number, number>()
@@ -77,13 +82,13 @@ function watch() {
       for (const [u, v] of pts) if (!top(u, v)) { const e = document.elementFromPoint(u + box.left, v + box.top); bad.push(`a ${n > 1 ? "number" : "dot"} under ${e ? (e as HTMLElement).className || e.tagName : "nothing"} at ${Math.round(u)}, ${Math.round(v)}`) }
       for (const b of a._lastNameBoxes) if (b.w !== "star" && m.l < b.r && b.l < m.r && m.t < b.b && b.t < m.b) bad.push(`a mark on a name (${b.w})`)
     })
-    return { bad, n: marks.length, held: held.length, marks: marks.map((m) => ({ x: m.x, y: m.y, l: m.l, r: m.r, t: m.t, b: m.b, k: m.k, n: m.of.length, out: !!m.out, id: m.e.id, c: m.e.c })) }
+    return { bad, n: marks.length, held: held.length, marks: marks.map((m) => ({ x: m.x, y: m.y, l: m.l, r: m.r, t: m.t, b: m.b, k: m.k, n: m.of.length, id: m.e.id, c: m.e.c })) }
   }
   // (the cards are what stands in the reader: the hand, the question, the film, the article)
   a.__cards = () => { const q = a._nameBlocks().blocks.filter((b: any) => b.b - b.t > 60 && a._readerEl.contains(b.el)); return q.length ? { l: Math.min(...q.map((b: any) => b.l)), r: Math.max(...q.map((b: any) => b.r)), t: Math.min(...q.map((b: any) => b.t)) } : null }
   w.__log = []; const draw = a.draw; a.draw = function (...p: any[]) { const v = draw.apply(this, p); if (w.__rec) w.__log.push(w.__edge()); return v }
 }
-type Frame = { bad: string[]; n: number; held: number; marks: { x: number; y: number; l: number; r: number; t: number; b: number; k: number; n: number; out: boolean; id: number; c: number }[] }
+type Frame = { bad: string[]; n: number; held: number; marks: { x: number; y: number; l: number; r: number; t: number; b: number; k: number; n: number; id: number; c: number }[] }
 const now = (page: Page) => page.evaluate(() => (window as unknown as W).__edge()) as Promise<Frame>
 const tally = (all: string[]) => Object.entries(all.reduce((m: Record<string, number>, s) => ((m[s] = (m[s] || 0) + 1), m), {})).map(([s, n]) => `${n}x ${s}`)
 /** no fault; the message names those there are (the diff alone is not the assertion's own word) */
@@ -96,7 +101,7 @@ const bare = (page: Page) => page.evaluate(() => {
 })
 const focus = (page: Page) => page.evaluate(() => { const a = (window as unknown as W).__neural; return { idx: a.focusIdx as number, vw: a.cam.vw as number } })
 
-for (const size of Object.keys(SIZES) as (keyof typeof SIZES)[]) for (const path of SIZES[size].width > 1400 ? [RUBBER] : [SIDE, RUBBER])
+for (const size of Object.keys(SIZES) as (keyof typeof SIZES)[]) for (const path of SIZES[size].width > 1400 ? [GUARD] : [SIDE, GUARD])
   test(`${size} ${path}: one line on every edge, at rest and in every frame of a drag`, async ({ browser }) => {
     const page = await open(browser, size, path), rest = await now(page)
     if (SIZES[size].width > 1400) expect(await page.evaluate(() => { const r = (window as unknown as W).__neural._readerTocEl?.getBoundingClientRect(); return r ? Math.round(r.height) : 0 }), "premise: the article's index stands beside the cards").toBeGreaterThan(200)
@@ -124,7 +129,7 @@ for (const size of ["390x691", "1280x800"] as const)
     const wide = await focus(page); expect(wide.vw / from.vw, "and no more than twice").toBeLessThan(2.03); expect(wide.idx, "you still stand on the place").toBe(from.idx)
     const me = await page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2, e = document.elementFromPoint(x, y); return e === a.canvas || !!e?.closest("[data-seat-star]") })
     expect(me, "the place is in plain sight").toBe(true); clean((await now(page)).bad, "one line, in the wider view too")
-    const dot = (await now(page)).marks.find((m) => m.n < 2 && m.out) || (await now(page)).marks.find((m) => m.n < 2)
+    const dot = (await now(page)).marks.find((m) => m.n < 2)
     expect(dot, "premise: a dot of its own on the edge").toBeTruthy()
     const v = SIZES[size]; await press(Math.max(2, Math.min(v.width - 2, dot!.x)), Math.max(2, Math.min(v.height - 2, dot!.y)))
     await expect.poll(async () => (await focus(page)).idx, { message: "the dot pressed is the one opened" }).toBe(dot!.k)
@@ -133,7 +138,7 @@ for (const size of ["390x691", "1280x800"] as const)
 for (const what of ["the first number", "the last number", "a dot", "a number, a roll in play,"] as const) test(`390x691: a finger on ${what} over the hand reaches the map, not the hand`, async ({ browser }) => {
   // a phone's browser gives a touch near a control to the control (its touch adjustment), and the marks over the cards stand 1 px above the
   // hand's row, which keeps its presses to itself. A finger has a width (here a CDP touch of radius 12); Playwright's own tap has none
-  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page), from = await focus(page)
+  const page = await open(browser, "390x691", GUARD), cdp = await page.context().newCDPSession(page), from = await focus(page)
   await page.evaluate(() => { const w = window as unknown as W; w.__to = []; document.addEventListener("pointerdown", (e) => w.__to.push(e.target === w.__neural.canvas ? "the map" : (e.target as HTMLElement).tagName), true) })
   if (/in play/.test(what)) {
     // (a board at rest lets every dot be pressed; a roll that runs none, and a number all the same. Started as a press on a card starts it)
@@ -155,7 +160,7 @@ for (const what of ["the first number", "the last number", "a dot", "a number, a
 for (const which of ["first", "last"] as const) test(`390x691: a second quick tap where the ${which} number over the hand was starts no roll`, async ({ browser }) => {
   // the first tap has moved the map, and the number has gone from under the finger: what lay there by then was opened. The two are 300 ms
   // apart by the finger's own clock (the stamp of the event), however slow the machine
-  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page)
+  const page = await open(browser, "390x691", GUARD), cdp = await page.context().newCDPSession(page)
   await page.evaluate(() => { const w = window as unknown as W, a = w.__neural; w.__to = []; for (const n of ["pointerdown", "pointerup"]) document.addEventListener(n, (e: any) => w.__to.push({ n, t: e.timeStamp, map: e.target === a.canvas || e.target === a.wrapRef.current, on: [...new Set<any>(a._pins.values())].some((m) => m.of[1] && e.clientX > m.l && e.clientX < m.r && e.clientY > m.t && e.clientY < m.b) }), true) })
   const over = (await now(page)).marks.filter((m) => m.id === 3 && m.n > 1), m = which === "last" ? over[over.length - 1] : over[0]; expect(m, "premise: a number over the cards").toBeTruthy()
   const board = () => page.evaluate(() => { const a = (window as unknown as W).__neural; return [location.pathname, a.focusIdx, a.currentPos, !!a._played, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length] }), before = await board(); expect(before[4], "premise: a hand").toBeGreaterThan(0)
@@ -178,7 +183,7 @@ for (const which of ["first", "last"] as const) test(`390x691: a second quick ta
 for (const where of ["on", "just beside"] as const) test(`390x691: a finger ${where} the number beside the hand's switch shows more map and leaves the switch alone, a second quick tap too`, async ({ browser }) => {
   // the browser gives a finger of 18 px there to "Shown", and its click with it, whoever holds the pointer: the number's press hid the moves as well.
   // A press up to 28 px from a number is the number's too, so its click is as well: a few px outside its box the switch still got it
-  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page), from = await focus(page)
+  const page = await open(browser, "390x691", GUARD), cdp = await page.context().newCDPSession(page), from = await focus(page)
   await page.evaluate(() => { const w = window as unknown as W; w.__to = []; for (const n of ["pointerdown", "click"]) document.addEventListener(n, (e) => w.__to.push(n + " " + !!(e.target as HTMLElement).closest?.("[data-hide-switch]")), true) })
   const at = await page.evaluate(() => { const r = document.querySelector("[data-hide-switch]")!.getBoundingClientRect(); return (r.left + r.right) / 2 })
   const m = (await now(page)).marks.filter((q) => q.id === 3 && q.n > 1).sort((p, q) => Math.abs(p.x - at) - Math.abs(q.x - at))[0]; expect(m, "premise: a number over the hand").toBeTruthy()
@@ -227,7 +232,7 @@ test("1280x800, the drawer open: the map's left edge is the drawer's", async ({ 
 })
 
 for (const size of ["1280x800", "1920x950"] as const) test(`${size}, the drawer opens and shuts beside the map: the marks are right from the first frame`, async ({ browser }) => {
-  const page = await open(browser, size, RUBBER)
+  const page = await open(browser, size, GUARD)
   for (const to of [true, false]) {
     await page.evaluate((v) => { const w = window as unknown as W; w.__log = []; w.__rec = true; w.__neural.setDeckOpen(v) }, to); await page.waitForTimeout(400); await asleep(page)
     const log = await page.evaluate(() => { const w = window as unknown as W; w.__rec = false; return w.__log }) as Frame[]

@@ -30190,3 +30190,19 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 **The privacy page** says so, in "Analytics data" and in its short box; its effective date is 28 December 2026.
 
 **Tests.** `tests/errors.test.mjs` (names planted in the message, on lines of their own and written like a place of ours; Chromium, Firefox and Safari stacks) and `e2e/journeys/errors.spec.ts` (the built site given out as bjjgraph.org inside the test browser, with failures planted in the served file). Rows `error-*`.
+
+## v1.434.1 — At the map's edge only the moves you can make have a mark (28 Dec 2026)
+
+**What a player sees.** A number or a single dot at the edge of the map now stands only for moves you can make from here, and equals cards you find in the hand below. Until now everything linked to the place and out of sight had one: at Side Control on a phone 345 of 365 dots were the ways in and the listed moves without a card, in outlined numbers of their own. Found by pressing today's app: those numbers were read as moves.
+
+**What has no mark any more** is left as the map draws it without the marks: a line to its own dot, off the screen, and its lights running in, so one still sees that ways lead here and from where.
+
+**A move the graph lists but the hand does not deal** has no mark either. Counted over all places, in the no-gi rules: 171 of 218 places have at least one such move out of sight on a phone (607 in all, beside 402 dealt ones), 177 on a computer (678 beside 703). In the gi: 190 and 196 of 242.
+
+**On a move's own page** the marks stand for where it can lead, and for no place it is played from.
+
+**Less code.** The outlined look, the least strength of a number's line (`FLOOR`) and the way and business of its lights went with the numbers that needed them. A number's line is as strong as all its moves together, and its lights always run out.
+
+**Kept clear of what shows.** With fewer marks on the line over the cards, one could stand over a linked dot in the 11 px between that line and the cards, where the map still shows. The line now keeps clear of those too.
+
+**Tests that changed, and why.** "A listed move without a card stands with the rest" is now "only a move the hand deals has a mark"; the cases of a number's line that were about the outlined numbers (never fainter than 0.4, the way its lights run) went with them. New: a way in keeps the same line, strength and lights as in a map without marks, and the pages of moves. At Rubber Guard Bottom every move is in sight on a phone, so Closed Guard Bottom and Half Guard Top stand in its place in the frame-by-frame tests. In the page itself a mark is held against the cards of the hand. Five mutants in node, each red at its own claim, and the row `edge-ways-in-marked`.

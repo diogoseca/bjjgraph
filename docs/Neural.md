@@ -630,8 +630,8 @@ arrowheads. None on other lines or while a move travels.
 **What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
-**Out of sight** (`edge-line.src.js`) linked dots stand where lines leave; touching ones, a number
-(filled: dealt).
+**Out of sight** (`edge-line.src.js`) dealt moves stand where lines leave; touching ones, a number.
+Others: no mark.
 
 ---
 

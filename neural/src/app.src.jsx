@@ -26932,7 +26932,7 @@ class Component extends DCLogic {
     ctx.beginPath();
     for (const [a, b] of this._edge?.(LY, scale, drawFocus) || this.links) { if (!rsOk[a] || !rsOk[b]) continue; const na = this.nodes[a], nb = this.nodes[b]; ctx.moveTo(na.x, LY(na)); ctx.lineTo(nb.x, LY(nb)); }
     ctx.stroke();
-    // (EDGE1: from here to the frame's end a linked dot out of sight stands on the edge of the map, `n.pin`; edge-line.src.js, `_marks` its boxes)
+    // (EDGE1: from here to the frame's end a move whose dot is out of sight stands on the edge of the map, `n.pin`; edge-line.src.js, `_marks` its boxes)
     const marks = this._marks || [];
     const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
 
@@ -26975,7 +26975,7 @@ class Component extends DCLogic {
         const mw = (cn.ty === "positions" ? this._plays(li).top : this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
           const p = this.nodes[k2], o = li !== drawFocus && p?.was || p; if (!o || !rsOk[k2] || o.pin > 2) continue;   // (a number has one line, to its strongest dot; `was`: where a held dot truly is, for the hovered place's own lines)
-          const w = this._way(li, k2), m = o.pin > 1 && this._pins.get(k2);   // (`m`: a number, whose line stands for all its ways: how strong, which way and how busy is its own word, edge-line.src.js)
+          const w = this._way(li, k2), m = o.pin > 1 && this._pins.get(k2);   // (`m`: a number, whose line is as strong as all its moves together: `ink`, edge-line.src.js)
           const rel = m ? m.ink : mw > 0 ? w / mw : 0, oy = LY(o);
           // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
           // stood on, never off the drawing, among the lines drawn this frame (so what the ruleset hides has none). A line that is
@@ -26986,7 +26986,7 @@ class Component extends DCLogic {
           // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
           // two hundred of them (Side Control Top: 24 out, 211 in)
           const q = this._way(k2, li), out = w > 0 && (cn.ty === "positions" || !q);
-          if (li === this.focusIdx && !this.activeMove && (m ? m.way : w + q > 0)) ways.push({ n: o, x: o.x, y: oy, k: m ? m.way : out ? 1 : -1, r: m ? m.busy : out ? Math.sqrt(rel) : q / 9 });
+          if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, x: o.x, y: oy, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
           g2.addColorStop(0, this.rgba(this._mapColor(p), (0.04 + 0.06 * rel) * A * dim));
