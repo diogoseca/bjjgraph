@@ -260,7 +260,8 @@ test("a practice card open in the drawer: Back leaves it, and the drawer opened 
 const over = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return { dialog: a.modalRef.current.style.display === "flex", menu: !!document.querySelector("[data-list-picker]"), drawer: !!a.deckShown, sheet: !!document.querySelector(".ng-cf-yes"), theatre: !!document.querySelector(".ng-video-theater") } })
 const NONE = { dialog: false, menu: false, drawer: false, sheet: false, theatre: false }
 const put = (page: Page, j: ReturnType<typeof journey>): [keyof typeof NONE, () => Promise<unknown>][] => [
-  ["dialog", () => j.openSettings()], ["menu", () => j.openListMenu()], ["drawer", () => page.evaluate(() => (window as W).__neural.setDeckOpen(true))],
+  // (the drawer before the dialog and the menu, which both open it: each is then told by its own name)
+  ["drawer", () => page.evaluate(() => (window as W).__neural.setDeckOpen(true))], ["dialog", () => j.openSettings()], ["menu", () => j.openListMenu()],
   ["sheet", () => page.evaluate(() => { const a = (window as W).__neural; a.confirmPlayFrom(a.nodes[a.currentPos]) })],   // (what Roll from here asks)
   ["theatre", async () => { await page.evaluate(() => (window as W).__neural.advance(3000)); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-film]:not([data-reference-film]) [data-film-play]", "a film's play") }],
 ]
