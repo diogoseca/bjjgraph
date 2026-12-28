@@ -11250,31 +11250,11 @@ class Component extends DCLogic {
     else if (p.call === "logo") this.toggleExplorer();
     else this.openPane(p.view);
   }
-  // THE READER'S REFERENCE PAGE HAS ITS RECORD (reader.src.js, its reference highlight, after the concepts or the system record
-  // are fetched): its id is set and the map lit, as before. AND AN OPEN DRAWER ON EXPLORE'S ROOT TURNS TO THE PAGE'S OWN
-  // ENTRY (EARLY1-R2; the reader of #432, its re-read: on a principle, a system and a learning page the early press ended
-  // on the root list where a late press ends on the entry, 6 of 6, the state contradicting itself with the id set under
-  // the list). A drawer opened before the id landed (an early press honoured at the end of boot, or a press in the first
-  // moments after the data: a race dev has too) had built the root list and stayed on it. So when the drawer shows that
-  // list, with no query typed and no entry the player opened, it is drawn again with the id. A query typed by then is
-  // kept, results and all, whenever it was typed: since REFSEARCH the reader no longer empties the query of an open
-  // panel (`_referenceArrives`; until then one typed before the reader's file landed was wiped, and this took its
-  // results for the root list). Here and not in the reader, whose file is a deferred payload at its ceiling.
-  _referenceLanded(system, id, light) {
-    this._refEntry = { system, id, light };   // the page's own entry, for a query emptied later (`_referenceEntryBack`)
-    const list = this.explorerListRef.current;
-    const onRoot = !!(this.deckShown && this._viewMode === "explore" && !this._paneStudyActive() && !(this._exQ || "").trim() &&
-      list && !list.querySelector("[data-concept-detail], [data-system-detail]"));
-    if (system) { this._systemId = id; this._systemRecordStatus = "ready"; }
-    else this._conceptId = id;
-    light();   // the reader's own map light (a reader-only method, its name mangled in that bundle: handed over)
-    if (onRoot) this.renderExplorer();
-  }
   // AN EMPTY QUERY ON A REFERENCE PAGE SHOWS THAT PAGE'S ENTRY, HOWEVER IT BECAME EMPTY (REFSEARCH-R1, the orchestrator's
   // ruling 5: the state follows the page and the query, not the history). Any render with a query clears the page's
   // ids (`clearFocus`), so a query typed and deleted again fell back to the ROOT list (30 of 30 in the reader's runs).
   // Now the search field's own listener calls this when its query empties: while the reader stands on a reference page
-  // whose record has landed (`_refEntry`, from `_referenceLanded`), the ids and the map's light are that page's again,
+  // whose record has landed (`_refEntry`, from the reader), the ids and the map's light are that page's again,
   // and the render that follows draws its entry under the search row. Only there: an entry opened in the panel on any
   // other page (`openConcept`, `openSystem`) is not the reader's page, and its case is unchanged. The entry's own back
   // row still leads to the root list: that is the player leaving the entry, not a query becoming empty.
@@ -11284,24 +11264,6 @@ class Component extends DCLogic {
     if (r.system) { this._systemId = r.id; this._systemRecordStatus = "ready"; }
     else this._conceptId = r.id;
     r.light();
-  }
-  // WHAT THE PLAYER TYPED, AND WHERE THEY PUT THE FOCUS, ARE NOT TAKEN BY A READER THAT LANDS LATER (REFSEARCH;
-  // the third read of #432, finding 1: after an early search press on a principle, system or learning page, "arm" typed
-  // before the reader's own file landed was emptied when it landed, and the focus jumped to the article's heading, 4 of
-  // 4). The reader asks these two when a reference page arrives in it. `_readArticle` shuts the panel when a page is
-  // ASKED for, so a panel that is open when the page LANDS was opened by the player since: its query is theirs and
-  // stays. And the article's heading takes the focus only while they have not put it somewhere themselves: the panel
-  // shut, and no text field focused. A plain arrival (no press) still ends on the heading, for a screen-reader user.
-  // (`clearFocus` rides in the same call since REFSEARCH-R1: the reader's file is a deferred payload at its ceiling, and
-  // one call there is 21 B less than two.)
-  _referenceArrives() {
-    this.clearFocus();
-    if (this.deckShown) return;
-    this._exQ = ""; if (this.explorerSearchRef.current) this.explorerSearchRef.current.value = "";
-  }
-  _readerMayFocus() {
-    const at = document.activeElement;
-    return !this.deckShown && !(at && at.closest && at.closest("input,textarea,select,[contenteditable]"));
   }
   // the remembered press, and the pressed look of the control that took it (`aria-busy`) until it is honoured or taken
   // back: a press that seems dead invites the second press that takes it back (the reader of #432, its note)
@@ -19304,21 +19266,6 @@ class Component extends DCLogic {
       this._reader?.resumeFilm(card);
     }
   }
-  // appendChild reloads an embed. Its old API object is no longer a live player;
-  // callbacks carry a generation, and only an explicit normal play can bind anew.
-  _landFilmMoved() {
-    for (const card of this._landFilmEl?.querySelectorAll(".ng-clip") || []) {
-      if (!card._expanded) continue;
-      card._mediaPaused = true; card._mediaStale = true;
-      card._mediaGeneration = (card._mediaGeneration || 0) + 1;
-      if (card._loop) { clearInterval(card._loop); card._loop = null; }
-      card._player = null;
-      // A reloaded autoplay URL can start without an API callback. Keep the
-      // same iframe stopped; only the normal Play path binds a new player.
-      const frame = card.querySelector("iframe");
-      if (frame) { frame.removeAttribute("srcdoc"); frame.src = "about:blank"; }
-    }
-  }
   _clearLandFilm() {
     // D-354 N3: the film's only remover also ends the reader's media-home observation (D-353), which
     // otherwise held every replaced film until the reader was destroyed.
@@ -20835,41 +20782,6 @@ class Component extends DCLogic {
     // An empty reel, once the dossier has answered; null while it has not, so a film still loading never reads as missing.
     if (perspSide === "defender") return perspBlk && perspBlk.authored && perspBlk.clips && perspBlk.clips.length ? perspBlk.clips : info ? [] : null;
     return (info && info.clips && info.clips.length ? info.clips : null) || (perspBlk && perspBlk.clips && perspBlk.clips.length ? perspBlk.clips : null) || (info ? [] : null);
-  }
-  // The media owner supplies width and spacing; Sections measures its natural height.
-  // Below 1152px of free pane, the film fills the 680px reading column (16px phone
-  // gutters). Above it, 400px leaves room for the deck, arrows and Contents lane.
-  filmLayout(width, height, paired, card, row, column, tease = column) {
-    const wide = width >= 1152, ask = row && card?.hasAttribute("data-land-ask");
-    const css = ask && getComputedStyle(card);
-    const gap = ask && parseFloat(css.getPropertyValue("--section-gap"));
-    const hint = ask && width >= 1024 && this._handShown() && !!this._reader;
-    // U104: in columns an asking card is the column's width (v1.253.0: the grid's, `tease`, under an open Moves row), and its height feeds
-    // the Moves band and the article's columns. The line
-    // is fitted to one line by its ResizeObserver, a frame after its width changes, so a pane slide read a wrapped line, 17px taller:
-    // the columns flipped between passes and the reader's line jumped 11.8px on Mount Bottom at 1440. Size and fit it here first.
-    // On a phone too (it was the columns' alone): the film stands right under the line, and moved up a row of text a frame after it came.
-    // It starts at the moves' label (`moves`, reader.src.js), and a submission's few moves stand in the middle: from there a line of the
-    // grid's whole width ended past the grid, 30px at 1440 (its ✕ under the index's links) and 270px at 1920 (off the screen). It ends
-    // where the grid does (v1.430.15). By offsets: a card on its way in is moved by a transform. The reader leaves this width alone.
-    if (ask) {
-      const first = this._handShown() && row.firstElementChild, last = row.lastElementChild;
-      if (first) tease = Math.min(tease, (tease + last.offsetLeft + last.offsetWidth - first.offsetLeft) / 2);
-      if (card.style.width !== tease + "px") card.style.setProperty("width", tease + "px", "important");
-      const qt = card.querySelector("[data-land-ask-text]").parentNode;
-      if (qt.clientWidth !== qt._fitW) this._fitAskLine(qt, qt._fitW = qt.clientWidth);
-    }
-    // VIDEO3: the hint occupies the choices row's bottom band. The existing askStep
-    // then places its text one token below the cards, inside that band, without a
-    // separate stage row. Restore the original inline padding on reveal/hide/resize;
-    // deleting the declaration would lose the template's eight-pixel baseline.
-    if (row) {
-      row._askPadding ??= row.style.paddingBottom;
-      row.style.paddingBottom = hint ? card.getBoundingClientRect().height + gap + "px" : row._askPadding;
-    }
-    return [paired && (column || wide && !hint) && height > 500, column || Math.min(wide ? 400 : 680, width - 32),
-      ask && (!wide || hint) ? gap - parseFloat(getComputedStyle(row).paddingBottom)
-        - (card.querySelector("[data-land-ask-text]").getBoundingClientRect().top - card.getBoundingClientRect().top) : null];
   }
   currentFilmHeight() { return this._landFilmEl?.getBoundingClientRect().height || 0; }
   _paintCurrentFilmWin() {
