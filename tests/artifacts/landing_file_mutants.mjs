@@ -40,7 +40,8 @@ const M = {
   "a-defence-keeps-the-last-request": [W, CLEAR + "   // a landing of its own", "// a landing of its own"],
   "a-landing-waits-again": [W, CLEAR + " // the last landing's", "this._readerQueued = null; // the last landing's"],
   "a-defence-waits-again": [W, CLEAR + "   // a landing of its own", "this._readerQueued = null;   // a landing of its own"],
-  "every-landing-waits-again": [W, "at: was?.path === p && was.t0", "at: 0"],
+  "every-landing-waits-again": [W, "at: was?.path === p && (was.at || was.t0)", "at: 0"],
+  "a-quick-landing-waits-again": [W, "(was.at || was.t0)", "was.t0"],
   "your-escape-guessed": [S, "      this.startTravel([subIdx, opt.res], () => {", "      this._askOnTheWay(opt.res);\n      this.startTravel([subIdx, opt.res], () => {"],
 };
 const ALL = readFileSync(join(ROOT, "tests/landing_file_ahead.test.mjs"), "utf8").match(/^test\(/gm).length;

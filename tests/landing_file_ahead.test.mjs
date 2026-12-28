@@ -171,8 +171,9 @@ test("in and out of a submission: your entry, his escape from yours, and your ow
 test("wherever the file was asked for ahead, the landing's questions were too", () => assert.ok(pairs > 3000, `positive coverage: ${pairs} journeys`));
 
 /** The real first lines of a landing (`enterLand` or `enterDefense`, stopped right after the line that lets the last request go), the real
- *  `_queueReader`, and the real `_readerHold` asked every 50 ms until it lets the hand out, with an article that never comes. */
-function landings(t, door, times) {
+ *  `_queueReader`, and the real `_readerHold` asked every 50 ms until it lets the hand out, with an article that never comes; the next
+ *  landing `gap` ms after that. (300: within 0.8 s of the last one, where the third landing waited 500 ms until v1.430.15; 6 s apart hid it.) */
+function landings(t, door, times, gap) {
   let T = 1000; const a = app().a, STOP = new Error("stop"), clock = t.mock.method(performance, "now", () => T), timers = t.mock.method(globalThis, "setTimeout", () => 0);
   const kept = { raf: globalThis.requestAnimationFrame, location: globalThis.location };
   globalThis.requestAnimationFrame = () => 0; globalThis.location = { href: "https://x.test/", origin: "https://x.test" };
@@ -188,17 +189,17 @@ function landings(t, door, times) {
       assert.throws(() => real.call(a, sub ? sub.idx : false), STOP, "premise: the landing got as far as its first lines");
       a._landIdx = n.idx; a._landEl = {}; a._queueReader(n, null);
       const since = T; while (a._readerHold(r, 390, 631) > 0) T += 50;
-      out.push({ wait: T - since, request: a._readerQueued, pin: a._readerPin?.q }); T += 6000;
+      out.push({ wait: T - since, request: a._readerQueued, pin: a._readerPin?.q }); T += gap;
     }
     return out;
   } finally { clock.mock.restore(); timers.mock.restore(); Object.assign(globalThis, { requestAnimationFrame: kept.raf, location: kept.location }); }
 }
 
 test("in one place an article that never comes is waited for once, and every landing has a request of its own", (t) => {
-  for (const door of ["enterLand", "enterDefense"]) {
-    const L = landings(t, door, 3);
+  for (const door of ["enterLand", "enterDefense"]) for (const gap of [6000, 300]) {
+    const L = landings(t, door, 3, gap);
     assert.equal(L[0].wait, 800, `${door}: the first landing waits its 0.8 s`);
-    assert.deepEqual(L.slice(1).map((l) => l.wait), [0, 0], `${door}: the next two show their hand at once`);
+    assert.deepEqual(L.slice(1).map((l) => l.wait), [0, 0], `${door}, ${gap} ms apart: the next two show their hand at once`);
     assert.equal(new Set(L.map((l) => l.request)).size, 3, `${door}: three landings, three requests`);
     assert.deepEqual(L.map((l) => l.pin === l.request), [true, true, true], `${door}: each held by a pin of its own, never by the last one's`);
   }
