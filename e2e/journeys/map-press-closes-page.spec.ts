@@ -134,7 +134,7 @@ const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
     return null
   } finally { a._hover = was }
 }, touch)
-/** Back and Forward are answered by the app that is up (v1.430.14; until then Quartz's router mounted a NEW app for each, and these
+/** Back and Forward are answered by the app that is up (v1.435.1; until then Quartz's router mounted a NEW app for each, and these
  *  steps waited for it). The app is marked before the step, and the step is over when the marked app has heard it; what it shows is each
  *  step's own claim. That no second app comes after it is back-keeps-app.spec.ts's, frame by frame. */
 const markApp = (page: Page) => page.evaluate(() => { const w = window as W; w.__neural.__bgcloseOld = true; w.__bgcloseHeard = false; addEventListener("popstate", () => { w.__bgcloseHeard = true }, { capture: true, once: true }) })
@@ -264,7 +264,7 @@ for (const size of SIZES) {
       return seen(page)
     }
     /** THE WHOLE MAP AT REST LIES UNDER `someNode`'S LINE ON A PHONE: dragged up for real, so that a place stands where a touch may take it.
-     *  (Until v1.430.14 a step mounted a new app, whose first camera happened to show some there; now it leaves the map as a press does.) */
+     *  (Until v1.435.1 a step mounted a new app, whose first camera happened to show some there; now it leaves the map as a press does.) */
     const raised = async (page: Page) => {
       if (!size.touch) return
       await page.mouse.move(200, 580); await page.mouse.down(); for (let y = 560; y >= 420; y -= 20) await page.mouse.move(200, y); await page.mouse.up(); await frames(page, 400)
@@ -520,7 +520,7 @@ for (const size of SIZES) {
       const by = await storedBy(page, before)
       expect([by.days.length, by.days[0]?.[1] - by.days[0]?.[0], by.other], "and it stored what a filing stores: the day's count up by one, nothing else").toEqual([1, 1, []])
     })
-    // THE SHELF ACROSS A NEW APP (F4, `_leaveShelf`), which until v1.430.14 every Back of this file walked through: now only a step the
+    // THE SHELF ACROSS A NEW APP (F4, `_leaveShelf`), which until v1.435.1 every Back of this file walked through: now only a step the
     // router answers does. Mutant rows back-router-files (the roll not filed when the router takes the step) and back-shelf (the shelf not left).
     if (size.width === 390) test(`a roll played, then Back onto a category's page, which the router answers with a new app: filed once, and Last rolls goes with it (${size.width})`, async ({ page }) => {
       const { j } = await arrived(page)

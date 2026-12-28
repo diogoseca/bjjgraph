@@ -19,7 +19,9 @@ APP = "neural/src/app.src.jsx"
 CSS = "neural/src/choice-value.css"
 VIDEO = "e2e/journeys/video-cards.spec.ts"
 MC = "e2e/journeys/mc-flashcards.spec.ts"
-WATCH = r"only the play circle.*1440px"
+HIDDEN = "e2e/journeys/hidden-moves.spec.ts"
+WATCH = r"only the film's button.*1440px"
+CORNER = r"button is the picture's corner.*1440x900"
 PEEK = r"current card:.*1440px"
 DRAG = r"dragging the hand across a card"
 # Front/play mutations do not depend on the current reel's placement. A real
@@ -45,6 +47,15 @@ MUTANTS = [
      VIDEO, WATCH, DRAG),
     ("shortcut_is_odds", APP, "num && num <= 9 && this.get(\"cardNumbers\", true) ? num : ''", "'58'",
      VIDEO, WATCH, DRAG),
+    # v1.432.0: the middle of a card is the move's; the film's button is the picture's corner, on 44px, and leaves it while the card asks.
+    ("film_in_the_middle", CSS, "right:0; top:86px; width:44px;", "left:calc(50% - 22px); top:65px; width:44px;",
+     VIDEO, CORNER, DRAG),
+    ("film_small_target", CSS, "top:86px; width:44px; height:44px;", "top:86px; width:30px; height:25px;",
+     VIDEO, CORNER, DRAG),
+    ("picture_dragged", APP, 'decoding="async" draggable="false" referrerpolicy', 'decoding="async" referrerpolicy',
+     VIDEO, DRAG + r".*from its picture", DRAG + r".*from its title"),
+    ("film_on_the_answers", CSS, "{ top:46px; right:calc(50% - 22px); }", "{ top:86px; }",
+     HIDDEN, r"film button has its own animation", r"a sweep turns each card back down"),
     ("face_dead_zone", APP, 'card.addEventListener("click", () => this.activateOption(opt, onPick, card));',
      'card.addEventListener("click", e => { if (e.target.closest(".ng-choice-media,.ngcv-card")) return; this.activateOption(opt, onPick, card); });',
      VIDEO, r"clicking the (poster|statistics) outside Play", WATCH),

@@ -4,7 +4,7 @@ import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
- * BACK AND FORWARD ARE ANSWERED ONCE, BY THE APP THAT IS UP (v1.430.14)
+ * BACK AND FORWARD ARE ANSWERED ONCE, BY THE APP THAT IS UP (v1.435.1)
  *
  * Found by pressing today's app: Mount, a link to Reverse Mount, Back. The page of Mount stood after 3 to 22 ms; at 190 to 250 ms the
  * article, the hand and the map were all gone, the map built itself up as on a first visit, and the article was back at 1.3 to 1.5 s.
@@ -139,7 +139,7 @@ test("from a page of ideas Back onto the closed map leaves the map alone: its li
 })
 
 // A PAGE OF IDEAS LIGHTS ITS TECHNIQUES AND DIMS THE REST OF THE MAP, and the page after it is another page: whichever way it comes, by Back or
-// by a link of the article's own (whose lights stayed before v1.430.14 too), the lights go with the page that lit them.
+// by a link of the article's own (whose lights stayed before v1.435.1 too), the lights go with the page that lit them.
 for (const [kind, path] of [["an idea", "/Principles/Frames"], ["a system", "/Systems/10th-Planet-Half-Guard-Bottom-System"]] as const) for (const way of ["Back", "a link"] as const)
   test(`from the page of ${kind}, ${way} onto a place: its lights go with it`, async ({ page }) => {
     const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT); await open(page, path); await up(page, path)

@@ -155,6 +155,29 @@ guarded reads above short-circuit. The second direction is the one that costs yo
 build that stops injecting stops collecting, and nothing errors. `tests/analytics_surface_gate.test.mjs`
 pins the gate's own discrimination on every PR.
 
+### Page views
+
+The library sends one `$pageview` on a full load. The app sends one for each page opened inside it (v1.430.16), from its one
+writer of addresses (`_writeUrl`), after the new address and title stand: a new history entry at another address that somebody
+opened. That is an article, a principle, a system, a legal page, or a place chosen through `_trackExplore`. None for the
+addresses a roll writes itself, for the page opened again where it stands, for the closed map, or for Back and Forward.
+None while the library is still loading: its own first page view is of the page open when it lands. The library ends the page
+before with each one (`$prev_pageview_*`, its time included); `$pageleave` stays one a visit. Pinned by
+`tests/page_views.test.mjs` and `e2e/journeys/page-views.spec.ts`.
+
+### Failures on a visitor's device
+
+| Event | Trigger |
+|-------|---------|
+| `neural_error_raised` | An uncaught error or a refused promise in one of the app's own files, or a start that broke (v1.431.0). Each place once, five a page load at most |
+
+It carries `kind` (the error's name) and `at` (function, file with its version, line and column, as the browser writes them). The
+message is never sent: a failed `JSON.parse` quotes the text it could not read. Only from bjjgraph.org and its preview, never from a
+browser under remote control, and not for a file or an answer that did not arrive. Two listeners in `neural/build/build.mjs` fetch
+`errors.js` (`neural/src/errors.src.js`) once something has failed. Pinned by `tests/errors.test.mjs` and `e2e/journeys/errors.spec.ts`.
+To find the place: check out the commit whose `package.json` has that version, run `npm run dev:neural:app`, and open the file of
+that name in `neural/dist/` at the line and column. Method names survive the build. No source map is built or served.
+
 ### Deliberate exploration
 
 `_trackExplore()` observes explicit navigation inputs, before focus changes. Each accepted
@@ -237,6 +260,24 @@ the group. The label `onboarding` is a convenience, not a measure: a device thro
 library keeps its copy. **In PostHog's Experiments** the exposure event is `neural_onboarding_drawn` with the filters `how` = `auto` and `loaded` = true:
 from v1.430.3 on those draws, and no others, carry `$feature/onboarding: <group>` (baseline `today`). An introduction shown on request (Settings, or `?onboarding=` in the address) draws, keeps and sends none of the
 four. No name, address or answer is in any of them. Pinned by `tests/intro_draw.test.mjs` and `e2e/journeys/introduction.spec.ts`.
+
+### The space above the moves (v1.432.0)
+
+A new device whose first page is an article with moves is given one of two pages, once, by chance and in equal parts: `today` (the page as it
+was) or `moves` (a larger map, the current video at the window's lower edge, the question after it). The group stands in the device's own key
+`bjj_fold`, and what `moves` looks like in one table (`neural/src/fold.src.js`). The front page draws nobody.
+
+| Event | When |
+|-------|------|
+| `neural_fold_drawn` | Once per device, as the first hand of that first page stands. Two tabs opened at once: only one whose group the device kept. `group`; `how`: always `auto`; `loaded`: the library was there already; false means the event waited in the page's queue and is lost if the page closes first |
+
+**In PostHog's Experiments** the exposure event is `neural_fold_drawn` with the filters `how` = `auto` and `loaded` = true: those draws, and no
+others, carry `$feature/fold: <group>` (baseline `today`). What the groups are compared by are events that were there before: `neural_move_picked` (the
+first move, and the second), `neural_card_answered`, `neural_signin_completed`. Opening a film has no event of its own: it is a click the library
+captures by itself, on `[data-film-play]`. Whatever opens a film carries that attribute, on a move card too, and nothing else may (closing one is a
+click in the same card). A story of the introduction and a live catch show today's page in both groups. The two draws are independent: a device may be in
+both tests, and its `drawn` of each says so. `?fold=moves` or `?fold=today` shows a group and draws, keeps and sends nothing. Pinned by
+`tests/fold.test.mjs` and `e2e/journeys/fold.spec.ts`.
 
 ### The allowance's wall (v1.404.0, WALLEV1)
 

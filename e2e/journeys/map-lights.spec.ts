@@ -6,7 +6,10 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  * a still arrowhead stands on each of the same lines at once. They have a canvas of their own over the map, so the map keeps
  * sleeping (SLEEP1). IN PRODUCTION MODE, as map-sleeps.spec.ts: no DSL boot, a real loop, the network hermetic.
  *
- * THE CLAIM ON EVERY LINE: within any one second a light is seen to run the right way for 6 px or more, on every way out and in
+ * ONE LIGHT IN FROM EACH DIRECTION (v1.434.1): from every direction that has a way in, one light runs in, and no light ever runs the wrong way.
+ * Of more than twelve ways in only the busiest from each 15 degrees carries lights (Side Control Top: 19 of 211); every line stays.
+ *
+ * THE CLAIM ON EVERY LINE THAT CARRIES LIGHTS: within any one second one is seen to run the right way for 6 px or more, on each
  * that shows 14 px of its line, at Rubber Guard Bottom (12 ways) and Open Guard Bottom (39), at 390x691 and 1280x800. Read twice
  * from each picture: `u`, where the app sets a light down, counted only if the layer is painted there and nothing of the page or
  * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (all lines leave one point),
@@ -28,6 +31,8 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   lights-too-few           one light or none on a rare way         → the same (390x691)
  *   lights-touch-unheard     a touch does not count                  → "a key: they run again"
  *   lights-focus-unheard     the window in front again, nothing runs → "the window in front again: they run"
+ *   lights-on-every-way-in   a light on each of 211 ways in           → "lights in at once"
+ *   lights-in-nowhere        none on any way in                      → "directions with a way in and no light from there"
  *   lights-over-names        a name's box is no hindrance            → "pixels of a light on a name"
  *   lights-while-travelling  lit while a move travels                → "a light or an arrowhead while the move travels"
  */
@@ -111,7 +116,7 @@ async function read(page: Page, at: number[], still = false) {
       own.forEach((us, i) => { us.sort((p, q) => p - q); const runs: number[][] = []; for (const u of us) { const r = runs[runs.length - 1]; if (r && u - r[r.length - 1] < 1.6) r.push(u); else runs.push([u]) } ways[i].seq.push({ t, u: put[i], own: runs.filter((r) => r.length > 1).map((r) => (r[0] + r[r.length - 1]) / 2) }) })
     }
     delete g.beginPath; delete g.moveTo; delete g.lineTo; window.requestAnimationFrame = raf; a._zz = zz; a._touchT = still ? touch : a.now; a.requestFrame("probe")
-    return ways as { id: string; out: boolean; r: number; L: number; seen: number; lift: number; seq: { t: number; u: number[]; own: number[] }[] }[]
+    return ways as { id: string; out: boolean; r: number; L: number; ux: number; uy: number; seen: number; lift: number; seq: { t: number; u: number[]; own: number[] }[] }[]
   }, { at, still })
 }
 type Way = Awaited<ReturnType<typeof read>>[number]
@@ -149,6 +154,24 @@ for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const
     expect(bad, "ways on which no light was seen to run the right way for 6 px within some second").toEqual([])
     expect(own.filter((m) => m >= 6).length / own.length, "the same by the colour of its pixels alone (a light under another's is lost there)").toBeGreaterThan(0.98)
     expect(lift[0], "the faintest way's light stands out from the map under it").toBeGreaterThan(30)
+  })
+
+for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const)
+  test(`${name} ${SIDE}: from every direction that has a way in one light runs in, and none runs the wrong way`, async ({ browser }) => {
+    const page = await open(browser, viewport, SIDE), lit = await read(page, Array.from({ length: 41 }, (_, i) => i / 20)), ins = lit.filter((w) => !w.out)
+    // every way in there is, lit or not: read off the graph, where its line runs on the page
+    const all = await page.evaluate(() => {
+      const a = (window as unknown as W).__neural, f = a.focusIdx, c = a.nodes[f], k = a.W / a.cam.vw, on = a._rulesetMask()
+      return a.adj[f].filter((i: number) => on[i] && a._way(i, f) > 0 && !(a._way(f, i) > 0)).map((i: number) => { const n = a.nodes[i]; return { id: n.id as string, x: (n.x - c.x) * k, y: (a._LY(n) - a._LY(c)) * k } }) as { id: string; x: number; y: number }[]
+    })
+    expect(all.length, "premise: far more ways in than directions").toBeGreaterThan(100); expect(all.map((w) => w.id)).toEqual(expect.arrayContaining(ins.map((w) => w.id)))
+    expect(ins.length, "lights in at once: lines that carry them").toBeLessThanOrEqual(24)
+    const turn = (x: number, y: number) => (Math.atan2(y, x) * 180) / Math.PI, near = (p: number, q: number) => Math.abs(((p - q + 540) % 360) - 180)
+    const dark = all.filter((w) => !ins.some((q) => near(turn(q.ux, q.uy), turn(w.x, w.y)) < 16))   // (15, and what the lift moves a dot on the page)
+    expect(dark.map((w) => w.id), "directions with a way in and no light from there").toEqual([])
+    const judged = lit.filter((w) => w.seen >= SEES), wrong = judged.filter((w) => Math.min(...followed(w, "u")) < 6); expect(judged.filter((w) => !w.out).length, "premise: ways in to judge").toBeGreaterThan(5)
+    console.log(`[map-lights] ${name} ${SIDE}: ${ins.length} of ${all.length} ways in carry lights, ${judged.length} ways judged`)
+    expect(wrong.map((w) => w.id), "ways on which no light ran the right way for 6 px within some second").toEqual([])
   })
 
 /** what the layer holds now: its painted pixels, and the pictures the lights' own loop paints within `ms` (the map's own frames paint the layer too: those are `map`) */

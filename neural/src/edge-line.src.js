@@ -1,5 +1,9 @@
-// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0). A dot linked to the place you stand on that is out of sight stands on
-// the edge of the map its own line leaves by; dots that would touch are one number; one single line, never a second row.
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0). A move you can make from the place you stand on whose dot is out of sight
+// stands on the edge of the map its own line leaves by; dots that would touch are one number; one single line, never a second row.
+//
+// ONLY THE WAYS OUT (v1.434.1; found by pressing today's app). Until then every linked dot out of sight had a mark, the moves and places that lead
+// HERE and the listed moves without a card in numbers of their own, outlined: at Side Control 345 of the 365 on a phone, and they were read
+// as moves you can make. What is no way out keeps its line to its own dot, off the screen, and its lights, as where this file does not come.
 //
 // A FILE OF ITS OWN, fetched with the belt's drawing after the first playable hand (`_ensureBeltArt`, app.src.jsx): no part of the first
 // download, and where it does not come the map is as it was without it. It hangs itself on the app it is given. The app's own part, all
@@ -13,15 +17,11 @@
 //   `_updateHover(e, 1)`  a press: true where it was a number's, also when the map has carried the number off since the finger came down
 //               (the second tap of two: the first is still moving the map). Then it does nothing, and never what lies there now
 // Published for the specs: `_pins`, the mark of every held dot by its index:
-//   of    the dots it stands for (`{ k, w, out }`); two or more: a number
+//   of    the dots it stands for (`{ k, w }`, `w` their shares); two or more: a number
 //   k     the one its line runs to and its press and light speak for, the strongest
-//   ink, way, busy   a number's line stands for ALL its ways: its strength (as `rel` of a single line: 1 is your likeliest move's), which way
-//         its lights run (1 out, -1 in) and how many. Yours: all their shares together. The rest: FLOOR, or a line that stands for 68 ways in is
-//         as faint as one that says nothing. No number is under FLOOR. Which way: as the strongest runs; where none has a way of this half
-//         of the place, as most of them do on its other half, or in the list without a card (one that runs both ways is a move from here);
-//         0, and no light, where the graph gives none a direction (finishes played from elsewhere)
-//   out   moves you can make from here: the ones the hand deals, as the lit lines are (`_way`). A listed move without a card keeps its faint
-//         line, so it stands with the rest (a number never mixes the two)
+//   ink   how strong its line is, as `rel` of a single one (1 is your likeliest move's): all their shares together
+// What is a way out: a move the hand deals, as the lit lines are (`_way`), so that a number is moves you find in the hand below; on a move's own
+// page where it can lead, but no place it is played from.
 //   x, y  its middle in px, `wx`, `wy` on the map; l, r, t, b its box; `e`, `u` its edge and its place along it
 //
 // 1. The map you see has straight edges: the screen's, the drawer's (where it will stand: it covers the map at once and only the camera
@@ -30,19 +30,20 @@
 //    them is no edge. A control and the index are no edge either; a mark keeps off them.
 // 2. A dot whose middle is on that map is left alone.
 // 3. Free stretches: an edge less 21 px at each corner and whatever stands within 35 px of it: a control, the place's own name (where the
-//    last frame wrote it, carried along with the place), the place and its other half, a linked dot on the screen. One too short for a
+//    last frame wrote it, carried along with the place), the place and its other half, a linked dot that shows there (over the cards also
+//    one in the 11 px between them and the edge, where a number stands half), and the question's row, 1 px left of the cards at both ends, whose
+//    button sticks out 4 px beyond them (so 19 on that side). One too short for a
 //    mark of each kind, a number or the biggest dot, is none. A mark is at most 24 px in half (BIG),
 //    however close the map: less than the 35, and what two marks at a corner need of the 21.
-// 4. On one stretch dots of a kind (your likeliest move there, your other moves, all the rest) nearer than a REACH are one mark. The reach
-//    grows by a quarter until the line fits: all inside, none pushed far from where its line leaves. The likeliest gives up its own dot
-//    only when the line has no room at all.
+// 4. On one stretch dots nearer than a REACH are one mark, but your likeliest move there keeps its own. The reach grows by a quarter until the
+//    line fits: all inside, none pushed far from where its line leaves. The likeliest gives up its dot only when the line has no room at all.
 // 5. Under a hand a mark slides along its line (14 a second) and is packed again on the way, in the order they will stand in, so none
 //    touches another in any frame. (Packed in the order they were in, two that had to change places pushed each other for ever, and the
 //    map never slept.) Reduced motion: it is there at once.
 export function installEdgeLine(app) {
   if (app._edge || app.__ngDestroyed) return;
   const { draw, _drawLight: light, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
-  let lent = [], place, nb, down, last, took, when = 0; const BIG = 24, FLOOR = 0.4;
+  let lent = [], place, nb, down, last, took, when = 0; const BIG = 24;
   app._pins = new Map(); app._marks = [];
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
@@ -78,17 +79,17 @@ export function installEdgeLine(app) {
     if (t >= H || W - x1 < 60) x1 = W;
     t = Math.min(t, H);
     if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // the page scrolled up over the map: no edge there
-    const on = (a, b) => app._edgeW?.get(a * app.nodes.length + b) > 0, out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H);
+    const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H);
     ball(P, me.r * kp + 8); if (me.pi >= 0) ball(px(app.nodes[me.pi]), me.r * kp);
     for (const k of app.adj[f]) {
       const n = app.nodes[k]; if (!n || !app._rulesetMask()[k] || k === me.pi) continue;
-      const z = px(n), go = app._way(f, k), back = app._way(k, f), d = Math.max(3.4, n.r * kp) * 1.24;
-      if (out(z)) { big = Math.max(big, Math.min(d, BIG)); rows.push({ k, z, d: Math.min(d, BIG), w: go || back, out: go > 0 && (me.ty === "positions" || !back) }); } else ball(z, d);
+      const z = px(n), w = app._way(f, k), d = Math.max(3.4, n.r * kp) * 1.24;
+      if (out(z) && w && (me.ty === "positions" || !app._way(k, f))) { big = Math.max(big, Math.min(d, BIG)); rows.push({ k, z, d: Math.min(d, BIG), w }); } else ball(z, d);
     }
     // the edges: 0 upright, 1 lying; where; from, to; which way the map lies. Then the free stretches of each
     const A = x0 > l ? H : t, B = x1 < W ? H : t, E = [[0, l, 0, A, 1], [0, W, 0, B, -1], [1, 0, l, W, 1], [1, t, x0, x1, -1], [1, H, l, x0, -1], [0, x0, t, A, -1], [1, H, x1, W, -1], [0, x1, t, B, 1]], free = (K) => E.flatMap(([i, c, lo, hi, n], id) => {
       const room = ([a, b]) => b - a > Math.max(i ? 80 : 55, 4 * big + 10); let S = [[lo + 21, hi - 21]].filter(room);
-      for (const q of K) if (q[i] < c + 17 * n + 18 && q[i + 2] > c + 17 * n - 18) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
+      for (const q of K) if (q[i] < c + 17 * n + (id === 3 ? 27 : 18) && q[i + 2] > c + 17 * n - 19) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
       return S.map(([lo, hi]) => ({ i, c, n, id, lo, hi, it: [] }));
     });
     const F = free(K); if (!F[0]) return pins;
@@ -104,14 +105,14 @@ export function installEdgeLine(app) {
     const pack = (M, e) => {
       let q = e.lo, fits = 2;
       for (const m of M) { m.u = Math.max(m.s, q + m.z); q = m.u + m.z; }
-      q = e.hi; for (const m of [...M].reverse()) { m.u = Math.min(m.u, q - m.z); q = m.u - m.z; if (Math.abs(m.u - m.s) > (m.out ? 110 : 46)) fits = 1; }
+      q = e.hi; for (const m of [...M].reverse()) { m.u = Math.min(m.u, q - m.z); q = m.u - m.z; if (Math.abs(m.u - m.s) > 110) fits = 1; }
       return q < e.lo - 0.1 ? 0 : fits;
     }, first = (L) => [...L].sort((a, b) => b.w - a.w)[0];
     for (const e of F) {
-      const I = e.it.sort((a, b) => a.s - b.s), top = first(I.filter((r) => r.out)); let M, tired = 0;
-      for (let g = 60 + W / 12; ; g *= 1.25) {
-        const last = []; M = []; if (g / 6 > e.hi - e.lo) tired++;   // at the end of its reach a line may push further than it likes; only then the likeliest move gives up its dot
-        for (const r of I) { const i = !r.out ? 0 : r === top && tired < 2 ? 2 : 1, m = last[i]; if (m && r.s - m.of[0].s < (i ? Math.max(22, g / 6) : g)) m.of.push(r); else M.push(last[i] = { of: [r], out: r.out }); }
+      const I = e.it.sort((a, b) => a.s - b.s), top = first(I); let M, tired = 0;
+      for (let g = 10 + W / 72; ; g *= 1.25) {
+        let last; M = []; if (g > e.hi - e.lo) tired++;   // at the end of its reach a line may push further than it likes; only then the likeliest move gives up its dot
+        for (const r of I) if (r === top && tired < 2) M.push({ of: [r] }); else if (last && r.s - last.of[0].s < Math.max(22, g)) last.of.push(r); else M.push(last = { of: [r] });
         for (const m of M) { const { of } = m, n = of.length; m.a = n > 1 ? Math.max(12, 3.5 * String(n).length + 7) : of[0].d; m.b = n > 1 ? 10 : m.a; m.r0 = BIG / 1.24 / kp; m.z = Math.max(11, (e.i ? m.a : m.b) + 2.5); m.s = of.reduce((a, r) => a + r.s, 0) / n; }
         M.sort((a, b) => a.s - b.s); if (pack(M, e) + tired > 1) break;
       }
@@ -119,12 +120,7 @@ export function installEdgeLine(app) {
       pack(M, e);
       for (const m of M) {
         const { a, b, of } = m, c = e.c + (of[1] ? e.i ? e.c === t && t < H ? 0 : 10 * e.n : a * e.n : 0), [x, y] = e.i ? [m.u, c] : [c, m.u];
-        Object.assign(m, { e, x, y, l: x - a, r: x + a, t: y - b, b: y + b, w: "mark", k: first(of).k, wx: (x - W / 2) / sc + cam.cx, wy: (y - H / 2) / sc + cam.cy });
-        if (of[1]) {
-          const s = of.reduce((s, r) => s + r.w, 0) / (m.out ? me.ty === "positions" ? app._plays(f).top : app._maxW[f] : 9), D = of.map(({ k }) => (on(me.pi, k) || on(f, k) ? 1 : on(k, me.pi) ? -1 : 0)).filter(Boolean);
-          m.ink = Math.max(FLOOR, m.out ? Math.min(1, s) : 0); m.busy = m.out ? Math.sqrt(m.ink) : Math.max(0.2, Math.min(0.4, s));
-          m.way = m.out ? 1 : first(of).w ? -1 : D[0] ? D.reduce((s, d) => s + d) < 0 ? -1 : 1 : 0;
-        }
+        Object.assign(m, { e, x, y, l: x - a, r: x + a, t: y - b, b: y + b, w: "mark", k: first(of).k, wx: (x - W / 2) / sc + cam.cx, wy: (y - H / 2) / sc + cam.cy, ink: Math.min(1, of.reduce((s, r) => s + r.w, 0) / (me.ty === "positions" ? app._plays(f).top : app._maxW[f])) });
         for (const r of of) pins.set(r.k, m);
       }
     }
@@ -143,17 +139,16 @@ export function installEdgeLine(app) {
     try { draw.apply(app, arguments); } finally { back(); when = app.now; nb = 0; }
     app._lastNameBoxes = app._lastNameBoxes?.filter((q) => q.w !== "mark");
   };
-  // the numbers, flush with their edge (the end beyond it is off the screen, or under the card): filled in your side's colour for moves you
-  // can make, an outline for the rest. They are the map's, so they are drawn before the light, whose layer lies over all of it and under
+  // the numbers, flush with their edge (the end beyond it is off the screen, or under the card), filled in your side's colour. They are the map's, so they are drawn before the light, whose layer lies over all of it and under
   // every name; and the light asks where the dots truly are: it stands clear for the place it shows, which need not be the one stood on
   app._drawLight = (ctx, F) => {
     const { dpr, _marks: marks } = app;
     if (marks.length) {
       ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = "round"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif"; ctx.globalAlpha = app.alpha * app._fogLow;
+      ctx.lineWidth = 20; ctx.strokeStyle = app.rgba(app._mapColor(app.nodes[app.focusIdx]), 1); ctx.fillStyle = "#12162a";
       for (const m of marks) if (m.of[1]) {
         const h = (m.r - m.l) / 2 - 10, { i, c, n } = m.e;
-        for (const [w, col] of m.out ? [[20, app.rgba(app._mapColor(app.nodes[app.focusIdx]), 1)]] : [[20, "#4f587c"], [18, "#1c1e34"]]) { ctx.lineWidth = w; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); }
-        ctx.fillStyle = m.out ? "#12162a" : "#dbe2f0"; ctx.fillText(m.of.length, m.x, m.y + 1);
+        ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); ctx.fillText(m.of.length, m.x, m.y + 1);
       }
       ctx.restore();
     }

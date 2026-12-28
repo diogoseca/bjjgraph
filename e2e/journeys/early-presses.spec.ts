@@ -32,7 +32,7 @@ import { barTakes, journey } from "../dsl"
  * look back"; the pressed look never set → "the control shows the press was taken"; the panel-already-open check
  * removed → "the early press leaves the panel as the page opened it" (the hub); the search replayed as the logo → "the
  * early press ends where a late press ends" (the search button, touch); the reference page's re-render removed
- * (`_referenceLanded`) → "the early press ends where a late press ends" on the principle, system and learning pages.
+ * (_referenceLanded) → "the early press ends where a late press ends" on the principle, system and learning pages.
  * NON-KILL, recorded: openPane's own early branch removed stays green (30 of 30), because no early input reaches it (the
  * logo and the search have their own); it stands for any later caller.
  * REFSEARCH-2: the node pages below, and an early search on a page that opens the panel itself (the hub).
