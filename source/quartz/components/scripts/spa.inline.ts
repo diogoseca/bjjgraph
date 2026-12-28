@@ -143,6 +143,10 @@ function createRouter() {
     window.addEventListener("popstate", (event) => {
       const { url } = getOpts(event) ?? {}
       if (window.location.hash && window.location.pathname === url?.pathname) return
+      // one answer to a step: the app that is up opens the entry itself where it can (`_step`, neural/src/app.src.jsx)
+      try {
+        if ((window as any).__neural?._step?.()) return
+      } catch (e) {}
       try {
         navigate(new URL(window.location.toString()), true)
       } catch (e) {
