@@ -5,9 +5,9 @@ import { openChoiceVideo } from "../fixtures/video-cards"
 // THE SPACE ABOVE THE MOVES (a test of two pages in v1.432.0, the page for everybody since v1.435.0): `NG_SPACE` and `_fold` in neural/src/app.src.jsx
 // say how much of the first screen the map takes and where not, `layoutNow` in neural/src/reader.src.js the order under the moves. Real content: a
 // video is only there with it.
-//   1. the page from its first frame on   2. a question taken up, and one put away   3. a page without moves, a live catch, a story and a low window
+//   1. the page from its first frame on   2. a question taken up shows its answers; one put away   3. a page without moves, a live catch, a story and a low window
 //   keep the question under the moves   4. a question below the window has no clock, and no letter answers it   5. the parts are met in the order they
-//   stand in, by Tab, a screen reader and the index, and the paging keys are the browser's until the question is on the screen   6. a phone's own
+//   stand in, by Tab, a screen reader and the index, and the paging keys turn the pages down to the question and up from it   6. a phone's own
 //   bars   7. a film opened is told from every other press by `data-film-play`: it stands on whatever opens one, a move card's too, and on nothing else
 // Gone with the draw (v1.435.0): its groups, its key, its event and the look links; the picks nobody was shown.
 // The control in 4 is the page a low window has, asked for by the app's own switch (`before`).
@@ -68,6 +68,13 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
     expect([s.hand.t, s.film!.t, s.film!.b, s.card!.t], "the moves, the video and the question's own top stay").toEqual([was.hand.t, was.film!.t, was.film!.b, was.card!.t]); expect(s.card!.b - s.card!.t, "it is open").toBeGreaterThan(150); expect(clash(s), "nothing lies on the open question").toEqual([])
     if (!phone) { const right = (q: typeof s) => Math.min(...q.tiles.filter((t) => t.l > size[0] / 2).map((t) => t.t)); expect(right(s), "the article beside it stays where it was").toBe(right(was)); expect(right(s), "...and is beside it").toBeLessThan(s.card!.b) }
   })
+})
+
+for (const [width, height] of [[390, 631], [390, 844], [1280, 800]]) test(`a question taken up at the window's lower edge shows its answers, at ${width}x${height}`, async ({ page }) => {
+  const j = await article(page, [width, height]); await page.evaluate(() => { const a = (window as W).__neural, r = a._reader.root; r.scrollTop += a._landEl.getBoundingClientRect().bottom - innerHeight + 4 }); await j.readerLayoutSettled()
+  const at = () => page.evaluate(() => { const a = (window as W).__neural, v = a._reader.root.getBoundingClientRect(), c = a._landEl.getBoundingClientRect(), all = [...a._landEl.querySelectorAll("[data-land-mc-opt]")].map((b) => b.getBoundingClientRect()).filter((b) => b.height); return { asking: a._landEl.hasAttribute("data-land-ask"), top: c.top - v.top, bottom: c.bottom, first: all[0]?.top, last: all.at(-1)?.bottom, n: all.length, end: Math.min(innerHeight, v.bottom) } })
+  expect((await at()).asking, "premise: the line asks").toBe(true); await j.clickByMouse("[data-land-ask-go]"); await expect(page.locator("[data-land-ask]")).toHaveCount(0); const s = await at()   // (in the press itself: no motion to wait for)
+  expect(s.n, "premise: it has answers").toBeGreaterThan(1); expect(s.last! <= s.end || Math.abs(s.top - 6) <= 1, `every answer shows, or the card stands at the top of the pane: ${JSON.stringify(s)}`).toBe(true); expect(s.top, "...and the question with them").toBeGreaterThanOrEqual(0)
 })
 
 test("a question put away: its message has a place of its own, and nothing lies on it", async ({ page }) => {
@@ -205,13 +212,20 @@ for (const size of [[390, 631], [1440, 900]] as const) test(`Tab, a screen reade
   const film = await page.evaluate(() => { const w = window as W; w.__film = w.__neural._landFilmEl; return !!w.__film })
   await page.setViewportSize({ width: size[0], height: 480 }); await j.readerLayoutSettled(); expect(await parts(), "in a low window").toMatchObject({ page: "moves,question,video,article", index: "Moves,Questions,Video" })
   await page.setViewportSize({ width: size[0], height: size[1] }); await j.readerLayoutSettled(); expect(await parts(), "...and back").toMatchObject({ page: "moves,video,question,article", index: "Moves,Video,Questions" })
-  expect(Math.abs((await look(page)).film!.t - (size[1] - PEEK)), "the video looks out as before").toBeLessThanOrEqual(1)
+  await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 0 }); await j.readerLayoutSettled(); expect(Math.abs((await look(page)).film!.t - (size[1] - PEEK)), "the video looks out as before").toBeLessThanOrEqual(1)
   expect([film, await page.evaluate(() => (window as W).__film === (window as W).__neural._landFilmEl)], "the video itself never moved").toEqual([true, true])
 })
 
-for (const size of SIZES) test(`the paging keys are the browser's until the question is on the screen, at ${size[0]}x${size[1]}`, async ({ page }) => {
-  const j = await article(page, size), at = () => page.evaluate(() => { const a = (window as W).__neural, r = a._reader.root; return { scroll: Math.round(r.scrollTop), top: Math.round(a._landEl.getBoundingClientRect().top), mine: (window as W).__mine } })
-  await page.evaluate(() => { const w = window as W, r = w.__neural._reader, was = r.gameKey.bind(r); w.__mine = []; r.gameKey = (e: Event) => { const y = was(e); w.__mine.push(y); return y } })
-  for (const key of ["PageDown", "End"]) { await page.evaluate(() => { (document.activeElement as HTMLElement)?.blur(); (window as W).__mine.length = 0 }); await page.keyboard.press(key); await j.readerLayoutSettled(); const s = await at(); expect([s.mine.some(Boolean), s.scroll], key + " does not jump to a question under the window").toEqual([false, 0]) }
-  await near(page); await j.readerLayoutSettled(); await page.evaluate(() => { (document.activeElement as HTMLElement)?.blur(); (window as W).__mine.length = 0; (window as W).__neural._reader.interacting = false }); await page.keyboard.press("PageDown"); expect((await at()).mine.some(Boolean), "on the screen, the question reads by them as it did").toBe(true)
+test("a hand narrower than the page: the asking line keeps the video's edges, at 1440x900", async ({ page }) => {
+  await article(page, [1440, 900], { path: "/Submissions/Armbar" }); const s = await look(page), label = await page.evaluate(() => (window as W).__neural.optionsRef.current.firstElementChild.getBoundingClientRect().left)
+  expect(label - s.film!.l, "premise: the moves' label stands further in than the video").toBeGreaterThan(20); expect(Math.abs(s.card!.l - s.film!.l), "it begins at the video's edge").toBeLessThanOrEqual(2); expect(s.card!.r, "and ends inside the page").toBeLessThanOrEqual(s.film!.r + 1)
+})
+
+for (const size of SIZES) test(`the paging keys turn the pages down to the question, and back up from it, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await article(page, size), at = () => page.evaluate(() => { const a = (window as W).__neural, r = a._reader.root; return { scroll: Math.round(r.scrollTop), page: r.clientHeight, start: a._landEl.offsetTop - 6 } })
+  const key = async (k: string) => { await page.evaluate(() => { (document.activeElement as HTMLElement)?.blur(); (window as W).__neural._reader.interacting = false }); await page.keyboard.press(k); await j.readerLayoutSettled(); return (await at()).scroll }
+  const { page: high, start } = await at(); expect(start, "premise: the question lies under the window").toBeGreaterThan(high - 44)
+  let was = 0; for (let i = 0; i < 9 && was < start; i++) { const now = await key("PageDown"); expect(now - was, "a page at a time, past nothing").toBeLessThan(high); expect(now, "...on its way down").toBeGreaterThan(was); expect(now, "...and not past the question").toBeLessThanOrEqual(start); was = now }
+  expect(was, "to the question's top").toBe(start); expect(await key("PageUp"), "from there PageUp goes on up").toBe(Math.max(0, Math.round(start - high * .85)))
+  await key("End"); expect((await at()).scroll, "End reads to the question's end, not the article's").toBeLessThan(start + 1200); await page.evaluate((y) => { (window as W).__neural._reader.root.scrollTop = y }, start); expect(await key("Home"), "and Home from it goes to the moves").toBe(0)
 })

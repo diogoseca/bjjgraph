@@ -1521,11 +1521,12 @@ class Reader {
         !/^(Home|End|PageUp|PageDown)$/.test(event.key)) return false;
     // The question's own span: since D-338 Videos and Moves sit above it, so Home is its top edge.
     // Home and PageUp never move the view down (D5-S2: at arrival the reader sits above the card).
-    // While it lies under the window's edge the keys are the browser's: PageDown went to it past the video, over what nobody had seen (v1.435.0).
-    if (card.offsetTop > this.root.scrollTop + this.root.clientHeight - 44) return false;
+    // Under the window's edge (it comes after the video, v1.435.0) PageDown turns one page and stops at it: it went there at once, past what nobody
+    // had seen. And from its top edge PageUp and Home go on up: the moves and the video stand there.
     const top = this.root.scrollTop, start = Math.max(0, card.offsetTop - 6), end = Math.max(start, card.offsetTop + card.offsetHeight + 12 - this.root.clientHeight);
-    const to = event.key === "Home" ? start : event.key === "End" ? end : Math.max(start, Math.min(end, top + this.root.clientHeight * .85 * (event.key === "PageUp" ? -1 : 1)));
-    this.root.scrollTop = /Home|Up/.test(event.key) ? Math.min(top, to) : to;
+    const page = this.root.clientHeight, step = page * .85, above = top <= start;
+    this.root.scrollTop = event.key === "Home" ? above ? 0 : start : event.key === "End" ? end : event.key === "PageUp" ? Math.max(above ? 0 : start, top - step)
+      : card.offsetTop > top + page - 44 ? Math.min(start, top + step) : Math.max(start, Math.min(end, top + step));
     event.preventDefault();
     return true;
   }
@@ -2089,7 +2090,8 @@ class Reader {
         // Your choices/moves label". The label is its group's first line, 3px inside it, and the line's text sits 4px inside
         // the card. offsetLeft, because a scrolled tray or Inspect's slide moves the label and must not take the line along.
         const moves = showHand && asking && row.firstElementChild;
-        if (moves) cardX = rowLeft + moves.offsetLeft - 1;
+        // Under the video (`fold`) it is the video's edge: a hand of few moves is centred, and its label's place carried the line out of the page.
+        if (moves) cardX = (fold ? free.center - grid / 2 : rowLeft + moves.offsetLeft) - 1;
         if (card) position(card, cardX, cardY);
         // The deck's backs peek 3px per remaining card below the face; the article clears them.
         if (showCard) y += cardHeight + 3 * (a._landStackEl?.childElementCount || 0);

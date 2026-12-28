@@ -30204,3 +30204,15 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 **Room in the first download.** `filmLayout`, `_landFilmMoved`, `_referenceLanded`, `_referenceArrives` and `_readerMayFocus` stood in `app.src.jsx` though only the reader called them; they are the reader's own now: 540 bytes (gzip) less in the first download, of which the badge's word takes 24. The later files grow by the same code. Nothing dead was found to cut: every method without a caller in the sources is used by a journey or a unit test, and every rule of the start's stylesheet has a carrier.
 
 **Tests.** `e2e/journeys/first-line.spec.ts`, rows `first-line-*`. `opening-rows-wait.spec.ts` W4 holds the reader's file back 3 s and refuses it, on the front page and on a place's own, while an orb is pressed, a roll is begun from the map, a move lands and Escape is pressed: no error. Rows `late-line-fitted-after-the-film`, `ask-line-whole-grid` and `u110-film-uncapped` followed the moved code. `fallback-stale-player` had named no journey since v1.282.0 (no film plays any more in the box that moves), so its claim is a unit test now, in `tests/reader_handoff.test.mjs`.
+
+## v1.435.0 — The moves at the bottom of the first screen are the page (MOVES-DEFAULT, 28 Dec 2026)
+
+**What changes for whom.** Everybody, on every page that has moves: the map takes the room the row of moves leaves, the current video looks out under the moves with its name (46 px), and the question comes after the video, which is as wide as the moves. It was one of the two pages of v1.432.0's test, which never reached the live site; there is no test any more.
+
+**What went.** `fold.src.js` with the draw, the key `bjj_fold`, the event `neural_fold_drawn` and its exposure, the addresses `?fold=…`, the picks nobody was shown (the question right under the moves by choice, or not shown while it asks; the video in the right column or 640 px wide), and their journeys, units and mutant rows. What is left is `NG_SPACE`, one table of three numbers, and `_fold`, which says where the page has no room for it.
+
+**Where the question still stands right under the moves:** a live catch (its question has a clock and is answered on the first screen), an introduction, and a window of 500 px and less.
+
+**What follows from the order.** Tab, a screen reader and the contents list meet the parts as they stand: moves, video, question, article; where the question stands under the moves, in that order. The video's element never moves (that would reload a player), so the question's do. PageDown went to the question from the first screen on, and would have jumped there over the video: it turns one page and stops at the question, and from the question's top Home and PageUp go on up. "Answer for Points" opens the answers into view in every window, not only on a phone under 844 px: the line stands wherever the player has scrolled it, mostly low.
+
+**Tests.** `e2e/journeys/fold.spec.ts` (its control is the page a low window has), `tests/fold.test.mjs` with `tests/artifacts/fold_mutants.mjs`, rows `fold-*`.
