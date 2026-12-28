@@ -1949,7 +1949,7 @@ class Reader {
             if (asking) this.teaseDrop = [card, y - cardY];
             const from = cardY + (this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0);
             reach = from - y; y = from;
-          } else if (column && !alone) { y = filmTop; reach = mediaHeight; }
+          } else if (column && homeMedia && !alone && !rect(label("card")).height) { y = filmTop; reach = mediaHeight; }
         }
         else if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
         else if (homeMedia && !showCard && !beside) {

@@ -87,6 +87,24 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
   })
 })
 
+test("a question put away leaves its label, and nothing lies on it, whatever the video's width", async ({ page }) => {
+  const j = await article(page, [1000, 800], { stored: { bjj_fold: "moves" } })   // (from 1,350 px on the index carries the label)
+  await j.clickByMouse("[data-land-ask-go]"); await expect(page.locator("[data-land-ask]")).toHaveCount(0); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-close]", "the card's X"); await j.readerLayoutSettled()
+  for (const video of ["right", "mid", "full"]) {
+    await page.evaluate((row) => { const a = (window as W).__neural; a._fold = () => row; a._reader.layoutNow() }, { peek: 46, ask: "video", video }); await j.readerLayoutSettled(); const s = await look(page)
+    const label = await page.evaluate(() => { const q = (window as W).__neural._reader.gameSections.find((p: any) => p.part === "card").card.getBoundingClientRect(); return { l: Math.round(q.left), t: Math.round(q.top), r: Math.round(q.right), b: Math.round(q.bottom) } })
+    expect([s.card, label.b > label.t], video + ": premise, the question is away and its label is painted").toEqual([null, true]); expect(clash(s), video).toEqual([]); expect([s.film!, ...s.tiles].filter((t) => over(t, label)), video + ": on its label").toEqual([])
+  }
+})
+
+for (const size of SIZES) test(`a page without a row of moves is today's page in both groups, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  for (const path of ["/Submissions/Rear-Naked-Choke", "/Principles/Base", "/Systems/10th-Planet-No-Gi-Guard-System"]) {
+    const seen: any[] = []
+    for (const g of ["today", "moves"]) { const j = await open(page, size, { path, stored: { bjj_fold: g } }); await expect(page.locator(READY), path).toBeVisible(); await j.readerLayoutSettled(); seen.push(await page.evaluate(() => { const a = (window as any).__neural, r = a._reader; return { hand: !!a._handShown(), band: r.nodeBand && Math.round(r.nodeBand.height), article: Math.round(r.articleEl.getBoundingClientRect().top) } })) }
+    expect(seen[0].hand, "premise: no moves on " + path).toBe(false); expect(seen[1], path).toEqual(seen[0])
+  }
+})
+
 test("a device keeps its group on every later page, and is told once", async ({ page }) => {
   await article(page, SIZES[0], { u: U.moves }); expect(await told(page)).toHaveLength(1)
   for (const path of [PLACE, "/Transitions/Knee-Slice-Pass"]) { await article(page, SIZES[0], { path, u: U.today, keep: true }); expect([(await look(page)).group, await key(page), (await told(page)).length], path).toEqual(["moves", "moves", 1]) }
