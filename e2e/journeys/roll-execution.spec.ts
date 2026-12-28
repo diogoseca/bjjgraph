@@ -449,6 +449,7 @@ for (const height of [844, 631]) {
       }, opt.name)
       expect(press.visible, `premise: the card is visible at ${y}px`).toBeGreaterThanOrEqual(12)
       expect(press, `premise: a press at ${y}px lands on the card, not its play circle`).toMatchObject({ ok: true })
+      await j.handTakesPress()   // the step before may have landed less than 0.4 s ago: this loop outruns the page's clock
       await page.mouse.click(press.x, press.y)
       for (let spent = 0; !(await sweeping()); spent += 40) {
         expect(spent, "the pick reaches its sweep").toBeLessThan(20000)
