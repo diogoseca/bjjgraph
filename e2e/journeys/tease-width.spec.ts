@@ -98,5 +98,4 @@ test("v1.253.0: with Moves closed after the tease, the question keeps its step u
 // Red-proof (v1.253.0, tests/artifacts/article_sections_mutants.mjs on the served reader.js, against a green baseline):
 // (v1.430.15's: row `ask-line-whole-grid` of tests/artifacts/neural_app_mutants.mjs, on the built app.)
 //   tease-column-width ...... the tease back to the column's width ............. killed: the tease ends on the grid's right edge (707 / 1204)
-//   tease-drop-lost ......... the film no longer dropped under the tease ........ killed: the film starts under the tease
-//   tease-drop-asking-only .. the drop only while asking .......................... killed: the film keeps its place as the question opens (-21.5px)
+//   (v1.435.0: tease-drop-lost and tease-drop-asking-only are retired: the film stands over the question and is dropped by nothing)

@@ -1239,12 +1239,25 @@ export const controls = [
     [['&&(!this._landQ||!!this._landQ.seen)', '']], '17 seconds on'],
   ['fold-clock-at-the-edge', 'fold.spec.ts', 'a question below the window.*390x631',
     [['up:i.top<a-60', 'up:i.top<a']], 'its edge alone starts no clock'],
+  // WHAT IS BEING READ STANDS STILL (v1.435.0): the video over the text and the question changes its height with the width, and comes late
+  ['fold-line-held-from-the-top-alone', 'article-dashboard.spec.ts', 'at 1152x900 opening Explore keeps the line at the reader.s top .30',
+    [['<(C?innerHeight/3:c)', '<c']], 'keeps its place', null, 'reader.js'],
+  ['fold-open-question-not-held', 'pane-layout.spec.ts', '1440px pane moves film, card, article',
+    [['(ht||at||S(e).top<', '(ht||S(e).top<']], 'card keeps its vertical dock', null, 'reader.js'],
+  ['fold-late-video-over-an-open-question', 'coldstart-backfill.spec.ts', 'a late dossier preserves both the unanswered question',
+    [['||at&&!this.Lt&&h._landFilmEl)', ')']], 'the question stands where it was', null, 'reader.js'],
+  // a question taken up scrolls into view, and the article's text can then lie under a second click
+  ['fold-article-link-under-a-double-click', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click with the article beside the card',
+    [['t._landTapGuard("land")&&(i.preventDefault(),i.stopPropagation())', '0&&(i.preventDefault(),i.stopPropagation())']], 'the question is still open, the page and the address as they were', null, 'reader.js'],
+  // a live catch keeps the page it had, and its take-up scrolls nothing on a computer
+  ['fold-catch-scrolled-on-a-computer', 'covered-card.spec.ts', 'U35 D-433.*1440x900',
+    [['if(n&&(!this._defensePressure||this.isMobile()&&innerHeight<844))', 'if(n)']], 'no automatic scroll writer through Answer for Points'],
   // the question's edge looks out at the foot until a landing's video is in: held there, the new place came scrolled down by the video's height
   ['fold-edge-held-for-a-late-video', 'fold.spec.ts', 'a question below the window.*390x631',
     [['<innerHeight-60', '<innerHeight']], 'premise: under the window', null, 'reader.js'],
   // a page without a video shows 46px of its question's card at arrival, its text cut off: at 44 the clock ran for a question nobody could read
-  ['fold-clock-at-the-46-px', 'opening-once.spec.ts', 'the front page: UNSEEN',
-    [['up:i.top<a-60', 'up:i.top<a-44']], 'CLOCK: none before the question is seen'],
+  ['fold-clock-at-the-46-px', 'fold.spec.ts', 'a question below the window.*1280x800',
+    [['up:i.top<a-60', 'up:i.top<a-44']], 'nor do 50 px of it'],
   ['fold-clock-at-its-last-edge', 'fold.spec.ts', 'a question below the window.*1280x800',
     [['i.top<a-60&&i.bottom>s+60', 'i.top<a-60']], 'nor does its last edge start one'],
   ['fold-letter-for-an-unseen-question', 'fold.spec.ts', 'a letter answers no question.*1280x800',

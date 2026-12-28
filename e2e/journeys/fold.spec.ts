@@ -144,7 +144,9 @@ for (const size of SIZES) test(`a question below the window has no clock until i
   // scrolled to as a hand does it, by the wheel over the video; its edge alone, 20 px, is not a question one can read
   const scroll = async (by: number) => { const y = await page.evaluate(() => { const f = document.querySelector(".ng-reader-media-home")!.getBoundingClientRect(); return (Math.max(80, f.top) + Math.min(innerHeight, f.bottom)) / 2 }); await page.mouse.move(size[0] / 2, y); await page.mouse.wheel(0, by); await page.waitForTimeout(80); await j.readerLayoutSettled(); await j.advance(50) }
   while ((s = await now()).top > size[1] - 20) await scroll(Math.min(100, s.top - size[1] + 20)); await j.advance(500); s = await now(); expect([s.top, s.left], "its edge alone starts no clock").toEqual([size[1] - 20, null])
-  await scroll(120); s = await now(); expect([s.top, s.answered], "premise: it stands on the screen").toEqual([size[1] - 140, false]); expect(s.left, "the clock begins there, with all its time").toBeGreaterThan(13_300)
+  // nor 50 px, more than the 46 a page without a video shows of it at arrival: its text is cut off there still
+  await scroll(30); await j.advance(500); s = await now(); expect([s.top, s.left], "nor do 50 px of it").toEqual([size[1] - 50, null])
+  await scroll(90); s = await now(); expect([s.top, s.answered], "premise: it stands on the screen").toEqual([size[1] - 140, false]); expect(s.left, "the clock begins there, with all its time").toBeGreaterThan(13_300)
   await j.advance(2000); expect(Math.round((s.left! - (await now()).left!) / 100), "...and runs").toBe(20); for (let i = 0; i < 6; i++) await j.advance(2000); expect((await now()).told, "...to its end, before a player who has seen it").toEqual(["expiry_warning", "expiry_warning", "expiry_warning", "land_q_expired", "combo_break"])
 })
 
