@@ -623,9 +623,9 @@ Pinned by `tests/mastery_gold.test.mjs`.
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
 
-**Direction (v1.417.0).** On the lines of your place, lights run out on its ways out and
-in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
-arrowheads. None on other lines or while a move travels.
+**Direction (v1.417.0).** From your place, lights run out on ways out, in on ways in (over 12: the
+busiest per 15°), more where likelier; after 45 s idle or under reduced motion, still
+arrowheads. None elsewhere, or while a move travels.
 
 **What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).

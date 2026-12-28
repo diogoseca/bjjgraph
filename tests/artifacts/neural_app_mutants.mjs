@@ -202,13 +202,18 @@ export const controls = [
   ['lights-layer-takes-press', 'map-lights.spec.ts', 'the names stand',
     [['t.style.pointerEvents="none",this.canvas.after(t)', 'this.canvas.after(t)']], 'what a press at the place meets'],
   ['lights-wake-the-map', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
-    [['(this._wayRaf=requestAnimationFrame(Dn))', '(this._wayRaf=requestAnimationFrame(P=>{Dn(P),this.requestFrame("lights")}))']], 'the map falls asleep, lights or not'],
+    [['(this._wayRaf=requestAnimationFrame(Sn))', '(this._wayRaf=requestAnimationFrame(P=>{Sn(P),this.requestFrame("lights")}))']], 'the map falls asleep, lights or not'],
   ['lights-no-loop', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
-    [['(this._wayRaf=requestAnimationFrame(Dn))', '0']], 'pictures in 2 s'],
+    [['(this._wayRaf=requestAnimationFrame(Sn))', '0']], 'pictures in 2 s'],
   ['lights-whole-line', 'map-lights.spec.ts', '1280x800 /Positions/Open-Guard/Bottom: within',
-    [['dt*Math.min(1,((ft<0?os.l:e)-H)/ft,((ht<0?0:et)-B)/ht)-V,', 'dt-V,']], 'ways on which no light was seen to run'],
+    [['Jt*Math.min(1,((xt<0?is.l:e)-F)/xt,((vt<0?0:tt)-H)/vt)-j,', 'Jt-j,']], 'ways on which no light was seen to run'],
   ['lights-too-few', 'map-lights.spec.ts', '390x691 /Positions/Open-Guard/Bottom: within',
     [['/(2.5+12*', '/(.7+12*']], 'ways on which no light was seen to run'],
+  // (v1.434.1: of more than twelve ways in only the busiest from each 15 degrees carries lights)
+  ['lights-on-every-way-in', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: from every direction',
+    [['N.filter(tt=>tt.k<0)[12]', 'N.filter(tt=>tt.k<0)[9999]']], 'lights in at once'],
+  ['lights-in-nowhere', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: from every direction',
+    [['!tt[Z=Math.floor(', 'tt[Z=Math.floor(']], 'directions with a way in and no light from there'],
   // THE PLACE A MOVE LEAVES, AND THE LANDING UNDER ITS CARD (v1.430.12): the glow comes back as the light arrives; every arrowhead at once
   // while a card lies over the place (`still` is a local of the drawing, so the frame it was so in is noted, and asked)
   ['glow-back-while-it-is-decided', 'camera-continuity.spec.ts', '1440px camera continuity.*every move of a hand',
@@ -222,9 +227,9 @@ export const controls = [
   ['lights-focus-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
     [['"focus",s=>{s.target===window&&(this._winBlur=!1,t())}', '"focus",s=>{s.target===window&&(this._winBlur=!1)}']], 'the window in front again: they run'],
   ['lights-over-names', 'map-lights.spec.ts', 'the names stand',
-    [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
+    [['&&!J.some(kt=>fe>kt.l&&fe<kt.r&&ks>kt.t&&ks<kt.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
-    [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
+    [['F===this.focusIdx&&!this.activeMove&&', 'F===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
   ['map-number-press-goes-on', 'edge-line.spec.ts', '1280x800: a number pressed',
     [['if(this._updateHover(_,1))l=1;else if(f>=0){', 'this._updateHover(_,1);if(f>=0){']], 'the press did nothing else'],
   // EDGE1 (v1.428.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: those in the

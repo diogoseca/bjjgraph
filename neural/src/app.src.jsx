@@ -26966,7 +26966,7 @@ class Component extends DCLogic {
     // success% for a position's moves; outcome% for a technique's landings) relative to the
     // node's strongest edge — the probable paths read instantly, the unlikely ones stay whisper-faint.
     // A place lights the moves its hand deals (`_plays`, v1.427.1); its other lines are drawn at the faintest.
-    const ways = this._ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
+    let ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
     if (this.adj && this.alpha > 0.05) {
       const lit = [];
       for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
@@ -26994,8 +26994,18 @@ class Component extends DCLogic {
           ctx.strokeStyle = g2;
           ctx.beginPath(); ctx.moveTo(cn.x, cy); ctx.lineTo(o.x, oy); ctx.stroke();
         }
+        // ONE LIGHT IN FROM EACH DIRECTION (v1.434.1): of more than twelve ways in, only the busiest from each 15 degrees carries lights (`got`: that
+        // direction has its own), and the one under a resting mouse; every line stays. Side Control Top has 211 of them: a light on each was a
+        // storm in which your own ways out were lost. (At about 20 of 242 places; in none of their 344 directions does the busiest show under 40 px
+        // where another shows more.) By the graph's own places and shares, never the camera's nor the lift's: no drag, no zoom and no frame can
+        // pass a light from a line to its neighbour
+        if (li === this.focusIdx && ways.filter((w) => w.k < 0)[12]) {
+          const got = {};
+          ways = ways.sort((p, q) => q.r - p.r).filter(({ n, k }) => k > 0 || !got[k = Math.floor(Math.atan2(n.y - cn.y, n.x - cn.x) * 12 / Math.PI)] && (got[k] = 1) || n.idx === hv);
+        }
       }
     }
+    this._ways = ways;
     // THE HOVER'S PULSE (HOVER3; the owner, 7 Dec 2026: "a pulse of signals from the main position to this position ... every
     // few seconds ... like this dashed line that moves from the inbound to the outbound node"). While a resting mouse lights a
     // node (`hv`) and the main node is lit (`drawFocus`: the selected node, or where you stand), a dashed stretch travels the
