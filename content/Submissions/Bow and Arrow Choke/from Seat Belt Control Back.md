@@ -202,7 +202,7 @@ Strategically, the bow and arrow creates a devastating dilemma when combined wit
 
 - Secure the pants grip before committing to extension - without lower body control the opponent can rotate free
 
-- Use incremental pressure rather than explosive jerking to maximize control and allow safe training
+- Use incremental pressure rather than explosive jerking to keep control and to leave them time to tap
 
 - Keep the choking collar taut across the throat throughout the sequence - any slack allows defensive hand insertion
 
@@ -222,9 +222,9 @@ Strategically, the bow and arrow creates a devastating dilemma when combined wit
 
 - **Begin controlled body extension**: Start extending your body away from your opponent by straightening your hips and legs while pulling ...
 
-- **Drive full leg extension with collar pull**: Push your hooked leg straight with full hip drive while simultaneously pulling the collar grip towar...
+- **Drive full leg extension with collar pull**: Push your hooked leg straight slowly while simultaneously pulling the collar grip toward your hip an...
 
-- **Squeeze and maintain finishing pressure**: With full extension achieved, squeeze your knees together slightly while maintaining the pulling ten...
+- **Squeeze and maintain finishing pressure**: With the collar tight, squeeze your knees together slightly while maintaining the pulling tension on...
 
 - **Monitor for tap and execute release protocol**: Throughout the finish, actively monitor for any tap signal including verbal tap, hand tap, foot tap,...
 

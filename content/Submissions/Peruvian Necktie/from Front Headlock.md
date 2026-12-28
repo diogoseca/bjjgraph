@@ -65,7 +65,7 @@ description: "The Peruvian Necktie from Front Headlock needs your forearm deep u
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Peruvian Necktie from Front Headlock",
-  "description": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, driving their head into the choking forearm to seal both carotid arteries.",
+  "description": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, keeping their head on the choking forearm to seal both carotid arteries.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Peruvian Necktie from Front Headlock needs your forearm deep u
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, driving their head into the choking forearm to seal both carotid arteries.**
+**The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, keeping their head on the choking forearm to seal both carotid arteries.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -94,7 +94,7 @@ description: "The Peruvian Necktie from Front Headlock needs your forearm deep u
 
 The Peruvian Necktie from front headlock is a devastating blood choke that combines forearm compression with leg-over-head pressure to attack both carotid arteries simultaneously. The front headlock provides the ideal launching position because you already control the opponent's head and can threaten guillotines, darces, and anacondas before committing to the necktie. This forces opponents into defensive patterns that expose them to the necktie setup.
 
-The mechanic that distinguishes the Peruvian Necktie from other front headlock submissions is the leg thrown over the back of the opponent's neck. This leg acts as a force multiplier, driving the opponent's head downward into the choking forearm while a locked gable grip prevents escape. The opponent's own trapped arm creates a secondary compression point, effectively sealing both sides of the neck. The result is one of the tightest blood chokes available from any grappling position, with unconsciousness possible within seconds of a clean lock.
+The mechanic that distinguishes the Peruvian Necktie from other front headlock submissions is the leg thrown over the back of the opponent's neck. This leg keeps the opponent's head down on the choking forearm while a locked gable grip prevents escape. It does not push: more force from the leg only bends the neck. The opponent's own trapped arm creates a secondary compression point, effectively sealing both sides of the neck. The result is one of the tightest blood chokes available from any grappling position, with unconsciousness possible within seconds of a clean lock.
 
 Strategically, the Peruvian Necktie works best as part of a comprehensive front headlock attack system. Opponents defending guillotine attempts often keep their posture low and head tucked, which is precisely the posture that exposes them to the necktie. The grip transition from a standard front headlock to the Peruvian Necktie configuration is subtle enough that experienced defenders may not recognize the threat until the leg is already over their head, at which point escape options become severely limited. This submission punishes the most common front headlock defensive posture, making it an essential addition to any front headlock system.
 
@@ -164,7 +164,7 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - Sit through at a 45-degree angle away from the trapped arm side so that both sides of the neck close
 
-- Pull the head toward your hip while driving the leg downward — these opposing forces create the compression that finishes the choke
+- Pull the head slowly toward your hip while the leg keeps it down — the forearm and their trapped arm close the neck; more force from the leg only bends it
 
 - Maintain gable grip tightness throughout the finish — any slack in the grip allows blood flow and gives the opponent recovery time
 
@@ -184,9 +184,9 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - **Sit through at a 45-degree angle**: Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the...
 
-- **Apply finishing compression**: Extend the leg draped over their head while simultaneously pulling the gable grip toward your chest....
+- **Apply finishing compression**: Let the leg lie over the back of their head without pushing, and draw the gable grip slowly toward y...
 
-- **Refine angle if needed**: If they are still fighting, the choke is not closed yet: micro-adjust by walking your hips slightly ...
+- **Refine angle if needed**: If there is still slack, the choke is not closed yet: micro-adjust by walking your hips slowly a lit...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - **Sitting straight back instead of at a 45-degree angle**
   - Consequence: Reduces the stretch across the carotid arteries and allows the opponent to follow your movement, relieving pressure and potentially escaping
-  - Correction: Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — and both sides of the neck close.
+  - Correction: Sit to the choking arm side at a 45-degree angle. Your grip draws the head toward your hip, the leg only keeps it down, and both sides of the neck close.
 
 - **Failing to trap the opponent's far arm before locking the grip**
   - Consequence: The opponent can use the free arm to post, frame against your hip, or fight the grip, and one carotid remains uncompressed so the choke becomes a squeeze without finish
@@ -224,7 +224,7 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - Never flatten to the mat — maintain your knees under your hips to preserve the base needed for escape movements
 
-- If the leg lands over your head, fight the grip immediately rather than trying to remove the leg first
+- If the leg lands over your head, fight the grip immediately rather than trying to remove the leg first. Once the sit-through begins, tap
 
 - Use forward motion toward the attacker rather than pulling away, which tightens the choke
 
@@ -248,9 +248,9 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 
 - Posture up explosively and drive forward into the attacker before the leg lands, breaking the grip configuration and returning to standard front headlock battle
 
-- Forward roll through the choke attempt when the leg is over the head but before the sit-through completes, inverting to recover guard position
+- Forward roll through the choke attempt when the leg is over the head but before the sit-through begins, inverting to recover guard position
 
-- Circle away from the choking arm side while hand-fighting the grip to create enough angle to extract your head from the choking arm
+- Before the leg is over your head, circle away from the choking arm side while hand-fighting the grip to create enough angle to extract your head from the choking arm
 
 
 </section>
@@ -267,7 +267,7 @@ Strategically, the Peruvian Necktie works best as part of a comprehensive front 
 **S-Grip Variation**: Use an S-grip (finger-hook grip) instead of gable grip when hands are sweaty or opponent is actively fighting the grip. The S-grip allows faster transitions between grips and can be locked from slightly different angles than the gable grip. (When to use: No-gi situations with heavy sweating where gable grip breaks easily, or when transitioning rapidly from another submission attempt.)
 
 
-**Sprawl Finish**: Instead of sitting through, maintain a heavy sprawl position with hips driving into the opponent's upper back while the leg over the head creates downward neck pressure. Finish by walking hips away from the opponent to stretch the neck rather than pulling with the grip. (When to use: When opponent is resisting the sit-through by driving forward, or when you want to maintain top position in case the choke fails.)
+**Sprawl Finish**: Instead of sitting through, maintain a heavy sprawl position with hips driving into the opponent's upper back while the leg over the neck only keeps the head down. Finish by walking hips slowly away from the opponent to take out the slack rather than pulling with the grip, and stop once both sides of the neck are closed. (When to use: When opponent is resisting the sit-through by driving forward, or when you want to maintain top position in case the choke fails.)
 
 
 

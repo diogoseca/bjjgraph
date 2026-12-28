@@ -109,7 +109,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
       "name": "What specific indicators tell you the Kimura has reached the point of no escape for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when three conditions are met simultaneously: the figure-four grip is locked at or below their wrist with elbows squeezed tight, their arm has been driven past the midline of their back removing their ability to use core rotation to resist, and your hips are positioned close to their shoulder with bodyweight committed to the rotational pressure. Once all three are achieved, the defender cannot generate sufficient counter-force to prevent the finish regardless of their strength level."
+        "text": "The point of no escape occurs when three conditions are met simultaneously: the figure-four grip is locked at or below their wrist with elbows squeezed tight, their arm has been driven past the midline of their back removing their ability to use core rotation to resist, and your hips are positioned close to their shoulder with bodyweight committed to the rotational pressure. Once all three are achieved, the defender cannot get out any more. You do not have to turn that far: hold at the first firm resistance, which comes earlier in a stiff shoulder, and wait for the tap."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
       "name": "Overhook control Kimura: they rotate toward you mid-finish—how do you keep the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their rotation without turning the arm, by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves."
+        "text": "Follow their rotation without turning the arm, by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back slowly. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves."
       }
     }
   ]
@@ -321,7 +321,7 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Overhook Control?</p>
 
-- **Opponent pins their own wrist to their belt or hip to prevent figure-four establishment** (Effectiveness: High) - Your Response: Peel their grip by wedging your fingers under their wrist and levering it away from their body using your forearm as a fulcrum. Alternatively, transition to a two-on-one arm drag and take the back instead of forcing the Kimura grip. → Leads to [[Positions/Overhook Control]]
+- **Opponent pins their own wrist to their belt or hip to prevent figure-four establishment** (Effectiveness: High) - Your Response: Peel their grip by wedging your fingers under their wrist and levering it away from their body using your forearm as a fulcrum, and stop the moment it comes off. Alternatively, transition to a two-on-one arm drag and take the back instead of forcing the Kimura grip. → Leads to [[Positions/Overhook Control]]
 - **Opponent straightens their arm and extends it to prevent the bend needed for figure-four** (Effectiveness: Medium) - Your Response: Do not press on the elbow of a straight arm. Keep the overhook tight and your weight on their shoulder until the arm bends again, then lock the figure-four. If the arm stays straight, stay in overhook control or change to another attack. → Leads to [[Positions/Overhook Control]]
 - **Opponent pulls guard and uses closed guard to control your posture and prevent finishing mechanics** (Effectiveness: Medium) - Your Response: If they pull closed guard before you establish the figure-four, the Kimura attempt is largely neutralized from top. Disengage the submission attempt, posture up to break their guard, and work to pass. If the figure-four is already locked, posture up within their guard and finish slowly from there, without stacking them. → Leads to [[Positions/Closed Guard]]
 - **Opponent rotates their body toward you to reduce the rotational angle on their shoulder** (Effectiveness: Medium) - Your Response: Follow their rotation without turning the arm, by adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Step over their body if needed to re-establish the correct finishing angle. Their rotation creates opportunities to take the back if they over-commit to the turn. → Leads to [[Positions/Overhook Control]]
@@ -363,7 +363,7 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 ### 6. Applying the submission with jerky or explosive movements
 
 - **Consequence**: Shoulder injuries including rotator cuff tears and labral damage that require months of recovery and potentially surgery. Destroys trust with training partners.
-- **Correction**: Apply smooth, progressive rotational pressure over 3-5 seconds minimum. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement.
+- **Correction**: Apply smooth, progressive rotational pressure over 3-5 seconds minimum, in competition too, and stop at the first firm resistance. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement.
 
 
 
@@ -379,16 +379,16 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 Practice the grip switch from overhook to figure-four on a non-resisting partner. Focus on maintaining armpit seal throughout the transition, capturing the wrist precisely, and locking the figure-four without releasing shoulder pressure. Drill 50 repetitions per side until the transition is fluid and automatic.
 
 **Phase 2: Finishing Mechanics Isolation** - Hip positioning and rotational pressure application
-With the figure-four already established, practice different finishing angles: sprawling away, stepping over, and stacking. Focus on using whole-body mechanics rather than arm strength. Partner provides light resistance to help you find the correct hip angle and pressure direction for each variation.
+With the figure-four already established, practice different finishing angles: sprawling away and stepping over. Stop every turn at the first firm resistance. Focus on using whole-body mechanics rather than arm strength. Partner provides light resistance to help you find the correct hip angle and pressure direction for each variation.
 
 **Phase 3: Progressive Resistance Drilling** - Completing the full sequence against increasing defense
-Partner defends at 30%, then 50%, then 70% resistance across rounds. They use specific counters: wrist pinning, arm straightening, body rotation, and guard pulling. Practice recognizing each defense and applying the appropriate counter-response. Build timing for the grip switch under pressure.
+Partner defends at 30%, then 50%, then 70% resistance across rounds. They use specific counters: wrist pinning, arm straightening, body rotation, and guard pulling. Practice recognizing each defense and applying the appropriate counter-response. Build timing for the grip switch under pressure. Stop every turn at the first firm resistance.
 
 **Phase 4: Chain Integration** - Connecting the Kimura to the broader overhook attack system
-Practice the overhook decision tree: when opponent pulls back, enter Kimura; when they drive forward, transition to Darce or Anaconda; when they turn away, take the back. Flow between all options based on partner's reactions. Develop the ability to switch between attacks without releasing positional control.
+Practice the overhook decision tree: when opponent pulls back, enter Kimura; when they drive forward, transition to Darce or Anaconda; when they turn away, take the back. Flow between all options based on partner's reactions. Develop the ability to switch between attacks without releasing positional control. Only the changes are quick: no arm is turned fast.
 
 **Phase 5: Live Application** - Implementing the technique in positional sparring and rolling
-Start positional rounds from overhook control. Apply the complete Kimura sequence against fully resisting partners. Track your grip switch success rate and identify which defensive responses give you the most trouble. Adjust your timing and setups based on live feedback.
+Start positional rounds from overhook control. Apply the complete Kimura sequence against fully resisting partners. Track your grip switch success rate and identify which defensive responses give you the most trouble. Adjust your timing and setups based on live feedback. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

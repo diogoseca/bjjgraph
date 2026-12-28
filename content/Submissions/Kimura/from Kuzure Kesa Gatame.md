@@ -103,7 +103,7 @@ description: "The Kimura from Kuzure Kesa Gatame turns an arm caught across your
 
 <section id="overview" class="content-section">
 
-The Kimura from Kuzure Kesa Gatame ranks among the highest-percentage shoulder lock setups in Brazilian Jiu-Jitsu. The position's inherent arm isolation—where the opponent's arm is already trapped across your torso—provides a natural pathway to the figure-four grip without the typical grip-fighting battle that characterizes Kimura attempts from other positions. The top player's hip pressure pins the opponent in place, creating a stable platform from which to methodically secure the wrist, establish the figure-four, and rotate the shoulder toward its breaking point.
+The Kimura from Kuzure Kesa Gatame ranks among the highest-percentage shoulder lock setups in Brazilian Jiu-Jitsu. The position's inherent arm isolation—where the opponent's arm is already trapped across your torso—provides a natural pathway to the figure-four grip without the typical grip-fighting battle that characterizes Kimura attempts from other positions. The top player's hip pressure pins the opponent in place, creating a stable platform from which to methodically secure the wrist, establish the figure-four, and rotate the shoulder slowly to the first firm resistance.
 
 What makes this variant particularly effective is the control redundancy built into Kuzure Kesa Gatame. Even as you transition from positional control to submission finishing, the hip pressure and body positioning continue to restrict the opponent's escape options. The opponent cannot simply turn away or bridge effectively because your seated base and posted leg create structural barriers to reversal. This allows you to apply the Kimura slowly and methodically, using progressive rotational pressure rather than explosive force—an approach that is both safer in training and more reliable under competition pressure.
 
@@ -183,7 +183,7 @@ The submission chains available from this position further elevate its strategic
 
 - Keep elbows tight to your body when rotating to maximize mechanical advantage
 
-- Control the opponent's elbow height—keeping it above shoulder level accelerates the finish
+- Control the opponent's elbow height—above shoulder level the shoulder has little to hold with, so turn all the more slowly
 
 - Time grip acquisition to coincide with the opponent's defensive hand movement or adjustment
 
@@ -203,7 +203,7 @@ The submission chains available from this position further elevate its strategic
 
 - **Initiate rotational pressure**: Begin rotating the opponent's wrist toward the mat behind their back. Drive this rotation with your ...
 
-- **Complete the finish progressively**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The...
+- **Complete the finish progressively**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. In ...
 
 
 ### Common Mistakes
@@ -243,7 +243,7 @@ The submission chains available from this position further elevate its strategic
 
 - Turn toward the attacker rather than away to reduce rotational angle and enable guard recovery
 
-- Tap immediately when rotation reaches behind your back—no effective defense exists past this point
+- Tap as soon as the arm turns and you cannot stop it, at the latest when the wrist goes behind your back—no effective defense exists past this point
 
 
 ### Recognition Cues
@@ -265,9 +265,9 @@ The submission chains available from this position further elevate its strategic
 
 - Bridge toward posting leg during grip acquisition, recover trapped arm, and re-establish guard
 
-- Turn into the attacker to recover closed guard, using hip mobility to neutralize the Kimura grip
+- Before the arm turns, turn into the attacker to recover closed guard, using hip mobility to neutralize the Kimura grip
 
-- Straighten the trapped arm explosively to prevent figure-four connection, then immediately frame and hip escape
+- Keep the elbow on your ribs and the hand on your own belt to prevent figure-four connection, then immediately frame and hip escape
 
 
 </section>

@@ -206,7 +206,7 @@ The IBJJF allows the Achilles Lock in both gi and no-gi (from 1 January 2027: bl
 
 - **Lock the structure**: Close a figure four or grip your own biceps to fix the blade in place, then bring your shoulders bac...
 
-- **Extend slowly to the tap**: Drive the hips forward and the shoulders back as one unit over three to five seconds, arching only a...
+- **Extend slowly, then hold**: Bring the hips forward and the shoulders back as one unit over three to five seconds. Stop at the fi...
 
 
 ### Common Mistakes
@@ -284,7 +284,7 @@ The IBJJF allows the Achilles Lock in both gi and no-gi (from 1 January 2027: bl
 **Blade-across finish**: The standard mechanic: the blade of the radius sits directly across the Achilles tendon, the wrist is cupped under the heel, and the finish comes from hip extension with the shoulders driving back. (When to use: The default whenever the foot is captured cleanly above your hip line.)
 
 
-**Wrist-bone compression**: Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous. (When to use: Against a thick or flexible ankle where the flat blade cannot generate enough compression — and only with a trusted partner.)
+**Wrist-bone compression**: Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous. Go even more slowly and stop at the first firm resistance. (When to use: Against a thick or flexible ankle where the flat blade cannot generate enough compression — and only with a trusted partner.)
 
 
 **Knee-line hip switch**: Rather than extending straight back, switch the hips toward the opponent's knee line while keeping the blade fixed. The angle change loads the tendon without requiring a long extension, which is useful when your back has nowhere to go. (When to use: When the opponent has posted or is following you and a straight extension gives them a base to follow with.)

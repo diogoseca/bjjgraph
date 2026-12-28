@@ -304,7 +304,7 @@ Defending against the Kimura from Overhook Control demands early recognition of 
 
 - Wrist extraction during grip switch - exploit the brief moment when attacker releases overhook to capture wrist by aggressively retracting your arm and pinching your elbow to your ribs
 - Guard pull recovery - use the grip transition window to retract your arm while simultaneously closing your guard around the attacker, pulling them into closed guard where finishing mechanics are neutralized
-- Body rotation escape - turn your entire body toward the attacker to reduce the rotational angle on your shoulder, creating space to extract your arm or forcing them to release for a back take attempt
+- Body rotation escape - before the arm is turned, turn your entire body toward the attacker to reduce the rotational angle on your shoulder, creating space to extract your arm or forcing them to release for a back take attempt; once the turn begins, tap
 
 
 </section>
@@ -341,7 +341,7 @@ Prevent the figure-four grip from being established by keeping your elbow pinche
 ### 2. Trying to power out of an established figure-four grip with arm strength alone
 
 - **Consequence**: Accelerates shoulder damage as you fight against mechanical leverage that favors the attacker. The figure-four multiplies their force beyond what your arm muscles can overcome, and the struggle applies uncontrolled pressure to your shoulder.
-- **Correction**: If the figure-four is locked, use body positioning rather than arm strength. Turn your body toward the attacker to reduce the rotational angle. If you cannot relieve pressure through body movement, tap immediately.
+- **Correction**: If the figure-four is locked, use body positioning rather than arm strength: before the arm turns, turn your body toward the attacker to reduce the rotational angle. Once the arm turns and you cannot stop it, tap immediately.
 
 ### 3. Waiting too long to tap when rotational pressure begins on the shoulder
 
@@ -373,7 +373,7 @@ Partner attempts the grip switch at increasing speeds while you practice elbow p
 Partner starts with the figure-four locked and turns nothing. Practice body rotation, guard pulling, and wrist extraction techniques against progressive resistance. Include tap timing drills where you practice recognizing when escape is no longer possible and tapping before pressure becomes dangerous.
 
 **Phase 4: Live Defense Integration** - Defending the complete sequence in positional sparring
-Start positional rounds in overhook control bottom. Defend the full attack sequence including chains to Darce, Anaconda, and back takes. Practice making defensive decisions in real time against fully resisting partners. Track which defensive responses work most consistently and refine your primary defense.
+Start positional rounds in overhook control bottom. Defend the full attack sequence including chains to Darce, Anaconda, and back takes. Practice making defensive decisions in real time against fully resisting partners. Track which defensive responses work most consistently and refine your primary defense. The attacker turns the arm slowly, and you tap as soon as you cannot stop it.
 
 
 

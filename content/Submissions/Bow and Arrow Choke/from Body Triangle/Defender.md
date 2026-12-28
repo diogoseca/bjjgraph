@@ -278,7 +278,7 @@ Defending the Bow and Arrow Choke from Body Triangle is among the most challengi
 - **When to use**: During the transition window when the attacker releases their seatbelt to feed the collar grip and positional control is momentarily reduced
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escape body triangle entirely by turning to face the attacker and recovering to closed guard position
-- **Risk**: The body triangle specifically resists this rotation—if the triangle is locked tight, the turn may be impossible and you waste energy without progress
+- **Risk**: The body triangle specifically resists this rotation—if the triangle is locked tight, the turn may be impossible and you waste energy without progress. With the collar grip in, your turn tightens it: tap once both sides of your neck are pressed.
 
 ### 3. Chin tuck with shoulder shrug to create structural barrier preventing deep collar penetration
 
@@ -312,7 +312,7 @@ Defending the Bow and Arrow Choke from Body Triangle is among the most challengi
 
 ### → [[Positions/Closed Guard]]
 
-Exploit the transition window when the attacker releases their seatbelt to feed the collar grip. Use this moment of reduced upper body control to rotate your shoulders and hips toward the attacker, fighting through the body triangle resistance to face them and establish closed guard.
+Exploit the transition window when the attacker releases their seatbelt to feed the collar grip. Use this moment of reduced upper body control to rotate your shoulders and hips toward the attacker, fighting through the body triangle resistance to face them and establish closed guard. Do it before the pull on the collar begins.
 
 
 
@@ -342,7 +342,7 @@ Exploit the transition window when the attacker releases their seatbelt to feed 
 ### 4. Waiting to defend until the attacker has already begun extending with both grips established
 
 - **Consequence**: The choke is mechanically locked at this point with the diagonal tension line preventing escape. Defensive efforts at this stage are largely futile and delay the tap, increasing injury risk.
-- **Correction**: Defend early and aggressively during the grip-setting phase. Once you recognize the collar hand moving toward your collar, immediately engage two-on-one defense. The fight is won or lost during the grip battle, not during the extension.
+- **Correction**: Defend early and aggressively during the grip-setting phase. Once you recognize the collar hand moving toward your collar, immediately engage two-on-one defense. The fight is won or lost during the grip battle, not during the extension. Once the extension has begun, tap.
 
 
 

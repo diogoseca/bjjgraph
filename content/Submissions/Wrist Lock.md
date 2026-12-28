@@ -118,7 +118,7 @@ description: "The Wrist Lock, or mão de vaca, bends a planted hand toward the f
 
 <section id="overview" class="content-section">
 
-The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo as a tekubi joint lock, is one of the most accessible joint locks in Brazilian Jiu-Jitsu. In competitions of the IBJJF it is allowed from blue belt and from the Adult division (18 years) up. The standard flexion version forces the opponent's hand toward the inside of their own forearm — bending the palm down toward the wrist crease — until the small carpal joint reaches its end range and the opponent taps. From closed guard with you on the bottom, the lock is most often hunted against a posturing opponent who plants a hand on your chest, hip, or the mat to control your guard; that planted, straight-armed hand is exactly the lever the wrist lock attacks. By pinning the opponent's palm flat against your sternum or a controlled surface and then curling their fingers and palm toward their forearm, you load the wrist with very little movement and almost no telegraphing. The wrist lock is prized precisely because it punishes good posture and strong grips: the harder an opponent posts and pushes, the straighter their wrist becomes and the shorter the path to the finish. It chains naturally with collar grips, the Kimura and Americana families, and overhook control, and it serves both as a primary finish and as a way to break grips and open a stubborn defender's hands.
+The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo as a tekubi joint lock, is one of the most accessible joint locks in Brazilian Jiu-Jitsu. In competitions of the IBJJF it is allowed from blue belt and from the Adult division (18 years) up. The standard flexion version forces the opponent's hand toward the inside of their own forearm — bending the palm down toward the wrist crease — until you feel the first firm resistance, and you hold there for the tap. From closed guard with you on the bottom, the lock is most often hunted against a posturing opponent who plants a hand on your chest, hip, or the mat to control your guard; that planted, straight-armed hand is exactly the lever the wrist lock attacks. By pinning the opponent's palm flat against your sternum or a controlled surface and then curling their fingers and palm toward their forearm, you load the wrist with very little movement and almost no telegraphing. The wrist lock is prized precisely because it punishes good posture and strong grips: the harder an opponent posts and pushes, the straighter their wrist becomes and the shorter the path to the finish. It chains naturally with collar grips, the Kimura and Americana families, and overhook control, and it serves both as a primary finish and as a way to break grips and open a stubborn defender's hands.
 
 **Starting Position**: [[Positions/Closed Guard]] · **From**: [[Positions/Closed Guard]] (Bottom)
 
@@ -202,7 +202,7 @@ The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo a
 
 - Use minimal motion and your whole body, not just your hands, to fold the wrist
 
-- A posting, stiff-armed opponent pre-loads their own wrist — let their pressure shorten your finish
+- A posting, stiff-armed opponent pre-loads their own wrist — their pressure shortens your finish, so fold slowly
 
 - Keep the opponent's fingers and palm together; a splayed hand can sometimes slip the angle
 
@@ -241,7 +241,7 @@ The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo a
   - Correction: Trap or frame the elbow line first so every degree of fold loads the wrist joint itself
 
 - **Relying on hand and finger strength alone**
-  - Consequence: A strong opponent out-muscles your grip, you fatigue, and the wrist never reaches end range
+  - Consequence: A strong opponent out-muscles your grip, you fatigue, and the wrist never comes to the first firm resistance
   - Correction: Pin the palm to a solid base and drive the fold with chest, hips, or torso rotation instead of just your hands
 
 
@@ -290,9 +290,9 @@ The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo a
 
 - Bend the elbow and pull the whole arm back to recover a free, mobile hand
 
-- Posture and drive forward to pass and remove the opponent's attacking angle
+- Before the palm is pinned flat, posture and drive forward to pass and remove the opponent's attacking angle
 
-- Tap early and reset if the wrist is genuinely sealed at end range
+- Tap early and reset as soon as the wrist folds and you cannot stop it
 
 
 </section>
@@ -303,13 +303,13 @@ The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo a
 ## Variations
 
 
-**Wrist Lock on Planted Hand (Closed Guard)**: Against an opponent who posts a straight, planted hand on your chest or hip to posture inside closed guard, trap their palm flat with both of your hands and curl it toward their forearm. Their own posting pressure pre-loads the wrist, shortening the finish. (When to use: When the opponent postures up with a stiff arm and plants a hand on your torso or the mat to control distance)
+**Wrist Lock on Planted Hand (Closed Guard)**: Against an opponent who posts a straight, planted hand on your chest or hip to posture inside closed guard, trap their palm flat with both of your hands and curl it toward their forearm. Their own posting pressure pre-loads the wrist and shortens the finish, so fold slowly. (When to use: When the opponent postures up with a stiff arm and plants a hand on your torso or the mat to control distance)
 
 
-**Wrist Lock off the Collar Grip**: When you hold a cross-collar or lapel grip and the opponent grips your sleeve or wrist, fold their gripping hand back over its own wrist while keeping their elbow pinned, attacking the wrist instead of fighting the grip directly. (When to use: In the gi when an opponent establishes a strong defensive grip on your sleeve or collar that you want to break or finish)
+**Wrist Lock off the Collar Grip**: When you hold a cross-collar or lapel grip and the opponent grips your sleeve or wrist, fold their gripping hand slowly back over its own wrist while keeping their elbow pinned, to the first firm resistance, attacking the wrist instead of fighting the grip directly. (When to use: In the gi when an opponent establishes a strong defensive grip on your sleeve or collar that you want to break or finish)
 
 
-**Wrist Lock Chained from Kimura/Americana**: When an opponent defends a Kimura or Americana by gripping their own belt, gi, or your body, fold their now-bent wrist into flexion using your figure-four frame, converting the shoulder attack into a wrist finish. (When to use: When a Kimura or Americana stalls because the opponent has buried their hand in a defensive grip you can fold)
+**Wrist Lock Chained from Kimura/Americana**: When an opponent defends a Kimura or Americana by gripping their own belt, gi, or your body, hold the shoulder lock still and fold their now-bent wrist slowly into flexion using your figure-four frame, converting the shoulder attack into a wrist finish. (When to use: When a Kimura or Americana stalls because the opponent has buried their hand in a defensive grip you can fold)
 
 
 

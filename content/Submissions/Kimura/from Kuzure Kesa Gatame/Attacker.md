@@ -51,7 +51,7 @@ description: "Step-by-step guide to attacking with the Kimura from Kuzure Kesa G
     {
       "@type": "HowToStep",
       "name": "Complete the finish progressively",
-      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The critical breaking point occurs when the wrist passes behind the plane of the opponent's back—the shoulder has no structural defense beyond this angle. Apply pressure over 3-5 seconds, giving the opponent time to recognize the submission and signal the tap safely.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. In a stiff shoulder that comes long before the wrist is behind the plane of the opponent's back. Apply pressure over 3-5 seconds, giving the opponent time to recognize the submission and signal the tap safely.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "Step-by-step guide to attacking with the Kimura from Kuzure Kesa G
       "name": "In the Kimura from Kuzure Kesa Gatame, at what point can your opponent no longer safely resist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The critical danger point occurs when the opponent's wrist passes behind the plane of their back. Before this point, the shoulder has natural range-of-motion buffer and muscular defense. Once the wrist moves behind the back, internal rotation is at the end of the shoulder's range and further pressure causes immediate ligament and tendon damage. Controlled application speed is essential to give the opponent time to tap before this point."
+        "text": "The critical danger point occurs when the opponent's wrist passes behind the plane of their back. Before this point, the shoulder has natural range-of-motion buffer and muscular defense. Once the wrist moves behind the back, internal rotation is at the end of the shoulder's range and further pressure causes immediate ligament and tendon damage. A stiff shoulder ends earlier: turn slowly and stop at the first firm resistance, wherever the wrist is."
       }
     },
     {
@@ -256,7 +256,7 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 - Secure the figure-four with your near hand (closest to opponent's head) controlling the wrist first
 - Use body rotation rather than arm strength to generate finishing torque on the shoulder
 - Keep elbows tight to your body when rotating to maximize mechanical advantage
-- Control the opponent's elbow height—keeping it above shoulder level accelerates the finish
+- Control the opponent's elbow height—above shoulder level the shoulder has little to hold with, so turn all the more slowly
 - Time grip acquisition to coincide with the opponent's defensive hand movement or adjustment
 
 
@@ -290,7 +290,7 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 3. **Set the arm angle to perpendicular**: Using your connected figure-four grip, adjust the opponent's forearm to a perpendicular angle relative to their torso. Their elbow should be bent at approximately 90 degrees with the forearm pointing toward the ceiling. This is the mechanically optimal starting position for the rotation. (Timing: 1 second)
 4. **Elevate the elbow above shoulder line**: Walk your grip position so the opponent's elbow rises above their shoulder line. This eliminates their strongest defensive structure—the chest wall and lat muscles—and places the shoulder in a compromised rotational position where the rotator cuff bears the full load of resistance. (Timing: 1-2 seconds)
 5. **Initiate rotational pressure**: Begin rotating the opponent's wrist toward the mat behind their back. Drive this rotation with your entire upper body turning as a single unit rather than pulling with your arms alone. Keep your hip pressure constant and turn slowly enough to feel the first resistance in the joint. (Timing: 2-3 seconds)
-6. **Complete the finish progressively**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The critical breaking point occurs when the wrist passes behind the plane of the opponent's back—the shoulder has no structural defense beyond this angle. Apply pressure over 3-5 seconds, giving the opponent time to recognize the submission and signal the tap safely. (Timing: 3-5 seconds)
+6. **Complete the finish progressively**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. In a stiff shoulder that comes long before the wrist is behind the plane of the opponent's back. Apply pressure over 3-5 seconds, giving the opponent time to recognize the submission and signal the tap safely. (Timing: 3-5 seconds)
 
 
 </section>
@@ -317,7 +317,7 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 - **Opponent grabs their own belt or pants to create a connected defensive grip blocking rotation** (Effectiveness: High) - Your Response: Use your posting hand to peel their grip one finger at a time while only holding the arm, so that the shoulder does not jump when the grip opens, or abandon the Kimura and step over their head to transition to an armbar, leaning back slowly without pulling on the arm → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent bridges explosively toward your posting leg during the grip transition phase** (Effectiveness: Medium) - Your Response: Widen your base leg immediately and drop your head past their far shoulder to redirect the bridge force. If they achieve a partial roll, follow through to maintain top position and re-establish Kuzure Kesa Gatame → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent straightens the trapped arm to prevent figure-four grip from connecting** (Effectiveness: Low) - Your Response: Transition to an armbar by controlling the arm at the wrist, swinging your leg over their face, and leaning back without pulling. Then bring your hips up slowly until the arm is straight or gives no more, and hold there for the tap. Their defensive reaction creates the armbar opening → Leads to [[game-over]]
-- **Opponent turns into you and begins recovering closed guard during the submission attempt** (Effectiveness: Medium) - Your Response: Maintain the figure-four grip through the guard recovery and continue applying the Kimura from inside their closed guard, or release and posture to pass before reattempting → Leads to [[Positions/Closed Guard]]
+- **Opponent turns into you and begins recovering closed guard during the submission attempt** (Effectiveness: Medium) - Your Response: Keep the figure-four grip closed through the guard recovery without turning the arm, and go on slowly from inside their closed guard, or release and posture to pass before reattempting → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -356,7 +356,7 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 ### 6. Applying the finish with an explosive jerking motion instead of progressive rotation
 
 - **Consequence**: Serious risk of shoulder injury to training partner including labral tears, rotator cuff damage, or dislocation that could require surgical repair
-- **Correction**: Apply smooth, progressive rotation over 3-5 seconds, giving the opponent time to recognize the submission threat and tap safely
+- **Correction**: Apply smooth, progressive rotation over 3-5 seconds, in competition too, and stop at the first firm resistance, giving the opponent time to recognize the submission threat and tap safely
 
 
 
@@ -375,10 +375,10 @@ Practice transitioning from Kuzure Kesa Gatame arm control to figure-four grip w
 From an established figure-four grip, practice the finishing rotation using body movement rather than arm strength. Partner taps at first pressure. Focus on smooth application speed, elbow height control, and maintaining hip pressure throughout the rotation.
 
 **Counter Recognition** - Identifying and defeating defensive responses
-Partner actively defends using grip fighting, bridging, arm straightening, and guard recovery. Practice recognizing each counter as it develops and transitioning to the appropriate response—grip peel, base adjustment, armbar chain, or positional re-establishment.
+Partner actively defends using grip fighting, bridging, arm straightening, and guard recovery. Practice recognizing each counter as it develops and transitioning to the appropriate response—grip peel, base adjustment, armbar chain, or positional re-establishment. The arm is not turned while the partner moves.
 
 **Live Positional Sparring** - Full integration under realistic resistance
-Start in Kuzure Kesa Gatame with the attacker pursuing the Kimura while the defender uses all available escapes and defenses. Three-minute rounds at full resistance. Track success rate across rounds and identify remaining technical gaps in grip acquisition, finishing, and counter-response.
+Start in Kuzure Kesa Gatame with the attacker pursuing the Kimura while the defender uses all available escapes and defenses. Three-minute rounds at full resistance. Track success rate across rounds and identify remaining technical gaps in grip acquisition, finishing, and counter-response. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

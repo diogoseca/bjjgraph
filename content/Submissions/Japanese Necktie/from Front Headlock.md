@@ -239,7 +239,7 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 
 - Extract the trapped arm immediately if the overhook is established - every second of delay makes extraction exponentially harder
 
-- Turn into the attacker rather than away to prevent the choking angle from materializing and load your weight toward them
+- Turn into the attacker rather than away, early and before the grip is locked: after that the turn puts your weight into the choke
 
 - Maintain chin-to-chest contact to protect the neck while simultaneously working hand fights to address the arm trap
 
@@ -263,9 +263,9 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 
 - Extract trapped arm and immediately recover to turtle with tight defensive posture, then work standard turtle escapes to guard or standing
 
-- Turn into attacker and pull guard, using the rotation to break the perpendicular angle and neutralize the choking mechanics in closed guard
+- Before the grip is locked, turn into the attacker and pull guard, using the rotation to break the perpendicular angle and neutralize the choking mechanics in closed guard
 
-- Drive forward and stand up to break the angle, then circle away while hand fighting to strip the front headlock control entirely
+- Early, before your arm is trapped, drive forward and stand up to break the angle, then circle away while hand fighting to strip the front headlock control entirely
 
 
 </section>
@@ -279,10 +279,10 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 **Rolling Japanese Necktie**: After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. Loosen the squeeze before you roll: the roll puts their weight on their own neck. Close the choke slowly only when you both lie still. It helps against larger opponents with a good base. (When to use: When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position.)
 
 
-**Standing Japanese Necktie**: Applied from a standing front headlock position rather than with opponent in turtle. After securing the arm trap and choking grip while both competitors are standing, you can finish by sitting to your hip or dropping to your knees while maintaining the perpendicular angle. This variation is excellent for catching opponents during scrambles or failed shot attempts. (When to use: During scrambles when opponent is bent over but not in turtle position, after defending a takedown attempt, or when transitioning from standing clinch work. Particularly effective in no-gi where front headlock opportunities are abundant.)
+**Standing Japanese Necktie**: Applied from a standing front headlock position rather than with opponent in turtle. After securing the arm trap and choking grip while both competitors are standing, loosen the squeeze, sit down slowly to your hip with the grip closed, and close the choke slowly only when you both lie still. Never drop with their neck in the grip. This variation is excellent for catching opponents during scrambles or failed shot attempts. (When to use: During scrambles when opponent is bent over but not in turtle position, after defending a takedown attempt, or when transitioning from standing clinch work. Particularly effective in no-gi where front headlock opportunities are abundant.)
 
 
-**Reverse Japanese Necktie from Bottom Half Guard**: A creative variation where you secure the Japanese Necktie mechanics from bottom half guard when opponent drives their head to the mat. You trap their near arm, secure the front headlock grip, and finish by bridging your hips upward rather than extending them forward. This requires exceptional shoulder flexibility but can catch experienced opponents by surprise. (When to use: When opponent is flattening you in half guard and drives their head down next to yours. Requires opponent to have poor head position and allows you to access their near arm for the trap. More suitable for advanced practitioners with good shoulder mobility.)
+**Reverse Japanese Necktie from Bottom Half Guard**: A creative variation where you secure the Japanese Necktie mechanics from bottom half guard when opponent drives their head to the mat. You trap their near arm, secure the front headlock grip, and finish by bridging your hips upward rather than extending them forward. This requires exceptional shoulder flexibility but can catch experienced opponents by surprise. Bridge slowly, and only until both sides of the neck are closed. (When to use: When opponent is flattening you in half guard and drives their head down next to yours. Requires opponent to have poor head position and allows you to access their near arm for the trap. More suitable for advanced practitioners with good shoulder mobility.)
 
 
 **Gi Variation with Lapel Grip**: In the gi, instead of grabbing your own leg or shin, you can grab your own lapel or opponent's lapel to lock the choke. This provides a stronger, more stable grip that's harder for opponents to break. Some competitors feed their own lapel around opponent's neck first, then grab it with the choking arm for an extremely tight finish. (When to use: In gi competition when you want maximum grip security. The lapel provides a rigid anchor point that won't slip. Particularly effective when your flexibility limits your ability to grab your own leg in the no-gi variation.)

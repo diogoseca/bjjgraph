@@ -75,7 +75,7 @@ description: "Defend the Short Choke from Gift Wrap position. Recognition cues, 
       "name": "What defensive options are available when you only have one free hand to defend the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defense is using the free hand to grip-fight the choking arm's wrist or forearm while tucking the chin tightly. Combine this with hip escape movement to create defensive angles. When the attacker adjusts grip, use the window to shrimp and turn toward them. If the forearm is partially threaded, use a two-on-one strip by grabbing the forearm with your free hand and using body rotation to peel it away from the neck."
+        "text": "The primary defense is using the free hand to grip-fight the choking arm's wrist or forearm while tucking the chin tightly. Combine this with hip escape movement to create defensive angles. When the attacker adjusts grip, use the window to shrimp and turn toward them. If the forearm is partially threaded, use a two-on-one strip by grabbing the forearm with your free hand and using body rotation to peel it away from the neck. Once the forearm is seated under your chin, tap."
       }
     },
     {
@@ -212,21 +212,21 @@ The defender must prioritize prevention over escape. Once the forearm is threade
 - **When to use**: When the attacker is mid-entry and has not yet fully seated the forearm - combining movement with hand defense
 - **Targets**: [[Positions/Gift Wrap]]
 - **If successful**: Creates enough space to dislodge the forearm and potentially slip a hook, reducing back control effectiveness
-- **Risk**: If the bridge is mistimed, the attacker can use the movement to advance to technical mount with the choke still in progress
+- **Risk**: If the bridge is mistimed, the attacker can use the movement to advance to technical mount with the choke still in progress. Once the forearm is seated under your chin, tap.
 
 ### 3. Turn toward the attacker and recover to closed guard using explosive hip escape
 
 - **When to use**: When the choke attempt has failed and the attacker is resetting - exploit the momentary grip adjustment
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Recovers guard position and escapes both the Gift Wrap arm trap and the choking threat entirely
-- **Risk**: Turning into the attacker can expose the neck further if the choke is still being pursued rather than abandoned
+- **Risk**: Turning into the attacker can expose the neck further if the choke is still being pursued rather than abandoned. Once the forearm is seated under your chin, tap.
 
 ### 4. Two-on-one grip fight using free hand to peel the forearm while shrimping
 
 - **When to use**: When the forearm is partially threaded but not yet fully across both carotid arteries
 - **Targets**: [[Positions/Gift Wrap]]
 - **If successful**: Strips the choking arm from the neck and forces the attacker to reset the entire choke entry
-- **Risk**: Using the free hand on the forearm leaves the neck momentarily unprotected if the strip fails and the attacker re-inserts quickly
+- **Risk**: Using the free hand on the forearm leaves the neck momentarily unprotected if the strip fails and the attacker re-inserts quickly. Once the forearm is seated under your chin, tap.
 
 
 
@@ -300,10 +300,10 @@ Use an explosive hip escape during the attacker's choke reset to turn into them,
 <p class="section-subtitle">How do you train defense against Short Choke from Gift Wrap?</p>
 
 **Phase 1: Recognition and Chin Defense** - Identifying choke setup cues and developing reflexive chin tuck with free hand positioning
-Partner establishes Gift Wrap and slowly initiates choke entries at 30% speed. Defender practices recognizing the approach and reflexively tucking the chin while bringing the free hand to the neck. Build the defensive reflex before adding resistance.
+Partner establishes Gift Wrap and slowly initiates choke entries at 30% speed. Defender practices recognizing the approach and reflexively tucking the chin while bringing the free hand to the neck. Build the defensive reflex before adding resistance. Your partner stops before the squeeze.
 
 **Phase 2: Active Hand Defense Against Threading** - Using the free hand to grip-fight the choking arm during insertion attempts
-Partner attempts to thread the forearm at 50% resistance. Defender practices wrist gripping, forearm stripping, and two-on-one defense while maintaining chin tuck. Develop the timing to strip the forearm during entry transitions rather than after it is seated.
+Partner attempts to thread the forearm at 50% resistance. Defender practices wrist gripping, forearm stripping, and two-on-one defense while maintaining chin tuck. Develop the timing to strip the forearm during entry transitions rather than after it is seated. Your partner threads the arm but does not squeeze.
 
 **Phase 3: Escape Integration Under Full Resistance** - Combining choke defense with hip escape and guard recovery against realistic attacks
 Full resistance positional sparring starting from Gift Wrap bottom. Defender works against the choke attempts and toward guard recovery or arm recovery, and taps as soon as both sides of the neck are pressed. Develop the ability to chain defensive actions - block the choke, create angle, escape position - under competition-level pressure.

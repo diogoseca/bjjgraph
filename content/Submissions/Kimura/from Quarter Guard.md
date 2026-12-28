@@ -267,9 +267,9 @@ The Kimura from Quarter Guard is particularly effective because it punishes the 
 
 - Straighten the captured arm powerfully and pull elbow tight to your ribcage, breaking the figure-four configuration before rotation can begin
 
-- Bridge toward the trapped arm side and roll through using momentum to break the grip and recover half guard position
+- Before the arm turns, bridge toward the trapped arm side and roll through using momentum to break the grip and recover half guard position
 
-- Turn aggressively into the attacker while pulling the arm free, reducing rotational angle and creating space to recover guard
+- Before the arm turns, turn into the attacker while pulling the arm free, reducing rotational angle and creating space to recover guard
 
 
 </section>

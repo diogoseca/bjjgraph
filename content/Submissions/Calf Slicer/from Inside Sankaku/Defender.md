@@ -33,7 +33,7 @@ description: "Defend the calf slicer from inside sankaku. Recognition cues, esca
     {
       "@type": "HowToStep",
       "name": "Roll away from attacker to relieve compression angle and work toward guard recovery",
-      "text": "When the shin is partially threaded but compression is not yet at maximum — use as a last option before tapping becomes necessary If successful: Relieves the compression angle and may allow you to extract your leg into closed guard or half guard, neutralizing the entanglement",
+      "text": "When the shin is partially threaded and nobody holds your ankle yet — once the ankle is pulled, do not roll: tap If successful: Relieves the compression angle and may allow you to extract your leg into closed guard or half guard, neutralizing the entanglement",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Defend the calf slicer from inside sankaku. Recognition cues, esca
       "name": "In inside sankaku, how does your hip distance from the attacker affect calf slicer compression?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The closer your hips are to the attacker's hips, the more compression force they can generate because the fulcrum has less distance to work through. By driving your hips away and creating maximum distance from the attacker, you reduce the compression force on your calf and posterior knee. Additionally, angling your body slightly away from the attacker changes the compression vector, potentially shifting the shin off the optimal fulcrum point."
+        "text": "The closer your hips are to the attacker's hips, the more compression force they can generate because the fulcrum has less distance to work through. By driving your hips away and creating maximum distance from the attacker, you reduce the compression force on your calf and posterior knee. Additionally, angling your body slightly away from the attacker changes the compression vector, potentially shifting the shin off the optimal fulcrum point. All of this belongs before your ankle is held: after that, tap."
       }
     },
     {
@@ -231,7 +231,7 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 - Prevent shin placement behind the knee by straightening or retracting the leg before the fulcrum seats in the popliteal fossa; a folded knee is what the slicer needs
 - Hand-fight the attacking shin to prevent it from settling into the knee crease while simultaneously working hip escapes for distance
 - Tap early and without hesitation when the compression is locked — this submission causes structural damage faster than most practitioners expect
-- Create space by driving your hips away from the attacker to reduce compression force and open extraction opportunities
+- Before your ankle is held, create space by driving your hips away from the attacker to open extraction opportunities
 - Avoid panicking into explosive movements that can accelerate injury when the submission is partially or fully locked
 
 
@@ -261,7 +261,7 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 
 ### 3. Roll away from attacker to relieve compression angle and work toward guard recovery
 
-- **When to use**: When the shin is partially threaded but compression is not yet at maximum — use as a last option before tapping becomes necessary
+- **When to use**: When the shin is partially threaded and nobody holds your ankle yet — once the ankle is pulled, do not roll: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves the compression angle and may allow you to extract your leg into closed guard or half guard, neutralizing the entanglement
 - **Risk**: Rolling may expose your heel toward the attacker's centerline, opening a direct inside heel hook if you cannot fully disengage
@@ -283,9 +283,9 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 
 <p class="section-subtitle">How do you escape Calf Slicer from Inside Sankaku?</p>
 
-- Retract and bend the trapped leg sharply before the shin threads behind the knee, then work standard inside sankaku hip escape protocols to extract from the entanglement
-- Hand-fight the attacking shin out of the knee crease while pumping hips backward to create extraction distance, combining upper and lower body defensive movements
-- Roll away from the attacker to change the compression vector, transitioning toward guard recovery or standing position during the scramble
+- Straighten the trapped leg and pull it back with the heel hidden, before the shin threads behind the knee, then work standard inside sankaku hip escape protocols to extract from the entanglement
+- Before your ankle is held, hand-fight the attacking shin out of the knee crease while pumping hips backward to create extraction distance, combining upper and lower body defensive movements
+- Before your ankle is held, roll away from the attacker, transitioning toward guard recovery or standing position during the scramble
 
 
 </section>
@@ -298,7 +298,7 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 
 ### → [[Positions/Closed Guard]]
 
-Roll away from the attacker to relieve compression, extract the trapped leg during the transitional scramble, and close your guard to fully neutralize the leg entanglement
+Roll away from the attacker before the ankle is held and the compression is on, extract the trapped leg during the transitional scramble, and close your guard to fully neutralize the leg entanglement
 
 ### → [[Positions/Inside Sankaku]]
 
@@ -332,7 +332,7 @@ Deny the calf slicer entry by preventing shin placement behind the knee crease, 
 ### 4. Using only hands to push the shin away while neglecting hip escape movement
 
 - **Consequence**: The attacker's hip pressure overpowers your hand defense alone, and the shin remains wedged behind the knee despite your efforts
-- **Correction**: Combine hand fighting on the shin with simultaneous hip escape movement backward to create distance. The hip escape reduces compression force while your hands work to dislodge the fulcrum
+- **Correction**: Combine hand fighting on the shin with simultaneous hip escape movement backward to create distance. The hip escape reduces compression force while your hands work to dislodge the fulcrum. Do this only while your ankle is free. Once it is pulled, tap.
 
 
 
@@ -348,10 +348,10 @@ Deny the calf slicer entry by preventing shin placement behind the knee crease, 
 Partner slowly sets up the calf slicer from inside sankaku at 20% speed. Defender practices identifying each transition cue — the grip change, shin threading, and ankle control. Call out each cue verbally as it occurs. No escape attempts yet, purely recognition training.
 
 **Phase 2 — Escape Mechanics** - Defensive technique execution
-Partner applies the calf slicer setup at 30-50% speed. Defender practices each escape method individually: leg retraction, shin push with hip escape, and rolling defense. Focus on correct timing and body mechanics for each option before combining them.
+Partner applies the calf slicer setup at 30-50% speed and stops before pulling the ankle. Defender practices each escape method individually: leg retraction, shin push with hip escape, and rolling defense. Focus on correct timing and body mechanics for each option before combining them.
 
 **Phase 3 — Live Defense Integration** - Defending under progressive resistance with safe tapping habits
-Positional sparring starting in inside sankaku. Attacker works heel hook and calf slicer chains while defender practices recognition and appropriate defensive responses at gradually increasing intensity. Emphasize tapping when caught to build safe training habits that carry into competition.
+Positional sparring starting in inside sankaku. Attacker works heel hook and calf slicer chains while defender practices recognition and appropriate defensive responses at gradually increasing intensity. The attacker always folds and turns slowly, and you tap as soon as the shin is seated and the ankle is held.
 
 
 

@@ -180,7 +180,7 @@ description: "Defending the Loop Choke from Half Guard means guarding your colla
 
 Defending the Loop Choke from Half Guard Bottom requires awareness that your own offensive movements—particularly coming up for the underhook or shrimping to create distance—are the triggers the attacker uses to thread the collar under your chin. The defender faces a fundamental dilemma: the primary half guard bottom offense of fighting for underhooks exposes the neck, while remaining passive allows the top player to consolidate control and eventually pass. The key to survival is recognizing the deep collar grip early and adjusting your guard recovery strategy to protect the collar before initiating offensive movements.
 
-Once the collar is threaded under the chin and the attacker begins sprawling, the window for effective defense narrows dramatically. The sprawl creates a tightening mechanism that is difficult to overcome because it uses the attacker's body weight rather than arm strength. Defenders must prioritize prevention during the grip-setting phase, targeting the collar grip with two-on-one breaks or closing guard to eliminate the sprawl finish. When prevention fails, the defender must choose between pulling their head free before the loop closes or turning into the attacker to collapse the choking angle, accepting a positional scramble as preferable to a locked submission.
+Once the collar is threaded under the chin and the attacker begins sprawling, the window for effective defense narrows dramatically. The sprawl creates a tightening mechanism that is difficult to overcome because it uses the attacker's body weight rather than arm strength. Defenders must prioritize prevention during the grip-setting phase, targeting the collar grip with two-on-one breaks or closing guard to eliminate the sprawl finish. When prevention fails, the defender must choose between pulling their head free before the loop closes or turning into the attacker to collapse the choking angle, accepting a positional scramble as preferable to a locked submission. Once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
@@ -261,7 +261,7 @@ Once the collar is threaded under the chin and the attacker begins sprawling, th
 - **When to use**: When the collar is already threaded under your chin but the attacker has not yet begun the sprawl—closing guard traps their hips and prevents the tightening mechanism
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Transitions the fight to closed guard where the sprawl finish is impossible, neutralizing the loop choke and giving you offensive options from guard
-- **Risk**: You must free your half guard leg entanglement quickly to close full guard, and the attacker may already have enough angle to finish before guard closes
+- **Risk**: You must free your half guard leg entanglement quickly to close full guard, and the attacker may already have enough angle to finish before guard closes. If both sides of your neck are pressed, tap.
 
 ### 3. Frame against the attacker's bicep and hip while shrimping away before the collar grip is deep enough to thread
 
@@ -275,7 +275,7 @@ Once the collar is threaded under the chin and the attacker begins sprawling, th
 - **When to use**: When the collar is threaded and the attacker has head control but has not fully committed to the sprawl—turning in eliminates the angle needed for bilateral compression
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Collapses the choking angle, potentially allowing you to work toward closed guard or create a scramble that disrupts the attacker's control
-- **Risk**: Turning into the attacker may allow them to take your back or transition to a darce choke if you expose the back of your neck
+- **Risk**: Turning into the attacker may allow them to take your back or transition to a darce choke if you expose the back of your neck. If both sides of your neck are pressed, tap.
 
 
 
@@ -360,10 +360,10 @@ From half guard bottom, partner repeatedly attempts to establish the deep collar
 Partner establishes the deep collar grip and begins to thread under the chin at controlled speed. Practice both defensive responses: stripping the collar grip using two-on-one wrist control, and closing full guard around the attacker's hips to prevent the sprawl. Partner provides 50% resistance. Alternate between both defensive options and develop the ability to choose the correct response based on how deep the choke setup has progressed.
 
 **Phase 3: Modified Offense with Collar Awareness** - Integrating collar threat awareness into standard half guard bottom offensive sequences
-Against a partner who opportunistically attempts the loop choke during half guard passing, practice your standard half guard bottom game with collar defense integrated. Before each underhook attempt, check the collar. When collar grip is detected, address it first before continuing offense. Build the decision-making pattern: assess collar threat, neutralize if present, then attack. Partner attempts the loop choke intermittently to test your recognition under realistic conditions.
+Against a partner who opportunistically attempts the loop choke during half guard passing, practice your standard half guard bottom game with collar defense integrated. Before each underhook attempt, check the collar. When collar grip is detected, address it first before continuing offense. Build the decision-making pattern: assess collar threat, neutralize if present, then attack. Partner attempts the loop choke intermittently to test your recognition under realistic conditions. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defensive Sparring** - Defending the Loop Choke against full resistance integrated with complete half guard bottom game
-Start in half guard bottom against a partner specifically hunting the loop choke along with standard half guard passes. Defend using all trained responses: collar prevention, grip stripping, guard closing, and modified offensive movement. Partner chains the loop choke with pressure passes and other submissions. Track how often you prevent the choke from being established versus needing to escape a partially locked choke.
+Start in half guard bottom against a partner specifically hunting the loop choke along with standard half guard passes. Defend using all trained responses: collar prevention, grip stripping, guard closing, and modified offensive movement. Partner chains the loop choke with pressure passes and other submissions. Track how often you prevent the choke from being established versus needing to escape a partially locked choke. Tap as soon as both sides of your neck are pressed.
 
 
 

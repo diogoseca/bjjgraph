@@ -39,7 +39,7 @@ description: "In Ushiro Kesa Gatame you cannot frame on their face. Against the 
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker to close distance and eliminate the rotational angle needed for the finish",
-      "text": "When the figure-four is partially established but full rotation has not yet begun If successful: Closes the angle needed to complete the Americana and may allow guard recovery or half guard establishment",
+      "text": "When the figure-four is partially established but the arm does not turn yet; if it turns, tap If successful: Closes the angle needed to complete the Americana and may allow guard recovery or half guard establishment",
       "position": 4
     }
   ],
@@ -260,7 +260,7 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 
 ### 4. Turn into the attacker to close distance and eliminate the rotational angle needed for the finish
 
-- **When to use**: When the figure-four is partially established but full rotation has not yet begun
+- **When to use**: When the figure-four is partially established but the arm does not turn yet; if it turns, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Closes the angle needed to complete the Americana and may allow guard recovery or half guard establishment
 - **Risk**: Turning in exposes your back if the attacker releases the submission and transitions to back control
@@ -277,7 +277,7 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 
 - Bridge toward trapped arm side to create space, execute hip escape, insert knee for half guard recovery
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
-- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration; if the arm turns, tap
 
 
 </section>
@@ -314,7 +314,7 @@ Use active grip fighting to prevent wrist isolation and anchor your far arm firm
 ### 2. Panicking and using explosive movements without technical purpose
 
 - **Consequence**: Rapid energy depletion without meaningful progress toward escape, and uncontrolled movement may cause the attacker to apply sudden pressure risking shoulder injury
-- **Correction**: Stay calm and work methodically with grip fighting first, then controlled hip escapes. Reserve explosive movement for precisely timed bridge attempts when the attacker's base is genuinely compromised
+- **Correction**: Stay calm and work methodically with grip fighting first, then controlled hip escapes. Reserve explosive movement for precisely timed bridge attempts when the attacker's base is genuinely compromised and the figure-four is not locked yet
 
 ### 3. Extending the trapped arm straight to prevent the figure-four without combining with escape
 
@@ -340,13 +340,13 @@ Use active grip fighting to prevent wrist isolation and anchor your far arm firm
 Partner establishes reverse kesa and randomly alternates between Americana setups and position maintenance. Practice identifying the submission setup within the first grip movement. Call out the attack verbally as soon as you recognize it to build pattern recognition speed.
 
 **Grip Defense Drilling** - Preventing wrist isolation and figure-four establishment through hand fighting
-Partner attempts the full Americana sequence at moderate pace while you focus exclusively on grip defense including anchoring your arm, grip fighting, and preventing the wrist pin. No hip escapes allowed to isolate and develop the hand fighting skill in isolation.
+Partner attempts the Americana sequence at moderate pace, up to the closed figure-four and without turning the arm, while you focus exclusively on grip defense including anchoring your arm, grip fighting, and preventing the wrist pin. No hip escapes allowed to isolate and develop the hand fighting skill in isolation.
 
 **Integrated Escape Sequences** - Combining grip defense with hip escapes and guard recovery
 Partner applies the Americana at increasing resistance levels from thirty to seventy-five percent. Practice the full defensive sequence: recognize setup, fight grips, time a bridge when attacker commits weight forward, execute hip escape, recover guard. Reset and repeat each round. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Live Defensive Sparring** - Full resistance application of all defensive tools
-Positional sparring starting from reverse kesa with the attacker specifically hunting the Americana. Defender works all defensive tools including grip fighting, bridging, hip escapes, and guard recovery under full resistance. Track escape success rate and identify which defensive techniques are most reliable.
+Positional sparring starting from reverse kesa with the attacker specifically hunting the Americana. Defender works all defensive tools including grip fighting, bridging, hip escapes, and guard recovery under full resistance. Track escape success rate and identify which defensive techniques are most reliable. The attacker turns the arm slowly, and you tap as soon as you cannot stop it.
 
 
 

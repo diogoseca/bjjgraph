@@ -166,7 +166,7 @@ This submission is particularly effective as a complement to the rear naked chok
 
 - Chain collar attacks with RNC threats so every defensive response opens a different submission
 
-- Maintain the body triangle squeeze throughout the choking sequence to compound breathing restriction with blood choke pressure
+- Keep the body triangle closed throughout the choking sequence, without squeezing harder: the collar does the choking
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -248,7 +248,7 @@ This submission is particularly effective as a complement to the rear naked chok
 
 - Strip collar grips early using two-on-one defense, then work to clear body triangle through hip movement and figure-four lock attacks
 
-- Turn into the attacker by rotating toward them, using the turn to disrupt collar alignment and recover to closed guard or half guard
+- Turn into the attacker by rotating toward them, using the turn to disrupt collar alignment and recover to closed guard or half guard. Once both sides of your neck are pressed, tap
 
 - Attack the body triangle lock by pushing the foot out from behind the knee, removing positional control before addressing collar grips
 

@@ -175,7 +175,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - **Elbow height control** - Elevate opponent's elbow above shoulder height to maximize rotational leverage and prevent defensive posturing
 
-- **Hip positioning and base** - Maintain wide, staggered stance with hips lower than opponent's to generate upward lifting pressure while staying balanced
+- **Hip positioning and base** - Maintain wide, staggered stance with hips lower than opponent's to hold their elbow high while staying balanced
 
 - **Controlled descent management** - Use Kimura control to guide opponent safely to ground, with the grip kept and the rotation off until you both land
 
@@ -195,7 +195,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - **Figure-four grip lock construction**: Thread your free hand under opponent's trapped arm, reaching through to grab your own wrist (not han...
 
-- **Elbow elevation and posture disruption**: Lift opponent's trapped elbow upward and slightly away from their body, raising it above shoulder he...
+- **Elbow elevation and posture disruption**: Lift opponent's trapped elbow slowly upward and slightly away from their body, raising it above shou...
 
 - **Initial rotation application (slow and controlled)**: Begin rotating opponent's hand toward their spine while maintaining elbow elevation. Rotate in small...
 
@@ -215,11 +215,11 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - **Keeping opponent's elbow low (below shoulder height) during rotation**
   - Consequence: Minimal shoulder pressure is generated, allowing opponent to defend easily with strength and potentially counter-attack or escape
-  - Correction: Consciously elevate trapped elbow above shoulder line before applying any rotation. Lifting motion should engage your legs and core, raising opponent onto toes. High elbow position is non-negotiable for effective standing Kimura.
+  - Correction: Consciously elevate trapped elbow above shoulder line before applying any rotation. Lift slowly, with your legs and core, and stop where the shoulder gives no more. High elbow position is non-negotiable for effective standing Kimura, but their weight must not hang on it.
 
 - **Standing too upright with narrow base during control phase**
   - Consequence: Vulnerable to opponent's forward pressure, takedown attempts, or explosive escapes. Compromised balance eliminates your ability to control descent safely
-  - Correction: Maintain wide wrestling stance with knees bent, hips low, and weight distributed evenly. Your base should be wider and lower than opponent's, creating stability platform for applying upward and rotational pressure.
+  - Correction: Maintain wide wrestling stance with knees bent, hips low, and weight distributed evenly. Your base should be wider and lower than opponent's, creating a stable platform for holding the elbow high and turning the arm slowly.
 
 
 </section>
@@ -237,7 +237,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - **Elbow connection to ribs** - Keep elbows tight to your torso as the primary defensive structure, denying the attacker the arm extension needed to construct the Kimura grip
 
-- **Counter-rotation toward trapped arm** - When caught, rotate your body toward the side of the trapped arm to reduce rotational leverage and create back take vulnerability for the attacker to manage
+- **Counter-rotation toward trapped arm** - When caught and before the arm turns, rotate your body toward the side of the trapped arm to reduce rotational leverage and create back take vulnerability for the attacker to manage
 
 - **Willingness to pull guard** - Recognize that pulling guard to closed guard or half guard is a legitimate high-percentage escape that removes the standing danger and fall risk entirely
 
@@ -287,7 +287,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 **Standing Kimura to Back Take Transition**: When opponent defends standing Kimura by counter-rotating toward their trapped arm, follow their rotation with the figure-four grip closed but without turning the arm. As they turn, step behind them and establish seat belt control or harness position. Kimura grip transitions seamlessly to back control with submission threat maintained. (When to use: Use when opponent shows strong rotational defense or attempts to spin out of standing Kimura. High-level competitors often prefer this back take entry over forcing standing finish.)
 
 
-**Sacrifice Throw Kimura (Tomoe Nage Integration)**: Establish standing Kimura control, then sit backward pulling opponent over you in sacrifice throw motion (similar to tomoe nage). Use Kimura grip to control arm throughout throw, landing in top position (often mount or side control) with submission already locked. Spectacular technique combining judo and submission grappling. (When to use: Effective against taller opponents or when opponent drives heavy forward pressure into your Kimura control. Creates dynamic finish with high positional reward even if submission doesn't immediately finish.)
+**Sacrifice Throw Kimura (Tomoe Nage Integration)**: Establish standing Kimura control, then sit backward pulling opponent over you in sacrifice throw motion (similar to tomoe nage). Keep the grip closed without turning the arm throughout the throw, land in top position (often mount or side control), and turn it only once you both lie still, slowly. Spectacular technique combining judo and submission grappling. (When to use: Effective against taller opponents or when opponent drives heavy forward pressure into your Kimura control. Creates dynamic finish with high positional reward even if submission doesn't immediately finish.)
 
 
 **Standing Kimura from Overhook Control**: From clinch position where you control overhook on opponent's arm, swim your overhook hand to grab their wrist while maintaining overhook pressure with your body. Step to angle and construct figure-four with free hand threading under their trapped arm. Overhook creates pre-existing arm isolation making Kimura entry faster. (When to use: Natural progression from overhook battle in clinch. Particularly effective in no-gi where overhook control is common wrestling position. Catches opponents focused on underhook battle.)
