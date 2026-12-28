@@ -91,13 +91,15 @@ const boxOf = async (page: Page, part: "_landEl"): Promise<Box> => page.evaluate
 /** where the hand's row lies (with cards in it, or held hidden) */
 const rowBox = (page: Page): Promise<Box> => page.evaluate(() => { const r = (window as W).__neural.optionsRef.current.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom } })
 /** a point of the bare map, 14 px clear of every node and of every control; `beside` some boxes, or `within` one: for a mouse 4 px clear and 16 below
- *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear, or the browser gives it to the control near it */
+ *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear, or the browser gives it to the control near it.
+ *  A number on the map's edge is not bare map: a press there shows more map and closes nothing (one stood where the scrolled pane's test
+ *  presses, and was never met while the patch's banner lay over it) */
 const bare = (page: Page, o: { within?: Box; beside?: Box[]; finger?: boolean } = {}) => page.evaluate(({ within: I, beside: O, finger }) => {
   const a = (window as W).__neural, was = a._hover, d = I && !finger ? 4 : 14, ring = [[0, 0], [d, 0], [-d, 0], [0, d], [0, -d]], q = I ? 5 : 13
   const lies = (x: number, y: number, b: Box, by: number) => x >= b.l - by && x <= b.r + by && y >= b.t - by && y <= b.b + by
   try {
     for (let y = I ? Math.ceil(I.t) + (finger ? 6 : 16) : 46; y < (I ? I.b - 6 : innerHeight - 30); y += q) for (let x = innerWidth - 24; x >= 20; x -= q)
-      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return document.elementFromPoint(x + dx, y + dy) === a.canvas && (!a._hover || a._hover.idx < 0) })) return { x, y }
+      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; const number = a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return document.elementFromPoint(x + dx, y + dy) === a.canvas && !number && (!a._hover || a._hover.idx < 0) })) return { x, y }
     return null
   } finally { a._hover = was }
 }, o)
@@ -178,6 +180,8 @@ const waits = async (page: Page, j: W) => {
 async function waitingAfterMove(page: Page, first?: (j: W) => Promise<void>) {
   const j = journey(page)
   await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the first hand is shown"); await j.readerLayoutSettled()
+  // the harness visitor's patch, announced at whatever comes next, lay over the map where the press went (one red in a full run)
+  await j.dismissReward("a patch over the map")
   if (first) await first(j)
   const was = await now(page), last = await rowBox(page)
   await holdSum(page); await moveOn(page, j); await waits(page, j)
@@ -400,6 +404,8 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
   if (size.touch) test("the landing still waits for its win chances, the pane was scrolled to an open question: the next hand comes lower than the last one stood, and above it the map takes a press", async ({ page }) => {
     const h = await hand(page, true)
     const { j, last } = await waitingAfterMove(page, async (j) => { await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(600) })
+    // the article of the new place is laid out while this waits, and came under the press (2 of 40)
+    await j.readerLayoutSettled()
     const up = await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), next = last.t + up
     expect(up, "premise: the pane is scrolled while it waits").toBeGreaterThan(40)
     // the pane stays scrolled while it waits, so some 20 px of the last hand's old place are left to the map, above the article

@@ -225,6 +225,9 @@ test('optional chrome frame preserves the node band and every flow gap', async (
     // Questions with Book shown (card over hand with it off), so the part gap is measured
     // in flow order and the article follows the lower part.
     r.gameTop = 180
+    // a submission's choices that come late hold the line being read for 1.5 s, through every layout (`late`, v1.428.0): on a busy machine
+    // this measured inside it, and the 32 px asked for came out as 0 (9 of 100). The hold is over here
+    r.late = 0
     const measure = () => {
       // U65 retains an unpainted Videos preference control; only painted tiles have flow gaps.
       const c = a._landEl.getBoundingClientRect(), h = a.optionsRef.current.getBoundingClientRect(), cards = ([...r.root.querySelectorAll('.ng-section-card')] as HTMLElement[]).filter(e => e.getClientRects().length)

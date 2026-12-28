@@ -30039,3 +30039,25 @@ v1.427.4 named 55 submission pages that had only been searched and never read fr
 **Cards.** 30 answer lines and 9 wrong choices have other words. Every changed sentence was read by a second reader, who read the pages whole as well.
 
 **Not in this change.** The 62 overview pages of the families are not corrected here.
+
+## v1.430.12 — The place a move leaves goes dark and stays dark, and a landing's arrowheads wait for its lights (LANDING, 28 Dec 2026)
+
+Two faults while the map travels to a landing, found by pressing today's app.
+
+**The place you leave shone under the cards.** The rule "nothing lit under the cards" (`camera-continuity.spec.ts`) had only ever been asked of one move, which leads the camera sideways. Six of the ten moves of Mount Top's hand broke it: Mount to Armbar, Mount to Modified Mount, S-Mount Transition, Consolidate Mount, Mount to 3-4 Mount, Mounted Triangle.
+
+The camera was not at fault. The move, while it is played, and the landing always stood over 120 px clear of the cards. But most moves lie above or below the place they are played from. Over 129 moves of the ten most visited hands, a camera that kept both above the cards would have to pull back 3.7 times in the middle case at 1440 px (one in ten: 10.6 times), and twice on a phone. Filmed side by side, that turned the map to dots at every exchange. Rejected.
+
+What was at fault was the light. The place you leave drains into the travelling light, as v1.114.1 meant it to. When that light reached the move, the glow came back on the old place and stayed for about two seconds, until the landing, because an arrived light counted as no light. Now the resting glow asks where the exchange is (`_exchangeAt`, the question the camera already asked): the move while it is played, then the place it leads to, and your own place again when a miss leaves you there. Three smaller holes went with it: one frame in which a light, yours or the opponent's, had arrived and its callback had not run, in which the camera was aimed back as well; the wait of a landing in a submission for its choices, up to a slow connection's length; and an exchange during which the player drags the map.
+
+Where no landing follows, the lit place moves by itself. A roll that ends on its last move, or with a finish, lit the place it had left again for the whole of the round's end; now it is the place the move landed on, or the submission. And a staged move that misses had been the lit one, so for 1.25 s neither it nor your place glowed; your place does.
+
+**Every arrowhead at once, for one to three frames.** The arrowheads wait for the landing's lights (v1.427.0), except where the lights stand still, and they stand still under a card. For a frame or three the played card still lies over the place it lands on (High Mount, Knee on Belly), so all of them were painted at full strength under lights that had just left. The exception is gone: at rest, and under reduced motion, the clock is long past and gives full strength by itself.
+
+**The tests walk whole hands.** `e2e/exchange-walk.ts` plays a move from the hand to its landing and reads every frame; what is lit is read off the paint. `camera-continuity.spec.ts` asks it of all ten moves of Mount Top's hand, with the motion bounds; `roll-motions.spec.ts` of three landings. All 129 moves of the ten hands were read once with it, at 1440 px and on a phone: nothing lit under the cards, no place left behind lit again, no arrowhead before its light, and no step of the camera over 68 px (the bound is 120). Not asked, and said there: the first 0.7 s, in which the glow drains while the camera already goes, and the bloom of the move, which fades by itself once the light has gone on.
+
+**Three tests that measured too early.** `article-sections` measured while a submission's late choices held the line being read (v1.428.0, 1.5 s), so the 32 px it asked for came out as 0; it ends that hold first. `card-faults-2` pressed "the bare map" on a number of the edge line, which shows more map and closes nothing; a notice lying there had hidden that. A number is no bare map now, and the press waits for the article to stand. `landing-deck-answers` waited 400 ms for a pool that the held article delays by 800; it waits for the question itself.
+
+**Two light rows aimed anew.** `lights-whole-line` and `lights-too-few` were looked for at fifty-six places and sizes. Open Guard, bottom, shows both, each at its own size.
+
+**Mutants.** `roll_motions_mutants.mjs`: twelve rows new. `neural_app_mutants.mjs`: `glow-back-while-it-is-decided`, `arrowheads-at-once-under-a-card`, and the two light rows.
