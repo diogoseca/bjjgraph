@@ -1,3 +1,6 @@
+// v1.434.0 recorded NON-KILL, not coverage: fallback-stale-player. Its title had matched no journey since v1.282.0, when films began to play in
+// the theater and none plays any more in the box that moves; under that journey's name of today it survives. The claim is held by
+// tests/reader_handoff.test.mjs ("a film's box moved without moveBefore stops what plays in it").
 // v1.263.1 (CARDWIDTH) recorded NON-KILL, not coverage: prev-climbs-over-choices, retargeted onto the guide's 22px floor once the
 // 70px one beside the index went. Previous now stands level with Next on its own side, and at 1440x560 and 1440x520 enough of the face
 // shows that the floor never binds. u110-card-uncapped is RETIRED with its target (the open face has no cap of its own).
@@ -172,7 +175,7 @@ const mutants = [
   ['reference-videos-removed', seam, 'published reference videos remain playable.*Principles/Frames', s => replace(s, 'if (REFERENCE.test(path) && source)', 'if (false)')],
   ['native-reloads', seam, '1366px media identity and native', s => replace(s, 'if (typeof target.moveBefore === "function")', 'if (false)')],
   ['fallback-no-pause', seam, '1366px media identity and pause-before', s => replace(s, 'else { this.app.pauseLandFilm(); target.appendChild(host);', 'else { target.appendChild(host);')],
-  ['fallback-stale-player', seam, '1366px media identity and pause-before', s => replace(s, 'target.appendChild(host); this._landFilmMoved();', 'target.appendChild(host);')],
+  ['fallback-stale-player', seam, '1366px theater preserves the player across resize .no move support', s => replace(s, 'target.appendChild(host); this._landFilmMoved();', 'target.appendChild(host);')],
   ['duplicate-host', seam, '1366px media identity and native', s => replace(s, 'host.toggleAttribute("data-reader-media",', 'target.append(host.cloneNode(true)); host.toggleAttribute("data-reader-media",')],
   ['moved-film-hit-target', seam, '1366px media identity and native', s => s, css => css + '\n:is([data-reader-media],[data-reader-game-media]) .ng-clip{pointer-events:none!important}\n'],  // D-368: a game film moves to the media home
   ['collapse-no-pause', seam, '1366px media identity and native', s => replace(s, 'this.app = app;', 'this.app = app; app.pauseLandFilm = () => {};')],
