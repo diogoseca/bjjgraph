@@ -98,7 +98,8 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
 test("a question put away leaves its label, and nothing lies on it, whatever the video's width", async ({ page }) => {
   const j = await article(page, [1000, 800], { stored: { bjj_fold: "moves" } })   // (from 1,350 px on the index carries the label)
   await near(page); await j.readerLayoutSettled()
-  await j.clickByMouse("[data-land-ask-go]"); await expect(page.locator("[data-land-ask]")).toHaveCount(0); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-close]", "the card's X")
+  await j.clickByMouse("[data-land-close]", "the asking line's X")   // (on an open question the first X only folds it back to this line)
+  await expect.poll(() => page.evaluate(() => (window as W).__neural.get("landCard", true)), { message: "premise: questions are put away" }).toBe(false)
   await page.mouse.move(2, 2); await page.waitForFunction(() => !document.querySelector("[data-hidesec-notice]"), null, { timeout: 15_000 }); await j.readerLayoutSettled()   // (its message stands in its place first)
   for (const video of ["right", "mid", "full"]) {
     await page.evaluate((row) => { const a = (window as W).__neural; a._fold = () => row; a._reader.layoutNow() }, { peek: 46, ask: "video", video }); await j.readerLayoutSettled(); const s = await look(page)

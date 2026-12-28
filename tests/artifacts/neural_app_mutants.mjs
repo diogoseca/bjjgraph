@@ -1068,7 +1068,7 @@ export const controls = [
     [['return(this.rollLog||[]).length>1||!!this._rollActed||!!this._lastOutcome', 'return(this.rollLog||[]).length>1||!!this._lastOutcome']], 'something was played: the other orb leaves'],
   // THE SPACE ABOVE THE MOVES (v1.432.0): fold.spec.ts; the draw and the map's share, which need no browser, in fold_mutants.mjs
   ['fold-drawn-after-the-first-frame', 'fold.spec.ts', '390x631 a new device meets the page',
-    [['this._foldG=ml(this),', 'setTimeout(()=>{this._foldG=ml(this)},900),']], 'one share of the map in every frame'],
+    [['return this._foldG==="moves"&&', 'return this._foldG==="moves"&&this._foldNew===0&&']], 'one share of the map in every frame'],
   ['fold-waits-in-the-library', 'fold.spec.ts', '390x631 a new device meets the page',
     [['window.NG_APP_VERSION},e||{}),s)', 'window.NG_APP_VERSION},e||{}))']], 'it does not wait in the library'],
   ['fold-catch-under-a-large-map', 'fold.spec.ts', 'a live catch keeps today\'s page.*1280x800',
@@ -1094,7 +1094,7 @@ export const controls = [
   ['fold-video-never-full', 'fold.spec.ts', '1280x800 a new device meets the page',
     [['Z=it.video==="full"?O:Math.min(O,640)', 'Z=Math.min(O,640)']], 'the video is as wide as the page\'s box', null, 'reader.js'],
   ['fold-steps-of-today', 'fold.spec.ts', '390x631 a new device meets the page',
-    [['k=B||it?16:', 'k=B?16:']], 'the video peeks out as far as the pick says', null, 'reader.js'],
+    [['k=B||it?16:', 'k=B?16:']], '...and one place for the moves', null, 'reader.js'],
   ['fold-question-on-the-video', 'fold.spec.ts', '1280x800 a new device meets the page',
     [['x+=lt+(nt||v(I("card")).height?k:0)', '0']], 'the question comes after the video', null, 'reader.js'],
   ['fold-question-shown-though-off', 'fold.spec.ts', '1280x800 every other pick',
