@@ -20,7 +20,7 @@ const SIZES = [[390, 631], [1440, 900]] as const
 
 const seat = async (page: Page, place = "Closed Guard", role = "bottom", options: any = {}) => {
   const j = journey(page)
-  await j.boot("/", options); await j.land("Mount Top")
+  await j.boot(options.path || "/", options); await j.land("Mount Top")
   for (const [tag, v] of Object.entries({ "ai-skill": .5, "max-moves": .99, "opp-finish": .99 })) await j.rig(tag, Array(4).fill(v))
   await page.evaluate(([place, role]) => { const a = (window as any).__neural; a.rollFromPosition(a.nodes.find((n: any) => n.ty === "positions" && n.role === role && a.posFamily(n.t) === place).idx) }, [place, role])
   await expect.poll(async () => { await j.advance(200); return page.evaluate(() => { const a = (window as any).__neural; return (a.optionIdxs || []).length > 0 && !a._staged && a._arriveGlideUntil == null }) }, { message: "premise: the place has its hand", timeout: 20_000 }).toBe(true)
@@ -173,6 +173,51 @@ test("a finger that was down before the cards came plays none of them, nor does 
   expect(quick.long, "for 0.4 s and no longer").toEqual([400])
   expect(quick.tapped, "a tap in the hand's first moment plays nothing").toBe(0)
   expect(quick.keyed, "a key plays at once").toBe(1)
+})
+
+/** The place's own films and texts, and a question of an earlier landing was taken up: the next ones come open, with their clock. */
+const real = (page: Page) => async () => { await page.route("**/static/neural/content/*.json", (r) => r.continue()); await page.addInitScript(() => sessionStorage.setItem("ng-land-opted-in", "1")) }
+const clock = (page: Page) => page.evaluate(() => { const a = (window as any).__neural, d = a._decision; return { left: d?.remaining ?? null, whole: d?.total ?? null, top: a._landEl.getBoundingClientRect().top } })
+
+test("a question that comes with the cards: its clock starts as it stands there, at the verdict, with its whole time", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 631 })
+  const j = await seat(page, "Closed Guard", "bottom", { beforeNavigate: real(page) }); await j.pick(MOVE)
+  const { verdict, s } = await landed(j, page); let q = s, c = await clock(page)
+  expect(c.top, "premise: the question stands on the first screen").toBeLessThan(560)
+  while (c.left == null && q.now - verdict < 5) { q = await step(j, page, 40); c = await clock(page) }
+  expect(q.now - verdict, "s from the verdict to the question's running clock").toBeLessThan(0.25)
+  expect(c.whole! - c.left!, "ms of its time gone by then").toBeLessThan(100)
+  expect(q.still, "premise: the light is still on its way").toBe(true)
+})
+
+test("the page with its question under the video (`moves`): what stands at the verdict stands still, and the clock waits until the question is scrolled to", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 631 })
+  const j = await seat(page, "Closed Guard", "bottom", { path: "/?fold=moves", beforeNavigate: real(page) }); await j.pick(MOVE)
+  const { verdict, s } = await landed(j, page)
+  expect(s.now - verdict, "s from the verdict to a card that takes a press").toBeLessThan(0.2)
+  expect((await clock(page)).top, "premise: the question lies under the window's edge").toBeGreaterThan(631)
+  for (let t = 0; t < 40; t++) {
+    const q = await step(j, page, 100)
+    expect(q.stands, `${(q.now - verdict).toFixed(1)} s after the verdict: the card, the question and the article stand where they came`).toEqual(s.stands)
+    expect((await clock(page)).left, "a question nobody has seen has no clock").toBeNull()
+  }
+  await page.mouse.move(195, 560); await page.mouse.wheel(0, 400)
+  await expect.poll(async () => (await clock(page)).top, { message: "premise: scrolled to" }).toBeLessThan(560)
+  await j.advance(40); await j.advance(40); const c = await clock(page)
+  expect(c.whole! - (c.left ?? 0), "ms gone of the clock of a question just scrolled to").toBeLessThan(100)
+})
+
+test("a press on a card's film button in the hand's first 0.4 s opens no film; after them it does, and plays no move", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 631 })
+  const j = await seat(page, "Closed Guard", "bottom", { beforeNavigate: real(page) })
+  // the 0.4 s are made 10 s longer here: a trip to the browser takes most of them (how long they are: the finger's test above)
+  await page.evaluate(() => { const a = (window as any).__neural; let until = 0; Object.defineProperty(a, "_handNew", { configurable: true, get: () => until, set: (v) => { until = v + 10_000 } }) })
+  await j.pick(MOVE); const { s } = await landed(j, page), film = page.locator("[data-tech] [data-choice-watch]").first(), b = (await film.boundingBox())!
+  const press = async () => { await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2); return page.evaluate(() => { const a = (window as any).__neural; return { film: !!a._filmTheater, fresh: a._handNew > performance.now() } }) }
+  expect(await press(), "nobody can have aimed at it yet").toEqual({ film: false, fresh: true })
+  await page.evaluate(() => Object.defineProperty((window as any).__neural, "_handNew", { configurable: true, writable: true, value: 0 }))
+  expect(await press(), "0.4 s after the cards came the film opens").toEqual({ film: true, fresh: false })
+  expect((await look(page)).commits, "and no move is played").toBe(s.commits)
 })
 
 test("a screen reader hears once that the move landed, from a region that was there before", async ({ page }) => {
