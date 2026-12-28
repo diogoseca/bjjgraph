@@ -23,7 +23,7 @@ const M = {
   "his-move-from-his-side": [H, "this._askOnTheWay(actualDest)", "this._askOnTheWay(intendDest)"],
   "his-move-asks-the-move": [H, "this._askOnTheWay(actualDest)", "this._askOnTheWay(actualDest), this._askOnTheWay(def)"],
   "his-finish-not-asked": [H, "this._prefetchDefendDeck(def); this._askOnTheWay(def, true);", "this._prefetchDefendDeck(def);"],
-  "an-alias-asks-for-itself": [H, "const i = this.canonicalState(idx), n = this.nodes[i];", "const i = idx, n = this.nodes[i];"],
+  "an-alias-asks-for-itself": [H, "const i = this.canonicalState(idx), n = this.nodes[i],", "const i = idx, n = this.nodes[i],"],
   "last-move-asks": [E, LAST, LAST.replace("if (this._studyRoll || this.moveCount + 1 < this.maxMoves) ", "")],
   "a-study-does-not": [E, LAST, LAST.replace("this._studyRoll || ", "")],
   "his-last-move-asks": [E, "if (this.moveCount + 1 < this.maxMoves) this._askOnTheWay(actualDest)", "this._askOnTheWay(actualDest)"],
