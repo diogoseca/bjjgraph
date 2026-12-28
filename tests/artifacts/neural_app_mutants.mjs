@@ -708,7 +708,7 @@ export const controls = [
     [['(this._chosen||!e.ngNode)&&window', '!e.ngNode&&window']],
     'a node on the map: one page view'],
   ['page-view-before-the-address', 'page-views.spec.ts', 'an article opened from the search',
-    [['return e&&history[s?"replaceState":"pushState"](', 'return e&&!s&&!a&&!e.ngMap&&(this._chosen||!e.ngNode)&&window.posthog?.__loaded&&this.track("$pageview"),e&&history[s?"replaceState":"pushState"]('], [',e&&!s&&!a&&!e.ngMap&&(this._chosen||!e.ngNode)&&window.posthog?.__loaded&&this.track("$pageview"),!0}', ',!0}']],
+    [['return e&&history[s?"replaceState":"pushState"]({...history.state,...o?{}:{ngMap:void 0},...e},"",t),e&&!s&&!a&&!e.ngMap&&(this._chosen||!e.ngNode)&&window.posthog?.__loaded&&this.track("$pageview"),!0}', 'return e&&!s&&!a&&!e.ngMap&&(this._chosen||!e.ngNode)&&window.posthog?.__loaded&&this.track("$pageview"),e&&history[s?"replaceState":"pushState"]({...history.state,...o?{}:{ngMap:void 0},...e},"",t),!0}']],
     'a search result: one page view'],
   ['page-view-said-twice', 'page-views.spec.ts', 'a link in the text',
     [['this._chosen=!0,queueMicrotask(', 'this.track("$pageview"),this._chosen=!0,queueMicrotask(']],
