@@ -6,7 +6,8 @@
     "b": "",
     "claim": "a closed re-render cannot mint a second visit",
     "spec": "journeys/path-visit-telemetry\\.spec",
-    "grep": "Master the game's corridor telemetry: fresh"
+    "grep": "Master the game's corridor telemetry: fresh",
+    "retired": "v1.430.10: run and green: no journey draws the corridor behind a closed drawer any more, so nothing asks this guard. A missing test: the list in tests/mutant_lists.test.mjs."
   },
   {
     "name": "path-drawer-counted",

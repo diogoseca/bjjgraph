@@ -70,6 +70,7 @@
     "grep": "1152x900 opening Explore keeps.*30%",
     "a": "return y >= top - 0.5 && y < was ?",
     "b": "return y >= top - 20 && y < was ?",
-    "claim": "keeps its place"
+    "claim": "keeps its place",
+    "retired": "v1.430.10: run and green: the 30% line of its journey is held by the half pixel now, not by this. The same edit is reader-clipped-block-anchored in article_sections_mutants.mjs, on the journey whose block is clipped."
   }
 ]

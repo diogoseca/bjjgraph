@@ -72,7 +72,7 @@
     "file": "neural/src/xdc-template.html",
     "a": "class=\"ng-explorer-close\" type=\"button\"",
     "b": "class=\"ng-explorer-close\" type=\"button\" tabindex=\"-1\"",
-    "claim": "Close is reachable with Tab"
+    "claim": "Fold the practice card is reachable with Tab"
   },
   {
     "spec": "journeys/challenges-ui\\.spec",

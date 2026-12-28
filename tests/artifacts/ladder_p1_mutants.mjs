@@ -23,7 +23,7 @@ function unit(id, file, from, to, spec, assertion) { mutants.push({ id, file, fr
 const first = "P1-A: 390×631 warm new";
 browser("A-intro-before-card", app, "this._practiceCorridor(); this._practiceRows(s);", "this._practiceCorridor(); this._practiceRows(s); list.prepend(s.explanation);", pageSpec, first, "P1-A: planning prose follows the question");
 browser("A-covering-footer", app, 'const foot = this.drillFootRef.current; if (foot) foot.style.display = "none";', 'const foot = this.drillFootRef.current; if (foot) foot.style.cssText = "display:block;position:absolute;bottom:0;left:0;width:100%;height:70vh;z-index:999;background:#111";', pageSpec, first, "P1-A: primary response is hit-testable");
-browser("A-no-first-opener", app, 'if (first) this._masterGo(s, first.seat || "", false);', "if (first) void 0;", pageSpec, first, "P1-A: first question opens");
+browser("A-no-first-opener", app, 'if (first) this._masterGo(s, first.seat || "", false);', "if (first) void 0;", pageSpec, first, "the press opens a card");
 browser("B-earlier-always-shown", corridor, "if (behind(index) && !this._session.earlier) continue;", "void 0;", pageSpec, "U163 c: every belt section", '[data-belt="white"]');
 browser("C-completion-gate", app, "more.disabled = ended;", "more.disabled = ended || !s.live.complete;", "gameplan-learning-loop.spec.ts", "P1-C: completion celebrates", "P1-C: no completion gate");
 unit("C-goal-cap", app, "if (this._session !== s || !incoming || s.owed) return;", "if (this._session !== s || !incoming || s.owed || this.practiceToday().done >= this.practiceToday().goal) return;", "tests/gameplan_runtime.test.mjs", "P1-C duplicate shared copy is not appended");

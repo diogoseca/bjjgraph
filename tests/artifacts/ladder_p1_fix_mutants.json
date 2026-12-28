@@ -1,6 +1,6 @@
 [
  {
-  "_note": "v1.430.10: tests/mutant_lists.test.mjs asks every row for its place. Six were aimed at today's code again; a row whose claim is gone has `retired`, with the reason. `ran` and `killed` are the first run's (v1.242.0)."
+  "_note": "v1.430.10: tests/mutant_lists.test.mjs asks every row for its place. Five were aimed at today's code again; a row whose claim is gone has `retired`, with the reason. `ran` and `killed` are the first run's (v1.242.0)."
  },
  {
   "id": "B1-stale-corridor",
@@ -45,7 +45,8 @@
   "grep": "finishing at 390",
   "assertion": "P1-C: the end card is on screen",
   "ran": 1,
-  "killed": true
+  "killed": true,
+  "retired": "v1.430.10: run and green: at 390x631 the end card stands on the screen without the scroll. A missing test: the list in tests/mutant_lists.test.mjs."
  },
  {
   "id": "N4-rebuild-at-completion",
@@ -168,7 +169,7 @@
   "after": "if (!s.practice) {",
   "spec": "e2e/journeys/practice-page.spec",
   "grep": "graph follows the queue",
-  "assertion": "the open card's node sits beside the page",
+  "assertion": ": and on the glass",
   "ran": 1,
   "killed": true
  },
@@ -211,7 +212,7 @@
   "before": "work in the game; that is not a measure of real grappling. A question",
   "after": "work in the game. A question",
   "spec": "e2e/journeys/gameplan-learning-loop.spec",
-  "grep": "D1: a new player",
+  "grep": "dashboard and opened plan share counts",
   "assertion": "the ranking's own caveat stays",
   "ran": 1,
   "killed": true

@@ -10,6 +10,12 @@
 // WHAT IT DOES NOT SEE: whether the row still turns its test red (that is a run of the list), and a list whose name does not hold "mutant".
 // MUTANTS, each red here by name: a row's text gone from the app, or standing there twice; a retired row counted as live; a list of the folder
 // that nobody asks; a runner that answers for no row.
+//
+// MISSING TESTS: what a row found that no test holds any more, seen by running it (green). Whoever writes the test takes its line out.
+//   - The corridor of Master the game drawn again behind a closed drawer counts no second visit (`noteLearningViewOpen`'s guard). The journey
+//     (path-visit-telemetry.spec.ts) folds the card before it closes the drawer, so nothing is drawn there. Row: path-hidden-render-counted.
+//   - The last grade of a session brings its end card on to the screen when it stands below it (`_sessionGraded`'s scroll). The journey's card
+//     (practice-page.spec.ts, "finishing at 390") is short enough to need none. Row: B3-no-scroll.
 import { execFile } from "node:child_process";
 import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

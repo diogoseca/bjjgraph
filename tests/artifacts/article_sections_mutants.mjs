@@ -1,4 +1,5 @@
-// v1.430.10: tests/mutant_lists.test.mjs asks every row for its place. Fourteen had lost it; twelve are aimed at today's code again. Removed:
+// v1.430.10: tests/mutant_lists.test.mjs asks every row for its place. Fourteen had lost it; eleven are aimed at today's code again. Removed:
+//   u59r4-anchor-rotation: run and green: turning a phone no longer comes to the clause it breaks. The same edit is u59r4-anchor-arrival's and -resize's.
 //   pane-card-overflow: recorded as not killed since v1.253.0 (below), and the width it broke is no longer worked out there.
 //   wikilink-printed: the reader mends no printed link any more: the templates resolve them, and scripts/check_raw_wikilinks.py fails the build.
 // v1.263.1 (CARDWIDTH) recorded NON-KILL, not coverage: prev-climbs-over-choices, retargeted onto the guide's 22px floor once the
@@ -453,7 +454,6 @@ const mutants = [
   // Finding 1, "the stage holds still at the arrival": the anchor without its gate (the article above the reader's top).
   ['u59r4-anchor-arrival', 'article-dashboard.spec.ts', 'opening Explore at the arrival', s => replace(s, ' && (late || rect(art).top < top)', '')],
   ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'window narrowed at the arrival', s => replace(s, ' && (late || rect(art).top < top)', '')],
-  ['u59r4-anchor-rotation', 'article-dashboard.spec.ts', 'phone turned to landscape', s => replace(s, ' && (late || rect(art).top < top)', '')],
   // v1.251.0: keyed on the GRID, as R3 was: the free width does not change when the article is put away, so a control keyed on it
   // reopens nothing and survives with the claim unbroken (measured). The grid does change, because the hidden article has no index.
   // Finding 2, "putting the article away and back returns the same line": restore R3's ungated anchor and
@@ -630,7 +630,7 @@ const mutants = [
   ['safety-closed-content-stays', 'safety-line.spec.ts', 'the guide is the last teaching section.*Attacker$', s => replace(s, 'body.hidden = !shown; body.inert = !shown;', 'body.inert = !shown;')],
   ['safety-closed-tile-stays', 'safety-line.spec.ts', 'the guide is the last teaching section.*Defender$', s => replace(s, 's.card.hidden = !shown && !held;', 's.card.hidden = false;')],
   ['safety-anchor-no-reopen', 'safety-line.spec.ts', 'the line opens a closed guide', s => replace(s, '      this.toggleSection(section.dataset.sectionType, true); this.layoutNow();\n', '      this.layoutNow();\n')],
-  ['safety-reload-does-not-anchor', 'safety-line.spec.ts', 'the line opens a closed guide', s => replace(s, '      if (url.hash) this.anchor(url.hash);\n      else if (this.interacting ', '      if (this.interacting ')],
+  ['safety-reload-does-not-anchor', 'safety-line.spec.ts', 'the line opens a closed guide', s => replace(s, 'anchor(hash, scope = this.root) {\n', 'anchor(hash, scope = this.root) {\n    if (scope === this.root) return;\n')],
 ]
 if (PLACES) answer(mutants.map(([name, , , mutate, css, settings]) => [name, () => {
   const text = path => originals.get(path).toString(), halves = [[mutate, source], [css, css && text(cssPath)], [settings, settings && text(settingsPath)]]
