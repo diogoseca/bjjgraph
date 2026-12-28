@@ -197,11 +197,12 @@ test("a legal page's box goes with the step onto a page, and leaves no entry for
   const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT)
   await page.evaluate(() => { (window as W).__neural.__first = true; (window as W).spaNavigate(new URL("/privacy", location.href)) })
   await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a?.nodes && !a.__first && a.modalRef.current.style.display === "flex" }), { message: "premise: an arrival's box is up, in a new app", timeout: 30_000 }).toBe(true)
-  const entries = await page.evaluate(() => history.length); expect(await step(page, "goBack", MOUNT)).toMatchObject({ nav: 0 })
+  expect(await step(page, "goBack", MOUNT)).toMatchObject({ nav: 0 })
   expect(await page.evaluate(() => (window as W).__neural.modalRef.current.style.display), "the box is away").not.toBe("flex")
-  await page.evaluate(() => { const a = (window as W).__neural; a._readerIntent = false; a._syncUrl(a.currentPos, true) })   // (what the next landing of a roll does: it takes the entry it stands on)
-  expect(await page.evaluate(() => history.length), "a roll's next landing adds no entry").toBe(entries)
-  await page.goForward(); await expect(page).toHaveURL(/\/privacy$/)
+  // what the next landing of a roll does: it takes the entry it stands on. An entry of its own would drop the one ahead (and `history.length` would not tell)
+  await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes.find((n: W) => a._nodeUrlPath(n.idx) === "/Positions/Side-Control/Top"); a._readerIntent = false; a._syncUrl(n.idx, true) })
+  expect(await page.evaluate(() => location.pathname), "premise: the landing wrote its address").toBe("/Positions/Side-Control/Top")
+  await page.goForward(); await expect.poll(() => page.evaluate(() => location.pathname), "a roll's next landing adds no entry: the one ahead is still there").toBe("/privacy")
 })
 
 test("Back out of the site and Forward into it: the page is up, once", async ({ page }) => {
@@ -256,20 +257,32 @@ test("a practice card open in the drawer: Back leaves it, and the drawer opened 
   expect(await reopened(), "the drawer opened again leaves the address the map's").toEqual(["/", SITE_TITLE, true, true])
 })
 
+const over = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return { dialog: a.modalRef.current.style.display === "flex", menu: !!document.querySelector("[data-list-picker]"), drawer: !!a.deckShown, sheet: !!document.querySelector(".ng-cf-yes"), theatre: !!document.querySelector(".ng-video-theater") } })
+const NONE = { dialog: false, menu: false, drawer: false, sheet: false, theatre: false }
+const put = (page: Page, j: ReturnType<typeof journey>): [keyof typeof NONE, () => Promise<unknown>][] => [
+  ["dialog", () => j.openSettings()], ["menu", () => j.openListMenu()], ["drawer", () => page.evaluate(() => (window as W).__neural.setDeckOpen(true))],
+  ["sheet", () => page.evaluate(() => { const a = (window as W).__neural; a.confirmPlayFrom(a.nodes[a.currentPos]) })],   // (what Roll from here asks)
+  ["theatre", async () => { await page.evaluate(() => (window as W).__neural.advance(3000)); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-film]:not([data-reference-film]) [data-film-play]", "a film's play") }],
+]
+const FILMS = async (page: Page) => { await page.route("**/static/neural/content/*.json", (r) => r.continue()) }
+
 test("what stands over the page goes with the step: a dialog, a list's menu, the drawer, a question, a film's theatre", async ({ page }) => {
-  const j = journey(page); await j.boot(MOUNT, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", (r) => r.continue()) } }); await up(page, MOUNT); await link(page, j, /^\/Positions\/(?!Mount)/)
-  const over = () => page.evaluate(() => { const a = (window as W).__neural; return { dialog: a.modalRef.current.style.display === "flex", menu: !!document.querySelector("[data-list-picker]"), drawer: !!a.deckShown, sheet: !!document.querySelector(".ng-cf-yes"), theatre: !!document.querySelector(".ng-video-theater") } })
-  const NONE = { dialog: false, menu: false, drawer: false, sheet: false, theatre: false }
-  const put: [keyof typeof NONE, () => Promise<unknown>][] = [
-    ["dialog", () => j.openSettings()], ["menu", () => j.openListMenu()],
-    ["sheet", () => page.evaluate(() => { const a = (window as W).__neural; a.confirmPlayFrom(a.nodes[a.currentPos]) })],   // (what Roll from here asks)
-    ["theatre", async () => { await page.evaluate(() => (window as W).__neural.advance(3000)); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-film]:not([data-reference-film]) [data-film-play]", "a film's play") }],
-  ]
+  const j = journey(page); await j.boot(MOUNT, { beforeNavigate: () => FILMS(page) }); await up(page, MOUNT); await link(page, j, /^\/Positions\/(?!Mount)/)
   let dir: "goBack" | "goForward" = "goBack"
-  for (const [what, show] of put) {
-    await show(); await expect.poll(async () => (await over())[what], `premise: the ${what} is up`).toBe(true)
-    await arm(page); await page[dir](); await expect.poll(over, `the ${what} goes with the step`).toEqual(NONE); dir = dir === "goBack" ? "goForward" : "goBack"
+  for (const [what, show] of put(page, j)) {
+    await show(); await expect.poll(async () => (await over(page))[what], `premise: the ${what} is up`).toBe(true)
+    await arm(page); await page[dir](); await expect.poll(() => over(page), `the ${what} goes with the step`).toEqual(NONE); dir = dir === "goBack" ? "goForward" : "goBack"
     await page.waitForTimeout(700); expect(await page.evaluate(() => { const { asked, nav } = (window as W).__step; return { asked, nav } })).toEqual({ asked: [], nav: 0 })
   }
   expect(await page.evaluate(() => { const a = (window as W).__neural; return a._reader.path === location.pathname })).toBe(true)
+})
+
+// Opening a page shuts the drawer by itself, so only this step sees whether the step does (mutant row back-drawer-stays).
+test("nor does it stay over the closed map, when the step is onto that", async ({ page }) => {
+  const j = journey(page); await j.boot(MOUNT, { beforeNavigate: () => FILMS(page) }); await up(page, MOUNT); await page.keyboard.press("Escape"); await shut(page)
+  for (const [what, show] of put(page, j)) {
+    await page.goBack(); await up(page, MOUNT); await show(); await expect.poll(async () => (await over(page))[what], `premise: the ${what} is up`).toBe(true)
+    await arm(page); await page.goForward(); await shut(page); await expect.poll(() => over(page), `the ${what} does not stay over the map`).toEqual(NONE)
+    expect(await alone(page), "the map alone, nothing lit").toEqual({ article: false, hand: 0, question: false, lit: 0, stands: null, title: SITE_TITLE })
+  }
 })

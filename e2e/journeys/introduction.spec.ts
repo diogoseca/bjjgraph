@@ -410,7 +410,8 @@ test.describe("on a phone", () => {
     await arrive(page, "/Positions/Mount/Top", "film")
     await page.evaluate(() => { const at = location.href; history.replaceState({}, "", "/Principles/Frames"); history.pushState({}, "", at) })   // (an entry before this one, in the same document)
     await expect(page.locator("[data-intro-offer] button")).toBeVisible({ timeout: 60_000 }); await page.locator("[data-intro-offer] button").scrollIntoViewIfNeeded(); await press(page, "[data-intro-offer] button"); await title(page, TITLES.film[0])
-    await page.goBack(); await expect(page).toHaveURL(/\/Principles\/Frames$/); await expect(page.locator("#ng-intro"), "nothing of the story is left").toHaveCount(0)
+    await page.evaluate(() => { (window as W).__neural.__first = true }); await page.goBack(); await expect(page).toHaveURL(/\/Principles\/Frames$/);
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a?.nodes && !a.__first }), { message: "a new app answers a step out of a story", timeout: 30_000 }).toBe(true); await expect(page.locator("#ng-intro"), "nothing of the story is left").toHaveCount(0)
     await expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", "/Principles/Frames", { timeout: 30_000 })
     expect(await page.evaluate(() => { const a = (window as W).__neural; return { hand: a.optionsRef.current.querySelectorAll("[data-tech]").length, title: document.title === a._pageTitle(location.href), own: Object.prototype.hasOwnProperty.call(a, "_syncUrl") } }), "the app is its own again, on the page").toEqual({ hand: 0, title: true, own: false })
   })

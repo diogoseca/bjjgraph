@@ -1987,8 +1987,8 @@ class Component extends DCLogic {
         this._closeRoll();
         const map = history.state?.ngMap;
         if (this._routed ||= !map && !NG_PAGE.test(location.pathname) || !!document.getElementById("ng-intro")) return;
-        // what stands over the page goes with it, as it did with the app: a film's theatre, a question, a dialog, a list's menu, the drawer
-        if (this._filmTheater) this.collapseClip(this._filmTheater.card);
+        // what stands over the page goes with it, as it did with the app: a question, a dialog, the drawer (a film's theatre goes with the
+        // page or the hand it plays from, by their own close: measured on three kinds of page, onto a page and onto the map)
         this.closePlayConfirm(); this.closeModalIfOpen(); this.setDeckOpen(false);   // (the drawer's own close takes a list's menu with it)
         this._legalPushNext = false;   // (a legal page's box, shut by the step: the entry it lands on is a page of its own already)
         // the closed map: everything of a place left (`_leaveRollForReference`: the replay, the hand, the place stood on, and a practice
