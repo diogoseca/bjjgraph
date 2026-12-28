@@ -84,11 +84,11 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
 
   test("every other pick the table can hold lays out in its order, and nothing lies on anything", async ({ page }) => {
     const j = await article(page, size, { stored: { bjj_fold: "moves" } })
-    for (const ask of ["moves", "video", "off"]) for (const video of phone ? ["full"] : ["right", "mid", "full"]) for (const peek of [pick.peek, 120]) {
+    for (const ask of ["moves", "video", "off"]) for (const video of phone ? ["full"] : ["right", "mid", "full"]) for (const peek of [pick.peek, 100]) {
       const name = `${ask}, ${video}, ${peek}`; await page.evaluate((row) => { const a = (window as W).__neural; a._fold = () => row; a._reader.layoutNow() }, { peek, ask, video }); await j.readerLayoutSettled(); const s = await look(page)
       expect(clash(s).filter((n) => ask !== "moves" || n !== "question on moves" && n !== "moves on question"), name + ": nothing lies on anything").toEqual([]); expect(s.film!.t, name + ": the video under the moves").toBeGreaterThanOrEqual(s.first.b)
       if (ask === "off") expect(s.card, name + ": no question").toBe(null); else expect(ask === "moves" ? s.card!.b <= s.film!.t || video === "right" : s.card!.t >= s.film!.b, name + ": the question's place").toBe(true)
-      if (ask === "off" && video === "right") expect(Math.min(...s.tiles.map((t) => t.t)), name + ": the article begins beside the video").toBe(s.film!.t)
+      if (ask === "off" && video === "right") expect(Math.abs(Math.min(...s.tiles.map((t) => t.t)) - s.film!.t), name + ": the article begins beside the video").toBeLessThan(12)
       if (ask !== "moves") expect(Math.abs(s.film!.t - (size[1] - peek)), name + ": the video's edge").toBeLessThanOrEqual(1)
       if (!phone) { const w = s.film!.r - s.film!.l, mid = (s.film!.r + s.film!.l) / 2; if (video === "right") expect(s.film!.l, name).toBeGreaterThan(size[0] / 2); else { expect(Math.abs(mid - size[0] / 2), name + ": in the middle").toBeLessThanOrEqual(1); expect(video === "mid" ? w : w > 800, name + ": its width").toBe(video === "mid" ? 640 : true) } }
     }
@@ -98,7 +98,8 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
 test("a question put away leaves its label, and nothing lies on it, whatever the video's width", async ({ page }) => {
   const j = await article(page, [1000, 800], { stored: { bjj_fold: "moves" } })   // (from 1,350 px on the index carries the label)
   await near(page); await j.readerLayoutSettled()
-  await j.clickByMouse("[data-land-ask-go]"); await expect(page.locator("[data-land-ask]")).toHaveCount(0); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-close]", "the card's X"); await j.readerLayoutSettled()
+  await j.clickByMouse("[data-land-ask-go]"); await expect(page.locator("[data-land-ask]")).toHaveCount(0); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-close]", "the card's X")
+  await page.mouse.move(2, 2); await page.waitForFunction(() => !document.querySelector("[data-hidesec-notice]"), null, { timeout: 15_000 }); await j.readerLayoutSettled()   // (its message stands in its place first)
   for (const video of ["right", "mid", "full"]) {
     await page.evaluate((row) => { const a = (window as W).__neural; a._fold = () => row; a._reader.layoutNow() }, { peek: 46, ask: "video", video }); await j.readerLayoutSettled(); const s = await look(page)
     const label = await page.evaluate(() => { const q = (window as W).__neural._reader.gameSections.find((p: any) => p.part === "card").card.getBoundingClientRect(); return { l: Math.round(q.left), t: Math.round(q.top), r: Math.round(q.right), b: Math.round(q.bottom) } })

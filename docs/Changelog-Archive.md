@@ -30017,4 +30017,6 @@ Pages were renamed, merged and cut all year, most of them between February and J
 
 **What is counted.** One event, `neural_fold_drawn`, as the first hand stands (docs/SEO.md). `track` hands a third argument on to the library, so that this one event does not wait in its queue.
 
-**Tests.** `tests/fold.test.mjs` (the draw, the shares, the table) with the mutants of `tests/artifacts/fold_mutants.mjs`, and `e2e/journeys/fold.spec.ts` with the rows `fold-*` of `tests/artifacts/neural_app_mutants.mjs`.
+**Tests.** `tests/fold.test.mjs` (the draw, the shares, the table) with the mutants of `tests/artifacts/fold_mutants.mjs`, and `e2e/journeys/fold.spec.ts` with the rows `fold-*` of `tests/artifacts/neural_app_mutants.mjs`. A film opened is counted by the library's own click capture, so whatever opens one carries `data-film-play` now, the play circle on a move card too, and the journey presses every control around the films to see that nothing else does.
+
+**In the introduction** the frame of the opponent's way (`_viewRect` in `intro.src.js`) had no test, because on the journey's phone the app's own frame is as good. Measured in all three tellings at 1280x800 and 1280x640, it matters in `film` alone: at 1280x800 its highest orb rests 51 px under the upper bar, and 22 without it (47 and 38 in the lower window). That is a journey of its own now, and the mutant `way` is back in the list.

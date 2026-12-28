@@ -47,7 +47,7 @@ const pump = () => {
 }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", away: 0, needle: 0, won: 0, dark: 0, black: [] as string[], marks: 0, asked: [] as string[], place: [] as string[] }); let left: number | null = null
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, needle: 0, won: 0, dark: 0, black: [] as string[], marks: 0, asked: [] as string[], place: [] as string[] }); let left: number | null = null
   const small = document.createElement("canvas").getContext("2d", { willReadFrequently: true })!
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " "); w.__title = () => text([...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) h2")].at(-1)!)
@@ -87,7 +87,7 @@ const watch = () => {
     // the opponent's way, framed: every orb of it over the line and under what lies at the top
     const c = a._chain; if (c?.opp != null && c.out == null && mine) {
       const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
-      const at = a._chainIdxs().map((i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0]); if (log.way !== "seen") log.way = at.every(([x, y]: number[]) => x > 0 && x < innerWidth && y > top && y < low) ? "seen" : JSON.stringify({ at: at.map((q: number[]) => q.map(Math.round)), top: Math.round(top), low: Math.round(low) })
+      const at = a._chainIdxs().map((i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0]); log.room = Math.min(...at.map((q: number[]) => q[1] - top)); if (log.way !== "seen") log.way = at.every(([x, y]: number[]) => x > 0 && x < innerWidth && y > top && y < low) ? "seen" : JSON.stringify({ at: at.map((q: number[]) => q.map(Math.round)), top: Math.round(top), low: Math.round(low) })
     }
   }
   requestAnimationFrame(look)
@@ -423,6 +423,13 @@ test.describe("at a desk", () => {
       return [...document.querySelectorAll(".ngm-tag")].map((e) => { const r = e.getBoundingClientRect(); return [e.textContent, !(w.compareDocumentPosition(e) & 4) && "under the words' dark ground", r.left < t.right && r.right > t.left && r.top < t.bottom && r.bottom > t.top && "on the title"].filter(Boolean) }).filter((q) => q.length > 1) }), "every name tag stands clear of the words").toEqual([])
     await expect(page.locator(".ngm-tag:focus"), "the first name tag has the keys: the cards and their digits are away").toHaveCount(1); await page.keyboard.press("Tab"); await expect(page.locator(".ngm-tag:focus")).toHaveCount(1); await page.keyboard.press("Enter"); await expect(page.locator(TITLE).last()).toHaveText(/The needle decides|finish it/, { timeout: 60_000 })
     await page.keyboard.press("Escape"); await givenBack(page); expect((await sent(page)).at(-1)).toMatch(/^left [56] skip$/)
+  })
+
+  test("film: the opponent's way keeps clear of its upper bar", async ({ page }) => {
+    // the app frames that way in the whole map; the story frames it between its bars (`_viewRect` in intro.src.js). Its highest orb rests 51 px under
+    // the bar, and 22 without that (47 and 38 in a window 640 px high); in the other two tellings, which have no bar up there, it changes nothing.
+    await arrive(page, "/", "film", { roll: 0.995, opp: OPP.escape }); await play(page, "film", { roll: 0.995, move: "finish" })
+    expect(await page.evaluate(() => Math.round((window as W).__watch.room)), "the opponent's way keeps clear of the film's upper bar").toBeGreaterThan(36)
   })
 
   test("the quiet line takes no room and covers nothing, on a place's page, a System's and a Principle's, and a roll begun ends it", async ({ page }) => {
