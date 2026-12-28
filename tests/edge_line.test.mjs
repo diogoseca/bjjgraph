@@ -133,7 +133,7 @@ function faults(f, r) {
     // (in the frame a name comes back onto the screen with its place, nobody knows its box yet: as since v1.428.0)
     const c = a._lastPosCand; if (c?.at && f.named && hit(m.box, c[c.at])) out.push("a mark on the place's own name");
     for (const b of a._lastNameBoxes || []) if (b.w !== "star" && hit(m.box, b)) out.push(`a mark on a name (${b.w})`);
-    for (const n of r.linked) { const [x, y] = r.px(n); if (!held.has(n.idx) && x > m.box.l && x < m.box.r && y > m.box.t && y < m.box.b && x > a.pane && x < f.W && y > 0 && !a.cards.some((b) => x > b.l && x < b.r && y > b.t)) out.push("a mark over a dot that is on the screen"); }
+    for (const n of r.linked) { const [x, y] = r.px(n); if (!held.has(n.idx) && x > m.box.l && x < m.box.r && y > m.box.t && y < m.box.b && x > a.pane && x < f.W && y > 0 && y < f.H && !a.cards.some((b) => x > b.l && x < b.r && y > b.t)) out.push("a mark over a dot that is on the screen"); }
   });
   f.named = !!a._lastPosCand?.at;
   return out;
