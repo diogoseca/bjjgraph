@@ -261,6 +261,24 @@ library keeps its copy. **In PostHog's Experiments** the exposure event is `neur
 from v1.430.3 on those draws, and no others, carry `$feature/onboarding: <group>` (baseline `today`). An introduction shown on request (Settings, or `?onboarding=` in the address) draws, keeps and sends none of the
 four. No name, address or answer is in any of them. Pinned by `tests/intro_draw.test.mjs` and `e2e/journeys/introduction.spec.ts`.
 
+### The space above the moves (v1.432.0)
+
+A new device whose first page is an article with moves is given one of two pages, once, by chance and in equal parts: `today` (the page as it
+was) or `moves` (a larger map, the current video at the window's lower edge, the question after it). The group stands in the device's own key
+`bjj_fold`, and what `moves` looks like in one table (`neural/src/fold.src.js`). The front page draws nobody.
+
+| Event | When |
+|-------|------|
+| `neural_fold_drawn` | Once per device, as the first hand of that first page stands. Two tabs opened at once: only one whose group the device kept. `group`; `how`: always `auto`; `loaded`: the library was there already; false means the event waited in the page's queue and is lost if the page closes first |
+
+**In PostHog's Experiments** the exposure event is `neural_fold_drawn` with the filters `how` = `auto` and `loaded` = true: those draws, and no
+others, carry `$feature/fold: <group>` (baseline `today`). What the groups are compared by are events that were there before: `neural_move_picked` (the
+first move, and the second), `neural_card_answered`, `neural_signin_completed`. Opening a film has no event of its own: it is a click the library
+captures by itself, on `[data-film-play]`. Whatever opens a film carries that attribute, on a move card too, and nothing else may (closing one is a
+click in the same card). A story of the introduction and a live catch show today's page in both groups. The two draws are independent: a device may be in
+both tests, and its `drawn` of each says so. `?fold=moves` or `?fold=today` shows a group and draws, keeps and sends nothing. Pinned by
+`tests/fold.test.mjs` and `e2e/journeys/fold.spec.ts`.
+
 ### The allowance's wall (v1.404.0, WALLEV1)
 
 **Since v1.418.0 the app no longer talks to the edge's hold** (`neural/src/meter.src.js`): `METER_HOLD` must not be switched on with

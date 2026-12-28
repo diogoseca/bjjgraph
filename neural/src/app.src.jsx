@@ -1394,6 +1394,7 @@ class Component extends DCLogic {
       const R = window.__NEURAL_RIG;
       if (R) for (const t in R) this.rig(t, R[t]);
     } catch (e) { /* a malformed rig must never stop the app booting */ }
+    this._foldG = ngFoldGroup(this);   // before the first frame, and before anything of this visit is stored (fold.src.js)
     this.canvas = this.canvasRef.current;
     this.ctx = this.canvas.getContext("2d");
     // THE LIGHTS' OWN LAYER (MAPL1, v1.417.0; painted at the end of `draw()`): a canvas like the map's, right over it and under
@@ -1659,7 +1660,10 @@ class Component extends DCLogic {
         else if (e.key === " " && !this.deckShown && this._recallLive()) { this._recall.toggle(); }
         // v1.134.0: the pause toggle is retired with the transport — the game is turn-based and
         // the question clock is deliberately un-pausable ("that's our test to the user", owner)
-      } else if (!typing && /^[a-cA-C]$/.test(e.key) && this._mc && this._mc.answer && !((this._mc.surface === "land" || this._mc.surface === "panic") && (this.deckShown || this._landHidden())) && "abc".indexOf(e.key.toLowerCase()) < (this._mc.n || 0)) {
+        // A LETTER ANSWERS WHAT A PLAYER HAS SEEN (v1.432.0), as the clock does (`_clockGate`): under the window's edge a question open since its
+        // place was reached was answered by it, and written. On a page come to by its address the player reads (`_readerIntent`), so no frame
+        // marks the question as seen: there the card's own place is asked, and its letter still begins the play.
+      } else if (!typing && /^[a-cA-C]$/.test(e.key) && this._mc && this._mc.answer && !((this._mc.surface === "land" || this._mc.surface === "panic") && (this.deckShown || this._landHidden() || this._landQ && !this._landQ.seen && !this._landView(0, 1)?.up)) && "abc".indexOf(e.key.toLowerCase()) < (this._mc.n || 0)) {
         e.preventDefault(); // A/B/C answer whichever MC block is live — digits select a roll option
         this._mc.answer("abc".indexOf(e.key.toLowerCase()));
       } else if (!typing && this.optionKeyIndex(e) >= 0 && this.optionKeyIndex(e) < 4 && this._mc && this._mc.surface === "deck" && this.deckShown) {
@@ -3198,14 +3202,14 @@ class Component extends DCLogic {
   // and dim the rest, and start it immediately, and have a discrete x on the corner, and people can either click the
   // suroundings or the x or press esc to close it ... use the same mechanism the video card for the current node uses,
   // it's perfect"). Every caller gets the theater: the current node's card, a reference page's film in the reader, a
-  // Principle's film in the drawer, a move's play circle (through `_openChoiceWatch`) and the reader's Resume.
+  // Principle's film in the drawer, a move card's film button (through `_openChoiceWatch`) and the reader's Resume.
   // `_openFilmTheater` portals the player into a modal <dialog>; the card stays exactly where it was.
   // WAS, to v1.280.0: only the current node's card zoomed and asked YouTube to play (`autoplay: theater ? 1 : 0`). A
   // reference or Principle clip grew inside its card (and closed on a press outside it), and a move opened a 620px
   // modal whose title row carried Quartz's 32px header margins above and below (CLAUDE.md §6.1) and a second ✕, the
   // player's own, which closed the PLAYER and left the modal open on a poster. Each of those waited for YouTube's Play.
   // `own` is a move's: { node, source, poster, label, onClose }. `card` is then the move's media region (the zoom
-  // starts from its poster), `source` its play circle (focus returns there), `node` the move a playback credits.
+  // starts from its poster), `source` its button (focus returns there), `node` the move a playback credits.
   // Pinned by video-viewer.spec.ts (every surface, by mouse and by touch) and video-theater.spec.ts.
   expandClip(card, clip, own = null) {
     if (!card || !clip || card._expanded) return;
@@ -5828,11 +5832,11 @@ class Component extends DCLogic {
   }
   // The page owns SDK initialization/consent; callers own their property schema.
   // Keyless builds install no SDK. Never initialize it or opt a visitor in here.
-  track(event, props) {
+  track(event, props, options) {
     try {
       const ph = window.posthog;
       if (!ph || typeof ph.capture !== "function" || ph.has_opted_out_capturing?.() === true) return;
-      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}));
+      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}), options);
     } catch (e) { /* analytics must never break the app */ }
   }
   /** Deliberate browsing only: call at an input boundary, BEFORE navigation changes focus.
@@ -18480,15 +18484,15 @@ class Component extends DCLogic {
         card.dataset.choiceFront = clip ? "approved" : "suppressed";
         if (!clip || !media) return;
         const watch = document.createElement("button");
-        watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = "";
+        watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = watch.dataset.filmPlay = "";   // `data-film-play`: on whatever opens a film, and on nothing else (docs/SEO.md)
         watch.setAttribute("aria-label", "Play video: " + this.choiceLabel(job.card._choiceOpt));
-        watch.innerHTML = '<span aria-hidden="true">▶</span>';
-        media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+        watch.innerHTML = '<svg viewBox="0 0 28 23" aria-hidden="true"><rect x="6" y="5.5" width="16" height="12" rx="2.5"/><path d="M12.2 8.8v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg>';   // a screen, in the picture's corner (choice-value.css)
+        media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer">';   // not draggable: a drag of the row begins on a picture too
         media.firstChild.onerror = e => { e.currentTarget.style.visibility = "hidden"; };
         media.firstChild.src = "https://i.ytimg.com/vi/" + clip.id + "/hqdefault.jpg";
         watch.addEventListener("click", e => { e.stopPropagation(); this._openChoiceWatch(clip, target, watch); });
-        // Sibling native buttons: the face executes, only the 44px play circle
-        // opens playback. No nested button, and no video-wide move dead zone.
+        // Sibling native buttons: the face executes, its middle too; only the 44px in the
+        // picture's corner open playback. No nested button, and no video-wide move dead zone.
         card.querySelector("[data-choice-watch]")?.remove();
         card.appendChild(watch);
       }).finally(() => { this._choiceMediaActive--; this._drainChoiceMedia(); });
@@ -18506,9 +18510,9 @@ class Component extends DCLogic {
     }, { root: this.optionsRef.current, threshold: .01 });
     cards.forEach(card => this._choiceMediaObserver.observe(card));
   }
-  // A MOVE'S PLAY CIRCLE OPENS THE CURRENT NODE'S THEATER (VID1, owner 15 Nov: "use the same mechanism the video card
+  // A MOVE'S FILM BUTTON OPENS THE CURRENT NODE'S THEATER (VID1, owner 15 Nov: "use the same mechanism the video card
   // for the current node uses, it's perfect"). The zoom starts from the move's own poster, the one ✕, the dim and Esc
-  // close it, and focus comes back to this circle. What stays here is the move's own work: the hand is touched, its
+  // close it, and focus comes back to this button. What stays here is the move's own work: the hand is touched, its
   // question declined as reading and the game paused (`_choiceLearn`), the evidence beat, and on close the pause it
   // found is given back. WAS, v1.231.0 to v1.280.0: a 620px `<dialog class="ng-choice-viewer">` with a title row and a
   // one-clip strip whose player waited for YouTube's Play (Part A of VID1 in docs/Changelog-Archive.md).
@@ -19847,6 +19851,7 @@ class Component extends DCLogic {
       if (old) old.replaceWith(qw);
       else el.appendChild(qw);
       this._landPage = next;
+      this._offTick();   // is the new question on the screen? asked now, not a frame later, so its clock begins with the press (`_clockGate`)
       this._armPagedLandClock();
       this._readStop(); this._readS = 0;
       this._landPaged = true; // the anti-reshuffle guard now answers for THIS cursor
@@ -23041,13 +23046,17 @@ class Component extends DCLogic {
   // question card is actually visible (`_landHidden()` asks the holders). An arm requested
   // before that parks in `_cwArm` and fires from `_engage`/`_tickDecision` the moment both
   // are true. The pressure itself is untouched — once engaged, the full window runs.
+  // AND IT BEGINS WHEN THE QUESTION FIRST STANDS ON THE SCREEN (v1.432.0): `q.seen`, which `_offTick` sets in the first frame that finds
+  // 44 px of the card there, its text. Where the question comes after the video (the group `moves`, fold.src.js) it lies under the window's edge as a place is
+  // reached: its 9 seconds ran out down there, and a card nobody saw was written as missed. Unseen, it has no clock, so no warning and no
+  // miss, and a move played past it is a free skip as ever; scrolled to, its whole time runs from there.
   _engage() {
     if (this._readerIntent) return;
     if (!this._engaged) { this._engaged = true; this.fx("engaged", {}); }
     this._tryArmClock();
   }
   _clockGate() {
-    return !this._landAsk && !this._readerIntent && (this._landMode !== "defense" || this._defensePressure) && !!this._engaged && !this.deckShown && !!this._landEl && !this._landHidden();
+    return !this._landAsk && !this._readerIntent && (this._landMode !== "defense" || this._defensePressure) && !!this._engaged && !this.deckShown && !!this._landEl && !this._landHidden() && (!this._landQ || !!this._landQ.seen);
   }
   _tryArmClock() {
     if (!this._cwArm || !this._clockGate()) return;
@@ -23132,9 +23141,10 @@ class Component extends DCLogic {
   // drill build their answers as the last child of `[data-land-q]`. No height = not laid out: SKIP, never a verdict.
   // SHORT4: `answers` asks for `all` too; the per-frame check (`_offTick`) needs only `on`, two rects. `on` is any overlap
   // beyond half a pixel (a sub-pixel sliver is not something a player can see).
-  _landView(answers) {
+  // `reading`: asked also while the player reads (a letter key, `onKey`).
+  _landView(answers, reading) {
     const q = this._landQ, el = this._landEl;
-    if (!q || q.answered || this._landAsk || this._readerIntent || !el || !el.isConnected || this._landHidden()) return null;
+    if (!q || q.answered || this._landAsk || this._readerIntent && !reading || !el || !el.isConnected || this._landHidden()) return null;
     const r = el.getBoundingClientRect();
     // SHORT5 (review of #389): no height = not laid out, and that frame judges nothing. `skip` lets `_offTick` tell it from a
     // card it saw; `on: true` keeps the reach's old reading (a card it cannot see is not a reason to decline at touch-down).
@@ -23142,7 +23152,7 @@ class Component extends DCLogic {
     const v = this._reader ? this._reader.root.getBoundingClientRect() : null;
     const top = Math.max(0, v ? v.top : 0), bot = Math.min(innerHeight, v ? v.bottom : innerHeight);
     const on = r.bottom > top + 0.5 && r.top < bot - 0.5;
-    if (!answers) return { on, all: false };
+    if (!answers) return { on, all: false, up: r.top < bot - 44 && r.bottom > top + 44 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down)
     const ans = [...(el.querySelector("[data-land-q]")?.lastElementChild?.querySelectorAll("button") || [])].filter((b) => b.getClientRects().length);
     return { on, all: ans.every((b) => { const a = b.getBoundingClientRect(); return a.top >= top - 0.5 && a.bottom <= bot + 0.5; }) };
   }
@@ -23169,7 +23179,7 @@ class Component extends DCLogic {
   _offTick() {
     const q = this._landQ, v = this._landView();
     if (!v || q.gone || v.skip) return; // SHORT5: a frame that cannot see the card never counts it as seen, nor as gone
-    if (v.on) { q.seen = true; return; }
+    if (v.on) { if (v.up) q.seen = true; return; }   // v1.432.0: an edge over the window's bottom is not a question a player has seen
     if (!q.seen) return;
     q.gone = true;
     this._declineLandQ("off_screen");
@@ -23256,7 +23266,7 @@ class Component extends DCLogic {
     // reading gesture declined it as it happened (reader.src.js readingInteraction).
     if (this._reader?.interacting) { this._declineLandQ("reading", true); return; }
     if (this._cwArm) this._tryArmClock(); // the card can become visible after engagement
-    // (SLEEP1) its gate (`_clockGate`) opens only by an engagement, the drawer shut, a card mounted or shown: a waker each, so an
+    // (SLEEP1) its gate (`_clockGate`) opens only by an engagement, the drawer shut, a card mounted, shown or scrolled to: a waker each, so an
     // arm still waiting keeps no frame going (with the drawer open it would keep the map awake as long as the drawer)
     const d = this._decision;
     if (!d || d.remaining == null || this._checkpoint) return; // Q002 lives on: the checkpoint quiz is untimed — and so is every HAND now (v1.133.0); this window times the QUESTION only
@@ -24601,6 +24611,9 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
+  /** The space above the moves in the group `moves` (fold.src.js): this window's row of the pick, or nothing: today's page. A low window has no
+   *  room for it, and a live catch keeps today's page: its question has a clock and is answered on the first screen. */
+  _fold() { return this._foldG === "moves" && this.H > 500 && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[this.W <= 640 ? "phone" : "pc"]; }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24616,8 +24629,15 @@ class Component extends DCLogic {
     // the window's bottom if that is higher, and never below the old 144. It reads the window alone, never a card, so nothing moves
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
-    const height = this.H > 500 ? this.W <= 640 ? this._phoneCatch() ? this.H < 700 ? 80 : 144 : 186
-      : Math.max(144, Math.min(Math.round(this.H / 2), this.H - NG_LIVE_ANSWER_ROOM) - own) : 64;
+    // The group `moves` keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
+    // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar. A wider window
+    // has no such bars, so every height does: kept, a window made 110 px lower cut 40 px off the cards.
+    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > 120)) { this._foldW = this.W; this._foldH = this.H; }
+    const H = f ? this._foldH : this.H;
+    let height = H > 500 ? this.W <= 640 ? this._phoneCatch() ? H < 700 ? 80 : 144 : 186
+      : Math.max(144, Math.min(Math.round(H / 2), H - NG_LIVE_ANSWER_ROOM) - own) : 64;
+    // ...and takes all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
+    if (f) height = Math.max(height, H - f.peek - 256 - own);   // 256: that row, 224 px, and the 16 px over and under it
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender

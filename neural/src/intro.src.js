@@ -232,6 +232,7 @@ export class Intro {
     // hand, so in the middle of one: taken off in the wrong order, it would keep the dots it has on the edge there for good. With an `_edge` in
     // its place it stays away, and `stop` asks for it.
     this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
+    this.over("_fold", () => () => null);   // (a story is told on today's page, whatever this device's group: fold.src.js)
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
@@ -248,12 +249,14 @@ export class Intro {
     const listen = (type, fn) => { addEventListener(type, fn, { capture: true, passive: false }); this.undo.push(() => removeEventListener(type, fn, { capture: true })); };
     // ONLY WHAT THE STEP ASKS FOR TAKES A PRESS: a tap on the map in the middle would seat the player somewhere else. `free` names the
     // part whose turn it is; the browser's own scrolling is left alone.
+    // A film opened from a card's button is the app's, over the story: its presses and its keys are its own, and Escape closes it first.
     for (const type of ["pointerdown", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
-      if (root.contains(e.target) || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-hand-close],[data-land-close]")) return;
+      if (root.contains(e.target) || a._filmTheater || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-hand-close],[data-land-close]")) return;
       e.stopImmediatePropagation(); if (type === "click" || type === "wheel" && this.free === "") e.preventDefault();
       if (type === "click" && this.anywhere) this.go?.();
     });
     listen("keydown", (e) => {
+      if (a._filmTheater) return;
       const mine = root.contains(e.target) && e.target.closest("button"), next = e.key === "Enter" || e.key === " ";
       if (e.key === "Tab" || e.ctrlKey || e.metaKey || e.altKey || mine && next) return;
       // the cards keep the app's keys, while they are asked for
