@@ -229,7 +229,8 @@ test.describe("Content capstones", () => {
     );
   });
 
-  test("a capstone's move that lands: its next cards come with the verdict (v1.433.0), and the line is the move's", async ({ page }) => {
+  // `waits`: the hand's win chances are not worked out yet, as on a slow phone (on the tests' clock they always are), and its landing runs twice
+  for (const waits of [false, true]) test(`a capstone's move that lands: its next cards come with the verdict (v1.433.0), and the line is the move's${waits ? ", also when they wait for their win chances" : ""}`, async ({ page }) => {
     const j = journey(page);
     await j.boot("/", { initialState: capstoneReadyBlob() });
     await j.land("Mount Top");
@@ -239,15 +240,22 @@ test.describe("Content capstones", () => {
     await awaitCapstoneHand(j);
     const move = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => !o.threat && o.node.ty === "transitions").node.t);
     await j.rig("resolve", [0]); await j.rig("outcome", Array(9).fill(0));
+    if (waits) await page.evaluate(() => { const w = window as any, o = w.__neural._odds, { ready, finish } = o; o.ready = o.finish = () => false; w.__sum = () => { Object.assign(o, { ready, finish }); w.__neural._oddsLanding() } });
     await j.pick(move);
     const read = () => page.evaluate(() => {
       const a = (window as any).__neural, line = a.evRef.current, at = (b: string) => a.beats.filter((x: any) => x.beat === b).pop()?.t ?? null;
       return { live: !!a._beltTest, moves: a.moveCount, now: a.now, verdict: at("sweep_land"), hand: a.optionIdxs.length > 0 && !a._execution, line: line.style.opacity === "0" ? "" : line.textContent };
     });
     let s = await read();
+    if (waits) {
+      for (let i = 0; i < 300 && s.moves < 1; i += 1) { await j.advance(40); s = await read(); }
+      await j.advance(400); s = await read();
+      expect([s.moves, await page.evaluate(() => !!(window as any).__neural._oddsLanding)], "premise: the move landed, and its hand waits").toEqual([1, true]);
+      await page.evaluate(() => (window as any).__sum()); s = await read();
+    }
     for (let i = 0; i < 300 && !(s.moves === 1 && s.hand); i += 1) { await j.advance(40); await page.waitForTimeout(8); s = await read(); }
     expect([s.live, s.moves, s.hand], "premise: the capstone goes on, one move landed, its hand dealt").toEqual([true, 1, true]);
-    expect(s.now - s.verdict, "s from the verdict to the next hand").toBeLessThan(0.2);
+    expect(s.now - s.verdict, "s from the verdict to the next hand").toBeLessThan(waits ? 0.7 : 0.2);
     expect(s.line, "what the move did is said, not how many are left").toContain("Transition lands");
   });
 

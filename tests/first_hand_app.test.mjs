@@ -80,6 +80,14 @@ test('never longer than its bound: then it lands without, and says so', () => {
   f.runTasks(BOUND - 1); assert.equal(landed, 0); f.runTasks(BOUND); assert.equal(landed, 1);
   assert.deepEqual(f.app.beats, ['hand_odds_late']); assert.ok(BOUND <= 1500, 'a second and a half is the most a player waits');
 });
+// The hand of a move of yours that landed comes at the verdict (v1.433.0); before, its light's way came first, and the sum had that time too.
+// MUTANT: `+ (this._evExecution?.ms || 0)` gone → "2.5 s after the verdict"
+test("a move of yours that landed: its hand has the time its light takes as well, and dashes only after that", () => {
+  const f = fixture(); let landed = 0; f.app._loadHandOdds(); f.app._evExecution = { ms: 1480 }; f.app._waitForOdds(1, () => landed++);
+  f.runTasks(2500); assert.deepEqual([landed, f.app.beats], [0, []], '2.5 s after the verdict it still waits for its numbers');
+  f.runTasks(BOUND + 1480 - 1); assert.equal(landed, 0); f.runTasks(BOUND + 1480); assert.deepEqual([landed, f.app.beats], [1, ['hand_odds_late']]);
+  const g = fixture(); g.app._loadHandOdds(); g.app._evExecution = { idx: 1, card: null }; g.app._waitForOdds(1, () => landed++); g.runTasks(BOUND); assert.equal(landed, 2, 'a line of any other kind adds nothing');
+});
 // MUTANT: the bound of any hand for the page's first too → "the page's first hand"
 test("the page's first hand, and no other, has a bound of its own", () => {
   assert.ok(FIRST > BOUND && FIRST <= 2500, `${FIRST} ms`);

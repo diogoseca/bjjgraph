@@ -166,11 +166,14 @@ async function heldAfterMove(page: Page, during?: (last: Box) => Promise<void>, 
   expect([s.stands !== was.stands, s.roam, s.played, s.shown], "premise: a new place, the roll under way, no card on the screen").toEqual([true, false, true, 0])
   return { j, letGo, s }
 }
-/** the sum is never ready, and the bound of a landing's wait (1.5 s of the real clock) never comes, until `__sum` gives both back */
-const holdSum = (page: Page) => page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout
+/** the sum is never ready, and the bound of a landing's wait (1.5 s of the real clock, or longer: `_waitForOdds`) never comes, until
+ *  `__sum` gives both back */
+const holdSum = (page: Page) => page.evaluate(() => { const w = window as W, a = w.__neural, { ready, finish } = a._odds, timer = w.setTimeout, wait = a._waitForOdds
   a._odds.ready = a._odds.finish = () => false; w.__bounds = 0
-  w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms === 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
-  w.__sum = () => { Object.assign(a._odds, { ready, finish }); w.setTimeout = timer; a._oddsLanding?.() } })
+  a._waitForOdds = (...x: unknown[]) => {
+    w.setTimeout = (fn: () => void, ms?: number, ...more: unknown[]) => (ms! >= 1500 ? (w.__bounds++, 0) : timer(fn, ms, ...more))
+    try { return wait.apply(a, x) } finally { w.setTimeout = timer } }
+  w.__sum = () => { Object.assign(a._odds, { ready, finish }); delete a._waitForOdds; a._oddsLanding?.() } })
 const waits = async (page: Page, j: W) => {
   await expect.poll(async () => { await j.advance(300); return page.evaluate(() => !!(window as W).__neural._oddsLanding) }, { message: "premise: the landing waits for its win chances", timeout: 45_000, intervals: [20] }).toBe(true)
   expect(await page.evaluate(() => (window as W).__bounds), "premise: the wait's own bound is held back too").toBe(1)
@@ -196,6 +199,7 @@ async function goesOn(page: Page, j: W, was: Awaited<ReturnType<typeof now>>, le
   expect([s.roam, s.address, s.stands, s.states, s.cards], `${what}: the roll is still on, at its place and address`).toEqual([false, was.address, was.stands, was.states, was.cards])
   await letGo(); await until(page, j, false, `${what}: the hand arrives`)
   expect([(await now(page)).roam, (await now(page)).address], `${what}: and the roll with it`).toEqual([false, was.address])
+  await j.handTakesPress()
 }
 
 for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
