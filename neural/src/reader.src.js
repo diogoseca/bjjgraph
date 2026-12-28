@@ -84,6 +84,8 @@ const POSITION_ORDER = "videos aka confused definition principles options safety
 // the rest as before. A submission's guide still goes last (S1 a, `rank`). Positions and reference pages keep their orders above.
 // Pinned by e2e/journeys/related-principles.spec.ts.
 const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links recognition setup prerequisites options safety".split(" ");
+// Where both stand nobody is on top. The data has a top and a bottom for every place and no mark for these, so they are told by name.
+const UPRIGHT = /^standing (?!guard)|clinch/i;
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
 // shows the face that matches [data-collapsed]: replacing a child between pointerdown and
@@ -486,7 +488,7 @@ class Reader {
     const controller = this.abort = new AbortController(), serial = ++this.renderSerial;
     this.reference = null;
     if (intent && /^\/(Principles|Learning|Systems)\//i.test(path)) {
-      this.app._referenceArrives();   // the map's focus cleared, and the query too, but not an open panel's (REFSEARCH, app.src.jsx)
+      this._referenceArrives();   // the map's focus cleared, and the query too, but not an open panel's (REFSEARCH)
       this.highlightReference(path, serial);
     }
     push = push && !this.app._writeUrl(url, { ngReading: true });
@@ -533,7 +535,7 @@ class Reader {
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
       if (url.hash) this.anchor(url.hash);
-      else if (this.interacting && this.app._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
+      else if (this.interacting && this._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
       // MORE2: an index that lands after the article (`lateLinks`); `linksOwed` until then, which the harness waits on (e2e/dsl.ts)
       if (concepts) { this.linksOwed = serial; concepts.then(() => this.lateLinks(serial)); }
     } catch (error) {
@@ -744,8 +746,30 @@ class Reader {
     else { await a._ensureConcepts(); record = a._conceptsById?.[id]; }
     if (!record || serial !== this.renderSerial || a.__ngDestroyed || !this.intent) return;
     this.reference = { record, system };
-    // the id, the map lit (`lightReference`, a reader-only name, so handed over), and an open drawer turned to the entry
-    a._referenceLanded(system, id, () => this.lightReference());   // EARLY1-R2, app.src.jsx
+    // the id, the map lit, and an open drawer turned to the entry
+    this._referenceLanded(system, id);   // EARLY1-R2
+  }
+  // THE READER'S REFERENCE PAGE HAS ITS RECORD (reader.src.js, its reference highlight, after the concepts or the system record
+  // are fetched): its id is set and the map lit, as before. AND AN OPEN DRAWER ON EXPLORE'S ROOT TURNS TO THE PAGE'S OWN
+  // ENTRY (EARLY1-R2; the reader of #432, its re-read: on a principle, a system and a learning page the early press ended
+  // on the root list where a late press ends on the entry, 6 of 6, the state contradicting itself with the id set under
+  // the list). A drawer opened before the id landed (an early press honoured at the end of boot, or a press in the first
+  // moments after the data: a race dev has too) had built the root list and stayed on it. So when the drawer shows that
+  // list, with no query typed and no entry the player opened, it is drawn again with the id. A query typed by then is
+  // kept, results and all, whenever it was typed: since REFSEARCH the reader no longer empties the query of an open
+  // panel (`_referenceArrives`; until then one typed before the reader's file landed was wiped, and this took its
+  // results for the root list). It stood in app.src.jsx until v1.434.0,
+  // when the first download had less room left than the reader's file.
+  _referenceLanded(system, id) {
+    const a = this.app, light = () => this.lightReference();   // handed to the app: the method's own name is shortened in this file
+    a._refEntry = { system, id, light };   // the page's own entry, for a query emptied later (`_referenceEntryBack`)
+    const list = a.explorerListRef.current;
+    const onRoot = !!(a.deckShown && a._viewMode === "explore" && !a._paneStudyActive() && !(a._exQ || "").trim() &&
+      list && !list.querySelector("[data-concept-detail], [data-system-detail]"));
+    if (system) { a._systemId = id; a._systemRecordStatus = "ready"; }
+    else a._conceptId = id;
+    light();
+    if (onRoot) a.renderExplorer();
   }
   lightReference() {
     if (!this.reference) return;
@@ -1173,6 +1197,23 @@ class Reader {
     }
     this.sync();
   }
+  // WHAT THE PLAYER TYPED, AND WHERE THEY PUT THE FOCUS, ARE NOT TAKEN BY A READER THAT LANDS LATER (REFSEARCH;
+  // the third read of #432, finding 1: after an early search press on a principle, system or learning page, "arm" typed
+  // before the reader's own file landed was emptied when it landed, and the focus jumped to the article's heading, 4 of
+  // 4). The reader asks these two when a reference page arrives in it (they stood in app.src.jsx until v1.434.0). `_readArticle` shuts the panel when a page is
+  // ASKED for, so a panel that is open when the page LANDS was opened by the player since: its query is theirs and
+  // stays. And the article's heading takes the focus only while they have not put it somewhere themselves: the panel
+  // shut, and no text field focused. A plain arrival (no press) still ends on the heading, for a screen-reader user.
+  _referenceArrives() {
+    const a = this.app;
+    a.clearFocus();
+    if (a.deckShown) return;
+    a._exQ = ""; if (a.explorerSearchRef.current) a.explorerSearchRef.current.value = "";
+  }
+  _readerMayFocus() {
+    const a = this.app, at = document.activeElement;
+    return !a.deckShown && !(at && at.closest && at.closest("input,textarea,select,[contenteditable]"));
+  }
   leaveReading() {
     document.removeEventListener("pointerup", this.selectionEnd);
     this.selecting = false;
@@ -1183,6 +1224,7 @@ class Reader {
   beginPlay() {
     if (!this.intent && !this.interacting) return;
     const a = this.app;
+    this.startLine?.remove();   // with the cards it stands over, not a frame after them (the next layout says the same)
     this.leaveReading();
     // A finish can clear the hand before the next tick. Record the deliberate
     // start here so that a one-action roll is still eligible for its history.
@@ -1388,13 +1430,30 @@ class Reader {
     }, { class: "ng-film-resume", "data-film-resume": "", "aria-label": "Resume video" });
     card.append(play);
   }
+  // (Here since v1.434.0, from app.src.jsx: only the reader calls it, and the first download has no room for what comes after it.)
+  // appendChild reloads an embed. Its old API object is no longer a live player;
+  // callbacks carry a generation, and only an explicit normal play can bind anew.
+  _landFilmMoved() {
+    const a = this.app;
+    for (const card of a._landFilmEl?.querySelectorAll(".ng-clip") || []) {
+      if (!card._expanded) continue;
+      card._mediaPaused = true; card._mediaStale = true;
+      card._mediaGeneration = (card._mediaGeneration || 0) + 1;
+      if (card._loop) { clearInterval(card._loop); card._loop = null; }
+      card._player = null;
+      // A reloaded autoplay URL can start without an API callback. Keep the
+      // same iframe stopped; only the normal Play path binds a new player.
+      const frame = card.querySelector("iframe");
+      if (frame) { frame.removeAttribute("srcdoc"); frame.src = "about:blank"; }
+    }
+  }
   // The ONLY placement writer. Both parents remain connected. Native moveBefore
   // keeps an active iframe alive; the LibreWolf-compatible fallback pauses first.
   place(target) {
     const host = this.media;
     if (!host || !target?.isConnected || !host.isConnected || host.parentElement === target) return;
     if (typeof target.moveBefore === "function") target.moveBefore(host, target === this.mediaOrigin && this.mediaNext?.parentElement === target ? this.mediaNext : null);
-    else { this.app.pauseLandFilm(); target.appendChild(host); this.app._landFilmMoved(); }
+    else { this.app.pauseLandFilm(); target.appendChild(host); this._landFilmMoved(); }
     host.toggleAttribute("data-reader-media", target === this.mediaSlot);
     host.toggleAttribute("data-reader-game-media", target === this.mediaHome);
     this.app._dockLandFilm();
@@ -1594,6 +1653,69 @@ class Reader {
     // Complete new controls adopt before their first paint; observer updates to
     // already-published controls stay coalesced, and a press still defers both.
     if (card?.hasAttribute("data-reader-pending")) this.layoutNow(); else this.layout();
+  }
+  // THE LINE ABOVE THE CARDS (v1.434.0): "You are on top. Tap a move to play it.", and "Start here" where the first card's badge says
+  // "Suggested". A press plays the move at once, and nothing on the page said so.
+  // FOR WHOM: a device nobody has played a move on. The saved progress tells it, `tut.done`: `commit` (its twin is the challenge
+  // `white.commit`, "Execute a move") is written by the press itself, from a place or a submission, and `escape` by an escape; neither is ever
+  // trimmed. The exchange ledger (`flow`) would not do: it knows no move played from a submission's page and forgets after 180 days.
+  // Somebody who has signed out has played in the account's copy, so a device that holds one is nobody new. No key of its own.
+  // WHERE: on a page opened on purpose (`_readerIntent`), as its hand stands. Not in a roll: any play ends that
+  // (`beginPlay`), and the one the front page begins never had it. Nor in a live catch, a study (its moves are counted nowhere, so it would never
+  // end) or a story, which opens over the page it was asked for on. With the first press it is gone.
+  // IT MOVES NOTHING: it stands in the room between the map's share and the row's title, which every page has, its foot 10px into the row's
+  // box. It is the reader's and not the row's, because the row's box clips what stands over it and carries what it holds along sideways.
+  // Not a live region: a screen reader meets it once, on its way to the cards. e2e/journeys/first-line.spec.ts.
+  startHere(hand, row) {
+    const a = this.app, done = a.tut?.done || {};
+    const on = !!(hand && a._readerIntent && !done.commit && !done.escape && !a._defensePressure && !a._studyRoll
+      && !document.getElementById("ng-intro") && !this.accountHere());
+    if (on !== !!a._startHere) { a._startHere = on; a.paintChoiceValues(); }
+    if (!on) { this.startLine?.remove(); return; }
+    const line = this.startLine ||= element("p", { class: "ng-start-line" }), n = a.nodes[a.currentPos];
+    const say = (n.ty !== "positions" || UPRIGHT.test(n.t) ? "" : a.playerRole === "bottom" ? "You are on the bottom. " : "You are on top. ")
+      + (matchMedia("(hover: none)").matches ? "Tap" : "Click") + " a move to play it.";
+    if (line.textContent !== say) line.textContent = say;
+    if (line.nextSibling !== row) row.before(line);
+    return line;
+  }
+  accountHere() { try { return /owner:account:/.test(Object.keys(localStorage)); } catch (e) { return false; } }
+  // (Here since v1.434.0, from app.src.jsx: only the reader calls it, and the first download has no room for what comes after it.)
+  // The media owner supplies width and spacing; Sections measures its natural height.
+  // Below 1152px of free pane, the film fills the 680px reading column (16px phone
+  // gutters). Above it, 400px leaves room for the deck, arrows and Contents lane.
+  filmLayout(width, height, paired, card, row, column, tease = column) {
+    const a = this.app;
+    const wide = width >= 1152, ask = row && card?.hasAttribute("data-land-ask");
+    const css = ask && getComputedStyle(card);
+    const gap = ask && parseFloat(css.getPropertyValue("--section-gap"));
+    const hint = ask && width >= 1024 && a._handShown() && !!a._reader;
+    // U104: in columns an asking card is the column's width (v1.253.0: the grid's, `tease`, under an open Moves row), and its height feeds
+    // the Moves band and the article's columns. The line
+    // is fitted to one line by its ResizeObserver, a frame after its width changes, so a pane slide read a wrapped line, 17px taller:
+    // the columns flipped between passes and the reader's line jumped 11.8px on Mount Bottom at 1440. Size and fit it here first.
+    // On a phone too (it was the columns' alone): the film stands right under the line, and moved up a row of text a frame after it came.
+    // It starts at the moves' label (`moves`, reader.src.js), and a submission's few moves stand in the middle: from there a line of the
+    // grid's whole width ended past the grid, 30px at 1440 (its ✕ under the index's links) and 270px at 1920 (off the screen). It ends
+    // where the grid does (v1.430.15). By offsets: a card on its way in is moved by a transform. The reader leaves this width alone.
+    if (ask) {
+      const first = a._handShown() && row.firstElementChild, last = row.lastElementChild;
+      if (first) tease = Math.min(tease, (tease + last.offsetLeft + last.offsetWidth - first.offsetLeft) / 2);
+      if (card.style.width !== tease + "px") card.style.setProperty("width", tease + "px", "important");
+      const qt = card.querySelector("[data-land-ask-text]").parentNode;
+      if (qt.clientWidth !== qt._fitW) a._fitAskLine(qt, qt._fitW = qt.clientWidth);
+    }
+    // VIDEO3: the hint occupies the choices row's bottom band. The existing askStep
+    // then places its text one token below the cards, inside that band, without a
+    // separate stage row. Restore the original inline padding on reveal/hide/resize;
+    // deleting the declaration would lose the template's eight-pixel baseline.
+    if (row) {
+      row._askPadding ??= row.style.paddingBottom;
+      row.style.paddingBottom = hint ? card.getBoundingClientRect().height + gap + "px" : row._askPadding;
+    }
+    return [paired && (column || wide && !hint) && height > 500, column || Math.min(wide ? 400 : 680, width - 32),
+      ask && (!wide || hint) ? gap - parseFloat(getComputedStyle(row).paddingBottom)
+        - (card.querySelector("[data-land-ask-text]").getBoundingClientRect().top - card.getBoundingClientRect().top) : null];
   }
   layoutNow() {
     if (!this.hooked || this.app.__ngDestroyed || this.app._readerPress || this.laying) return;
@@ -1866,7 +1988,7 @@ class Reader {
       // THE GROUP `moves` (fold.src.js, v1.432.0): the video by itself under the moves (`alone`), and the question out of the moves' band, in a
       // place of its own (`after`). An app from before the test has no `_fold`: today's page.
       const fold = a._fold?.(), after = fold && fold.ask !== "moves", alone = fold && column && homeMedia && fold.video !== "right";
-      let [beside, mediaWidth, askStep] = a.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, after ? null : row, column, tease);
+      let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, after ? null : row, column, tease);
       if (after && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
       if (fold && card) card.style.display = after && asking && fold.ask === "off" ? "none" : "";
       if (alone) { beside = false; mediaWidth = fold.video === "full" ? grid : Math.min(grid, 640); }
@@ -1936,6 +2058,8 @@ class Reader {
           if (pin) y = pin.rowTop || (pin.rowTop = y);
           const rowTop = handoff?.rowTop ?? y;
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
+          const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place
+          if (line) position(line, free.center - grid / 2 + 3, rowTop + 10 - rect(line).height);
           // Variant b: a label (a landing's take-away, or b2's message) takes the grid's edges, as the tiles do.
           if (!label("hand").hidden) { position(label("hand"), free.center - grid / 2, y, grid); y += rect(label("hand")).height + step; }
           else y = rowTop + (handoff?.rowHeight ?? handHeight) + (askStep ?? step);

@@ -296,3 +296,16 @@ test("the article has one frame writer while fixed replay keeps its own writer",
 });
 
 console.log("reader handoff: layout, band and reservation cases; real browser geometry is pinned separately");
+
+// v1.434.0: _landFilmMoved came here from the app's file. Since v1.282.0 a film plays in the theater, so no journey has one playing in the box that
+// moves; where a browser has no moveBefore, the move still has to stop the old document and forget its player (row fallback-stale-player).
+test("a film's box moved without moveBefore stops what plays in it, and marks it to be bound anew", () => {
+  const calls = [], frame = { src: "https://player.example/embed", removeAttribute: (name) => calls.push("no " + name) };
+  const playing = { _expanded: true, _player: {}, _loop: setInterval(() => {}, 1e6).unref(), _mediaGeneration: 3, querySelector: () => frame }, idle = { _expanded: false, _player: null, querySelector: () => { throw Error("a clip that is not open is left alone"); } };
+  const target = { isConnected: true, appendChild: () => calls.push("moved") }, host = { isConnected: true, parentElement: {}, toggleAttribute() {}, querySelectorAll: () => [playing, idle] };
+  const reader = Object.create(Reader.prototype); Object.assign(reader, { media: host, app: { _landFilmEl: host, pauseLandFilm: () => calls.push("paused"), _dockLandFilm: () => calls.push("docked") } });
+  reader.place(target);
+  assert.deepEqual(calls, ["paused", "moved", "no srcdoc", "docked"]);
+  assert.deepEqual([playing._mediaPaused, playing._mediaStale, playing._mediaGeneration, playing._player, playing._loop, frame.src], [true, true, 4, null, null, "about:blank"]);
+  assert.equal(idle._mediaStale, undefined);
+});

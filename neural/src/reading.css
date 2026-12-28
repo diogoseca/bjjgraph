@@ -20,6 +20,8 @@
 .ng-reader-game { position:relative;pointer-events:none;overflow-x:clip; }
 .ng-reader-game>:is([data-reader-game-part=card],[data-reader-game-part=hand],.ng-reader-closed-part) { pointer-events:auto; }
 .ng-reader-game>[data-reader-game-part=card] { touch-action:pan-y; }
+.ng-start-line { margin:0;max-width:calc(100% - 30px);color:#e8eefc;font:600 16px/22px "Plus Jakarta Sans",sans-serif; }
+.ng-start-line:has(+[data-reader-pending]) { visibility:hidden; }
 /* WINBAR1 (2026-11-11): the column now runs to the bottom edge on phones, so its end clears an iPhone's home indicator by the safe
    area too. The page declares no viewport-fit=cover, so the term is 0 today and the browser keeps the viewport off the indicator;
    it is here so the last line and control stay reachable the day the page goes edge to edge. */
