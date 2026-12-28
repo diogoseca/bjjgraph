@@ -312,9 +312,9 @@ test('a late response cannot repaint the opposite seat in the same reader', asyn
   }))
   // The explicit Top article omits the hub's comparison and opposite-role summaries.
   // Keep the exact current-role TOC and every link's semantic target, after the held Bottom response.
-  // U104, U108 a (owner, 2026-11-09, as built): the index reads as the screen does, Moves, the question, the video, the article.
+  // U104, U108 a (owner, 2026-11-09, as built): the index reads as the screen does: Moves, the video, the question, the article (v1.435.0).
   const expected = [
-    ['hand', 'Moves'], ['card', 'Questions'], ['videos', 'Video'], ['aka', 'Also known as'], ['confused', 'Often confused with'], ['definition', 'Position definition'],
+    ['hand', 'Moves'], ['videos', 'Video'], ['card', 'Questions'], ['aka', 'Also known as'], ['confused', 'Often confused with'], ['definition', 'Position definition'],
     ['principles', 'Essential principles'], ['options', 'Decisions from top'], ['mistakes', 'Common mistakes'],
     ['statistics', 'Statistics'], ['overview', 'How it works'], ['prerequisites', 'Prerequisites'], ['training', 'Training'], ['related', 'Related'],
   ]

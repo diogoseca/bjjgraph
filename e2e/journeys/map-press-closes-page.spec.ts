@@ -736,7 +736,10 @@ for (const size of SIZES) {
       // the hand's ✕
       // (scrolled back up to it: its ✕ stands while the hand's top edge is on the screen, and the videos lie under it since v1.435.0)
       await j.scrollTo('[data-choice-group="you"] [data-tech]', { touch: size.touch, what: "the hand" })
-      if (!size.touch) await page.mouse.wheel(0, -2000)   // all the way: near the window's top a reward's message can lie over it
+      if (!size.touch) {   // all the way, the wheel turned over the hand: near the window's top a reward's message can lie over it
+        const b = (await page.locator('[data-choice-group="you"] [data-tech]').first().boundingBox())!; await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.mouse.wheel(0, -2000)
+        await expect.poll(() => page.evaluate(() => (window as any).__neural._reader.root.scrollTop), { message: "premise: the page is back at its top" }).toBe(0)
+      }
       await page.waitForTimeout(300); await frames(page, 50)
       await pressOn(page, "[data-hand-close]", "the hand's ✕")
       await j.advance(400); await j.readerLayoutSettled()

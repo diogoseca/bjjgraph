@@ -45,6 +45,7 @@ const answer = async (j: ReturnType<typeof journey>, page: any, correct: boolean
   })
   expect(mc, "a live landing question").toBeTruthy()
   await j.openQuestion() // U47 d + U52 b: the tab's first landing asks; after one take-up later landings show the card (a no-op here).
+  await j.scrollTo("[data-landcard]"); await j.advance(50) // v1.435.0: shown so, it lies under the first screen, where no key answers it
   await page.keyboard.press("abcd"[correct ? mc!.correct : (mc!.correct + 1) % mc!.n])
 }
 
