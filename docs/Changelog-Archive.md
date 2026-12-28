@@ -30112,3 +30112,15 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 **An older fault, found by this change's own run: a third landing waited again.** An article that never comes is waited for once in a place, 0.8 s (v1.430.13). The next landing's wait went on from the last landing's request, not from where the wait had begun, so of three landings in one place the third was owed the rest when it came within 0.8 s of the second. `late-film.spec.ts` was red 11 of 40 here and 0 of 40 on the app before, which looked like this change. It was the machine: 3.7 s a test there against 4.2 and 4.5 s. With the exchange played inside the page (the landings 0.8 to 1.1 s apart) the app before this change is red 4 of 4 too, and the landings' times do not differ with either mend taken out. The unit test had its landings 6 s apart; it has them 0.3 s apart as well now (the app before: 500 ms, expected 0). Unit mutant `a-quick-landing-waits-again`.
 
 **Payload.** The first download: 402,680 to 402,730 B gzipped (+50). The files loaded after the first hand: 623,532 to 623,531 B.
+
+## v1.430.16 — A page opened inside the app is a page view (28 Dec 2026)
+
+**Found by pressing today's app.** The statistics library sends one page view on a full load. The site's init leaves `capture_pageview` at its default, which does not watch the history, so the next article opened in the app sent none: a visit that read five pages counted as one, and the list of the most read pages held only the pages people arrived on.
+
+**The rule stands in one place, the app's one writer of addresses** (`_writeUrl`), after the new address and title are there: posthog-js 1.447.12 reads both off the document as it captures. A new entry at another address that somebody opened is one page view. Articles (`ngReading`), principles and systems (`ngPage`) and legal pages (`ngLegal`) are pushed by a press alone. A place (`ngNode`) is pushed by a roll that begins too, so there the press says it: `_trackExplore`, the boundary for a choice made on purpose, marks its own step (`_chosen`, gone with the step). The three events it sends are as they were.
+
+**None** for the first page (the library's own), for the address a roll writes, for the page opened again where it stands or a part of it, for the closed map, and for Back and Forward. None while the library is still on its way: its first page view, when it lands, is of the page open then, and ours would say that page twice.
+
+**What else moves.** The library ends the page before with each page view (`$prev_pageview_duration`), so the time on a page is that page's own and no longer the whole visit's. `$pageleave` stays one, at the end of the visit. The two scripts that rank pages by page views read the pages opened in the app as well now.
+
+**Tests.** `tests/page_views.test.mjs` (three of eight red before) and `e2e/journeys/page-views.spec.ts`: search, a link in the text, a place on the map and a system each exactly one, with the address and title of the page opened; the first page, a roll begun at another place and a roll of three moves none. Rows `page-view-*`.
