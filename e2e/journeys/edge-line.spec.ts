@@ -42,9 +42,14 @@ async function open(browser: Browser, size: keyof typeof SIZES, path: string, re
     if (/fonts\.(googleapis|gstatic)\.com/.test(u)) return r.fulfill({ status: 200, contentType: "text/css", body: "" })
     return r.abort()
   })
+  // 390x691 IS A PLAYER WHO HAS MADE A MOVE, the other sizes a newcomer. Over a newcomer's cards stands the line that says how to play one (v1.434.0,
+  // first-line.spec.ts), and a mark keeps off whatever stands within 35 px of its edge: on a phone the line takes the whole of the cards' edge and
+  // the marks stand on the sides. The tests of a mark OVER the cards are all at this size, and so are about everybody after their first move.
+  if (size === "390x691") await page.addInitScript(() => { if (!localStorage.getItem("bjj-neural-progress")) localStorage.setItem("bjj-neural-progress", JSON.stringify({ tut: { done: { commit: 1 } } })) })
   await page.goto(path, { waitUntil: "commit" })
   await page.waitForFunction(() => { const a = (window as unknown as W).__neural; return !!(a && a._fr && a.nodes?.length > 1000 && a.introDone && a.focusIdx >= 0) }, null, { timeout: 120_000 })
   if (file) await page.waitForFunction(() => !!(window as unknown as W).__neural._edge, null, { timeout: 30_000 })
+  expect(await page.locator(".ng-start-line").count(), "premise: the first move's line stands on a newcomer's page alone").toBe(size === "390x691" ? 0 : 1)
   await page.evaluate(watch); await asleep(page)
   return page
 }
