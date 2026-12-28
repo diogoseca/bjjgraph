@@ -1628,8 +1628,8 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "5d75a3dce3590ae0c23d70ba13981cb56e3edb10",
-   "capture_id": "610d624208034445b1dd04053db0dd6b",
+   "capture_git_head": "92f3aed18dcb9ab370de1749423edf7774b41f9e",
+   "capture_id": "0d1a9483f92b490f88033a9e5b019dd2",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
@@ -1660,11 +1660,11 @@
    },
    "output_identity": {
     "files": 16349,
-    "sha256": "fc4e326c856fcf9c39664558d7ad2fe150fca8d6038eb1a0ad2b4aeeec9d07fa"
+    "sha256": "99bde91ecebef1c4fbed9987e3e15d588dc182e29b161b37caec75558261ebd3"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-safety/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-safety-5d75a3dce/pr-safety-5d75a3dce"
+    "/home/user/bjj-orchestrator/qz/cap-back/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-back-92f3aed18/pr-back-92f3aed18"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
