@@ -63,6 +63,17 @@ for (const { size, touch, verb } of [PHONE, PC]) test.describe(`${size.width}x${
   })
 })
 
+for (const [width, height] of [[360, 640], [320, 568]]) test.describe(`${width}x${height}`, () => {
+  test.use({ viewport: { width, height }, hasTouch: true, isMobile: true })
+  test("a narrow phone: two lines at most, clear of the place's name, of the row's title and of the cards", async ({ page }) => {
+    await open(page); const s = await look(page), r = (await page.locator(LINE).boundingBox())!
+    expect(r.height, "two lines at most").toBeLessThan(50); expect(r.x + r.width, "inside the screen").toBeLessThanOrEqual(width); expect(s.title[1] - r.y - r.height, "over the row's title").toBeGreaterThanOrEqual(0)
+    const name = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], y = (a._LY(n) - a.cam.cy) * a.W / a.cam.vw + a.H / 2; return a.canvas.getBoundingClientRect().top + y })
+    expect(r.y - name, "under the place itself, and its name's two rows").toBeGreaterThan(30); expect(s.cards[0]![3], "the cards are on the first screen").toBeLessThanOrEqual(height)
+    console.log("NARROW", JSON.stringify({ width, line: r, title: s.title, node: name, cards: s.cards[0] }))
+  })
+})
+
 test.describe("who does not get it", () => {
   test.use({ viewport: PC.size })
 
