@@ -155,6 +155,16 @@ guarded reads above short-circuit. The second direction is the one that costs yo
 build that stops injecting stops collecting, and nothing errors. `tests/analytics_surface_gate.test.mjs`
 pins the gate's own discrimination on every PR.
 
+### Page views
+
+The library sends one `$pageview` on a full load. The app sends one for each page opened inside it (v1.430.16), from its one
+writer of addresses (`_writeUrl`), after the new address and title stand: a new history entry at another address that somebody
+opened. That is an article, a principle, a system, a legal page, or a place chosen through `_trackExplore`. None for the
+addresses a roll writes itself, for the page opened again where it stands, for the closed map, or for Back and Forward.
+None while the library is still loading: its own first page view is of the page open when it lands. The library ends the page
+before with each one (`$prev_pageview_*`, its time included); `$pageleave` stays one a visit. Pinned by
+`tests/page_views.test.mjs` and `e2e/journeys/page-views.spec.ts`.
+
 ### Deliberate exploration
 
 `_trackExplore()` observes explicit navigation inputs, before focus changes. Each accepted

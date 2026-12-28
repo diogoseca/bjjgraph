@@ -5870,6 +5870,7 @@ class Component extends DCLogic {
         (this.adj?.[i] || []).some(j => this.nodes[j] && this.siteIdOf(this.nodes[j].id) === this.siteIdOf(node.id)));
       const connected = !same && (surface === "article_link" || surface === "graph" && adjacent);
       const event = crossed ? "neural_side_crossed" : connected ? "neural_connection_followed" : "neural_node_opened";
+      this._chosen = true; queueMicrotask(() => { this._chosen = false; });   // `_writeUrl`: the address written in this same step is the player's own
       this.track(event, {
         surface, node_type: node.ty, role: targetRole,
         from_type: from && types.includes(from.ty) ? from.ty : null, from_role: sourceRole,
@@ -16009,8 +16010,18 @@ class Component extends DCLogic {
       // KEPT ON A REPLACE OF THE SAME ADDRESS (BGCLOSE-R1, F2; the reader of PR #446): Practice's way back puts its origin back
       // with a replace (`_exitStudyTo`), and on the closed map that replace stripped the mark, so Back onto that entry later
       // booted the root's own roll and pushed its address over the forward history. Dropped only on a new entry or a new path.
-      const kept = replace && new URL(path, location.href).pathname === location.pathname;
+      const same = new URL(path, location.href).pathname === location.pathname, kept = replace && same;
       if (state) history[replace ? "replaceState" : "pushState"]({ ...history.state, ...(kept ? {} : { ngMap: undefined }), ...state }, "", path);
+      // A PAGE OPENED IN HERE IS A PAGE VIEW (v1.430.16). The statistics library sends one on a full load and does not watch the
+      // history (the site's init leaves `capture_pageview` at its default), so the next article opened in the app was none.
+      // Said here, once the new address and title stand: posthog-js 1.447.12 reads both off the document as it captures, and ends
+      // the page before with it (`$prev_pageview_duration` on this event; its one `$pageleave` stays the visit's last).
+      // WHICH ENTRIES: a new one, at another address, that somebody opened. An article (`ngReading`), a principle or a system
+      // (`ngPage`) and a legal page (`ngLegal`) are pushed by a press alone; a place (`ngNode`) is pushed by a roll that begins
+      // as well, so there the press says it (`_chosen`, set by `_trackExplore` for this one step). The closed map (`ngMap`) is no page.
+      // Back and Forward push nothing and are not counted. A LIBRARY STILL ON ITS WAY (`__loaded`) gets none: its own first
+      // page view, when it lands, is of the page open then, and a queued one of ours would say that page twice.
+      if (state && !replace && !same && !state.ngMap && (this._chosen || !state.ngNode) && window.posthog?.__loaded) this.track("$pageview");
       return true;
     } catch (e) { document.title = before; this._urlFault("push", path, e); }
   }
