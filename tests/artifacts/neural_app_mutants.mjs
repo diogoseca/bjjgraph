@@ -355,7 +355,8 @@ export const controls = [
   ['u47-arrives-shown', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
     [['i||(this._landAsk=!this.deckShown&&!this._landOptedIn(),this._landPage=null', 'i||(this._landAsk=!1,this._landPage=null']], 'the arriving question offers Answer for Points'],   // APTS-R4: the first assertion an arriving shown card fails; the claim used to match only through the code frame
   ['u47-asking-clock-runs', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(1440\\)',
-    [['_clockGate(){return!this._landAsk&&', '_clockGate(){return ']], 'an arriving question has no running clock'],
+    // (two conditions hold it since v1.432.0: a question that asks is not `seen` either, `_landView`; one alone survives)
+    [['_clockGate(){return!this._landAsk&&', '_clockGate(){return '], ['s.answered||this._landAsk||this._readerIntent&&!e||', 's.answered||this._readerIntent&&!e||']], 'an arriving question has no running clock'],
   ['u47-asking-pages', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(1440\\)',
     [['_landPageTo(e){let t=this._landEl;if(!t||this._landAsk||', '_landPageTo(e){let t=this._landEl;if(!t||']], 'an asking question cannot grade, page or charge time'],
   ['u47-reveal-keeps-answers-inert', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
