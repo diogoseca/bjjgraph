@@ -118,8 +118,6 @@ const ratingRule = stripExports("rating.src.js");
 const beltAvatar = stripExports("belt-avatar.src.js");
 // intro-ask.src.js (v1.430.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
 const introAsk = stripExports("intro-ask.src.js");
-// fold.src.js (v1.432.0): the space above the moves, a test of two: the draw, and the numbers of the group `moves`.
-const fold = stripExports("fold.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -130,7 +128,7 @@ const fold = stripExports("fold.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk], ["fold.src.js", fold]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -272,10 +270,6 @@ ${beltAvatar}
 /* ---- begin intro-ask.src.js (whom the introduction is fetched for) ---- */
 ${introAsk}
 /* ---- end intro-ask.src.js ---- */
-
-/* ---- begin fold.src.js (the space above the moves) ---- */
-${fold}
-/* ---- end fold.src.js ---- */
 
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}

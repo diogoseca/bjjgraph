@@ -86,6 +86,8 @@ const POSITION_ORDER = "videos aka confused definition principles options safety
 const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links recognition setup prerequisites options safety".split(" ");
 // Where both stand nobody is on top. The data has a top and a bottom for every place and no mark for these, so they are told by name.
 const UPRIGHT = /^standing (?!guard)|clinch/i;
+/** `b` comes after `a` in the page */
+const stands = (a, b) => !!(a.compareDocumentPosition(b) & 4);
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
 // shows the face that matches [data-collapsed]: replacing a child between pointerdown and
@@ -363,7 +365,7 @@ class Reader {
       toggle.append(faces(part, title)[1]); card.append(toggle); this.game.append(card);
       return { part, type: part, title, id, card, toggle };
     });
-    // Last, so Tab goes Moves, question, film: the left cell, then the right. It never moves after this (D-501: that reloads a player).
+    // It never moves after this (D-501: that reloads a player): the question goes before it or after it (`layoutNow`).
     this.game.append(this.mediaHome);
     this.gameHomes = new Map();
     this.sections = [];
@@ -1519,6 +1521,8 @@ class Reader {
         !/^(Home|End|PageUp|PageDown)$/.test(event.key)) return false;
     // The question's own span: since D-338 Videos and Moves sit above it, so Home is its top edge.
     // Home and PageUp never move the view down (D5-S2: at arrival the reader sits above the card).
+    // While it lies under the window's edge the keys are the browser's: PageDown went to it past the video, over what nobody had seen (v1.435.0).
+    if (card.offsetTop > this.root.scrollTop + this.root.clientHeight - 44) return false;
     const top = this.root.scrollTop, start = Math.max(0, card.offsetTop - 6), end = Math.max(start, card.offsetTop + card.offsetHeight + 12 - this.root.clientHeight);
     const to = event.key === "Home" ? start : event.key === "End" ? end : Math.max(start, Math.min(end, top + this.root.clientHeight * .85 * (event.key === "PageUp" ? -1 : 1)));
     this.root.scrollTop = /Home|Up/.test(event.key) ? Math.min(top, to) : to;
@@ -1924,8 +1928,8 @@ class Reader {
             const box = rect(el), top = rect(game).top;
             dock.reader = { rowTop: box.top - top, height: box.bottom - top, rowHeight: box.height };
           }
-          // The hand goes before the closed Questions label: Tab order follows Moves, then Questions.
-          if (key === "hand") this.gameSections[1].card.before(el); else home.before(el);
+          // The hand goes to its own closed label: first of the parts. (Where the question goes, the pass itself says, below.)
+          if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);
           el.setAttribute("data-reader-game-part", key);
           // A late question can replace its body after syncSections. Publish
           // the named eye's target with the actual adopted surface, once.
@@ -1985,13 +1989,12 @@ class Reader {
       // the choices row does": in columns, under an open Moves row, the asking line is the grid's width; opened, it takes the left column.
       // Outside the columns it hands the line's own width over too: the film stands right under it, so it is fitted before anything is placed.
       const tease = asking ? column ? showHand ? grid : column : Math.min(cap || 520, free.width - 32) : column;
-      // THE GROUP `moves` (fold.src.js, v1.432.0): the video by itself under the moves (`alone`), and the question out of the moves' band, in a
-      // place of its own (`after`). An app from before the test has no `_fold`: today's page.
-      const fold = a._fold?.(), after = fold && fold.ask !== "moves", alone = fold && column && homeMedia && fold.video !== "right";
-      let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, after ? null : row, column, tease);
-      if (after && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
-      if (fold && card) card.style.display = after && asking && fold.ask === "off" ? "none" : "";
-      if (alone) { beside = false; mediaWidth = fold.video === "full" ? grid : Math.min(grid, 640); }
+      // THE SPACE ABOVE THE MOVES (v1.432.0; `_fold` says where not): the video by itself under the moves, as wide as they are, and the question
+      // after it, in a place of its own. Else the question stands in the moves' band, with the video beside or under it.
+      const fold = !!a._fold?.();
+      let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, fold ? null : row, column, tease);
+      if (fold && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
+      if (fold && column && homeMedia) { beside = false; mediaWidth = grid; }
       const mediaLayout = homeMedia ? beside ? "side-by-side" : "stacked" : "none";
       if (game.dataset.mediaLayout !== mediaLayout) game.dataset.mediaLayout = mediaLayout;
       // WIDTH4: on a phone the film takes the grid's box too (WAS the viewport less 32, 4px inside the moves on each side at 390).
@@ -2015,8 +2018,8 @@ class Reader {
       // window reaches: the film goes beside the question only from 1,152px free on a window over 500px tall, and there the grid
       // (902px, or 878px and more beside the 200px index) always takes columns.
       if (card && !asking) style(card, "width", (column || grid) - arrowLanes, "important");   // an asking line's is `filmLayout`'s
-      // ...but in the group `moves` the line stands in a place of its own, and `filmLayout` was handed no row to fit it to: its width, and its one line
-      if (after && asking) {
+      // ...but after the video the line stands in a place of its own, and `filmLayout` was handed no row to fit it to: its width, and its one line
+      if (fold && asking) {
         style(card, "width", tease, "important"); const line = card.querySelector("[data-land-ask-text]").parentNode;
         if (line.clientWidth !== line._fitW) a._fitAskLine(line, line._fitW = line.clientWidth);
       }
@@ -2077,8 +2080,8 @@ class Reader {
         // 390x844, 311px at 574x760, the film's height plus 20. It was the only thing the line did. Pinned by card-close-gap.spec.ts.
         const follows = homeMedia && !beside && showCard, filmTop = y;
         let reach = 0;
-        // the group `moves`: the video under the moves, and the question's place under it
-        if (after && homeMedia) { position(home, column && !alone ? free.center + 12 : free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + (cardHeight || rect(label("card")).height ? step : 0); }
+        // the video under the moves, and the question's place under it
+        if (fold && homeMedia) { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + (cardHeight || rect(label("card")).height ? step : 0); }
         if (pin) y = pin.cardY || (pin.cardY = y);
         cardY = y;
         if (column) cardX = free.center - grid / 2 + arrowLanes / 2;
@@ -2092,14 +2095,13 @@ class Reader {
         if (showCard) y += cardHeight + 3 * (a._landStackEl?.childElementCount || 0);
         else if (!label("card").hidden) { position(label("card"), free.center - grid / 2, y, grid); y += rect(label("card")).height; }
         if (questionFirst) { y += step; placeHand(); y -= step; }
-        if (after) {
-          // An open question is as wide as one column, and the article goes on beside it from where it stood while it asked. With no question
-          // to show, a video in the right column has the article beside it.
+        if (fold) {
+          // An open question is as wide as one column, and the article goes on beside it from where it stood while it asked.
           if (column && cardHeight) {
             if (asking) this.teaseDrop = [card, y - cardY];
             const from = cardY + (this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0);
             reach = from - y; y = from;
-          } else if (column && homeMedia && !alone && !rect(label("card")).height) { y = filmTop; reach = mediaHeight; }
+          }
         }
         else if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
         else if (homeMedia && !showCard && !beside) {
@@ -2111,7 +2113,7 @@ class Reader {
         // U104: the film's cell. An asking question is a line in the Moves band, whose padding the row gives back as it opens, so
         // the film starts where the open card will, and taking the question up moves it nowhere. `reach` is how far the taller
         // cell runs past the shorter one, and each column carries on under its own.
-        if (column && !alone && !after) {
+        if (column && !fold) {
           // A closed question leaves its label, a row across the grid, so both cells start under it; from cardY the right column
           // ran up over the label and took its reopening press (D-338, at 1,024 to 1,349px, where no index sits beside it).
           // #346's review (finding 3): the asking line sits in the Moves band only while Moves is open (placeHand), so only then does
@@ -2133,6 +2135,15 @@ class Reader {
       for (const [el, key] of [[a._landStackEl, "stack"], [a._landNavEl, "nav"]]) {
         if (el && card) { moved(el, key); position(el, cardX, cardY, cardWidth); style(el, "height", cardHeight); }
       }
+      // Tab, a screen reader and the index meet the parts as they stand: the video before the question, or after it. The video never moves
+      // (D-501: that reloads a player), so what belongs to the question does, and only when the page's order changes.
+      let last = home;
+      for (const el of [card, this.gameSections[1].card, a._landStackEl, a._landNavEl]) if (el && el.parentElement === game) {
+        if (fold ? !stands(last, el) : stands(home, el)) { if (fold) last.after(el); else home.before(el); }
+        last = el;
+      }
+      const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
+      if (filmRow && askRow && fold !== stands(filmRow, askRow)) { if (fold) filmRow.after(askRow); else filmRow.before(askRow); }
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;

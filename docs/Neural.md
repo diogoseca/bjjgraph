@@ -77,7 +77,7 @@ the vignette. The complete linked article appears below the game controls.
 
 **Reading and minimizing.** Articles survive grading and card replacement, with native
 scrolling and 16px prose. The node's other half changes role; no role switch (D-318).
-Order (D-338, U104, U269 a): Moves, Questions, Videos, How it works, mistakes, principles, Related
+Order (D-338, U104, U269 a): Moves, Videos, Questions, How it works, mistakes, principles, Related
 principles (open in place; an icon opens a tab), setup/recognition, options, safety, the rest, Related (a submission's
 safety guide just before it, S1 a: risks and Go slow, U112 a); 6px gaps; a reference page: safety, mistakes. A position reads: Also known as, Often confused with, Position definition (a faint eyebrow), principles, Decisions, safety, mistakes, Statistics (both with a Beta pill), How it works, prerequisites, training, Related. Learning/System Sources stays last; missing groups are omitted. Hubs include the full Top/Attacker guide; role pages add only
 shared hub safety. **U100 a:** Transitions, Submissions, any width: a tile per Training phase. Failed loads offer Retry.
@@ -88,10 +88,10 @@ every article, each open section in reading order goes to the column that is sho
 Tab and the index are one order. With the index shown (from 1,350px free, U97 b) the grid is centred 12px clear of it, sharing both edges with
 the choices row; narrower it is centred, at most 902px. **U110 a:** under 1,024px free, all that
 stacks is one centred box, at most 496px. **U65 b: tiles end at their own
-content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **U90 a, U99 b:** on a
-desktop the map ends at half the window, or `NG_LIVE_ANSWER_ROOM` above its bottom if that is higher, never under
-144px; it reads the window alone, so nothing moves when a question opens. Half of all cards need a scroll for their last
-answer (his ruling). **U90 note:** the asking line runs from the "Your moves" label to the grid's end. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
+content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **The map's share** (`NG_SPACE`,
+`_fold`, `fold.spec.ts`): the window but the moves and the video's name; it reads the window alone, so nothing moves when a question
+opens. In a live catch or a story the question stands right under the moves and the map ends at half a desktop's window, or
+`NG_LIVE_ANSWER_ROOM` above its bottom, never under 144px (U90 a, U99 b); under 500px of height too, with 64px of map. **U90 note:** the asking line runs from the "Your moves" label to the grid's end. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
 text is a centred 46ch column, except an article holding a wide table.
 The media slot is outside the prose measure. Reader, legend end above the share cue;
 the account badge lives in the drawer. When the grid's width changes (Explore
@@ -668,9 +668,6 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 **The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
 six steps, a side, a move. The opening waits 1.5 s for it, then has none. The roll stands while words do;
 Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
-
-**The space above the moves** (`fold.src.js`): half of new devices on an article get a larger map, the video's
-edge, then the question. Pinned by `fold.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

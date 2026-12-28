@@ -81,6 +81,12 @@ const NG_SEARCH_PAGE = 40;
 // the median, 570 at p90 and 589 at worst. The reader ends 20px above the window and an answer keeps 8px above that: 486 + 28.
 // The floor that replaces D-368 on a desktop: every answer of every card can be reached by a real scroll (article-order.spec.ts).
 const NG_LIVE_ANSWER_ROOM = 514;
+// THE SPACE ABOVE THE MOVES (a test of two pages in v1.432.0, the page for everybody since v1.435.0): the map takes what the row of moves leaves,
+// the current video looks out under it with its name, and the question comes after the video. All its numbers, in px:
+//   film   how much of the video looks out over the window's bottom: its name
+//   moves  the row of moves, 224, and the 16 over and under it
+//   bars   a phone's own bars come and go by less than this, and then the map keeps its share (`_readerBand`)
+const NG_SPACE = { film: 46, moves: 256, bars: 120 };
 // v1.230.0: equal choice score columns are styled in choice-value.css.
 // feedback_owner_rules_reverse_shipped_contracts: v1.220.0's 0.6 ratio retired.
 // The chosen card's lift (`_placeOnTable`): a twelfth of its own height (12px on the 144px card),
@@ -22970,7 +22976,7 @@ class Component extends DCLogic {
   // before that parks in `_cwArm` and fires from `_engage`/`_tickDecision` the moment both
   // are true. The pressure itself is untouched — once engaged, the full window runs.
   // AND IT BEGINS WHEN THE QUESTION FIRST STANDS ON THE SCREEN (v1.432.0): `q.seen`, which `_offTick` sets in the first frame that finds
-  // 44 px of the card there, its text. Where the question comes after the video (the group `moves`, fold.src.js) it lies under the window's edge as a place is
+  // 44 px of the card there, its text. Where the question comes after the video (`_fold`) it lies under the window's edge as a place is
   // reached: its 9 seconds ran out down there, and a card nobody saw was written as missed. Unseen, it has no clock, so no warning and no
   // miss, and a move played past it is a free skip as ever; scrolled to, its whole time runs from there.
   _engage() {
@@ -24547,9 +24553,10 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
-  /** The space above the moves (fold.src.js): this window's row of the table, or nothing: the page as it was before v1.435.0. A low window has no
-   *  room for it, and a live catch keeps that page: its question has a clock and is answered on the first screen. */
-  _fold() { return this.H > 500 && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[this.W <= 640 ? "phone" : "pc"]; }
+  /** The map has all the room the moves leave (`NG_SPACE`), the video looks out under them, and the question follows it: every page but these. A low
+   *  window has no room for it; a live catch's question has a clock and is answered on the first screen; a story covers it (intro.src.js). There the
+   *  question stands right under the moves, beside the video where the article has two columns. */
+  _fold() { return this.H > 500 && !(this._defensePressure && this._layerOn("card")); }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24565,15 +24572,15 @@ class Component extends DCLogic {
     // the window's bottom if that is higher, and never below the old 144. It reads the window alone, never a card, so nothing moves
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
-    // The group `moves` keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
+    // It keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
     // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar. A wider window
     // has no such bars, so every height does: kept, a window made 110 px lower cut 40 px off the cards.
-    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > 120)) { this._foldW = this.W; this._foldH = this.H; }
+    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > NG_SPACE.bars)) { this._foldW = this.W; this._foldH = this.H; }
     const H = f ? this._foldH : this.H;
     let height = H > 500 ? this.W <= 640 ? this._phoneCatch() ? H < 700 ? 80 : 144 : 186
       : Math.max(144, Math.min(Math.round(H / 2), H - NG_LIVE_ANSWER_ROOM) - own) : 64;
     // ...and takes all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
-    if (f) height = Math.max(height, H - f.peek - 256 - own);   // 256: that row, 224 px, and the 16 px over and under it
+    if (f) height = Math.max(height, H - NG_SPACE.film - NG_SPACE.moves - own);
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender

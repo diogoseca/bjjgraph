@@ -190,9 +190,9 @@ test("a question that comes with the cards: its clock starts as it stands there,
   expect(q.still, "premise: the light is still on its way").toBe(true)
 })
 
-test("the page with its question under the video (`moves`): what stands at the verdict stands still, and the clock waits until the question is scrolled to", async ({ page }) => {
+test("the page with its question under the video: what stands at the verdict stands still, and the clock waits until the question is scrolled to", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 631 })
-  const j = await seat(page, "Closed Guard", "bottom", { path: "/?fold=moves", beforeNavigate: real(page) }); await j.pick(MOVE)
+  const j = await seat(page, "Closed Guard", "bottom", { beforeNavigate: real(page) }); await j.pick(MOVE)
   const { verdict, s } = await landed(j, page)
   expect(s.now - verdict, "s from the verdict to a card that takes a press").toBeLessThan(0.2)
   expect((await clock(page)).top, "premise: the question lies under the window's edge").toBeGreaterThan(631)
