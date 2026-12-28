@@ -406,6 +406,9 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
     const { j, last } = await waitingAfterMove(page, async (j) => { await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(600) })
     // the article of the new place is laid out while this waits, and came under the press (2 of 40)
     await j.readerLayoutSettled()
+    // the question's own guard against a double click (0.5 s of the real clock) is over, as it is for any player by a verdict; the steps of the
+    // app's clock are quicker than that on a fast machine (1 of 1 red there since the hand comes with the verdict, v1.433.0)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._landTapGuard("land")), { message: "premise: the question's own guard is over" }).toBe(false)
     const up = await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), next = last.t + up
     expect(up, "premise: the pane is scrolled while it waits").toBeGreaterThan(40)
     // the pane stays scrolled while it waits, so some 20 px of the last hand's old place are left to the map, above the article
