@@ -1853,9 +1853,12 @@ class Reader {
       // the first). And a film comes with them, at the head of the right column: until the next article both columns start under it
       // (`evened`), or the right one goes down alone (303px) and the tiles after it change sides. Asked once, here: a player who
       // starts to scroll a second later has seen the board as it is.
+      // v1.435.0: with a tall video over the question the article is being read before its head has reached the top, and the pane, opening, shrank
+      // the video and took the text up with it (207px at 1152): there its upper third is where the hold begins.
+      const fold = !!a._fold?.();
       const now = performance.now(); if (this.late === 1) this.late = (this.evened = rect(art).top < innerHeight / 3) && now + 1500;
       const late = now < this.late;
-      keep = (this.gridW - (this.gridW = free.width) || late) && (late || rect(art).top < top) && (this.placeTop === this.heldAt && this.held?.offsetWidth
+      keep = (this.gridW - (this.gridW = free.width) || late) && (late || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
         ? (was = this.heldY, this.held) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
       style(art, "--article-width", grid);
       // Owner (2026-11-06, replacing U59 c's rows and U65 b's pairing): two columns, "never a big gap following the
@@ -1992,7 +1995,6 @@ class Reader {
       const tease = asking ? column ? showHand ? grid : column : Math.min(cap || 520, free.width - 32) : column;
       // THE SPACE ABOVE THE MOVES (v1.432.0; `_fold` says where not): the video by itself under the moves, as wide as they are, and the question
       // after it, in a place of its own. Else the question stands in the moves' band, with the video beside or under it.
-      const fold = !!a._fold?.();
       let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, fold ? null : row, column, tease);
       if (fold && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
       if (fold && column && homeMedia) { beside = false; mediaWidth = grid; }
