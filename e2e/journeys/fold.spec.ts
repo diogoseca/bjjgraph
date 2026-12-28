@@ -101,7 +101,7 @@ test("a question put away: its message has a place of its own, and nothing lies 
   await near(page); await j.readerLayoutSettled()
   await j.clickByMouse("[data-land-close]", "the asking line's X")   // (on an open question the first X only folds it back to this line)
   await expect.poll(() => page.evaluate(() => (window as W).__neural.get("landCard", true)), { message: "premise: questions are put away" }).toBe(false)
-  // The part's label is on the page only while the message stands in it (`paintPart`): held here as a mouse over it holds it, and let go at the end.
+  // The part's label is on the page only while the message stands in it (reader.src.js): held here as a mouse over it holds it, and let go at the end.
   const hold = (on: boolean) => page.evaluate((on) => { const box = document.querySelector('[data-hidesec-notice="card"]'); box?.dispatchEvent(new PointerEvent(on ? "pointerenter" : "pointerleave", { pointerType: "mouse" })); return !!box }, on)
   expect(await hold(true), "premise: its message stands").toBe(true)
   for (const at of ["right", "mid", "full", "gone"]) {

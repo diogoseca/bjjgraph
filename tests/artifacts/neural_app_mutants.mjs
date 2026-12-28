@@ -1182,7 +1182,7 @@ export const controls = [
   ['fold-article-under-the-side-video', 'fold.spec.ts', '1280x800 every other pick',
     [['&&!v(O("card")).height&&(x=ct,pt=lt)', '&&0']], 'the article begins beside the video', null, 'reader.js'],
   ['fold-line-without-its-width', 'fold.spec.ts', '1280x800 a new device meets the page',
-    [['if(ot&&J){c(A,"width",Ct,"important");', 'if(ot&&J){']], "the asking line has its place's whole width", null, 'reader.js'],
+    [['ot&&J){c(A,"width",Ct,"important");', 'ot&&J){']], "the asking line has its place's whole width", null, 'reader.js'],
   ['fold-article-on-the-label', 'fold.spec.ts', 'a question put away: its message',
     [['K&&H&&!yt&&!v(I("card")).height', 'K&&H&&!yt']], 'on its message', null, 'reader.js'],
 ]
