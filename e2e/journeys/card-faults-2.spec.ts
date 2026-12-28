@@ -221,6 +221,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
   test("a press begun while the hand is held and ended after it does nothing either; the next press on the bare map closes the page, as ever", async ({ page }) => {
     const { j, letGo, s } = await heldAfterMove(page), h = await hand(page, size.touch), at = await firstCard(page)
     expect(at.map, "premise: the press reaches the map behind the hidden card").toBe(true)
+    await j.handTakesPress()   // the hand is held for longer than its first 0.4 s, in which no press counts anyway (`_handNew`)
     await h.down(at)
     await letGo(); await until(page, j, false, "premise: the hand arrives under the press")
     const beats = await page.evaluate(() => (window as W).__neural.beats.length)
