@@ -1073,7 +1073,7 @@ export const controls = [
     [['window.NG_APP_VERSION},e||{}),s)', 'window.NG_APP_VERSION},e||{}))']], 'it does not wait in the library'],
   ['fold-catch-under-a-large-map', 'fold.spec.ts', 'a live catch keeps today\'s page.*1280x800',
     [['&&!(this._defensePressure&&this._layerOn("card"))&&pl[', '&&pl[']], 'the catch\'s own page is today\'s'],
-  ['fold-story-on-a-large-map', 'fold.spec.ts', 'a story keeps today\'s page',
+  ['fold-story-on-a-large-map', 'fold.spec.ts', 'a story keeps today\'s page while',
     [['this.over("_fold",()=>()=>null)', '0']], 'today\'s page under a story', null, 'intro.js'],
   ['fold-move-film-unmarked', 'fold.spec.ts', 'whatever opens a film carries data-film-play.*moves',
     [['r.dataset.choiceWatch=r.dataset.filmPlay=""', 'r.dataset.choiceWatch=""']], 'whatever opens a film is marked, and nothing else'],
