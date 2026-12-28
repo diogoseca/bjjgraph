@@ -131,8 +131,9 @@ test("reduced motion: the cards come with the verdict and nothing travels", asyn
 test("the round's last move: its light travels, no hand comes, and the round ends when it did", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 631 })
   const j = await seat(page); await page.evaluate(() => { (window as any).__neural.maxMoves = 1 })
-  await j.pick(MOVE); let s = await look(page); const lands = s.land
-  for (let i = 0; i < 300 && s.over == null; i++) { s = await step(j, page, 40); if (s.verdict != null) expect(s.press, "no card to press").toBe(false) }
+  await j.pick(MOVE); let s = await look(page), said: string | null = null; const lands = s.land
+  for (let i = 0; i < 300 && s.over == null; i++) { s = await step(j, page, 40); if (s.verdict != null) expect(s.press, "no card to press").toBe(false); if (s.verdict != null && !said) said = await page.locator("[data-executing-tech]").getAttribute("data-execution-status") }
+  expect(said, "the played card stays, and says what it did").toBe("landed")
   expect(s.land, "no landing").toBe(lands)
   expect(s.over! - s.verdict!, "s from the verdict to the round's end: the hold, the light and 0.8 s").toBeGreaterThan(3.4)
   expect(s.over! - s.verdict!).toBeLessThan(3.9)

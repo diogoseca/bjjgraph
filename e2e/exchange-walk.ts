@@ -22,7 +22,7 @@ export const movesOf = (page: Page, seat: string, role: "top" | "bottom"): Promi
   return a.optionsFor(i, role).filter((o: any) => o.node.ty === "transitions").map((o: any) => o.node.t)
 }, { seat, role })
 
-/** `move` works, and is read until `after` seconds past the landing. */
+/** `move` works, and is read until `after` seconds past the landing and half a second (30 frames) past its light's arrival there. */
 export const walk = async (page: Page, j: ReturnType<typeof journey>, seat: string, role: "top" | "bottom", move: string, after = 1.2): Promise<Walked> => {
   for (const [tag, v] of Object.entries({ "ai-skill": .5, "max-moves": .99, "opp-finish": .99, role: 0 })) await j.rig(tag, Array(4).fill(v))
   await page.evaluate(({ seat, role }) => {
@@ -53,9 +53,11 @@ export const walk = async (page: Page, j: ReturnType<typeof journey>, seat: stri
         return p
       }
       const tops = [a._landEl, a._landFilmEl, a._handShown() && a.optionsRef.current].filter(shown).map((el: HTMLElement) => el.getBoundingClientRect().top).filter((y: number) => y > 48)
-      if (t0 == null && a.ripples?.length && a.ripples[0].t0 > x0) { t0 = a.ripples[0].t0; lights = a.ripples.slice() }
+      // (the light of a move that landed goes on to its place beside the landing's own, over the hand that is there already: `k`, v1.433.0)
+      const own = (a.ripples || []).filter((q: any) => !q.k), way = (a.ripples || []).some((q: any) => q.k && !q.done)
+      if (t0 == null && own.length && own[0].t0 > x0) { t0 = own[0].t0; lights = own }
       const end = a.currentPos !== left ? a.currentPos : a._execution?.result && a.pulse ? a.pulse.path[a.pulse.path.length - 1] : left
-      const ex = a._execution, still = !a.pulse || a.pulse.done, at = ex ? (!still ? null : ex.result ? "end" : a.pulse ? "move" : null) : t0 != null ? "end" : frames.length ? null : "left"
+      const ex = a._execution, still = !a.pulse || a.pulse.done, at = ex ? (!still ? null : ex.result ? "end" : a.pulse ? "move" : null) : way ? null : t0 != null ? "end" : frames.length ? null : "left"
       frames.push({ t: a.now - x0, at, W, H, cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, rows: tops.length ? Math.min(...tops) : null,
         lit: [place("left", left), place("move", card.opt.idx), ...(end !== left ? [place("end", end)] : [])], land: t0 == null ? null : a.now - t0, arrived: lights.filter((q) => q.done).length,
         heads: t0 == null ? [] : ways.map((w) => ({ ...w, run: lights.some((q) => (a._pins?.get(q.b)?.k ?? q.b) === w.b && a.now >= q.t0 && a.now < q.t0 + q.dur) })) })   // (a number on the edge of the map stands for several lines)
@@ -66,7 +68,7 @@ export const walk = async (page: Page, j: ReturnType<typeof journey>, seat: stri
       card.card.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" }); a._optPick(card.opt); if (!a._execution) return null
       // (a landing may wait for its hand's win chances or its choices, which take the real time they take: those frames are read, and not counted)
       // (the longest way of ten hands takes 10 s)
-      for (let f = 0, waits = 0; f < 1200 && waits < 1500 && !(frames[frames.length - 1].land > after); ) {
+      for (let f = 0, waits = 0; f < 1200 && waits < 1500 && !(frames[frames.length - 1].land > after && frames.slice(-30).every((q) => q.at === "end")); ) {
         discs = []; a.advance(1000 / 60); read()
         if (!a._execution && t0 == null) { waits++; await new Promise((r) => setTimeout(r, 16)) } else if (f++ % 4 === 0) await new Promise(requestAnimationFrame)
       }

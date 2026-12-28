@@ -272,6 +272,8 @@ export const heldReward = (page: Page) => page.evaluate((): [number, number] | n
 });
 
 export class Journey {
+  /** the press whose next hand `nextHand` has given out, by its time on the app's clock */
+  private handOf: number | null = null;
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
    *  after every boot that reaches a ready app, the way the Settings row writes it. */
   constructor(private page: Page, private opts: { answerMode?: "auto" | "classic" | "mc" } = {}) {}
@@ -1601,9 +1603,15 @@ export class Journey {
   }
 
   /** After a resolve, pump until the NEXT hand of options is dealt (a fresh options_dealt
-   *  beat + a live tray) — travel legs and opponent turns make fixed advances flaky. */
+   *  beat + a live tray) — travel legs and opponent turns make fixed advances flaky.
+   *  THE NEXT HAND IS THE ONE AFTER THE LAST PRESS (v1.433.0): a move that lands deals it with its verdict, so a journey that waited for
+   *  the verdict first finds it there already. Each press's hand is given out once; without a new press this waits for a new deal, as ever. */
   async nextHand(capMs = 20000) {
-    const dealt0 = (await this.beats()).filter(
+    const beats = (await this.beats()) as Array<{ beat: string; t: number }>;
+    const press = beats.map((b) => b.beat).lastIndexOf("commit");
+    const fresh = press >= 0 && beats[press].t !== this.handOf;
+    if (fresh) this.handOf = beats[press].t;
+    const dealt0 = (fresh ? beats.slice(0, press) : beats).filter(
       (b) => b.beat === "options_dealt",
     ).length;
     let spent = 0;
