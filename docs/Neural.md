@@ -210,9 +210,8 @@ and its option sheet. A title sits above the first clip
 only if it has `front: true` in the move's own role. Otherwise the media region stays empty.
 Escape choices never borrow destination footage.
 
-The 176px card commits once anywhere except its centered 44px **play circle**, which opens
-the theater without committing and plays at once (VID1: "not wait for me to press play
-a second time"). D-318 removes the Choose/Read footer. Digits
+The 176px card commits once anywhere except the 44px **film button** in its picture's corner
+(in the middle while the card asks): the theater opens without committing and plays at once. D-318 removes the Choose/Read footer. Digits
 1–9 sit inside the title's category shape: diamond transition, triangle submission, circle
 position. Current-node cards use the shape without a digit. Move / Works / Submit / Escape %
 and Win % keep their meaning. A digit commits a card in view; drags and Shift do nothing.

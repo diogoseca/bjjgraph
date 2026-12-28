@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 
 /** v1.231.0 — feedback_owner_rules_reverse_shipped_contracts.
  * Reverses v1.218.1 Inspect / shifted digits and v1.220.0's sheet and 0.6 ratio.
- * D-318 removes Choose/Read: the card commits except for its play circle.
+ * D-318 removes Choose/Read: the card commits except for its film's button, in the picture's corner since v1.432.0 (WAS a circle in its middle).
  * Real mouse input covers the face and play. Synthetic curation flags are
  * test data, served through the real dossier fetch/cache, never a renderer stub.
  * One-host movement and pause/fallback are shared with reading-media-placement.
@@ -68,7 +68,7 @@ for (const width of [320, 390, 768, 1024, 1440]) for (const currentClips of [1, 
 }
 
 for (const [width, height] of [[1440, 900], [390, 844]]) {
-  test(`video choice: only the play circle watches, the card commits (${width}px)`, async ({ page }) => {
+  test(`video choice: only the film's button watches, the card commits (${width}px)`, async ({ page }) => {
     await page.setViewportSize({ width, height })
     const errors: string[] = []; page.on("pageerror", e => errors.push(e.message))
     const j = await boot(page)
@@ -81,10 +81,10 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
     await expect(page.locator(`${CARD} [data-choice-shape]`)).toHaveAttribute("data-choice-shape", "diamond")
     const shortcut = await page.evaluate(() => (window as any).__neural._optionCards.find((c: any) => c.node.t === "Consolidate Mount").num)
     await expect(page.locator(`${CARD} [data-choice-shape] [data-choice-number]`)).toHaveText(shortcut <= 9 ? String(shortcut) : "")
-    const circle = await watch.boundingBox(), media = await page.locator(`${CARD} [data-choice-media]`).boundingBox()
-    expect(circle!.width).toBe(44); expect(circle!.height).toBe(44)
-    expect(circle!.x + 22).toBeCloseTo(media!.x + media!.width / 2, 0)
-    expect(circle!.y + 22).toBeCloseTo(media!.y + media!.height / 2, 0)
+    const button = await watch.boundingBox(), media = await page.locator(`${CARD} [data-choice-media]`).boundingBox()
+    expect(button!.width).toBe(44); expect(button!.height).toBe(44)
+    expect(button!.x + 44, "in the picture's lower corner").toBeCloseTo(media!.x + media!.width, 0)
+    expect(button!.y + 44).toBeCloseTo(media!.y + media!.height, 0)
     await expect(page.locator('[data-choice-group="you"] > div').first()).toContainText("Your moves")
     const before = await state(page)
     await j.clickByMouse(`${CARD} [data-choice-watch]`, "Watch the approved front")
@@ -255,6 +255,25 @@ for (const front of ["later", "opposite", "none"] as const) {
     expect(await state(page)).toEqual(before)
     await j.clickByMouse(`${CARD} [data-choice-media]`, "Choose through the empty media region")
     expect((await state(page)).commits).toBe(before.commits + 1)
+  })
+}
+
+// The middle of a card plays the move (v1.432.0; it opened the film). The film's button is pressed on all its 44px, edges and corners, a
+// pixel past them is the move's, and what is drawn of it lies inside them. Mutants: film_in_the_middle, film_small_target.
+for (const [width, height] of [[1440, 900], [390, 631]]) {
+  test(`the film's button is the picture's corner to its edges, and the middle plays the move (${width}x${height})`, async ({ page }) => {
+    await page.setViewportSize({ width, height }); await boot(page); await expect(page.locator(`${CARD} [data-choice-watch]`)).toBeVisible()
+    await page.locator(CARD).evaluate(card => card.scrollIntoView({ inline: "start", block: "nearest" }))
+    const before = await state(page)
+    const at = await page.locator(CARD).evaluate(card => {
+      const b = card.querySelector("[data-choice-watch]")!.getBoundingClientRect(), m = card.querySelector("[data-choice-media]")!.getBoundingClientRect(), d = card.querySelector("[data-choice-watch] svg")!.getBoundingClientRect()
+      const hit = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return !e || !card.contains(e) ? "not the card" : e.closest("[data-choice-watch]") ? "film" : e.closest("[data-choice-execute]") ? "move" : "nothing" }
+      const xs = [b.left + 1, b.left + 22, b.right - 1], ys = [b.top + 1, b.top + 22, b.bottom - 1], x = m.left + m.width / 2, y = m.top + m.height / 2
+      return { inside: xs.flatMap(x => ys.map(y => hit(x, y))), past: [...ys.map(y => hit(b.left - 1, y)), ...xs.map(x => hit(x, b.top - 1)), ...xs.map(x => hit(x, b.bottom + 1))], middle: hit(x, y), x, y, drawn: d.left >= b.left && d.right <= b.right && d.top >= b.top && d.bottom <= b.bottom && d.width > 20 }
+    })
+    expect(at.inside, "the film's, at its edges and corners").toEqual(Array(9).fill("film")); expect(at.past, "a pixel past them is the move's").toEqual(Array(9).fill("move")); expect(at.drawn, "its sign is drawn inside them").toBe(true)
+    expect(at.middle, "the middle of the picture is the move's").toBe("move"); await page.mouse.click(at.x, at.y)
+    expect((await state(page)).commits, "...and plays it").toBe(before.commits + 1); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
   })
 }
 

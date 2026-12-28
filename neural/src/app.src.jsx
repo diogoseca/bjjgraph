@@ -3199,14 +3199,14 @@ class Component extends DCLogic {
   // and dim the rest, and start it immediately, and have a discrete x on the corner, and people can either click the
   // suroundings or the x or press esc to close it ... use the same mechanism the video card for the current node uses,
   // it's perfect"). Every caller gets the theater: the current node's card, a reference page's film in the reader, a
-  // Principle's film in the drawer, a move's play circle (through `_openChoiceWatch`) and the reader's Resume.
+  // Principle's film in the drawer, a move card's film button (through `_openChoiceWatch`) and the reader's Resume.
   // `_openFilmTheater` portals the player into a modal <dialog>; the card stays exactly where it was.
   // WAS, to v1.280.0: only the current node's card zoomed and asked YouTube to play (`autoplay: theater ? 1 : 0`). A
   // reference or Principle clip grew inside its card (and closed on a press outside it), and a move opened a 620px
   // modal whose title row carried Quartz's 32px header margins above and below (CLAUDE.md §6.1) and a second ✕, the
   // player's own, which closed the PLAYER and left the modal open on a poster. Each of those waited for YouTube's Play.
   // `own` is a move's: { node, source, poster, label, onClose }. `card` is then the move's media region (the zoom
-  // starts from its poster), `source` its play circle (focus returns there), `node` the move a playback credits.
+  // starts from its poster), `source` its button (focus returns there), `node` the move a playback credits.
   // Pinned by video-viewer.spec.ts (every surface, by mouse and by touch) and video-theater.spec.ts.
   expandClip(card, clip, own = null) {
     if (!card || !clip || card._expanded) return;
@@ -18483,13 +18483,13 @@ class Component extends DCLogic {
         const watch = document.createElement("button");
         watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = watch.dataset.filmPlay = "";   // `data-film-play`: on whatever opens a film, and on nothing else (docs/SEO.md)
         watch.setAttribute("aria-label", "Play video: " + this.choiceLabel(job.card._choiceOpt));
-        watch.innerHTML = '<span aria-hidden="true">▶</span>';
+        watch.innerHTML = '<svg viewBox="0 0 28 23" aria-hidden="true"><rect x="6" y="5.5" width="16" height="12" rx="2.5"/><path d="M12.2 8.8v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg>';   // a screen, in the picture's corner (choice-value.css)
         media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
         media.firstChild.onerror = e => { e.currentTarget.style.visibility = "hidden"; };
         media.firstChild.src = "https://i.ytimg.com/vi/" + clip.id + "/hqdefault.jpg";
         watch.addEventListener("click", e => { e.stopPropagation(); this._openChoiceWatch(clip, target, watch); });
-        // Sibling native buttons: the face executes, only the 44px play circle
-        // opens playback. No nested button, and no video-wide move dead zone.
+        // Sibling native buttons: the face executes, its middle too; only the 44px in the
+        // picture's corner open playback. No nested button, and no video-wide move dead zone.
         card.querySelector("[data-choice-watch]")?.remove();
         card.appendChild(watch);
       }).finally(() => { this._choiceMediaActive--; this._drainChoiceMedia(); });
@@ -18507,9 +18507,9 @@ class Component extends DCLogic {
     }, { root: this.optionsRef.current, threshold: .01 });
     cards.forEach(card => this._choiceMediaObserver.observe(card));
   }
-  // A MOVE'S PLAY CIRCLE OPENS THE CURRENT NODE'S THEATER (VID1, owner 15 Nov: "use the same mechanism the video card
+  // A MOVE'S FILM BUTTON OPENS THE CURRENT NODE'S THEATER (VID1, owner 15 Nov: "use the same mechanism the video card
   // for the current node uses, it's perfect"). The zoom starts from the move's own poster, the one ✕, the dim and Esc
-  // close it, and focus comes back to this circle. What stays here is the move's own work: the hand is touched, its
+  // close it, and focus comes back to this button. What stays here is the move's own work: the hand is touched, its
   // question declined as reading and the game paused (`_choiceLearn`), the evidence beat, and on close the pause it
   // found is given back. WAS, v1.231.0 to v1.280.0: a 620px `<dialog class="ng-choice-viewer">` with a title row and a
   // one-clip strip whose player waited for YouTube's Play (Part A of VID1 in docs/Changelog-Archive.md).
