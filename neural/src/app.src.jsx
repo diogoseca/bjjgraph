@@ -231,6 +231,8 @@ let ngBoots = 0;
 let ngShelf = null;
 // a page of the site's own six kinds, not the kind's own list page: what the app opens as an article (an arrival's, a history step's)
 const NG_PAGE = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\/./i;
+// what of a page's head is the page's own (its title is `_writeUrl`'s): `_ownHead`
+const NG_HEAD = 'link[rel=canonical],meta[name=description],meta[property],meta[name^="twitter:"],script[type="application/ld+json"]';
 const NG_LEGAL_PAGE = /^\/(privacy|terms|contact)(?:\.html|\/)?$/;
 const NG_LAYER_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const NG_LAYER_ORDER = ["film", "card", "hand"];
@@ -1989,15 +1991,21 @@ class Component extends DCLogic {
         if (this._routed ||= !map && !NG_PAGE.test(location.pathname) || !!document.getElementById("ng-intro")) return;
         // what stands over the page goes with it, as it did with the app: a question, a dialog, the drawer (a film's theatre goes with the
         // page or the hand it plays from, by their own close: measured on three kinds of page, onto a page and onto the map)
+        this._giMoved = false;   // (Settings, shut by the step, begins no new roll for a seat the new ruleset does not have, `_seatGone`: the step leaves it)
         this.closePlayConfirm(); this.closeModalIfOpen(); this.setDeckOpen(false);   // (the drawer's own close takes a list's menu with it)
         this._legalPushNext = false;   // (a legal page's box, shut by the step: the entry it lands on is a page of its own already)
         // the closed map: everything of a place left (`_leaveRollForReference`: the replay, the hand, the place stood on, and a practice
         // session the shut drawer still held, which would write its own address here as the drawer opened next), and what a page of
         // ideas or a system lit (`clearFocus`: no close's own, the shut drawer's only where one was open), then the page's own
         // close at the address already there (its `_roam` guard is the reference law's, and nothing is read here); else the page,
-        // opened as a press opens it, without an entry
-        if (map) { this._leaveRollForReference(); this.clearFocus(); this._roam = false; this._closePage(); }
-        else this._readArticle(location.pathname + location.hash, true, false);
+        // opened as a press opens it, without an entry, and at its top (the reader keeps its place for a page it still holds: one
+        // that was closed, or left for one of its own sections)
+        const r = this._reader, at = location.pathname;
+        if (map) { this._leaveRollForReference(); this.clearFocus(); this._roam = false; this._closePage(); this._ownHead(); }
+        else {
+          if (r) r.root.scrollTop = r.placeTop = 0;
+          this._readArticle(at + location.hash, true, false).then(() => { if (at === location.pathname) this._ownHead(this._reader?.cache.get(this._reader.path)); });
+        }
         return true;
       };
     } catch (e) { /* non-fatal */ }
@@ -20342,6 +20350,14 @@ class Component extends DCLogic {
    *  mounts the next question at once, so the pin keeps the EVENT, not the current card's state.
    *  D-354 N2: the player reopening Videos settles it too (`toggleSection`), as their own input. */
   _readerGraded() { if (this._readerPin) { this._readerPin.graded = true; this._reader?.layout(); } }
+  /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.430.14): canonical link, description, shared cards, page data, as the router's own walk
+   *  leaves them; for the closed map, or a page that did not come, the canonical link alone. ONLY AFTER A STEP, never as a roll lands or a
+   *  page is pressed: the front page deals a roll by itself, and whoever reads "/" with scripts on would find some place's canonical link. */
+  _ownHead(page) {
+    const h = document.head, c = h.querySelector("link[rel=canonical]");
+    if (page?.head) { h.querySelectorAll(NG_HEAD).forEach((e) => e.remove()); h.append(...page.head); }
+    else if (c) c.href = new URL(location.pathname, c.href);   // (on the host the page names, also on a preview)
+  }
   _readArticle(path, intent = true, push = true, surface) {
     if (!path) return;
     // Only explicit input callers supply a surface. Boot/popstate/automatic articles and
@@ -20360,10 +20376,15 @@ class Component extends DCLogic {
       this._declineLandQ("reading");
       this._leaveRollForReference();
       this.setDeckOpen(false);
+      // what a page of ideas or a system lit goes with it, by a link and by a history step alike (v1.430.14: a place's page stood on a
+      // map still dimmed around the idea's techniques; the drawer's own close clears only where it was open). A list's light is no page's.
+      if (this._conceptId || this._systemId) this.clearFocus();
     }
     const request = this._readerRequest = { path, intent, push };
     if (!this._readerLoad) this._readerLoad = import(this._appAsset("reader.js") + (this._readerRetry ? "&retry=" + this._readerRetry : ""))
       .then((m) => { if (!this.__ngDestroyed) return m.installReader(this); })
+      // each page the reader keeps, with its own part of its head (`_ownHead`)
+      .then(() => { const r = this._reader, own = r?.extract; if (r) r.extract = (d) => ({ ...own(d), head: [...d.head.querySelectorAll(NG_HEAD)].map((e) => document.adoptNode(e)) }); })
       .catch((error) => {
         this._readerFailed = true;
         this._afterFirstHand();   // nothing will lay the landing out now (`_readerAwaited`)

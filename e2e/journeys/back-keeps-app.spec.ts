@@ -1,4 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
+import { readFileSync } from "node:fs"
+import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
@@ -53,7 +55,12 @@ async function step(page: Page, dir: "goBack" | "goForward", want: string | null
   return page.evaluate(() => { const { frames, asked, nav } = (window as W).__step; return { frames, asked, nav } })
 }
 const KEPT = { frames: ["the same app, article, map"], asked: [], nav: 0 }
-const head = (page: Page) => page.evaluate(() => ({ title: document.title, canonical: document.querySelector<HTMLLinkElement>("head link[rel=canonical]")?.href, data: [...document.querySelectorAll('head script[type="application/ld+json"]')].map((e) => e.textContent!.length) }))
+const head = (page: Page) => page.evaluate(() => ({ title: document.title, canonical: document.querySelector<HTMLLinkElement>("head link[rel=canonical]")?.href, description: document.querySelector<HTMLMetaElement>("head meta[name=description]")?.content, shared: document.querySelector<HTMLMetaElement>('head meta[property="og:url"]')?.content, data: [...document.querySelectorAll('head script[type="application/ld+json"]')].map((e) => e.textContent!.length) }))
+/** the same, read from the page's own HTML as it is served: what a step must leave in the head */
+const own = (page: Page, path: string) => page.evaluate(async (path) => {
+  const d = new DOMParser().parseFromString(await (await fetch(path)).text(), "text/html").head, at = (q: string, a: string) => d.querySelector(q)?.getAttribute(a)
+  return { title: d.querySelector("title")!.textContent!.trim(), canonical: at("link[rel=canonical]", "href"), description: at("meta[name=description]", "content"), shared: at('meta[property="og:url"]', "content"), data: [...d.querySelectorAll('script[type="application/ld+json"]')].map((e) => e.textContent!.length) }
+}, path)
 const up = async (page: Page, path: string) => { await expect(page.locator(READY)).toHaveAttribute("data-reader-path", path, { timeout: 30_000 }); await page.evaluate(() => (window as W).__neural.advance(3000)) }
 /** Esc has closed the page: the address is the map's */
 const shut = (page: Page) => expect.poll(() => page.evaluate(() => [location.pathname, !!history.state?.ngMap])).toEqual(["/", true])
@@ -77,11 +84,11 @@ const open = (page: Page, path: string) => page.evaluate((path) => (window as W)
 for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { name: "computer", width: 1440, height: 900, touch: false }]) test.describe(size.name, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
 
-  test("Back and Forward between two places: the same app, the article and the map there in every frame, the camera on its way from where it stood, the head as after a press", async ({ page }) => {
+  test("Back and Forward between two places: the same app, the article and the map there in every frame, the camera on its way from where it stood, the head the entry's own", async ({ page }) => {
     const j = journey(page), errors: string[] = []; page.on("pageerror", (e) => errors.push(e.message))
     await j.boot(MOUNT); await up(page, MOUNT)
-    const first = await head(page), other = await link(page, j, /^\/Positions\/(?!Mount)/, size.touch), second = await head(page), entries = await page.evaluate(() => history.length)
-    expect([second.canonical, second.data], "premise: a press leaves the canonical link and the page's data as they are").toEqual([first.canonical, first.data]); expect(second.title).not.toBe(first.title)
+    const first = await own(page, MOUNT), other = await link(page, j, /^\/Positions\/(?!Mount)/, size.touch), pressed = await head(page), second = await own(page, other), entries = await page.evaluate(() => history.length)
+    expect([pressed.canonical, pressed.title, second.canonical === first.canonical], "premise: a press leaves the canonical link of the page before, and the two pages have heads of their own").toEqual([first.canonical, second.title, false])
     // the camera, watched from the step on: its first frame is where it stood, and it comes to rest at the place
     const cam = () => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], s = a.W / a.cam.vw; return { x: a.cam.cx, y: a.cam.cy, vw: a.cam.vw, on: Math.round(a.W / 2 + (n.x - a.cam.cx) * s), at: n.id as string } })
     const stood = await cam()
@@ -90,7 +97,7 @@ for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { n
       await arm(page); await page.evaluate(() => { const w = window as W; w.__cam = []; addEventListener("popstate", () => queueMicrotask(() => { const c = w.__neural.cam; w.__cam.push(c && [c.cx, c.cy, c.vw]) }), { capture: true, once: true }) })
       const did = await step(page, dir, want)
       expect(did, `${dir}: nothing goes away, no second answer`).toEqual(KEPT)
-      expect(await head(page), `${dir}: the head as after a press on the map`).toEqual(was)
+      expect(await head(page), `${dir}: the head is the entry's own (title, canonical link, description, shared address, data)`).toEqual(was)
       const began = await page.evaluate(() => (window as W).__cam[0])
       expect(began.map((v: number) => +v.toFixed(3)), `${dir}: the camera sets out from where it stood`).toEqual([from.x, from.y, from.vw].map((v) => +v.toFixed(3)))
       await page.evaluate(() => (window as W).__neural.advance(6000)); const rest = await cam()
@@ -108,6 +115,7 @@ for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { n
     const did = await step(page, "goForward", null, "/")
     expect(did.frames.filter((f: string) => /another app|no app|no map/.test(f)), "Forward").toEqual([]); expect(did.asked).toEqual([])
     expect(await alone(page), "Forward: the map alone, with the site's own title").toEqual({ article: false, hand: 0, question: false, lit: 0, stands: null, title: SITE_TITLE })
+    expect((await head(page)).canonical, "...and the canonical link is the site's root").toBe("https://bjjgraph.org/")
     expect(await page.evaluate(() => history.length)).toBe(entries)
   })
 })
@@ -127,6 +135,43 @@ test("from a page of ideas Back onto the closed map leaves the map alone: its li
   expect(await step(page, "goForward", "/Principles/Frames"), "...and Forward is the page again").toMatchObject({ asked: [], nav: 0 })
 })
 
+// A PAGE OF IDEAS LIGHTS ITS TECHNIQUES AND DIMS THE REST OF THE MAP, and the page after it is another page: whichever way it comes, by Back or
+// by a link of the article's own (whose lights stayed before v1.430.6 too), the lights go with the page that lit them.
+for (const [kind, path] of [["an idea", "/Principles/Frames"], ["a system", "/Systems/10th-Planet-Half-Guard-Bottom-System"]] as const) for (const way of ["Back", "a link"] as const)
+  test(`from the page of ${kind}, ${way} onto a place: its lights go with it`, async ({ page }) => {
+    const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT); await open(page, path); await up(page, path)
+    const lit = () => page.evaluate(() => { const a = (window as W).__neural; a.advance(600); return { rings: a._focusIdxSet?.size || 0, of: a._conceptId || a._systemId || null } })
+    await expect.poll(async () => (await lit()).rings, `premise: the page of ${kind} lights its techniques`).toBeGreaterThan(3)
+    expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: the drawer is shut").toBe(false)
+    if (way === "Back") expect(await step(page, "goBack", MOUNT)).toEqual(KEPT); else await link(page, j, /^\/(Positions|Transitions|Submissions)\/./)
+    expect(await lit(), "nothing of it stays lit").toEqual({ rings: 0, of: null })
+    if (way === "Back") { await step(page, "goForward", path); await expect.poll(async () => (await lit()).rings, "...and Forward lights them again").toBeGreaterThan(3) }
+  })
+
+// WHERE THE PAGE STANDS AFTER A STEP: at its top, wherever it was left, as a page a step brought has always stood.
+test("a page comes back at its top: from another page, from the closed map, from one of its own sections", async ({ page }) => {
+  const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT)
+  const top = () => page.evaluate(() => Math.round((window as W).__neural._reader.root.scrollTop)), down = async () => { await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 700 }); await expect.poll(top, "premise: read some way down").toBeGreaterThan(500) }
+  await down(); await open(page, "/Positions/Side-Control/Top"); await up(page, "/Positions/Side-Control/Top"); await step(page, "goBack", MOUNT); expect(await top(), "from another page").toBe(0)
+  await down(); await page.keyboard.press("Escape"); await shut(page); await step(page, "goBack", MOUNT); expect(await top(), "from the closed map").toBe(0)
+  const id = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] [id]")].filter((e) => /^H[23]$/.test(e.tagName) && e.getClientRects().length)[2]?.id)
+  await page.evaluate((id) => { location.hash = id! }, id); await expect.poll(top, "premise: the section is some way down").toBeGreaterThan(100); await page.waitForTimeout(800)
+  await step(page, "goBack", MOUNT); expect(await top(), "from one of its own sections").toBe(0)
+  await step(page, "goForward", MOUNT); expect(await top(), "and Forward is at the section again").toBeGreaterThan(100)
+})
+
+// A TEST UNDER WAY IS LEFT AS ANY OTHER WAY OUT LEAVES IT: over, and nothing written of it.
+test("Back during a belt test: the test is over, no attempt and no verdict, the page is there", async ({ page }) => {
+  const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT); await open(page, "/Positions/Side-Control/Top"); await up(page, "/Positions/Side-Control/Top")
+  await page.waitForFunction(() => !!(window as W).__neural?.curriculum, null, { timeout: 30_000 })
+  const written = () => page.evaluate(() => { const a = (window as W).__neural; a._flushSave(); return { attempts: JSON.stringify(a.belts?.attempts || {}), won: JSON.stringify(a.belts?.won || {}), verdicts: a.beats.filter((b: W) => /^belt_test_(won|lost)$/.test(b.beat)).length } }), was = await written()
+  await page.evaluate(() => { const a = (window as W).__neural; a.beltUnlocked = a.unitComplete = () => true; a.startBeltTest("white") })   // (who may start one is not what is asked here)
+  expect(await page.evaluate(() => !!(window as W).__neural._beltTest), "premise: a test is under way").toBe(true)
+  await expect.poll(() => page.evaluate(() => { (window as W).__neural.advance(1000); return location.pathname }), "premise: the test's place has an entry of its own").not.toBe("/Positions/Side-Control/Top")
+  expect(await step(page, "goBack", "/Positions/Side-Control/Top")).toMatchObject({ asked: [], nav: 0 })
+  expect([await page.evaluate(() => !!(window as W).__neural._beltTest), await written()], "over, with nothing written").toEqual([false, was])
+})
+
 for (const [kind, path] of [["an idea", "/Principles/Frames"], ["a lesson", "/Learning/BJJ-For-Beginners-Roadmap"], ["a system", "/Systems/10th-Planet-Half-Guard-Bottom-System"], ["a submission's family, which is no place on the map", "/Submissions/Americana"], ["a place without its side", "/Positions/Mount"]] as const)
   test(`Back onto the page of ${kind}: the same app, the page whole`, async ({ page }) => {
     const j = journey(page); await j.boot(path); await up(page, path); const first = await head(page), words = await page.locator("[data-reader-body]").innerText()
@@ -144,6 +189,16 @@ test("what only an arrival can open is the router's, whole, as before: a categor
     expect(await page.evaluate(() => (window as W).__step.asked), `${path}: asked for once, by the router`).toEqual([path])
     expect(await page.evaluate(() => (window as W).__step.frames.at(-1)), "in a new app").toContain("another app")
   }
+})
+
+test("Back onto a shared list is the router's: the list is there again, in a new app", async ({ page }) => {
+  const shell = readFileSync(resolve(__dirname, "../../source/public/l.html")), j = journey(page); await j.boot(MOUNT); await up(page, MOUNT)
+  await page.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell }))   // (Cloudflare's own rewrite)
+  const [code, id] = await page.evaluate(() => { const a = (window as W).__neural, id = a.nodes.find((n: W) => n.ty === "submissions").id, l = a.newList("Spec"); a.addToList(id, l); return [a.listShareCode(l), id] as [string, string] })
+  await page.evaluate((code) => { (window as W).__neural.__first = 1; (window as W).spaNavigate(new URL("/l/" + code, location.href)) }, code)
+  const shown = () => expect(page.locator(`[data-shared-item="${id}"]`), "the shared list is on the screen").toBeVisible({ timeout: 30_000 })
+  await shown(); await page.evaluate(() => { (window as W).__neural.__first = 2 }); await open(page, MOUNT); await up(page, MOUNT)
+  await page.goBack(); await shown(); expect(await page.evaluate(() => [location.pathname.startsWith("/l/"), (window as W).__neural.__first ?? null])).toEqual([true, null])
 })
 
 test("a page that does not come: the map and the app stay, the page says so, and Retry brings it", async ({ page }) => {

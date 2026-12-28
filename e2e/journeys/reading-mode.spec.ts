@@ -222,6 +222,32 @@ for (const forced of [false, true]) test("reading perspectives and Back retain c
   } finally { release() }
 })
 
+// THE RACE THIS FILE HELD UNTIL v1.430.6, WHERE IT CAN STILL BE MET: a step the app leaves to the router. An app that has given the router one step
+// (here onto a category's list) gives it every one after, so the second quick Back brings this article by the router, in a new app: its HTML
+// held, then that app's graph held. Neither the app that goes nor the one that has no graph yet may pass for the page having come.
+test("Back onto an article the router brings, with HTML then graph held: only the new app's own reader shows it", async ({ page }) => {
+  const j = journey(page), ready = (path: string) => expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", path, { timeout: 30_000 })
+  await j.boot(KNEE); await ready(KNEE)
+  await page.evaluate(() => { const w = window as any; w.__neural.__gone = true; w.spaNavigate(new URL("/Positions", location.href)) })
+  await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return !!a?.nodes?.length && !a.__gone && location.pathname }), { message: "premise: the category's list, in an app of its own", timeout: 30_000 }).toBe("/Positions")
+  await page.evaluate(() => (window as any).__neural._readArticle("/Positions/Mount/Top", true, true)); await ready("/Positions/Mount/Top")
+  let html!: () => void, graph!: () => void, htmlAsked = 0, graphAsked = 0; const h = new Promise<void>(r => { html = r }), g = new Promise<void>(r => { graph = r })
+  await page.route(url => url.pathname === "/Positions" || url.pathname === KNEE, async route => { if (new URL(route.request().url()).pathname === KNEE) htmlAsked++; await h; await route.fallback() })
+  await page.route(url => url.pathname.endsWith("/graph-data.json"), async route => { graphAsked++; await g; await route.fallback() })
+  await page.evaluate(() => { const w = window as any; w.__old = w.__neural })
+  const now = () => page.evaluate(() => { const w = window as any, a = w.__neural, r = a?._reader; return { address: location.pathname, old: a === w.__old, shows: r?.root.isConnected && r.root.dataset.readerReady === "true" ? r.root.dataset.readerPath : null, nodes: a?.nodes?.length || 0 } })
+  try {
+    await page.evaluate(() => history.back()); await expect.poll(async () => (await now()).address).toBe("/Positions")
+    await page.evaluate(() => history.back()); await expect.poll(() => htmlAsked, "the router asks for the article's page").toBe(1)
+    expect(await now(), "the page held: the app that was up stands, and does not pass for the entry").toMatchObject({ address: KNEE, old: true, shows: "/Positions/Mount/Top" })
+    html(); await expect.poll(() => graphAsked, "a new app asks for its graph").toBeGreaterThan(0); await expect.poll(async () => (await now()).old).toBe(false)
+    expect(await now(), "the graph held: the new app shows no article yet").toMatchObject({ address: KNEE, old: false, shows: null, nodes: 0 })
+    graph(); await ready(KNEE)
+    const at = await page.evaluate(() => { const w = window as any, a = w.__neural; return { new: a !== w.__old, one: document.querySelectorAll("[data-reader]").length, own: a._readerEl === a._reader.root, intent: !!a._readerIntent, paused: a.paused, clock: a._decision?.remaining ?? null } })
+    expect(at, "one reader, the new app's own, reading").toEqual({ new: true, one: 1, own: true, intent: true, paused: true, clock: null })
+  } finally { html(); graph() }
+})
+
 test("an automatic game article follows the bottom player's perspective", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
