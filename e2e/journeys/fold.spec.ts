@@ -147,23 +147,29 @@ for (const size of SIZES) test(`a live catch keeps today's page, its question on
   expect(all[1][0], "premise: before it, the two pages differ").toBeGreaterThan(all[0][0]); expect(all[0][1].catch, "premise: a live catch").toBe(true); expect(all[1][1], "the catch's own page is today's").toEqual(all[0][1]); expect(all[1][1].top, "its question begins on the first screen").toBeLessThan(size[1] - 100)
 })
 
+/** the question as it stands, and all that a miss would leave behind */
+const state = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, c = a._landEl.getBoundingClientRect(); a._flushSave(); const blob = JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress")!).blob
+  return { path: location.pathname, top: Math.round(c.top), left: a._decision?.remaining ?? null, answered: !!a._landQ.answered, combo: a._combo, reviews: JSON.stringify(blob.srs), named: Object.entries(localStorage).filter(([k, v]) => k !== "bjj_fold" && (k + v).includes("bjj_fold")).length, told: a.beats.map((b: any) => b.beat).filter((b: string) => /^(expiry_warning|land_q_expired|land_q_declined|combo_break)$/.test(b)) } })
+/** A question answered right, then a move played, and nothing touched on the page it leads to. */
+async function played(page: Page, size: readonly [number, number], g: string) {
+  const j = await article(page, size, { stored: { bjj_fold: g } }); await j.hydrateAll(); await j.openQuestion(); await j.clickByMouse(`[data-land-mc-opt="${await page.evaluate(() => (window as W).__neural._mc.correct)}"]`, "the right answer")
+  await page.evaluate(() => { const a = (window as W).__neural; a._reader.root.scrollTop = 0; a.rig("resolve", [0.001]); a.rig("outcome", [0.01]) }); await j.readerLayoutSettled(); await j.pick("Americana from Side Control")
+  for (let i = 0; i < 40 && await page.evaluate(() => { const a = (window as W).__neural; return !/^\/Submissions\/Americana/.test(location.pathname) || !a._landQ || !!a._landAsk }); i++) await j.advance(300)
+  await j.readerLayoutSettled(); return j
+}
+
 // THE CLOCK OF A QUESTION NOBODY SEES. Once a question was taken up in a tab, every later place puts its own up open, and its clock ran at once:
 // in `moves` that was under the window, and a card nobody had seen was written as missed. `today` is the control, by the same presses.
 for (const size of SIZES) test(`a question below the window has no clock until it stands on the screen, at ${size[0]}x${size[1]}`, async ({ page }) => {
-  const now = () => page.evaluate(() => { const a = (window as W).__neural, c = a._landEl.getBoundingClientRect(); a._flushSave(); const blob = JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress")!).blob
-    return { path: location.pathname, top: Math.round(c.top), left: a._decision?.remaining ?? null, answered: !!a._landQ.answered, combo: a._combo, reviews: JSON.stringify(blob.srs), named: Object.entries(localStorage).filter(([k, v]) => k !== "bjj_fold" && (k + v).includes("bjj_fold")).length, told: a.beats.map((b: any) => b.beat).filter((b: string) => /^(expiry_warning|land_q_expired|land_q_declined|combo_break)$/.test(b)) } })
-  const next = async (g: string) => {   // a question answered right, then a move played, and nothing touched on the page it leads to
-    const j = await article(page, size, { stored: { bjj_fold: g } }); await j.hydrateAll(); await j.openQuestion(); await j.clickByMouse(`[data-land-mc-opt="${await page.evaluate(() => (window as W).__neural._mc.correct)}"]`, "the right answer")
-    await page.evaluate(() => { const a = (window as W).__neural; a._reader.root.scrollTop = 0; a.rig("resolve", [0.001]); a.rig("outcome", [0.01]) }); await j.readerLayoutSettled(); await j.pick("Americana from Side Control")
-    for (let i = 0; i < 40 && await page.evaluate(() => { const a = (window as W).__neural; return !/^\/Submissions\/Americana/.test(location.pathname) || !a._landQ || !!a._landAsk }); i++) await j.advance(300)
-    await j.readerLayoutSettled(); return j
-  }
+  const now = () => state(page), next = (g: string) => played(page, size, g)
   const wait = async () => { for (let i = 0; i < 30; i++) await j.advance(50); const left = (await now()).left; for (let i = 0; i < 8; i++) await j.advance(2000); return left }   // (small steps first: within one `advance` the browser lays nothing out)
   let j = await next("today"), was = await now(); expect([was.path, was.answered, was.top < size[1] - 100], "premise: the next place's question is open, and in `today` on the screen").toEqual(["/Submissions/Americana/from-Side-Control", false, true])
   expect(await wait(), "premise: there its clock begins at once").toBeGreaterThan(11_000); let s = await now(); expect(s.told, "premise: by the same presses its clock runs out in `today`").toEqual(["expiry_warning", "expiry_warning", "expiry_warning", "land_q_expired", "combo_break"]); expect(s.reviews, "...and is written as a miss").not.toBe(was.reviews)
 
   j = await next("moves"); was = await now(); expect([was.path, was.answered, was.combo], "premise: the same place, the question open").toEqual([s.path, false, 1]); expect(was.top, "premise: under the window").toBeGreaterThan(size[1])
   await wait(); s = await now(); expect(s, "17 seconds on: no clock, no warning, no miss, nothing written").toEqual({ ...was, left: null, told: [] }); expect([s.reviews.length > 20, s.named], "the reviews are saved, and the group in none of what is saved").toEqual([true, 0])
+  // thrown past, its last 12 px under the window's top: no more a question one can read
+  await page.evaluate(() => { const a = (window as W).__neural, r = a._reader.root; r.scrollTop += a._landEl.getBoundingClientRect().bottom - r.getBoundingClientRect().top - 12 }); await j.advance(50); s = await now(); expect([s.top < 0, s.answered, s.left], "nor does its last edge start one").toEqual([true, false, null]); await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 0 }); await j.advance(50)
   // scrolled to as a hand does it, by the wheel over the video; its edge alone, 20 px, is not a question one can read
   const scroll = async (by: number) => { const y = await page.evaluate(() => { const f = document.querySelector(".ng-reader-media-home")!.getBoundingClientRect(); return (Math.max(80, f.top) + Math.min(innerHeight, f.bottom)) / 2 }); await page.mouse.move(size[0] / 2, y); await page.mouse.wheel(0, by); await page.waitForTimeout(80); await j.readerLayoutSettled(); await j.advance(50) }
   while ((s = await now()).top > size[1] - 20) await scroll(Math.min(100, s.top - size[1] + 20)); await j.advance(500); s = await now(); expect([s.top, s.left], "its edge alone starts no clock").toEqual([size[1] - 20, null])
@@ -171,14 +177,28 @@ for (const size of SIZES) test(`a question below the window has no clock until i
   await j.advance(2000); expect(Math.round((s.left! - (await now()).left!) / 100), "...and runs").toBe(20); for (let i = 0; i < 6; i++) await j.advance(2000); expect((await now()).told, "...to its end, before a player who has seen it").toEqual(["expiry_warning", "expiry_warning", "expiry_warning", "land_q_expired", "combo_break"])
 })
 
-for (const size of SIZES) test(`the line being read stands still while a phone's own bars come and go, at ${size[0]}x${size[1]}`, async ({ page }) => {
+// A LETTER ANSWERS WHAT STANDS OR HAS STOOD ON THE SCREEN. The same place as above: a letter pressed there answered a question nobody had seen, and wrote it.
+for (const size of SIZES) test(`a letter answers no question that has not stood on the screen, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const press = async (right: boolean) => { const [c, n] = await page.evaluate(() => { const m = (window as W).__neural._mc; return [m.correct, m.n] }); await page.keyboard.press("abc"[right ? c : (c + 1) % n]); await j.advance(200) }
+  let j = await played(page, size, "moves"); for (let i = 0; i < 10; i++) await j.advance(50); const was = await state(page); expect([was.answered, was.combo, was.top > size[1]], "premise: an open question under the window").toEqual([false, 1, true])
+  await press(false); expect(await state(page), "a wrong letter: nothing is answered, nothing broken, no review written").toEqual(was)
+  await near(page); await j.readerLayoutSettled(); await j.advance(50); await press(false); let s = await state(page); expect([s.answered, s.told], "scrolled to, the same letter answers it").toEqual([true, ["combo_break"]]); expect(s.reviews, "...and is written").not.toBe(was.reviews)
+  // a page come to by its address, in the same tab: the question is open there too, its clock waits for the first answer, and a letter is one
+  for (const g of ["today", "moves"]) {
+    j = await article(page, size, { stored: { bjj_fold: g }, keep: true }); await j.hydrateAll(); await j.advance(50); s = await state(page)
+    expect([s.path, s.answered, s.left, s.top < size[1] - 100], `premise: in the group ${g} an open question without a clock`).toEqual([PLACE, false, null, g === "today"])
+    await press(true); expect((await state(page)).answered, `${g}: a letter answers it only where it can be seen`).toBe(g === "today")
+  }
+})
+
+for (const size of SIZES) test(`the line being read stands still while a phone's own bars come and go, and another window is composed anew, at ${size[0]}x${size[1]}`, async ({ page }) => {
   const j = await article(page, size, { stored: { bjj_fold: "moves" } }), to = async (width: number, height: number) => { await page.setViewportSize({ width, height }); await j.readerLayoutSettled() }
   const line = () => page.evaluate(() => { const w = window as W; w.__line ||= [...w.__neural._reader.articleEl.querySelectorAll("p")].find((e: any) => e.getClientRects().length && e.getBoundingClientRect().top > 150); return w.__line.getBoundingClientRect().top })
   await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 1500 }); await j.readerLayoutSettled(); const was = await line(); expect(was, "premise: a line is being read").toBeLessThan(size[1])
-  for (const h of [60, 0, 110, 0]) { await to(size[0], size[1] + h); expect(await line(), `the window ${h} px higher`).toBe(was) }
-  // a window made another one is composed anew: its width, or a height no bar explains
+  if (size[0] < 641) for (const h of [60, 0, 110, 0]) { await to(size[0], size[1] + h); expect(await line(), `the window ${h} px higher`).toBe(was) }
+  // a window made another one is composed anew: its width, or a height no bar explains; a computer's has no such bars, so every height
   await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 0 }); const edge = async () => (await look(page)).film!.t
-  for (const [w, h] of [[size[0] + 20, size[1] + 60], [size[0] + 20, size[1] + 200]]) { await to(w, h); expect(Math.abs(await edge() - (h - 46)), `the video looks out of a window of ${w}x${h}`).toBeLessThanOrEqual(1) }
+  for (const [w, h] of [[size[0] + 20, size[1] + 60], [size[0] + 20, size[1] + 200], ...(size[0] > 640 ? [[size[0] + 20, size[1] + 90], [size[0] + 20, size[1] - 20]] : [])]) { await to(w, h); expect(Math.abs(await edge() - (h - 46)), `the video looks out of a window of ${w}x${h}`).toBeLessThanOrEqual(1) }
 })
 
 test("two tabs opened at once: only the one whose group the device kept is told", async ({ page }) => {

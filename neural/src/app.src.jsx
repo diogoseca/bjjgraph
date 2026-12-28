@@ -1660,7 +1660,10 @@ class Component extends DCLogic {
         else if (e.key === " " && !this.deckShown && this._recallLive()) { this._recall.toggle(); }
         // v1.134.0: the pause toggle is retired with the transport — the game is turn-based and
         // the question clock is deliberately un-pausable ("that's our test to the user", owner)
-      } else if (!typing && /^[a-cA-C]$/.test(e.key) && this._mc && this._mc.answer && !((this._mc.surface === "land" || this._mc.surface === "panic") && (this.deckShown || this._landHidden())) && "abc".indexOf(e.key.toLowerCase()) < (this._mc.n || 0)) {
+        // A LETTER ANSWERS WHAT A PLAYER HAS SEEN (v1.432.0), as the clock does (`_clockGate`): under the window's edge a question open since its
+        // place was reached was answered by it, and written. On a page come to by its address the player reads (`_readerIntent`), so no frame
+        // marks the question as seen: there the card's own place is asked, and its letter still begins the play.
+      } else if (!typing && /^[a-cA-C]$/.test(e.key) && this._mc && this._mc.answer && !((this._mc.surface === "land" || this._mc.surface === "panic") && (this.deckShown || this._landHidden() || this._landQ && !this._landQ.seen && !this._landView(0, 1)?.up)) && "abc".indexOf(e.key.toLowerCase()) < (this._mc.n || 0)) {
         e.preventDefault(); // A/B/C answer whichever MC block is live — digits select a roll option
         this._mc.answer("abc".indexOf(e.key.toLowerCase()));
       } else if (!typing && this.optionKeyIndex(e) >= 0 && this.optionKeyIndex(e) < 4 && this._mc && this._mc.surface === "deck" && this.deckShown) {
@@ -23138,9 +23141,10 @@ class Component extends DCLogic {
   // drill build their answers as the last child of `[data-land-q]`. No height = not laid out: SKIP, never a verdict.
   // SHORT4: `answers` asks for `all` too; the per-frame check (`_offTick`) needs only `on`, two rects. `on` is any overlap
   // beyond half a pixel (a sub-pixel sliver is not something a player can see).
-  _landView(answers) {
+  // `reading`: asked also while the player reads (a letter key, `onKey`).
+  _landView(answers, reading) {
     const q = this._landQ, el = this._landEl;
-    if (!q || q.answered || this._landAsk || this._readerIntent || !el || !el.isConnected || this._landHidden()) return null;
+    if (!q || q.answered || this._landAsk || this._readerIntent && !reading || !el || !el.isConnected || this._landHidden()) return null;
     const r = el.getBoundingClientRect();
     // SHORT5 (review of #389): no height = not laid out, and that frame judges nothing. `skip` lets `_offTick` tell it from a
     // card it saw; `on: true` keeps the reach's old reading (a card it cannot see is not a reason to decline at touch-down).
@@ -23148,7 +23152,7 @@ class Component extends DCLogic {
     const v = this._reader ? this._reader.root.getBoundingClientRect() : null;
     const top = Math.max(0, v ? v.top : 0), bot = Math.min(innerHeight, v ? v.bottom : innerHeight);
     const on = r.bottom > top + 0.5 && r.top < bot - 0.5;
-    if (!answers) return { on, all: false, up: r.top < bot - 44 };   // up: its text, not only its edge (`q.seen`; the text ends 48 to 56 px down)
+    if (!answers) return { on, all: false, up: r.top < bot - 44 && r.bottom > top + 44 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down)
     const ans = [...(el.querySelector("[data-land-q]")?.lastElementChild?.querySelectorAll("button") || [])].filter((b) => b.getClientRects().length);
     return { on, all: ans.every((b) => { const a = b.getBoundingClientRect(); return a.top >= top - 0.5 && a.bottom <= bot + 0.5; }) };
   }
@@ -24626,8 +24630,9 @@ class Component extends DCLogic {
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
     // The group `moves` keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
-    // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar.
-    const f = this._fold(); if (f && (this._foldW !== this.W || Math.abs(this.H - this._foldH) > 120)) { this._foldW = this.W; this._foldH = this.H; }
+    // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar. A wider window
+    // has no such bars, so every height does: kept, a window made 110 px lower cut 40 px off the cards.
+    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > 120)) { this._foldW = this.W; this._foldH = this.H; }
     const H = f ? this._foldH : this.H;
     let height = H > 500 ? this.W <= 640 ? this._phoneCatch() ? H < 700 ? 80 : 144 : 186
       : Math.max(144, Math.min(Math.round(H / 2), H - NG_LIVE_ANSWER_ROOM) - own) : 64;
