@@ -174,7 +174,7 @@ test(`VIDEO3 at ${width}x${height} with the film ${film} the first tile's close 
   await page.waitForFunction(() => !document.querySelector('[data-hidesec-notice="videos"]'), null, { timeout: 15000 })
   for (let i = 0; i < 6; i++) await j.advance(100)
   await j.readerLayoutSettled()
-  await j.scrollTo("[data-reader-body] > .ng-section-card:not([data-collapsed='true'])")
+  await j.scrollTo("[data-land-ask-go]", { air: 90 })   // the link, and the head of the tile under it
   // a message that closes shields what slides into its place from a press meant for it, for 0.4 s (hidden-sections.spec.ts pins that)
   if (film === "closed") await page.waitForTimeout(600)
   const g = await page.evaluate(() => {

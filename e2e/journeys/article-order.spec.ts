@@ -375,18 +375,21 @@ for (const [width, height] of [[1152, 864], [1440, 900], [1920, 1080]] as const)
 // their last answer". He overrode the first build's "never hiding", so D-368's no-scroll claim on a desktop is replaced by the
 // floor below: every answer of every card can be reached by a real scroll. The map ends at half the window, or NG_LIVE_ANSWER_ROOM
 // (514, the median card) above the window's bottom if that is higher, and it reads the window alone.
-for (const [width, height, bottom, note] of [[1440, 900, 386, '43%'], [1152, 864, 350, 'capped'], [1920, 1400, 700, 'exactly half']] as const) {
+for (const [width, height, bottom, note] of [[1440, 900, 598, 'the window less the moves and the video\'s edge'], [1152, 864, 562, 'the same'], [1920, 1400, 1098, 'the same']] as const) {
   test(`U90 at ${width}x${height} the map ends at ${bottom}px (${note}), and nothing moves when a question opens`, async ({ page }) => {
     const j = await boot(page, width, height)
     const stage = () => page.evaluate(() => {
       const a = (window as any).__neural, r = a._reader
-      return { band: r.nodeBand.bottom, row: a.optionsRef.current.getBoundingClientRect().top, label: a.optionsRef.current.firstElementChild.getBoundingClientRect().left, scrollTop: r.root.scrollTop }
+      return { band: r.nodeBand.bottom, row: Math.round(a.optionsRef.current.getBoundingClientRect().top + r.root.scrollTop), label: a.optionsRef.current.firstElementChild.getBoundingClientRect().left }
     })
+    // v1.435.0: the moves are the last thing on the first screen (256px) with the video's name under them (46px): the map has the rest, at every height
+    // over 500px. WAS (U90): 43% of the window, 350px at least, half of it at most. The question is under the video: taken up, the page scrolls to
+    // it, so the row is read in the page's own coordinates.
     const before = await stage()
     expect(before.band, 'the map\'s bottom').toBe(bottom)
     await j.openQuestion()
     await j.readerLayoutSettled()
-    expect(await stage(), 'the map, the Moves row and the reader hold still').toEqual(before)
+    expect(await stage(), 'the map and the Moves row keep their places on the page').toEqual(before)
   })
 }
 
@@ -419,6 +422,9 @@ test('U99 at 1440x640 the last answer of a live question, reached by the wheel, 
   await page.evaluate(() => { const a = (window as any).__neural; a._engage('u99-wheel'); a._tryArmClock() })
   await j.readerLayoutSettled()
   expect(await page.evaluate(() => (window as any).__neural._reader.intent), 'premise: a played landing, which can decline').toBeFalsy()
+  // v1.435.0: its answers open into view; a player who wheels back up to the moves, over the card, has the last one under the window again
+  const opened = await answersOf(page); expect(opened.answers.at(-1)!.inside, 'taken up, the whole card shows').toBe(true)
+  await page.mouse.move(opened.answers[0].left + 40, opened.answers[0].top + 4); await page.mouse.wheel(0, opened.answers.at(-1)!.bottom - opened.end - 60); await j.readerLayoutSettled()
   const card = await answersOf(page)
   const last = card.answers.at(-1)!
   expect(last.inside, 'premise: this card\'s last answer starts below the reader\'s end').toBe(false)
@@ -436,6 +442,8 @@ test('U99 at 1440x640 the last answer of a live question, reached by the wheel, 
   expect(beats, 'and still nothing declined').not.toContain('land_q_declined')
 })
 
+// v1.435.0: taken up or turned to, a card opens whole in the pane, so no answer needs a scroll by itself any more. The scroll this claim is about is
+// that of a player who has gone back up for a look at the video or the moves: from there the wheel still brings every answer.
 for (const [width, height] of [[1440, 900], [1152, 864]] as const) {
   test(`U99 at ${width}x${height} every answer of every card on the longest deck is reached by a real scroll`, async ({ page }) => {
     test.setTimeout(180000)
@@ -449,6 +457,8 @@ for (const [width, height] of [[1440, 900], [1152, 864]] as const) {
       expect(card.answers.length, 'premise: the question shows its answers').toBeGreaterThan(1)
       if (seen.has(card.question)) break
       seen.add(card.question)
+      expect(card.answers.filter(a => !a.inside).length, `"${card.question}" opens with every answer on the screen`).toBe(0)
+      await page.mouse.move(card.answers[0].left + card.answers[0].width / 2, card.answers[0].top + 4); await page.mouse.wheel(0, -160); await j.readerLayoutSettled()
       for (let i = 0; i < card.answers.length; i++) {
         let now = await answersOf(page)
         for (let tries = 0; !now.answers[i].inside && tries < 6; tries++) {
@@ -461,10 +471,9 @@ for (const [width, height] of [[1440, 900], [1152, 864]] as const) {
         }
         expect(now.answers[i], `answer ${i + 1} of "${card.question}" sits whole in the reader, with nothing over it`).toMatchObject({ inside: true, hit: true })
       }
-      await page.locator('[data-reader]').evaluate(e => { e.scrollTop = 0 })
-      await j.readerLayoutSettled()
       const next = page.locator('[data-land-next]')
       if (!(await next.count()) || !(await next.first().isVisible())) break
+      await j.scrollTo('[data-land-next]')
       await j.clickByMouse('[data-land-next]', 'the next card')
       await j.readerLayoutSettled()
     }
