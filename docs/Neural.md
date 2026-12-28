@@ -111,8 +111,8 @@ width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92)
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
 unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); no win bar (WINBAR3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
-Hidden questions are not built; hidden hands stay dealt and untimed. Card and hand publish once
-the landing's article renders (≤800ms, D-351); late Videos or film never move them. The hand starts its Win
+Hidden questions are not built; hidden hands stay dealt and untimed. Card, hand, film publish at once when
+the landing's article renders (≤800ms, D-351); what is late moves nothing. The hand starts its Win
 chance only after the reader has laid its landing out once (`_readerAwaited`, D-354; 3 s at most). D-338 retired Focus:
 `readingFocus`, `readingCard/Hand/Map/Feedback` unread. Restores start no play. References offer Study tools.
 

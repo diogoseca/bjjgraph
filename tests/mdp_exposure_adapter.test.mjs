@@ -55,7 +55,7 @@ test('actual committed execution counts the active draw; deterministic entry byp
   const f=fixture();f.app.rng=()=>.1;f.app.fx=()=>{};f.app.after=()=>{};Component.prototype.tensionSweep.call(f.app,{idx:1});
   assert.deepEqual(f.emitted()[0].labels.map(x=>x.deckKey),f.observed);
   const g=fixture({kind:'entry'});for(const name of ['_endArrival','releaseCamera','_flushLandSkipDebt','_disarmLandClock','fx','track','_prefetchLandDeck','setEvent'])g.app[name]=()=>{};
-  g.app.submissionNode=n=>n;g.app.startTravel=()=>{};Component.prototype.enterAttempt.call(g.app,{idx:1,res:1,node:g.nodes[1],action:'enter'});
+  g.app.submissionNode=n=>n;g.app.startTravel=g.app.ngContentFor=()=>{};Component.prototype.enterAttempt.call(g.app,{idx:1,res:1,node:g.nodes[1],action:'enter'});
   assert.deepEqual(g.observed,[]);assert.deepEqual(g.emitted(),[]);
 });
 test('opponent/display evaluations are not emitted as chosen user reads',()=>{
