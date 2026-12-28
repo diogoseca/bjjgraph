@@ -20263,8 +20263,9 @@ class Component extends DCLogic {
     // request, so a pin the first had taken (`_readerHold`: `pin.q !== q` lifts it) held the second one's film back, its file long there.
     // BUT ITS WAIT GOES ON from the last landing's, in the same place (`_readerWas`; `at`, where `_readerHold` starts to count): an article
     // that is slow or never comes had its 0.8 s there, and the next hand comes at once, with a pin of its own. It was held again each time.
+    // From where the wait BEGAN there (`at`), not from the last request (`t0`): a third landing within 0.8 s of the second waited for the rest (v1.430.15).
     const p = this._readerInitialPath || path, prev = this._readerQueued, was = this._readerWas;
-    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now(), at: was?.path === p && was.t0 };
+    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now(), at: was?.path === p && (was.at || was.t0) };
     this._reader?.turn();   // the last place's article never stands under this one's name (reader.src.js)
     requestAnimationFrame(() => setTimeout(() => {
       if (this.__ngDestroyed || this._readerIntent || this._reader?.interacting || request !== this._readerQueued || !request.path ||

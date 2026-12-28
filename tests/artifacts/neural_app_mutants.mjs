@@ -48,7 +48,7 @@ export const controls = [
   ['late-request-inherited', 'late-film.spec.ts', '390x631 the same place twice',
     [['return;this._readerWas=this._readerQueued,this._readerQueued=null,this._prefetchLandDeck(this.currentPos)', 'return;this._prefetchLandDeck(this.currentPos)']], 'the second landing shows its film'],
   ['late-hand-held-again-in-the-same-place', 'late-film.spec.ts', '390x631 an article that never comes',
-    [['&&t.t0}', '&&0}']], 'the second landing there does not wait for it again'],
+    [['&&(t.at||t.t0)}', '&&0}']], 'the second landing there does not wait for it again'],
   ['late-row-mark-left-on-the-opened-card', 'late-film.spec.ts', '390x631, every frame .* the question late$',
     [['e.style.animation="none",e.removeAttribute("data-land-ask");', 'e.style.animation="none",e.toggleAttribute("data-land-row",!!e.getAttribute("data-land-ask")),e.removeAttribute("data-land-ask");']], "the opened card's edge is as thin below as above",
     [['.ng-landcard[data-land-ask=row]{', '.ng-landcard:is([data-land-row],[data-land-ask=row]){']]],
