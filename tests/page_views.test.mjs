@@ -67,7 +67,8 @@ test("a press that writes no address leaves nothing behind for the roll's next o
 test("the addresses a roll writes itself are none, pushed or replaced", () => {
   const { a, views, writes } = app();
   a._syncUrl(2); a._syncUrl(1, true); a._syncUrl(3, true);
-  assert.deepEqual([views.length, writes.map(([k]) => k)], [0, ["push", "replace", "replace"]]);
+  a._writeUrl("/Positions/Guard/Top", {}, true);   // practice puts the place it left back (`_exitStudyTo`)
+  assert.deepEqual([views.length, writes.map(([k]) => k)], [0, ["push", "replace", "replace", "replace"]]);
 });
 
 test("the page opened again where it stands is none, a part of it either, and the closed map is no page", () => {
