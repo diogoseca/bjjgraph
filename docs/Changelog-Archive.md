@@ -30135,6 +30135,6 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 
 **Two listeners in the first download, the rest in a file of its own** (`errors.js`), fetched only once something has failed. It hangs on no other late file, so a broken start is told although the reader never comes. It is asked for once: what fails before it is there waits on that request, and when it cannot be fetched nothing is asked again.
 
-**The privacy page** says so, in "Analytics data" and in its short box.
+**The privacy page** says so, in "Analytics data" and in its short box; its effective date is 28 December 2026.
 
 **Tests.** `tests/errors.test.mjs` (names planted in the message, on lines of their own and written like a place of ours; Chromium, Firefox and Safari stacks) and `e2e/journeys/errors.spec.ts` (the built site given out as bjjgraph.org inside the test browser, with failures planted in the served file). Rows `error-*`.
