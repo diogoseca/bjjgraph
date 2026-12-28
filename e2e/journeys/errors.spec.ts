@@ -12,6 +12,8 @@ import { test, expect, type Page } from "@playwright/test"
  * quotes it. The library's stand-in says it has loaded, so a keyed build leaves it alone (page-views.spec.ts).
  *
  * Mutants: the `error-` rows of tests/artifacts/neural_app_mutants.mjs; what is told and what is not: tests/errors.test.mjs.
+ * A RECORDED NON-KILL: the entry asking for errors.js at every failure leaves the last test green, because Chromium keeps a module that
+ * failed to load and does not ask again by itself. That the app asks once is held by the units, which run the entry's own lines.
  * NOT COVERED: Firefox and Safari (their stacks are written out in the units), and the real library.
  */
 type W = any
@@ -59,6 +61,9 @@ async function fail(page: Page, what: string, text = NAME) {
 /** the file that judges has come and has had its turn, so "none" is an answer */
 const judged = (page: Page) => page.evaluate(async () => { await import((window as W).__neural._appAsset("errors.js")); await new Promise((r) => setTimeout(r, 50)) })
 const place = (fn: string, host = LIVE) => new RegExp(`^at (async )?(\\S+\\.)?${fn} \\(${host.replaceAll(".", "\\.")}/static/neural/app/neural\\.js\\?v=[\\d.]+:\\d+:\\d+\\)$`)
+
+// The page is still loading what it can do without when a short test ends: its requests are let go, not answered into a closed page.
+test.afterEach(({ page }) => page.unrouteAll({ behavior: "ignoreErrors" }))
 
 test("a failure in the app's own file is told once, by its kind and its place, without a word of its message", async ({ page, baseURL }) => {
   const { asked } = await live(page, baseURL!)

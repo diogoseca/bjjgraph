@@ -730,8 +730,6 @@ export const controls = [
     [['window.addEventListener("unhandledrejection",bn);', ';']], 'a refused promise is told as well'],
   ['error-start-unheard', 'errors.spec.ts', 'a start that breaks',
     [['{bn({error:n}),c.host.mountFailed(t)}', '{c.host.mountFailed(t)}']], 'a start that broke is one event'],
-  ['error-file-asked-each-time', 'errors.spec.ts', 'when the file that judges cannot be fetched',
-    [['(oh||(oh=import(ie.prototype._appAsset("errors.js"))))', 'import(ie.prototype._appAsset("errors.js"))']], 'asked for once'],
   ['error-message-told', 'errors.spec.ts', 'a failure in the app.s own file',
     [['{kind:e.name,', '{kind:e.message,']], 'its kind, its place, and what every event carries', null, 'errors.js'],
   ['error-told-each-time', 'errors.spec.ts', 'a failure in the app.s own file',

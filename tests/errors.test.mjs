@@ -5,6 +5,7 @@
 // message is taken out of the stack first, and only a line that names our own file is sent. The planted names below try to get past it.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 let n = 0;
 /** the module fresh, as on a page just loaded: what it has told is forgotten */
@@ -76,6 +77,38 @@ test("only from the live site and its preview, and never from a browser under re
   for (const host of ["https://bjjgraph.org", "https://dev.bjjgraph.pages.dev", "https://1a2b3c4d.bjjgraph.pages.dev"]) assert.equal(await told(host), 1, host);
   for (const host of ["http://localhost:8133", "http://bjjgraph:8080", "https://bjjgraph.org.example.test", "https://notbjjgraph.org", "https://example.test"]) assert.equal(await told(host), 0, host);
   assert.equal(await told("https://bjjgraph.org", { webdriver: true }), 0, "remote control");
+});
+
+// THE ENTRY'S OWN LINES (neural/build/build.mjs), with the request for the file counted. A browser cannot show this one: Chromium keeps
+// a module that failed to load and never asks again by itself, so there the journey stays green without the entry's memory.
+function entry(ask) {
+  const build = readFileSync(new URL("../neural/build/build.mjs", import.meta.url), "utf8");
+  const lines = /^let __ngErrors\nfunction __ngFailed\([\s\S]*?^window\.addEventListener\("unhandledrejection", __ngFailed\)$/m.exec(build)?.[0];
+  assert.ok(lines && lines.split("import(").length === 2, "premise: the entry's lines were found, with one request in them");
+  const on = {};
+  new Function("window", "Component", "ask", lines.replace("import(", "ask("))({ addEventListener: (k, f) => { on[k] = f; } }, class { _appAsset(f) { return "/app/" + f; } track() {} }, ask);
+  return on;
+}
+
+test("the file is asked for once: what fails before it is there waits, and each is handed on in its order", async () => {
+  const asked = [], got = []; let arrive;
+  const on = entry((url) => { asked.push(url); return new Promise((r) => { arrive = r; }); });
+  on.error("first"); on.unhandledrejection("second");
+  assert.deepEqual([asked, got], [["/app/errors.js"], []]);
+  arrive({ ngTellError: (v, track) => got.push([v, typeof track]) });
+  await new Promise((r) => setTimeout(r, 0));
+  on.error("third"); await new Promise((r) => setTimeout(r, 0));
+  assert.deepEqual([asked.length, got], [1, [["first", "function"], ["second", "function"], ["third", "function"]]]);
+});
+
+test("when it cannot be fetched nothing is thrown, and it is not asked for again", async () => {
+  let asked = 0, refused = 0; const heard = () => { refused++; };
+  process.on("unhandledRejection", heard);
+  try {
+    const on = entry(() => { asked++; return Promise.reject(new TypeError("Failed to fetch")); });
+    for (let i = 0; i < 3; i++) { on.error({}); await new Promise((r) => setTimeout(r, 5)); }
+    assert.deepEqual([asked, refused], [1, 0]);
+  } finally { process.off("unhandledRejection", heard); }
 });
 
 test("whatever is thrown, and whatever the library does, the listener itself is silent", async () => {
