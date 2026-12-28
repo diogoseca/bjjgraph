@@ -30123,4 +30123,4 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 
 **What else moves.** The library ends the page before with each page view (`$prev_pageview_duration`), so the time on a page is that page's own and no longer the whole visit's. `$pageleave` stays one, at the end of the visit. The two scripts that rank pages by page views read the pages opened in the app as well now.
 
-**Tests.** `tests/page_views.test.mjs` (three of eight red before) and `e2e/journeys/page-views.spec.ts`: search, a link in the text, a place on the map and a system each exactly one, with the address and title of the page opened; the first page and a roll of three moves none. Rows `page-view-*`.
+**Tests.** `tests/page_views.test.mjs` (three of eight red before) and `e2e/journeys/page-views.spec.ts`: search, a link in the text, a place on the map and a system each exactly one, with the address and title of the page opened; the first page, a roll begun at another place and a roll of three moves none. Rows `page-view-*`.

@@ -716,9 +716,13 @@ export const controls = [
   ['page-view-first-page-too', 'page-views.spec.ts', 'the first page is the library',
     [['e&&!s&&!a&&!e.ngMap&&(this._chosen||!e.ngNode)&&window', '!s&&!e?.ngMap&&(this._chosen||!e?.ngNode)&&window']],
     'none of ours for the first page'],
+  // two guards keep a roll's moves silent (they replace, and nobody marked them): this takes both
   ['page-view-of-a-roll', 'page-views.spec.ts', 'a roll of three moves',
-    [['(this._chosen||!e.ngNode)&&window', 'window']],
+    [['!s&&!a&&!e.ngMap&&(this._chosen||!e.ngNode)&&window', '!a&&!e.ngMap&&window']],
     'the addresses of the roll are no page views'],
+  ['page-view-of-a-roll-begun', 'page-views.spec.ts', 'a roll begun at another place',
+    [['(this._chosen||!e.ngNode)&&window', 'window']],
+    'a roll begun is no page view'],
   // the ruleset switched in Settings with a hand on the table (v1.425.4)
   ['switch-keeps-the-hand', 'ruleset-switch.spec.ts', 'gi to no-gi at Mount',
     [['e&&(this._giMoved=!0,this._dealAgain())}_ownHand', 'e&&(this._giMoved=!0)}_ownHand']], 'the choke is off the table'],

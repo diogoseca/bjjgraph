@@ -106,6 +106,29 @@ test("a system opened from the drawer is one page view", async ({ page }) => {
   await one(page, 0, "/Positions/Mount/Top", "a system")
 })
 
+// The one address a roll PUSHES is where it begins (`rollFromPosition`); its moves replace. Only the press's mark (`_trackExplore`) tells
+// this entry from a place opened on the map, so it has a journey of its own.
+test("a roll begun at another place writes that place's address, and is no page view", async ({ page }) => {
+  const j = await start(page, "/Positions/Mount/Top")
+  await expect(page.locator(READY)).toBeVisible({ timeout: 45_000 })
+  await j.clickByMouse(".ng-logo", "open the drawer")
+  await page.evaluate(() => (window as W).__neural.openPane("explore")); await j.advance(300)
+  const head = page.locator("[data-explore-section]", { hasText: /^Transitions/ }).first()
+  await expect(async () => { await j.advance(100); expect(await head.boundingBox(), "premise: Explore's Transitions section").not.toBeNull() }).toPass({ timeout: 15_000 })
+  const box = (await head.boundingBox())!
+  await page.mouse.click(box.x + 20, box.y + box.height / 2); await j.advance(300)
+  const row = page.locator("[data-play-from]").first()
+  await row.scrollIntoViewIfNeeded()
+  const id = await row.getAttribute("data-play-from")
+  const entries = await page.evaluate(() => history.length)
+  await j.clickByMouse(`[data-play-from="${id}"]`, "a technique's play button")
+  await j.advance(100)
+  await j.clickByMouse(".ng-cf-yes", "the sheet's Start roll")
+  await j.advance(1500)
+  expect([(await here(page))[0] !== "/Positions/Mount/Top", await page.evaluate(() => history.length)], "premise: the roll begun there wrote its address, on an entry of its own").toEqual([true, entries + 1])
+  expect(await views(page), "a roll begun is no page view").toEqual([])
+})
+
 test("a roll of three moves writes its own addresses, and none is a page view", async ({ page }) => {
   const j = await start(page, "/")
   await j.land("Mount Top")
