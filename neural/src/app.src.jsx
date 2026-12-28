@@ -19848,6 +19848,7 @@ class Component extends DCLogic {
       if (old) old.replaceWith(qw);
       else el.appendChild(qw);
       this._landPage = next;
+      this._offTick();   // is the new question on the screen? asked now, not a frame later, so its clock begins with the press (`_clockGate`)
       this._armPagedLandClock();
       this._readStop(); this._readS = 0;
       this._landPaged = true; // the anti-reshuffle guard now answers for THIS cursor
