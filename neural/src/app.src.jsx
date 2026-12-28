@@ -26188,13 +26188,15 @@ class Component extends DCLogic {
       // ...and THE CLICK OF A PRESS THAT BEGAN BEFORE A LANDING'S HAND HAD LAIN FOR NG_FRESH_HAND_MS (`_handNew`, `enterLand`): the hand
       // comes as the needle stops, so a second tap on the played card, or a finger still down on it, played a card nobody had seen: finger
       // down 105 ms before the verdict, up 387 ms after it, "Americana from Mount" (v1.433.0). The press's own time counts, not the lift's.
-      let waited = false, began = 0;
+      // `began`: the time of the press under way, or -1, before everything, for one on a held hand. ITS CLICK ENDS IT: assistive software presses
+      // with a `mousedown` and a `click` and no `pointerdown` (Firefox), and a time left from an earlier press refused every card and question
+      // for the rest of the hand.
+      let began;
       const ours = (t) => [this._landEl, this.optionsRef.current].some((x) => x?.contains(t)), late = (e) => {
-        if (e.type === "pointerdown") began = e.timeStamp, waited = (this._handHeld() || this._cardsComing()) && !(ours(e.target) && e.target.closest("button,a"));
-        if ((waited || began < this._handNew) && e.detail && ours(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
-        if (!this._rowsLate) return;
-        if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
-        if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
+        const early = began < (this._handNew || 0) && e.detail && ours(e.target);
+        began = e.type === "pointerdown" ? (this._handHeld() || this._cardsComing()) && !(ours(e.target) && e.target.closest("button,a")) ? -1 : e.timeStamp : undefined;
+        if (this._rowsLate && (this._rowsPlaced() || !this._rowsComing())) this._rowsLate = false;
+        if (early || this._rowsLate && (this._landTarget(e.target) || ours(e.target))) { e.preventDefault(); e.stopImmediatePropagation(); }
       };
       for (const ev of ["pointerdown", "click"]) this._on(document, ev, late, { capture: true });
     }

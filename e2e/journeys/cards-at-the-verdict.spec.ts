@@ -166,7 +166,7 @@ test("a finger that was down before the cards came plays none of them, nor does 
     while (!can() && n++ < 200) { a.advance(40); await new Promise((r) => requestAnimationFrame(() => setTimeout(r))) }
     const c = first().card.querySelector(".ng-choice-title-button"), r = c.getBoundingClientRect(), at = { bubbles: true, cancelable: true, clientX: r.x + 9, clientY: r.y + 9 }
     c.dispatchEvent(new PointerEvent("pointerdown", at)); c.dispatchEvent(new PointerEvent("click", { ...at, detail: 1 })); const tapped = commits() - was
-    c.dispatchEvent(new PointerEvent("click", { ...at, detail: 0 }))   // Enter on the card: a click with no pointer
+    c.dispatchEvent(new PointerEvent("pointerdown", at)); c.dispatchEvent(new PointerEvent("click", { ...at, detail: 0 }))   // a finger rests, and Enter on the card: a click with no pointer
     return { can: n < 200, long, tapped, keyed: commits() - was }
   })
   expect(quick.can, "premise: the next hand came, and its first card can be played").toBe(true)
@@ -213,11 +213,38 @@ test("a press on a card's film button in the hand's first 0.4 s opens no film; a
   // the 0.4 s are made 10 s longer here: a trip to the browser takes most of them (how long they are: the finger's test above)
   await page.evaluate(() => { const a = (window as any).__neural; let until = 0; Object.defineProperty(a, "_handNew", { configurable: true, get: () => until, set: (v) => { until = v + 10_000 } }) })
   await j.pick(MOVE); const { s } = await landed(j, page), film = page.locator("[data-tech] [data-choice-watch]").first(), b = (await film.boundingBox())!
-  const press = async () => { await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2); return page.evaluate(() => { const a = (window as any).__neural; return { film: !!a._filmTheater, fresh: a._handNew > performance.now() } }) }
-  expect(await press(), "nobody can have aimed at it yet").toEqual({ film: false, fresh: true })
+  const tap = async () => { await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2); return page.evaluate(() => { const a = (window as any).__neural; return { film: !!a._filmTheater, fresh: a._handNew > performance.now() } }) }
+  expect(await tap(), "nobody can have aimed at it yet").toEqual({ film: false, fresh: true })
   await page.evaluate(() => Object.defineProperty((window as any).__neural, "_handNew", { configurable: true, writable: true, value: 0 }))
-  expect(await press(), "0.4 s after the cards came the film opens").toEqual({ film: true, fresh: false })
+  expect(await tap(), "0.4 s after the cards came the film opens").toEqual({ film: true, fresh: false })
   expect((await look(page)).commits, "and no move is played").toBe(s.commits)
+})
+
+/** The press of assistive software, as Firefox sends it: a mouse's `mousedown` and `click`, with no `pointerdown` before them. */
+const press = (page: Page, selector: string) => page.evaluate((selector) => { const b = document.querySelector(selector)!, r = b.getBoundingClientRect()
+  for (const type of ["mousedown", "mouseup", "click"]) b.dispatchEvent(new MouseEvent(type, { bubbles: true, cancelable: true, composed: true, detail: 1, clientX: r.x + r.width / 2, clientY: r.y + 9 })) }, selector)
+
+test("a press of assistive software, which has no pointerdown: it opens the question and plays a card of a landing's hand", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  const j = await seat(page); await j.pick(MOVE); let { s } = await landed(j, page); await j.handTakesPress()
+  const asks = () => page.evaluate(() => (window as any).__neural._landAsk)
+  expect(await asks(), "premise: the question asks").toBe(true)
+  await press(page, "[data-land-ask-go]"); expect(await asks(), "Answer for Points opens the question").toBe(false)
+  await press(page, "[data-tech] .ng-choice-title-button"); expect((await look(page)).commits, "the card plays").toBe(s.commits + 1)
+})
+
+test("...also after a press that began while the hand was still coming, whose own click plays nothing", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  const j = await seat(page); await holdSum(page); await j.pick(MOVE); const from = await look(page); let s = from
+  for (let i = 0; i < 200 && s.verdict == null; i++) s = await step(j, page, 40)
+  expect([s.moves, s.press], "premise: the move landed, and its hand is not there yet").toEqual([from.moves + 1, false])
+  const finger = (type: string) => page.evaluate((type) => { const c = type === "click" && document.querySelector("[data-tech] .ng-choice-title-button") || document.body
+    c.dispatchEvent(new PointerEvent(type, { bubbles: true, cancelable: true, composed: true, pointerId: 5, pointerType: "touch", isPrimary: true, detail: type === "click" ? 1 : 0 })) }, type)
+  await finger("pointerdown"); await page.evaluate(() => (window as any).__sum())
+  for (let i = 0; i < 50 && !s.press; i++) s = await step(j, page, 40)
+  await j.handTakesPress(); await finger("click")
+  expect([s.press, (await look(page)).commits], "a finger that was down before the hand stood plays no card of it").toEqual([true, s.commits])
+  await press(page, "[data-tech] .ng-choice-title-button"); expect((await look(page)).commits, "the next press has nothing to do with it: the card plays").toBe(s.commits + 1)
 })
 
 test("a screen reader hears once that the move landed, from a region that was there before", async ({ page }) => {
