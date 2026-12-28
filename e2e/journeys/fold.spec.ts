@@ -111,6 +111,7 @@ test("a question put away: its message has a place of its own, and nothing lies 
     const label = await page.evaluate(() => { const q = (window as W).__neural._reader.gameSections.find((p: any) => p.part === "card").card.getBoundingClientRect(); return { l: Math.round(q.left), t: Math.round(q.top), r: Math.round(q.right), b: Math.round(q.bottom) } })
     expect([s.card, label.b > label.t], at + ": premise, the question is away, and its message there until it goes").toEqual([null, at !== "gone"]); expect(clash(s), at + ": nothing lies on anything").toEqual([])
     if (at === "right") expect(s.film!.l, "premise: the video stands in the right column").toBeGreaterThan(label.l + 100)
+    if (at === "gone") expect(Math.abs(s.film!.t + s.scroll - (800 - 46)), "with no question the video looks out as far").toBeLessThanOrEqual(1)
     if (at !== "gone") expect([s.film!, ...s.tiles].filter((t) => over(t, label)), at + ": on its message").toEqual([])
   }
 })
