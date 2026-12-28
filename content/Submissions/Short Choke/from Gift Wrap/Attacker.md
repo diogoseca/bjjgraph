@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Gift Wrap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and drop your shoulder behind the head."
+description: "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and rest your shoulder behind the head."
 ---
 
 
@@ -51,7 +51,7 @@ description: "The Short Choke from Gift Wrap leaves one hand to fight you. When 
     {
       "@type": "HowToStep",
       "name": "Tighten and maintain the choke",
-      "text": "Incrementally increase pressure by expanding your chest into the defender's back while maintaining the shoulder drive. Keep the Gift Wrap arm trap secure throughout. Once both sides of the neck are closed, hold that pressure and wait for the tap; do not pulse or crank. If the defender is defending intelligently, make micro-adjustments to forearm angle rather than forcing with strength.",
+      "text": "Incrementally increase pressure by expanding your chest into the defender's back, with your shoulder resting behind their head. Keep the Gift Wrap arm trap secure throughout. Once both sides of the neck are closed, hold that pressure and wait for the tap; do not pulse or crank. If the defender is defending intelligently, make micro-adjustments to forearm angle rather than forcing with strength.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "The Short Choke from Gift Wrap leaves one hand to fight you. When 
       "name": "What anatomical structures does this choke target and what is the mechanism of action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Short Choke targets bilateral carotid artery compression. The radius bone of the forearm compresses one carotid artery while the shoulder driving into the back of the head forces the opposite side of the neck against the forearm or bicep area. This bilateral blood flow restriction to the brain produces cerebral hypoxia, causing unconsciousness within eight to twelve seconds of a fully locked choke. It is not an airway choke targeting the trachea."
+        "text": "The Short Choke targets bilateral carotid artery compression. The radius bone of the forearm compresses one carotid artery while the bicep area presses the opposite side; the shoulder rests behind the head, so that it cannot move back. This bilateral blood flow restriction to the brain produces cerebral hypoxia, causing unconsciousness within eight to twelve seconds of a fully locked choke. It is not an airway choke targeting the trachea."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "The Short Choke from Gift Wrap leaves one hand to fight you. When 
       "name": "Which signs show the Gift Wrap choke is on the carotids rather than the trachea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When correctly positioned on the carotid arteries, the defender will feel pressure on the sides of the neck without significant breathing obstruction. The defender's face may flush or redden. Do not wait until they feel dizzy: that comes just before they pass out. If the defender is coughing, gagging, or experiencing breathing difficulty, the forearm is likely across the trachea and should be adjusted laterally to target the carotid line instead."
+        "text": "When correctly positioned on the carotid arteries, the defender will feel pressure on the sides of the neck without significant breathing obstruction. Do not wait for a red face or for dizziness: they come just before somebody passes out. If the defender is coughing, gagging, or experiencing breathing difficulty, the forearm is likely across the trachea and should be adjusted laterally to target the carotid line instead."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "The Short Choke from Gift Wrap leaves one hand to fight you. When 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Gift Wrap Attacker",
-  "description": "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and drop your shoulder behind the head.",
+  "description": "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and rest your shoulder behind the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -241,7 +241,7 @@ Attacking with the Short Choke from Gift Wrap leverages the position's fundament
 
 - The Gift Wrap arm trap removes half the defender's grip fighting ability, making forearm insertion far easier than from standard back control
 - Thread the choking forearm slowly and methodically - the positional advantage means there is no need to rush and risk losing the arm trap
-- Shoulder pressure into the back of the head creates the compression seal, not arm squeeze alone
+- The shoulder behind the head keeps it from moving back, and that closes the choke, not arm squeeze alone
 - Maintain chest-to-back connection throughout the choke attempt to prevent the defender from creating rotation angles
 - Monitor the defender's free hand constantly - attack the choke when that hand leaves the neck to attempt positional escape
 - Keep hooks or body triangle secure as the foundation; losing back control negates the arm trap advantage entirely
@@ -277,7 +277,7 @@ Attacking with the Short Choke from Gift Wrap leverages the position's fundament
 3. **Thread the choking forearm under the chin**: Slide the blade of your wrist and forearm beneath the defender's chin from the side, angling toward the far-side carotid artery. Keep your elbow tight and use a scooping motion rather than punching through. If the chin is tucked, use your forehead or shoulder to create the angle needed to clear the jawline. (Timing: 2-4 seconds)
 4. **Seat the forearm across both carotid arteries**: Bring your forearm under the chin until the wrist is past the windpipe. The wrist blade should press one carotid while the inner elbow crease or bicep area compresses the other. Ensure the forearm is deep enough that the defender cannot create space by tucking the chin. (Timing: 1-2 seconds)
 5. **Drive shoulder pressure into the occipital bone**: Lower the shoulder of your choking arm slowly against the back of the defender's head, so that the head cannot move back. Simultaneously pull your choking elbow tight toward your own ribcage. The forearm and the bicep press the two sides of the neck, and nothing presses on the front. (Timing: 2-3 seconds)
-6. **Tighten and maintain the choke**: Incrementally increase pressure by expanding your chest into the defender's back while maintaining the shoulder drive. Keep the Gift Wrap arm trap secure throughout. Once both sides of the neck are closed, hold that pressure and wait for the tap; do not pulse or crank. If the defender is defending intelligently, make micro-adjustments to forearm angle rather than forcing with strength. (Timing: 3-8 seconds)
+6. **Tighten and maintain the choke**: Incrementally increase pressure by expanding your chest into the defender's back, with your shoulder resting behind their head. Keep the Gift Wrap arm trap secure throughout. Once both sides of the neck are closed, hold that pressure and wait for the tap; do not pulse or crank. If the defender is defending intelligently, make micro-adjustments to forearm angle rather than forcing with strength. (Timing: 3-8 seconds)
 7. **Release upon tap**: The moment you feel or hear a tap signal, or they go limp or quiet, immediately release all choking pressure by removing your forearm from the neck and lifting your shoulder off the head. Maintain positional awareness but remove all compression from the cervical area. Check your partner's status before resetting. (Timing: Immediate)
 
 
@@ -304,8 +304,8 @@ Attacking with the Short Choke from Gift Wrap leverages the position's fundament
 
 - **Defender tucks chin tightly and turns face toward the mat to prevent forearm insertion** (Effectiveness: High) - Your Response: Use your forehead or the crown of your head to wedge against the back of their skull, creating the angle to slide your forearm under the jaw. Alternatively, apply cross-face pressure with the non-choking hand to force chin elevation before threading. → Leads to [[Positions/Gift Wrap]]
 - **Defender uses free hand to grip-fight the choking arm wrist and block forearm threading** (Effectiveness: Medium) - Your Response: Swim your choking arm through by circling over or under their grip. Because they only have one hand available, sustained grip fighting is difficult. Alternatively, feint the choke entry and attack an armbar on the exposed free arm when they overcommit to wrist control. → Leads to [[Positions/Gift Wrap]]
-- **Defender bridges explosively and shrimps hips away to create space and potentially recover guard** (Effectiveness: Medium) - Your Response: Follow the hip movement with your hooks and drive your hips forward to flatten them back down. The arm trap limits the effectiveness of their bridge since they cannot post with the trapped hand. Use their movement to advance to technical mount where the choke becomes tighter. → Leads to [[Positions/Gift Wrap]]
-- **Defender rolls toward the trapped arm side attempting to turn belly-down and escape to turtle** (Effectiveness: Low) - Your Response: Follow the roll and maintain chest-to-back connection. The belly-down position actually exposes the neck further for the short choke. Transition to a cross body ride or crucifix position while keeping the arm trap, which opens additional choke angles. → Leads to [[Positions/Closed Guard]]
+- **Defender bridges explosively and shrimps hips away to create space and potentially recover guard** (Effectiveness: Medium) - Your Response: Follow the hip movement with your hooks and drive your hips forward to flatten them back down. The arm trap limits the effectiveness of their bridge since they cannot post with the trapped hand. Use their movement to advance to technical mount where the choke becomes tighter. Do not squeeze while they move. → Leads to [[Positions/Gift Wrap]]
+- **Defender rolls toward the trapped arm side attempting to turn belly-down and escape to turtle** (Effectiveness: Low) - Your Response: Follow the roll and maintain chest-to-back connection, with the forearm still and without squeezing while they roll. The belly-down position actually exposes the neck further for the short choke. Transition to a cross body ride or crucifix position while keeping the arm trap, which opens additional choke angles. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -329,7 +329,7 @@ Attacking with the Short Choke from Gift Wrap leverages the position's fundament
 ### 3. Attempting to squeeze the choke with arm strength alone without shoulder pressure
 
 - **Consequence**: The choke feels tight but does not produce the bilateral carotid compression needed for a clean finish, leading to a stalemate where the defender can endure the pressure
-- **Correction**: Drive the shoulder of the choking arm into the back of the opponent's head while pulling the elbow to your ribcage. The shoulder-to-forearm vise creates far more compression than arm squeeze alone.
+- **Correction**: Lower the shoulder of the choking arm slowly against the back of the opponent's head while pulling the elbow to your ribcage. The shoulder-to-forearm vise creates far more compression than arm squeeze alone.
 
 ### 4. Losing hook control or body triangle while focusing on the choke entry
 
@@ -360,13 +360,13 @@ Attacking with the Short Choke from Gift Wrap leverages the position's fundament
 Partner holds Gift Wrap bottom position cooperatively. Practice threading the forearm under the chin from both sides, focusing on wrist blade angle and carotid targeting. No compression applied. Repeat 20 times per side per session.
 
 **Phase 2: Shoulder Pressure Integration** - Combining forearm placement with shoulder-driven finishing pressure
-With forearm already seated, practice driving shoulder into the back of the head while pulling elbow tight. Partner provides verbal feedback on pressure location. Apply at 30-50% intensity to develop feel for bilateral compression without risk.
+With forearm already seated, practice lowering the shoulder slowly against the back of the head while pulling the elbow tight. Partner provides verbal feedback on pressure location. Apply at 30-50% intensity to develop feel for bilateral compression without risk. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 3: Entry Against Resistance** - Threading the forearm against progressive one-handed defense
-Partner defends the choke entry with their free hand at 50-75% resistance while maintaining Gift Wrap bottom position. Attacker practices timing entries to coincide with defensive hand repositioning. Develop the swim and re-angle techniques for bypassing wrist grips.
+Partner defends the choke entry with their free hand at 50-75% resistance while maintaining Gift Wrap bottom position. Attacker practices timing entries to coincide with defensive hand repositioning. Develop the swim and re-angle techniques for bypassing wrist grips. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 4: Full Sequence Live Drilling** - Executing the complete choke from Gift Wrap establishment through finish
-Start from standard back control. Attacker must establish Gift Wrap, then complete the short choke against full defensive resistance. Partner uses all available escapes. Develop the ability to chain between choke attempts and positional maintenance under realistic conditions.
+Start from standard back control. Attacker must establish Gift Wrap, then complete the short choke against full defensive resistance. Partner uses all available escapes. Develop the ability to chain between choke attempts and positional maintenance under realistic conditions. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

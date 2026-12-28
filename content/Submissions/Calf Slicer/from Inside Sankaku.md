@@ -204,7 +204,7 @@ The technique carries particular strategic value in competition because opponent
 
 - Chain the calf slicer with heel hook attempts to create genuine dilemmas where defending one attack exposes the other
 
-- Apply pressure gradually in training — the slicer can tear the calf before pain gives a warning
+- Apply pressure gradually, always — the slicer can tear the calf before pain gives a warning
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -222,7 +222,7 @@ The technique carries particular strategic value in competition because opponent
 
 - **Extend Hips and Pull Ankle**: Drive your hips forward into the entanglement while simultaneously pulling the opponent's ankle towa...
 
-- **Apply Controlled Finishing Pressure**: Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and post...
+- **Apply Controlled Finishing Pressure**: Arch your back slightly and press your hips on slowly. Control the finish speed carefully — this sub...
 
 
 ### Common Mistakes
@@ -230,15 +230,15 @@ The technique carries particular strategic value in competition because opponent
 
 - **Placing shin too high on the thigh instead of directly in the knee crease**
   - Consequence: Compression force dissipates into the thick quadriceps and hamstring muscles, producing minimal pain and no submission threat despite appearing to be in the correct position
-  - Correction: Slide your shin down until the bony edge of your tibia sits precisely in the popliteal fossa — the soft tissue fold directly behind the knee joint where bone contacts nerves and blood vessels
+  - Correction: Slide your shin down until the bony edge of your tibia sits precisely in the popliteal fossa — the soft tissue fold directly behind the knee joint
 
 - **Losing ankle control before the compression is fully established**
   - Consequence: Opponent retracts their leg and escapes the compression entirely, often recovering to a neutral defensive position within the entanglement
   - Correction: Secure a firm two-on-one grip on the ankle before initiating any hip extension. Tuck the foot into your armpit and clasp your hands together for maximum grip security
 
-- **Applying compression explosively or jerking the pressure in training**
+- **Applying compression explosively or jerking the pressure**
   - Consequence: Risk of serious calf muscle tear, posterior cruciate ligament damage, or Achilles tendon injury before your partner has time to recognize and signal a tap
-  - Correction: Build pressure over 5-7 seconds minimum in training, using gradual steady force. Allow your partner adequate time to feel the compression developing and tap safely
+  - Correction: Build pressure over 5-7 seconds minimum, in competition too, using gradual steady force, and stop at the first firm resistance. Allow your partner adequate time to feel the compression developing and tap safely
 
 
 </section>
@@ -260,7 +260,7 @@ The technique carries particular strategic value in competition because opponent
 
 - Tap early and without hesitation when the compression is locked — this submission causes structural damage faster than most practitioners expect
 
-- Create space by driving your hips away from the attacker to reduce compression force and open extraction opportunities
+- Before your ankle is held, create space by driving your hips away from the attacker to open extraction opportunities
 
 - Avoid panicking into explosive movements that can accelerate injury when the submission is partially or fully locked
 
@@ -282,11 +282,11 @@ The technique carries particular strategic value in competition because opponent
 ### Escape Paths
 
 
-- Retract and bend the trapped leg sharply before the shin threads behind the knee, then work standard inside sankaku hip escape protocols to extract from the entanglement
+- Straighten the trapped leg and pull it back with the heel hidden, before the shin threads behind the knee, then work standard inside sankaku hip escape protocols to extract from the entanglement
 
-- Hand-fight the attacking shin out of the knee crease while pumping hips backward to create extraction distance, combining upper and lower body defensive movements
+- Before your ankle is held, hand-fight the attacking shin out of the knee crease while pumping hips backward to create extraction distance, combining upper and lower body defensive movements
 
-- Roll away from the attacker to change the compression vector, transitioning toward guard recovery or standing position during the scramble
+- Before your ankle is held, roll away from the attacker, transitioning toward guard recovery or standing position during the scramble
 
 
 </section>
@@ -303,7 +303,7 @@ The technique carries particular strategic value in competition because opponent
 **Calf Slicer from Failed Boot Defense**: When the opponent boots their foot free to escape the heel hook but you maintain control of the ankle, immediately thread your shin behind the knee crease before they can retract fully. The boot motion creates the space needed for shin placement. (When to use: When the opponent successfully frees their heel but you retain ankle control during the transition)
 
 
-**Rolling Calf Slicer Follow**: When the opponent attempts a rolling escape from inside sankaku, follow the roll while maintaining figure-four control and thread the shin during the scramble. The rolling motion often opens the knee crease as the opponent's leg straightens during rotation. (When to use: When the opponent commits to a Granby roll or rolling escape and you can maintain leg entanglement through the transition)
+**Rolling Calf Slicer Follow**: When the opponent attempts a rolling escape from inside sankaku, follow the roll while maintaining figure-four control and thread the shin during the scramble. Take only the position during the roll, and press only when you both lie still. The rolling motion often opens the knee crease as the opponent's leg straightens during rotation. (When to use: When the opponent commits to a Granby roll or rolling escape and you can maintain leg entanglement through the transition)
 
 
 

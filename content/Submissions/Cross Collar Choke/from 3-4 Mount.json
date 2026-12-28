@@ -41,7 +41,7 @@
         "recovery_time": "3-7 days"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum application time in training",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum application time",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any verbal signal)",
       "Physical hand tap on partner's body or mat",
@@ -57,7 +57,7 @@
     "training_restrictions": [
       "Never apply full choking pressure during initial learning phases - focus on grip mechanics first",
       "Never hold the choke past the tap signal under any circumstances",
-      "Never use competition speed or intensity in basic drilling",
+      "Never finish fast, neither in drilling nor in competition",
       "Never practice on partners with neck or circulation issues without instructor supervision",
       "Always ensure partner has clear access to tap with hands or feet"
     ]
@@ -124,7 +124,7 @@
   "attacker": {
     "name": "from 3-4 Mount Attacker",
     "description": "With one leg posted in 3-4 Mount, you can give both hands to the Cross Collar Choke. Never move that leg while gripping, and drop your elbows to finish.",
-    "overview": "Attacking with the cross collar choke from 3-4 mount requires systematic grip insertion combined with precise weight management. The posted leg provides a stable base that allows aggressive collar work without sacrificing mount position. Success depends on establishing the first grip deep enough to serve as an anchor, then using weight shifts and pressure changes to create the opening for the second grip. The finishing sequence uses elbow retraction and chest-to-face pressure to compress the carotid arteries, with the 3-4 mount's asymmetric base providing resistance against late-stage bridge escapes. The key tactical advantage is that both hands can commit to collar work while the posted leg maintains defensive base, a luxury unavailable in standard mount.",
+    "overview": "Attacking with the cross collar choke from 3-4 mount requires systematic grip insertion combined with precise weight management. The posted leg provides a stable base that allows aggressive collar work without sacrificing mount position. Success depends on establishing the first grip deep enough to serve as an anchor, then using weight shifts and pressure changes to create the opening for the second grip. The finishing sequence uses elbow retraction and weight brought slowly forward to compress the carotid arteries, with the 3-4 mount's asymmetric base providing resistance against late-stage bridge escapes. The key tactical advantage is that both hands can commit to collar work while the posted leg maintains defensive base, a luxury unavailable in standard mount.",
     "key_principles": [
       "Grip depth determines everything: four fingers past the first knuckle into the collar is the minimum for a competition-finishing grip",
       "The posted leg is your insurance against sweeps - never lift or reposition it during the grip insertion phase",
@@ -156,7 +156,7 @@
       {
         "step_number": 3,
         "action": "Consolidate first grip and control",
-        "description": "Once the first grip is set deep, pull the collar tight across their throat to remove all slack from the material. Use your gripping arm's elbow to pin their bicep or shoulder, reducing their ability to frame. Adjust weight slightly forward to compensate for the hand position shift.",
+        "description": "Once the first grip is set deep, pull the collar close around the side of their neck, not across the throat, to remove the slack. Use your gripping arm's elbow to pin their bicep or shoulder, reducing their ability to frame. Adjust weight slightly forward to compensate for the hand position shift.",
         "timing": "3-5 seconds to remove slack and settle"
       },
       {
@@ -174,7 +174,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "Drop your elbows toward the mat while expanding your chest outward and bringing your weight slowly forward, not onto their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
+        "description": "Drop your elbows toward the mat while expanding your chest outward and bringing your weight slowly forward, not onto their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application. Once both sides of the neck are closed, add nothing.",
         "timing": "3-5 seconds of progressive squeeze"
       },
       {
@@ -206,7 +206,7 @@
       {
         "counter": "Turn away and give up the back to escape the choke pressure entirely",
         "effectiveness": "Low",
-        "your_response": "Transition immediately to seat belt control or technical mount; maintain collar grips through the turn for a potential bow and arrow choke from back control",
+        "your_response": "Transition immediately to seat belt control or technical mount; keep the collar grips through the turn without pulling on them for a potential bow and arrow choke from back control",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -224,7 +224,7 @@
       {
         "error": "Sitting upright during the finishing sequence instead of driving weight forward",
         "consequence": "Creates space for the opponent to bridge, reduces choking leverage through poor angle, and elevates center of gravity making sweeps easier",
-        "correction": "Drop your chest toward the opponent's face during the finish, keeping elbows tight to your body and weight driving forward and down through their sternum"
+        "correction": "Lower your chest during the finish, not onto their face, keeping elbows tight to your body and bringing your weight slowly forward"
       },
       {
         "error": "Rushing the second grip insertion without consolidating the first grip",
@@ -239,7 +239,7 @@
       {
         "error": "Neglecting head position and allowing the opponent to tuck their chin toward you",
         "consequence": "Chin tuck blocks collar access for the second grip, turns a blood choke into an ineffective jaw crank, and dramatically reduces finishing percentage",
-        "correction": "Use forehead pressure against their jaw to turn the chin away before inserting grips; maintain head pressure against the jaw throughout the entire finishing sequence"
+        "correction": "Use forehead pressure against their jaw to turn the chin away before inserting grips; take your head off the jaw before you close the choke"
       }
     ],
     "training_progressions": [
@@ -256,17 +256,17 @@
       {
         "phase": "Defensive Recognition and Counter-Counters",
         "focus": "Reading and defeating common grip defenses",
-        "description": "Partner applies specific defenses at 50% resistance: two-on-one grip strips, bridging during second grip, bicep frames, and chin tuck. Attacker practices identifying each defense type and applying the appropriate counter. Cycle through all defense types in random order."
+        "description": "Partner applies specific defenses at 50% resistance: two-on-one grip strips, bridging during second grip, bicep frames, and chin tuck. Attacker practices identifying each defense type and applying the appropriate counter. Cycle through all defense types in random order. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Live Application Positional Sparring",
         "focus": "Executing the choke under realistic resistance",
-        "description": "Start from 3-4 mount against progressive resistance building from 50% to full resistance across rounds. Attacker has 3 minutes to achieve the choke or transition to other submissions. Track success rate across rounds to identify weak points in the attack chain."
+        "description": "Start from 3-4 mount against progressive resistance building from 50% to full resistance across rounds. Attacker has 3 minutes to achieve the choke or transition to other submissions. Track success rate across rounds to identify weak points in the attack chain. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Submission Chain Integration",
         "focus": "Using the choke threat to open secondary attacks",
-        "description": "Practice the cross collar choke as the primary threat while transitioning to armbars, Americanas, and mounted triangles when defenses create openings. Develop the ability to flow between submissions based on defensive reactions without abandoning mount position."
+        "description": "Practice the cross collar choke as the primary threat while transitioning to armbars, Americanas, and mounted triangles when defenses create openings. Develop the ability to flow between submissions based on defensive reactions without abandoning mount position. Take the arm locks only to the grip, or press them slowly to the first firm resistance."
       }
     ],
     "flashcards": [
@@ -317,7 +317,7 @@
       },
       {
         "question": "Both collar grips are deep but they bridge into your posted leg - how do you keep the choke?",
-        "answer": "Ride the bridge by shifting your weight in the same direction while maintaining collar tension. Use the momentum of their bridge to walk your hips higher on their chest, which actually improves your finishing angle. Keep your elbows tight and drive them toward the mat as the opponent settles from the bridge. The post-bridge moment when they return flat is the highest-percentage finishing window because they have expended energy and momentarily relaxed their defensive structure.",
+        "answer": "Ride the bridge by shifting your weight in the same direction, with both grips closed and without pulling on them: the bridge tightens the collar by itself. Walk your hips higher on their chest and keep your elbows tight. When they lie flat again, close the choke slowly by lowering your elbows toward the mat, and hold once both sides of the neck are closed.",
         "safety_critical": false,
         "answer_line": "Ride bridge, raise hips",
         "distractors": {
@@ -332,9 +332,9 @@
       },
       {
         "question": "In 3-4 mount, what shows the cross collar choke is on the carotids and not the trachea?",
-        "answer": "A properly applied blood choke causes the opponent's face to flush red or purple within seconds, their movements become sluggish, and they may not feel immediate sharp pain. An airway choke, by contrast, causes coughing, gagging, and immediate sharp pain in the throat. If the opponent is making choking or gagging sounds, the wrists are too centered on the trachea rather than positioned on the carotid triangles on either side of the neck. Adjust wrist angle laterally to correct.",
+        "answer": "Your wrists lie at both sides of the neck, with nothing hard in front of them, and the opponent neither coughs nor gags. Do not wait for a red face or sluggish movements: that is the moment before somebody passes out. An airway choke, by contrast, causes coughing, gagging, and immediate sharp pain in the throat. If the opponent is making choking or gagging sounds, the wrists are too centered on the trachea rather than positioned on the carotid triangles on either side of the neck. Adjust wrist angle laterally to correct.",
         "safety_critical": true,
-        "answer_line": "Face flushes red, no sharp pain",
+        "answer_line": "Both sides pressed, no coughing",
         "distractors": {
           "plausible": [
             "Wrists press the center windpipe",
@@ -347,7 +347,7 @@
       },
       {
         "question": "From 3-4 mount your second hand cannot pass their chin tuck - what adjustment do you make?",
-        "answer": "Drive your forehead or temple into the side of their jaw, using head pressure to rotate their chin away from the collar you are targeting. Simultaneously use your first grip to pull the collar across their neck, tightening the material and creating a crease that your second hand can follow into the collar. If chin tuck persists, drive your elbow into the gap between their chin and chest to wedge their jaw open before inserting the second grip along the exposed collar line.",
+        "answer": "Drive your forehead or temple into the side of their jaw, using head pressure to rotate their chin away from the collar you are targeting. Simultaneously use your first grip to pull the collar across their neck, tightening the material and creating a crease that your second hand can follow into the collar. If the chin tuck persists, do not force it: go to the arms, and take the second grip when their hands move.",
         "safety_critical": false,
         "answer_line": "Head pressure turns chin away",
         "distractors": {
@@ -452,7 +452,7 @@
       "Keep elbows tight to your body to maintain structural frames that prevent the attacker from closing distance to the neck",
       "Protect your neck by tucking your chin to your chest and maintaining at least one hand near the collar line at all times",
       "Time escape attempts to the moment the attacker reaches for the second grip, when their posting ability is most compromised",
-      "Bridge toward the posted leg side when the attacker commits both hands to collar work, exploiting the reduced base stability",
+      "Bridge toward the posted leg side when the attacker reaches for the second grip and not after it is set, exploiting the reduced base stability",
       "Never extend arms fully against the mounted opponent as this creates armbar and Americana vulnerabilities"
     ],
     "recognition_cues": [
@@ -474,7 +474,7 @@
         "when_to_use": "The moment the attacker reaches for the second collar with their free hand, eliminating their ability to post against the bridge",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Full reversal to guard position or top position, completely neutralizing the choke threat",
-        "risk": "If the bridge fails, you have expended significant energy and the attacker may consolidate both grips during your recovery"
+        "risk": "If the bridge fails, you have expended significant energy and the attacker may consolidate both grips during your recovery. Once both grips are set, a bridge tightens the collar: do not bridge, and tap once both sides of your neck are pressed."
       },
       {
         "action": "Frame on biceps and shrimp escape toward the lighter side to create distance and recover guard",
@@ -488,17 +488,17 @@
         "when_to_use": "As a continuous defense throughout the choke attempt, particularly when the attacker uses head pressure to expose the collar",
         "targets_outcome": "3-4 Mount/Top",
         "if_successful": "Attacker cannot complete the choke and may abandon the attempt or switch to a different submission",
-        "risk": "Passive defense that does not improve position; attacker may switch to arm attacks while you focus on neck protection"
+        "risk": "Passive defense that does not improve position; attacker may switch to arm attacks while you focus on neck protection. Once both sides of your neck are pressed, tap."
       }
     ],
     "escape_paths": [
-      "Bridge toward posted leg side when attacker commits both hands to collar grips, driving through to achieve full reversal to closed guard",
+      "Bridge toward posted leg side when the attacker reaches for the second grip, before it is set, driving through to achieve full reversal to closed guard",
       "Elbow escape toward the lighter side during grip transitions, inserting knee shield to recover half guard before the choke is fully set"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Execute a well-timed bridge and roll when the attacker commits both hands to collar work, exploiting the reduced posting ability to achieve a full reversal to closed guard"
+        "how": "Execute a well-timed bridge and roll when the attacker reaches for the second grip, before it is set, exploiting the reduced posting ability to achieve a full reversal to closed guard"
       }
     ],
     "common_errors": [
@@ -510,12 +510,12 @@
       {
         "error": "Waiting until both collar grips are set before attempting any defensive action",
         "consequence": "Once both collar grips are consolidated and deep, stripping them becomes nearly impossible; the choke will likely finish within seconds before any escape succeeds",
-        "correction": "Begin defensive action immediately when you feel the first hand entering the collar; the window for effective prevention closes rapidly after the first grip is set deep"
+        "correction": "Begin defensive action immediately when you feel the first hand entering the collar; the window for effective prevention closes rapidly after the first grip is set deep. Once both sides of your neck are pressed, tap."
       },
       {
         "error": "Panicking and bridging directly upward when the choke pressure begins",
         "consequence": "Straight upward bridges from mount are easily absorbed; the energy expenditure accelerates the choke's effectiveness by increasing blood pressure and oxygen demand",
-        "correction": "Bridge at a 45-degree angle toward the posted leg side, targeting the weakest point of the attacker's base; combine the bridge with a turn toward the lighter side"
+        "correction": "Bridge earlier, while they reach for the second grip, at a 45-degree angle toward the posted leg side, targeting the weakest point of the attacker's base; combine the bridge with a turn toward the lighter side. When the choke pressure is on, do not bridge: once both sides of your neck are pressed, tap."
       },
       {
         "error": "Neglecting chin position and allowing the chin to be turned away from the incoming second grip",
@@ -556,7 +556,7 @@
       },
       {
         "question": "What defensive actions are available at each stage of the cross collar choke setup?",
-        "answer": "Before the first grip: maintain collar control with both hands, keep elbows tight, and use frames to prevent collar access. During first grip insertion: immediately apply two-on-one grip stripping with bent arms. Between first and second grip: bridge toward the posted leg side to exploit compromised base, or shrimp to create escape angle. After both grips are set: tuck chin hard, bridge and roll as a desperation attempt, or tap if the choke is locked. Defensive effectiveness drops dramatically at each stage, making early prevention essential.",
+        "answer": "Before the first grip: maintain collar control with both hands, keep elbows tight, and use frames to prevent collar access. During first grip insertion: immediately apply two-on-one grip stripping with bent arms. Between first and second grip: bridge toward the posted leg side to exploit compromised base, or shrimp to create escape angle. After both grips are set: tuck the chin and do not bridge, because it tightens the collar; once both sides of your neck are pressed, tap. Defensive effectiveness drops dramatically at each stage, making early prevention essential.",
         "safety_critical": false,
         "answer_line": "Defend by stage, strip grips early",
         "distractors": {
@@ -594,17 +594,17 @@
       {
         "phase": "Escape Timing Development",
         "focus": "Identifying and exploiting the second-grip window for bridges",
-        "description": "Partner establishes first collar grip and pauses before attempting the second. Defender practices the bridge toward the posted leg side during the second grip insertion at 50% resistance. Focus on timing the bridge to the exact moment the free hand leaves the mat for the collar."
+        "description": "Partner establishes first collar grip and pauses before attempting the second. Defender practices the bridge toward the posted leg side during the second grip insertion at 50% resistance. Focus on timing the bridge to the exact moment the free hand leaves the mat for the collar. Your partner holds the first grip without pulling while you bridge."
       },
       {
         "phase": "Progressive Resistance Defense",
         "focus": "Applying all defensive tools against increasing intensity",
-        "description": "Start with 25% resistance and build to 75% across rounds. Partner attempts the full cross collar choke sequence while defender uses all available defenses: grip stripping, bridging, framing, and chin tuck. Track which defense stage most frequently fails to identify training priorities."
+        "description": "Start with 25% resistance and build to 75% across rounds. Partner attempts the full cross collar choke sequence while defender uses all available defenses: grip stripping, bridging, framing, and chin tuck. Track which defense stage most frequently fails to identify training priorities. Tap as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Competition Simulation Sparring",
         "focus": "Defending under realistic pressure with mixed attacks",
-        "description": "Full resistance positional sparring from 3-4 mount bottom. Bottom player scores for successful escapes, top player scores for submission or position advancement. Two-minute rounds with the choke as a genuine threat combined with other attacks to simulate competition pressure."
+        "description": "Full resistance positional sparring from 3-4 mount bottom. Bottom player scores for successful escapes, top player scores for submission or position advancement. Two-minute rounds with the choke as a genuine threat combined with other attacks to simulate competition pressure. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

@@ -105,7 +105,7 @@ description: "From Saddle, the Estima Lock catches a foot flexed to escape your 
 
 The Estima Lock from Saddle exploits the secure leg entanglement of the Saddle position to attack the foot and ankle through forced dorsiflexion. Unlike standalone Estima Lock attempts from open guard positions, the Saddle provides a structural base of leg control that prevents the opponent from simply retracting their foot, making this one of the highest-percentage Estima Lock entries available. The position naturally creates the submission opportunity when the opponent defends heel hook attempts by hiding their heel and rotating their knee inward, exposing the dorsal surface of the foot to capture.
 
-The finishing mechanics involve trapping the opponent's foot tightly in the crook of your elbow and armpit while maintaining the Saddle leg entanglement throughout. Pressure is generated primarily through back extension and lat engagement rather than isolated arm strength. This body-mechanics-driven approach allows smaller practitioners to generate significant breaking force on the tarsometatarsal joint complex and ankle ligaments. The submission functions as a natural complement to heel hook attacks from Saddle, creating a submission dilemma where defending one threat directly exposes the other.
+The finishing mechanics involve trapping the opponent's foot tightly in the crook of your elbow and armpit while maintaining the Saddle leg entanglement throughout. Pressure is generated primarily through back extension and lat engagement rather than isolated arm strength. This body-mechanics-driven approach allows smaller practitioners to finish with slow, steady pressure on the tarsometatarsal joint complex and ankle ligaments. The submission functions as a natural complement to heel hook attacks from Saddle, creating a submission dilemma where defending one threat directly exposes the other.
 
 Strategically, the Estima Lock from Saddle occupies a critical role in modern leg lock systems as the secondary attack that punishes heel hook defense. Practitioners who develop proficiency with both the heel hook and Estima Lock from this position become exponentially more dangerous, as the opponent faces a genuine two-threat problem with no safe defensive resting position. The technique demands careful attention to safety protocols given how rapidly foot and ankle damage can occur, particularly at the Lisfranc joint where injury consequences are severe and recovery times are prolonged.
 
@@ -197,7 +197,7 @@ Strategically, the Estima Lock from Saddle occupies a critical role in modern le
 
 - **Confirm Saddle control**: Verify your Saddle leg entanglement is secure with perpendicular alignment, active hip pressure into...
 
-- **Threaten heel hook**: Attack the inside heel hook with genuine intent to force the opponent into heel-hiding defense. Reac...
+- **Threaten heel hook**: Take the inside heel hook grip in earnest, without turning the heel, to force the opponent into heel...
 
 - **Recognize foot exposure**: As the opponent rotates their knee inward and flexes their ankle to hide the heel, the dorsal surfac...
 
@@ -218,7 +218,7 @@ Strategically, the Estima Lock from Saddle occupies a critical role in modern le
   - Correction: Keep legs actively engaged in the Saddle configuration throughout the entire transition. Only your arms change position—your lower body control remains constant.
 
 - **Using isolated arm strength to generate finishing pressure instead of back extension**
-  - Consequence: Insufficient breaking force that fatigues your arms quickly, allowing the opponent to outlast the attempt and eventually escape
+  - Consequence: Too little pressure, and your arms tire quickly, allowing the opponent to outlast the attempt and eventually escape
   - Correction: Generate pressure through back extension and lat engagement. Your body weight and posterior chain muscles provide far more sustainable force than your arms alone.
 
 - **Leaving space between the foot and armpit when closing the trap**
@@ -271,7 +271,7 @@ Strategically, the Estima Lock from Saddle occupies a critical role in modern le
 
 - Frame on attacker's hip with free leg to create distance, then extract trapped leg through systematic Saddle escape
 
-- Counter-sweep during attacker's compromised base to reverse position entirely
+- Before the foot is caught, counter-sweep during attacker's compromised base to reverse position entirely
 
 
 </section>
@@ -288,7 +288,7 @@ Strategically, the Estima Lock from Saddle occupies a critical role in modern le
 **Direct Estima Lock Entry**: Bypass the heel hook entirely and attack the Estima Lock as the primary submission when the opponent's foot orientation already presents the dorsal surface. Reach over the top of the foot with your near-side arm, seat the foot in your armpit, and close the elbow before the opponent recognizes the threat. This works best against opponents who preemptively hide the heel upon entering Saddle. (When to use: Against opponents who immediately hide heel upon Saddle entry, presenting the foot before you even threaten heel hook)
 
 
-**Toe-Controlled Estima Lock**: After capturing the foot in the armpit, use your free hand to grip the opponent's toes and curl them toward the shin, amplifying dorsiflexion pressure on the midfoot. This variation generates more focused pressure on the Lisfranc joint complex and reduces the opponent's ability to rotate the foot within the armpit trap to relieve pressure. (When to use: When the opponent has flexible ankles or manages to partially rotate the foot within the standard armpit grip)
+**Toe-Controlled Estima Lock**: After capturing the foot in the armpit, use your free hand to hold the opponent's toes still, so that they cannot rotate the foot within the armpit trap to relieve pressure. Do not pull on the toes: the hand would add its force to the back extension on the Lisfranc joint complex, which gives almost no warning. (When to use: When the opponent has flexible ankles or manages to partially rotate the foot within the standard armpit grip)
 
 
 

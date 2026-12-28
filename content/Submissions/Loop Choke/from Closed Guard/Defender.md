@@ -191,7 +191,7 @@ description: "Defending the Loop Choke from Closed Guard means keeping upright i
 
 Defending the Loop Choke from Closed Guard requires early recognition and disciplined collar defense from the top player, because once the deep collar grip is established and the turning motion begins, escape becomes extremely difficult. The defender faces a compounding challenge: they must maintain posture and work toward opening the guard while simultaneously preventing the bottom player from inserting a deep cross-collar grip. Every moment spent with broken posture gives the attacker another opportunity to feed the collar grip deeper. The turning motion that creates the loop happens quickly, and once the collar begins wrapping around the neck, the self-tightening nature of the choke means that resistance accelerates the compression rather than alleviating it.
 
-The key to survival lies in prevention during the grip-setting phase rather than escape once the choke is locked. Defenders must prioritize maintaining upright posture, actively fighting any hand that reaches toward their collar, and keeping their chin tucked to block grip insertion. When the collar grip is established despite these defenses, the defender's window narrows to stripping the grip before the guard opens and the turn begins. If the turn is already initiated, the defender must drive their weight forward to prevent the rotation from completing, or posture explosively upward to create space and strip the collar grip from a position of structural strength.
+The key to survival lies in prevention during the grip-setting phase rather than escape once the choke is locked. Defenders must prioritize maintaining upright posture, actively fighting any hand that reaches toward their collar, and keeping their chin tucked to block grip insertion. When the collar grip is established despite these defenses, the defender's window narrows to stripping the grip before the guard opens and the turn begins. If the turn is already initiated, the defender must drive their weight forward to prevent the rotation from completing, and never pull up or back, because distance tightens the loop. Once both sides of the neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
@@ -272,28 +272,28 @@ The key to survival lies in prevention during the grip-setting phase rather than
 - **When to use**: As soon as you feel fingers entering your collar - this is the highest percentage defense because it prevents the choke from forming entirely
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Attacker must restart their grip sequence and re-break your posture, giving you time to re-establish defensive posture and work toward guard opening
-- **Risk**: Posturing up in closed guard requires lifting against the opponent's leg control, and failed posture attempts waste energy
+- **Risk**: Posturing up in closed guard requires lifting against the opponent's leg control, and failed posture attempts waste energy. Once the loop begins to close, do not pull up or back.
 
 ### 2. Stand up from closed guard to break the guard and create maximum distance from the collar grip threat
 
 - **When to use**: When you feel the collar grip being established but the guard is still closed - standing breaks the guard open and puts you at a distance where the turn cannot be executed
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Guard opens and you begin passing from a standing position where the loop choke is nearly impossible to execute due to distance and angle
-- **Risk**: Standing in closed guard requires technical precision and the opponent may use the movement to deepen the collar grip or transition to a different attack
+- **Risk**: Standing in closed guard requires technical precision and the opponent may use the movement to deepen the collar grip or transition to a different attack. Once the loop begins to close, do not stand up: distance tightens it.
 
 ### 3. Drive your weight forward and sprawl to flatten the opponent, preventing the hip escape and turning motion needed for the loop
 
 - **When to use**: When the collar grip is established and the opponent begins opening their guard to turn - forward pressure removes the space needed for rotation
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Opponent cannot execute the turning motion and must either abandon the loop choke attempt or try to re-establish guard with the collar grip still in place
-- **Risk**: Driving forward into a collar grip can help the opponent transition to a standard cross collar choke finish if you do not address the grip
+- **Risk**: Driving forward into a collar grip can help the opponent transition to a standard cross collar choke finish if you do not address the grip. If both sides of your neck are pressed, tap.
 
 ### 4. Circle your head toward the collar-grip side and pressure the opponent's arm to the mat to neutralize the grip angle
 
 - **When to use**: When you feel the turn beginning but the loop is not yet tight - circling toward the grip side reduces the wrapping angle and loosens the collar configuration
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: The loop angle is neutralized and the collar loosens, allowing you to work on stripping the grip and recovering standard guard top position
-- **Risk**: Moving your head toward the grip side requires careful timing and may temporarily increase collar pressure before relieving it
+- **Risk**: Moving your head toward the grip side requires careful timing and may temporarily increase collar pressure before relieving it. If both sides of your neck are pressed, tap.
 
 
 
@@ -307,7 +307,7 @@ The key to survival lies in prevention during the grip-setting phase rather than
 
 - Strip the cross-collar grip using two-on-one control on the opponent's wrist, then immediately drive posture upward and begin working to open the guard before the grip can be re-established
 - Stand up explosively from closed guard when feeling the initial collar grip insertion, using the standing motion to break the guard open and create enough distance to make the turning motion impossible
-- Drive weight forward and walk your knees toward the opponent's hips to flatten them, then use the stacking pressure to strip the collar grip while their mobility is compromised by your weight
+- Before the loop closes, drive weight forward and walk your knees toward the opponent's hips to flatten them, then use the stacking pressure to strip the collar grip while their mobility is compromised by your weight
 
 
 </section>
@@ -354,7 +354,7 @@ Strip the deep collar grip early using two-on-one grip breaking before the turn 
 ### 4. Pulling backward away from the opponent when feeling the loop tighten around the neck
 
 - **Consequence**: Pulling away from a loop choke actively tightens the self-constricting collar loop, accelerating the choking pressure and hastening unconsciousness rather than creating escape space
-- **Correction**: Move toward the opponent, not away from them. Drive your weight forward and circle toward the collar grip side to create slack in the loop. The counterintuitive forward movement reduces the tension in the collar wrap.
+- **Correction**: Move toward the opponent, not away from them. Drive your weight forward and circle toward the collar grip side to create slack in the loop. The counterintuitive forward movement reduces the tension in the collar wrap. If both sides of your neck are pressed, tap.
 
 ### 5. Attempting to fight the choke after the loop is fully locked with the turn completed and both grips established
 
@@ -381,7 +381,7 @@ Partner establishes the deep collar grip from closed guard but does not apply th
 Partner has the collar grip established and attempts the full turning motion at controlled speed. Practice driving weight forward to prevent the hip escape, walking knees forward to pin their hips, and circling toward the grip side to neutralize the loop angle. Partner applies light finishing pressure when the turn succeeds and lets go at once at the tap. Build the ability to distinguish between preventable turns and locked chokes requiring a tap.
 
 **Phase 4: Live Defensive Sparring from Closed Guard Top** - Defending the loop choke under full resistance while working toward guard opening and passing
-Start in closed guard top against a partner hunting the loop choke along with other closed guard attacks. Balance guard opening attempts with collar defense, maintaining awareness of the loop choke threat throughout your passing sequence. Partner uses full resistance and chains the loop choke with hip bump sweeps, cross collar chokes, and guillotine threats. Track how often you prevent the grip versus how often the choke reaches the turning phase.
+Start in closed guard top against a partner hunting the loop choke along with other closed guard attacks. Balance guard opening attempts with collar defense, maintaining awareness of the loop choke threat throughout your passing sequence. Partner uses full resistance and chains the loop choke with hip bump sweeps, cross collar chokes, and guillotine threats. Track how often you prevent the grip versus how often the choke reaches the turning phase. Tap as soon as both sides of your neck are pressed.
 
 
 

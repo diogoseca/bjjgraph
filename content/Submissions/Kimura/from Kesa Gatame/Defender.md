@@ -69,7 +69,7 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
       "name": "Kesa Gatame, Kimura figure-four set: what do you do to stop rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe."
+        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. Before the arm turns: turn into opponent to reduce available rotational range. Once the arm turns and you cannot stop it: tap immediately, as defensive options are exhausted and injury risk becomes severe."
       }
     },
     {
@@ -164,7 +164,7 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
 
 <section id="overview" class="content-section">
 
-Defending the Kimura from Kesa Gatame requires recognizing the grip transition early—the moment the opponent releases head control to grab your wrist signals the attack. Your primary defense window occurs during this grip change when positional control is temporarily weakened. Keeping your elbow tight to your body and gripping your own belt, pants, or opposite arm prevents the figure-four from being established. If the grip is already locked, you must address the rotation by turning into your opponent and fighting to straighten your arm before the shoulder reaches its rotational limit. Understanding when to defend and when to tap is critical—the Kimura attacks the shoulder joint which can sustain catastrophic damage extremely quickly once the structural limit is reached.
+Defending the Kimura from Kesa Gatame requires recognizing the grip transition early—the moment the opponent releases head control to grab your wrist signals the attack. Your primary defense window occurs during this grip change when positional control is temporarily weakened. Keeping your elbow tight to your body and gripping your own belt, pants, or opposite arm prevents the figure-four from being established. If the grip is already locked, you have one try before the arm turns: turn into your opponent. If it turns and you cannot stop it, tap. Understanding when to defend and when to tap is critical—the Kimura attacks the shoulder joint which can sustain catastrophic damage extremely quickly once the structural limit is reached.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
@@ -263,8 +263,8 @@ Defending the Kimura from Kesa Gatame requires recognizing the grip transition e
 <p class="section-subtitle">How do you escape Kimura from Kesa Gatame?</p>
 
 - Bridge and turn into opponent when head control is released during grip transition, recovering to half guard or closed guard
-- Break defensive grip anchor and shrimp away to recover guard before rotation reaches dangerous range
-- Turn face-down toward opponent during early rotation phase to relieve shoulder pressure and work toward turtle position
+- Before the figure-four is closed, shrimp your hips out and recover guard while your hands stay clasped
+- Before the arm turns, turn face-down toward opponent and work toward turtle position; if it turns and you cannot stop it, tap
 
 
 </section>

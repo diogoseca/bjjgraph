@@ -164,7 +164,7 @@ Practitioners who develop this technique gain a powerful addition to their side 
 
 - Opponent escape attempts create opportunities - turning deepens the collar, shrimping exposes the neck angle
 
-- The loop configuration creates a self-tightening mechanism where resistance accelerates compression
+- The loop tightens by itself when the opponent moves or resists: pull nothing while they move, and close it slowly
 
 - Hip control must be maintained throughout setup to prevent guard recovery before the choke is established
 
@@ -224,7 +224,7 @@ Practitioners who develop this technique gain a powerful addition to their side 
 
 - Keep chin tucked and near-side hand actively defending the collar opening to physically block grip insertion attempts
 
-- Strip the secondary lapel grip immediately if the deep collar grip is already established—the loop cannot form without both grips
+- Strip the secondary lapel grip immediately if the deep collar grip is already established—the loop cannot form without both grips. Once it has closed on both sides of your neck, tap
 
 - Time bridge and shrimp escapes to the moment the attacker releases hip control to reach for the lapel grip
 
@@ -268,7 +268,7 @@ Practitioners who develop this technique gain a powerful addition to their side 
 **Crossface-to-Collar Standard Setup**: The fundamental entry where the attacker seamlessly converts the crossface grip into a deep far-collar penetration while maintaining constant neck pressure. The free hand then secures the near lapel to create the loop configuration before sprawling to finish. This is the highest-percentage entry because the transition from control to submission is nearly invisible. (When to use: Use as the default entry when you have established stable side control with a solid crossface and the opponent's collar is accessible.)
 
 
-**Escape Counter Loop Choke**: Set up the loop choke reactively when the bottom player attempts to turn into you or shrimp away. Their turning motion naturally deepens any existing collar grip, while their shrimping stretches the collar tight across the neck. Secure the collar grip as they begin their escape, then use their own movement to accelerate the choking mechanism. (When to use: Effective against active escape artists who constantly turn and shrimp from side control. Their escape attempts become the setup for the submission.)
+**Escape Counter Loop Choke**: Set up the loop choke reactively when the bottom player attempts to turn into you or shrimp away. Their turning motion naturally deepens any existing collar grip, while their shrimping stretches the collar tight across the neck. Secure the collar grip as they begin their escape, then keep the grips closed without pulling while they move, and close the choke slowly once they are still. (When to use: Effective against active escape artists who constantly turn and shrimp from side control. Their escape attempts become the setup for the submission.)
 
 
 **Kesa Gatame to Loop Choke Transition**: From Kesa Gatame (scarf hold), the head-control position provides a different angle of collar access. Release the head wrap and feed the hand into the far collar while transitioning back toward a standard side control angle. The Kesa Gatame position often creates deeper collar access because the opponent's neck is already controlled and extended. (When to use: When you have established Kesa Gatame and want to threaten a collar submission without fully transitioning to another position. Works well against opponents who are comfortable defending standard Kesa Gatame attacks.)

@@ -83,7 +83,7 @@ description: "On top in Half Guard, leaning forward opens you to the Buggy Choke
       "name": "How does completing the guard pass defend against the Buggy Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Buggy Choke depends on the half guard structure to maintain the attacker's leg control and body angle. By completing the pass to side control, you remove the leg entanglement that anchors the attacker's position and change the angle of engagement so their shoulder can no longer compress your neck effectively. The pass must be committed and fast because driving forward temporarily increases pressure before the angle change takes effect."
+        "text": "The Buggy Choke depends on the half guard structure to maintain the attacker's leg control and body angle. By completing the pass to side control, you remove the leg entanglement that anchors the attacker's position and change the angle of engagement so their shoulder can no longer compress your neck effectively. The pass must be committed and fast because driving forward temporarily increases pressure before the angle change takes effect. If both sides of your neck are pressed before the angle changes, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "On top in Half Guard, leaning forward opens you to the Buggy Choke
       "name": "Why is it dangerous to pull straight backward when caught in a Buggy Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling straight backward against a Buggy Choke is dangerous because it loads your body weight into the compression angle, actually tightening the choke rather than relieving it. Your trapped arm extends further across your neck as you pull away, and the attacker's shoulder drives deeper into your carotid. Additionally, backward movement may cause your half guard leg to extend, giving the attacker more leverage with their leg control. The correct movement is either vertical posture extension or forward pass completion."
+        "text": "Pulling straight backward against a Buggy Choke is dangerous because it loads your body weight into the compression angle, actually tightening the choke rather than relieving it. Your trapped arm extends further across your neck as you pull away, and the attacker's shoulder drives deeper into your carotid. Additionally, backward movement may cause your half guard leg to extend, giving the attacker more leverage with their leg control. The correct movement is either vertical posture extension or forward pass completion. That is for the time before the choke is locked; once both sides of your neck are pressed, tap."
       }
     },
     {
@@ -197,7 +197,7 @@ description: "On top in Half Guard, leaning forward opens you to the Buggy Choke
 
 <section id="overview" class="content-section">
 
-Defending the Buggy Choke requires early recognition and immediate action, because once the choke is fully locked with the arm trapped and the angle established, escape becomes extremely difficult. As the top player in half guard, your primary vulnerability to the Buggy Choke occurs when you commit your weight forward and allow the bottom player to create an angle against your neck. The defense centers on three phases: preventing the initial setup by maintaining proper posture and denying the arm trap, disrupting the choke mid-setup by extracting your trapped arm and creating distance, and emergency escapes when the choke is already locked by posturing aggressively or completing the guard pass to change the angle. Understanding the attacker's mechanics is essential—the choke requires your arm to be trapped, a specific body angle, and shoulder-to-neck compression. Removing any one of these three elements neutralizes the threat. The most common defensive failure is ignoring the setup because the bottom half guard position appears non-threatening, allowing the attacker to lock the configuration before you recognize the danger.
+Defending the Buggy Choke requires early recognition and immediate action, because once the choke is fully locked with the arm trapped and the angle established, escape becomes extremely difficult. As the top player in half guard, your primary vulnerability to the Buggy Choke occurs when you commit your weight forward and allow the bottom player to create an angle against your neck. The defense centers on three phases: preventing the initial setup by maintaining proper posture and denying the arm trap, disrupting the choke mid-setup by extracting your trapped arm and creating distance, and, once the choke is locked and both sides of your neck are pressed, the tap. Understanding the attacker's mechanics is essential—the choke requires your arm to be trapped, a specific body angle, and shoulder-to-neck compression. Removing any one of these three elements neutralizes the threat. The most common defensive failure is ignoring the setup because the bottom half guard position appears non-threatening, allowing the attacker to lock the configuration before you recognize the danger.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
@@ -259,8 +259,8 @@ Defending the Buggy Choke requires early recognition and immediate action, becau
 - Never allow your arm to be trapped across your own neck or behind opponent's head without immediate extraction
 - Maintain strong posture and avoid collapsing your weight forward into opponent's half guard, which feeds the choke angle
 - Keep at least one hand free to defend your neck at all times when in top half guard
-- Address the arm trap first before worrying about the choking pressure—free the arm and the choke dissolves
-- Use posture changes and hip movement to destroy the angle the attacker needs for carotid compression
+- Address the arm trap first while the choke is still open—free the arm and the choke dissolves
+- Use posture changes and hip movement to destroy the angle before the choke closes; once both sides of your neck are pressed, tap
 
 
 </section>
@@ -292,7 +292,7 @@ Defending the Buggy Choke requires early recognition and immediate action, becau
 - **When to use**: When the choke is partially locked but you still have mobility—passing eliminates the half guard structure the choke depends on
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Removes half guard control entirely, which destroys the positional foundation of the Buggy Choke
-- **Risk**: Driving forward to pass may temporarily increase choking pressure before angle changes; must commit fully and move quickly
+- **Risk**: Driving forward to pass may temporarily increase choking pressure before angle changes; once both sides of your neck are pressed, stop and tap
 
 ### 4. Turn your chin toward the choking pressure and tuck to protect your carotid arteries
 
@@ -312,9 +312,9 @@ Defending the Buggy Choke requires early recognition and immediate action, becau
 <p class="section-subtitle">How do you escape Buggy Choke from Half Guard?</p>
 
 - Extract the trapped arm by turning your elbow down and swimming it back to your hip, then immediately posture up to reset in half guard top
-- Drive through to complete the half guard pass to side control, which removes the positional framework the Buggy Choke requires
-- Posture up explosively to break the compression angle, then re-establish dominant crossface and shoulder pressure from top half guard
-- Roll toward the choking side to relieve the angle, accepting a scramble to reset the position rather than remaining in the choke
+- Early, before the choke closes, drive through to complete the half guard pass to side control, which removes the positional framework the Buggy Choke requires
+- Before the choke is locked, posture up explosively to break the compression angle, then re-establish dominant crossface and shoulder pressure from top half guard
+- While the grip around your head is still open, roll toward the choking side to relieve the angle and accept a scramble; once it is closed a roll tightens it, so tap
 
 
 </section>
@@ -351,12 +351,12 @@ Complete the guard pass by driving through to side control, which eliminates the
 ### 2. Pulling away from the choke by moving backward instead of posturing up or driving through
 
 - **Consequence**: Backward movement often tightens the choke because it loads your weight into the compression angle and extends your trapped arm further across your neck
-- **Correction**: Either posture up vertically by extending your spine and driving hips back, or drive forward through the pass to change the angle. Never retreat straight backward against a compression choke.
+- **Correction**: Either posture up vertically by extending your spine and driving hips back, or drive forward through the pass to change the angle. Never retreat straight backward against a compression choke. Once both sides of your neck are pressed, tap.
 
 ### 3. Attempting to muscle out of the choke with arm strength alone rather than using body positioning
 
 - **Consequence**: Rapid arm fatigue without escaping the choke; opponent's full-body compression easily overpowers isolated arm pulling
-- **Correction**: Combine arm extraction with full-body posture changes—turn your elbow down while simultaneously extending your spine and shifting your hips. Use your entire body to create the angle change needed for escape.
+- **Correction**: Combine arm extraction with full-body posture changes—turn your elbow down while simultaneously extending your spine and shifting your hips. Use your entire body to create the angle change needed for escape. Once both sides of your neck are pressed, tap.
 
 ### 4. Collapsing weight forward into half guard when opponent begins turning into you
 
@@ -377,13 +377,13 @@ Complete the guard pass by driving through to side control, which eliminates the
 Partner slowly demonstrates the Buggy Choke setup sequence while you practice identifying each recognition cue: arm threading, body angle change, grip establishment. Call out each cue verbally as you notice it. No resistance from either partner—focus purely on developing the pattern recognition needed to detect the threat early.
 
 **Phase 2: Arm Extraction Practice** - Developing reliable arm extraction mechanics under controlled pressure
-Partner establishes the arm trap at various stages of the Buggy Choke setup with light to moderate resistance. Practice the extraction technique: turn elbow down, swim arm back toward hip, combine with posture change. Drill from early-stage traps (easy extraction) and progress to deeper traps (harder extraction). Build the muscle memory for immediate arm recovery.
+Partner establishes the arm trap at various stages of the Buggy Choke setup with light to moderate resistance. Practice the extraction technique: turn elbow down, swim arm back toward hip, combine with posture change. Drill from early-stage traps (easy extraction) and progress to deeper traps (harder extraction). Build the muscle memory for immediate arm recovery. Your partner holds the loop without squeezing while you move.
 
 **Phase 3: Escape Integration** - Combining recognition, arm extraction, and positional recovery into complete defensive sequences
-Partner works the full Buggy Choke setup at 60-70% intensity while you practice the complete defensive sequence: recognize the threat, extract the arm, posture up, and re-establish dominant half guard top. If arm extraction fails, practice the alternative of completing the guard pass to side control. Develop decision-making for which escape path to use based on how deep the choke setup has progressed.
+Partner works the full Buggy Choke setup at 60-70% intensity while you practice the complete defensive sequence: recognize the threat, extract the arm, posture up, and re-establish dominant half guard top. If arm extraction fails, practice the alternative of completing the guard pass to side control. Develop decision-making for which escape path to use based on how deep the choke setup has progressed. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defensive Sparring** - Defending the Buggy Choke under realistic conditions during rolling
-Positional sparring starting in half guard top against a partner who actively hunts the Buggy Choke. Defend the choke while maintaining your passing offense. Track how often you get caught, at what stage you recognize the threat, and which escape paths succeed most frequently. Refine your defensive timing and develop the habit of monitoring arm position throughout half guard passing exchanges.
+Positional sparring starting in half guard top against a partner who actively hunts the Buggy Choke. Defend the choke while maintaining your passing offense. Track how often you get caught, at what stage you recognize the threat, and which escape paths succeed most frequently. Refine your defensive timing and develop the habit of monitoring arm position throughout half guard passing exchanges. Tap as soon as both sides of your neck are pressed.
 
 
 

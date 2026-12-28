@@ -191,7 +191,7 @@ description: "Defending the Loop Choke from Side Control means watching their cr
 
 Defending the Loop Choke from Side Control requires constant awareness of collar grip activity from the crossface position, as the transition from standard crossface control to a choking collar grip can be subtle and rapid. The defender faces a compounded challenge: they must manage standard side control escape mechanics while simultaneously preventing the attacker from converting their controlling grips into submission threats. Once the deep collar grip is established and the secondary lapel grip creates the loop configuration, the defensive window narrows dramatically because the attacker can finish with a simple sprawl.
 
-Successful defense prioritizes early grip prevention over late-stage escape. The most effective interventions happen during the crossface-to-collar transition, before the attacker achieves deep collar penetration. Defenders must keep their near-side hand actively guarding the collar opening, maintain a strong chin tuck to physically block grip insertion, and time their escape attempts to exploit the moments when the attacker's base is compromised during grip transitions. When prevention fails and the loop begins to tighten, the defender must immediately choose between stripping the lapel grip to break the loop mechanism, or accepting a positional disadvantage by turning into the attacker to collapse the choking angle.
+Successful defense prioritizes early grip prevention over late-stage escape. The most effective interventions happen during the crossface-to-collar transition, before the attacker achieves deep collar penetration. Defenders must keep their near-side hand actively guarding the collar opening, maintain a strong chin tuck to physically block grip insertion, and time their escape attempts to exploit the moments when the attacker's base is compromised during grip transitions. When prevention fails and the loop begins to tighten, the defender must immediately choose between stripping the lapel grip to break the loop mechanism, or accepting a positional disadvantage by turning into the attacker to collapse the choking angle. Once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -252,7 +252,7 @@ Successful defense prioritizes early grip prevention over late-stage escape. The
 - Prevent the deep collar grip from being established—once four fingers pass the trachea from the crossface position, defensive options diminish dramatically
 - Monitor the crossface hand constantly for any sliding motion toward the collar, as this is the primary entry point for the choke from side control
 - Keep chin tucked and near-side hand actively defending the collar opening to physically block grip insertion attempts
-- Strip the secondary lapel grip immediately if the deep collar grip is already established—the loop cannot form without both grips
+- Strip the secondary lapel grip immediately if the deep collar grip is already established—the loop cannot form without both grips. Once it has closed on both sides of your neck, tap
 - Time bridge and shrimp escapes to the moment the attacker releases hip control to reach for the lapel grip
 - Never extend both arms simultaneously to push the attacker away, as this exposes them to Americana and kimura attacks
 
@@ -279,7 +279,7 @@ Successful defense prioritizes early grip prevention over late-stage escape. The
 - **When to use**: The moment the attacker's hip-control hand leaves your body to grab the lapel—their base is compromised with both hands occupied on collar work
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Bridge disrupts side control entirely, creating space to recover half guard or closed guard before the loop is established
-- **Risk**: Failed bridge expends significant energy, and the attacker may use the collar grip as an anchor to maintain position through the bridge
+- **Risk**: Failed bridge expends significant energy, and the attacker may use the collar grip as an anchor to maintain position through the bridge. If both sides of your neck are pressed, tap.
 
 ### 3. Strip the near-side lapel grip with two-on-one grip breaking before the loop configuration closes
 
@@ -293,7 +293,7 @@ Successful defense prioritizes early grip prevention over late-stage escape. The
 - **When to use**: When both grips are established but before the sprawl finish is committed—turning eliminates the horizontal tension needed for the side control finish
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Collapses the choke angle, forces attacker to readjust, and may create scramble opportunities from turtle or half guard
-- **Risk**: Turning exposes your back, and the attacker may follow with a back take while maintaining the collar grip
+- **Risk**: Turning exposes your back, and the attacker may follow with a back take while maintaining the collar grip. If both sides of your neck are pressed, tap.
 
 
 
@@ -378,10 +378,10 @@ From side control bottom, partner repeatedly transitions their crossface hand to
 Partner establishes the deep collar grip but pauses before applying the choke. Practice stripping the secondary lapel grip using two-on-one control, then immediately re-establish defensive frames. Also practice timing explosive bridges to the moment the attacker releases hip control for the lapel grip. Partner provides 50% resistance. Alternate between grip-stripping and bridge-timing responses to build decision-making under pressure.
 
 **Phase 3: Full Defense Against Controlled Choke Attempts** - Integrating all defensive responses against the complete loop choke sequence
-Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence.
+Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence. If both sides of your neck are pressed, tap.
 
 **Phase 4: Live Defensive Sparring Against Side Control Attacks** - Defending the loop choke within the full context of side control escape
-Start in side control bottom against a partner who hunts the loop choke alongside Americanas, kimuras, and arm triangles. Defend using all trained responses while also working standard side control escapes. Partner uses full resistance and chains the loop choke with other submissions. Track prevention rate versus late-escape rate to measure improvement in early recognition.
+Start in side control bottom against a partner who hunts the loop choke alongside Americanas, kimuras, and arm triangles. Defend using all trained responses while also working standard side control escapes. Partner uses full resistance and chains the loop choke with other submissions. Track prevention rate versus late-escape rate to measure improvement in early recognition. Tap as soon as both sides of your neck are pressed.
 
 
 

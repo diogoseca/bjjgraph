@@ -23,7 +23,7 @@
     "nogi": 62
   },
   "summary": "The Bow and Arrow Choke from Harness is a gi collar choke from back control where the attacker feeds a deep cross-collar grip, hooks the far leg, and falls to one side to stretch the body and compress both carotid arteries.",
-  "overview": "The Bow and Arrow Choke from Harness is one of the highest-percentage gi submissions in Brazilian Jiu-Jitsu, combining the dominant control of the seatbelt grip with the devastating mechanical leverage of a cross-collar choke amplified by full-body extension. From the harness position, the attacker already possesses superior upper body control with one arm over the shoulder and one under the armpit. The transition to the Bow and Arrow begins when the choking-side hand releases its grip to feed deep into the opponent's far-side lapel, establishing the collar grip that will compress the carotid arteries.\n\nWhat distinguishes the harness entry from other Bow and Arrow setups is the seamless grip transition. The seatbelt configuration provides a stable platform where the attacker can release one hand to secure the collar while the remaining underhook arm maintains positional control. Once the collar grip is established, the free hand hooks under the opponent's far-side knee or pants leg, and the attacker falls to the choking-arm side while extending the opponent's body in opposite directions — the collar pulling toward the head while the leg hook stretches toward the feet. This creates the characteristic bow-and-arrow shape that generates tremendous choking pressure through skeletal leverage rather than muscular effort.\n\nStrategically, this submission capitalizes on common defensive reactions to back control. When opponents prioritize defending the rear naked choke by fighting the choking arm, they often neglect collar defense, creating the opening for the lapel grip. The Bow and Arrow from Harness is particularly effective because the attacker maintains back control throughout the setup, giving them the option to abandon the attempt and return to standard back attacks if the collar grip is defended. Elite competitors have built entire finishing systems around the collar grip from back control.",
+  "overview": "The Bow and Arrow Choke from Harness is one of the highest-percentage gi submissions in Brazilian Jiu-Jitsu, combining the dominant control of the seatbelt grip with the devastating mechanical leverage of a cross-collar choke amplified by full-body extension. From the harness position, the attacker already possesses superior upper body control with one arm over the shoulder and one under the armpit. The transition to the Bow and Arrow begins when the choking-side hand releases its grip to feed deep into the opponent's far-side lapel, establishing the collar grip that will compress the carotid arteries.\n\nWhat distinguishes the harness entry from other Bow and Arrow setups is the seamless grip transition. The seatbelt configuration provides a stable platform where the attacker can release one hand to secure the collar while the remaining underhook arm maintains positional control. Once the collar grip is established, the free hand hooks under the opponent's far-side knee or pants leg, and the attacker falls to the choking-arm side with the collar grip closed and without pulling on it. Only when both lie on their side does the attacker slowly extend the opponent's body in opposite directions — the collar pulling toward the head while the leg hook stretches toward the feet. This creates the characteristic bow-and-arrow shape that generates tremendous choking pressure through skeletal leverage rather than muscular effort.\n\nStrategically, this submission capitalizes on common defensive reactions to back control. When opponents prioritize defending the rear naked choke by fighting the choking arm, they often neglect collar defense, creating the opening for the lapel grip. The Bow and Arrow from Harness is particularly effective because the attacker maintains back control throughout the setup, giving them the option to abandon the attempt and return to standard back attacks if the collar grip is defended. Elite competitors have built entire finishing systems around the collar grip from back control.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -64,7 +64,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the choke - apply smooth progressive pressure only",
-      "Never use competition speed in training rolls",
+      "Never finish fast, neither in training rolls nor in competition",
       "Always maintain communication with training partner",
       "Never continue pressure after tap signal",
       "Beginners must drill position control before attempting finish",
@@ -143,13 +143,13 @@
   "variations_and_setups": [
     {
       "variation_name": "Standard Harness to Bow and Arrow",
-      "description": "From established seatbelt grip, the choking-side hand releases to feed deep into the far-side lapel while the underhook arm maintains positional control. Once the collar grip is secured four fingers deep, the free hand hooks under the far knee, and the attacker falls to the choking-arm side while extending the opponent's body.",
+      "description": "From established seatbelt grip, the choking-side hand releases to feed deep into the far-side lapel while the underhook arm maintains positional control. Once the collar grip is secured four fingers deep, the free hand hooks under the far knee, and the attacker falls to the choking-arm side without pulling on the collar, and slowly extends the opponent's body once both lie on their side.",
       "when_to_use": "When opponent is focused on defending the rear naked choke and neglects collar defense, providing a clear path to the far-side lapel."
     },
     {
       "variation_name": "Roll-Through Bow and Arrow",
-      "description": "Instead of falling to the side, the attacker rolls over the choking-arm shoulder while maintaining the collar grip and leg hook. This rolling variation generates momentum that helps break through defensive frames and creates the extension angle more dynamically. The roll lands the attacker on their back with the opponent stretched perpendicular across their body.",
-      "when_to_use": "When opponent is resisting the standard side-fall by bracing with their arms or when the attacker needs to generate additional breaking pressure against a strong defensive posture."
+      "description": "Instead of falling to the side, the attacker rolls over the choking-arm shoulder while maintaining the collar grip and leg hook. Roll slowly, with the collar grip closed and without pulling on it: the roll tightens the collar by itself. It lands the attacker on their back with the opponent perpendicular across their body, and only there does the slow extension begin.",
+      "when_to_use": "When opponent is resisting the standard side-fall by bracing with their arms or when they keep a strong defensive posture."
     },
     {
       "variation_name": "Near-Side Lapel Feed",
@@ -217,7 +217,7 @@
       {
         "step_number": 7,
         "action": "Adjust angle if initial pressure is insufficient",
-        "description": "If the opponent is defending by tucking their chin or pulling at the collar grip, make micro-adjustments: walk your hips slightly further away to increase the extension angle, drive your collar-grip elbow tighter to your ribs, or reposition the collar grip slightly higher behind the ear. Small angle changes dramatically affect choking pressure. Maintain steady extension throughout adjustments rather than releasing and re-applying pressure.",
+        "description": "If the opponent is defending by tucking their chin or pulling at the collar grip, make micro-adjustments: walk your hips slightly further away to increase the extension angle, drive your collar-grip elbow tighter to your ribs, or reposition the collar grip slightly higher behind the ear. Small angle changes dramatically affect choking pressure. Maintain steady extension throughout adjustments rather than releasing and re-applying pressure. Once the collar is closed on both sides of the neck, hold and add nothing; let go at once at the tap, or if they go limp or quiet.",
         "timing": "2-3 seconds for adjustments while maintaining base pressure"
       }
     ],
@@ -237,7 +237,7 @@
       {
         "counter": "Defender tucks chin and hunches shoulders to block the collar from seating properly across the neck",
         "effectiveness": "Medium",
-        "your_response": "Use your leg hook to extend their body, which forces the shoulders to open and the chin to lift. You can also use the cross-face pressure from the collar grip itself to pry the chin up. If the chin remains tucked, apply the choke over the chin — the jaw pressure often forces a tap or causes them to open the chin to relieve jaw pain.",
+        "your_response": "Use your leg hook to extend their body, which forces the shoulders to open and the chin to lift. If the chin remains tucked, do not pull the collar across their jaw: ease the extension, take the collar lower on the neck when their hands or chin move, and only then stretch again slowly.",
         "targets_outcome": "Harness/Top"
       },
       {
@@ -299,17 +299,17 @@
       {
         "phase": "Phase 2: Full Sequence Drilling",
         "focus": "Complete submission chain from harness to finish",
-        "description": "Drill the entire sequence — seatbelt to collar grip, leg hook, fall to side, extension finish — with a compliant partner. Focus on smooth transitions between each step without pausing. Practice 10 full repetitions per side, gradually increasing speed while maintaining technical precision."
+        "description": "Drill the entire sequence — seatbelt to collar grip, leg hook, fall to side, extension finish — with a compliant partner. Focus on smooth transitions between each step without pausing. Practice 10 full repetitions per side, gradually getting quicker up to the grips. The extension stays slow, and you hold once both sides of the neck are closed."
       },
       {
         "phase": "Phase 3: Progressive Resistance Training",
         "focus": "Executing against common defensive reactions",
-        "description": "Partner provides graduated resistance (30%, 50%, 70%) with specific defensive reactions: stripping the collar grip, tucking chin, turning in, grabbing the hooked leg. Attacker practices adjustments and counters to each defense. 5-minute rounds of positional sparring starting from harness."
+        "description": "Partner provides graduated resistance (30%, 50%, 70%) with specific defensive reactions: stripping the collar grip, tucking chin, turning in, grabbing the hooked leg. Attacker practices adjustments and counters to each defense. 5-minute rounds of positional sparring starting from harness. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       },
       {
         "phase": "Phase 4: Live Integration and Chain Attacks",
         "focus": "Incorporating into back attack system during live rolling",
-        "description": "Start from back control in live sparring and work the Bow and Arrow as part of a system: threaten rear naked choke to open collar, use collar threat to open armbar. Practice reading which attack is available based on defensive reactions. Focus on recognizing the correct moment to commit to the Bow and Arrow versus staying with seatbelt attacks."
+        "description": "Start from back control in live sparring and work the Bow and Arrow as part of a system: threaten rear naked choke to open collar, use collar threat to open armbar. Practice reading which attack is available based on defensive reactions. Focus on recognizing the correct moment to commit to the Bow and Arrow versus staying with seatbelt attacks. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet."
       }
     ],
     "flashcards": [
@@ -360,9 +360,9 @@
       },
       {
         "question": "Your collar grip is set but their chin is tucked tight — how do you finish the bow and arrow?",
-        "answer": "First, use the leg hook extension to stretch the opponent's body, which naturally forces the shoulders to open and reduces the effectiveness of the chin tuck. If the chin remains tucked, apply the choke over the chin — the jaw pressure creates significant discomfort that either forces a tap directly or causes the opponent to lift their chin to relieve the jaw pain, at which point the collar slides into proper position across the neck. You can also use micro-adjustments by walking your hips further away to increase the extension angle, which amplifies pressure regardless of chin position.",
+        "answer": "First, use the leg hook extension to stretch the opponent's body, which naturally forces the shoulders to open and reduces the effectiveness of the chin tuck. If the chin remains tucked, do not pull the collar across their jaw: ease the extension, take the collar lower on the neck when their hands or chin move, and only then stretch again slowly.",
         "safety_critical": false,
-        "answer_line": "Extend legs, choke over chin",
+        "answer_line": "Stretch them, then lower the collar",
         "distractors": {
           "plausible": [
             "Pry the jaw open with fingers",
@@ -493,7 +493,7 @@
       "Use two-on-one control on the collar-gripping hand immediately, pulling it away from your neck and toward your chest",
       "Turn toward the attacker during the grip transition to exploit the temporary loss of seatbelt control",
       "Prevent the leg hook by keeping knees bent and close together, making it difficult for the attacker to thread their arm under the far knee",
-      "If the collar grip and leg hook are both established, fight the collar grip as priority — the extension cannot generate finishing pressure without the collar being properly seated"
+      "If the collar grip and leg hook are both established, fight the collar grip as priority — the extension cannot generate finishing pressure without the collar being properly seated. Once both sides of your neck are pressed, tap"
     ],
     "recognition_cues": [
       "The attacker's top hand releases from the seatbelt grip and reaches across your neck toward the far-side lapel instead of sliding under the chin for a rear naked choke",
@@ -515,7 +515,7 @@
         "when_to_use": "During the 1-2 second window when the attacker has released the seatbelt to feed the collar, temporarily reducing their positional control",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely and recovers to closed guard or half guard",
-        "risk": "If the attacker maintains the underhook and hook, the turn may stall halfway and expose the neck to the partially established collar grip"
+        "risk": "If the attacker maintains the underhook and hook, the turn may stall halfway and expose the neck to the partially established collar grip. Once both sides of your neck are pressed, tap."
       },
       {
         "action": "Prevent the leg hook by keeping knees bent and gripping the attacker's arm as it reaches for your leg",
@@ -526,16 +526,16 @@
       },
       {
         "action": "Tuck chin and hunch shoulders while pulling collar grip away from neck",
-        "when_to_use": "As a last resort when the collar grip is established and the leg hook is in, buying time against the extension",
+        "when_to_use": "As a last try when the collar grip is established and the leg hook is in, before the extension has closed the collar on both sides of your neck",
         "targets_outcome": "Harness/Top",
         "if_successful": "Creates enough of a barrier to prevent the choke from finishing, potentially allowing you to work the grip loose",
-        "risk": "Jaw pressure from the collar over the chin can cause TMJ pain, and this defense is temporary — the extension will eventually overcome chin and shoulder resistance"
+        "risk": "Jaw pressure from the collar over the chin can cause TMJ pain, and this defense is temporary — the extension will eventually overcome chin and shoulder resistance. Once both sides of your neck are pressed, tap."
       }
     ],
     "escape_paths": [
       "Turn toward the attacker during the grip transition phase to recover closed guard or half guard before the collar grip and leg hook are both established",
       "Strip the collar grip with two-on-one control and immediately re-establish rear naked choke defense in standard harness position",
-      "If caught in the full extension, fight the collar grip while rolling toward the attacker to reduce the extension angle, then work to pull the gripping hand below your chin line"
+      "If the extension begins and the collar is not yet closed on both sides, one try: roll toward the attacker to reduce the extension angle and pull the gripping hand below your chin line. Once both sides of your neck are pressed, tap"
     ],
     "favorable_outcomes": [
       {
@@ -561,7 +561,7 @@
       {
         "error": "Attempting to roll away from the attacker once the collar grip and leg hook are both secured",
         "consequence": "Rolling away increases the extension angle and actually helps the attacker finish the choke. The opposing forces generated by rolling away from an established Bow and Arrow accelerate the choking pressure",
-        "correction": "If caught in the full position, roll toward the attacker to reduce the extension angle, not away. Closing the distance between your body and the attacker's decreases the mechanical advantage of the Bow and Arrow extension."
+        "correction": "If caught in the full position, roll toward the attacker to reduce the extension angle, not away. Closing the distance between your body and the attacker's decreases the mechanical advantage of the Bow and Arrow extension. That is one try: once both sides of your neck are pressed, tap."
       },
       {
         "error": "Using only one hand to strip the collar grip while leaving the other on rear naked choke defense",
@@ -602,7 +602,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the Bow and Arrow Choke setup?",
-        "answer": "Stage 1 (seatbelt release): Turn into the attacker to recover guard while their upper body control is temporarily reduced — this is the highest-percentage escape window. Stage 2 (collar grip feed): Use two-on-one to strip the collar grip before it seats deep behind the neck. Stage 3 (leg hook): Keep knees bent and together, grip the attacker's arm as it reaches for the far leg. Stage 4 (extension): Roll toward the attacker to reduce the extension angle while fighting the collar grip. Each successive stage has lower escape probability, making early recognition critical.",
+        "answer": "Stage 1 (seatbelt release): Turn into the attacker to recover guard while their upper body control is temporarily reduced — this is the highest-percentage escape window. Stage 2 (collar grip feed): Use two-on-one to strip the collar grip before it seats deep behind the neck. Stage 3 (leg hook): Keep knees bent and together, grip the attacker's arm as it reaches for the far leg. Stage 4 (extension): One try, rolling toward the attacker to reduce the extension angle while fighting the collar grip; once both sides of your neck are pressed, tap. Each successive stage has lower escape probability, making early recognition critical.",
         "safety_critical": false,
         "answer_line": "Escape earlier stages, not later",
         "distractors": {
@@ -640,17 +640,17 @@
       {
         "phase": "Phase 2: Escape Timing and Turning",
         "focus": "Executing the turn during the transition window",
-        "description": "Partner attempts full Bow and Arrow sequence at moderate speed. Defender practices turning into the attacker during the seatbelt-to-collar transition to recover guard. Emphasize timing — the escape window is narrow. 5-minute positional rounds with resets."
+        "description": "Partner attempts full Bow and Arrow sequence at moderate speed. Defender practices turning into the attacker during the seatbelt-to-collar transition to recover guard. Emphasize timing — the escape window is narrow. 5-minute positional rounds with resets. Your partner holds the collar without pulling while you turn."
       },
       {
         "phase": "Phase 3: Late-Stage Survival and Defense",
         "focus": "Defending when collar grip and leg hook are established",
-        "description": "Start with the collar grip already established and the attacker beginning to hook the leg. Practice preventing the leg hook, chin tuck defense, and rolling toward the attacker to reduce extension. Build familiarity with the pressure to improve composure and decision-making under threat."
+        "description": "Start with the collar grip already established and the attacker beginning to hook the leg. Practice preventing the leg hook, chin tuck defense, and rolling toward the attacker to reduce extension. Your partner holds the grips without extending while you move. Build composure and decision-making in the position, never by enduring the choke: tap as soon as both sides of your neck are pressed."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",
         "focus": "Full back control defense including Bow and Arrow threats",
-        "description": "Live positional sparring from back control where the attacker can use any back attack. Defender practices reading which attack is being set up and applying the appropriate defense — RNC defense versus collar grip stripping versus turn escapes. Builds pattern recognition under live conditions."
+        "description": "Live positional sparring from back control where the attacker can use any back attack. Defender practices reading which attack is being set up and applying the appropriate defense — RNC defense versus collar grip stripping versus turn escapes. Builds pattern recognition under live conditions. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

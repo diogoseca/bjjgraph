@@ -202,7 +202,7 @@ This submission chain is particularly effective because the Shoulder of Justice 
 
 - Lock the gable grip tight against your own chest at the jaw line to maximize bilateral carotid compression
 
-- Sprawl hips completely past the opponent's head and drop chest weight onto their shoulder line before squeezing
+- Sprawl hips completely past the opponent's head and lower chest weight slowly onto their shoulder line before squeezing
 
 - Squeeze elbows together using chest and back muscles rather than pulling with arms to generate sustainable choking pressure
 
@@ -220,9 +220,9 @@ This submission chain is particularly effective because the Shoulder of Justice 
 
 - **Secure the Gable Grip**: Once your threading arm has passed sufficiently around the neck and past the trachea, bring your fre...
 
-- **Complete the North-South Sprawl**: Sprawl your hips past the opponent's head while dropping your chest weight onto their shoulder line....
+- **Complete the North-South Sprawl**: Sprawl your hips past the opponent's head while lowering your chest weight slowly onto their shoulde...
 
-- **Apply Finishing Squeeze**: Drive your elbows together toward each other while simultaneously dropping your shoulder weight down...
+- **Apply Finishing Squeeze**: Drive your elbows together toward each other while lowering your shoulder weight slowly and extendin...
 
 - **Micro-Adjust if Needed**: If they are still fighting after several seconds, the choke is not closed: ease off a little and mak...
 

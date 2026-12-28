@@ -67,11 +67,11 @@
       "Carefully lower the arm back to neutral position (do not drop suddenly)",
       "Release control of the elbow and allow opponent to move freely",
       "Check with partner verbally to ensure they are okay",
-      "If partner indicates pain, encourage them to keep shoulder mobile and seek medical attention if pain persists"
+      "If partner indicates pain, stop for the day and have the shoulder looked at by a doctor if the pain persists"
     ],
     "training_restrictions": [
       "Never spike, jerk, or apply sudden rotational force",
-      "Never use competition speed or full pressure in training",
+      "Never turn the arm fast or past the first firm resistance, neither in training nor in competition",
       "Always allow clear access to tap with free hand",
       "Stop immediately at any sign of discomfort (do not wait for tap in drilling)",
       "Never practice on partners with existing shoulder injuries without explicit permission and medical clearance",
@@ -238,7 +238,7 @@
       {
         "counter": "Explosive bridge and hip escape to disrupt base and create space",
         "effectiveness": "Medium",
-        "your_response": "Widen your base immediately and ride the bridge by staying connected rather than tensing against it. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission.",
+        "your_response": "Widen your base immediately and ride the bridge by staying connected rather than tensing against it, without turning the arm until they lie flat again. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -262,7 +262,7 @@
       {
         "error": "Applying the rotation too quickly or explosively",
         "consequence": "Serious risk of shoulder injury to training partner including rotator cuff tears, labral damage, or glenohumeral dislocation, plus reduced control that allows the defender to escape during fast movement",
-        "correction": "Apply rotation slowly over three to five seconds minimum and use no more than ten to twenty percent pressure in drilling to give the defender time to tap safely"
+        "correction": "Apply rotation slowly over three to five seconds minimum, in competition too, stop at the first firm resistance, and use no more than ten to twenty percent pressure in drilling to give the defender time to tap safely"
       },
       {
         "error": "Figure-four grip too loose with slack remaining in the configuration",
@@ -289,22 +289,22 @@
       {
         "phase": "Positional Integration",
         "focus": "Maintaining chest pressure during submission execution",
-        "description": "Execute the full Americana sequence while a partner provides light resistance. Emphasis on keeping chest heavy throughout without lifting to chase the grip. Partner gives verbal feedback on pressure consistency during each phase of the attack."
+        "description": "Execute the full Americana sequence while a partner provides light resistance, and stop every turn at the first firm resistance. Emphasis on keeping chest heavy throughout without lifting to chase the grip. Partner gives verbal feedback on pressure consistency during each phase of the attack."
       },
       {
         "phase": "Counter Recognition",
         "focus": "Responding to common defensive reactions in real time",
-        "description": "Partner randomly alternates between straightening the arm, gripping their belt, bridging, and turning in. Practice the correct response to each counter including transitioning to kimura, increasing pressure, and riding the bridge without losing position."
+        "description": "Partner randomly alternates between straightening the arm, gripping their belt, bridging, and turning in. Practice the correct response to each counter: go to the kimura, make your chest heavier, or ride the bridge without losing position. The arm is not turned while the partner moves."
       },
       {
         "phase": "Live Application",
         "focus": "Timing and opportunity recognition under resistance",
-        "description": "Positional sparring starting from reverse kesa-gatame. Practice recognizing when the far arm becomes available and transitioning smoothly from position maintenance to Americana attack. Track success rate and identify the most common failure points."
+        "description": "Positional sparring starting from reverse kesa-gatame. Practice recognizing when the far arm becomes available and transitioning smoothly from position maintenance to Americana attack. Track success rate and identify the most common failure points. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       },
       {
         "phase": "Competition Chains",
         "focus": "Submission chain integration with kimura and arm triangle",
-        "description": "Chain the Americana with kimura and arm triangle attacks in continuous flow. Partner defends one submission and you immediately transition to the next in sequence. Emphasis on seamless transitions between attacks without losing positional control."
+        "description": "Chain the Americana with kimura and arm triangle attacks in continuous flow. Partner defends one submission and you immediately transition to the next in sequence. Emphasis on seamless transitions between attacks without losing positional control. Only the changes of grip are quick: no arm is turned fast or past the first firm resistance."
       }
     ],
     "flashcards": [
@@ -325,7 +325,7 @@
       },
       {
         "question": "What are the key indicators that the defender's shoulder is approaching its breaking point?",
-        "answer": "Watch for the defender's face showing visible distress, their body tensing or arching involuntarily, verbal sounds indicating pain, and resistance becoming frantic rather than technical and controlled. The arm will reach a point where further rotation meets hard anatomical resistance rather than muscular resistance. At this point the defender should tap immediately and you must be prepared to release instantly upon any signal.",
+        "answer": "Watch for the defender's face showing visible distress, their body tensing or arching involuntarily, verbal sounds indicating pain, and resistance becoming frantic rather than technical and controlled. The arm will reach a point where further rotation meets hard anatomical resistance rather than muscular resistance. Stop there at the latest: hold without adding, and release instantly upon any signal.",
         "safety_critical": true,
         "answer_line": "Face distress, frantic resistance",
         "distractors": {
@@ -370,7 +370,7 @@
       },
       {
         "question": "Your opponent straightens their arm as you attempt the wrist pin—what is the correct adjustment?",
-        "answer": "Immediately transition to a kimura attack by maintaining your grip on their wrist and switching your other hand to grip your own wrist from underneath their extended arm. The straightened arm actually improves your angle for the kimura because you can now drive the arm behind their back with superior leverage. This Americana-to-kimura chain is one of the highest-percentage submission sequences available from reverse kesa-gatame.",
+        "answer": "Immediately transition to a kimura attack by maintaining your grip on their wrist and switching your other hand to grip your own wrist from underneath their extended arm. The straightened arm actually improves your angle for the kimura because you can now bring the arm behind their back with little force: turn it slowly, and hold at the first firm resistance. This Americana-to-kimura chain is one of the highest-percentage submission sequences available from reverse kesa-gatame.",
         "safety_critical": false,
         "answer_line": "Switch to kimura grip",
         "distractors": {
@@ -400,7 +400,7 @@
       },
       {
         "question": "What is the correct speed of application when finishing the Americana in training?",
-        "answer": "Apply rotational pressure slowly over a minimum of three to five seconds from initial engagement to expected tap. In drilling, use no more than ten to twenty percent of your available force. Never jerk, spike, or apply sudden force to the shoulder joint under any circumstances. The slow application gives your training partner adequate time to recognize the submission and tap safely while simultaneously improving your control and feel for the finishing mechanics.",
+        "answer": "Apply rotational pressure slowly over a minimum of three to five seconds from initial engagement to expected tap. In drilling, use no more than ten to twenty percent of your available force. Never jerk, spike, or apply sudden force to the shoulder joint, in competition either. The slow application gives your training partner adequate time to recognize the submission and tap safely while simultaneously improving your control and feel for the finishing mechanics.",
         "safety_critical": true,
         "answer_line": "Slow over 3-5 seconds, light force",
         "distractors": {
@@ -482,7 +482,7 @@
       },
       {
         "action": "Turn into the attacker to close distance and eliminate the rotational angle needed for the finish",
-        "when_to_use": "When the figure-four is partially established but full rotation has not yet begun",
+        "when_to_use": "When the figure-four is partially established but the arm does not turn yet; if it turns, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Closes the angle needed to complete the Americana and may allow guard recovery or half guard establishment",
         "risk": "Turning in exposes your back if the attacker releases the submission and transitions to back control"
@@ -491,7 +491,7 @@
     "escape_paths": [
       "Bridge toward trapped arm side to create space, execute hip escape, insert knee for half guard recovery",
       "Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard",
-      "If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration"
+      "If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration; if the arm turns, tap"
     ],
     "favorable_outcomes": [
       {
@@ -512,7 +512,7 @@
       {
         "error": "Panicking and using explosive movements without technical purpose",
         "consequence": "Rapid energy depletion without meaningful progress toward escape, and uncontrolled movement may cause the attacker to apply sudden pressure risking shoulder injury",
-        "correction": "Stay calm and work methodically with grip fighting first, then controlled hip escapes. Reserve explosive movement for precisely timed bridge attempts when the attacker's base is genuinely compromised"
+        "correction": "Stay calm and work methodically with grip fighting first, then controlled hip escapes. Reserve explosive movement for precisely timed bridge attempts when the attacker's base is genuinely compromised and the figure-four is not locked yet"
       },
       {
         "error": "Extending the trapped arm straight to prevent the figure-four without combining with escape",
@@ -596,7 +596,7 @@
       {
         "phase": "Grip Defense Drilling",
         "focus": "Preventing wrist isolation and figure-four establishment through hand fighting",
-        "description": "Partner attempts the full Americana sequence at moderate pace while you focus exclusively on grip defense including anchoring your arm, grip fighting, and preventing the wrist pin. No hip escapes allowed to isolate and develop the hand fighting skill in isolation."
+        "description": "Partner attempts the Americana sequence at moderate pace, up to the closed figure-four and without turning the arm, while you focus exclusively on grip defense including anchoring your arm, grip fighting, and preventing the wrist pin. No hip escapes allowed to isolate and develop the hand fighting skill in isolation."
       },
       {
         "phase": "Integrated Escape Sequences",
@@ -606,7 +606,7 @@
       {
         "phase": "Live Defensive Sparring",
         "focus": "Full resistance application of all defensive tools",
-        "description": "Positional sparring starting from reverse kesa with the attacker specifically hunting the Americana. Defender works all defensive tools including grip fighting, bridging, hip escapes, and guard recovery under full resistance. Track escape success rate and identify which defensive techniques are most reliable."
+        "description": "Positional sparring starting from reverse kesa with the attacker specifically hunting the Americana. Defender works all defensive tools including grip fighting, bridging, hip escapes, and guard recovery under full resistance. Track escape success rate and identify which defensive techniques are most reliable. The attacker turns the arm slowly, and you tap as soon as you cannot stop it."
       }
     ],
     "clips": [

@@ -39,7 +39,7 @@ description: "Defending the Japanese Necktie from Front Headlock starts with you
     {
       "@type": "HowToStep",
       "name": "Granby roll away from the trapped arm side to invert and recover guard",
-      "text": "When the attacker commits their weight forward during the rotation and their hips are high, creating space underneath for the rolling escape If successful: Creates complete separation from the choking position and allows full guard recovery with the attacker's grips broken by the rotational momentum",
+      "text": "When the attacker commits their weight forward during the rotation and their hips are high, creating space underneath for the rolling escape. Only while their grip is still open If successful: Creates complete separation from the choking position and allows full guard recovery with the attacker's grips broken by the rotational momentum",
       "position": 4
     }
   ],
@@ -91,7 +91,7 @@ description: "Defending the Japanese Necktie from Front Headlock starts with you
       "name": "Caught early in a Japanese Necktie, what are your free hand's defensive priorities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your free hand (the one not being trapped) must work aggressively on two priorities in this order: first, strip the attacker's overhook by pushing on their elbow or forearm to create space for your trapped arm to extract. Second, if the overhook cannot be broken immediately, use your free hand to block the attacker's far hip from stepping over your back, which denies the perpendicular rotation angle they need. Never use your free hand to push on their head or chest, as this doesn't address either critical element of the choke. If both arms are controlled, immediately attempt to stand or sit through to guard before the position consolidates further. The hand fighting window is extremely narrow - you have approximately 2-3 seconds of effective hand fighting before the attacker can lock their grip configuration."
+        "text": "Your free hand (the one not being trapped) must work aggressively on two priorities in this order: first, strip the attacker's overhook by pushing on their elbow or forearm to create space for your trapped arm to extract. Second, if the overhook cannot be broken immediately, use your free hand to block the attacker's far hip from stepping over your back, which denies the perpendicular rotation angle they need. Never use your free hand to push on their head or chest, as this doesn't address either critical element of the choke. If both arms are controlled and the grip is still open, sit through to guard at once; do not stand up with the arm trapped. Once the grip is locked, tap. The hand fighting window is extremely narrow - you have approximately 2-3 seconds of effective hand fighting before the attacker can lock their grip configuration."
       }
     }
   ]
@@ -180,7 +180,7 @@ description: "Defending the Japanese Necktie from Front Headlock starts with you
 
 Defending the Japanese Necktie requires early recognition and immediate tactical response, as the submission becomes exponentially harder to escape once the attacker locks their grip configuration and achieves the perpendicular angle. The defender's primary window of opportunity exists during the setup phase, specifically before the arm trap is consolidated and before the attacker rotates to their finishing position. Understanding the mechanical prerequisites of the choke allows the defender to disrupt the sequence at its most vulnerable points rather than attempting to escape after the submission is fully locked.
 
-The Japanese Necktie defense centers on three critical priorities: preventing the arm trap by keeping elbows tight and hands active, denying the perpendicular angle by controlling the attacker's hip rotation, and creating space to recover guard or stand. Unlike defending a standard guillotine where you can sometimes power through with posture and head positioning, the Japanese Necktie uses your own shoulder against you, meaning traditional neck defense alone is insufficient. The defender must address both the head control and the arm trap simultaneously, making this one of the more technically demanding defensive sequences in front headlock defense. Successful defenders develop sensitivity to the early stages of the setup and react with urgency before the attacker can consolidate the position into a finishing configuration.
+The Japanese Necktie defense centers on three critical priorities: preventing the arm trap by keeping elbows tight and hands active, denying the perpendicular angle by controlling the attacker's hip rotation, and creating space to recover guard or stand. Unlike defending a standard guillotine where you can sometimes power through with posture and head positioning, the Japanese Necktie uses your own shoulder against you, meaning traditional neck defense alone is insufficient. The defender must address both the head control and the arm trap simultaneously, making this one of the more technically demanding defensive sequences in front headlock defense. Successful defenders develop sensitivity to the early stages of the setup and react with urgency before the attacker can consolidate the position into a finishing configuration. Once your arm is trapped, the grip is locked and both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
@@ -232,7 +232,7 @@ The Japanese Necktie defense centers on three critical priorities: preventing th
 - Prevent the arm trap at all costs - keep elbows pinched tight to your body and actively strip the attacker's overhook before they consolidate it
 - Deny the perpendicular angle by circling toward the attacker's hips and preventing them from stepping over your back
 - Extract the trapped arm immediately if the overhook is established - every second of delay makes extraction exponentially harder
-- Turn into the attacker rather than away to prevent the choking angle from materializing and load your weight toward them
+- Turn into the attacker rather than away, early and before the grip is locked: after that the turn puts your weight into the choke
 - Maintain chin-to-chest contact to protect the neck while simultaneously working hand fights to address the arm trap
 
 
@@ -258,21 +258,21 @@ The Japanese Necktie defense centers on three critical priorities: preventing th
 - **When to use**: When the attacker begins rotating to perpendicular angle but has not yet locked their grip configuration, making their position unstable during the transition
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Forces the attacker into your closed guard where the Japanese Necktie angle is neutralized and you can work standard front headlock defense from guard
-- **Risk**: If the choke is already partially locked, turning into the attacker may actually tighten the compression as your weight loads into their shoulder
+- **Risk**: If the choke is already partially locked, turning into the attacker may actually tighten the compression as your weight loads into their shoulder. If both sides of your neck are pressed, tap.
 
 ### 3. Drive forward explosively and stand up to break the perpendicular angle and create space
 
 - **When to use**: Early in the setup when the attacker has front headlock control but has not yet secured a deep arm trap or begun their rotation to perpendicular position
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: Standing removes most of the attacker's leverage and mechanical advantage, converting the position to a standing front headlock scramble where Japanese Necktie is very difficult to finish
-- **Risk**: If the arm trap is already secure, standing may load your weight into the choke and accelerate unconsciousness rather than creating escape
+- **Risk**: If the arm trap is already secure, standing may load your weight into the choke and accelerate unconsciousness rather than creating escape. If both sides of your neck are pressed, tap.
 
 ### 4. Granby roll away from the trapped arm side to invert and recover guard
 
-- **When to use**: When the attacker commits their weight forward during the rotation and their hips are high, creating space underneath for the rolling escape
+- **When to use**: When the attacker commits their weight forward during the rotation and their hips are high, creating space underneath for the rolling escape. Only while their grip is still open
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Creates complete separation from the choking position and allows full guard recovery with the attacker's grips broken by the rotational momentum
-- **Risk**: If timing is off, the roll can expose your back further and the attacker may transition to back control instead of maintaining the choke attempt
+- **Risk**: If timing is off, the roll can expose your back further and the attacker may transition to back control instead of maintaining the choke attempt. With the grip locked, the roll twists your own neck: do not roll, tap.
 
 
 
@@ -285,8 +285,8 @@ The Japanese Necktie defense centers on three critical priorities: preventing th
 <p class="section-subtitle">How do you escape Japanese Necktie from Front Headlock?</p>
 
 - Extract trapped arm and immediately recover to turtle with tight defensive posture, then work standard turtle escapes to guard or standing
-- Turn into attacker and pull guard, using the rotation to break the perpendicular angle and neutralize the choking mechanics in closed guard
-- Drive forward and stand up to break the angle, then circle away while hand fighting to strip the front headlock control entirely
+- Before the grip is locked, turn into the attacker and pull guard, using the rotation to break the perpendicular angle and neutralize the choking mechanics in closed guard
+- Early, before your arm is trapped, drive forward and stand up to break the angle, then circle away while hand fighting to strip the front headlock control entirely
 
 
 </section>
@@ -303,7 +303,7 @@ Extract the trapped arm early before grip lock is established, then use the free
 
 ### → [[Positions/Closed Guard]]
 
-Turn into the attacker during their rotation phase and pull them into your closed guard, where the perpendicular angle required for the Japanese Necktie is impossible to achieve and you can work standard guard attacks
+Before the grip is locked, turn into the attacker during their rotation phase and pull them into your closed guard, where the perpendicular angle required for the Japanese Necktie is impossible to achieve and you can work standard guard attacks
 
 
 
@@ -338,7 +338,7 @@ Turn into the attacker during their rotation phase and pull them into your close
 ### 5. Waiting too long to react, hoping the attacker will fail to lock the submission
 
 - **Consequence**: The Japanese Necktie has an extremely fast transition from setup to finish once all elements are in place, and passive defense almost always results in the choke being locked before you can respond
-- **Correction**: React with urgency the moment you recognize the arm trap being established. The defensive window is narrow - 2-3 seconds from arm trap to locked choke. Every moment of hesitation reduces escape probability significantly.
+- **Correction**: React with urgency the moment you recognize the arm trap being established. The defensive window is narrow - 2-3 seconds from arm trap to locked choke. Every moment of hesitation reduces escape probability significantly. Once it is locked and both sides of your neck are pressed, tap.
 
 
 
@@ -357,7 +357,7 @@ Train with a partner who slowly demonstrates the Japanese Necktie setup sequence
 Partner establishes the overhook arm trap at varying levels of tightness. Practice extracting your arm using proper mechanics: push on their elbow with your free hand while pulling your trapped arm toward your head. Start with loose overhooks and progressively increase resistance. Drill until arm extraction becomes a reflexive response to the overhook sensation. Perform 20-30 repetitions per side per session.
 
 **Phase 3: Escape Combinations** - Chaining defensive options based on attacker's reactions
-Positional sparring from front headlock where partner attempts Japanese Necktie. Practice the full defensive decision tree: attempt arm extraction first; if blocked, turn into attacker for guard pull; if rotation is already established, attempt standing escape. Partner provides progressive resistance and varies their attack timing. Focus on flowing between defensive options based on what the attacker gives you rather than committing to a single escape.
+Positional sparring from front headlock where partner attempts Japanese Necktie. Practice the full defensive decision tree: attempt arm extraction first; if blocked, turn into attacker for guard pull; if the grip is locked and both sides of your neck are pressed, tap. Partner provides progressive resistance and varies their attack timing. Focus on flowing between defensive options based on what the attacker gives you rather than committing to a single escape.
 
 **Phase 4: Live Defense Integration** - Defending Japanese Necktie during live rolling scenarios
 Incorporate Japanese Necktie defense into live rolling by having training partners deliberately hunt for the submission from turtle and front headlock. Practice defending while fatigued and under pressure. Develop the ability to recognize the setup during scrambles and react with appropriate defensive urgency. Include tap timing awareness - practice tapping when the choke reaches the point of no return rather than fighting through a locked submission.

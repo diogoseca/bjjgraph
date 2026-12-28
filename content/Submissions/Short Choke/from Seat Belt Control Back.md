@@ -198,7 +198,7 @@ From the Seat Belt Control Back position, the diagonal over-under grip provides 
 
 - **Feeding the lapel above the chin onto the jaw instead of across the throat at carotid level**
   - Consequence: Creates a jaw crank rather than a blood choke, which is painful but does not produce unconsciousness and gives the opponent time to mount a grip-fighting defense
-  - Correction: Aim the lapel feed at the Adam's apple level. Pull the collar material downward as you feed it across to ensure it slides under the chin and sits against the carotid arteries.
+  - Correction: Feed the lapel under the chin. Pull the collar material downward as you feed it across, so that it lies below the jaw and presses on the two sides of the neck, not on the Adam's apple.
 
 - **Gripping the collar too far from the neck with extended arms rather than a compact grip**
   - Consequence: Reduces choking pressure dramatically because the force is dispersed over a wider area. The opponent can insert fingers and create space to defend before the choke tightens.
@@ -224,7 +224,7 @@ From the Seat Belt Control Back position, the diagonal over-under grip provides 
 
 - Exploit the attacker's grip transition window when they release the seat belt to reach for the collar, as this creates a momentary reduction in back control
 
-- Maintain active hip movement to prevent the attacker from settling into a stable finishing position even if the collar grip is initially secured
+- Maintain active hip movement to prevent the attacker from settling into a stable finishing position even if the collar grip is initially secured. Once the choke tightens, do not move any more: tap
 
 - Keep elbows tight to your body to prevent arm isolation while defending the collar, since extending arms to fight grips can expose armbar entries
 

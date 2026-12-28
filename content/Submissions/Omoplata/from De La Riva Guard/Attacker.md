@@ -39,7 +39,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
     {
       "@type": "HowToStep",
       "name": "Complete the hip switch to perpendicular",
-      "text": "Rotate your hips from the angled DLR position to fully perpendicular relative to the opponent's body. Your body should form a roughly 90-degree angle with theirs, with your hips tight against their shoulder. Use your non-hooking leg to push off the mat and drive the rotation through.",
+      "text": "Rotate your hips from the angled DLR position to fully perpendicular relative to the opponent's body. Your body should form a roughly 90-degree angle with theirs, with your hips tight against their shoulder. Use your non-hooking leg to push off the mat and turn smoothly, without a jerk, because the shoulder is already under your leg.",
       "position": 4
     },
     {
@@ -57,13 +57,13 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
     {
       "@type": "HowToStep",
       "name": "Apply shoulder pressure progressively",
-      "text": "Lean your torso forward over the opponent's trapped arm while maintaining the perpendicular angle. Apply pressure slowly and progressively by driving your hips forward and dropping your chest weight onto the shoulder. Control the rate of rotation to allow time for the tap.",
+      "text": "Lean your torso forward over the opponent's trapped arm while maintaining the perpendicular angle. Apply pressure slowly and progressively by moving your hips forward and lowering your chest weight onto the shoulder. Control the rate of rotation to allow time for the tap.",
       "position": 7
     },
     {
       "@type": "HowToStep",
       "name": "Finish or transition",
-      "text": "As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance.",
+      "text": "As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and moving forward slowly, because the arm is still in the lock, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance.",
       "position": 8
     }
   ],
@@ -91,7 +91,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
       "name": "What physical indicators tell you the opponent's shoulder is approaching the submission threshold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent's shoulder begins to elevate involuntarily as the rotator cuff muscles reach their elastic limit. You will feel increasing resistance followed by a sudden decrease in resistance as the joint reaches end range. The opponent's body may begin to shift or squirm as pain signals intensify. Their breathing pattern often changes, becoming shorter and more rapid. Any verbal response or facial grimace indicates you are near the threshold and must control pressure carefully."
+        "text": "The opponent's shoulder begins to elevate involuntarily as the joint comes near the end of its range. You will feel the resistance rise: hold there and wait for the tap. The opponent's body may begin to shift or squirm, and their breathing often becomes shorter and more rapid. Any sound of distress or facial grimace counts as a tap: let go at once."
       }
     },
     {
@@ -107,7 +107,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
       "name": "At what stage does the omoplata from DLR become functionally inescapable for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata is nearly inescapable once the leg drapes the shoulder, the hips are fully perpendicular, and the far hip grip blocks the roll. All three conditions must hold simultaneously: the leg fully draped over the shoulder with the hamstring pressing the shoulder blade, full perpendicular hip alignment, and the far hip grip blocking the forward roll. Before all three are established, the defender has viable escape windows. Once all three are locked, only a technically precise limp arm extraction or a late forward roll with the attacker following to the back remain possible."
+        "text": "The omoplata is nearly inescapable once the leg drapes the shoulder, the hips are fully perpendicular, and the far hip grip blocks the roll. All three conditions must hold simultaneously: the leg fully draped over the shoulder with the hamstring pressing the shoulder blade, full perpendicular hip alignment, and the far hip grip blocking the forward roll. Before all three are established, the defender has viable escape windows. Once all three are locked, the safe answer for the defender is the tap."
       }
     },
     {
@@ -123,7 +123,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
       "name": "DLR omoplata: they straighten the arm and your wrist grip slips — what grip fix saves the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Switch from a loose wrist grip to an S-grip or figure-four clamp over the forearm, pinning their hand to your hip or the mat to block elbow rotation. If the arm is straightening, bring your free hand to an overhook above their elbow and walk your hips toward their head to re-bend the arm, restoring the shoulder rotation angle before reapplying downward pressure through your chest and hips."
+        "text": "Switch from a loose wrist grip to an S-grip or figure-four clamp over the forearm, pinning their hand to your hip or the mat to block elbow rotation. If the arm is straightening, bring your free hand to an overhook above their elbow and walk your hips toward their head until the arm bends again, without leaning on the straight arm. Only then press again, slowly, through your chest and hips."
       }
     }
   ]
@@ -338,11 +338,11 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 1. **Establish DLR hook with cross grip**: Secure the De La Riva hook behind the opponent's near knee with active pulling tension. Establish a strong cross sleeve grip on the far arm. Your non-hooking foot should be on the opponent's hip or bicep to manage distance and control their posture. (Timing: 0-3 seconds)
 2. **Create the arm posting reaction**: Pull the opponent forward using the DLR hook and cross grip simultaneously. Drive your non-hooking foot into their hip to off-balance them. The goal is to force them to post their trapped arm on the mat or extend it forward to base, creating the opening for the leg swing. (Timing: 2-4 seconds)
 3. **Swing the DLR leg over the shoulder**: Release the DLR hook and redirect that leg over the opponent's trapped arm and shoulder in one fluid motion. Your hamstring should drape across the back of their shoulder with your calf crossing their neck or upper back. Maintain the cross grip throughout to prevent arm extraction. (Timing: 1-2 seconds)
-4. **Complete the hip switch to perpendicular**: Rotate your hips from the angled DLR position to fully perpendicular relative to the opponent's body. Your body should form a roughly 90-degree angle with theirs, with your hips tight against their shoulder. Use your non-hooking leg to push off the mat and drive the rotation through. (Timing: 1-2 seconds)
+4. **Complete the hip switch to perpendicular**: Rotate your hips from the angled DLR position to fully perpendicular relative to the opponent's body. Your body should form a roughly 90-degree angle with theirs, with your hips tight against their shoulder. Use your non-hooking leg to push off the mat and turn smoothly, without a jerk, because the shoulder is already under your leg. (Timing: 1-2 seconds)
 5. **Establish hip control and sit up**: Immediately reach across and grip the opponent's far hip or belt to block the forward roll escape. Sit up to an upright position while keeping your leg heavy across their shoulder. Your weight should be pressing down through their shoulder blade, flattening them to the mat. (Timing: 2-3 seconds)
 6. **Secure wrist control for the finish**: Control the opponent's wrist on the trapped arm using an overhook or direct grip. Pin their hand to your hip or the mat to prevent them from rotating their elbow inward. This eliminates their ability to relieve shoulder pressure by changing arm angle. (Timing: 1-2 seconds)
-7. **Apply shoulder pressure progressively**: Lean your torso forward over the opponent's trapped arm while maintaining the perpendicular angle. Apply pressure slowly and progressively by driving your hips forward and dropping your chest weight onto the shoulder. Control the rate of rotation to allow time for the tap. (Timing: 4-6 seconds)
-8. **Finish or transition**: As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance. (Timing: Variable)
+7. **Apply shoulder pressure progressively**: Lean your torso forward over the opponent's trapped arm while maintaining the perpendicular angle. Apply pressure slowly and progressively by moving your hips forward and lowering your chest weight onto the shoulder. Control the rate of rotation to allow time for the tap. (Timing: 4-6 seconds)
+8. **Finish or transition**: As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and moving forward slowly, because the arm is still in the lock, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance. (Timing: Variable)
 
 
 </section>
@@ -367,8 +367,8 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 <p class="section-subtitle">How might your opponent defend against Omoplata from De La Riva Guard?</p>
 
 - **Forward roll escape before hip control is established** (Effectiveness: High) - Your Response: Follow the roll by keeping leg contact, without weight on the shoulder, and immediately taking the back as they complete the roll. Alternatively, block the roll preemptively by gripping the far hip the moment your leg clears the shoulder. → Leads to [[Positions/De La Riva Guard]]
-- **Posture up and extract the trapped arm by pulling elbow inward** (Effectiveness: Medium) - Your Response: Tighten the leg across the shoulder and pull the wrist outward to prevent elbow retraction. If the arm begins to slip, transition to a triangle by swinging the free leg across the neck while the arm is partially extracted. → Leads to [[Positions/De La Riva Guard]]
-- **Stack and drive forward to pass the guard during the hip switch** (Effectiveness: Medium) - Your Response: Use the stacking momentum to invert underneath and complete the omoplata from the inverted angle, or release the omoplata attempt and recover to closed guard or DLR using the stacking energy to reset your hip position. → Leads to [[Positions/Closed Guard]]
+- **Posture up and extract the trapped arm by pulling elbow inward** (Effectiveness: Medium) - Your Response: Tighten the leg across the shoulder and pin their hand to your hip to prevent elbow retraction, without leaning on the shoulder while they pull. If the arm begins to slip, transition to a triangle by swinging the free leg across the neck while the arm is partially extracted. → Leads to [[Positions/De La Riva Guard]]
+- **Stack and drive forward to pass the guard during the hip switch** (Effectiveness: Medium) - Your Response: Release the omoplata attempt and recover to closed guard or DLR, using the stacking energy to reset your hip position. Do not stay upside down under their weight: it would lie on your neck. → Leads to [[Positions/Closed Guard]]
 - **Limp arm and withdraw before the leg clears the shoulder** (Effectiveness: High) - Your Response: If the arm is extracted before the leg clears, immediately re-establish the DLR hook and cross grip to reset. Use the opponent's retraction motion to off-balance them for a sweep or re-attempt when they extend again. → Leads to [[Positions/De La Riva Guard]]
 
 
@@ -388,7 +388,7 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 ### 2. Incomplete hip switch leaving the body at a diagonal rather than perpendicular
 
 - **Consequence**: The shoulder pressure is applied at a weak angle, allowing the opponent to posture up and extract the arm with minimal effort
-- **Correction**: Commit fully to the hip rotation. Use your free leg to push off the mat and drive your hips all the way through until you are sitting perpendicular to the opponent. Your belly button should point at right angles to their spine.
+- **Correction**: Commit fully to the hip rotation. Use your free leg to push off the mat and bring your hips all the way round, without a jerk, until you are sitting perpendicular to the opponent. Your belly button should point at right angles to their spine.
 
 ### 3. Failing to control the far hip immediately after the leg clears
 
@@ -408,7 +408,7 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 ### 6. Applying the finish with speed and jerking motion instead of progressive pressure
 
 - **Consequence**: Risk of serious shoulder injury to training partner including rotator cuff tears and labrum damage that can require surgery
-- **Correction**: Always apply pressure slowly over 4-6 seconds minimum. The shoulder joint has limited rotational range and injuries happen quickly. Lean forward progressively and give your partner time to recognize the pressure and tap.
+- **Correction**: Always apply pressure slowly over 4-6 seconds minimum, in competition too, and hold at the first firm resistance. The shoulder joint has limited rotational range and injuries happen quickly. Lean forward progressively and give your partner time to recognize the pressure and tap.
 
 
 
@@ -427,13 +427,13 @@ Practice the leg swing from DLR hook to shoulder drape with no resistance. Partn
 Partner provides light resistance in DLR top. Practice the off-balancing sequence that forces the arm post, then execute the leg swing on the reaction. Partner defends at 30% to build timing recognition. 10 entries per round, 3-minute rounds.
 
 **Phase 3: Finish and Hip Control** - Completing the omoplata from the seated position
-Start from the omoplata position already established (leg over shoulder, perpendicular). Drill the far hip grip, sit-up sequence, wrist control, and progressive finishing pressure. Partner attempts forward roll escape at 50% resistance to build hip control reflexes.
+Start from the omoplata position already established (leg over shoulder, perpendicular). Drill the far hip grip, sit-up sequence, wrist control, and progressive finishing pressure. Partner attempts forward roll escape at 50% resistance to build hip control reflexes. While the partner rolls, put no pressure on the shoulder; press slowly and stop at the first firm resistance.
 
 **Phase 4: Full Sequence with Chains** - Complete entry-to-finish with transition options
-Full resistance positional sparring starting from DLR. Attempt the omoplata entry and finish, but chain to sweeps, triangles, or back takes when defended. Partner provides full defensive resistance. Focus on reading which chain option to take based on the defensive reaction.
+Full resistance positional sparring starting from DLR. Attempt the omoplata entry and finish, but chain to sweeps, triangles, or back takes when defended. Partner provides full defensive resistance. Focus on reading which chain option to take based on the defensive reaction. Only the changes are quick: no shoulder is pressed fast.
 
 **Phase 5: Competition Integration** - Integrating into live rolling and match strategy
-Use the omoplata from DLR as a primary attack during open rolling sessions. Track success rate and identify which defensive reactions you encounter most frequently. Develop your top 2-3 chain options for the most common defenses you face.
+Use the omoplata from DLR as a primary attack during open rolling sessions. Track success rate and identify which defensive reactions you encounter most frequently. Develop your top 2-3 chain options for the most common defenses you face. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

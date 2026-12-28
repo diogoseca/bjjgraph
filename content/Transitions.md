@@ -6831,7 +6831,7 @@ The Counter from Estima Lock turns the trapped ankle against the twist, frames o
 
 ### [[Transitions/Counter heel hook|Counter heel hook]]
 
-A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee while you grab theirs, racing to finish as they commit to their attack.
+A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee first, and only then takes the heel they expose as they commit to their attack.
 
 ### [[Transitions/Counter-entangle to 50-50 Guard|Counter-entangle to 50-50 Guard]]
 

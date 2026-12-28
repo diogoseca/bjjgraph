@@ -33,13 +33,13 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
     {
       "@type": "HowToStep",
       "name": "Leg extraction and escape to standing or guard recovery",
-      "text": "When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk If successful: Complete disengagement from the leg entanglement eliminates the heel hook threat and allows re-engagement from a safer position",
+      "text": "When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk, as long as nobody holds your heel If successful: Complete disengagement from the leg entanglement eliminates the heel hook threat and allows re-engagement from a safer position",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Counter heel hook by matching inside position and attacking opponent's exposed heel",
-      "text": "When the attacker overcommits to their own attack and loses inside position parity, exposing their own heel in the process If successful: Forces the attacker to abandon their attack to defend their own heel, potentially reversing the positional dynamic",
+      "text": "When the attacker overcommits to their own attack and loses inside position parity, exposing their own heel in the process, and your own heel is free If successful: Forces the attacker to abandon their attack to defend their own heel, potentially reversing the positional dynamic",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
       "name": "What defensive options are available against the heel hook from 50-50 Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defensive hierarchy is: first, hide the heel by rotating your knee inward to mechanically protect the joint. Second, strip the attacker's grips through two-on-one fighting before they establish a deep heel cup. Third, extract your leg from the entanglement if inside position recovery is not achievable within 3-5 seconds. Fourth, counter-attack by matching inside position and threatening the attacker's heel, but only after your own heel is fully defended."
+        "text": "The primary defensive hierarchy is: first, hide the heel by rotating your knee inward to mechanically protect the joint. Second, strip the attacker's grips through two-on-one fighting before they establish a deep heel cup. Third, extract your leg from the entanglement if inside position recovery is not achievable within 3-5 seconds. Fourth, counter-attack by matching inside position and threatening the attacker's heel, but only after your own heel is fully defended. If your heel is held and begins to turn, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
       "name": "How do you decide whether to fight for position reversal or extract your leg and disengage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Assess inside position within the first 3-5 seconds of the engagement. If you have inside position parity or can realistically recover it through immediate hip movement, fight for reversal by matching the attacker's position and sweeping to top. If the attacker has clear inside control that you cannot match quickly, immediately shift to leg extraction and escape to standing or guard recovery. Fighting for reversal without inside position wastes energy and increases submission risk."
+        "text": "Assess inside position within the first 3-5 seconds of the engagement. If you have inside position parity or can realistically recover it through immediate hip movement, fight for reversal by matching the attacker's position and sweeping to top. If the attacker has clear inside control that you cannot match quickly, shift to leg extraction and escape to standing or guard recovery at once, as long as nobody holds your heel. Fighting for reversal without inside position wastes energy and increases submission risk."
       }
     }
   ]
@@ -252,7 +252,7 @@ Defending the heel hook from 50-50 Guard requires immediate recognition and prio
 - Rotate your knee inward toward your opposite hip to mechanically hide the heel and reduce rotational vulnerability
 - Assess inside position honestly within 3-5 seconds to determine whether reversal or extraction is the higher-percentage strategy
 - Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning
-- Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
+- As long as nobody holds your heel, maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
 
 
 </section>
@@ -277,21 +277,21 @@ Defending the heel hook from 50-50 Guard requires immediate recognition and prio
 - **When to use**: When the attacker has established one or both hands on your heel but has not yet begun rotational pressure
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
 - **If successful**: Breaking the attacker's grip resets the submission sequence and creates a window for position recovery or counter-attack
-- **Risk**: Engaging in grip fighting while the heel is partially controlled requires careful timing since the attacker may accelerate rotation during the exchange
+- **Risk**: The attacker may begin the rotation during the exchange: at the first turn of the heel stop fighting the grip and tap
 
 ### 3. Leg extraction and escape to standing or guard recovery
 
-- **When to use**: When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk
+- **When to use**: When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk, as long as nobody holds your heel
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Complete disengagement from the leg entanglement eliminates the heel hook threat and allows re-engagement from a safer position
 - **Risk**: Extraction requires temporarily releasing your own leg control, which may expose your heel during the extraction movement
 
 ### 4. Counter heel hook by matching inside position and attacking opponent's exposed heel
 
-- **When to use**: When the attacker overcommits to their own attack and loses inside position parity, exposing their own heel in the process
+- **When to use**: When the attacker overcommits to their own attack and loses inside position parity, exposing their own heel in the process, and your own heel is free
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
 - **If successful**: Forces the attacker to abandon their attack to defend their own heel, potentially reversing the positional dynamic
-- **Risk**: Attempting counter-attacks while your own heel is exposed is extremely dangerous and should only be used when the attacker has clearly compromised their own defense
+- **Risk**: Attempting counter-attacks while your own heel is exposed is extremely dangerous: never do it, however open their heel is
 
 
 
@@ -304,7 +304,7 @@ Defending the heel hook from 50-50 Guard requires immediate recognition and prio
 <p class="section-subtitle">How do you escape Heel Hook from 50-50 Guard?</p>
 
 - Extract trapped leg by rotating knee inward, stripping attacker's grips with two-on-one fighting, then pushing their hips away to create space for full leg extraction and disengagement
-- Counter-entangle by matching inside position through aggressive hip movement and leg repositioning, then reverse to top 50-50 Guard to become the attacker
+- Once your heel is free, counter-entangle by matching inside position through aggressive hip movement and leg repositioning, then reverse to top 50-50 Guard to become the attacker
 - Transition to Single Leg X-Guard by freeing outside leg and establishing a butterfly hook behind the attacker's knee, creating sweep opportunities from a more favorable entanglement
 
 
@@ -342,7 +342,7 @@ Extract your trapped leg from the entanglement after breaking the attacker's gri
 ### 2. Straightening the trapped leg under pressure instead of rotating the knee inward
 
 - **Consequence**: A straight leg exposes the heel and removes the mechanical protection that knee rotation provides. This makes the heel hook exponentially easier to finish.
-- **Correction**: Maintain a bent knee with inward rotation at all times. The knee rotation mechanically hides the heel and reduces the rotational torque that can reach the knee ligaments.
+- **Correction**: Maintain a bent knee with inward rotation at all times. The turned knee hides the heel as long as nobody holds it. If your heel is held and begins to turn, tap: turning the knee does not take the force off the ligaments then.
 
 ### 3. Delaying the tap when rotational pressure is already applied
 
@@ -352,7 +352,7 @@ Extract your trapped leg from the entanglement after breaking the attacker's gri
 ### 4. Remaining static on bottom without creating any hip movement or positional changes
 
 - **Consequence**: Allows the attacker to fully settle their weight, establish inside control, and methodically expose the heel without interference.
-- **Correction**: Maintain constant hip mobility through shrimping, bridging, and directional changes. Even small hip adjustments prevent the attacker from settling and create micro-opportunities for escape or grip disruption.
+- **Correction**: As long as nobody holds your heel, maintain constant hip mobility through shrimping, bridging, and directional changes. Even small hip adjustments prevent the attacker from settling and create micro-opportunities for escape or grip disruption.
 
 
 
@@ -368,13 +368,13 @@ Extract your trapped leg from the entanglement after breaking the attacker's gri
 Practice knee inward rotation to hide the heel against a partner who slowly reaches for heel access. Build the habit of immediate heel protection when recognizing any threat to your foot position. Practice all tap signals until they become reflexive responses to rotational pressure.
 
 **Phase 2: Grips Under Pressure** - Stripping heel grips and preventing deep heel cup
-Partner establishes progressively deeper grips on your heel while you practice two-on-one grip fighting to strip their control. Start at 30% resistance and increase to 60%. Focus on timing your grip strips before the attacker can consolidate both hands on the heel.
+Partner establishes progressively deeper grips on your heel, without ever turning it, while you practice two-on-one grip fighting to strip their control. Start at 30% resistance and increase to 60%. Focus on timing your grip strips before the attacker can consolidate both hands on the heel.
 
 **Phase 3: Escape and Counter Integration** - Complete defensive sequences with live resistance
-Combine heel defense, grip fighting, and escape or counter-attack options against a partner providing 50-70% resistance. Practice the full decision tree: defend heel, strip grips, assess position, then either reverse or extract. Include scenarios where tapping is the correct decision to reinforce safety awareness.
+Combine heel defense, grip fighting, and escape or counter-attack options against a partner providing 50-70% resistance. Practice the full decision tree: defend heel, strip grips, assess position, then either reverse or extract. Nobody turns a heel: once both hands are closed on yours, tap and start again.
 
 **Phase 4: Live Defensive Sparring** - Surviving and escaping heel hooks in live rolling
-Start from 50-50 bottom against trusted training partners with heel hook experience. The attacker uses full technique at controlled speed while you apply the complete defensive framework. Debrief after each repetition to identify defensive gaps and refine timing.
+Start from 50-50 bottom against trusted training partners with heel hook experience. The attacker turns the heel slowly and stops when the slack is gone, while you apply the complete defensive framework and tap as soon as the heel turns. Debrief after each repetition to identify defensive gaps and refine timing.
 
 
 

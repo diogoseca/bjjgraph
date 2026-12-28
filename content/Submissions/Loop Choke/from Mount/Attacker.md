@@ -45,7 +45,7 @@ description: "The Loop Choke from Mount sets one hand deep in the collar and the
     {
       "@type": "HowToStep",
       "name": "Create diagonal pulling vectors",
-      "text": "The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work.",
+      "text": "The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work. Pull slowly, and only until the slack is gone.",
       "position": 5
     },
     {
@@ -111,7 +111,7 @@ description: "The Loop Choke from Mount sets one hand deep in the collar and the
       "name": "They posture up and frame while you hold the deep collar grip in mount: what stops the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When they posture up or create frames, immediately lower your chest toward their head and drive your weight through the collar grip. Use your hips to pin their shoulders back to the mat rather than allowing them to create vertical space. The frames they create can actually help tighten the choke if you drive forward into them while maintaining your diagonal pulling vectors. If they successfully create significant space, consider transitioning to a mounted triangle or armbar on the framing arm rather than losing the position entirely."
+        "text": "When they posture up or create frames, immediately lower your chest toward their head and put your weight on their upper body, not on the collar grip. Use your hips to pin their shoulders back to the mat rather than allowing them to create vertical space. Keep both grips closed without pulling while they push. If they successfully create significant space, consider transitioning to a mounted triangle or armbar on the framing arm rather than losing the position entirely."
       }
     }
   ]
@@ -258,7 +258,7 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 - Opponent's defensive frames can be used to help feed the initial collar grip deeper
 - Weight distribution should pin opponent's shoulders while allowing collar manipulation
 - The loop configuration creates a self-tightening mechanism as opponent resists
-- Timing the finish with opponent's defensive movements increases effectiveness
+- Take the second grip while they are busy defending, and close the choke slowly once they lie still
 
 
 </section>
@@ -291,7 +291,7 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 2. **Feed deep collar grip on far side**: Reach across with one hand (right hand to opponent's right collar) and feed your hand deep into their far collar, getting at least four fingers inside with your thumb against their neck. The deeper the grip, the more effective the choke. Use your opposite hand to pull their collar away from their neck to create space for insertion. Your elbow should be high and your grip should reach past their trachea toward the back of their neck. (Timing: 3-4 seconds)
 3. **Secure opposite side lapel grip**: While maintaining the deep collar grip, use your free hand to grab the opponent's near-side lapel or collar, creating the loop configuration. This grip should be positioned near their shoulder or upper chest area. The two grips now form opposing vectors - one deep in the collar, one controlling the near lapel. (Timing: 2-3 seconds)
 4. **Adjust base and posture for finishing mechanics**: Shift your weight slightly toward the side of your deep collar grip while maintaining mount control. Your knee on the deep-grip side should post out for base, while your opposite knee stays tight to their body. Lower your chest toward their head while keeping your elbows tight and grips secure. This positioning creates the proper angle for the choking mechanism. (Timing: 1-2 seconds)
-5. **Create diagonal pulling vectors**: The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work. (Timing: 2-3 seconds)
+5. **Create diagonal pulling vectors**: The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work. Pull slowly, and only until the slack is gone. (Timing: 2-3 seconds)
 6. **Apply controlled finishing pressure**: Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. When the collar has closed both sides of the neck, hold your hands where they are and wait for the tap. Open them at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the setup is wrong: reset rather than forcing it. (Timing: 3-5 seconds)
 
 
@@ -316,11 +316,11 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 
 <p class="section-subtitle">How might your opponent defend against Loop Choke from Mount?</p>
 
-- **Frames against attacker's hips and attempts to bridge and shrimp to escape mount** (Effectiveness: Low) - Your Response: Use your grips on their collar to base out and prevent the bridge, then continue tightening the choke as they expend energy. Their bridging motion can actually help tighten the collar around their neck. → Leads to [[Positions/Mount]]
+- **Frames against attacker's hips and attempts to bridge and shrimp to escape mount** (Effectiveness: Low) - Your Response: Base out with your knees and feet, not by the collar. Their bridge tightens the collar around their neck by itself, so pull nothing while they bridge, and close the choke slowly once they lie flat again. → Leads to [[Positions/Mount]]
 - **Grabs and pulls on the deep collar grip wrist to prevent proper positioning** (Effectiveness: Medium) - Your Response: If they grab your wrist, use your free hand to reinforce the grip or to strip their hand away. Alternatively, use their pulling to help you circle your elbow over their face, which can set up the loop configuration from a different angle. → Leads to [[Positions/Mount]]
-- **Tucks chin deeply to protect neck and collar access** (Effectiveness: Medium) - Your Response: If the chin is tucked early, use collar drags and arm attacks to force them to extend their neck. Alternatively, transition to other mount attacks like Americana or armbar to create reactions that expose the collar. Once they defend other attacks, the collar becomes available again. → Leads to [[Positions/Mount]]
-- **Turns into opponent to prevent the loop configuration and attempts to go to turtle** (Effectiveness: Low) - Your Response: If they turn into you, maintain your deep collar grip and transition to their back or to a modified mount position. The turning motion often makes the collar grip even deeper, and you can finish the loop choke from back control or side mount. → Leads to [[Positions/Mount]]
-- **Strips the lapel grip before the loop is fully established and bridges explosively to recover guard** (Effectiveness: High) - Your Response: This is the most effective defense if executed early. Counter by using your deep grip to off-balance them, or fake the loop choke to set up other attacks. If they're focused on defending the lapel grip, switch to armbar or Americana attacks on the defending arm. → Leads to [[Positions/Closed Guard]]
+- **Tucks chin deeply to protect neck and collar access** (Effectiveness: Medium) - Your Response: If the chin is tucked early, use arm attacks, or a collar drag that turns their whole upper body and not only the head, to make them lift the chin. Alternatively, transition to other mount attacks like Americana or armbar to create reactions that expose the collar. Once they defend other attacks, the collar becomes available again. → Leads to [[Positions/Mount]]
+- **Turns into opponent to prevent the loop configuration and attempts to go to turtle** (Effectiveness: Low) - Your Response: If they turn into you, maintain your deep collar grip and transition to their back or to a modified mount position. The turning motion often makes the collar grip even deeper, so pull nothing while they turn. Close the loop choke slowly from back control or side mount once they are still. → Leads to [[Positions/Mount]]
+- **Strips the lapel grip before the loop is fully established and bridges explosively to recover guard** (Effectiveness: High) - Your Response: This is the most effective defense if executed early. Counter by keeping your base and holding the deep grip without pulling on it, or fake the loop choke to set up other attacks. If they're focused on defending the lapel grip, switch to armbar or Americana attacks on the defending arm. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -339,7 +339,7 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 ### 2. Rising too high in mount while attempting the choke, sacrificing base and stability
 
 - **Consequence**: Opponent can easily bridge and roll, escaping mount and potentially reversing position
-- **Correction**: Maintain low center of gravity with hips heavy on opponent's torso. Your chest should lower toward their head as you finish, not rise away from them. Think of driving your weight through the choke rather than pulling upward.
+- **Correction**: Maintain low center of gravity with hips heavy on opponent's torso. Your chest should lower toward their head as you finish, not rise away from them. Bring your weight down slowly rather than pulling upward.
 
 ### 3. Pulling both grips in the same direction or straight down rather than creating diagonal opposing vectors
 
@@ -380,13 +380,13 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 Drill the collar grip entry repeatedly against a stationary partner from mount. Focus exclusively on getting four fingers deep past the trachea with the thumb against the neck. Practice pulling the collar open with the free hand to create insertion space. Perform 20 repetitions per side until the grip entry becomes automatic and consistently deep.
 
 **Phase 2: Loop Configuration and Finishing Vectors** - Coordinating both grips and diagonal pulling mechanics
-With both grips established on a compliant partner, practice the diagonal pulling motion that creates the loop tightening. Focus on the X-pattern with your forearms - deep grip toward your hip, lapel grip across to your opposite shoulder. Apply light pressure and have your partner give feedback on whether they feel bilateral carotid compression versus tracheal pressure. Reset and adjust until the blood choke sensation is consistent.
+With both grips established on a compliant partner, practice the diagonal pulling motion that creates the loop tightening. Focus on the X-pattern with your forearms - deep grip toward your hip, lapel grip across to your opposite shoulder. Apply light pressure and have your partner give feedback on whether they feel bilateral carotid compression versus tracheal pressure. Reset and adjust until the blood choke sensation is consistent. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 3: Setup Integration with Mount Control** - Combining arm isolation, grip entry, and mount retention
-From mount against a partner providing 50% resistance, practice the full sequence: consolidate mount, isolate the near arm, feed the deep collar grip, establish the lapel grip, and apply finishing pressure. Partner provides realistic but controlled defensive reactions including framing, wrist grabs, and light bridging. Focus on maintaining mount throughout the entire setup sequence without losing position.
+From mount against a partner providing 50% resistance, practice the full sequence: consolidate mount, isolate the near arm, feed the deep collar grip, establish the lapel grip, and apply finishing pressure. Partner provides realistic but controlled defensive reactions including framing, wrist grabs, and light bridging. Focus on maintaining mount throughout the entire setup sequence without losing position. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 4: Live Positional Sparring with Attack Chains** - Applying the loop choke within submission chains against full resistance
-Begin in mount against a fully resisting partner. Integrate the loop choke as part of your mount attack system, combining it with cross collar choke threats, Americana setups, and armbar entries. The loop choke should flow naturally from defensive reactions to your other attacks. Track completion rates and identify which setups create the highest percentage entries into the loop configuration.
+Begin in mount against a fully resisting partner. Integrate the loop choke as part of your mount attack system, combining it with cross collar choke threats, Americana setups, and armbar entries. The loop choke should flow naturally from defensive reactions to your other attacks. Track completion rates and identify which setups create the highest percentage entries into the loop configuration. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

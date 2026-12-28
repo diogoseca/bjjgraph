@@ -183,7 +183,7 @@ The critical finishing mechanics rely on three elements working in concert: perp
 
 - Cut the finishing angle after locking by walking shoulders away from the opponent, which dramatically increases choking pressure on the carotid arteries
 
-- Apply progressive finishing pressure through knee squeeze and head control rather than explosive cranking, allowing the blood choke to take effect over 4-6 seconds
+- Apply progressive finishing pressure through knee squeeze and head control rather than explosive cranking, and hold without adding once both sides of the neck are closed
 
 - Maintain chain submission awareness throughout—every triangle defense opens armbar, omoplata, or gogoplata transitions that punish escape attempts
 
@@ -221,7 +221,7 @@ The critical finishing mechanics rely on three elements working in concert: perp
 
 - **Failing to control the opponent's posture after locking the triangle, allowing them to sit up and stack**
   - Consequence: An opponent with posture inside a locked triangle can stack you, create passing angles, or generate enough space to extract their head entirely. The triangle becomes a liability rather than an attacking position.
-  - Correction: Immediately grab the back of the opponent's head with both hands the moment the triangle locks. Pull their forehead toward your belly button. If they fight head control, grab your own shin to create a structural pull that doesn't rely on arm strength alone.
+  - Correction: Immediately grab the back of the opponent's head with both hands the moment the triangle locks. Hold their forehead close to your belly button; do not pull it down any harder. If they fight head control, grab your own shin to create a structural pull that doesn't rely on arm strength alone.
 
 
 </section>
@@ -243,7 +243,7 @@ The critical finishing mechanics rely on three elements working in concert: perp
 
 - When caught, posture up immediately as the first response—every second of delay allows the attacker to cut angle and tighten the lock
 
-- Stack and drive forward through the triangle to compress the attacker's spine and reduce their ability to squeeze and cut angles effectively
+- Stack slowly and walk forward, so that their hips fold and the legs lose their squeeze; never drop your weight onto their neck
 
 
 ### Recognition Cues
@@ -265,9 +265,9 @@ The critical finishing mechanics rely on three elements working in concert: perp
 
 - Posture up, create space between your neck and the attacker's thighs, and extract your head backward while controlling their hips to prevent them from following
 
-- Stack and pass by driving your weight forward through the locked triangle, walking your feet to the opposite side, and passing to side control as the attacker's spine compresses and they lose squeeze power
+- Stack and pass by driving your weight forward through the locked triangle, walking your feet to the opposite side, and passing to side control slowly, as the attacker's hips fold and their legs lose squeeze power
 
-- Turn into the triangle toward the trapped arm side while posturing, creating an angle that allows your head to slip free as the triangle loses its perpendicular choking alignment
+- Before the angle is cut, turn into the triangle toward the trapped arm side while posturing, creating an angle that allows your head to slip free as the triangle loses its perpendicular choking alignment
 
 
 </section>

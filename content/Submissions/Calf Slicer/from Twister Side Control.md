@@ -94,7 +94,7 @@ description: "From Twister Side Control, the Calf Slicer keeps your shoulder pre
 
 The calf slicer from twister side control exploits the existing leg entanglement inherent in this 10th Planet control position to attack the calf muscle and Achilles tendon complex through compression. Unlike calf slicers initiated from other positions that require establishing fresh leg control, twister side control provides a pre-built framework where the opponent's near leg is already trapped and partially isolated by the controlling player's leg hooks, making the transition to the compression attack both fluid and difficult to anticipate.
 
-The mechanics center on threading the attacking shin behind the opponent's knee joint to create a fulcrum point, then controlling the foot and driving it toward the buttocks to generate compression against the calf muscle and dangerous stretch on the Achilles tendon. The lateral angle of twister side control amplifies finishing pressure by enabling the attacker to use hip drive and full body weight rather than relying solely on arm strength. This mechanical advantage makes the finish viable even against significantly larger opponents when the positioning is correct.
+The mechanics center on threading the attacking shin behind the opponent's knee joint to create a fulcrum point, then controlling the foot and driving it toward the buttocks to generate compression against the calf muscle and dangerous stretch on the Achilles tendon. The lateral angle of twister side control amplifies finishing pressure by enabling the attacker to use a slow hip drive rather than relying solely on arm strength. This mechanical advantage makes the finish viable even against significantly larger opponents when the positioning is correct.
 
 This submission functions as a potent secondary threat within the twister side control attack system, typically arising when the primary twister finish is defended or when the existing leg entanglement naturally creates the pathway to the calf. Opponents focused on defending spinal attacks frequently leave their legs vulnerable, making the calf slicer an effective chain submission that punishes tunnel-vision defense and creates the multi-level attack dilemmas that define high-level twister side control offense.
 
@@ -162,7 +162,7 @@ This submission functions as a potent secondary threat within the twister side c
 
 - Foot control is the finishing mechanism — without secure grip on the foot, compression cannot be generated regardless of shin placement
 
-- Use hip drive and body weight for the compression rather than arm pulling, which fatigues quickly and generates insufficient force
+- Use slow hip drive for the compression rather than arm pulling, which fatigues quickly and generates insufficient force
 
 - The existing leg entanglement must remain intact during the entire setup — losing it eliminates both the submission and positional control
 
@@ -182,7 +182,7 @@ This submission functions as a potent secondary threat within the twister side c
 
 - **Begin the folding action**: With shin positioned as fulcrum and foot secured, begin pulling the foot toward the opponent's butto...
 
-- **Drive hips forward to amplify compression**: Extend your hips forward and slightly arch your back to maximize the compression force generated thr...
+- **Drive hips forward to amplify compression**: Extend your hips forward slowly and slightly arch your back until your shin bone lies firmly against...
 
 - **Complete the finish with incremental pressure**: Incrementally increase compression by continuing hip drive while pulling the foot closer to the butt...
 
@@ -250,7 +250,7 @@ This submission functions as a potent secondary threat within the twister side c
 
 - Hip escape during the attacker's transition phase when shoulder pressure is reduced, extracting the trapped leg to recover half guard or closed guard
 
-- Roll toward the attacker to collapse their base and disrupt the compression angle, then use the scramble to recover turtle or guard position
+- Before your foot is held, roll toward the attacker to collapse their base, then use the scramble to recover turtle or guard position
 
 
 </section>
@@ -264,7 +264,7 @@ This submission functions as a potent secondary threat within the twister side c
 **Direct Entry from Leg Hook**: Thread the shin behind the knee directly from the existing twister side control leg entanglement without repositioning. Works best when the opponent's near leg is already deeply hooked and their foot is accessible for immediate control. (When to use: When the opponent is focused on defending the twister and their leg is deeply entangled with minimal defensive tension in the calf)
 
 
-**Transition from Failed Twister**: After the twister finish is defended and the opponent blocks spinal rotation, redirect the attack to the calf by adjusting shin placement behind the knee and securing the foot. Uses the opponent's relief from surviving the twister to catch them off guard with the compression. (When to use: When the opponent successfully defends the twister submission but remains trapped in the leg entanglement)
+**Transition from Failed Twister**: After the twister finish is defended and the opponent blocks spinal rotation, redirect the attack to the calf by adjusting shin placement behind the knee and securing the foot. Uses the opponent's relief from surviving the twister to get into position; the fold itself stays slow. (When to use: When the opponent successfully defends the twister submission but remains trapped in the leg entanglement)
 
 
 **Figure-Four Foot Lock Variation**: Instead of palm-to-palm grip on the foot, use a figure-four configuration around the ankle for stronger control against opponents who actively fight the fold. Provides additional mechanical advantage at the cost of slightly slower setup time. (When to use: Against stronger opponents or those with excellent foot dexterity who can slip standard grips)

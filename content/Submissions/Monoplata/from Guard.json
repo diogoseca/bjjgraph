@@ -60,7 +60,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the submission - apply smooth, progressive pressure only",
-      "Never use competition speed in training - always start at 20-30% intensity",
+      "Never apply it fast, neither in training nor in competition - always start at 20-30% intensity",
       "Always maintain verbal communication with training partner throughout",
       "Never apply the finish without establishing full control first",
       "Beginners must drill this with 0% resistance for minimum 50 repetitions",
@@ -232,19 +232,19 @@
       {
         "counter": "Stacking your hips by driving forward",
         "effectiveness": "Medium",
-        "your_response": "Use both hands to push their hips away and create space. If stacked, transition back to closed guard or sweep using the trapped arm as a lever rather than forcing the submission.",
+        "your_response": "Use both hands to push their hips away and create space. If stacked, transition back to closed guard or sweep without squeezing the lock, rather than forcing the submission: the trapped arm must not carry their weight.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Hand fighting to grab their own gi or your gi to create defensive grip",
         "effectiveness": "High",
-        "your_response": "Break any grips immediately using your hands. Consider switching to a different submission if they successfully establish a strong defensive grip. Preventative control of the wrist from step 1 is crucial to avoid this defense.",
+        "your_response": "Peel any grip with your hands while your legs and hips stay still, and stop the moment it opens. Consider switching to a different submission if they successfully establish a strong defensive grip. Preventative control of the wrist from step 1 is crucial to avoid this defense.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Explosive posture recovery to standing with arm extraction",
         "effectiveness": "Low",
-        "your_response": "Tighten your figure-four and use your body angle to maintain the bent arm position. If they begin standing, their weight shift actually loads your sweep mechanics - use the trapped arm as a lever to off-balance them into a guard recovery or back take.",
+        "your_response": "Keep your figure-four closed without squeezing or pushing your hips, and pull them down again with your legs before they stand. If they do stand up, do not use the trapped arm as a lever, because their weight would hang on the shoulder: open the lock and go back to guard or to the back take.",
         "targets_outcome": "Side Control/Bottom"
       }
     ],
@@ -257,7 +257,7 @@
       {
         "error": "Jerking or spiking the shoulder lock during application",
         "consequence": "HIGH RISK of severe shoulder injury including dislocation or rotator cuff tear",
-        "correction": "ALWAYS apply pressure slowly and progressively over minimum 5-7 seconds. Communication with partner is essential. This is not a submission to finish quickly."
+        "correction": "ALWAYS apply pressure slowly and progressively over minimum 5-7 seconds, in competition too, and hold at the first firm resistance. Communication with partner is essential. This is not a submission to finish quickly."
       },
       {
         "error": "Failing to control opponent's wrist during setup",
@@ -460,7 +460,7 @@
       },
       {
         "question": "In the monoplata, what marks the point where your opponent can no longer escape safely?",
-        "answer": "The point of no return occurs when your figure-four is fully locked with no arm mobility remaining, your body angle is perpendicular, and their shoulder begins to internally rotate past neutral. At this stage, any explosive escape attempt risks serious shoulder injury. The opponent's only safe options are to tap immediately or attempt a slow, controlled posture recovery before pressure is applied. Recognizing this point is critical - once reached, you control the submission's outcome and should apply pressure gradually to allow a safe tap.",
+        "answer": "The point of no return occurs when your figure-four is fully locked with no arm mobility remaining, your body angle is perpendicular, and their shoulder begins to internally rotate past neutral. At this stage, any explosive escape attempt risks serious shoulder injury. The opponent's only safe options are to tap immediately or attempt a slow, controlled posture recovery before pressure is applied. Recognizing this point is critical - once reached, you control the submission's outcome and should apply pressure gradually, hold at the first firm resistance and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Figure-4 locked, perpendicular angle",
         "distractors": {
@@ -475,7 +475,7 @@
       },
       {
         "question": "What finishing errors commonly result in the opponent escaping at the last moment?",
-        "answer": "Common last-moment escapes result from: (1) failing to squeeze the figure-four tightly enough, allowing arm extraction, (2) applying pressure too quickly before all control points are secured, (3) not blocking the far hip with your free leg, enabling a forward roll escape, (4) losing wrist control during the finish, allowing defensive grips, (5) having an incorrect body angle that lacks mechanical advantage, and (6) telegraphing the finish by pausing before applying pressure. The solution is systematic control establishment before any finishing attempt.",
+        "answer": "Common last-moment escapes result from: (1) failing to squeeze the figure-four tightly enough, allowing arm extraction, (2) applying pressure too quickly before all control points are secured, (3) not blocking the far hip with your free leg, enabling a forward roll escape, (4) losing wrist control during the finish, allowing defensive grips, and (5) having an incorrect body angle that lacks mechanical advantage. The solution is systematic control establishment before any finishing attempt.",
         "safety_critical": false,
         "answer_line": "Loose lock, no hip block, rushed",
         "distractors": {
@@ -528,7 +528,7 @@
       "Recognize the transition from omoplata or triangle defense to monoplata before the figure-four is locked",
       "Never allow your arm to extend past the attacker's hip line - retract immediately when you feel overhook control",
       "Address the threat progressively earlier in the sequence - prevention is far superior to late-stage escape",
-      "If caught in the figure-four, prioritize straightening your arm and stacking before the perpendicular angle is achieved",
+      "If caught in the figure-four, make one try to straighten your arm before their hips push; stacking belongs before the lock, because after it your weight loads your own shoulder",
       "Tap immediately if the figure-four is locked, angle is set, and hip extension begins - explosive escape risks severe shoulder injury"
     ],
     "recognition_cues": [
@@ -570,7 +570,7 @@
     ],
     "escape_paths": [
       "Arm retraction to posture recovery: Pull your elbow sharply back to your ribs while driving your chest forward and hips back, breaking the arm isolation before any leg configuration is established. This is the highest-percentage escape at the earliest stage.",
-      "Stack and pass: Drive your weight forward onto the attacker while circling your trapped arm's elbow tight to your body. Use the forward pressure to collapse their guard structure and step your knee through to initiate a guard pass, extracting your arm as you transition to side control.",
+      "Stack and pass, only before the figure-four is locked: Drive your weight forward onto the attacker while circling your trapped arm's elbow tight to your body. Use the forward pressure to collapse their guard structure and step your knee through to initiate a guard pass, extracting your arm as you transition to side control.",
       "Forward roll escape: When the figure-four is partially locked but the attacker's free leg has not blocked your far hip, perform a controlled forward roll over your trapped shoulder. Tuck your chin and roll through to your knees, immediately posturing to face the opponent. This must be executed before hip extension begins."
     ],
     "favorable_outcomes": [
@@ -672,7 +672,7 @@
       },
       {
         "question": "Monoplata, defending: why is a forward roll riskier than in omoplata?",
-        "answer": "In a standard omoplata, the forward roll relieves shoulder pressure because the attacker's legs are positioned on the outside of your arm and the rolling motion rotates your shoulder back toward neutral. In the monoplata, the figure-four configuration traps your arm between the attacker's legs, so a forward roll can actually increase rotational torque on the shoulder if the attacker maintains the figure-four through the roll. The attacker can follow the roll while keeping the leg lock intact, arriving in a top position with the submission still applied. This makes the forward roll a last-resort option that should only be attempted when the attacker's free leg has not yet blocked your far hip.",
+        "answer": "In a standard omoplata, the forward roll relieves shoulder pressure because the attacker's legs are positioned on the outside of your arm and the rolling motion rotates your shoulder back toward neutral. In the monoplata, the figure-four configuration traps your arm between the attacker's legs, so a forward roll can actually increase rotational torque on the shoulder if the attacker maintains the figure-four through the roll. The attacker can follow the roll while keeping the leg lock intact, arriving in a top position with the submission still applied. This makes the forward roll a last-resort option that should only be attempted when the attacker's free leg has not yet blocked your far hip, and only before their hips push; after that, tap.",
         "safety_critical": true,
         "answer_line": "Figure-four can hold through roll",
         "distractors": {
@@ -701,12 +701,12 @@
       {
         "phase": "Phase 3: Mid-Stage Escape Drilling",
         "focus": "Stack and pass defense when figure-four is partially established",
-        "description": "Partner establishes partial figure-four position (one leg threaded but not fully locked) and you practice the stacking defense and guard pass escape. Work on driving forward pressure while extracting your arm and transitioning to side control. Include the forward roll escape as a backup. Partner provides 50-70% resistance. Drill 10-15 repetitions per escape variation."
+        "description": "Partner establishes partial figure-four position (one leg threaded but not fully locked) and you practice the stacking defense and guard pass escape. Work on driving forward pressure while extracting your arm and transitioning to side control. Include the forward roll escape as a backup, slowly, while the partner holds the legs still and does not push the hips; if your shoulder comes under pressure, tap. Partner provides 50-70% resistance. Drill 10-15 repetitions per escape variation."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Full resistance defense integration",
-        "description": "Start in closed guard with partner actively working toward monoplata from their regular guard attack chains. Defend at full resistance, integrating recognition, early prevention, and mid-stage escapes as needed. Track which defensive windows you consistently catch and which entries still catch you. Train to recognize when tapping is the correct defensive response rather than risking injury on late-stage escapes."
+        "description": "Start in closed guard with partner actively working toward monoplata from their regular guard attack chains. Defend at full resistance, integrating recognition, early prevention, and mid-stage escapes as needed. Track which defensive windows you consistently catch and which entries still catch you. Train to recognize when tapping is the correct defensive response rather than risking injury on late-stage escapes. The attacker presses slowly, and you tap as soon as you cannot stop it."
       }
     ],
     "clips": []

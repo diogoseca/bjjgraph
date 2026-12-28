@@ -46,7 +46,7 @@
         "recovery_time": "6-12 weeks for strain, 3-6 months for rupture"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum in training, allowing partner time to recognize danger and tap",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum, in competition too, allowing partner time to recognize danger and tap",
     "tap_signals": [
       "Verbal tap (saying 'tap' or making any verbal distress sound)",
       "Physical hand tap (multiple taps with free hand)",
@@ -62,7 +62,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the submission - rotation must be smooth and controlled",
-      "Never use competition speed or surprise attacks in training",
+      "Never turn the arm fast or by surprise, neither in training nor in competition",
       "Always ensure partner has at least one hand free to tap",
       "Do not apply while partner is in awkward body position that prevents tapping",
       "Never combine with weight pressure that restricts breathing while finishing",
@@ -212,7 +212,7 @@
       {
         "counter": "Straighten the arm to prevent figure-four lock from closing",
         "effectiveness": "High",
-        "your_response": "Maintain wrist grip and use chest pressure to drive the arm back into bent position, or transition to straight armbar since their extended arm is now vulnerable to hyperextension",
+        "your_response": "Do not press on the elbow of a straight arm. Keep the wrist grip and your weight on their shoulder until the arm bends again, or change to a straight armbar, slowly, because a straight arm has hardly any way left",
         "targets_outcome": "Quarter Guard/Top"
       },
       {
@@ -263,7 +263,7 @@
       {
         "error": "Rushing the rotation",
         "consequence": "Risks serious shoulder injury to training partner including rotator cuff tears and labral damage requiring months of recovery",
-        "correction": "Apply rotation over three to five seconds minimum, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit"
+        "correction": "Apply rotation over three to five seconds minimum, in competition too, and stop at the first firm resistance, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit"
       }
     ],
     "training_progressions": [
@@ -285,12 +285,12 @@
       {
         "phase": "Chain Attacks",
         "focus": "Kimura as part of submission sequences",
-        "description": "Practice transitioning between kimura, americana, and armbar when opponents defend each submission, developing the ability to flow between attacks based on defensive reactions"
+        "description": "Practice transitioning between kimura, americana, and armbar when opponents defend each submission, developing the ability to flow between attacks based on defensive reactions. Only the changes are quick: no arm is turned fast"
       },
       {
         "phase": "Live Application",
         "focus": "Competition timing and opportunity recognition",
-        "description": "Incorporate kimura attacks into live rolling from half guard and quarter guard positions, focusing on recognizing real-time opportunities and committing to attacks during transitions without hesitation"
+        "description": "Incorporate kimura attacks into live rolling from half guard and quarter guard positions, focusing on recognizing real-time opportunities and committing to attacks during transitions without hesitation. In live rounds too: turn slowly, stop at the first firm resistance, and let go at the tap"
       }
     ],
     "flashcards": [
@@ -311,13 +311,13 @@
       },
       {
         "question": "Your opponent straightens their arm as you attempt the figure-four grip—what adjustment do you make?",
-        "answer": "Maintain your wrist grip and use chest pressure to drive their arm back into the bent position by pressing your body weight forward. If they resist the rebend, transition to a straight armbar opportunity since their extended arm is now vulnerable to hyperextension attacks from your dominant quarter guard top position.",
+        "answer": "Keep your wrist grip and your weight on their shoulder, and do not press on the elbow of the straight arm. If the arm bends again, lock the figure-four. If it stays straight, change to a straight armbar from your dominant quarter guard top position, slowly, because the arm has hardly any way left.",
         "safety_critical": false,
-        "answer_line": "Chest pressure to rebend arm",
+        "answer_line": "Hold wrist and shoulder, or armbar",
         "distractors": {
           "plausible": [
             "Force the figure-four anyway",
-            "Wait for them to re-bend it"
+            "Press down on the straight elbow"
           ],
           "trap": [
             "Post up tall and crank the arm"
@@ -401,7 +401,7 @@
       },
       {
         "question": "From quarter guard, when is the defender past escape and how do you know the Kimura is secured?",
-        "answer": "The point of no escape occurs when the elbow is pinned firmly to your hip, the figure-four is fully locked with both wrists secured, and rotation has passed approximately forty-five degrees of internal rotation. Indicators include the opponent's body beginning to twist involuntarily with the rotation, their free hand switching from grip fighting to preparing to tap, and audible distress signals. Once past this point, apply remaining pressure slowly.",
+        "answer": "The point of no escape occurs when the elbow is pinned firmly to your hip, the figure-four is fully locked with both wrists secured, and rotation has passed approximately forty-five degrees of internal rotation. Indicators include the opponent's body beginning to twist involuntarily with the rotation, their free hand switching from grip fighting to preparing to tap, and audible distress signals. You do not have to turn that far: hold at the first firm resistance, which comes earlier in a stiff shoulder, and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Elbow pinned plus 45° rotation",
         "distractors": {
@@ -495,14 +495,14 @@
       },
       {
         "action": "Bridge toward trapped arm side and roll through to break the figure-four grip",
-        "when_to_use": "After the figure-four is locked but before significant rotation has started",
+        "when_to_use": "After the figure-four is locked but before the arm turns; once it turns and you cannot stop it, tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Breaks the grip through momentum and recovers to half guard or creates a scramble",
         "risk": "If bridge is weak or mistimed, opponent can follow the roll and finish the kimura from the new angle"
       },
       {
         "action": "Turn body aggressively into the attacker to reduce available rotational angle",
-        "when_to_use": "During any phase where the opponent's base is compromised or weight is shifted forward",
+        "when_to_use": "When the opponent's base is compromised or weight is shifted forward, and the arm is not turning yet",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Eliminates the rotational path needed for the finish and creates guard recovery opportunity",
         "risk": "Turning in may expose your back if the opponent abandons the kimura and takes back control"
@@ -512,18 +512,18 @@
         "when_to_use": "When figure-four is locked and you cannot straighten the arm or bridge effectively",
         "targets_outcome": "Quarter Guard/Top",
         "if_successful": "Stalls the rotation and buys time to set up bridge escape or guard recovery",
-        "risk": "Temporary measure only—attacker can break the wrist grip with persistent pressure and angle changes"
+        "risk": "Temporary measure only—attacker can break the wrist grip with persistent pressure and angle changes; if it opens and the arm turns, tap"
       }
     ],
     "escape_paths": [
       "Straighten the captured arm powerfully and pull elbow tight to your ribcage, breaking the figure-four configuration before rotation can begin",
-      "Bridge toward the trapped arm side and roll through using momentum to break the grip and recover half guard position",
-      "Turn aggressively into the attacker while pulling the arm free, reducing rotational angle and creating space to recover guard"
+      "Before the arm turns, bridge toward the trapped arm side and roll through using momentum to break the grip and recover half guard position",
+      "Before the arm turns, turn into the attacker while pulling the arm free, reducing rotational angle and creating space to recover guard"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Half Guard/Top",
-        "how": "Bridge and roll when attacker overcommits weight to the finish, using their grip attachment against them to disrupt base and recover to half guard with improved defensive position"
+        "how": "Bridge and roll before the arm turns, when attacker overcommits weight to the finish, using their grip attachment against them to disrupt base and recover to half guard with improved defensive position"
       }
     ],
     "common_errors": [
@@ -540,7 +540,7 @@
       {
         "error": "Pulling straight back against the figure-four direction to escape",
         "consequence": "Fighting directly against the figure-four leverage accelerates the internal rotation and can cause sudden shoulder injury before you can tap",
-        "correction": "Turn your body into the attacker or bridge toward the trapped arm to reduce the angle rather than pulling directly against the submission's mechanical advantage"
+        "correction": "Turn your body into the attacker or bridge toward the trapped arm to reduce the angle rather than pulling directly against the submission's mechanical advantage. Once the arm turns and you cannot stop it, tap"
       },
       {
         "error": "Using the free arm to push the attacker's body away instead of fighting the grip",
@@ -596,7 +596,7 @@
       },
       {
         "question": "Under quarter guard top, what defenses remain once the figure-four locks but rotation hasn't begun?",
-        "answer": "With the figure-four locked pre-rotation, your best options are: bridge toward the trapped arm side to disrupt the attacker's base and potentially roll through; grab your own wrist with your free hand to fight straightening the arm; turn your body aggressively into the attacker to reduce the available rotational angle; or use your legs to hook the attacker's leg and create leverage for a bridge escape. These options diminish rapidly once rotation begins.",
+        "answer": "With the figure-four locked pre-rotation, your best options are: bridge toward the trapped arm side to disrupt the attacker's base and potentially roll through; grab your own wrist with your free hand to fight straightening the arm; turn your body aggressively into the attacker to reduce the available rotational angle; or use your legs to hook the attacker's leg and create leverage for a bridge escape. Once the arm turns and you cannot stop it, tap.",
         "safety_critical": false,
         "answer_line": "Bridge toward the trapped arm side",
         "distractors": {
@@ -644,7 +644,7 @@
       {
         "phase": "Live Defense Application",
         "focus": "Real-time recognition and defense under pressure",
-        "description": "Defend kimura attempts during live rolling from quarter guard bottom, integrating recognition, prevention, grip fighting, and escape into fluid defensive responses at realistic intensity"
+        "description": "Defend kimura attempts during live rolling from quarter guard bottom, integrating recognition, prevention, grip fighting, and escape into fluid defensive responses at realistic intensity. The attacker turns the arm slowly, and you tap as soon as you cannot stop it"
       }
     ],
     "clips": [

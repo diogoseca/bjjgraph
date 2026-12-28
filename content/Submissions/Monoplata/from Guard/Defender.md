@@ -91,7 +91,7 @@ description: "Defending the Monoplata from Guard starts before their legs close.
       "name": "Monoplata, defending: why is a forward roll riskier than in omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a standard omoplata, the forward roll relieves shoulder pressure because the attacker's legs are positioned on the outside of your arm and the rolling motion rotates your shoulder back toward neutral. In the monoplata, the figure-four configuration traps your arm between the attacker's legs, so a forward roll can actually increase rotational torque on the shoulder if the attacker maintains the figure-four through the roll. The attacker can follow the roll while keeping the leg lock intact, arriving in a top position with the submission still applied. This makes the forward roll a last-resort option that should only be attempted when the attacker's free leg has not yet blocked your far hip."
+        "text": "In a standard omoplata, the forward roll relieves shoulder pressure because the attacker's legs are positioned on the outside of your arm and the rolling motion rotates your shoulder back toward neutral. In the monoplata, the figure-four configuration traps your arm between the attacker's legs, so a forward roll can actually increase rotational torque on the shoulder if the attacker maintains the figure-four through the roll. The attacker can follow the roll while keeping the leg lock intact, arriving in a top position with the submission still applied. This makes the forward roll a last-resort option that should only be attempted when the attacker's free leg has not yet blocked your far hip, and only before their hips push; after that, tap."
       }
     }
   ]
@@ -192,7 +192,7 @@ Defending the Monoplata from Guard requires early recognition and immediate acti
 - Recognize the transition from omoplata or triangle defense to monoplata before the figure-four is locked
 - Never allow your arm to extend past the attacker's hip line - retract immediately when you feel overhook control
 - Address the threat progressively earlier in the sequence - prevention is far superior to late-stage escape
-- If caught in the figure-four, prioritize straightening your arm and stacking before the perpendicular angle is achieved
+- If caught in the figure-four, make one try to straighten your arm before their hips push; stacking belongs before the lock, because after it your weight loads your own shoulder
 - Tap immediately if the figure-four is locked, angle is set, and hip extension begins - explosive escape risks severe shoulder injury
 
 
@@ -245,7 +245,7 @@ Defending the Monoplata from Guard requires early recognition and immediate acti
 <p class="section-subtitle">How do you escape Monoplata from Guard?</p>
 
 - Arm retraction to posture recovery: Pull your elbow sharply back to your ribs while driving your chest forward and hips back, breaking the arm isolation before any leg configuration is established. This is the highest-percentage escape at the earliest stage.
-- Stack and pass: Drive your weight forward onto the attacker while circling your trapped arm's elbow tight to your body. Use the forward pressure to collapse their guard structure and step your knee through to initiate a guard pass, extracting your arm as you transition to side control.
+- Stack and pass, only before the figure-four is locked: Drive your weight forward onto the attacker while circling your trapped arm's elbow tight to your body. Use the forward pressure to collapse their guard structure and step your knee through to initiate a guard pass, extracting your arm as you transition to side control.
 - Forward roll escape: When the figure-four is partially locked but the attacker's free leg has not blocked your far hip, perform a controlled forward roll over your trapped shoulder. Tuck your chin and roll through to your knees, immediately posturing to face the opponent. This must be executed before hip extension begins.
 
 
@@ -312,10 +312,10 @@ Partner slowly demonstrates the monoplata entry from closed guard, failed omopla
 Partner attempts the monoplata setup at 30-40% speed while you practice the earliest defense: retracting your elbow to your ribs and recovering posture the instant you feel arm isolation beginning. Focus on reaction speed and the mechanics of pulling the elbow back while driving your chest forward. Drill 15-20 repetitions per side, gradually increasing partner's speed to 60%.
 
 **Phase 3: Mid-Stage Escape Drilling** - Stack and pass defense when figure-four is partially established
-Partner establishes partial figure-four position (one leg threaded but not fully locked) and you practice the stacking defense and guard pass escape. Work on driving forward pressure while extracting your arm and transitioning to side control. Include the forward roll escape as a backup. Partner provides 50-70% resistance. Drill 10-15 repetitions per escape variation.
+Partner establishes partial figure-four position (one leg threaded but not fully locked) and you practice the stacking defense and guard pass escape. Work on driving forward pressure while extracting your arm and transitioning to side control. Include the forward roll escape as a backup, slowly, while the partner holds the legs still and does not push the hips; if your shoulder comes under pressure, tap. Partner provides 50-70% resistance. Drill 10-15 repetitions per escape variation.
 
 **Phase 4: Live Positional Sparring** - Full resistance defense integration
-Start in closed guard with partner actively working toward monoplata from their regular guard attack chains. Defend at full resistance, integrating recognition, early prevention, and mid-stage escapes as needed. Track which defensive windows you consistently catch and which entries still catch you. Train to recognize when tapping is the correct defensive response rather than risking injury on late-stage escapes.
+Start in closed guard with partner actively working toward monoplata from their regular guard attack chains. Defend at full resistance, integrating recognition, early prevention, and mid-stage escapes as needed. Track which defensive windows you consistently catch and which entries still catch you. Train to recognize when tapping is the correct defensive response rather than risking injury on late-stage escapes. The attacker presses slowly, and you tap as soon as you cannot stop it.
 
 
 
