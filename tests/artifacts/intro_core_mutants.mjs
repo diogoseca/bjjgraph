@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { answer, once, PLACES } from "./_places.mjs";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 9, source = (f) => readFileSync(ROOT + `neural/src/${f}.src.js`, "utf8");
 // [what breaks, the test that must see it, the text as it is, the text as broken, the file if it is not intro.src.js]
@@ -96,6 +97,7 @@ const M = [
   ["the watch for play elsewhere: the app does not hear its beat", 9, "return was.call(this, beat, ...x); };\n    this.off", "was.call(this, beat); };\n    this.off", "intro-draw"],
   ["the watch for play elsewhere: it is laid over everybody", 9, "if (!left?.begun) return left;", "", "intro-draw"],
 ];
+if (PLACES) answer(M.map(([name, , a, b, file = "intro"]) => [name, () => once(source(file), a, b)]));
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
 function run(text, file = "intro") {
   const dir = mkdtempSync(join(work, "m-")); mkdirSync(join(dir, "neural/src"), { recursive: true }); mkdirSync(join(dir, "tests"));

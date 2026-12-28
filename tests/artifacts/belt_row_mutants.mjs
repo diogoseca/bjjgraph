@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { answer, once, PLACES } from "./_places.mjs";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url));
 const APP = "neural/src/app.src.jsx", RATING = "neural/src/rating.src.js", OWNER = "neural/src/progress-owner.src.js";
@@ -55,7 +56,7 @@ const MUTANTS = [
   { id: "BELT-M10", what: "the row wears the Path's level alone", file: ROW, test: T.flip,
     edits: [[APP, "const level = Math.max(0, this._heldLevel(), this._pathLevel())", "const level = Math.max(0, this._pathLevel())"]] },
   { id: "BELT-M11", what: "the row repaints from a live read, not the reading it asked for", file: ROW, test: T.still,
-    edits: [[APP, "const r = this._beltReading, frame = this._giMode === \"nogi\" ? \"nogi\" : \"gi\";", "const r = this.rating(), frame = this._giMode === \"nogi\" ? \"nogi\" : \"gi\";"]] },
+    edits: [[APP, "const r = this._beltReading, frame = this._giMode === \"nogi\" ? \"nogi\" : \"gi\";\n    const v = ", "const r = this.rating(), frame = this._giMode === \"nogi\" ? \"nogi\" : \"gi\";\n    const v = "]] },
   { id: "BELT-M12", what: "the promotion fires above the HELD level, not above what is worn", file: ROW, test: T.promo,
     edits: [[APP, "const L = ngRatingLevel(r.points), was = this.beltWorn().level;", "const L = ngRatingLevel(r.points), was = this._heldLevel();"]] },
   { id: "BELT-M13", what: "a reopen fetches again after a check that landed (both guards dropped)", file: ROW, test: T.reopen,
@@ -64,7 +65,7 @@ const MUTANTS = [
   { id: "BELT-M14", what: "a reopen after a failed check never tries again", file: ROW, test: T.reopen,
     edits: [[APP, "if (L && L.manifest === decks && L.fp === fp && L.result.status === \"ok\") return", "if (L && L.manifest === decks && L.fp === fp) return"]] },
   { id: "BELT-M15", what: "a drawer opened before the game was in never asks again", file: ROW, test: T.early,
-    edits: [[APP, "    if (this._beltAskLater && this.deckShown) { this._beltAskLater = false; this._askBeltRow(); }", ""]] },
+    edits: [[APP, "    if (this._beltAskLater && (this.deckShown || this._beltBlack())) { this._beltAskLater = false; this._askBeltRow(); }", ""]] },
   // R1, the independent read of PR #412
   { id: "BELT-M16", what: "the row paints a reading taken in the other ruleset", file: ROW, test: T.flipPaint,
     edits: [[APP, "const v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null);", "const v = ngRatingRow(this.beltWorn().level, r);"]] },
@@ -86,6 +87,8 @@ const MUTANTS = [
   { id: "BELT-M24", what: "unreadable storage read as already stored", file: ROW, test: T.unreadable,
     edits: [[APP, "    catch (e) { return -1; }\n  }\n  _fireLevel(ev) {", "    catch (e) { return NG_RATING_BLACK; }\n  }\n  _fireLevel(ev) {"]] },
 ];
+
+if (PLACES) answer(MUTANTS.map((m) => [m.id, () => { const text = {}; for (const [f, from, to] of m.edits) text[f] = once(text[f] ?? readFileSync(ROOT + f, "utf8"), from, to); }]));
 
 const sha = (p) => createHash("sha256").update(readFileSync(ROOT + p)).digest("hex");
 function run(file) {

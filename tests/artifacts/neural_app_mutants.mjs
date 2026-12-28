@@ -31,6 +31,15 @@
 // Removed when the hand came with its win chances: winbarf-off-publishes-late (a study that asked a solver and published its number seconds
 //   later): no number comes late any more, and a study's hand is never worked out (hand-odds.src.js `begin`; tests/hand_odds_app.test.mjs).
 //   slowclear: its journey went with the map view (v1.253.0); a band that shrinks under the node is camera_motion.test.mjs's, "THE LIFT".
+// Taken in with v1.430.10, when tests/mutant_lists.test.mjs began to ask every list: the free-roam list, the seal's and the four of August
+// (`_edge`, `_hand`, `_overflow`, `_lossaversion`), which nobody had run since; most of their targets were gone. Not taken in, each with its claim:
+//   edge M4, M6 (the glyph wears the corner's colour; the sheet's head reads as the card): the card has two plain numbers and no sheet.
+//   hand H5 (the calibration's join without its slugs): the payload's own builder refuses that wire twice before an app could read it.
+//   edge M3: the same edit as hand H4, hand-re-sorts-on-a-grade.
+//   overflow O1, O2 (the decision clock's length): the clock belongs to the question since v1.133.0. O4 to O6: the "see more" hint left in v1.173.0.
+//   lossaversion, all eight: the dial was retired in v1.207.0. That it stays gone is loss-aversion.spec.ts's, that a stored choice is not read
+//     settings_presentation.test.mjs's.
+//   seal M8 to M10 (the map's dot): retired with the dot in v1.280.0; the two marks on an orb are map-gold.spec.ts's.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { createHash } from 'node:crypto'
@@ -1066,6 +1075,83 @@ export const controls = [
     [['t===this.nodes[this.currentPos]?.pi', '(t===this.currentPos||t===this.nodes[this.currentPos]?.pi)']], 'the orb you stand on: the bare map'],
   ['other-side-after-a-miss', 'other-side-press.spec.ts', '390x631, touch the orb you stand on leaves the roll',
     [['return(this.rollLog||[]).length>1||!!this._rollActed||!!this._lastOutcome', 'return(this.rollLog||[]).length>1||!!this._lastOutcome']], 'something was played: the other orb leaves'],
+  // FREE ROAM PUTS THE ARTICLE AWAY (U123; here since v1.430.10, a list of its own before): free-roam-article.spec.ts and the free-roam half of
+  // legend-search.spec.ts. The latch is `_putReaderAway`: set in `_enterRoam`, lifted by an article asked for (`_readArticle`) and by a landing
+  // that publishes (`_readerHold`, the backstop). UNGUARDED alone: the backstop's lift, for every way back today asks for its article first.
+  ['no-put-away', 'free-roam-article.spec.ts', 'each way in.*\\(390, by touch\\)',
+    [['this.clearEngagement(),this._putReaderAway(!0),this.setPaused(!0)', 'this.clearEngagement(),this.setPaused(!0)']],
+    'free roam: the article is not on screen (one press, the card up)'],
+  ['faded-not-hidden', 'free-roam-article.spec.ts', 'each way in.*\\(1440, by mouse\\)',
+    [['e.root.style.visibility=t?"hidden":""', 'e.root.style.opacity=t?"0":""']], 'free roam: the article is not on screen (one press, the card up)'],
+  ['index-stays', 'free-roam-article.spec.ts', 'each way in.*\\(1440, by touch\\)',
+    [[',this._readerTocEl&&(this._readerTocEl.style.display=t?"none":"")', '']], 'free roam: the index is not on screen (one press, the card up)'],
+  // the hidden article keeps its box, so `_mapAlone` has to read visibility
+  ['key-reads-boxes-only', 'free-roam-article.spec.ts', 'each way in.*\\(390, by mouse\\)',
+    [['n.bottom>0&&n.top<t&&getComputedStyle(i).visibility!=="hidden"', 'n.bottom>0&&n.top<t']],
+    'free roam is the map alone, and the key shows once its 3 s are taken again (one press, the card up)'],
+  ['nothing-lifts', 'free-roam-article.spec.ts', 'each way in.*\\(390, by mouse\\)',
+    [['return this._readerAway&&this._putReaderAway(!1),this._reader?.open(n)', 'return this._reader?.open(n)'],
+      [',this._readerAway&&this._putReaderAway(this._readerAway==="practice"?"practice":a>0||this._landIdx==null),a}', ',a}']],
+    'landing again: the article returns'],
+  // put away, not cleared: the reader keeps its place, and the way back does not render it again
+  ['put-away-forgets', 'free-roam-article.spec.ts', 'each way in.*\\(1440, by mouse\\)',
+    [['_putReaderAway(t){this._readerAway=t;', '_putReaderAway(t){this._readerAway=t;t&&this._reader&&(this._reader.path=null);']],
+    'free roam puts the article away, not cleared'],
+  ['return-renders-again', 'free-roam-article.spec.ts', 'each way in.*\\(390, by touch\\)',
+    [['_putReaderAway(t){this._readerAway=t;', '_putReaderAway(t){!t&&this._readerAway&&this._reader&&(this._reader.path=null),this._readerAway=t;']],
+    'landing again: the same article returns, not rendered again'],
+  ['open-keeps-away', 'free-roam-article.spec.ts', 'each way in.*\\(1440, by touch\\)',
+    [['return this._readerAway&&this._putReaderAway(!1),this._reader?.open(n)', 'return this._reader?.open(n)']],
+    'an article opened on purpose from free roam shows'],
+  ['page-roams', 'free-roam-article.spec.ts', 'a page stays.*1440, by mouse\\)',
+    [['this._played=!1,this._roam=!0,this.endZoom=!1', 'this._played=!1,this.endZoom=!1']], 'a page stays: the background tap leaves its article on screen'],
+  ['repaint-lost', 'free-roam-article.spec.ts', 'arrives after free roam began',
+    [[',this._readerAway&&this._putReaderAway(this._readerAway==="practice"?"practice":a>0||this._landIdx==null),a}', ',a}']],
+    'free roam: the article is not on screen (a late article)'],
+  ['legend-no-put-away', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['this.clearEngagement(),this._putReaderAway(!0),this.setPaused(!0)', 'this.clearEngagement(),this.setPaused(!0)']],
+    'premise: free roam, the map alone again'],
+  // THE SEAL ON A MOVE'S CARD (the ring: recalled; the disc: its questions answered): known-move-seal.spec.ts, whose header has the first run
+  ['seal-gold-outline', 'known-move-seal.spec.ts', 'the four kinds, the asked card beside a sealed one', [],
+    "the card's border is the ordinary one",
+    [['.ng-choice-seal{position:absolute;', '.ng-choice-card[data-seal]{border-color:rgba(232,196,106,.9);box-shadow:0 0 6px rgba(255,214,128,.22)}.ng-choice-seal{position:absolute;']]],
+  ['seal-disc-lost-while-due', 'known-move-seal.spec.ts', 'moves shown: the due card is face up',
+    [['i=e==="known"||e==="due",n=!!s&&s.action!=="escape"&&!!s.node&&this._answered(s.node)', 'i=e==="known"||e==="due",n=!!s&&s.action!=="escape"&&!!s.node&&e==="learned"']], 'learnedDue, face up: the disc, one card due'],
+  ['seal-on-a-face-down-card', 'known-move-seal.spec.ts', 'the four kinds, the asked card beside a sealed one',
+    [['r=t.hasAttribute("data-hide")?null:i?n?"both":"recalled":n?"answered":null', 'r=i?n?"both":"recalled":n?"answered":null']], '1440 hidden, due: no seal'],
+  ['seal-ring-lost-while-due', 'known-move-seal.spec.ts', 'moves shown: the due card is face up',
+    [['i=e==="known"||e==="due",n=!!s', 'i=e==="known",n=!!s']], 'due, face up: the ring, due or not'],
+  ['seal-painted-at-the-deal-only', 'known-move-seal.spec.ts', 'the four kinds, the asked card beside a sealed one',
+    [['this._applyHide(t,e),this._sealCard(t,e)}', 'this._applyHide(t,e),t._sealed||(t._sealed=1,this._sealCard(t,e))}']], 'a Yes on the due card: the ring'],
+  ['seal-ring-and-disc-swapped', 'known-move-seal.spec.ts', 'the four kinds, the asked card beside a sealed one',
+    [['i?n?"both":"recalled":n?"answered":null', 'i?n?"both":"answered":n?"recalled":null']], 'known: data-seal "recalled" and one seal'],
+  ['seal-over-the-title-at-320', 'known-move-seal.spec.ts', '320 wide', [], 'the seal is off the title band and the name',
+    [['.ng-choice-seal:after{content:"";', '@media(max-width:330px){.ng-choice-seal{top:20px}}.ng-choice-seal:after{content:"";']]],
+  ['seal-asked-card-no-outline', 'known-move-seal.spec.ts', 'by touch at 390: the four kinds', [], 'the card asked by touch wears the strong outline',
+    [['.ng-choice-card[data-asking]{border-color:', '.ng-choice-card[data-asking-x]{border-color:']]],
+  ['seal-stays-when-hidden', 'known-move-seal.spec.ts', 'moves shown: the due card is face up',
+    [['this._paintCard(t.card);this._paintHideSwitch(', 'this._applyHide(t.card,this._moveState(t.card._choiceOpt));this._paintHideSwitch(']], 'due and face down: no seal'],
+  // WHAT A HAND IS RANKED BY AND WHAT IS DEALT (four lists of August, here since v1.430.10): option-edge, option-hand and option-overflow.spec.ts
+  ['edge-baseline-fixed', 'option-edge.spec.ts', 'the baseline moves with the hand', [['*e.c1-this._evShift(e.key,e.k)}', '*e.c1}']], 'that is what zero MEANS'],
+  ['edge-submissions-constant', 'option-edge.spec.ts', 'the submissions constant is gone',
+    [['orderScore(t){return this.moveEdge(t)}', 'orderScore(t){return t.node.ty==="submissions"?1:this.moveEdge(t)}']], 'the sort key IS the EDGE the card prints'],
+  ['edge-unvalued-is-zero', 'option-edge.spec.ts', 'a move the table cannot value shows NO number',
+    [['moveEdge(t){let e=t&&t.ev;if(!e)return null;', 'moveEdge(t){let e=t&&t.ev;if(!e)return 0;']], 'no value means null, not 0'],
+  ['edge-read-in-the-game-played', 'option-edge.spec.ts', 'the card IS the published value',
+    [['s&&this._evFrame&&s[this._evFrame]!=null?s[this._evFrame]:', 's&&this._giMode&&s[this._giMode]!=null?s[this._giMode]:']], 'at rest'],
+  ['hand-capped-at-ten', 'option-hand.spec.ts', 'every legal move is dealt',
+    [['return i.sort((o,l)=>this._cmpDealt(o,l)),i}', 'return i.sort((o,l)=>this._cmpDealt(o,l)),i.slice(0,10)}']], 'a legal move survived both filters and was still not dealt'],
+  ['hand-ties-by-node-index', 'option-hand.spec.ts', 'the hand is ranked by EDGE',
+    [['return n!==r?r-n:t.node.t<e.node.t?-1:t.node.t>e.node.t?1:0}', 'return n!==r?r-n:0}']], 'the order moved when the input was permuted'],
+  ['hand-submissions-print-alike', 'option-hand.spec.ts', 'the printed number is the number',
+    [['moveEdge(t){let e=t&&t.ev;if(!e)return null;', 'moveEdge(t){let e=t&&t.ev;if(t&&t.node&&t.node.ty==="submissions")return 100;if(!e)return null;']],
+    'print the same value from different ranked sums'],
+  ['hand-re-sorts-on-a-grade', 'option-hand.spec.ts', 'a mid-decision JIT grade moves every number',
+    [['refreshOptionOdds(){if(', 'refreshOptionOdds(){for(let q of this._optList||[])q.ord=this.orderScore(q);this._optList?.sort((q,r)=>this._cmpDealt(q,r));for(let q of this._optList||[])for(let r of this._optionCards||[])r.opt===q&&r.card.parentNode.appendChild(r.card);if(']],
+    'the tray did not re-sort'],
+  ['warm-up-uncapped', 'option-overflow.spec.ts', 'the hand uncapped; the deck warm-up did not', [['p.slice(0,Fc).map(', 'p.map(']], 'decks for a'],
+  ['wheel-leaves-the-hand', 'option-overflow.spec.ts', 'a wheel over the hand scrolls it to the last card',
+    [['l&&(o.preventDefault(),this._trayGlideBy(i,l))', 'l&&o.preventDefault()']], 'a wheel over the hand scrolls the hand'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

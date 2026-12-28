@@ -6,7 +6,8 @@
     "grep": "catch drawer 390.*U16 b / U66 a",
     "a": "e.stopPropagation(); if (!this.deckShown) this.setPaused(false); this.closeModal();",
     "b": "e.stopPropagation(); this.setPaused(false); this.closeModal();",
-    "claim": "D1: the backdrop leaves the catch paused behind the open drawer"
+    "claim": "D1: the backdrop leaves the catch paused behind the open drawer",
+    "retired": "v1.430.10: on a phone Settings is a full-screen sheet since v1.295.3: there is no backdrop to press, and the test takes the sheet's own close."
   },
   {
     "name": "d1-backdrop-resumes-1440",
@@ -15,7 +16,7 @@
     "grep": "catch drawer 1440.*U16 b / U66 a",
     "a": "e.stopPropagation(); if (!this.deckShown) this.setPaused(false); this.closeModal();",
     "b": "e.stopPropagation(); this.setPaused(false); this.closeModal();",
-    "claim": "D1: the backdrop leaves the catch paused behind the open drawer"
+    "claim": "D1: the backdrop (the close, on a phone) leaves the catch paused behind the open drawer"
   },
   {
     "name": "d2-replay-kept-mouse-pan",
@@ -67,8 +68,8 @@
     "file": "neural/src/reader.src.js",
     "spec": "journeys/article-dashboard\\.spec",
     "grep": "1152x900 opening Explore keeps.*30%",
-    "a": "[...art.querySelectorAll(\"p,li\")].find(e => (was = e.getBoundingClientRect().top) >= top);",
-    "b": "[...art.querySelectorAll(\"p,li\")].find(e => (was = e.getBoundingClientRect().top) >= top - 20);",
+    "a": "return y >= top - 0.5 && y < was ?",
+    "b": "return y >= top - 20 && y < was ?",
     "claim": "keeps its place"
   }
 ]

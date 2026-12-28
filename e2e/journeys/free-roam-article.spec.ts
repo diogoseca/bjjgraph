@@ -268,7 +268,7 @@ for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440
 // is re-pointed to that ("the ended landing's article never renders"), and the claims are as they were.
 // BGCLOSE-R2 (F9): the one request without intent that could still come after a close was the landing's QUEUED one (a frame and
 // a task later, `_queueReader`); the close forgets it now, so the latch's keep-away for such a request is retired with its subject
-// (free_roam_mutants.mjs's late-article-shows row with it), and the close's forgetting is pinned by the journey below.
+// (its row, late-article-shows, with it), and the close's forgetting is pinned by the journey below.
 // Mutant R7 (the close does not end the request) → red at "the ended landing's article never renders".
 test.describe("1440x900, by mouse, a late article", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
@@ -332,7 +332,7 @@ test.describe("1074x796, by mouse, a landing's queued article", () => {
   })
 })
 
-// Red-proof: tests/artifacts/free_roam_mutants.mjs, each control against a green baseline of the same spec and grep, killed only
+// Red-proof: the rows of this file in tests/artifacts/neural_app_mutants.mjs, each control against a green baseline of the same spec and grep, killed only
 // at its named claim (receipts in the PR and docs/Changelog-Archive.md). WINBAR3 (v1.415.0): key-reads-boxes-only, killed through
 // "free roam is the map alone, and the win bar shows" until the bar went, is retargeted and killed at "free roam is the map alone,
 // and the key shows once its 3 s are taken again".

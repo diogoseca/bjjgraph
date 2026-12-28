@@ -374,7 +374,7 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     index-press-goes-nowhere (an index row's scroll to its section dropped, 1440x560) .. the last row's press goes to its section
 //     NON-KILL, recorded: ghost-press-reopens-card (the button guard removed, 768 by touch): since BGCLOSE the label its press landed
 //     on is never on screen; the claim's words stay ("the tap that closed the card does not reopen it"); hidden-sections pins it.
-//   tests/artifacts/free_roam_mutants.mjs
+//   tests/artifacts/neural_app_mutants.mjs, among free-roam-article's
 //     legend-no-put-away (free roam leaves the article up, 1440) ........... premise: free roam, the map alone again
 //   RETIRED (PR #513's L2): key-away-sticks (the key no longer comes back past its 3 s, and inside them no journey leaves the map alone
 //   and returns); bar-clearance-lost and bar-never-away-touch, with the bar's place in the index's column.

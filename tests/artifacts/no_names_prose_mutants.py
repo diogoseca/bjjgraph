@@ -25,6 +25,8 @@ RECORDED NON-KILLS (each must stay GREEN, so that nobody reads this probe as cov
 import json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
+from _places import PLACES, answer
+
 ROOT = Path(__file__).resolve().parents[2]
 NEURAL = "source/quartz/static/neural"
 LEX, LABELS = "tests/artifacts/no_names_lexicon.json", "tests/artifacts/no_names_labels.json"
@@ -43,9 +45,10 @@ def main():
         (tmp / "scripts").mkdir(); shutil.copy(ROOT / "scripts/check_no_names.py", tmp / "scripts/")
         (tmp / "tests/artifacts").mkdir(parents=True)
         for rel in (LEX, LABELS): shutil.copy(ROOT / rel, tmp / rel)
-        shutil.copytree(ROOT / "content", tmp / "content", copy_function=link_or_copy)
-        (tmp / NEURAL).parent.mkdir(parents=True)
-        shutil.copytree(ROOT / NEURAL, tmp / NEURAL, copy_function=link_or_copy)
+        if not PLACES:                                                            # (asked for its places it reads the tree itself: 14,000 files stay where they are)
+            shutil.copytree(ROOT / "content", tmp / "content", copy_function=link_or_copy)
+            (tmp / NEURAL).parent.mkdir(parents=True)
+            shutil.copytree(ROOT / NEURAL, tmp / NEURAL, copy_function=link_or_copy)
 
         def put(rel, text):
             p = tmp / rel
@@ -86,7 +89,8 @@ def main():
         def remove(rel):
             def m():
                 p = tmp / rel
-                shutil.rmtree(p) if p.is_dir() else p.unlink()
+                assert (ROOT / rel).exists(), f"the probe removes {rel}, which is gone"
+                shutil.rmtree(p) if p.is_dir() else p.unlink(missing_ok=PLACES)
                 touched.append(rel)
             return m
 
@@ -201,25 +205,34 @@ def main():
             ("non-kill 1, recorded: a surname the file names as an ordinary word, alone ('Hall shows…')", append(T, ["overview"], " Hall shows the entry from the knee shield."), 0),
             ("non-kill 2, recorded: a name in a generated page's prose only (CI's generator parity refuses the page)", text_mut(TMD, TMD_END, "Gordon Ryan shows the entry.\n\n" + TMD_END), 0),
         ]
+        def put_back():
+            for rel in dict.fromkeys(touched):                                    # put every touched path back
+                p, src = tmp / rel, ROOT / rel
+                if p.is_dir(): shutil.rmtree(p)
+                elif p.exists(): p.unlink()
+                if PLACES: continue
+                if src.is_dir(): shutil.copytree(src, p, copy_function=link_or_copy)
+                elif src.exists(): link_or_copy(src, p)
+                elif not any(p.parent.iterdir()): p.parent.rmdir()               # a file the mutant created: its folder goes too
+            touched.clear()
+        if PLACES:
+            def made(mut):
+                mut(); changed = any(not (ROOT / rel).exists() or not (tmp / rel).exists() or (ROOT / rel).read_bytes() != (tmp / rel).read_bytes() for rel in touched if not (tmp / rel).is_dir()); put_back()
+                assert changed, "changes nothing"
+            return answer((name, lambda mut=mut: made(mut)) for name, mut, _ in M if name != "control: unmodified")
         # `k/n` as the only argument runs every n-th mutant (the control always), so N processes share the list.
         k, n = (int(x) for x in sys.argv[1].split("/")) if len(sys.argv) > 1 else (0, 1)
         M = [row for i, row in enumerate(M) if i == 0 or i % n == k]
         bad = 0
         for name, mut, want in M:
-            touched.clear(); mut()
+            mut()
             r = subprocess.run([sys.executable, "-B", "scripts/check_no_names.py"], cwd=tmp, capture_output=True, text=True)
             found = [l.strip() for l in r.stdout.splitlines() if l.startswith("  ")] if r.returncode else []
             named = [l for l in found if isinstance(want, str) and want in l]
             ok = bool(r.returncode) == bool(want) and (not isinstance(want, str) or bool(named)); bad += not ok
             why = (named or found or [""])[0]
             print(f"{'RED  ' if r.returncode else 'green'} {'ok ' if ok else 'BAD'} {name}" + (f"  :: {why[:150]}" if why else "") + (f"  [{len(found)} finding(s)]" if found else ""), flush=True)
-            for rel in dict.fromkeys(touched):                                    # put every touched path back
-                p, src = tmp / rel, ROOT / rel
-                if p.is_dir(): shutil.rmtree(p)
-                elif p.exists(): p.unlink()
-                if src.is_dir(): shutil.copytree(src, p, copy_function=link_or_copy)
-                elif src.exists(): link_or_copy(src, p)
-                elif not any(p.parent.iterdir()): p.parent.rmdir()               # a file the mutant created: its folder goes too
+            put_back()
         n_green = sum(1 for _, _, w in M if not w); n_nk = sum(1 for name, _, _ in M if name.startswith("non-kill"))
         print(("PASS" if not bad else "FAIL") + f": {len(M) - n_green} mutants red at their named checks and {n_green} green controls ({n_nk} of them a recorded non-kill), {bad} wrong")
         return 1 if bad else 0

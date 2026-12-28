@@ -6,16 +6,16 @@
     "file": "neural/src/app.src.jsx",
     "a": "        this.explorerSearchRef.current?.focus();\n      }\n    }\n    this.lastInteract",
     "b": "        setTimeout(() => this.explorerSearchRef.current?.focus(), 80);\n      }\n    }\n    this.lastInteract",
-    "claim": "opening search cannot steal the next Path key"
+    "claim": "opening search cannot steal the next key from the row"
   },
   {
     "spec": "journeys/challenges-ui\\.spec",
     "grep": "keyboard navigation reaches advanced tracks and restores focus on close via search shortcut$",
     "name": "keyboard-shortcut-delayed-search",
     "file": "neural/src/app.src.jsx",
-    "a": "        this.explorerSearchRef.current?.focus();\n      } else if (e.key === \"Escape\")",
-    "b": "        setTimeout(() => this.explorerSearchRef.current?.focus(), 80);\n      } else if (e.key === \"Escape\")",
-    "claim": "opening search cannot steal the next Path key"
+    "a": "    this.explorerSearchRef.current?.focus();\n    this.fx(\"search_open\", { via });",
+    "b": "    setTimeout(() => this.explorerSearchRef.current?.focus(), 80);\n    this.fx(\"search_open\", { via });",
+    "claim": "opening search cannot steal the next key from the row"
   },
   {
     "spec": "journeys/challenges-ui\\.spec",
@@ -24,7 +24,8 @@
     "file": "neural/src/app.src.jsx",
     "a": "    if (trainFocus && document.activeElement === document.body) trainFocus.focus({ preventScroll: true });",
     "b": "",
-    "claim": "systems landing preserves the keyboard-selected Path"
+    "claim": "systems landing preserves the keyboard-selected Path",
+    "retired": "v1.430.10: the row of the drawer that kept its focus is the goal slab since v1.401.0, at the drawer's foot: an index that lands redraws the list above it, never the slab, so there is nothing left that gives the focus back. The test still says it stays."
   },
   {
     "spec": "journeys/challenges-ui\\.spec",
@@ -33,7 +34,8 @@
     "file": "neural/src/app.src.jsx",
     "a": "    if (trainFocus && document.activeElement === document.body) trainFocus.focus({ preventScroll: true });",
     "b": "    if (trainFocus && !this.concepts?.length && document.activeElement === document.body) trainFocus.focus({ preventScroll: true });",
-    "claim": "concepts landing preserves the keyboard-selected Path"
+    "claim": "concepts landing preserves the keyboard-selected Path",
+    "retired": "v1.430.10: the row of the drawer that kept its focus is the goal slab since v1.401.0, at the drawer's foot: an index that lands redraws the list above it, never the slab, so there is nothing left that gives the focus back. The test still says it stays."
   },
   {
     "spec": "journeys/challenges-ui\\.spec",
@@ -42,13 +44,14 @@
     "file": "neural/src/app.src.jsx",
     "a": "      path.setAttribute(\"data-view\", \"challenges\");",
     "b": "      path.setAttribute(\"data-view\", \"challenges\"); path.tabIndex = -1;",
-    "claim": "Path is reachable with Tab"
+    "claim": "Path is reachable with Tab",
+    "retired": "v1.430.10: the Path left the drawer in v1.287.0, and its row with it."
   },
   {
     "spec": "journeys/challenges-ui\\.spec",
     "grep": "keyboard navigation reaches advanced tracks and restores focus on close$",
     "name": "keyboard-black-tab-skipped",
-    "file": "neural/src/challenge-ui.src.js",
+    "file": "neural/src/challenge-corridor.src.js",
     "a": "        button.setAttribute(\"data-track\", track.id);",
     "b": "        button.setAttribute(\"data-track\", track.id); if (track.id === \"black\") button.tabIndex = -1;",
     "claim": "Black belt is reachable with Tab"
@@ -57,7 +60,7 @@
     "spec": "journeys/challenges-ui\\.spec",
     "grep": "keyboard navigation reaches advanced tracks and restores focus on close$",
     "name": "keyboard-black-enter-dead",
-    "file": "neural/src/challenge-ui.src.js",
+    "file": "neural/src/challenge-corridor.src.js",
     "a": "          this.selectChallengeTrack(track.id),",
     "b": "          track.id !== \"black\" && this.selectChallengeTrack(track.id),",
     "claim": "Enter selects the advanced track"

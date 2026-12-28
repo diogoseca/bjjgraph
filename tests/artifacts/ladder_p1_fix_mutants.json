@@ -1,6 +1,6 @@
 [
  {
-  "_note": "v1.270.0 (U163 c, everything opens) removed the code row S3-belt-silent names (`this.fx(\"practice_belt_unfiltered\", {});`, with Practice's worn-belt filter); a replay cannot apply that row. The record stands as history."
+  "_note": "v1.430.10: tests/mutant_lists.test.mjs asks every row for its place. Six were aimed at today's code again; a row whose claim is gone has `retired`, with the reason. `ran` and `killed` are the first run's (v1.242.0)."
  },
  {
   "id": "B1-stale-corridor",
@@ -22,7 +22,8 @@
   "grep": "title row never blanks",
   "assertion": "P1-E: the title row keeps the card",
   "ran": 1,
-  "killed": true
+  "killed": true,
+  "retired": "v1.430.10: the open card has no title row to press since v1.353.0; its test went with it, and practice-page.spec.ts says so where it stood."
  },
  {
   "id": "B3-end-below-corridor",
@@ -38,8 +39,8 @@
  {
   "id": "B3-no-scroll",
   "file": "neural/src/app.src.jsx",
-  "before": "if (s.practice) s.end.scrollIntoView({ block: \"nearest\" }); else this.renderSession();",
-  "after": "if (!s.practice) this.renderSession();",
+  "before": "if (s.practice) s.end.scrollIntoView({ block: \"nearest\" }); else if (ok !== false) this._listAgain();",
+  "after": "if (!s.practice && ok !== false) this._listAgain();",
   "spec": "e2e/journeys/practice-page.spec",
   "grep": "finishing at 390",
   "assertion": "P1-C: the end card is on screen",
@@ -49,7 +50,7 @@
  {
   "id": "N4-rebuild-at-completion",
   "file": "neural/src/app.src.jsx",
-  "before": "if (s.practice) s.end.scrollIntoView({ block: \"nearest\" }); else this.renderSession();",
+  "before": "if (s.practice) s.end.scrollIntoView({ block: \"nearest\" }); else if (ok !== false) this._listAgain();",
   "after": "this.renderSession();",
   "spec": "e2e/journeys/practice-page.spec",
   "grep": "finishing at 1440",
@@ -77,13 +78,14 @@
   "grep": "plain counts",
   "assertion": "White belt · 1 stripe · Gi",
   "ran": 1,
-  "killed": true
+  "killed": true,
+  "retired": "v1.430.10: the belt line in the drill's head went in v1.400.0; the test now says none is drawn there."
  },
  {
   "id": "S1-always-claims-new",
   "file": "neural/src/app.src.jsx",
-  "before": "s.plan?.fresh.length ? s.plan.newCards + \" new across \" + techs(s.plan.fresh.length) + \", \" +\n      (s.plan.status === \"weak-spots\" ? \"weakest first\" : \"ranked by your study comparison\") : \"\"",
-  "after": "(s.plan?.newCards || 0) + \" new across \" + techs(s.plan?.fresh.length || 0) + \", \" + (s.plan?.status === \"weak-spots\" ? \"weakest first\" : \"ranked by your study comparison\")",
+  "before": "s.plan?.fresh.length ? s.plan.newCards + \" new across \" + techs(s.plan.fresh.length) + \", \" +\n      this._newOrderText(s.plan) : \"\"",
+  "after": "(s.plan?.newCards || 0) + \" new across \" + techs(s.plan?.fresh.length || 0) + \", \" + this._newOrderText(s.plan || {})",
   "spec": "e2e/journeys/practice-page.spec",
   "grep": "plain counts",
   "assertion": "P1-F: no plan means no claim about new work",
@@ -93,10 +95,10 @@
  {
   "id": "S2-dead-prompt",
   "file": "neural/src/app.src.jsx",
-  "before": "mr.disabled = false; mr.textContent = \"Next card\"; mr.onclick = doNext;",
-  "after": "void 0;",
+  "before": "bar.querySelector(\".mn\").disabled = s.idx",
+  "after": "bar.querySelector(\".mn\").disabled = true || s.idx",
   "spec": "e2e/journeys/practice-page.spec",
-  "grep": "offers Next card",
+  "grep": "an answered recognition card",
   "assertion": "P1-E: the answered card offers the next one",
   "ran": 1,
   "killed": true
@@ -132,7 +134,8 @@
   "grep": null,
   "assertion": "named once, not per paint",
   "ran": 15,
-  "killed": true
+  "killed": true,
+  "retired": "v1.430.10: the beat `practice_belt_unfiltered` went with Practice's worn-belt filter (v1.270.0, everything opens)."
  },
  {
   "id": "S3-belt-every-paint",
@@ -143,7 +146,8 @@
   "grep": null,
   "assertion": "named once, not per paint",
   "ran": 15,
-  "killed": true
+  "killed": true,
+  "retired": "v1.430.10: as S3-belt-silent: nothing is filtered by the belt, so nothing says that it is not."
  },
  {
   "id": "S5-legend-removed",
@@ -154,13 +158,14 @@
   "grep": "Practice retains comparison",
   "assertion": "P1-F: the key legend stays",
   "ran": 1,
-  "killed": true
+  "killed": true,
+  "retired": "v1.430.10: Practice has no key legend since v1.400.0; the test now says so."
  },
  {
   "id": "S5-graph-stays",
   "file": "neural/src/app.src.jsx",
-  "before": "const ni = this.nodeForKey(key); if (ni >= 0) this.locateNode(ni);   // the graph follows the queue",
-  "after": "const ni = this.nodeForKey(key); if (ni >= 0 && !s.practice) this.locateNode(ni);",
+  "before": "if (s.practice) this._cardLook(key); else {",
+  "after": "if (!s.practice) {",
   "spec": "e2e/journeys/practice-page.spec",
   "grep": "graph follows the queue",
   "assertion": "the open card's node sits beside the page",
@@ -202,12 +207,12 @@
  },
  {
   "id": "N5-reworded",
-  "file": "neural/src/app.src.jsx",
-  "before": "These are game effects; they don't measure improvement on the mat.\"] };\n  }\n  // Root's evaluation owner",
-  "after": "Game effects don't measure improvement on the mat.\"] };\n  }\n  // Root's evaluation owner",
+  "file": "neural/src/gameplan.src.js",
+  "before": "work in the game; that is not a measure of real grappling. A question",
+  "after": "work in the game. A question",
   "spec": "e2e/journeys/gameplan-learning-loop.spec",
   "grep": "D1: a new player",
-  "assertion": "the ranking's own game caveat stays",
+  "assertion": "the ranking's own caveat stays",
   "ran": 1,
   "killed": true
  }

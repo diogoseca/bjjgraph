@@ -14,6 +14,8 @@ from pathlib import Path
 import re
 import subprocess
 
+from _places import PLACES, answer, once
+
 ROOT = Path(__file__).resolve().parents[2]
 APP = "neural/src/app.src.jsx"
 CSS = "neural/src/choice-value.css"
@@ -45,8 +47,8 @@ MUTANTS = [
      VIDEO, WATCH, DRAG),
     ("shortcut_is_odds", APP, "num && num <= 9 && this.get(\"cardNumbers\", true) ? num : ''", "'58'",
      VIDEO, WATCH, DRAG),
-    ("face_dead_zone", APP, 'card.addEventListener("click", () => this.activateOption(opt, onPick, card));',
-     'card.addEventListener("click", e => { if (e.target.closest(".ng-choice-media,.ngcv-card")) return; this.activateOption(opt, onPick, card); });',
+    ("face_dead_zone", APP, 'this.activateOption(opt, onPick, card, undefined, key);',
+     'if (!e.target.closest(".ng-choice-media,.ngcv-card")) this.activateOption(opt, onPick, card, undefined, key);',
      VIDEO, r"clicking the (poster|statistics) outside Play", WATCH),
     ("wide_peek", CSS, "calc(90.9090909% - 7.272727px)", "calc(60% - 8px)",
      VIDEO, PEEK, WATCH),
@@ -69,7 +71,14 @@ def rows(suites):
         yield from rows(suite.get("suites", []))
 
 
+def sites(name):
+    return 2 if name in ("wide_peek", "win_alignment") else 1
+
+
 def main():
+    if PLACES:
+        return answer((name, lambda file=file, old=old, n=sites(name): once((ROOT / file).read_text(), old, n))
+                      for name, file, old, *_ in MUTANTS)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--only", default="")
@@ -113,7 +122,7 @@ def main():
             assert code == 0 and before and all(s == "passed" for _, s in before), (name, "control", before)
             source = originals[file].decode()
             count = source.count(old)
-            assert count == (2 if name in ("wide_peek", "win_alignment") else 1), (name, "anchor", count)
+            assert count == sites(name), (name, "anchor", count)
             (ROOT / file).write_text(source.replace(old, new))
             build(name)
             code, observed = run(name, spec, red + "|" + green)

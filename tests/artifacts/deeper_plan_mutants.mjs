@@ -7,6 +7,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync, 
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
 import { resolve } from "node:path";
+import { answer, once, PLACES } from "./_places.mjs";
 const ROOT = resolve(import.meta.dirname, "../.."), PQ = "neural/src/practice-queue.src.js", GP = "neural/src/gameplan.src.js", APP = "neural/src/app.src.jsx", CV = "neural/src/choice-value.src.js", BA = "neural/src/belt-art.src.js", RT = "neural/src/rating.src.js";
 const PRICE = "a new thing's price", HAND = "the app's order is the rule", NEAR = "a tenth, no wider", SEATS = "met first, at a position", DUE = "what is due reads neither",
   WHAT = "what counts as met", REACH = "a technique played in a roll", SINCE = "a place met since the last plan", MORE = "More new cards and the study comparison", DAY = "in the middle of his day",
@@ -46,6 +47,7 @@ const MUTANTS = [
   ["E10", BA, "today: (days[dayKey(now)] || 0) * mix, mix", "today: 0, mix", BIG],
   ["E11", BA, "today: (days[dayKey(now)] || 0) * mix, mix", "today: days[dayKey(now)] || 0, mix", OWN],
 ];
+if (PLACES) answer(MUTANTS.map(([id, file, from, to]) => [id, () => once(readFileSync(resolve(ROOT, file), "utf8"), from, to)]));
 const base = mkdtempSync(resolve(process.env.TMPDIR || tmpdir(), "deeper-mutants-"));
 function copy(name) {
   const d = resolve(base, name); mkdirSync(resolve(d, "source/quartz/static"), { recursive: true });

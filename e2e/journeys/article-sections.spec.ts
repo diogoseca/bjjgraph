@@ -19,7 +19,7 @@ import { journey } from '../dsl'
 // scratch/article-sections/toc2-shots.json, including five shown widths.
 // D-318 delta (2026-10-19): 55 of 58 controls killed at assertions; receipts in
 // ci-e26/d318-{retained-controls,header-controls,late-header-control,game-controls}.
-// Three remain pending View: reference-videos-removed, pane-card-overflow and
+// Three remain pending View: reference-videos-removed, pane-card-overflow (removed in v1.430.10) and
 // film-only-node-band-lost. They are not counted as current kills. Initial
 // non-kills: aria/contrast targets hit new game rules instead of their original
 // semantic rules; corrected targets and separate game-header claims now fail.
