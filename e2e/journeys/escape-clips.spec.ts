@@ -114,6 +114,8 @@ for (const [role, title] of [["Defender", "own cards"], ["Attacker", "opponent t
       await j.clickByMouse(".ng-video-theater .ngClipX", "Close the escape video")
       await expect(page.locator(".ng-video-theater")).toHaveCount(0)
       await expect(choice.locator("[data-choice-watch]")).toBeFocused()
+      // (v1.432.0) the middle of a card plays its move, and a threat is not the player's to play: a press there does nothing at all
+      if (role === "Attacker") { const r = (await choice.locator("[data-choice-media]").boundingBox())!; await page.mouse.click(r.x + r.width / 2, r.y + r.height / 2); await expect(page.locator(".ng-video-theater"), "a threat's middle opens no film").toHaveCount(0) }
     }
     expect(await page.evaluate(() => {
       const a = (window as any).__neural

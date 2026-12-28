@@ -118,6 +118,8 @@ const ratingRule = stripExports("rating.src.js");
 const beltAvatar = stripExports("belt-avatar.src.js");
 // intro-ask.src.js (v1.430.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
 const introAsk = stripExports("intro-ask.src.js");
+// fold.src.js (v1.432.0): the space above the moves, a test of two: the draw, and the numbers of the group `moves`.
+const fold = stripExports("fold.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -128,7 +130,7 @@ const introAsk = stripExports("intro-ask.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk], ["fold.src.js", fold]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -271,6 +273,10 @@ ${beltAvatar}
 ${introAsk}
 /* ---- end intro-ask.src.js ---- */
 
+/* ---- begin fold.src.js (the space above the moves) ---- */
+${fold}
+/* ---- end fold.src.js ---- */
+
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}
 ${challengeEngine}
@@ -378,7 +384,8 @@ function mountNeural(boot) {
     }
     ;(window).__neural = inst
     const mounting = inst.componentDidMount ? inst.componentDidMount() : null
-    if (mounting && typeof mounting.catch === "function") mounting.catch(() => boot.host.mountFailed(inst))
+    // a start that breaks is caught here, so no listener hears it: it is handed on (v1.431.0)
+    if (mounting && typeof mounting.catch === "function") mounting.catch((error) => { __ngFailed({ error }); boot.host.mountFailed(inst) })
     return inst
   } catch (e) {
     console.error("[neural] mount failed:", e)
@@ -433,6 +440,15 @@ const __progressHost = ngProgressCreateHost({
     }
   }
 })
+// A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.431.0): from here on, before the app is mounted. What is told of it, and what never, is
+// errors.src.js, which nobody downloads until something has failed. It is asked for ONCE: what fails before it is here waits on the
+// same promise and is told then, and when it cannot be fetched (offline) nothing happens and nothing is asked again.
+let __ngErrors
+function __ngFailed(what) {
+  (__ngErrors ||= import(Component.prototype._appAsset("errors.js"))).then((m) => m.ngTellError(what, Component.prototype.track), () => {})
+}
+window.addEventListener("error", __ngFailed)
+window.addEventListener("unhandledrejection", __ngFailed)
 ;(window).__mountNeural = __mountNeuralOnce
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", __mountNeuralOnce, { once: true })
 else __mountNeuralOnce()
@@ -478,6 +494,12 @@ await build({
 await build({
   entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
+});
+
+// A failure on a visitor's device (v1.431.0): asked for by the entry's two listeners once something has failed, by nobody else.
+await build({
+  entryPoints: [R("src/errors.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/errors.js"), logLevel: "info",
 });
 
 // THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a

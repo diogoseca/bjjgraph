@@ -210,9 +210,8 @@ and its option sheet. A title sits above the first clip
 only if it has `front: true` in the move's own role. Otherwise the media region stays empty.
 Escape choices never borrow destination footage.
 
-The 176px card commits once anywhere except its centered 44px **play circle**, which opens
-the theater without committing and plays at once (VID1: "not wait for me to press play
-a second time"). D-318 removes the Choose/Read footer. Digits
+The 176px card commits once anywhere except the 44px **film button** in its picture's corner
+(in the middle while the card asks): the theater opens without committing and plays at once. D-318 removes the Choose/Read footer. Digits
 1–9 sit inside the title's category shape: diamond transition, triangle submission, circle
 position. Current-node cards use the shape without a digit. Move / Works / Submit / Escape %
 and Win % keep their meaning. A digit commits a card in view; drags and Shift do nothing.
@@ -412,8 +411,8 @@ catch covers only its question; native Moves remain separate and untimed. U37: t
 next-step overlay inside a video player.
 
 The clock times the QUESTION, never the hand (v1.133.0). `decisionSec` (the "Answer time" slider, 5–15s, flat) arms when the player presses **Answer for Points**
-(`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), on arrival
-once the player has engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
+(`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), once
+44px of it show and the player engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
 3…2…1" in the announcer). Expiry (`_expireLandQ`) reveals the answer as a MISS — correct option
 highlighted, a failed SRS review, −4% and momentum broken (a later card: its smaller step) — and
 the hand stays
@@ -618,8 +617,7 @@ the halves' grey/blue/red weights, never final RGB; halves keep `n.col`/`n.colU`
 technique poles share purple-grey. It warms after the first playable hand paints (idle, 1s
 deadline); base paint holds until then. DOM glyphs, labels and advantage chrome never read it.
 
-`tests/mastery_gold.test.mjs` pins the mix (purple band, continuity) and that the stored key changes
-nothing; journeys pin the row's absence, draw, reload and default boot bytes.
+Pinned by `tests/mastery_gold.test.mjs`.
 
 **Labels.** `pairGroup` pins name/qualifier at the midline; roles ride their halves except
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
@@ -668,8 +666,11 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 `tests/camera_opening.test.mjs`.
 
 **The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
-six steps, a side, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
-while words do; Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+six steps, a side, a move. The opening waits 1.5 s for it, then has none. The roll stands while words do;
+Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+
+**The space above the moves** (`fold.src.js`): half of new devices on an article get a larger map, the video's
+edge, then the question. Pinned by `fold.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
