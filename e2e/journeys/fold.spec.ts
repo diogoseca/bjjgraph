@@ -1,12 +1,14 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 import { NG_FOLD } from "../../neural/src/fold.src.js"
+import { openChoiceVideo } from "../fixtures/video-cards"
 
 // THE SPACE ABOVE THE MOVES, A TEST OF TWO (v1.432.0): neural/src/fold.src.js holds the draw and the pick, `_readerBand` the map's share,
 // `layoutNow` the order under the moves. Real content: a video is only there with it.
 //   1. a new device on an article: its group's page from the first frame on, nothing moves for the draw, and one event   2. `today` is the page
 //   as it was   3. the same group on every later page, told once   4. what is not counted, and the look link   5. a question taken up
-//   6. a live catch keeps today's page   7. every other pick the table can hold   8. a story keeps today's page
+//   6. a live catch keeps today's page   7. every other pick the table can hold   8. a story keeps today's page   9. a film opened is told
+//   from every other press by `data-film-play`: it stands on whatever opens one, a move card's too, and on nothing else
 // The units (tests/fold.test.mjs) hold whom it draws and the sums. Mutants: tests/artifacts/fold_journey_mutants.mjs.
 type W = any
 const PLACE = "/Positions/Side-Control/Top", READY = '[data-reader][data-reader-ready="true"]', U = { today: 0.1, moves: 0.9 }, SIZES = [[390, 631], [1280, 800]] as const
@@ -125,6 +127,20 @@ for (const size of SIZES) test(`a live catch keeps today's page, its question on
     all.push([(await share()).band]); await j.pick("Half Guard to Back Take"); await j.advanceUntil("caught", 40_000); await expect(page.locator("[data-land-q]")).toBeVisible(); await j.readerLayoutSettled(); all.at(-1).push(await share())
   }
   expect(all[1][0], "premise: before it, the two pages differ").toBeGreaterThan(all[0][0]); expect(all[0][1].catch, "premise: a live catch").toBe(true); expect(all[1][1], "the catch's own page is today's").toEqual(all[0][1]); expect(all[1][1].top, "its question begins on the first screen").toBeLessThan(size[1] - 100)
+})
+
+for (const g of ["today", "moves"]) test(`whatever opens a film carries data-film-play, and nothing else does, in the group ${g}`, async ({ page }) => {
+  const j = await article(page, SIZES[1], { stored: { bjj_fold: g } }); await j.hydrateAll(); const move = (await page.locator("#reader-hand-body [data-tech]").first().getAttribute("data-tech"))!
+  await openChoiceVideo(page, move)   // (gives the move a film of its own, and opens it)
+  const x = await page.evaluate(() => { const b = document.querySelector(".ng-video-theater .ngClipX")!; return [!!b.closest("[data-film-play]"), !!b.querySelector("[data-film-play]")] }); expect(x, "closing a film is not opening one").toEqual([false, false])
+  await j.clickByMouse(".ng-video-theater .ngClipX", "Close the film"); await expect(page.locator(".ng-video-theater")).toHaveCount(0); await j.readerLayoutSettled()
+  // every control of the films and of the move cards but the moves themselves is pressed, and what asks for a film is written down in its place
+  const seen = await page.evaluate(() => {
+    const a = (window as W).__neural, was = a.expandClip, name = (b: Element) => (b.closest("[data-tech]") ? "move card: " : "film: ") + (b.getAttribute("aria-label") || b.textContent!.trim()), all = [...document.querySelectorAll(".ng-landfilm button, [data-tech] button:not(.ng-choice-title-button)")] as HTMLElement[]
+    let opens = false; a.expandClip = () => { opens = true }; const open = all.filter((b) => { opens = false; b.click(); return opens }).map(name); a.expandClip = was
+    return { open, marked: [...document.querySelectorAll("[data-film-play]")].map(name), pressed: all.length }
+  })
+  expect([seen.open.some((n) => n.startsWith("film")), seen.open.some((n) => n.startsWith("move card"))], "premise: a film under the moves and one on a move card were opened, of " + seen.pressed).toEqual([true, true]); expect(seen.marked.sort(), "whatever opens a film is marked, and nothing else").toEqual(seen.open.sort())
 })
 
 test("a story keeps today's page while it stands", async ({ page }) => {

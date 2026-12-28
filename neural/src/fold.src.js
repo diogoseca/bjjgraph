@@ -23,15 +23,14 @@
 // closes first, which may depend on the group, so only draws with `loaded: true` may be compared. Those carry `$feature/fold` as well: the
 // exposure of PostHog's Experiments page (docs/SEO.md).
 export const NG_FOLD = { pc: { peek: 46, ask: "video", video: "full" }, phone: { peek: 46, ask: "video", video: "full" } };
-export const NG_FOLD_HAND = 256;   // the moves' row (224 px in every window) and the 16 px over and under it
 
 /** This page's group, or nothing: today's page. `_foldNew`: it was drawn just now, and is still to be told. */
 export function ngFoldGroup(app, win = window) {
   try {
     const s = win.localStorage, look = /[?&]fold=(\w+)/.exec(win.location.search);
     if (look) return look[1];
-    if ((win.__NG_FOLD__ || !(app.isTest() || win.navigator.webdriver)) && /^\/(Positions|Transitions|Submissions)\/./.test(win.location.pathname) && !Object.keys(s).some((k) => /^bjj/.test(k))) {
-      s.setItem("bjj_fold", app.rng("fold") < 0.5 ? "today" : "moves"); app._foldNew = s.getItem("bjj_fold");
+    if ((win.__NG_FOLD__ || !(app.isTest() || win.navigator.webdriver)) && /^\/(Positions|Transitions|Submissions)\/./.test(win.location.pathname) && !/(^|,)bjj/.test(Object.keys(s))) {
+      s.setItem("bjj_fold", app.rng("fold") > 0.5 ? "moves" : "today"); app._foldNew = s.getItem("bjj_fold");
     }
     return s.getItem("bjj_fold");
   } catch (e) { /* no storage: today's page */ }

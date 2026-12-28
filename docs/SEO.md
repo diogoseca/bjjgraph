@@ -250,8 +250,9 @@ was) or `moves` (a larger map, the current video at the window's lower edge, the
 
 **In PostHog's Experiments** the exposure event is `neural_fold_drawn` with the filters `how` = `auto` and `loaded` = true: those draws, and no
 others, carry `$feature/fold: <group>` (baseline `today`). What the groups are compared by are events that were there before: `neural_move_picked` (the
-first move, and the second), `neural_card_answered`, `neural_signin_completed`. Opening a film has no event of its own; the library's own click capture
-sees it, on `[data-film-play]`. A story of the introduction and a live catch show today's page in both groups. The two draws are independent: a device may be in
+first move, and the second), `neural_card_answered`, `neural_signin_completed`. Opening a film has no event of its own: it is a click the library
+captures by itself, on `[data-film-play]`. Whatever opens a film carries that attribute, on a move card too, and nothing else may (closing one is a
+click in the same card). A story of the introduction and a live catch show today's page in both groups. The two draws are independent: a device may be in
 both tests, and its `drawn` of each says so. `?fold=moves` or `?fold=today` shows a group and draws, keeps and sends nothing. Pinned by
 `tests/fold.test.mjs` and `e2e/journeys/fold.spec.ts`.
 

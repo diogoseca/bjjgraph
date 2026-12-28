@@ -18465,7 +18465,7 @@ class Component extends DCLogic {
         card.dataset.choiceFront = clip ? "approved" : "suppressed";
         if (!clip || !media) return;
         const watch = document.createElement("button");
-        watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = "";
+        watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = watch.dataset.filmPlay = "";   // `data-film-play`: on whatever opens a film, and on nothing else (docs/SEO.md)
         watch.setAttribute("aria-label", "Play video: " + this.choiceLabel(job.card._choiceOpt));
         watch.innerHTML = '<span aria-hidden="true">▶</span>';
         media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
@@ -24535,9 +24535,9 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
-  /** The space above the moves in the group `moves` (fold.src.js): this window's row of the pick, or null for today's page. A low window has no
+  /** The space above the moves in the group `moves` (fold.src.js): this window's row of the pick, or nothing: today's page. A low window has no
    *  room for it, and a live catch keeps today's page: its question has a clock and is answered on the first screen. */
-  _fold() { return this._foldG === "moves" && this.H > 500 && !(this._defensePressure && this._layerOn("card")) ? NG_FOLD[this.W > 640 ? "pc" : "phone"] : null; }
+  _fold() { return this._foldG === "moves" && this.H > 500 && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[this.W <= 640 ? "phone" : "pc"]; }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24556,7 +24556,7 @@ class Component extends DCLogic {
     let height = this.H > 500 ? this.W <= 640 ? this._phoneCatch() ? this.H < 700 ? 80 : 144 : 186
       : Math.max(144, Math.min(Math.round(this.H / 2), this.H - NG_LIVE_ANSWER_ROOM) - own) : 64;
     // the group `moves`: all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
-    const f = this._fold(); if (f) height = Math.max(height, this.H - f.peek - NG_FOLD_HAND - own);
+    const f = this._fold(); if (f) height = Math.max(height, this.H - f.peek - 256 - own);   // 256: that row, 224 px, and the 16 px over and under it
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender

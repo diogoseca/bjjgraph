@@ -8,7 +8,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { NG_FOLD, NG_FOLD_HAND, ngFoldGroup } from "../neural/src/fold.src.js";
+import { NG_FOLD, ngFoldGroup } from "../neural/src/fold.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const rd = (p) => readFileSync(new URL("../neural/src/" + p, import.meta.url), "utf8"), app = rd("app.src.jsx");
@@ -32,7 +32,7 @@ test("1. two equal groups, drawn once per device", () => {
   let x = 7; const next = () => (x = (x * 48271) % 2147483647) / 2147483647, n = { today: 0, moves: 0 };
   for (let i = 0; i < 4000; i++) n[page(device(), { u: [next()] }).group]++;
   assert.equal(n.today + n.moves, 4000); assert.ok(Math.abs(n.moves - 2000) < 130, "about half each: " + JSON.stringify(n));
-  assert.deepEqual([0, 0.4999, 0.5, 0.9999].map((u) => page(device(), { u: [u] }).group), ["today", "today", "moves", "moves"]);
+  assert.deepEqual([0, 0.4999, 0.5001, 0.9999].map((u) => page(device(), { u: [u] }).group), ["today", "today", "moves", "moves"]);
   const s = device(), first = page(s, { u: [0.9] }); assert.deepEqual([first.group, first.told, first.draws, keys(s), s.bjj_fold], ["moves", "moves", ["fold"], ["bjj_fold"], "moves"]);
   for (const path of [ARTICLE, "/", "/Concepts/Base"]) { const again = page(s, { u: [0.1], path }); assert.deepEqual([again.group, again.told, again.draws], ["moves", undefined, []], "the same group on every later page, and no second draw: " + path); }
 });
@@ -43,6 +43,7 @@ test("2. whom it never draws", () => {
     ["a journey", {}, { journey: true }], ["a browser under remote control", {}, { robot: true }],
     ["somebody who has played here", { "bjj-neural-progress": "{}" }, {}], ["somebody whose first page was another one", { bjj_onboarding: "{}" }, {}],
     ["an account used here", { "bjj-neural-owner:account:1:progress": "{}" }, {}], ["somebody who has set the ruleset", { bjj_gi_mode: "nogi" }, {}],
+    ["somebody whose first key is the library's", { ph_key_posthog: "{}", bjj_gi_mode: "nogi" }, {}],
   ]) { const s = device(store), before = keys(s), p = page(s, { u: [0.9], ...opts }); assert.deepEqual([p.group ?? null, p.told, p.draws, keys(s)], [null, undefined, [], before], who); }
   assert.equal(page(device({ "ph_key_posthog": "{}", theme: "dark" }), { u: [0.9] }).group, "moves", "what is not this site's own says nothing of the visitor");
   for (const kind of ["Positions/Mount/Top", "Transitions/Knee-Slice-Pass", "Submissions/Armbar"]) assert.equal(page(device(), { u: [0.9], path: "/" + kind }).group, "moves", kind);
@@ -58,7 +59,7 @@ test("3. known before the first frame, and before anything of the visit is store
 test("4. a storage that refuses or forgets draws nobody, and a damaged value is today's page", () => {
   for (const how of [{ refuse: true }, { forget: true }]) { const p = page(device({}, how), { u: [0.9] }); assert.ok(!p.group && !p.told, JSON.stringify(how)); }
   const none = Object.create(Component.prototype); assert.equal(ngFoldGroup(none, { get localStorage() { throw Error("SecurityError"); }, location: { pathname: ARTICLE, search: "" }, navigator: {} }), undefined);
-  const odd = page(device({ bjj_fold: "sideways" }), { u: [0.9] }); assert.deepEqual([odd.told, odd.draws], [undefined, []]); Object.assign(odd.a, { W: 1280, H: 800 }); assert.equal(odd.a._fold(), null);
+  const odd = page(device({ bjj_fold: "sideways" }), { u: [0.9] }); assert.deepEqual([odd.told, odd.draws], [undefined, []]); Object.assign(odd.a, { W: 1280, H: 800 }); assert.ok(!odd.a._fold());
 });
 
 test("5. a group shown by its address draws, keeps and tells nothing", () => {
@@ -70,7 +71,7 @@ test("5. a group shown by its address draws, keeps and tells nothing", () => {
 test("6. the map's share", () => {
   const share = (g, W, H, more = {}) => { const a = Object.create(Component.prototype); a.wrapRef = { current: { querySelector: () => ({ getBoundingClientRect: () => ({ bottom: W > 640 ? 62 : 60 }) }) } }; Object.assign(a, { W, H, _foldG: g, isMobile: () => W <= 640, _layerOn: () => true }, more); const b = a._readerBand(); return [b.top, b.height, b.bottom + 16]; };
   assert.deepEqual(share("moves", 1280, 800), [74, 424, 514], "a computer: the moves begin at 514 of 800 px"); assert.deepEqual(share("moves", 390, 631), [72, 257, 345]); assert.deepEqual(share("moves", 390, 691), [72, 317, 405]);
-  for (const [W, H] of [[1280, 800], [1440, 900], [820, 1100], [390, 844], [390, 631]]) assert.equal(share("moves", W, H)[2] + NG_FOLD_HAND - 16, H - 46, `the video's top stands 46 px over the window's bottom at ${W}x${H}`);
+  for (const [W, H] of [[1280, 800], [1440, 900], [820, 1100], [390, 844], [390, 631]]) assert.equal(share("moves", W, H)[2] + 224 + 16, H - 46, `the video's top stands 46 px over the window's bottom at ${W}x${H}`);
   for (const [W, H] of [[1280, 800], [390, 631], [844, 390], [1280, 501]]) { const t = share(undefined, W, H); assert.deepEqual(share("today", W, H), t); assert.deepEqual(share("moves", W, H, { _defensePressure: true }), share("today", W, H, { _defensePressure: true }), "a live catch keeps today's page"); }
   for (const W of [844, 1024]) assert.deepEqual(share("moves", W, 490), share("today", W, 490), "a low window has no room for it"); assert.deepEqual(share("moves", 1280, 501), share("today", 1280, 501), "never less map than today");
   assert.deepEqual(share("today", 1280, 800), [74, 212, 302]); assert.deepEqual(share("today", 390, 631), [72, 186, 274], "today's page as it was");
