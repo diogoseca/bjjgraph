@@ -30000,3 +30000,21 @@ Pages were renamed, merged and cut all year, most of them between February and J
 **The gate.** `validate:page-sources` (`scripts/check_page_sources.py`) fails when a published address has neither a page nor a rule, when a new page is not recorded (`--update` adds it), when a move ends at no page or would hide one, when a gone address answers again or has no reason. It asks the emitter's own rules through the port of Cloudflare's matcher. It compares with the record and not with Git, since CI's checkout has no history. Its first run found six moves that would have hidden a folder page (`/Submissions/Neck-Crank/` and five more); those families have no page of their own but a list, and the rows went back.
 
 **Tests.** `tests/page_sources_test.py`, class `Addresses`: thirteen cases, thirteen mutants of the gate and the emitter, each red on the case named in its header. Three neighbours had to learn of the new file: `tests/redirect_targets_test.py`, `tests/postprocessor_contract_test.py`, and the model of the host in `tests/redirect_fallback.test.mjs`, which gave every target a folder, `/terms` too.
+
+## v1.432.0 — The space above the moves, a test of two pages (FOLD, 28 Dec 2026)
+
+**What changes for whom.** A new device whose first page is an article with moves is given one of two pages, by chance and in equal parts, and keeps it. `today` is the page as it was. `moves` gives the map all the room the row of moves leaves, lets the current video look out at the window's lower edge with its name, and puts the question after the video; the video is as wide as the row of moves. Every device that has been here before keeps the page it knows, and so does a new one that begins on the front page.
+
+**The numbers stand in one place.** `NG_FOLD` in `neural/src/fold.src.js` holds, for a computer and for a phone, how much of the video looks out, where the question stands (under the moves, after the video, not shown while it asks) and how wide the video is (the right column, the middle, the whole row). The reader can lay out every one of these, and the journey plays them all, so another page is another value.
+
+**The map's share** is still read from the window alone (`_readerBand`), never from what has loaded: the row of moves is one height everywhere, so the room above it is the window less the row, the steps and the video's edge. At 1280x800 the moves begin at 514 px instead of 302, at 390x631 at 345 instead of 274. A window lower than 500 px has no room for it and keeps today's page.
+
+**Nothing jumps for the draw.** The group is known in the first lines of `boot()`, before anything is drawn, which is why it stands in the first download. The journey reads the map's share in every frame from the first one on and finds one value.
+
+**Who is new** is read from the browser's storage: every key of this site begins with "bjj", and a device with none of them has not been here. The draw is therefore the first thing a visit stores.
+
+**A live catch keeps today's page in both groups**: its question has a clock and is answered on the first screen. A story of the introduction too, while it stands. The two draws know nothing of each other.
+
+**What is counted.** One event, `neural_fold_drawn`, as the first hand stands (docs/SEO.md). `track` hands a third argument on to the library, so that this one event does not wait in its queue.
+
+**Tests.** `tests/fold.test.mjs` (the draw, the shares, the table) with the mutants of `tests/artifacts/fold_mutants.mjs`, and `e2e/journeys/fold.spec.ts` with the rows `fold-*` of `tests/artifacts/neural_app_mutants.mjs`.

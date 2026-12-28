@@ -618,8 +618,7 @@ the halves' grey/blue/red weights, never final RGB; halves keep `n.col`/`n.colU`
 technique poles share purple-grey. It warms after the first playable hand paints (idle, 1s
 deadline); base paint holds until then. DOM glyphs, labels and advantage chrome never read it.
 
-`tests/mastery_gold.test.mjs` pins the mix (purple band, continuity) and that the stored key changes
-nothing; journeys pin the row's absence, draw, reload and default boot bytes.
+Pinned by `tests/mastery_gold.test.mjs`.
 
 **Labels.** `pairGroup` pins name/qualifier at the midline; roles ride their halves except
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
@@ -668,8 +667,11 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 `tests/camera_opening.test.mjs`.
 
 **The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
-six steps, a side, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
-while words do; Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+six steps, a side, a move. The opening waits 1.5 s for it, then has none. The roll stands while words do;
+Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+
+**The space above the moves** (`fold.src.js`): half of new devices on an article get a larger map, the video's
+edge, then the question. Pinned by `fold.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
