@@ -231,9 +231,18 @@
       "sha256": "3280c0e7db19e33de1565fbdbc0c7383bb253b153a2ba979c06470fb848fd438"
     },
     "source/quartz/components/scripts/spa.inline.ts": {
-      "bytes": 5515,
+      "accepted": [
+        {
+          "date": "2026-12-28",
+          "from": "23a254ad5f599abcde769b91b8ed6917aa19241f4415e06920f1b2b4458ed2bd",
+          "reason": "the owner accepted this line on 28 December 2026",
+          "scope": "keeplist",
+          "to": "4b57b1fb86273ae240f637637cd9797adf214875b93021b689001917842a5420"
+        }
+      ],
+      "bytes": 5724,
       "scope": "keeplist",
-      "sha256": "23a254ad5f599abcde769b91b8ed6917aa19241f4415e06920f1b2b4458ed2bd"
+      "sha256": "4b57b1fb86273ae240f637637cd9797adf214875b93021b689001917842a5420"
     },
     "source/quartz/components/scripts/supabase.ts": {
       "accepted": [
