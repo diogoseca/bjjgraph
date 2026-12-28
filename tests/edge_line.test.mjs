@@ -18,7 +18,7 @@
 //     a number's arrowheads after the light to its strongest dot alone
 //   (v1.434.1: the ways in and their numbers are gone, and with them the mutants of the two kinds in one number, of the floor under a number's line
 //   and of the way its lights run. New, each RED on 28 Dec: a mark for every linked dot, for a listed move without a card, for the places a move is
-//   played from · a number's line as strong as its strongest move alone)
+//   played from · a number's line as strong as its strongest move alone · over a dot in the gap above the cards · beside the question's row)
 //   the graph: places not given back, nor after a frame that threw, nor size and strength · the stand-in of a held dot left behind, or
 //     made with the dot as its prototype · the press picks at the true place
 //   the boxes over the map: kept until the next frame · measured twice a frame
@@ -380,6 +380,16 @@ test("the article's index beside the cards is no card: every dot in plain sight 
     assert.ok(shown.length > 2 && r.marks.length > 2, "premise: dots on the screen and marks on its edges");
     assert.deepEqual(shown.filter((n) => f.a._pins.has(n.idx)).map((n) => n.t), [], `${W}x${H} ${slug}`); assert.deepEqual(tally(faults(f, r)), [], `${W}x${H} ${slug}`);
   }
+});
+test("beside the cards no mark stands at the row between two of them: its button sticks out over the map", () => {
+  // (the question's row, 1 px left of the cards at both ends; its ✕ is 24 px wide and 4 px of it lie beyond their right side: a dot stood under it.
+  // Each mark beside the cards is looked for first, and the row laid just there)
+  let found = 0; const bad = [];
+  for (const size of [[1440, 900, [B(236, 443, 1204, 617), B(236, 654, 1204, 1800)]], [1920, 950, [B(236, 452, 1684, 700), B(236, 714, 1684, 5205)]]]) for (const [slug, role] of [["closed-guard", "bottom"], ["half-guard", "top"], ["standing-position", "top"], ["back-control", "top"]]) for (const [dx, dy] of [[0, 200], [-600, 100]]) {
+    const [W, H, [c]] = size, beside = (r) => r.marks.filter((m) => m.v && m.c === c.r && m.y > c.t), f = stand(slug, role, size, (a) => { a.ctx = blank(); }); f.a.cam.cx += dx * f.a.cam.vw / W; f.a.cam.cy += dy * f.a.cam.vw / W;
+    for (const m of beside(f.rest()).slice(0, 3)) { found++; const row = { l: c.l - 1, r: c.r - 1, t: m.y - 13, b: m.y + 13, el: "row" }; f.a.small.push(row); if (beside(f.rest()).some((q) => q.box.t < row.b && q.box.b > row.t)) bad.push(`${W}x${H} ${slug}`); f.a.small.pop(); }
+  }
+  assert.ok(found > 5, `premise: marks beside the cards (${found})`); assert.deepEqual(tally(bad), []);
 });
 test("the drawer opens and shuts beside the map: the marks are right from the first frame", () => {
   for (const [W, H] of [[1280, 800], [1920, 950]]) for (const [slug, role] of PLACES) for (const open of [true, false]) {

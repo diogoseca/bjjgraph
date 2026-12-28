@@ -31,7 +31,8 @@
 // 2. A dot whose middle is on that map is left alone.
 // 3. Free stretches: an edge less 21 px at each corner and whatever stands within 35 px of it: a control, the place's own name (where the
 //    last frame wrote it, carried along with the place), the place and its other half, a linked dot that shows there (over the cards also
-//    one in the 11 px between them and the edge, where a number stands half). One too short for a
+//    one in the 11 px between them and the edge, where a number stands half), and the question's row, 1 px left of the cards at both ends, whose
+//    button sticks out 4 px beyond them (so 19 on that side). One too short for a
 //    mark of each kind, a number or the biggest dot, is none. A mark is at most 24 px in half (BIG),
 //    however close the map: less than the 35, and what two marks at a corner need of the 21.
 // 4. On one stretch dots nearer than a REACH are one mark, but your likeliest move there keeps its own. The reach grows by a quarter until the
@@ -88,7 +89,7 @@ export function installEdgeLine(app) {
     // the edges: 0 upright, 1 lying; where; from, to; which way the map lies. Then the free stretches of each
     const A = x0 > l ? H : t, B = x1 < W ? H : t, E = [[0, l, 0, A, 1], [0, W, 0, B, -1], [1, 0, l, W, 1], [1, t, x0, x1, -1], [1, H, l, x0, -1], [0, x0, t, A, -1], [1, H, x1, W, -1], [0, x1, t, B, 1]], free = (K) => E.flatMap(([i, c, lo, hi, n], id) => {
       const room = ([a, b]) => b - a > Math.max(i ? 80 : 55, 4 * big + 10); let S = [[lo + 21, hi - 21]].filter(room);
-      for (const q of K) if (q[i] < c + 17 * n + (id === 3 ? 27 : 18) && q[i + 2] > c + 17 * n - 18) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
+      for (const q of K) if (q[i] < c + 17 * n + (id === 3 ? 27 : 18) && q[i + 2] > c + 17 * n - 19) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
       return S.map(([lo, hi]) => ({ i, c, n, id, lo, hi, it: [] }));
     });
     const F = free(K); if (!F[0]) return pins;
