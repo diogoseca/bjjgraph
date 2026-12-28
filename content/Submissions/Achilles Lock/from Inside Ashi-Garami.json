@@ -147,7 +147,7 @@
     },
     {
       "variation_name": "Wrist-bone compression",
-      "description": "Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous.",
+      "description": "Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous. Go even more slowly and stop at the first firm resistance.",
       "when_to_use": "Against a thick or flexible ankle where the flat blade cannot generate enough compression — and only with a trusted partner."
     },
     {
@@ -202,21 +202,21 @@
       },
       {
         "step_number": 6,
-        "action": "Extend slowly to the tap",
-        "description": "Drive the hips forward and the shoulders back as one unit over three to five seconds, arching only as far as the tap requires. Stop the instant resistance changes character, and release the extension before the grip."
+        "action": "Extend slowly, then hold",
+        "description": "Bring the hips forward and the shoulders back as one unit over three to five seconds. Stop at the first firm resistance, hold there and wait for the tap. Then release the extension before the grip."
       }
     ],
     "common_counters": [
       {
         "counter": "Rotating the knee inward to turn the heel away from the blade",
         "effectiveness": "High",
-        "your_response": "Follow the rotation with your hips and switch to a toe hold, or re-pinch the knees before they complete the turn.",
+        "your_response": "Follow the rotation with your hips without extending, and switch to a toe hold once they lie still, or re-pinch the knees before they complete the turn.",
         "targets_outcome": "Inside Ashi-Garami/Top"
       },
       {
         "counter": "Boot-and-roll — driving the free foot into your hip and rolling toward the trapped side",
         "effectiveness": "High",
-        "your_response": "Sit up into them and drop the outside leg to block the roll, keeping the blade seated throughout.",
+        "your_response": "Sit up into them and drop the outside leg to block the roll, keeping the blade in place but without extending while they move.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -267,7 +267,7 @@
       {
         "phase": "Resistance",
         "focus": "The slow ramp",
-        "description": "Live application against a defending partner with the explicit rule that the extension takes at least three seconds. A faster finish counts as a failed repetition regardless of the tap."
+        "description": "Live application against a defending partner with the explicit rule that the extension takes at least three seconds and stops at the first firm resistance. A faster finish counts as a failed repetition regardless of the tap."
       },
       {
         "phase": "Integration",
@@ -461,7 +461,7 @@
       {
         "phase": "Resistance",
         "focus": "The roll",
-        "description": "Start with the capture fully set and the knees pinched. Boot-and-roll toward the trapped side against live resistance, and tap immediately if the extension begins."
+        "description": "Start with the capture fully set and the knees pinched. Boot-and-roll toward the trapped side against live resistance. Your partner holds the capture and does not extend while you roll. Tap immediately if you feel the extension begin."
       }
     ],
     "clips": [

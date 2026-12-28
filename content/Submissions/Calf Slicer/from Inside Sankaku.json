@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training. Never spike or jerk. Compression can tear the calf before pain gives a warning.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum, in competition too. Never spike or jerk. Compression can tear the calf before pain gives a warning.",
     "tap_signals": [
       "Verbal tap strongly encouraged due to leg entanglement limiting hand mobility",
       "Physical hand tap on partner, their leg, or the mat",
@@ -62,7 +62,7 @@
       "Check partner's calf mobility, knee stability, and sensation before resuming training"
     ],
     "training_restrictions": [
-      "Never apply compression at competition speed during training",
+      "Never apply the compression fast, neither in training nor in competition",
       "Never spike or jerk the compression — build pressure over 5-7 seconds minimum",
       "Never hold or continue pressure after any tap signal",
       "Always ensure partner has clear access to tap with at least one hand",
@@ -145,7 +145,7 @@
     },
     {
       "variation_name": "Rolling Calf Slicer Follow",
-      "description": "When the opponent attempts a rolling escape from inside sankaku, follow the roll while maintaining figure-four control and thread the shin during the scramble. The rolling motion often opens the knee crease as the opponent's leg straightens during rotation.",
+      "description": "When the opponent attempts a rolling escape from inside sankaku, follow the roll while maintaining figure-four control and thread the shin during the scramble. Take only the position during the roll, and press only when you both lie still. The rolling motion often opens the knee crease as the opponent's leg straightens during rotation.",
       "when_to_use": "When the opponent commits to a Granby roll or rolling escape and you can maintain leg entanglement through the transition"
     }
   ],
@@ -159,7 +159,7 @@
       "Control the ankle with both hands to prevent the opponent from straightening or retracting their leg out of the compression",
       "Generate compression by extending hips forward while pulling the foot toward your chest, creating opposing forces against the shin fulcrum",
       "Chain the calf slicer with heel hook attempts to create genuine dilemmas where defending one attack exposes the other",
-      "Apply pressure gradually in training — the slicer can tear the calf before pain gives a warning"
+      "Apply pressure gradually, always — the slicer can tear the calf before pain gives a warning"
     ],
     "setup_requirements": [
       "Established inside sankaku position with proper figure-four leg configuration around opponent's trapped leg",
@@ -196,14 +196,14 @@
       {
         "step_number": 5,
         "action": "Extend Hips and Pull Ankle",
-        "description": "Drive your hips forward into the entanglement while simultaneously pulling the opponent's ankle toward your chest with both hands. These opposing forces create the fulcrum compression, crushing the calf muscle against the hard edge of your shin bone. Coordinate both movements simultaneously for maximum effect.",
+        "description": "Drive your hips forward into the entanglement while simultaneously pulling the opponent's ankle toward your chest with both hands. These opposing forces create the fulcrum compression, crushing the calf muscle against the hard edge of your shin bone. Move both slowly and together, only until the slack is gone: the finish is the next step.",
         "timing": "3-5 seconds — build pressure gradually and steadily"
       },
       {
         "step_number": 6,
         "action": "Apply Controlled Finishing Pressure",
-        "description": "Arch your back slightly and increase hip drive to maximize compression on the gastrocnemius and posterior knee structures. Control the finish speed carefully in training — this submission produces intense pain rapidly once the fulcrum is properly positioned. At firm resistance, hold there and wait for the tap, and release immediately when it comes.",
-        "timing": "5-7 seconds minimum application in training — never spike or jerk the pressure"
+        "description": "Arch your back slightly and press your hips on slowly. Control the finish speed carefully — this submission produces intense pain rapidly once the fulcrum is properly positioned. At firm resistance, hold there and wait for the tap, and release immediately when it comes.",
+        "timing": "5-7 seconds minimum — never spike or jerk the pressure"
       }
     ],
     "common_counters": [
@@ -222,7 +222,7 @@
       {
         "counter": "Roll toward attacker to change compression angle and relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining hip connection and figure-four control. Their rolling motion often exposes the heel toward your centerline, opening a direct inside heel hook transition that catches them mid-escape.",
+        "your_response": "Follow the roll with your hips connected and the figure-four closed, and add no pressure while they turn: a turn on the folded knee can tear it. Their rolling motion often exposes the heel toward your centerline; take the grip on it only when you both lie still.",
         "targets_outcome": "Inside Sankaku/Top"
       },
       {
@@ -236,7 +236,7 @@
       {
         "error": "Placing shin too high on the thigh instead of directly in the knee crease",
         "consequence": "Compression force dissipates into the thick quadriceps and hamstring muscles, producing minimal pain and no submission threat despite appearing to be in the correct position",
-        "correction": "Slide your shin down until the bony edge of your tibia sits precisely in the popliteal fossa — the soft tissue fold directly behind the knee joint where bone contacts nerves and blood vessels"
+        "correction": "Slide your shin down until the bony edge of your tibia sits precisely in the popliteal fossa — the soft tissue fold directly behind the knee joint"
       },
       {
         "error": "Losing ankle control before the compression is fully established",
@@ -244,9 +244,9 @@
         "correction": "Secure a firm two-on-one grip on the ankle before initiating any hip extension. Tuck the foot into your armpit and clasp your hands together for maximum grip security"
       },
       {
-        "error": "Applying compression explosively or jerking the pressure in training",
+        "error": "Applying compression explosively or jerking the pressure",
         "consequence": "Risk of serious calf muscle tear, posterior cruciate ligament damage, or Achilles tendon injury before your partner has time to recognize and signal a tap",
-        "correction": "Build pressure over 5-7 seconds minimum in training, using gradual steady force. Allow your partner adequate time to feel the compression developing and tap safely"
+        "correction": "Build pressure over 5-7 seconds minimum, in competition too, using gradual steady force, and stop at the first firm resistance. Allow your partner adequate time to feel the compression developing and tap safely"
       },
       {
         "error": "Releasing heel hook grips too early and telegraphing the transition to calf slicer",
@@ -261,29 +261,29 @@
       {
         "error": "Driving only with hips or only pulling the ankle instead of coordinating both",
         "consequence": "Generating roughly half the potential compression force because only one side of the fulcrum is being loaded, often insufficient for a tap against a tough opponent",
-        "correction": "Coordinate both movements simultaneously — hips drive forward while hands pull the ankle back, creating maximum opposing forces against the shin fulcrum behind the knee"
+        "correction": "Coordinate both movements simultaneously — hips move forward while hands pull the ankle back, slowly, and both stop at the first firm resistance"
       }
     ],
     "training_progressions": [
       {
         "phase": "Phase 1 — Mechanics Drilling",
         "focus": "Shin placement and grip acquisition",
-        "description": "Practice threading the shin behind the knee crease from inside sankaku with a fully cooperative partner. Focus on precise tibia-on-popliteal-fossa placement, two-on-one grip establishment, and slow controlled compression. Drill 20 repetitions per side."
+        "description": "Practice threading the shin behind the knee crease from inside sankaku with a fully cooperative partner. Focus on precise tibia-on-popliteal-fossa placement, two-on-one grip establishment, and slow controlled compression that stops at the first firm resistance. Drill 20 repetitions per side."
       },
       {
         "phase": "Phase 2 — Transition Chain Drilling",
         "focus": "Heel hook to calf slicer flow",
-        "description": "Start by attacking the inside heel hook. When your partner defends by bending the knee to hide their heel, transition to the calf slicer. Then reverse — start the calf slicer, and when they defend, transition back to heel hook. Build the automatic reaction to defensive patterns."
+        "description": "Start by attacking the inside heel hook. When your partner defends by bending the knee to hide their heel, transition to the calf slicer. Then reverse — start the calf slicer, and when they defend, transition back to heel hook. Change only positions and grips: nobody turns the heel or presses on the calf while the other one moves. Build the automatic reaction to defensive patterns."
       },
       {
         "phase": "Phase 3 — Positional Sparring",
         "focus": "Live application with progressive resistance",
-        "description": "Begin in established inside sankaku with your partner providing 50% resistance. Work to identify openings for the calf slicer within the live exchange. Partner gradually increases resistance over sessions as your recognition and timing sharpen."
+        "description": "Begin in established inside sankaku with your partner providing 50% resistance. Work to identify openings for the calf slicer within the live exchange. Partner gradually increases resistance over sessions as your recognition and timing sharpen. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       },
       {
         "phase": "Phase 4 — Full Integration",
-        "focus": "Competition-speed recognition and application",
-        "description": "Incorporate the calf slicer into full sparring rounds from any leg entanglement entry. Track which defensive patterns from opponents consistently create calf slicer openings and refine your transition timing under full resistance."
+        "focus": "Recognition and entry at full speed, slow finish",
+        "description": "Incorporate the calf slicer into full sparring rounds from any leg entanglement entry. Track which defensive patterns from opponents consistently create calf slicer openings and refine your transition timing under full resistance. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -319,7 +319,7 @@
       },
       {
         "question": "Where exactly should your shin bone be positioned for maximum compression effectiveness?",
-        "answer": "Your shin bone must sit directly in the popliteal fossa — the soft tissue depression behind the knee joint. If your shin is too high on the hamstring or too low on the upper calf, the compression dissipates into larger muscle groups without creating the focused pressure needed for a tap. The bony anterior edge of the tibia should press directly into the neurovascular bundle behind the knee.",
+        "answer": "Your shin bone must sit directly in the popliteal fossa — the soft tissue depression behind the knee joint. If your shin is too high on the hamstring or too low on the upper calf, the compression dissipates into larger muscle groups without creating the focused pressure needed for a tap. The bony anterior edge of the tibia lies in that fold.",
         "safety_critical": false,
         "answer_line": "Shin in popliteal fossa",
         "distractors": {
@@ -334,7 +334,7 @@
       },
       {
         "question": "How fast should you apply the calf slicer in training, and what happens if you go too fast?",
-        "answer": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer can do damage very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage.",
+        "answer": "Apply pressure over a minimum of 5-7 seconds, in competition too, using gradual steady force and never spiking or jerking. The calf slicer can do damage very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied fast. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage.",
         "safety_critical": true,
         "answer_line": "Apply slow, 5-7 seconds steady",
         "distractors": {
@@ -349,7 +349,7 @@
       },
       {
         "question": "Your opponent rolls toward you to relieve calf slicer pressure — what submission becomes available?",
-        "answer": "When the opponent rolls toward you to change the compression angle, their heel typically rotates toward your centerline, directly exposing the inside heel hook. Follow their roll while maintaining hip connection and transition your hands from the ankle grip to a heel hook configuration. This creates the core dilemma of the position — escaping the calf slicer by rolling feeds the inside heel hook, and defending the heel hook by keeping the knee bent feeds the calf slicer.",
+        "answer": "When the opponent rolls toward you to change the compression angle, their heel typically rotates toward your centerline, directly exposing the inside heel hook. Follow their roll with your hips connected and without pressing. When you both lie still, move your hands from the ankle grip to the heel, and turn it only slowly. This creates the core dilemma of the position — escaping the calf slicer by rolling feeds the inside heel hook, and defending the heel hook by keeping the knee bent feeds the calf slicer.",
         "safety_critical": false,
         "answer_line": "Roll exposes inside heel hook",
         "distractors": {
@@ -379,7 +379,7 @@
       },
       {
         "question": "No tap but you feel structural resistance in their knee during the calf slicer — what now?",
-        "answer": "Immediately release all pressure without waiting for a verbal or physical tap. Remove your shin from behind the knee, release the ankle grip, and allow your partner to straighten their leg naturally. Check their knee mobility, calf sensation, and pain level before any further training. In training, your partner's structural safety takes absolute priority — release at the first sign of structural resistance, not only after a tap.",
+        "answer": "You should never get this far: the finish stops at the first firm resistance of the calf and holds there. If the knee itself resists, the pressure is on the joint: release all of it immediately, without waiting for a verbal or physical tap. Release the ankle, remove your shin from behind the knee, and allow your partner to straighten their leg naturally. Check their knee mobility, calf sensation, and pain level before you go on.",
         "safety_critical": true,
         "answer_line": "Release immediately, no waiting",
         "distractors": {
@@ -394,7 +394,7 @@
       },
       {
         "question": "How do you coordinate hip extension and ankle pulling to maximize the fulcrum compression effect?",
-        "answer": "Drive your hips forward into the entanglement while simultaneously pulling the opponent's ankle toward your chest with both hands. These opposing forces create maximum compression against the shin fulcrum behind the knee. The coordination must be simultaneous — driving only hips or only pulling the ankle generates roughly half the compression force. Visualize creating maximum distance between your hips and the opponent's foot with the shin as the fixed pivot point.",
+        "answer": "Drive your hips forward into the entanglement while simultaneously pulling the opponent's ankle toward your chest with both hands. These opposing forces create maximum compression against the shin fulcrum behind the knee. The coordination must be simultaneous — driving only hips or only pulling the ankle generates roughly half the compression force. Do it slowly and stop at the first firm resistance: hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Drive hips, pull ankle together",
         "distractors": {
@@ -475,7 +475,7 @@
       "Prevent shin placement behind the knee by straightening or retracting the leg before the fulcrum seats in the popliteal fossa; a folded knee is what the slicer needs",
       "Hand-fight the attacking shin to prevent it from settling into the knee crease while simultaneously working hip escapes for distance",
       "Tap early and without hesitation when the compression is locked — this submission causes structural damage faster than most practitioners expect",
-      "Create space by driving your hips away from the attacker to reduce compression force and open extraction opportunities",
+      "Before your ankle is held, create space by driving your hips away from the attacker to open extraction opportunities",
       "Avoid panicking into explosive movements that can accelerate injury when the submission is partially or fully locked"
     ],
     "recognition_cues": [
@@ -501,7 +501,7 @@
       },
       {
         "action": "Roll away from attacker to relieve compression angle and work toward guard recovery",
-        "when_to_use": "When the shin is partially threaded but compression is not yet at maximum — use as a last option before tapping becomes necessary",
+        "when_to_use": "When the shin is partially threaded and nobody holds your ankle yet — once the ankle is pulled, do not roll: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieves the compression angle and may allow you to extract your leg into closed guard or half guard, neutralizing the entanglement",
         "risk": "Rolling may expose your heel toward the attacker's centerline, opening a direct inside heel hook if you cannot fully disengage"
@@ -515,14 +515,14 @@
       }
     ],
     "escape_paths": [
-      "Retract and bend the trapped leg sharply before the shin threads behind the knee, then work standard inside sankaku hip escape protocols to extract from the entanglement",
-      "Hand-fight the attacking shin out of the knee crease while pumping hips backward to create extraction distance, combining upper and lower body defensive movements",
-      "Roll away from the attacker to change the compression vector, transitioning toward guard recovery or standing position during the scramble"
+      "Straighten the trapped leg and pull it back with the heel hidden, before the shin threads behind the knee, then work standard inside sankaku hip escape protocols to extract from the entanglement",
+      "Before your ankle is held, hand-fight the attacking shin out of the knee crease while pumping hips backward to create extraction distance, combining upper and lower body defensive movements",
+      "Before your ankle is held, roll away from the attacker, transitioning toward guard recovery or standing position during the scramble"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Roll away from the attacker to relieve compression, extract the trapped leg during the transitional scramble, and close your guard to fully neutralize the leg entanglement"
+        "how": "Roll away from the attacker before the ankle is held and the compression is on, extract the trapped leg during the transitional scramble, and close your guard to fully neutralize the leg entanglement"
       },
       {
         "outcome": "Inside Sankaku/Top",
@@ -548,7 +548,7 @@
       {
         "error": "Using only hands to push the shin away while neglecting hip escape movement",
         "consequence": "The attacker's hip pressure overpowers your hand defense alone, and the shin remains wedged behind the knee despite your efforts",
-        "correction": "Combine hand fighting on the shin with simultaneous hip escape movement backward to create distance. The hip escape reduces compression force while your hands work to dislodge the fulcrum"
+        "correction": "Combine hand fighting on the shin with simultaneous hip escape movement backward to create distance. The hip escape reduces compression force while your hands work to dislodge the fulcrum. Do this only while your ankle is free. Once it is pulled, tap."
       }
     ],
     "flashcards": [
@@ -599,7 +599,7 @@
       },
       {
         "question": "In inside sankaku, how does your hip distance from the attacker affect calf slicer compression?",
-        "answer": "The closer your hips are to the attacker's hips, the more compression force they can generate because the fulcrum has less distance to work through. By driving your hips away and creating maximum distance from the attacker, you reduce the compression force on your calf and posterior knee. Additionally, angling your body slightly away from the attacker changes the compression vector, potentially shifting the shin off the optimal fulcrum point.",
+        "answer": "The closer your hips are to the attacker's hips, the more compression force they can generate because the fulcrum has less distance to work through. By driving your hips away and creating maximum distance from the attacker, you reduce the compression force on your calf and posterior knee. Additionally, angling your body slightly away from the attacker changes the compression vector, potentially shifting the shin off the optimal fulcrum point. All of this belongs before your ankle is held: after that, tap.",
         "safety_critical": false,
         "answer_line": "Closer hips increase compression",
         "distractors": {
@@ -637,12 +637,12 @@
       {
         "phase": "Phase 2 — Escape Mechanics",
         "focus": "Defensive technique execution",
-        "description": "Partner applies the calf slicer setup at 30-50% speed. Defender practices each escape method individually: leg retraction, shin push with hip escape, and rolling defense. Focus on correct timing and body mechanics for each option before combining them."
+        "description": "Partner applies the calf slicer setup at 30-50% speed and stops before pulling the ankle. Defender practices each escape method individually: leg retraction, shin push with hip escape, and rolling defense. Focus on correct timing and body mechanics for each option before combining them."
       },
       {
         "phase": "Phase 3 — Live Defense Integration",
         "focus": "Defending under progressive resistance with safe tapping habits",
-        "description": "Positional sparring starting in inside sankaku. Attacker works heel hook and calf slicer chains while defender practices recognition and appropriate defensive responses at gradually increasing intensity. Emphasize tapping when caught to build safe training habits that carry into competition."
+        "description": "Positional sparring starting in inside sankaku. Attacker works heel hook and calf slicer chains while defender practices recognition and appropriate defensive responses at gradually increasing intensity. The attacker always folds and turns slowly, and you tap as soon as the shin is seated and the ankle is held."
       }
     ],
     "clips": [

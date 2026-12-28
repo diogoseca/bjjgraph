@@ -64,7 +64,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the shoulder rotation",
-      "Never apply competition speed in training",
+      "Never apply it fast, neither in training nor in competition",
       "Always allow opponent access to tap",
       "Stop immediately if opponent rolls forward (escape attempt)",
       "Never apply full finishing pressure until advanced belt level",
@@ -181,7 +181,7 @@
       {
         "step_number": 5,
         "action": "Sit up and secure hip control",
-        "description": "Explosively sit up using your planted foot and core strength, transitioning from supine to upright position beside the opponent. Immediately control their far hip with both hands or grip their belt to prevent the forward roll escape. Your legs should squeeze together with the opponent's trapped arm pinched between your thighs and their face driven toward the mat.",
+        "description": "Sit up at once but smoothly, without a jerk, using your planted foot and core strength, transitioning from supine to upright position beside the opponent. Immediately control their far hip with both hands or grip their belt to prevent the forward roll escape. Your legs should squeeze together with the opponent's trapped arm pinched between your thighs and their face driven toward the mat.",
         "timing": "1-2 seconds"
       },
       {
@@ -232,7 +232,7 @@
       {
         "error": "Sitting up too slowly after completing the leg transition",
         "consequence": "Opponent recovers posture, stacks weight onto you, or extracts their arm before you establish control, turning the attempt into a positional regression",
-        "correction": "The sit-up must be explosive and immediate once the leg crosses their back. Use your planted foot and core to drive upward aggressively—this is the most time-sensitive phase of the technique."
+        "correction": "Sit up at once when the leg has crossed their back, in one smooth motion and without a jerk, because the shoulder is already under your leg. Use your planted foot and core to come up."
       },
       {
         "error": "Failing to control the far hip immediately after sitting up",
@@ -242,7 +242,7 @@
       {
         "error": "Applying finishing pressure too quickly or with jerking motions",
         "consequence": "Serious shoulder injury risk including rotator cuff tears, AC joint separation, or labrum damage that can require surgery and months of recovery",
-        "correction": "Apply slow, steady, progressive forward pressure over four to six seconds minimum. The shoulder joint is vulnerable throughout the omoplata—controlled application protects your training partner while still being effective."
+        "correction": "Apply slow, steady, progressive forward pressure over four to six seconds minimum, in competition too, and hold at the first firm resistance. The shoulder joint is vulnerable throughout the omoplata—controlled application protects your training partner while still being effective."
       },
       {
         "error": "Keeping hips too far from the opponent's shoulder during the finish",
@@ -263,23 +263,23 @@
       },
       {
         "phase": "Phase 2: Sit-Up and Hip Control Isolation",
-        "focus": "Explosive sit-up and immediate hip control",
-        "description": "Start with leg already in omoplata position over partner's back. Practice the explosive sit-up to upright position and immediately securing far hip control. Partner provides light resistance by attempting slow forward rolls. Build speed and reliability of the sit-up-to-hip-control sequence until it becomes one fluid motion."
+        "focus": "Smooth sit-up and immediate hip control",
+        "description": "Start with leg already in omoplata position over partner's back. Practice sitting up smoothly, without a jerk, and immediately securing far hip control. Partner provides light resistance by attempting slow forward rolls; put no pressure on the shoulder while they roll. Repeat the sit-up-to-hip-control sequence until it becomes one fluid motion."
       },
       {
         "phase": "Phase 3: Complete Sequence with Progressive Resistance",
         "focus": "Full technique chain from lasso to finish",
-        "description": "Combine all phases into the complete sequence from Russian Leg Lasso through omoplata finish. Partner provides 50% resistance including mild posture recovery, slow arm extraction attempts, and gentle forward roll attempts. Focus on recognizing and responding to each defensive reaction while maintaining the attack chain."
+        "description": "Combine all phases into the complete sequence from Russian Leg Lasso through omoplata finish. Partner provides 50% resistance including mild posture recovery, slow arm extraction attempts, and gentle forward roll attempts. Focus on recognizing and responding to each defensive reaction while maintaining the attack chain. While the partner rolls, put no pressure on the shoulder; press slowly and stop at the first firm resistance."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Timing, entries, and competition application",
-        "description": "Start in Russian Leg Lasso with full resistance. Bottom player works to execute the omoplata while top player uses full defensive repertoire. Three-minute rounds with reset after each successful submission or escape. Develop the ability to recognize live entry windows and chain the omoplata with triangle and sweep threats."
+        "description": "Start in Russian Leg Lasso with full resistance. Bottom player works to execute the omoplata while top player uses full defensive repertoire. Three-minute rounds with reset after each successful submission or escape. Develop the ability to recognize live entry windows and chain the omoplata with triangle and sweep threats. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       },
       {
         "phase": "Phase 5: Chain Drilling and Offensive Systems",
         "focus": "Integrating omoplata into broader lasso attack system",
-        "description": "Drill transitions between omoplata, triangle, and sweep attempts from Russian Leg Lasso based on partner's defensive reactions. When partner defends omoplata, flow to triangle; when they defend triangle, flow to sweep. Develops the decision-making and pattern recognition needed to deploy the omoplata as part of a complete offensive system."
+        "description": "Drill transitions between omoplata, triangle, and sweep attempts from Russian Leg Lasso based on partner's defensive reactions. When partner defends omoplata, flow to triangle; when they defend triangle, flow to sweep. Develops the decision-making and pattern recognition needed to deploy the omoplata as part of a complete offensive system. Only the changes are quick: no shoulder is pressed fast."
       }
     ],
     "flashcards": [
@@ -345,7 +345,7 @@
       },
       {
         "question": "You sat up with hip control but they turn into you — which finishing error caused it?",
-        "answer": "Your hips are likely too far from the opponent's shoulder, creating insufficient leverage for the rotational finish. When the fulcrum point between your body and their shoulder is too distant, the opponent can turn their torso to face you, which alleviates the internal rotation force on the shoulder. Correct this by walking your hips closer to directly behind their trapped shoulder until your hip bone presses against the back of their shoulder, creating a tight and inescapable fulcrum for the finish.",
+        "answer": "Your hips are likely too far from the opponent's shoulder, creating insufficient leverage for the rotational finish. When the fulcrum point between your body and their shoulder is too distant, the opponent can turn their torso to face you, which alleviates the internal rotation force on the shoulder. Add no pressure while they turn. Correct this by walking your hips closer to directly behind their trapped shoulder until your hip bone presses against the back of their shoulder, creating a tight and inescapable fulcrum for the finish.",
         "safety_critical": false,
         "answer_line": "Hips too far from the shoulder",
         "distractors": {
@@ -375,7 +375,7 @@
       },
       {
         "question": "What is the proper speed of application for the omoplata finish and why is this critical?",
-        "answer": "The finish must be applied with slow, progressive forward pressure over a minimum of four to six seconds. This controlled speed is critical because the shoulder joint is vulnerable to catastrophic injury including rotator cuff tears, AC joint separation, and labrum tears that can require surgical repair and six to twelve months of recovery. The omoplata places the shoulder at the end of its rotational range where small increases in force can cause sudden structural failure. Jerking or spiking the pressure eliminates the opponent's ability to tap before injury occurs.",
+        "answer": "The finish must be applied with slow, progressive forward pressure over a minimum of four to six seconds, in competition too, and it stops at the first firm resistance. This controlled speed is critical because the shoulder joint is vulnerable to catastrophic injury including rotator cuff tears, AC joint separation, and labrum tears that can require surgical repair and six to twelve months of recovery. The omoplata places the shoulder at the end of its rotational range where small increases in force can cause sudden structural failure. Jerking or spiking the pressure eliminates the opponent's ability to tap before injury occurs.",
         "safety_critical": true,
         "answer_line": "Slow, progressive 4-6 seconds",
         "distractors": {
@@ -475,14 +475,14 @@
   "defender": {
     "name": "from Russian Leg Lasso Defender",
     "description": "Defend against the omoplata from Russian Leg Lasso. Recognition cues, escape timing, and defensive techniques to counter this advanced shoulder lock attack.",
-    "overview": "Defending the omoplata from Russian Leg Lasso requires recognizing the attack earlier than standard omoplata entries because the opponent's leg is already partially positioned from the lasso configuration. The critical defensive windows are narrow: once the attacker pivots their hips and begins the leg transition, options diminish rapidly. Early recognition of the hip pivot and maintaining strong posture form the first line of defense, while the forward roll escape serves as the primary late-stage option when the omoplata position has been established. Understanding the specific mechanics of the lasso-to-omoplata transition reveals defensive windows between positions that do not exist in conventional omoplata entries. The defender must also be aware that the attacker will chain triangle and sweep threats from the lasso, meaning defensive reactions must avoid opening pathways to these alternative attacks.",
+    "overview": "Defending the omoplata from Russian Leg Lasso requires recognizing the attack earlier than standard omoplata entries because the opponent's leg is already partially positioned from the lasso configuration. The critical defensive windows are narrow: once the attacker pivots their hips and begins the leg transition, options diminish rapidly. Early recognition of the hip pivot and maintaining strong posture form the first line of defense, while the forward roll escape serves as the primary late-stage option when the omoplata position has been established and your shoulder is not under pressure yet; once it is, tap. Understanding the specific mechanics of the lasso-to-omoplata transition reveals defensive windows between positions that do not exist in conventional omoplata entries. The defender must also be aware that the attacker will chain triangle and sweep threats from the lasso, meaning defensive reactions must avoid opening pathways to these alternative attacks.",
     "key_principles": [
       "Recognize the hip pivot early—the omoplata from Russian Leg Lasso begins when the bottom player starts swinging their hips perpendicular, not when the leg crosses your back",
       "Maintain strong upright posture throughout to deny the initial posture break that enables the entire attack sequence",
       "Protect the trapped arm by keeping the elbow tight to your body and resisting the sleeve grip that prevents extraction",
-      "The forward roll escape is your highest-percentage late-stage defense but requires commitment and timing before hip control is established",
+      "The forward roll escape is your highest-percentage late-stage defense but requires commitment and timing before hip control is established and before your shoulder is under pressure",
       "Never allow the attacker to consolidate seated position with hip control—attack the space between their sit-up and hip grab",
-      "Stack your weight forward when possible to prevent the attacker's hip pivot from gaining momentum"
+      "Before the leg crosses your back, stack your weight forward to prevent the attacker's hip pivot from gaining momentum"
     ],
     "recognition_cues": [
       "Opponent begins pivoting hips toward the lasso side while simultaneously pulling your posture down with the collar grip—this is the initiation of the lasso-to-omoplata conversion",
@@ -507,7 +507,7 @@
       },
       {
         "action": "Forward roll escape before attacker establishes hip control",
-        "when_to_use": "Late stage—when the attacker has completed the leg transition and is sitting up but has not yet secured your far hip",
+        "when_to_use": "Late stage—when the attacker has completed the leg transition and is sitting up but has not yet secured your far hip. Once your shoulder is under pressure, do not roll: tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the omoplata and may end up in a scramble position or the opponent's closed guard",
         "risk": "If the attacker has already secured hip control, the roll will be blocked and you will have wasted energy in a failed escape attempt"
@@ -521,14 +521,14 @@
       }
     ],
     "escape_paths": [
-      "Forward roll escape executed in the window after attacker sits up but before far hip control is secured, rolling over the trapped shoulder to escape the leg position",
+      "Forward roll escape executed in the window after attacker sits up but before far hip control is secured and before your shoulder is under pressure, rolling over the trapped shoulder to escape the leg position",
       "Posture recovery and arm extraction during the hip pivot phase before the leg crosses over the back, using strong base and elbow retraction to pull free of the transition",
-      "Turn into the attacker by rotating toward them after the leg crosses your back but before they consolidate, reducing shoulder rotation angle and creating scramble opportunity"
+      "Turn into the attacker by rotating toward them after the leg crosses your back but before they consolidate and before your shoulder is under pressure, reducing shoulder rotation angle and creating scramble opportunity"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Top",
-        "how": "Execute the forward roll escape successfully when the attacker's hip control is incomplete, then immediately establish top position in the opponent's closed guard before they can re-engage the lasso"
+        "how": "Execute the forward roll escape successfully when the attacker's hip control is incomplete and your shoulder is not under pressure, then immediately establish top position in the opponent's closed guard before they can re-engage the lasso"
       },
       {
         "outcome": "Russian Leg Lasso/Bottom",
@@ -539,12 +539,12 @@
       {
         "error": "Waiting too long to defend, only reacting after the attacker has fully seated and secured hip control",
         "consequence": "All high-percentage escape windows have closed and the only remaining option is the low-percentage clasped hands stall, which a skilled attacker will break through",
-        "correction": "Defend at the earliest possible stage. The moment you recognize the hip pivot initiating, begin posture recovery and arm retraction. Every second of delay eliminates defensive options."
+        "correction": "Defend at the earliest possible stage. The moment you recognize the hip pivot initiating, begin posture recovery and arm retraction. Every second of delay eliminates defensive options. If they already sit with hip control, tap as soon as your shoulder is under pressure."
       },
       {
         "error": "Attempting to forward roll when the attacker has already established solid far hip control",
         "consequence": "The roll is blocked entirely, you waste significant energy, and your failed escape attempt may cause you to land in a worse position with the omoplata deeper than before",
-        "correction": "Only commit to the forward roll in the narrow window between the attacker's sit-up and their hip control establishment. If you feel their hands on your far hip or belt, the window has closed."
+        "correction": "Only commit to the forward roll in the narrow window between the attacker's sit-up and their hip control establishment. If you feel their hands on your far hip or belt, the window has closed: do not roll, and tap as soon as your shoulder is under pressure."
       },
       {
         "error": "Pulling the trapped arm straight back rather than rotating the elbow inward during extraction attempts",
@@ -554,7 +554,7 @@
       {
         "error": "Driving forward aggressively after the leg has already crossed over the back",
         "consequence": "Forward pressure after the omoplata is established accelerates the shoulder rotation and helps the attacker finish rather than hindering them",
-        "correction": "Forward pressure is only effective during the early and mid stages of the attack. Once the leg crosses your back, your defensive priority shifts to the forward roll or turning into the attacker."
+        "correction": "Forward pressure is only effective during the early and mid stages of the attack. Once the leg crosses your back, your defensive priority shifts to the forward roll or turning into the attacker. Once your shoulder is under pressure, tap."
       }
     ],
     "flashcards": [
@@ -590,7 +590,7 @@
       },
       {
         "question": "What is the optimal timing window for the forward roll escape against this submission?",
-        "answer": "The optimal window is the brief moment after the attacker completes their sit-up but before they secure far hip control with their hands. This window typically lasts one to two seconds. You recognize the window by feeling the attacker's weight shift upward as they sit up while their hands are still transitioning from grips to hip control. Commit fully to the forward roll in this window with explosive hip drive. If you feel their hands lock onto your far hip or belt, the window has closed and you must seek alternative defenses.",
+        "answer": "The optimal window is the brief moment after the attacker completes their sit-up but before they secure far hip control with their hands. This window typically lasts one to two seconds. You recognize the window by feeling the attacker's weight shift upward as they sit up while their hands are still transitioning from grips to hip control. Commit fully to the forward roll in this window, chin tucked and without a jerk. If you feel their hands lock onto your far hip or belt, the window has closed: do not roll, and tap as soon as your shoulder is under pressure.",
         "safety_critical": false,
         "answer_line": "After sit-up, before hip control",
         "distractors": {
@@ -643,7 +643,7 @@
       {
         "phase": "Phase 2: Forward Roll Escape Drilling",
         "focus": "Timing and execution of the primary late-stage escape",
-        "description": "Partner establishes omoplata position after the leg transition and begins sitting up. Defender practices the forward roll escape with focus on timing the roll to the window before hip control. Partner gradually increases speed of hip control establishment to narrow the window. Build confidence in committing to the roll when the window is available."
+        "description": "Partner establishes omoplata position after the leg transition and begins sitting up. Defender practices the forward roll escape with focus on timing the roll to the window before hip control. Partner gradually increases speed of hip control establishment to narrow the window. Build confidence in committing to the roll when the window is available. Roll only before your shoulder is under pressure; once it is, tap."
       },
       {
         "phase": "Phase 3: Full Defense with Progressive Resistance",
@@ -653,7 +653,7 @@
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Defending under full competition conditions",
-        "description": "Full resistance positional sparring starting from Russian Leg Lasso. Top player must defend all attacks including omoplata, triangle, and sweep threats. Bottom player uses full offensive system. Develops the ability to distinguish omoplata attempts from other attacks and apply the correct defensive response under pressure."
+        "description": "Full resistance positional sparring starting from Russian Leg Lasso. Top player must defend all attacks including omoplata, triangle, and sweep threats. Bottom player uses full offensive system. Develops the ability to distinguish omoplata attempts from other attacks and apply the correct defensive response under pressure. The attacker leans slowly, and you tap as soon as your shoulder is under pressure and you cannot stop it."
       }
     ],
     "clips": [
