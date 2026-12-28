@@ -30141,4 +30141,4 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 
 **Tests.** `e2e/journeys/cards-at-the-verdict.spec.ts`, on the app's own clock: within 0.2 s of the verdict on a phone and a computer, in a study and with reduced motion (3.3 s before); three quick presses, going elsewhere, the round's last move; a capstone in `content-capstone.spec.ts`. `tests/landing_file_ahead.test.mjs` over every dealt move. Rows `verdict-*`, `works-overwritten` and in `landing_file_mutants.mjs`.
 
-**Payload.** @@PAYLOAD@@
+**Payload.** The first download: 402,820 to 402,911 B gzipped (+91). The files loaded after the first hand: 623,531 to 623,524 B.
