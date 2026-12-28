@@ -44,7 +44,7 @@ import { journey } from "../dsl"
  * Yes given on another device, pulled in place. Both fill the seal, on the same element.
  *
  * MUTANTS (v1.272.0, final run after SEAL2), each on the SERVED bundle at an anchor matching exactly once, the whole
- * file run against each (tests/artifacts/_seal_mutants.sh); the baseline green before and after, 6 of 6:
+ * file run against each (since v1.430.10 the seal-* rows of tests/artifacts/neural_app_mutants.mjs); the baseline green before and after, 6 of 6:
  *   M0 control, a warn string's case                          green, 6 of 6
  *   M1 the gold outline back (dev's own rule, on data-seal)   red 4 at "...: the card's border is the ordinary one"
  *   M2 the hollow seal despite a due flashcard                 red 1 at "1440 shown, learnedDue: no seal" (with moves

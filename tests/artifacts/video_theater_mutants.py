@@ -15,6 +15,8 @@ import re
 import subprocess
 import sys
 
+from _places import PLACES, answer, once
+
 ROOT = Path(__file__).resolve().parents[2]
 PROGRAMME = Path("/home/user/bjj-orchestrator")
 
@@ -28,6 +30,9 @@ def rows(suites):
 
 
 def main():
+    if PLACES:
+        live = [m for m in json.loads(Path(__file__).with_suffix(".json").read_text())["mutants"] if not m.get("retired")]
+        return answer((m["name"], lambda m=m: once((ROOT / m["file"]).read_text(), m["old"], m.get("count", 1))) for m in live)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--only", default="")
@@ -55,7 +60,7 @@ def main():
     assert owner.get("agent") == "video" and owner.get("pid") == str(os.getppid()), "Parent must hold the video build lock"
     assert owner.get("peak") == job_env["BUILD_PEAK_MIB"], "Lock must record this job's declared peak"
     manifest = json.loads(Path(__file__).with_suffix(".json").read_text())
-    mutants = [m for m in manifest["mutants"] if not args.only or re.search(args.only, m["name"])]
+    mutants = [m for m in manifest["mutants"] if not m.get("retired") and (not args.only or re.search(args.only, m["name"]))]
     assert mutants, "No mutants selected"
     originals = {m["file"]: (ROOT / m["file"]).read_bytes() for m in mutants}
     hashes = {name: hashlib.sha256(data).hexdigest() for name, data in originals.items()}

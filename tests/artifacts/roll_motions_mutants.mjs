@@ -6,6 +6,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { answer, once, PLACES } from "./_places.mjs";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
 const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", Q = "reduced motion: nothing travels", Y = "his failed arrow", O = "each of the opponent's arrows", R = "reduced motion: the whole path", Z = "a turn that stands still", G = "a turn that is left";
@@ -44,6 +45,7 @@ const M = {
   "his-own-arrow-stops-half-way": [Z, 'else if (i < 0) this._live("chain")', 'else if (i < 0 && !this.paused) this._live("chain")'],
   "a-turn-that-is-left-is-whole": [G, "ch.ended ? 0 : i >= 0", "i >= 0"],
 };
+if (PLACES) answer(Object.entries(M).map(([id, [, ...edits]]) => [id, () => { let s = src; for (let i = 0; i < edits.length; i += 2) s = once(s, edits[i], edits[i + 1]); }]));
 const ALL = readFileSync(join(ROOT, "tests/roll_motions.test.mjs"), "utf8").match(/^test\(/gm).length;
 const only = process.argv.slice(2), dir = mkdtempSync(join(tmpdir(), "roll-motions-")); let bad = 0, ran = 0;
 for (const [id, [claim, ...edits]] of Object.entries(M)) {

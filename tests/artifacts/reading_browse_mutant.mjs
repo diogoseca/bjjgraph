@@ -5,13 +5,16 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { createHash } from 'node:crypto'
 import { spawnSync } from 'node:child_process'
+import { answer, BUNDLE, PLACES } from './_places.mjs'
 
 const root = resolve(import.meta.dirname, '../..')
-const app = process.env.BROWSE_MUTANT_APP, config = process.env.BROWSE_MUTANT_CONFIG, out = process.env.BROWSE_MUTANT_OUT
-if (!app || !config || !out) throw Error('Name the served app, private config and evidence directory')
+const app = PLACES ? resolve(BUNDLE, 'neural.js') : process.env.BROWSE_MUTANT_APP, config = process.env.BROWSE_MUTANT_CONFIG, out = process.env.BROWSE_MUTANT_OUT
+if (!PLACES && (!app || !config || !out)) throw Error('Name the served app, private config and evidence directory')
 const original = readFileSync(app), source = original.toString()
 const methods = source.match(/_afterPress\(\w+\)\{[\s\S]*?\}conceptNodeIdxs/g)
-if (methods?.length !== 1 || methods[0].split('.matches(":hover")').length !== 2) throw Error('The hover guard moved')
+const moved = methods?.length !== 1 || methods[0].split('.matches(":hover")').length !== 2
+if (PLACES) answer([['browse-hover-protection-lost', () => { if (moved) throw Error('The hover guard moved') }]])
+if (moved) throw Error('The hover guard moved')
 const mutant = source.replace(methods[0], methods[0].replace('.matches(":hover")', '.matches(":not(*)")'))
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 mkdirSync(out, { recursive: true })

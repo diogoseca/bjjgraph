@@ -14,8 +14,8 @@
 #
 # WHY THIS ONE MUTATES THE BUILT ARTIFACT, NOT THE SOURCE.
 #
-# Its siblings (_hand_mutants.sh, _overflow_mutants.sh, _lossaversion_mutants.sh) patch
-# neural/src/*.jsx and rebuild with `npm run dev:neural:app`, which takes under a second. The
+# The app's own rows are quick to rebuild: a source list patches
+# neural/src/*.jsx and rebuilds with `npm run dev:neural:app`, which takes under a second. The
 # subjects here — components/scripts/authUI.inline.ts and components/CategoryNav.tsx — are
 # Quartz's, and the only way to get them into a page is a full `npm run build`: ~11 minutes,
 # under a shared build mutex, ×10 mutants. So these mutants patch the EMITTED bytes that the

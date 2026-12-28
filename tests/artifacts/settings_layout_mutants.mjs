@@ -11,11 +11,9 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { resolve } from "node:path";
 import { spawnSync } from "node:child_process";
+import { answer, BUNDLE, once, PLACES } from "./_places.mjs";
 const root = resolve(import.meta.dirname, "../..");
-const out = process.env.SET1_MUTANT_OUT;
-if (!out) throw Error("SET1_MUTANT_OUT (a scratch directory) is required");
-mkdirSync(out, { recursive: true });
-const app = resolve(root, "source/public/static/neural/app");
+const app = PLACES ? BUNDLE : resolve(root, "source/public/static/neural/app");
 const files = { settings: resolve(app, "settings-ui.js"), neural: resolve(app, "neural.js") };
 const SPEC = "journeys/settings-tabs\\.spec", CHOICES = "journeys/settings-choices\\.spec";
 // [name, file, test title (a regex), from, to, expect = "red", spec = SPEC]: the seventh field (v1.298.2) names another spec file
@@ -37,7 +35,7 @@ const MUTANTS = [
   ["spy-dead", "settings", "scrolling lights the group in view", "\"[data-settings-group]\"", "\"[data-settings-groupX]\""],
   ["old-id-not-opened", "settings", "scrolling lights the group in view", "this._settingsJump(", "(()=>0)("],
   ["redraw-jumps", "settings", "scrolling lights the group in view", "this._settingsRowX==null", "!0"],
-  ["keys-no-down", "settings", "keyboard: the list keeps its keys", "ArrowDown:", "ArrowDownX:"],
+  ["keys-no-down", "settings", "keyboard: the list keeps its keys", "-1,ArrowDown:", "-1,ArrowDownX:"],
   ["frame-leaks-to-dialogs", "neural", "another dialog opened after Settings", "removeAttribute(\"data-settings-card\")", "getAttribute(\"data-settings-card\")"],
   // SETH1 (v1.298.2): the group's heading put back in the option title's look (14 px / 600 / #eef1f6, no case change): the heading step
   // of the frame test goes red at his window and on the phone. And the spy blinded: the every-group wheel walk goes red.
@@ -62,6 +60,10 @@ const MUTANTS = [
   ["slow-entrance-800", "settings", "at 800x900: the frame", ".ng-modal>[data-settings-card]{display:flex;", ".ng-modal>[data-settings-card]{animation-duration:1.2s!important;display:flex;", "green"],
   ["slow-entrance-390", "settings", "at 390x631: the frame", ".ng-modal>[data-settings-card]{display:flex;", ".ng-modal>[data-settings-card]{animation-duration:1.2s!important;display:flex;", "green"],
 ];
+if (PLACES) answer(MUTANTS.map(([name, file, , from, to]) => [name, () => once(readFileSync(files[file], "utf8"), from, to)]));
+const out = process.env.SET1_MUTANT_OUT;
+if (!out) throw Error("SET1_MUTANT_OUT (a scratch directory) is required");
+mkdirSync(out, { recursive: true });
 const only = (process.env.SET1_MUTANT_ONLY || "").split(",").filter(Boolean);
 const chosen = MUTANTS.filter((m) => !only.length || only.includes(m[0]));
 if (!chosen.length) throw Error("no mutant selected");

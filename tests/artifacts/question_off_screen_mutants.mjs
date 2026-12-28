@@ -8,11 +8,10 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs"
 import { resolve } from "node:path"
 import { spawnSync } from "node:child_process"
+import { answer, BUNDLE, PLACES } from "./_places.mjs"
 
 const root = resolve(import.meta.dirname, "../..")
-const app = resolve(root, "source/public/static/neural/app")
-const out = process.env.SHORT4_MUTANT_OUT || resolve(process.env.TMPDIR || "/tmp", "short4-mutants")
-mkdirSync(out, { recursive: true })
+const app = PLACES ? BUNDLE : resolve(root, "source/public/static/neural/app")
 const SPEC = "journeys/question-off-screen\\.spec"
 const files = ["reader.js", "neural.js", "neural.css"].map(f => resolve(app, f))
 const originals = new Map(files.map(p => [p, readFileSync(p, "utf8")]))
@@ -52,6 +51,9 @@ const MUTANTS = [
     tests: [["a new landing reached with the reader scrolled far down", "the new landing does not decline the question it brings"]] },
 ]
 
+if (PLACES) answer(MUTANTS.map(m => [m.name, () => { const text = originals.get(resolve(app, m.file)); if (m.edit(text) === text) throw Error("changes nothing") }]))
+const out = process.env.SHORT4_MUTANT_OUT || resolve(process.env.TMPDIR || "/tmp", "short4-mutants")
+mkdirSync(out, { recursive: true })
 const only = process.env.SHORT4_MUTANT_ONLY ? new Set(process.env.SHORT4_MUTANT_ONLY.split(",")) : null
 const results = []
 try {

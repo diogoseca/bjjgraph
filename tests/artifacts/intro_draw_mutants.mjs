@@ -5,6 +5,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writ
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
+import { answer, once, PLACES } from "./_places.mjs";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
 const TESTS = 29;
@@ -135,6 +136,7 @@ const M = [
   ["the key grows after the draw", 26, ".padStart(7, \"0\")", ".padStart(7 + (app._zz = (app._zz || 0) + 1), \"0\")"],
   ["the word comes only with the story", 26, ", p: played(this.app) };", " };"],
 ];
+if (PLACES) answer(M.map(([name, , old, now, file = FILE]) => [name, () => once(readFileSync(join(ROOT, file), "utf8"), old, now)]));
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "intro-draw-"));
 const run = (name, text, file = FILE) => new Promise((ok) => {
   const dir = join(base, name.replace(/\W+/g, "-")); mkdirSync(join(dir, "neural"), { recursive: true }); mkdirSync(join(dir, "tests"));

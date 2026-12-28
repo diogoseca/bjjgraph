@@ -30,17 +30,17 @@
   {
     "name": "n4-revealed-queue-replaced",
     "file": "neural/src/app.src.jsx",
-    "a": " && !this._deckState?.[waiting.keys[waiting.idx]]?.revealed",
-    "b": "",
+    "a": "if (this._session !== s || !incoming || s.owed) return;\n",
+    "b": "if (this._session !== s || !incoming || s.owed) return; this._session = { ...s };\n",
     "spec": "journeys/practice-mix\\.spec",
     "grep": "Practice \\(2c\\)",
     "claim": "the revealed queue is not replaced"
   },
   {
     "name": "u60-train-restored",
-    "file": "neural/src/app.src.jsx",
-    "a": "box = this._trainBox = document.createElement(\"div\"); box.setAttribute(\"data-explore-stats\", \"1\");",
-    "b": "box = this._trainBox = document.createElement(\"div\"); box.setAttribute(\"data-explore-stats\", \"1\"); box.innerHTML = '<div class=\"ng-dr-label\">Train</div>';",
+    "file": "neural/src/xdc-template.html",
+    "a": "data-explore-stats=\"1\">",
+    "b": "data-explore-stats=\"1\"><div class=\"ng-dr-label\">Train</div>",
     "spec": "journeys/sidebar\\.spec",
     "grep": "the drawer lists Search",
     "claim": "U60 b: no Train header"
@@ -62,7 +62,7 @@
     "b": "",
     "spec": "journeys/notifications-tab\\.spec",
     "grep": "an account with the email stored on keeps the tab",
-    "claim": "seven groups while it is stored on (SET1: the Email group)"
+    "claim": "eight groups while it is stored on"
   },
   {
     "name": "u66-icon-hidden",

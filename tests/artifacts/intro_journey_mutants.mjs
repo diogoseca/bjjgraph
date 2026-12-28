@@ -19,8 +19,9 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { answer, once, PLACES } from "./_places.mjs";
 
-const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-journey-"));
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = PLACES ? "" : mkdtempSync(join(tmpdir(), "intro-journey-"));
 const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "the other side and a missed needle", BACK = "left in the middle", MOST = "map: the move people try most", LATE = "a file that is late";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
@@ -108,6 +109,7 @@ let spec = readFileSync(ROOT + "e2e/journeys/introduction.spec.ts", "utf8"), bad
 for (const [a, b] of [[at, at], ["...boot })\n", "...boot, beforeNavigate: async (p: Page) => { await zzServe(p); await (boot as any).beforeNavigate?.(p) } })\n"], [': r.abort() })\n    for (const [path, g]', ': r.abort() }); await zzServe(page)\n    for (const [path, g]']]) {
   if (spec.split(a).length !== 2) throw Error("the journey has no single place for the mutant's hook: " + a); spec = spec.replace(a, () => b);
 }
+if (PLACES) answer(M.map(([name, file, , , a, b]) => [name, () => once(readFileSync(ROOT + `neural/src/${file}.src.js`, "utf8"), a, b)]));
 try {
   git("read-tree", "HEAD");
   for (const [name, file, title, claim, a, b] of M) {

@@ -137,8 +137,8 @@ test("@curated a role page sets the board on THAT side, paused, and starts no ro
 // the reader's reserved node band (rollCamTarget widens to 0.107 of the graph here) and centres it
 // above the first section, which article-sections.spec.ts asserts at eight widths. This framing
 // claim is the MAP view's (Book off, persisted as a returning reader left it).
-// VIDEO2 CI control `suppress-staged-camera-retarget` in title_ci_mutants.json
-// still fails the re-aim assertion after the native-layout wait; both anchor controls pass.
+// VIDEO2 CI control `suppress-staged-camera-retarget` in title_ci_mutants.json failed the re-aim assertion until the opening framed the
+// place itself; run in v1.430.10 it is green, so the re-aim of a paused board is held by no test (listed in tests/mutant_lists.test.mjs).
 test("the node it navigates to is framed clear of the landing card", async ({ page }) => {
   const j = journey(page)
   await j.boot("/Positions/Side-Control/Bottom")

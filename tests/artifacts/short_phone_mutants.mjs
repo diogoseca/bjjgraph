@@ -12,11 +12,10 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs"
 import { resolve } from "node:path"
 import { spawnSync } from "node:child_process"
+import { answer, BUNDLE, PLACES } from "./_places.mjs"
 
 const root = resolve(import.meta.dirname, "../..")
-const app = resolve(root, "source/public/static/neural/app")
-const out = process.env.SHORT1_MUTANT_OUT || resolve(process.env.TMPDIR || "/tmp", "short1-mutants")
-mkdirSync(out, { recursive: true })
+const app = PLACES ? BUNDLE : resolve(root, "source/public/static/neural/app")
 const SPEC = "journeys/short-phone-answers\\.spec"
 const files = ["reader.js", "neural.js", "neural.css"].map(f => resolve(app, f))
 const originals = new Map(files.map(p => [p, readFileSync(p, "utf8")]))
@@ -49,6 +48,9 @@ const MUTANTS = [
     tests: [["the escape drill's card", "the drill keeps its clock"]] },
 ]
 
+if (PLACES) answer(MUTANTS.map(m => [m.name, () => { const text = originals.get(resolve(app, m.file)); if (m.edit(text) === text) throw Error("changes nothing") }]))
+const out = process.env.SHORT1_MUTANT_OUT || resolve(process.env.TMPDIR || "/tmp", "short1-mutants")
+mkdirSync(out, { recursive: true })
 const only = process.env.SHORT1_MUTANT_ONLY ? new Set(process.env.SHORT1_MUTANT_ONLY.split(",")) : null
 const results = []
 try {

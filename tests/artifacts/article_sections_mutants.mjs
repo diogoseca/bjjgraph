@@ -1,10 +1,14 @@
+// v1.430.10: tests/mutant_lists.test.mjs asks every row for its place. Fourteen had lost it; eleven are aimed at today's code again. Removed:
+//   u59r4-anchor-rotation: run and green: turning a phone no longer comes to the clause it breaks. The same edit is u59r4-anchor-arrival's and -resize's.
+//   pane-card-overflow: recorded as not killed since v1.253.0 (below), and the width it broke is no longer worked out there.
+//   wikilink-printed: the reader mends no printed link any more: the templates resolve them, and scripts/check_raw_wikilinks.py fails the build.
 // v1.263.1 (CARDWIDTH) recorded NON-KILL, not coverage: prev-climbs-over-choices, retargeted onto the guide's 22px floor once the
 // 70px one beside the index went. Previous now stands level with Next on its own side, and at 1440x560 and 1440x520 enough of the face
 // shows that the floor never binds. u110-card-uncapped is RETIRED with its target (the open face has no cap of its own).
 // v1.253.0 RETIRED with their subject (U114 a, the article's ✕ and the shelf): reading-shelf-retained and u110-close-on-article-edge.
 // Their source is gone, so no build can carry them. So is u59r4-reopen-ungated (#354's review, finding 2): its journey, putting the article
 // away and back, went with them. u59-pill-covers and reader-end-double-gap were retargeted onto _readerReserve's lane
-// (both killed). pane-card-overflow lost its spec with the map view's dock tests; retargeted onto pane-layout.spec.ts it is NOT KILLED,
+// (both killed). pane-card-overflow lost its spec with the map view's dock tests; retargeted onto pane-layout.spec.ts it was NOT KILLED,
 // so the card's width with the pane open at 800px has no live claim now.
 // v1.252.1 recorded NON-KILL, not coverage: u59r4-table-margin. Its claim, that Quartz's table margin clips a three-column table, needed
 // a 340px lane; since U110 a and U104 no lane above the phone is narrower than 439px, and with the margin back neither 768x1024 (one
@@ -28,28 +32,22 @@ import { resolve } from 'node:path'
 import { createHash } from 'node:crypto'
 import { spawnSync } from 'node:child_process'
 import { createRequire } from 'node:module'
+import { answer, BUNDLE, once as replace, PLACES } from './_places.mjs'
 const root = resolve(import.meta.dirname, '../..')
 const require = createRequire(resolve(root, 'source/package.json'))
 const { build } = require('esbuild')
-const config = process.env.SECTIONS_MUTANT_CONFIG, out = process.env.SECTIONS_MUTANT_OUT
-if (!config || !out) throw Error('An isolated config and scratch output are required')
-const testTimeout = Number(process.env.SECTIONS_MUTANT_TIMEOUT_MS || 30000)
-if (!Number.isInteger(testTimeout) || testTimeout < 1 || testTimeout > 240000) throw Error('Invalid mutation test timeout')
-mkdirSync(out, { recursive: true })
 // An isolated served tree lets the reader controls run without changing another suite's bundle.
 // Its private config MUST serve this exact directory; the source inputs still come from this worktree.
 const served = resolve(process.env.SECTIONS_MUTANT_PUBLIC || resolve(root, 'source/public'))
-const readerPath = resolve(served, 'static/neural/app/reader.js')
-const cssPath = resolve(served, 'static/neural/app/reading.css')
+const appPath = PLACES ? BUNDLE : resolve(served, 'static/neural/app')
+const readerPath = resolve(appPath, 'reader.js')
+const cssPath = resolve(appPath, 'reading.css')
 // HIDESEC2: a control may also mutate the BUILT Settings bundle as text (the sixth field). Only property names and string literals
 // are targeted there, which survive minification; a target that is gone throws, as every other target does.
-const settingsPath = resolve(served, 'static/neural/app/settings-ui.js')
+const settingsPath = resolve(appPath, 'settings-ui.js')
 const source = readFileSync(resolve(root, 'neural/src/reader.src.js'), 'utf8')
 const originals = new Map([readerPath, cssPath, settingsPath].map(p => [p, readFileSync(p)]))
-const replace = (text, from, to) => {
-  if (!text.includes(from)) throw Error('Mutation target moved: ' + from)
-  return text.replace(from, to)
-}
+// (`replace` is _places.mjs's: a target stands at one place, or the row throws)
 const sections = 'article-sections.spec.ts', seam = 'reading-media-placement.spec.ts', contract = 'reading-contract.spec.ts', hidesec = 'hidden-sections.spec.ts'
 // D-368 control: the pre-C integration. The game film goes to its Videos slot and the Videos section is lifted
 // column-wide above Moves again.
@@ -167,7 +165,7 @@ const mutants = [
   ['collapsed-contrast', sections, 'contents and header targets at 390x844', s => s, css => css + '\n.ng-hidesec-notice{color:#555b68!important}\n'],
   ['game-collapsed-contrast', sections, 'D-338 1024px', s => s, css => css + '\n.ng-hidesec-notice{color:#555b68!important}\n'],
   ['defender-hub-leak', contract, 'defender reading excludes.*Rear-Naked-Choke', s => replace(s, `shared.replaceChildren(...shared.querySelectorAll('[data-source-id="safety-considerations"]'));`, '/* mutant: keep the full attacker-rich hub */')],
-  ['stale-response', contract, 'a late response cannot repaint', s => replace(replace(s, 'this.abort?.abort();', '/* mutant: no abort */'), 'if (serial !== this.renderSerial || this.app.__ngDestroyed) return;', 'if (this.app.__ngDestroyed) return;')],
+  ['stale-response', contract, 'a late response cannot repaint', s => replace(replace(s, 'this.abort?.abort();\n    const controller', 'const controller'), 'if (serial !== this.renderSerial || this.app.__ngDestroyed) return;\n      // METER1', 'if (this.app.__ngDestroyed) return;\n      // METER1')],
   ['toc-current-targets', contract, 'a late response cannot repaint', s => replace(s, 'row.append(link, eyeOff());', 'if (section.type === "options") { link.textContent = "Decisions from bottom"; link.dataset.sectionLink = "stale-bottom"; } row.append(link, eyeOff());')],
   ['reference-videos-removed', seam, 'published reference videos remain playable.*Principles/Frames', s => replace(s, 'if (REFERENCE.test(path) && source)', 'if (false)')],
   ['native-reloads', seam, '1366px media identity and native', s => replace(s, 'if (typeof target.moveBefore === "function")', 'if (false)')],
@@ -200,12 +198,11 @@ const mutants = [
   ['native-game-focus-lost', 'pane-keyboard.spec.ts', 'recall page mounted under the pane', s => replace(s, '{ class: "ng-reader-game", tabindex: "-1" }', '{ class: "ng-reader-game" }')],
   ['reduced-motion-flash-lost', 'outcome-on-cards.spec.ts', 'reduced motion.*1440', s => s, css => replace(css, '.ng-reader,.ng-reader-article *', '.ng-reader,.ng-reader *')],
   ['entry-centering-lost', 'coldstart-backfill.spec.ts', 'landing card stays centred', s => replace(s, 'if (el !== row) style(el, "transform", "none", "important");', 'if (el !== row) style(el, "transform", "translateX(-50%)", "important");')],
-  ['pane-card-overflow', 'pane-layout.spec.ts', 'pane moves film, card, article', s => replace(s, 'free.width - (arrows && !beside ? 104 : 32)', 'W - (arrows && !beside ? 104 : 32)')],
   // D-338: with the article shown the film's home is its Videos section's slot ([data-reader-media]).
   // RETIRED (v1.230.0, feat/video-cards): media-inset-lost removed the film strip's side padding, which the current
   // card no longer has (padding 0, no fades: choice-value.css .ng-current-card); film-row-arrows retires those ratios.
   ['film-only-node-band-lost', 'camera-continuity.spec.ts', '1440px.*CLEAR_SEC: a film', s => replace(s, 'showCard || showHand || homeMedia ?', 'showCard || showHand ?')],
-  ['game-wheel-detached-target', 'landcard-deck.spec.ts', 'wheel momentum advances once', s => replace(s, 'return event.composedPath().includes(this.game);', 'return this.game.contains(event.target);')],
+  ['game-wheel-detached-target', 'landcard-deck.spec.ts', 'wheel momentum advances once', s => replace(s, 'return path.includes(this.game) ||', 'return this.game.contains(event.target) ||')],
   ['native-game-touch-blocked', 'landcard-deck.spec.ts', 'long mobile choices', s => s, css => replace(css, '[data-reader-game-part=card]{touch-action:pan-y}', '[data-reader-game-part=card]{touch-action:none}')],
   ['native-game-keys-lost', 'landcard-deck.spec.ts', 'long recall answers', s => replace(s, 'return reader.gameKey(event) || readKey.call(this, event);', 'return readKey.call(this, event);')],
   ['native-page-scroll-lost', 'landcard-deck.spec.ts', 'long recall answers', s => replace(s, 'root.scrollTop = Math.min(root.scrollTop, Math.max(0, top));', '/* mutant: keep the scroll */')],
@@ -213,7 +210,7 @@ const mutants = [
   // RETIRED (D-368, layout C): d338-video-not-lifted claimed the Videos section is lifted above Moves. Nothing is
   // lifted under C; the opposite is pinned by a-column-wide-videos-question and -catch.
   ['d338-questions-above-moves', sections, '1366px choices precede', s => replace(s, '        cardY = y;\n        if (column) cardX', '        cardY = (row ? parseFloat(row.style.top) : y) - cardHeight - step;\n        if (column) cardX')],
-  ['d338-open-part-keeps-header', sections, 'D-338 1024px', s => replace(s, 's.card.hidden = !(held || closed && this.on(s.part)) || REFERENCE.test(this.path);', 's.card.hidden = REFERENCE.test(this.path);')],
+  ['d338-open-part-keeps-header', sections, 'D-338 1024px', s => replace(s, 's.card.hidden = !held || REFERENCE.test(this.path);', 's.card.hidden = REFERENCE.test(this.path);')],
   ['d338-focus-browse-retained', 'reading-mode.spec.ts', '1366px complete article, every close', s => replace(s, 'this.head.append(this.heading, this.tools); this.game.append(this.head);', 'this.tools.append(button("Focus on reading", () => {}, { "data-reading-focus": "" }), button("Browse", () => app.openPane("explore"), { "data-reader-browse": "" })); this.head.append(this.heading, this.tools); this.game.append(this.head);')],
   ['d338-saved-focus-read', 'reading-mode.spec.ts', 'reading perspectives and Back retain canonical content without gameplay$', s => replace(s, 'return !GAME_KEYS[part] || this.app.get(GAME_KEYS[part], true) !== false;', 'return !GAME_KEYS[part] || this.app.get((this.app.get("readingFocus", false) ? { card: "readingCard", hand: "readingHand" } : GAME_KEYS)[part], true) !== false;')],
   ['d338-index-eyes-retained', sections, 'contents and header targets at 1440x900', s => replace(s, 'row.append(link, eyeOff());', 'row.append(link, eyeOff(), button("", () => {}, { "data-toc-eye": section.type }));')],
@@ -232,7 +229,6 @@ const mutants = [
   ['order-reaches-others', 'article-order.spec.ts', 'a transition keeps the technique order', s => replace(s, 'const order = position ? POSITION_ORDER : transition || submission ? TECHNIQUE_ORDER : SECTION_ORDER;', 'const order = POSITION_ORDER;')],
   ['relations-not-split', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, ' + (position ? ",.entity-relations" : "")', '')],
   ['definition-in-overview', 'article-order.spec.ts', 'a position reads in the owner', s => replace(replace(s, '  "definition": "state-invariants",\n', ''), '"overview": "overview definition"', '"overview": "overview definition state-invariants"')],
-  ['wikilink-printed', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'if (type === "confused") n.innerHTML = n.innerHTML.replace(/\\[\\[.*?\\|(.*?)]]/, "$1");', '')],
   // U101 b and U102 a replaced the numbered tiles, so these three pinned a rule he retired: overview-index-rows went with `more`;
   // overview-one-wall and overview-loses-text now break the opening and the words instead.
   ['overview-one-wall', 'article-order.spec.ts', 'Side-Control/Bottom: one tile named How it works', s => replace(s, 'of position && buckets.get("overview")?.parts || [])', 'of [])')],
@@ -241,7 +237,7 @@ const mutants = [
   ['read-more-sentence-lost', 'article-order.spec.ts', 'Side-Control/Bottom: one tile named How it works', s => replace(s, 'rest.innerHTML = html.slice(lead.length);', 'rest.innerHTML = html.slice(lead.length + 60);')],
   ['label-reverted', 'article-order.spec.ts', 'Side-Control/Bottom: one tile named How it works', s => replace(s, '["overview", "How it works"]', '["overview", "Overview"]')],
   ['label-hub-reverted', 'article-order.spec.ts', 'Positions/Mount: the seats take', s => replace(s, '"From the top"', '"Top overview"')],
-  ['label-shared-reverted', 'article-order.spec.ts', 'Transitions/Knee-Slice-Pass: the seats take', s => replace(s, '"For both sides"', '"Shared overview"')],
+  ['label-shared-reverted', 'article-order.spec.ts', 'Transitions/Knee-Slice-Pass: the seats take', s => replace(s, '=== "hub" ? "For both sides"', '=== "hub" ? "Shared overview"')],
   // Past the source-id filter since U103 a: `position` alone removed now reaches a transition's own overview section.
   ['read-more-everywhere', 'article-order.spec.ts', 'a transition keeps the technique order', s => replace(s, 'of position && buckets.get("overview")?.parts || [])', 'of buckets.get("overview")?.parts || [])')],
   ['read-more-global-css', 'article-order.spec.ts', 'own disclosures keep their summaries', s => s, css => replace(css, '.ng-rm[open]>summary{display:none}', 'article [open]>summary{display:none}')],
@@ -251,7 +247,7 @@ const mutants = [
   // The keyboard journey's two claims: Enter opens it, and focus does not fall back to the page's start when the label goes.
   ['read-more-no-keyboard', 'article-dashboard.spec.ts', 'Read more opens by the keyboard', s => replace(s, 'more.append(element("summary", {}, "Read more"));', 'more.append(element("summary", {}, "Read more")); listen(more, "keydown", e => e.preventDefault());')],
   ['read-more-focus-to-top', 'article-dashboard.spec.ts', 'Read more opens by the keyboard', s => replace(s, 'if (more.children[1]) wall.append(more);', 'if (more.children[1]) { wall.append(more); listen(more, "toggle", () => this.body.querySelector("[data-section-type=aka] [data-section-toggle]").focus()); }')],
-  ['settings-key-renamed', 'article-order.spec.ts', 'a saved closed section survives', s => replace(s, 'this.app.set("readerSection." + type, shown);', 'this.app.set("readerSection." + type, shown);').replace('return app.get("readerSection." + type, true) !== false;', 'return app.get("readerSection." + (type === "overview" ? "how-it-works" : type), true) !== false;')],
+  ['settings-key-renamed', 'article-order.spec.ts', 'a saved closed section survives', s => replace(s, 'return app.get("readerSection." + type, true) !== false;', 'return app.get("readerSection." + (type === "overview" ? "how-it-works" : type), true) !== false;')],
   ['width-right-edge', 'article-order.spec.ts', 'share both edges', s => replace(s, 'free.width + 2 * (free.left - indexEdge)', 'W - 24 - indexEdge')],
   // v1.252.1: retargeted to U110 a's flush condition (600 to 640px too), which #346 changed under these two rows.
   ['row-keeps-inset', 'article-order.spec.ts', 'share both edges', s => replace(s, 'const flush = this.trayFlush = W > 640 || free.width >= 600;', 'const flush = W > 640 || free.width >= 600;')],
@@ -264,7 +260,7 @@ const mutants = [
   ['relations-label-shown', 'article-order.spec.ts', 'a position reads in the owner', s => s, css => replace(css, 'article>:is(.also-known-as,.often-confused-with)>em{display:none}', '')],
   // v1.249.2: the reader holds one line at one height through a pane's slide, until its place moves.
   ['pane-hold-rechosen', 'pane-layout.spec.ts', '768px the pane opened and closed at the end of /Transitions', s => replace(s, 'this.placeTop === this.heldAt && this.held?.offsetWidth', 'false')],
-  ['pane-open-hold-lost', 'pane-layout.spec.ts', '768px the line holds while the pane is open, mid-article', s => replace(s, 'keep = this.gridW - (this.gridW = free.width) && ', 'keep = this.gridW - (this.gridW = free.width) && false && ')],
+  ['pane-open-hold-lost', 'pane-layout.spec.ts', '768px the line holds while the pane is open, mid-article', s => replace(s, 'keep = (this.gridW - (this.gridW = free.width) || late) && ', 'keep = (this.gridW - (this.gridW = free.width) || late) && false && ')],
   ['pane-hold-rechosen-mount', 'pane-layout.spec.ts', '768px the pane overlays the article', s => replace(s, 'this.placeTop === this.heldAt && this.held?.offsetWidth', 'false')],
   ['pane-hold-height-lost', 'pane-layout.spec.ts', '768px the pane opened and closed at the end of /Transitions', s => replace(s, '(was = this.heldY, this.held)', '(was = this.held.getBoundingClientRect().top, this.held)')],
   // RECORDED NON-KILL since v1.251.3: with heldAt the read-back, no journey separates root.scrollTop from placeTop. pane-layout.spec.ts says why.
@@ -273,7 +269,7 @@ const mutants = [
   ['d338-clamped-place-lost', 'pane-layout.spec.ts', 'exposed cards, videos and reading', s => replace(s, '      if (this.placeTop > root.scrollTop) root.scrollTop = this.placeTop;\n', '')],
   // The clamp guard back as #340 wrote it: a 1px tick from the end reads as the browser's clamp.
   ['place-end-tick', 'pane-layout.spec.ts', 'one-pixel scroll up', s => replace(s, 'r.scrollTop >= end - 1 && this.placeTop > end + 1', 'r.scrollTop >= end - 1 && r.scrollTop < this.placeTop')],
-  ['d338-running-reader-not-paused', 'pane-layout.spec.ts', 'exposed cards, videos and reading', s => replace(s, '    if (this.interacting && this.app.paused) { if', '    if (this.interacting) { if')],
+  ['d338-running-reader-not-paused', 'pane-layout.spec.ts', 'exposed cards, videos and reading', s => replace(s, '|| this.interacting && this.app.paused) { if', '|| this.interacting) { if')],
   // D5-N1: the deck backs' clearance and the tray's symmetry, each with its own claim.
   // D-368: at 1440 the current card's film beside the question is taller and absorbs the backs' reserve; the
   // stacked phone stage is where the article must clear them.
@@ -456,9 +452,8 @@ const mutants = [
   // u55-width-unused retired with U55 b's run to the right edge: width-right-edge is the owner's rule that replaced it.
   // DASH-R4 (the independent review of R3): one control per claim added for its findings.
   // Finding 1, "the stage holds still at the arrival": the anchor without its gate (the article above the reader's top).
-  ['u59r4-anchor-arrival', 'article-dashboard.spec.ts', 'opening Explore at the arrival', s => replace(s, ' && rect(art).top < top', '')],
-  ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'window narrowed at the arrival', s => replace(s, ' && rect(art).top < top', '')],
-  ['u59r4-anchor-rotation', 'article-dashboard.spec.ts', 'phone turned to landscape', s => replace(s, ' && rect(art).top < top', '')],
+  ['u59r4-anchor-arrival', 'article-dashboard.spec.ts', 'opening Explore at the arrival', s => replace(s, ' && (late || rect(art).top < top)', '')],
+  ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'window narrowed at the arrival', s => replace(s, ' && (late || rect(art).top < top)', '')],
   // v1.251.0: keyed on the GRID, as R3 was: the free width does not change when the article is put away, so a control keyed on it
   // reopens nothing and survives with the claim unbroken (measured). The grid does change, because the hidden article has no index.
   // Finding 2, "putting the article away and back returns the same line": restore R3's ungated anchor and
@@ -593,14 +588,14 @@ const mutants = [
   ['map-sleeps-mb-band-wobble', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, '"max-height": Math.max(44, bandEnd - bandTop)', '"max-height": Math.max(44, bandEnd - bandTop) + ((this.__mb = !this.__mb) ? 0.5 : 0)')],
   ['map-sleeps-mf-fade-unguarded', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, 'fade ? c.dataset.tocFade != fade && (c.dataset.tocFade = fade) : delete c.dataset.tocFade;', 'delete c.dataset.tocFade; if (fade) c.dataset.tocFade = fade;')],
   // HIDESEC2 (owner, U131 b2): one control per claim of hidden-sections.spec.ts, each red at its own assertion.
-  ['hidesec2-label-left', hidesec, 'every part closes.*390', s => replace(s, 's.card.hidden = !(held || closed && this.on(s.part)) || REFERENCE.test(this.path);', 's.card.hidden = !(held || closed) || REFERENCE.test(this.path);')],
+  ['hidesec2-label-left', hidesec, 'every part closes.*390', s => replace(s, 's.card.hidden = !held || REFERENCE.test(this.path);', 's.card.hidden = !(held || closed) || REFERENCE.test(this.path);')],
   // hidesec2-fold-back was dropped before it ran: the Hidden sections fold is deleted outright, so there is no code left to bring it back.
   ['hidesec2-name-not-bold', hidesec, 'every part closes.*1440', s => s, css => replace(css, '.ng-hidesec-line b{color:#f4f6fb;font-weight:700}', '.ng-hidesec-line b{color:#f4f6fb;font-weight:inherit}')],
   ['hidesec2-name-same-light', hidesec, 'every part closes.*390', s => s, css => replace(css, '.ng-hidesec-line b{color:#f4f6fb;font-weight:700}', '.ng-hidesec-line b{font-weight:700}')],
   ['hidesec2-video-not-in-place', hidesec, 'every part closes.*1440', s => replace(s, 'if (key === "videos" && !this.ownsMedia()) return this.mediaHome;', '')],
   ['hidesec2-video-under-article', hidesec, 'every part closes.*1440', s => s, css => replace(css, '.ng-hidesec-notice{position:relative;z-index:1;', '.ng-hidesec-notice{')],
   ['hidesec2-undo-dead', hidesec, 'every part closes.*390', s => replace(s, 'button("Undo", () => this.undoNotice(key),', 'button("Undo", () => {},')],
-  ['hidesec2-settings-unaimed', hidesec, 'every part closes.*1440', s => replace(s, 'a._settingsAim = key; a.openSettings(part ? "rolling" : "reading");', 'a.openSettings(part ? "rolling" : "reading");')],
+  ['hidesec2-settings-unaimed', hidesec, 'every part closes.*1440', s => replace(s, 'a._settingsAim = key; a.openSettings(', 'a.openSettings(')],
   ['hidesec2-settings-aim-ignored', hidesec, 'every part closes.*390', s => s, null, t => replace(t, 'setAttribute("data-settings-aimed","")', 'removeAttribute("data-settings-aimed")')],
   ['hidesec2-no-hover-hold', hidesec, 'press rule.*1440', s => replace(s, 'if (e.pointerType === "mouse") this.holdNotice(n, "over", true);', 'if (false) this.holdNotice(n, "over", true);')],
   ['hidesec2-leaving-place-passes-presses', hidesec, 'press rule.*390', s => s, css => css + '\n.ng-hidesec-notice[data-phase=leaving]{pointer-events:none}\n'],
@@ -635,8 +630,17 @@ const mutants = [
   ['safety-closed-content-stays', 'safety-line.spec.ts', 'the guide is the last teaching section.*Attacker$', s => replace(s, 'body.hidden = !shown; body.inert = !shown;', 'body.inert = !shown;')],
   ['safety-closed-tile-stays', 'safety-line.spec.ts', 'the guide is the last teaching section.*Defender$', s => replace(s, 's.card.hidden = !shown && !held;', 's.card.hidden = false;')],
   ['safety-anchor-no-reopen', 'safety-line.spec.ts', 'the line opens a closed guide', s => replace(s, '      this.toggleSection(section.dataset.sectionType, true); this.layoutNow();\n', '      this.layoutNow();\n')],
-  ['safety-reload-does-not-anchor', 'safety-line.spec.ts', 'the line opens a closed guide', s => replace(s, '      if (url.hash) this.anchor(url.hash);\n      else if (this.interacting)', '      if (this.interacting)')],
+  ['safety-reload-does-not-anchor', 'safety-line.spec.ts', 'the line opens a closed guide', s => replace(s, 'anchor(hash, scope = this.root) {\n', 'anchor(hash, scope = this.root) {\n    if (scope === this.root) return;\n')],
 ]
+if (PLACES) answer(mutants.map(([name, , , mutate, css, settings]) => [name, () => {
+  const text = path => originals.get(path).toString(), halves = [[mutate, source], [css, css && text(cssPath)], [settings, settings && text(settingsPath)]]
+  if (halves.filter(([change, from]) => change && change(from) !== from).length === 0) throw Error('changes nothing')
+}]))
+const config = process.env.SECTIONS_MUTANT_CONFIG, out = process.env.SECTIONS_MUTANT_OUT
+if (!config || !out) throw Error('An isolated config and scratch output are required')
+const testTimeout = Number(process.env.SECTIONS_MUTANT_TIMEOUT_MS || 30000)
+if (!Number.isInteger(testTimeout) || testTimeout < 1 || testTimeout > 240000) throw Error('Invalid mutation test timeout')
+mkdirSync(out, { recursive: true })
 // D7-N1: controls whose claim IS the landSettled stall (land_publish_stalled). None today.
 const STALL_CLAIMS = new Set([])
 const selection = process.env.SECTIONS_MUTANT_ONLY;

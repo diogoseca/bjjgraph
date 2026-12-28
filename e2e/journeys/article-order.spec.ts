@@ -17,7 +17,7 @@ import { journey } from '../dsl'
 //   order-reaches-others     a transition keeps the technique order, safety included (the position's list everywhere)
 //   relations-not-split      the relations are tiles of their own (the aside stays one block in How it works)
 //   definition-in-overview   the definition is its own tile (state-invariants back in How it works)
-//   wikilink-printed         no tile prints a wikilink's brackets (the name not resolved)
+//   (no tile prints a wikilink's brackets: asserted here with no control since v1.430.10; the list's header says why)
 //   overview-one-wall        a position opens short (no Read more: the whole text shown)
 //   read-more-open           a position opens short (the disclosure starts open)
 //   overview-loses-text      Read more keeps every word (the later paragraphs dropped)

@@ -13,13 +13,15 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'nod
 import { resolve, join } from 'node:path'
 import { createHash } from 'node:crypto'
 import { spawnSync } from 'node:child_process'
+import { answer, once, PLACES } from './_places.mjs'
 
 const root = resolve(import.meta.dirname, '../..')
+const manifest = JSON.parse(readFileSync(join(root, 'tests/artifacts/video_viewer_mutants.json'), 'utf8'))
+if (PLACES) answer(manifest.mutants.map(m => [m.name, () => m.edits.reduce((text, [from, to]) => once(text, from, to), readFileSync(join(root, m.file || 'neural/src/app.src.jsx'), 'utf8'))]))
 const out = process.argv[2], only = process.argv[3] ? new RegExp(process.argv[3]) : null
 if (!out || out.startsWith('/tmp')) throw Error('Name an evidence directory outside /tmp')
 if (!process.env.TMPDIR) throw Error('Set TMPDIR to a roomy directory (CLAUDE.md §6.4)')
 mkdirSync(out, { recursive: true })
-const manifest = JSON.parse(readFileSync(join(root, 'tests/artifacts/video_viewer_mutants.json'), 'utf8'))
 const files = [...new Set(manifest.mutants.map(m => m.file || 'neural/src/app.src.jsx'))]
 const original = Object.fromEntries(files.map(f => [f, readFileSync(join(root, f))]))
 const sha = b => createHash('sha256').update(b).digest('hex')
