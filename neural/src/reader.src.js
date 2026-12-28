@@ -1219,9 +1219,10 @@ class Reader {
     if (key === "videos" && !this.ownsMedia()) return this.mediaHome;
     return tile || this.sections.find(s => s.type === key)?.card;
   }
+  // Said aloud and shown nowhere: emptied first, so that the same words are heard again.
   say(words) {
-    this.live.textContent = "";
-    requestAnimationFrame(() => { if (this.live) this.live.textContent = words; });
+    const live = this.live; live.textContent = "";
+    requestAnimationFrame(() => live.textContent = words);
   }
   notice(key, tile) {
     const a = this.app, home = this.noticeHome(key, tile), part = this.gameSections.find(s => s.part === key);
