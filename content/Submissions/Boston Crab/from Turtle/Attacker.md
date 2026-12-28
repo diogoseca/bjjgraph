@@ -307,7 +307,7 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 ### 6. Using in competitions where rules prohibit spinal locks
 
 - **Consequence**: Immediate disqualification, potential point deductions or loss, violation of competition rules
-- **Correction**: Verify competition rules before attempting. IBJJF and many other organizations prohibit spinal compression submissions. Save this technique for no-gi competitions, catch wrestling, or MMA contexts where legal.
+- **Correction**: Verify competition rules before attempting. IBJJF and many other organizations prohibit spinal compression submissions. Save this technique for catch wrestling, MMA and other events whose rules allow it.
 
 ### 7. Dropping opponent or releasing explosively
 
