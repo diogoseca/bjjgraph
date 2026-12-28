@@ -30147,7 +30147,7 @@ The one that moved: the whole column, one pixel, 0.06 s after it appeared; cause
 
 **Tests.** `e2e/journeys/cards-at-the-verdict.spec.ts`, on the app's own clock: within 0.2 s of the verdict on a phone and a computer, in a study and with reduced motion (3.3 s before); three quick presses, going elsewhere, the round's last move; with the sum held back, the line and the win chances; a finger that came too early, a tap, a key, a press on a card's film button, a press with no `pointerdown`; a question's clock, in both groups of v1.432.0; what a screen reader hears. A capstone, with its sum ready and held back, in `content-capstone.spec.ts`. `tests/landing_file_ahead.test.mjs` over every dealt move. Rows `verdict-*`, `works-overwritten` and in `landing_file_mutants.mjs`. Two helpers of the journeys knew the old order: `nextHand` now means the hand after the last press, also when it is there already, and `exchange-walk.ts` calls the place reached once the light of the move is there. Both were run on the app of v1.430.16 as well.
 
-**Payload.** The first download: 403,434 to 403,565 B gzipped (+131). The files loaded after the first hand: 624,872 B, as before.
+**Payload.** The first download: 403,434 to 403,557 B gzipped (+123). The files loaded after the first hand: 624,872 B, as before.
 
 ## v1.432.0 — The space above the moves, a test of two pages (FOLD, 28 Dec 2026)
 
