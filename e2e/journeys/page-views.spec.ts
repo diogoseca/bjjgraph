@@ -68,15 +68,18 @@ test("a link in the text is one page view", async ({ page }) => {
   await one(page, 0, "/Positions/Mount/Top", "a link in the text")
 })
 
-test("a place pressed on the map is one page view", async ({ page }) => {
+test("a node pressed on the map is one page view", async ({ page }) => {
   const j = await start(page, "/Positions/Mount/Top")
   await expect(page.locator(READY)).toBeVisible({ timeout: 45_000 })
   await j.readerLayoutSettled(); await j.advance(6000)
-  const at = await page.evaluate(() => {   // any place drawn on the bare map but the one open and its other half
+  // Any node drawn on the bare map but the one open, its other half and the moves dealt (a press on one of those plays it). NOT places
+  // alone: beside Mount the camera frames techniques only, and a search for a second place found none.
+  const at = await page.evaluate(() => {
     const a = (window as W).__neural, r = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, open = a._nodeAndRoleForPath(location.pathname).idx, was = a._hover
     try {
+      const dealt = new Set<number>(a.optionIdxs || [])
       for (const n of a.nodes) {
-        if (n.ty !== "positions" || n.idx === open || n.pi === open) continue
+        if (!["positions", "transitions", "submissions"].includes(n.ty) || n.idx === open || n.pi === open || dealt.has(n.idx) || dealt.has(n.pi)) continue
         const x = r.left + a.W / 2 + (n.x - a.cam.cx) * s, y = r.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
         if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || document.elementFromPoint(x, y) !== a.canvas) continue
         a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
@@ -85,9 +88,9 @@ test("a place pressed on the map is one page view", async ({ page }) => {
       return null
     } finally { a._hover = was }
   })
-  expect(at, "premise: another place is drawn on the map and pressable").not.toBeNull()
+  expect(at, "premise: another node is drawn on the map and pressable").not.toBeNull()
   await page.mouse.click(at!.x, at!.y)
-  await one(page, 0, "/Positions/Mount/Top", "a place on the map")
+  await one(page, 0, "/Positions/Mount/Top", "a node on the map")
 })
 
 test("a system opened from the drawer is one page view", async ({ page }) => {
