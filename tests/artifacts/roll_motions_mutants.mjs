@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
 const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", K = "a landing whose place lies under a card", B = "the place you leave goes out", Q = "reduced motion: nothing travels", Y = "his failed arrow", O = "each of the opponent's arrows", R = "reduced motion: the whole path", Z = "a turn that stands still", G = "a turn that is left";
+const H = "the opponent's move that lands elsewhere", E = "a roll that ends on its last move", E2 = "a finish: the submission", S = "a move that misses and leaves you";
 const M = {
   control: [null, "ngSpring(u, 0.42, 0.22)", "ngSpring(u, 0.42, 0.220)"],
   "needle-not-drawn-back": [N, "back = 14 / 360", "back = 0"],
@@ -30,8 +31,13 @@ const M = {
   "glow-back-while-it-is-decided": [B, "pu && !this._replay && this._exchangeAt() !== fi) dep = 0", "false) dep = 0"],
   "glow-back-after-a-drag": [B, "fi === drawFocus && pu && !this._replay", "fi === drawFocus && this._execution?.camera !== false && pu && !this._replay"],
   "glow-back-while-the-landing-loads": [B, "fi === drawFocus && pu && !this._replay", "fi === drawFocus && this._execution && !this._replay"],
-  "glow-back-for-a-frame": [B, "(!p.done || p.path[0] === ex.idx && p.path[1] !== ex.idx)", "!p.done"],
-  "staged-miss-stays-at-the-move": [B, "p.path[0] === ex.idx && p.path[1] !== ex.idx", "p.path[0] === ex.idx"],
+  "glow-back-for-a-frame": [B, "(!p.done || p.onArrive)", "!p.done"],
+  "glow-back-at-the-opponents-landing": [H, "(!p.done || p.onArrive)", "(!p.done || ex && p.onArrive)"],
+  "a-light-that-never-has-led": [S, "p.onArrive = null; cb();", "cb();"],
+  "glow-back-at-the-rounds-end": [E, "this.focusIdx = this._lastFinish?.idx ?? this.currentPos;", ""],
+  "finish-leaves-the-old-place-lit": [E2, "this.focusIdx = this._lastFinish?.idx ?? this.currentPos;", "this.focusIdx = this.currentPos;"],
+  "staged-miss-lights-nothing": [S, "    this.focusIdx = this.currentPos;   // (a staged", "    // (a staged"],
+  "staged-miss-lights-nothing-in-its-own-table": [S, "{ this.focusIdx = dest; this.after(1.25", "{ this.after(1.25"],
   "glow-gone-after-a-miss": [B, "pu && !this._replay && this._exchangeAt() !== fi) dep = 0", "pu && !this._replay) dep = 0"],
   "arrowheads-beside-a-light": [W, "=== n.idx ? q.t0 + 0.5 : t, 0)", "=== n.idx ? 0 : t, 0)"],
   "arrowheads-after-a-second": [W, "this._wayT = this.now + 0.6", "this._wayT = this.now + 0.8"],

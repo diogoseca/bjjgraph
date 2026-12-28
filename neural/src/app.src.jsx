@@ -2775,7 +2775,7 @@ class Component extends DCLogic {
       } else { p.t += advance / segTime; advance = 0; }
     }
     const h = this.headPos(); this.camFocus = { x: h.x, y: h.y };
-    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, cb); }
+    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, () => { p.onArrive = null; cb(); }); }   // (null: it has led where it leads, `_exchangeAt`)
   }
 
   // ---------- narrative helpers ----------
@@ -17699,6 +17699,7 @@ class Component extends DCLogic {
     // PANE LAW: a round ending does NOT hide the pane (deckReady stays a data-readiness flag).
     this.applyDeckVisibility();
     this.pulse = null; this.optionIdxs = [];
+    this.focusIdx = this._lastFinish?.idx ?? this.currentPos;   // the lit place is where the roll ended (the last move's landing has no `enterLand`), not the one it left
     const map = {
       // round(hold x 1.5), owner (v1.168.0): "it's too fast in between game end and new roll".
       // The dead time is also LABELLED now — the announcer counts the last three seconds down,
@@ -23445,11 +23446,11 @@ class Component extends DCLogic {
     }
   }
   /** THE PLACE AN EXCHANGE IS AT: the move while it is played, then where it leads (after a miss that leaves you where you stood: that place).
-   *  Asked by the camera, which frames it, and by the resting glow, which no other place has meanwhile (`draw`). The light is there a frame
-   *  before `currentPos` is: until then its own way from the move says where (a staged move's way runs from itself to itself, and leads nowhere). */
+   *  Asked by the camera, which frames it, and by the resting glow, which no other place has meanwhile (`draw`). A light, yours or the
+   *  opponent's, is there a frame before `currentPos` is: until its callback has run, its own way says where. */
   _exchangeAt() {
     const ex = this._execution, p = this.pulse;
-    return !ex ? this.currentPos : !ex.result ? ex.idx : p && (!p.done || p.path[0] === ex.idx && p.path[1] !== ex.idx) ? p.path[p.path.length - 1] : this.currentPos;
+    return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
   }
   executionCameraTarget() {
     const idx = this._exchangeAt(), n = this.nodes[idx];
@@ -23907,6 +23908,7 @@ class Component extends DCLogic {
     this.executionEvent("Failed", act.t + " stuffed", "bad", "failed");
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: "failure" }]);   // OPP1: the chain begins at the miss
     this._chainLine("You go for " + act.t, "Your " + act.t + " failed", "bad");
+    this.focusIdx = this.currentPos;   // (a staged move was the lit one: you stand where you stood)
     this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend());
   }
 
@@ -23944,7 +23946,7 @@ class Component extends DCLogic {
     // OPP1: the chain begins at the miss: where he stood, his move, and where the miss leaves him if it moves him
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: out.result }].concat(dest !== this.currentPos ? [{ a: opt.idx, b: dest, who: "you", res: out.result }] : []));
     this._chainLine("You go for " + act.t, "Your " + act.t + (counter ? " was countered" : " failed") + (dest !== this.currentPos && this.nodes[dest] ? ": you go to " + this.graphName(this.nodes[dest]) : ""), "bad");
-    if (dest === this.currentPos) { this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
+    if (dest === this.currentPos) { this.focusIdx = dest; this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
     this.startTravel([opt.idx, dest], () => {
       if (arrival.journey !== this._journeyId) return;
       const before = this.myVal(this.nodes[this.currentPos]);
