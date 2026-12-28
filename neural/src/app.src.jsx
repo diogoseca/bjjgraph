@@ -18101,7 +18101,7 @@ class Component extends DCLogic {
   paintChoiceValues() {
     this._gameStudyPriorityChanged();
     if (this.__ngDestroyed || this._execution) return;
-    const word = this._startHere ? "Start here" : "Suggested";   // the first hand of somebody who has never played a move (`startHere`, reader.src.js)
+    const word = this._startHere ? "Start here" : "Suggested";   // the first hand of somebody who has never played a move: the reader says whose (reader.src.js)
     for (const oc of (this._optionCards || [])) {
       if (oc.opt.threat) { this._paintThreatValue(oc); continue; }
       const view = this.choiceValueView(oc.opt), value = oc.card.querySelector("[data-choice-value]"), text = this.choiceNumber(view.immediate);

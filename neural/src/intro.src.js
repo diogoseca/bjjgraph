@@ -208,7 +208,7 @@ export class Intro {
     this.skip = el("button", "ngi-skip", "Skip"); this.skip.type = "button"; this.skip.setAttribute("aria-label", "Skip the introduction"); this.skip.onclick = () => this.leave("skip");
     root.append(this.skip, this.live); (a.__ngRoot || document.body).append(root); this.hides = this.style("");
     this.undo.push(() => { root.remove(); style.remove(); this.hides.remove(); a._reader?.layout(); });
-    a._reader?.layoutNow();   // asked for on an article, whose newcomer has a line above the cards: not under a story (`startHere`, reader.src.js)
+    a._reader?.layoutNow();   // asked for on an article, whose newcomer has a line above the cards: not under a story (reader.src.js)
     this.dev.stand(true); this.undo.push(() => this.dev.stand(false));
     a._life?.signal.addEventListener("abort", () => this.stop(), { once: true });   // the app goes (a sign-in mounts a new one): its story with it
     // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed

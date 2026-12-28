@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
-// THE LINE ABOVE THE CARDS (v1.434.0): `startHere` in neural/src/reader.src.js says for whom and where, `paintChoiceValues` the badge's word.
+// THE LINE ABOVE THE CARDS (v1.434.0): startHere in neural/src/reader.src.js says for whom and where, `paintChoiceValues` the badge's word.
 //   1. a new device on a page: the words, the badge, one line that moves nothing, and gone for good with the first press   2. a place's side, and
 //   a page without one   3. whoever has played, here or in an account on this device, has the page as it was   4. not in a roll, a live catch or a
 //   story   5. both pages of the space test alike
@@ -25,7 +25,7 @@ const look = (page: Page) => page.evaluate(() => {
   const title = row.querySelector('[data-choice-group="you"] > div')!, range = document.createRange(); range.selectNodeContents(title.firstChild!)
   return { band: box(a._reader.game)![1] + a._reader.root.scrollTop + a._readerBand().height, row: box(row)!, title: [range.getBoundingClientRect().left, range.getBoundingClientRect().top], cards: [...row.querySelectorAll("[data-tech]")].slice(0, 4).map(box), film: box(q(".ng-reader-media-home")), card: box(a._landEl),
     tiles: [...a._reader.body.children].slice(0, 4).map(box), scroll: a._reader.root.scrollHeight,
-    badges: [...row.querySelectorAll("[data-choice-recommended]")].map((b) => b.textContent).filter(Boolean), says: [...row.querySelectorAll("[data-choice-execute]")].map((b) => b.getAttribute("aria-label") || "").filter((s) => /Suggested|Start here/.test(s)).length, line: q(".ng-start-line")?.textContent ?? null }
+    badges: [...row.querySelectorAll("[data-choice-recommended]")].map((b) => b.textContent).filter(Boolean), says: [...row.querySelectorAll("[data-choice-execute]")].map((b) => (b.getAttribute("aria-label") || "").match(/Suggested|Start here/g) || []).flat(), line: q(".ng-start-line")?.textContent ?? null }
 })
 const without = (s: any) => { const { line, badges, says, ...rest } = s; return rest }
 const press = async (page: Page, touch: boolean) => { const b = page.locator('#reader-hand-body [data-tech] [data-choice-execute]').first(); await (touch ? b.tap() : b.click()) }
@@ -36,7 +36,7 @@ for (const { size, touch, verb } of [PHONE, PC]) test.describe(`${size.width}x${
   test("a new device reads one line and Start here, nothing on the page moves for them, and the first press ends both for good", async ({ page }) => {
     const j = await open(page), s = await look(page), line = page.locator(LINE)
     expect(s.line, "the words").toBe(`You are on the bottom. ${verb} a move to play it.`); await expect(line).toBeVisible()
-    expect(s.badges, "one badge, its new word").toEqual(["Start here"]); expect(s.says, "...and the card's own name says it once").toBe(1)
+    expect(s.badges, "one badge, its new word").toEqual(["Start here"]); expect(s.says, "...and the card's own name says it, once").toEqual(["Start here"])
     const at = await line.evaluate((e) => { const r = e.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, h: r.height } })
     expect(at.h, "one line of text").toBeLessThan(30); expect(at.t, "under the map's share").toBeGreaterThanOrEqual(s.band - 1); expect(at.b, "over the row's title").toBeLessThanOrEqual(s.title[1]); expect(at.r, "inside the screen").toBeLessThanOrEqual(size.width - 8)
     expect(Math.abs(at.l - s.title[0]), "it begins where the title does").toBeLessThanOrEqual(1); expect(s.cards[0]![3], "the cards are on the first screen").toBeLessThanOrEqual(size.height)
@@ -69,16 +69,16 @@ test.describe("who does not get it", () => {
   test("a move played from a submission's page counts as one", async ({ page }) => {
     const j = await open(page, { path: "/Submissions/Armbar" }); await expect(page.locator(LINE)).toHaveCount(1); await press(page, false); await j.advance(400)
     await page.evaluate(() => (window as W).__neural._flushSave()); expect(await page.evaluate(() => Object.keys((window as W).__neural.flow || {}).length), "premise: the exchange ledger knows nothing of it").toBe(0)
-    await open(page, { keep: true }); expect((await look(page)).line).toBeNull()
+    await open(page, { keep: true }); expect((await look(page)).line, "the next visit has no line").toBeNull()
   })
 
   test("a device that holds an account's progress has played", async ({ page }) => {
-    await open(page, { store: { "bjj-neural-owner:account:x:progress": "{}" } }); const s = await look(page); expect([s.line, s.badges]).toEqual([null, ["Suggested"]])
+    await open(page, { store: { "bjj-neural-owner:account:x:progress": "{}" } }); const s = await look(page); expect([s.line, s.badges], "the page as it was").toEqual([null, ["Suggested"]])
   })
 
   test("not in a roll, and not in the one the front page begins", async ({ page }) => {
     const j = await open(page, { path: "/", ready: false }); await j.land("Mount Top"); await j.advance(3000)
-    await expect(page.locator(".ng-optionrow [data-tech]").first(), "premise: a hand stands").toBeVisible(); await expect(page.locator(LINE)).toHaveCount(0)
+    await expect(page.locator(".ng-optionrow [data-tech]").first(), "premise: a hand stands").toBeVisible(); await expect(page.locator(LINE), "the front page's roll has no line").toHaveCount(0)
     expect(await page.locator("[data-choice-recommended]").allTextContents()).not.toContain("Start here")
   })
 
@@ -94,7 +94,13 @@ test.describe("who does not get it", () => {
     const j = await open(page); await j.hydrateAll()
     await page.evaluate(() => { const a = (window as W).__neural; a.aiSkill = 0.13; a.maxMoves = 11; for (const [tag, v] of Object.entries({ resolve: [0.999], outcome: [0], "opp-finish": [0], "opp-sub-pick": [0.75], "opp-pick": [0], escape: [0] })) a.rig(tag, v) })
     await j.pick("Half Guard to Back Take"); await j.advanceUntil("caught", 40_000); await j.advance(1500); expect(await page.evaluate(() => { const a = (window as W).__neural; a.tut = { done: {} }; a._rollActed = false; a.rollLog = a.rollLog.slice(-1); a._readerIntent = true; a._reader.layoutNow(); return !!a._defensePressure }), "premise: a live catch, on a page asked for by somebody who has played nothing").toBe(true)
-    await expect(page.locator("#reader-hand-body [data-tech]").first()).toBeVisible(); await expect(page.locator(LINE)).toHaveCount(0)
+    await expect(page.locator("#reader-hand-body [data-tech]").first()).toBeVisible(); await expect(page.locator(LINE), "a live catch has no line").toHaveCount(0)
+  })
+
+  test("not in a study: with the opponent Off no move is counted, so it would never end", async ({ page }) => {
+    await open(page); await expect(page.locator(LINE)).toHaveCount(1); await page.evaluate(() => { const a = (window as W).__neural; a.set("difficulty", "off"); a._flushSave() })
+    await open(page, { keep: true }); expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a._studyRoll, !!a.tut?.done?.commit, a._readerIntent] }), "premise: a study, on a page asked for, by somebody who has played nothing").toEqual([true, false, true])
+    expect((await look(page)).line, "a study has no line").toBeNull()
   })
 
   for (const group of ["light", "film", "map"]) test(`not in a story: ${group}`, async ({ page }) => {

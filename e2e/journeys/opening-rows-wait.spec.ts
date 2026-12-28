@@ -15,6 +15,8 @@ import { journey } from "../dsl"
  *       plays nothing until it is in; then it comes whole, nothing of it moves, and a tap picks the move under it;
  *   W2  the reader FAILS: the hand is not held for it, and a tap picks the move under it;
  *   W3  the reader NEVER ANSWERS: the hand shows 8 s after it was dealt (NG_CAM_OPEN_LOST), refuses a tap, and takes one once placed.
+ *   W4  held 3 s, or refused, on the front page and on a place's own: an orb pressed on the map, the roll begun there, its landing and Escape
+ *       ask nothing of the reader. Five of the app's helpers stand in its file since v1.434.0, because only the reader calls them.
  * What went with the old law, each with what replaces it: the easing landing (its rate under 1, its bound at 1.5 s, no stop and start)
  * -> the camera's own clock here and in tests/camera_opening.test.mjs. "Late rows refuse a tap" is W3's: a hidden board refuses it (W1),
  * and so do rows that show unplaced (v1.422.0).
@@ -163,6 +165,47 @@ for (const size of SIZES) {
       await press(page, size.touch, m2)
       await j.advance(100)
       expect(await executing(page), "the tap picks the move under it").toEqual({ executing: true, tech: m2.tech })
+    })
+
+    // `boot` waits for the board, which on a place's own page the reader seats: so nothing is waited for here
+    for (const fail of [false, true]) for (const path of ["/", "/Positions/Mount/Top"]) test(`W4 the reader is ${fail ? "refused" : "3 s late"}: the map, a roll begun there, a landing and Escape raise no error (${size.width}, ${path})`, async ({ page }) => {
+      const errors: string[] = []; page.on("pageerror", (e) => errors.push(e.message)); page.on("console", (m) => { if (m.type() === "error" && /TypeError|ReferenceError|not a function/.test(m.text())) errors.push(m.text()) })
+      let release!: () => void, asked = 0; const held = new Promise<void>((r) => { release = r }), j = journey(page)
+      await j.boot(path, { unready: true, beforeNavigate: async () => { await page.route("**/static/neural/app/reader.js*", async (route) => { asked ||= Date.now(); await held; await (fail ? route.abort() : route.continue()) }) } })
+      await page.waitForFunction(() => (window as W).__neural?.nodes?.length > 1000)
+      if (path === "/") await rigMount(page); else { await j.rig("ai-skill", [0.5]); await j.rig("max-moves", [0.5]) }
+      if (fail) { release(); await expect.poll(async () => { await j.advance(200); return page.evaluate(() => !!(window as W).__neural._readerFailed) }, { message: "premise: the reader is refused", timeout: 20_000, intervals: [20] }).toBe(true) }
+      for (let k = 0; k < 40; k++) await j.advance(100)
+      const reader = () => page.evaluate(() => !!(window as W).__neural._reader); expect(await reader(), "premise: no reader").toBe(false)
+      await page.evaluate(() => (window as W).__neural.closeModal())   // (refused: its own dialog)
+      // an orb pressed where the camera draws it: the first place the picker answers for, away from the middle's own
+      const at = await page.evaluate(() => {
+        const a = (window as W).__neural, q = a.canvas.getBoundingClientRect(), z = a.W / a.cam.vw, was = a._hover
+        try {
+          for (let i = 0; i < a.nodes.length; i++) {
+            const n = a.nodes[i]; if (n.ty !== "positions" || i === a.currentPos) continue
+            const x = q.left + a.W / 2 + (n.x - a.cam.cx) * z, y = q.top + a.H / 2 + (a._LY(n) - a.cam.cy) * z
+            if (x < 20 || x > a.W - 20 || y < 80 || y > a.H - 20 || document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+            a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y }); if (a._hover?.idx === i) return { x, y, i }
+          }
+          return null
+        } finally { a._hover = was }
+      })
+      expect(at, "premise: a place is drawn on the map, and can be pressed").toBeTruthy()
+      await press(page, size.touch, at!); for (let k = 0; k < 40; k++) await j.advance(100)
+      expect(await page.evaluate(() => (window as W).__neural.beats.some((b: W) => b.beat === "node_tapped") || (window as W).__neural.currentPos), "premise: the press reached the map").toBeTruthy()
+      // the roll begun from the map, and its landing: a move of the hand it dealt
+      await page.evaluate((i) => (window as W).__neural.rollFromPosition(i, false), at!.i); for (let k = 0; k < 30; k++) await j.advance(100)
+      expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList?.[0]; if (o) a._optPick(o); return !!o }), "premise: a hand was dealt, and a move of it played").toBe(true)
+      // (on a place's own page the clock stands while it is read, and it is the reader that ends that: without one the move waits, as it always has)
+      const count = () => page.evaluate(() => (window as W).__neural.beats.filter((b: W) => b.beat === "land").length), lands = await count()
+      if (path === "/") await expect.poll(async () => { await j.advance(200); return count() }, { message: "premise: it lands", intervals: [20] }).toBeGreaterThan(lands); else await j.advance(4000)
+      await page.keyboard.press("Escape"); await j.advance(500)
+      if (!fail) {
+        expect(await reader(), "premise: still no reader, with everything pressed").toBe(false); await page.waitForTimeout(Math.max(0, 3000 - (Date.now() - asked))); release()
+        await expect.poll(async () => { await j.advance(50); return reader() }, { message: "the reader comes in the end", timeout: 20_000 }).toBe(true); await j.advance(500)
+      }
+      expect(errors, "no error of the app's own").toEqual([])
     })
   })
 }
