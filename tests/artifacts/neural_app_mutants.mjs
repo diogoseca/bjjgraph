@@ -116,7 +116,12 @@ export const controls = [
   // SHELL (v1.425.0): the outline a page shows until its app can draw, and the map that takes over from it. (By hand, in the served
   // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
   ['open-late-choices-push', 'opening-once.spec.ts', "a submission's own page, phone READ: choices that come while the article is being read",
-    [['this._reader&&(this._reader.late=1),', '']], 'READ: px down and across'],
+    [['this._reader?.root.scrollTop&&(this._reader.late=1),', '']], 'READ: px down and across'],
+  // v1.430.15: who has not scrolled reads nothing yet, wherever the article stands before the reader's first pass
+  ['open-late-choices-before-the-first-pass', 'opening-once.spec.ts', "a submission's own page, .* FIRST: choices that come before the reader has placed anything",
+    [['this._reader?.root.scrollTop&&(this._reader.late=1),', 'this._reader&&(this._reader.late=1),']], 'FIRST: px the page has scrolled by itself'],
+  ['ask-line-whole-grid', 'tease-width.spec.ts', "over a submission.s few moves the tease starts at their label",
+    [['p&&(a=Math.min(a,(a+m.offsetLeft+m.offsetWidth-p.offsetLeft)/2)),', '']], "the tease ends on the grid's right edge"],
   ['open-late-choices-one-column', 'opening-once.spec.ts', "a submission's own page, computer READ: choices that come while the article is being read",
     [['this.evened?-l:0', '0']], 'READ: px down and across', null, 'reader.js'],
   ['open-late-choices-held-at-once', 'opening-once.spec.ts', "a submission's own page, phone SEEN: choices that come after a scroll of a few pixels",

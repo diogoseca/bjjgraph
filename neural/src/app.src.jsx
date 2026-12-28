@@ -17817,8 +17817,10 @@ class Component extends DCLogic {
     this.loadSubmissionChoices(sub).then(() => {
       if (!current()) return;
       // choices later than the opening waits (2.4 s) come in above an article that may be read by now, 458 px of them on a phone: the
-      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.428.0)
-      if (this._reader) this._reader.late = 1;
+      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.428.0).
+      // Only for who has scrolled (v1.430.15): it knows a reader by how high the article stands, and until its first pass every article
+      // stands at the top. Choices that came in that moment opened the page 348 to 545 px down, its hand and question out of sight
+      if (this._reader?.root.scrollTop) this._reader.late = 1;
       this._waitingSubmission = null; ready();
     }).catch(() => { if (current()) message(true); });
     return true;
@@ -20830,7 +20832,12 @@ class Component extends DCLogic {
     // is fitted to one line by its ResizeObserver, a frame after its width changes, so a pane slide read a wrapped line, 17px taller:
     // the columns flipped between passes and the reader's line jumped 11.8px on Mount Bottom at 1440. Size and fit it here first.
     // On a phone too (it was the columns' alone): the film stands right under the line, and moved up a row of text a frame after it came.
+    // It starts at the moves' label (`moves`, reader.src.js), and a submission's few moves stand in the middle: from there a line of the
+    // grid's whole width ended past the grid, 30px at 1440 (its ✕ under the index's links) and 270px at 1920 (off the screen). It ends
+    // where the grid does (v1.430.15). By offsets: a card on its way in is moved by a transform. The reader leaves this width alone.
     if (ask) {
+      const first = this._handShown() && row.firstElementChild, last = row.lastElementChild;
+      if (first) tease = Math.min(tease, (tease + last.offsetLeft + last.offsetWidth - first.offsetLeft) / 2);
       if (card.style.width !== tease + "px") card.style.setProperty("width", tease + "px", "important");
       const qt = card.querySelector("[data-land-ask-text]").parentNode;
       if (qt.clientWidth !== qt._fitW) this._fitAskLine(qt, qt._fitW = qt.clientWidth);

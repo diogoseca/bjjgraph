@@ -28,7 +28,8 @@ import { test, expect, type Page } from "@playwright/test"
  *   CALM    under reduced motion the camera stands at its rest on every frame that shows the map
  * and ONCE and WHOLE again with one file late: the article (6 s), the reader (3 s), and the place's question (0.5 s: a card that becomes
  * a deck after the board was laid out moved it 8 px on a phone, 4 px on a computer). A submission's own page, whose choices are one more
- * file, is held to the first test's claims at the foot of this file.
+ * file, is held to the first test's claims at the foot of this file; and choices that come before the reader has placed anything leave the
+ * page at its top (FIRST: 495 px down on a phone and 545 on a computer without it, on every run).
  *
  * RED BEFORE: all 16 of the first four tests on v1.417.0's app, the slow question on both place pages, the attacker's page and the
  * hand dealt before the first frame on this change's own drafts. MUTANTS of the served bundle, each red at the claim named here (rows
@@ -361,6 +362,37 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     expect(top, `SEEN: the hand's first card stands at ${top}, the page scrolled to ${scrolled}`).toBeGreaterThan(0)
     expect(top, "SEEN: ...and not below the screen").toBeLessThan(size.height - 100)
     expect(scrolled, "SEEN: the page stays where the player left it").toBe(20)
+  })
+  // An article stands at the top of the screen until the reader has placed anything, as one does that has been scrolled up and is being
+  // read. Choices that came in that moment held a line of it: the page opened 473 to 545 px down, its hand and question out of sight
+  test("FIRST: choices that come before the reader has placed anything leave the page at its top, the hand in sight", async ({ page }) => {   // (v1.430.15)
+    await page.addInitScript(() => {
+      const w = window as W, real = w.fetch; let give!: () => void; const given = new Promise<void>((r) => { give = r })
+      w.fetch = async (...a: W[]) => {
+        const url = String(a[0]?.url ?? a[0]), r = await real(...a)
+        if (/\/(flashcards|content)\/[0-9a-f]+\.json/.test(url)) await given   // the question and the film: either, there already, takes the article down
+        if (!/\/submission-details\/[0-9a-f]+\.json/.test(url)) return r
+        const body = await r.json()
+        await new Promise<void>((done) => {
+          const look = () => { if (w.__neural?._reader && w.__neural._waitingSubmission) { m.disconnect(); done() } }, m = new MutationObserver(look)
+          m.observe(document, { childList: true, subtree: true })
+        })
+        w.__given = w.__neural._reader.root.style.height
+        setTimeout(give, 0); return { ok: true, json: async () => body }
+      }
+    })
+    await page.goto(at + "Attacker", { waitUntil: "commit" })
+    await page.waitForFunction(() => { const a = (window as W).__neural; return a?._reader?.root.dataset.readerReady === "true" && !a._camOpen && a._reader.game.querySelector("[data-tech]") }, undefined, { timeout: 40_000 })
+    expect(await page.evaluate(() => (window as W).__given), "premise: the landing waited, the reader was in, and it had placed nothing").toBe("")
+    const [top, scrolled] = await page.evaluate(() => new Promise<number[]>((done) => {
+      const w = window as W, L: string[] = [], look = () => {
+        const r = w.__neural._reader, y = Math.min(...[...r.game.querySelectorAll("[data-tech]")].map((e: Element) => e.getBoundingClientRect()).filter((b) => b.height).map((b) => b.top))
+        L.push([Math.round(y), Math.round(r.root.scrollTop)].join()); if (L.length > 40 && new Set(L.slice(-30)).size === 1 || L.length > 900) return done(L.at(-1)!.split(",").map(Number)); requestAnimationFrame(look)
+      }; look()
+    }))
+    expect(scrolled, "FIRST: px the page has scrolled by itself").toBe(0)
+    expect(top, "FIRST: the hand's first card is on the screen").toBeGreaterThan(0)
+    expect(top, "FIRST: ...and not below it").toBeLessThan(size.height - 100)
   })
   test("EARLY: the choices are asked for before the reader is in", async ({ page }) => {
     let asked!: () => void, first = ""; const choices = new Promise<void>((r) => { asked = r })
