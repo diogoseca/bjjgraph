@@ -256,8 +256,8 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
 })
 
 /** WHAT A LANDING SHOWS STANDS STILL FROM ITS FIRST FRAME, whenever its question comes: every frame from the landing on is looked at, with
- * the article's page and the questions held back. On a phone the film stands under the hand and the question, so it moved with each of
- * their heights: shown before them, it went 27px down and 17 up; shown with them, 11px down as the question's words came. The question's
+ * the article's page and the questions held back. Until v1.435.0 the film stood under the hand and the question on a phone, so it moved with each of
+ * their heights (now it is over the question, which has no way to move it, and the claims are kept as they were): shown before them, it went 27px down and 17 up; shown with them, 11px down as the question's words came. The question's
  * file is let go while the hand is still hidden ("in time"), or only once it is seen ("late"): its row then stands there without words, in
  * the size of the line it becomes. */
 for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390, 844, true]] as const) test.describe(`${width}x${height}, every frame`, () => {
@@ -313,12 +313,12 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390
         const c = card.getBoundingClientRect()
         for (let x = c.left + 8; x < c.right - 8; x += 4) for (let y = c.bottom - 12; y < c.bottom; y++) { const at = document.elementFromPoint(x, y); if (at) { looked++; if (go.contains(at)) taken++ } }
       }
-      return { looked, taken, height: b.height, over: b.bottom - a._landFilmEl.getBoundingClientRect().top }
+      return { looked, taken, height: b.height, under: b.top - a._landFilmEl.getBoundingClientRect().bottom }
     })
     expect(link.looked, "premise: the cards' lower edges were looked at").toBeGreaterThan(0)
     expect(link.taken, "Answer for Points takes no press from the choices").toBe(0)
     expect(link.height, "and keeps its 44px").toBeGreaterThanOrEqual(44)
-    if (width < 700) expect(link.over, "and ends above the film").toBeLessThanOrEqual(0.5)
+    expect(link.under, "and starts under the film, whose foot it takes no press from").toBeGreaterThanOrEqual(-0.5)   // WAS, on a phone: "ends above the film"
     // PRESSED, nothing of the row stays on the card: its edge below was 7px, the room the line had kept for its link
     await j.openQuestion()
     const card = () => page.evaluate(() => { const e = (window as any).__neural._landEl, s = getComputedStyle(e); return { asking: e.hasAttribute("data-land-ask"), answers: e.querySelectorAll("[data-land-mc-opt]").length > 1, top: s.borderTopWidth, bottom: s.borderBottomWidth } })

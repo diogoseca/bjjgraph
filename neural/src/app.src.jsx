@@ -23080,7 +23080,7 @@ class Component extends DCLogic {
     const v = this._reader ? this._reader.root.getBoundingClientRect() : null;
     const top = Math.max(0, v ? v.top : 0), bot = Math.min(innerHeight, v ? v.bottom : innerHeight);
     const on = r.bottom > top + 0.5 && r.top < bot - 0.5;
-    if (!answers) return { on, all: false, up: r.top < bot - 44 && r.bottom > top + 44 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down)
+    if (!answers) return { on, all: false, up: r.top < bot - 60 && r.bottom > top + 60 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down, and on a page without a video 46 px of the card look out at arrival, v1.435.0)
     const ans = [...(el.querySelector("[data-land-q]")?.lastElementChild?.querySelectorAll("button") || [])].filter((b) => b.getClientRects().length);
     return { on, all: ans.every((b) => { const a = b.getBoundingClientRect(); return a.top >= top - 0.5 && a.bottom <= bot + 0.5; }) };
   }
