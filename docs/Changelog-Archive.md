@@ -30015,17 +30015,20 @@ A sabotage row breaks the app in one way and asks that one test goes red at one 
 
 | list | aimed again or taken in | removed, with the reason in the list |
 |---|---|---|
-| article sections | 12 | 2 |
+| article sections | 11 | 3 |
 | belt row | 2 | |
 | Practice, first list | 10 | 5 (two of them still applied and proved nothing: they break a lock that locks nothing since v1.270.0) |
-| Practice, second list | 6 | 5 |
-| drawer, keyboard | 4 | 3 |
-| drawer, the Path's visit | 4 | 2 |
-| drawer, two rounds of mends | 5 | 1 |
-| page titles, Settings, theater, move cards | 1 each | |
+| Practice, second list | 5 | 6 |
+| drawer, keyboard | 5 | 3 |
+| drawer, the Path's visit | 3 | 3 |
+| drawer, two rounds of mends | 4 | 2 |
+| page titles | | 1 |
+| Settings, theater, move cards | 1 each | |
 | free roam | 11, now in the main table | |
 | the seal, and four lists of August | 19, now in the main table | 20 |
 
-**How far they are proven.** The unit rows were run: all 24 of the belt row's list, the two aimed again among them, and the two of Practice's first list, each red at its claim. The browser rows, those aimed again and those taken in, change the built app at exactly one place each; when this was written they had not yet been run against their journeys.
+**How they are proven.** The unit rows were run: all 24 of the belt row's list, the two aimed again among them, and the two of Practice's first list, each red at its claim. 77 browser rows were run, each against a journey that is green without it: 72 are red at their claim. For eleven of those the claim was first written down as the line that is really red says it. Five stayed green and are out, each with its reason. Two of the five repeat a sabotage that other rows make, and those are red.
+
+**Three claims no test holds**, which the other three showed: the corridor drawn again behind a closed drawer counts no second visit; a session's end card is brought on to the screen when it stands below it; a paused board that was never played is aimed again when its card changes the room. They stand in the header of `tests/mutant_lists.test.mjs`, for whoever writes the tests.
 
 **What it does not see.** Whether a row still turns its test red. That is a run of the list, and stays one.

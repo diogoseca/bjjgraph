@@ -13,6 +13,7 @@
     "from": "if (this.introDone && this.paused && !stagedIdle && !openFrame) tgt = null;",
     "to": "if (this.introDone && this.paused) tgt = null;",
     "killedBy": "the node it navigates to is framed clear of the landing card",
-    "assertion": "the staged camera was re-aimed once the card existed"
+    "assertion": "the staged camera was re-aimed once the card existed",
+    "retired": "v1.430.10: run twice and green, the second time with the opening's own frame suppressed as well. A missing test: the list in tests/mutant_lists.test.mjs."
   }
 ]

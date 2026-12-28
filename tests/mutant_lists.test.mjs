@@ -16,6 +16,8 @@
 //     (path-visit-telemetry.spec.ts) folds the card before it closes the drawer, so nothing is drawn there. Row: path-hidden-render-counted.
 //   - The last grade of a session brings its end card on to the screen when it stands below it (`_sessionGraded`'s scroll). The journey's card
 //     (practice-page.spec.ts, "finishing at 390") is short enough to need none. Row: B3-no-scroll.
+//   - A board that was never played is aimed again while it is paused, when its card changes the free band (`stagedIdle` in updateCamera). The
+//     journey (url-arrival.spec.ts, "framed clear of the landing card") sees the right frame without it. Row: suppress-staged-camera-retarget.
 import { execFile } from "node:child_process";
 import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
