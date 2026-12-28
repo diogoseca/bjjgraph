@@ -1103,8 +1103,8 @@ export const controls = [
     [['[0]===R?this.E[1]:0);pt=G-x,x=G}', '[0]===R?this.E[1]:0);pt=0*G}']], 'the article beside it stays where it was', null, 'reader.js'],
   ['fold-article-under-the-side-video', 'fold.spec.ts', '1280x800 every other pick',
     [['&&!v(O("card")).height&&(x=ct,pt=lt)', '&&0']], 'the article begins beside the video', null, 'reader.js'],
-  ['fold-article-on-the-label', 'fold.spec.ts', 'a question put away leaves its label',
-    [['K&&H&&!yt&&!v(I("card")).height', 'K&&H&&!yt']], 'on its label', null, 'reader.js'],
+  ['fold-article-on-the-label', 'fold.spec.ts', 'a question put away: its message',
+    [['K&&H&&!yt&&!v(I("card")).height', 'K&&H&&!yt']], 'on its message', null, 'reader.js'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
