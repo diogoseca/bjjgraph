@@ -81,4 +81,27 @@ test.describe("who does not get it", () => {
     await expect(page.locator(".ng-optionrow [data-tech]").first(), "premise: a hand stands").toBeVisible(); await expect(page.locator(LINE)).toHaveCount(0)
     expect(await page.locator("[data-choice-recommended]").allTextContents()).not.toContain("Start here")
   })
+
+  test("a roll begun from the page is a roll: today's hand", async ({ page }) => {
+    const j = await open(page); await expect(page.locator(LINE)).toHaveCount(1)
+    await page.evaluate(() => { const a = (window as W).__neural; a.playFrom(a.nodes.findIndex((n: W) => n.ty === "positions" && n.t === "Mount Top"), "top") }); await j.advance(6000);   // (Start roll, in the drawer)
+    await j.readerLayoutSettled()
+    await expect(page.locator(".ng-optionrow [data-tech]").first(), "premise: a hand stands").toBeVisible(); expect(await page.evaluate(() => (window as W).__neural.rollLog.length), "premise: nothing has been played in it").toBe(1)
+    await expect(page.locator(LINE)).toHaveCount(0); expect(await page.locator("[data-choice-recommended]").allTextContents()).not.toContain("Start here")
+  })
+
+  test("not in a live catch", async ({ page }) => {
+    const j = await open(page); await j.hydrateAll()
+    await page.evaluate(() => { const a = (window as W).__neural; a.aiSkill = 0.13; a.maxMoves = 11; for (const [tag, v] of Object.entries({ resolve: [0.999], outcome: [0], "opp-finish": [0], "opp-sub-pick": [0.75], "opp-pick": [0], escape: [0] })) a.rig(tag, v) })
+    await j.pick("Half Guard to Back Take"); await j.advanceUntil("caught", 40_000); await j.advance(1500); expect(await page.evaluate(() => { const a = (window as W).__neural; a.tut = { done: {} }; a._rollActed = false; a.rollLog = a.rollLog.slice(-1); a._readerIntent = true; a._reader.layoutNow(); return !!a._defensePressure }), "premise: a live catch, on a page asked for by somebody who has played nothing").toBe(true)
+    await expect(page.locator("#reader-hand-body [data-tech]").first()).toBeVisible(); await expect(page.locator(LINE)).toHaveCount(0)
+  })
+
+  for (const group of ["light", "film", "map"]) test(`not in a story: ${group}`, async ({ page }) => {
+    await open(page, { path: `${PLACE}?onboarding=${group}`, ready: false }); await page.evaluate(() => { setInterval(() => { const a = (window as W).__neural; if (a?.nodes?.length && !a.__ngDestroyed) a.advance(50) }, 50) })
+    const offer = page.locator("[data-intro-offer] button"); await expect(offer, "premise: the story is offered").toBeVisible({ timeout: 30_000 }); await expect(page.locator(LINE), "the page itself has the line").toHaveCount(1); await offer.click()
+    await expect(page.locator("#ng-intro")).toBeVisible({ timeout: 30_000 })
+    const seen = await page.evaluate(async () => { const all = new Set<string>(); for (const end = Date.now() + 6000; Date.now() < end;) { await new Promise(requestAnimationFrame); if (!document.querySelector("#ng-intro")) continue; if (document.querySelector(".ng-start-line")) all.add("line"); for (const b of document.querySelectorAll("[data-choice-recommended]")) if (b.textContent) all.add(b.textContent) } return [...all] })
+    expect(seen.length, "premise: a hand stood under the story").toBeGreaterThan(0); expect(seen, "neither the line nor its badge, in any frame").toEqual(["Suggested"])
+  })
 })

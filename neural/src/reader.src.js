@@ -1655,14 +1655,15 @@ class Reader {
   // `white.commit`, "Execute a move") is written by the press itself, from a place or a submission, and `escape` by an escape; neither is ever
   // trimmed. The exchange ledger (`flow`) would not do: it knows no move played from a submission's page and forgets after 180 days.
   // Somebody who has signed out has played in the account's copy, so a device that holds one is nobody new. No key of its own.
-  // WHERE: on a page opened on purpose (`_readerIntent`), as its hand stands. Not in a roll (nothing has been played on the page: `_rollMoved`; the
-  // roll the front page begins, and a story, which is one, have no such page), nor in a live catch, nor in a study. With the first press it is gone.
+  // WHERE: on a page opened on purpose (`_readerIntent`), as its hand stands. Not in a roll (`_rollMoved`; the
+  // one the front page begins has no such page), a live catch, a study or a story (it opens over the page it was asked for on). With the first press it is gone.
   // IT MOVES NOTHING: it stands in the room between the map's share and the row's title, which every page has, its foot 10px into the row's
   // box. It is the reader's and not the row's, because the row's box clips what stands over it and carries what it holds along sideways.
   // Not a live region: a screen reader meets it once, on its way to the cards. e2e/journeys/first-line.spec.ts.
   startHere(hand, row) {
     const a = this.app, done = a.tut?.done || {}, n = a.nodes[a.currentPos];
-    const on = !!(hand && n && a._readerIntent && !done.commit && !done.escape && !a._rollMoved() && !a._defensePressure && !a._studyRoll && !this.accountHere());
+    const on = !!(hand && n && a._readerIntent && !done.commit && !done.escape && !a._rollMoved() && !a._defensePressure && !a._studyRoll
+      && !document.getElementById("ng-intro") && !this.accountHere());
     if (on !== !!a._startHere) { a._startHere = on; a.paintChoiceValues(); }
     if (!on) { this.startLine?.remove(); return; }
     const line = this.startLine ||= element("p", { class: "ng-start-line" });
