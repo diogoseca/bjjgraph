@@ -1310,8 +1310,8 @@ export const controls = [
   ['first-line-a-frame-after-the-cards', 'first-line.spec.ts', '1440x900 from the press to the next hand',
     [['?.remove(),this.leaveReading()', ',this.leaveReading()']], 'no line and no Start here once the cards are gone', null, 'reader.js'],
   // the reader asked for something of its own before it is there (opening-rows-wait.spec.ts, W4)
-  ['reader-asked-before-it-is-there', 'opening-rows-wait.spec.ts', 'W4 the reader is refused.*390, /\\)',
-    [['!!this._reader?.trayFlush', '!!this._reader.trayFlush']], 'the app starts without its reader'],
+  ['reader-asked-before-it-is-there', 'opening-rows-wait.spec.ts', 'W4 the reader is refused.*1440, /\\)',
+    [['if(this._reader?.interacting){this._declineLandQ', 'if(this._reader.interacting){this._declineLandQ']], 'the page stands without its reader'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
