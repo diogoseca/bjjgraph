@@ -18101,6 +18101,7 @@ class Component extends DCLogic {
   paintChoiceValues() {
     this._gameStudyPriorityChanged();
     if (this.__ngDestroyed || this._execution) return;
+    const word = this._startHere ? "Start here" : "Suggested";   // the first hand of somebody who has never played a move (`startHere`, reader.src.js)
     for (const oc of (this._optionCards || [])) {
       if (oc.opt.threat) { this._paintThreatValue(oc); continue; }
       const view = this.choiceValueView(oc.opt), value = oc.card.querySelector("[data-choice-value]"), text = this.choiceNumber(view.immediate);
@@ -18113,11 +18114,11 @@ class Component extends DCLogic {
       }
       const execute = oc.card.querySelector("[data-choice-execute]");
       if (execute) {
-        execute._ngFull = this.choiceLabel(oc.opt) + ". " + (view.recommended ? "Suggested. " : "") + (this._studyRoll ? "" : "Win chance " + view.value + ", " + view.state + ". ") + view.immediateText + ".";
+        execute._ngFull = this.choiceLabel(oc.opt) + ". " + (view.recommended ? word + ". " : "") + (this._studyRoll ? "" : "Win chance " + view.value + ", " + view.state + ". ") + view.immediateText + ".";
         this._cardAria(oc.card);
       }
       const best = oc.card.querySelector("[data-choice-recommended]");
-      if (best) best.textContent = view.recommended ? "Suggested" : "";
+      if (best) best.textContent = view.recommended ? word : "";
     }
     const title = this.optionsRef.current?.querySelector('[data-choice-group="you"] > div');
     if (title) this._paintValueSlot(title);

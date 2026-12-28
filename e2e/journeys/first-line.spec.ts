@@ -1,0 +1,84 @@
+import { expect, test, type Page } from "@playwright/test"
+import { journey } from "../dsl"
+
+// THE LINE ABOVE THE CARDS (v1.434.0): `startHere` in neural/src/reader.src.js says for whom and where, `paintChoiceValues` the badge's word.
+//   1. a new device on a page: the words, the badge, one line that moves nothing, and gone for good with the first press   2. a place's side, and
+//   a page without one   3. whoever has played, here or in an account on this device, has the page as it was   4. not in a roll, a live catch or a
+//   story   5. both pages of the space test alike
+// `keepTutorial` is a device that has played nothing: every other journey boots one that has.
+// Mutants: the rows `first-line-*` of tests/artifacts/neural_app_mutants.mjs.
+type W = any
+const PLACE = "/Positions/Half-Guard/Bottom", READY = '[data-reader][data-reader-ready="true"]', LINE = ".ng-start-line"
+const PHONE = { size: { width: 390, height: 631 }, touch: true, verb: "Tap" }, PC = { size: { width: 1440, height: 900 }, touch: false, verb: "Click" }
+
+type Opts = { path?: string; keep?: boolean; played?: boolean; store?: Record<string, string>; ready?: boolean }
+async function open(page: Page, { path = PLACE, keep = false, played = false, store = {}, ready = true }: Opts = {}) {
+  const j = journey(page)
+  await j.boot(path, { keepTutorial: !played, preserveStorage: keep, ...(Object.keys(store).length ? { beforeNavigate: async () => { await page.addInitScript((s) => { for (const k in s) localStorage.setItem(k, s[k]) }, store) } } : {}) })
+  if (ready) { await expect(page.locator(READY)).toBeVisible(); await expect(page.locator("#reader-hand-body [data-tech]").first()).toBeVisible(); await j.advance(3000); await j.readerLayoutSettled() }
+  return j
+}
+/** where everything of the first screen stands, and what the row says */
+const look = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, row = a.optionsRef.current as HTMLElement, q = (s: string) => document.querySelector(s)
+  const box = (e: Element | null) => { if (!e || !e.getClientRects().length || getComputedStyle(e).visibility === "hidden") return null; const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom].map((v) => Math.round(v * 2) / 2) }
+  const title = row.querySelector('[data-choice-group="you"] > div')!, range = document.createRange(); range.selectNodeContents(title.firstChild!)
+  return { band: box(a._reader.game)![1] + a._reader.root.scrollTop + a._readerBand().height, row: box(row)!, title: [range.getBoundingClientRect().left, range.getBoundingClientRect().top], cards: [...row.querySelectorAll("[data-tech]")].slice(0, 4).map(box), film: box(q(".ng-reader-media-home")), card: box(a._landEl),
+    tiles: [...a._reader.body.children].slice(0, 4).map(box), scroll: a._reader.root.scrollHeight,
+    badges: [...row.querySelectorAll("[data-choice-recommended]")].map((b) => b.textContent).filter(Boolean), says: [...row.querySelectorAll("[data-choice-execute]")].map((b) => b.getAttribute("aria-label") || "").filter((s) => /Suggested|Start here/.test(s)).length, line: q(".ng-start-line")?.textContent ?? null }
+})
+const without = (s: any) => { const { line, badges, says, ...rest } = s; return rest }
+const press = async (page: Page, touch: boolean) => { const b = page.locator('#reader-hand-body [data-tech] [data-choice-execute]').first(); await (touch ? b.tap() : b.click()) }
+
+for (const { size, touch, verb } of [PHONE, PC]) test.describe(`${size.width}x${size.height}`, () => {
+  test.use({ viewport: size, hasTouch: touch, isMobile: touch })
+
+  test("a new device reads one line and Start here, nothing on the page moves for them, and the first press ends both for good", async ({ page }) => {
+    const j = await open(page), s = await look(page), line = page.locator(LINE)
+    expect(s.line, "the words").toBe(`You are on the bottom. ${verb} a move to play it.`); await expect(line).toBeVisible()
+    expect(s.badges, "one badge, its new word").toEqual(["Start here"]); expect(s.says, "...and the card's own name says it once").toBe(1)
+    const at = await line.evaluate((e) => { const r = e.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, h: r.height } })
+    expect(at.h, "one line of text").toBeLessThan(30); expect(at.t, "under the map's share").toBeGreaterThanOrEqual(s.band - 1); expect(at.b, "over the row's title").toBeLessThanOrEqual(s.title[1]); expect(at.r, "inside the screen").toBeLessThanOrEqual(size.width - 8)
+    expect(Math.abs(at.l - s.title[0]), "it begins where the title does").toBeLessThanOrEqual(1); expect(s.cards[0]![3], "the cards are on the first screen").toBeLessThanOrEqual(size.height)
+    expect(await line.evaluate((e) => [e.closest("[aria-live],[role=status],[role=alert]"), e.contains(document.activeElement), (e as HTMLElement).tabIndex >= 0]), "no live region, and no focus").toEqual([null, false, false])
+    const other = await page.context().newPage(); await open(other, { played: true }); const today = await look(other); await other.close()
+    expect([today.line, today.badges], "premise: somebody who has played has neither").toEqual([null, ["Suggested"]]); expect(without(s), "everything stands where it stands for them").toEqual(without(today))
+    await press(page, touch); await j.advance(400); await expect(line, "gone with the press").toHaveCount(0)
+    await page.evaluate(() => (window as W).__neural._flushSave()); await open(page, { keep: true }); const again = await look(page)
+    expect([again.line, again.badges], "the next visit is today's page").toEqual([null, ["Suggested"]])
+  })
+
+  test("a page without a side says what a press does, and no more", async ({ page }) => {
+    for (const [path, words] of [["/Positions/Mount/Top", "You are on top. "], ["/Transitions/Scissor-Sweep", "You are on the bottom. "], ["/Submissions/Armbar", ""], ["/Positions/Standing-Position", ""]] as const) {
+      await open(page, { path }); expect((await look(page)).line, path).toBe(`${words}${verb} a move to play it.`)
+      const r = await page.locator(LINE).boundingBox(); expect(r!.height, path + ": one line").toBeLessThan(30); expect(r!.x + r!.width).toBeLessThanOrEqual(size.width - 8)
+    }
+  })
+
+  test("both pages of the space test have it, over the same row", async ({ page }) => {
+    for (const fold of ["today", "moves"]) {
+      await open(page, { path: PLACE, store: { bjj_fold: fold } }); const s = await look(page); expect(await page.evaluate(() => (window as W).__neural._foldG), "premise").toBe(fold)
+      const r = (await page.locator(LINE).boundingBox())!; expect(s.badges).toEqual(["Start here"]); expect(r.y, fold).toBeGreaterThanOrEqual(s.band - 1); expect(s.title[1] - r.y - r.height, fold).toBeGreaterThanOrEqual(0); expect(s.cards[0]![3], fold + ": the cards stay on the screen").toBeLessThanOrEqual(size.height)
+    }
+  })
+})
+
+test.describe("who does not get it", () => {
+  test.use({ viewport: PC.size })
+
+  test("a move played from a submission's page counts as one", async ({ page }) => {
+    const j = await open(page, { path: "/Submissions/Armbar" }); await expect(page.locator(LINE)).toHaveCount(1); await press(page, false); await j.advance(400)
+    await page.evaluate(() => (window as W).__neural._flushSave()); expect(await page.evaluate(() => Object.keys((window as W).__neural.flow || {}).length), "premise: the exchange ledger knows nothing of it").toBe(0)
+    await open(page, { keep: true }); expect((await look(page)).line).toBeNull()
+  })
+
+  test("a device that holds an account's progress has played", async ({ page }) => {
+    await open(page, { store: { "bjj-neural-owner:account:x:progress": "{}" } }); const s = await look(page); expect([s.line, s.badges]).toEqual([null, ["Suggested"]])
+  })
+
+  test("not in a roll, and not in the one the front page begins", async ({ page }) => {
+    const j = await open(page, { path: "/", ready: false }); await j.land("Mount Top"); await j.advance(3000)
+    await expect(page.locator(".ng-optionrow [data-tech]").first(), "premise: a hand stands").toBeVisible(); await expect(page.locator(LINE)).toHaveCount(0)
+    expect(await page.locator("[data-choice-recommended]").allTextContents()).not.toContain("Start here")
+  })
+})
