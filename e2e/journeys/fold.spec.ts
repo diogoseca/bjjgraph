@@ -57,21 +57,21 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
     expect(seen.bands, "one share of the map in every frame, the first one's").toEqual([s.band]); expect(seen.moves, "...and one place for the moves").toHaveLength(1)
     expect(Math.abs(s.film!.t - (size[1] - pick.peek)), "the video peeks out as far as the pick says: " + s.film!.t).toBeLessThanOrEqual(1); expect(s.name!.b, "...far enough to read its name").toBeLessThanOrEqual(size[1])
     expect([s.film!.l, s.film!.r], "the video is as wide as the page's box, which the moves share").toEqual([Math.min(s.first.l, s.film!.l), s.film!.r]); expect(Math.abs(s.film!.l - s.first.l)).toBeLessThanOrEqual(1); if (!phone) expect(s.film!.r - s.film!.l).toBeGreaterThan(800)
-    expect(s.asking, "premise: the question asks").toBe(true); expect(s.card!.t, "the question comes after the video").toBeGreaterThanOrEqual(s.film!.b); expect(Math.min(...s.tiles.map((t) => t.t)), "...and the article after the question").toBeGreaterThanOrEqual(s.card!.b); expect(clash(s)).toEqual([])
-    const t = await told(page); expect(t).toHaveLength(1); expect(t[0][1]).toEqual({ variant: "neural", app_version: t[0][1].app_version, group: "moves", how: "auto", loaded: true, "$feature/fold": "moves" }); expect(t[0][2], "it does not wait in the library").toEqual({ send_instantly: true })
+    expect(s.asking, "premise: the question asks").toBe(true); expect(s.card!.t, "the question comes after the video").toBeGreaterThanOrEqual(s.film!.b); expect(Math.min(...s.tiles.map((t) => t.t)), "...and the article after the question").toBeGreaterThanOrEqual(s.card!.b); expect(clash(s), "nothing lies on anything").toEqual([])
+    const t = await told(page); expect(t, "told once").toHaveLength(1); expect(t[0][1], "the draw's words, and its exposure").toEqual({ variant: "neural", app_version: t[0][1].app_version, group: "moves", how: "auto", loaded: true, "$feature/fold": "moves" }); expect(t[0][2], "it does not wait in the library").toEqual({ send_instantly: true })
   })
 
   test("`today` is the page as it was, and is counted the same way", async ({ page }) => {
     await article(page, size); const was = await look(page); expect([was.group, await key(page), await told(page)], "premise: nobody is drawn in a journey").toEqual([null, null, []])
-    await article(page, size, { u: U.today }); const s = await look(page); expect({ ...s, group: null }).toEqual(was); expect(await key(page)).toBe("today")
-    const t = await told(page); expect(t).toHaveLength(1); expect(t[0][1]).toMatchObject({ group: "today", how: "auto", loaded: true, "$feature/fold": "today" })
+    await article(page, size, { u: U.today }); const s = await look(page); expect({ ...s, group: null }, "the page of a device nobody drew").toEqual(was); expect(await key(page)).toBe("today")
+    const t = await told(page); expect(t, "told once").toHaveLength(1); expect(t[0][1]).toMatchObject({ group: "today", how: "auto", loaded: true, "$feature/fold": "today" })
   })
 
   test("a question taken up opens where it asked, and nothing above it or beside it moves", async ({ page }) => {
     const j = await article(page, size, { stored: { bjj_fold: "moves" } }); expect(await told(page), "a device drawn before is not told again").toEqual([])
     await page.evaluate(() => { const r = (window as W).__neural._reader.root, c = (window as W).__neural._landEl.getBoundingClientRect(); r.scrollTop += c.top - innerHeight * 0.4 }); await j.readerLayoutSettled()
     const was = await look(page); expect(was.asking, "premise").toBe(true); await j.clickByMouse("[data-land-ask-go]"); await expect(page.locator("[data-land-ask]")).toHaveCount(0); await j.readerLayoutSettled(); const s = await look(page)
-    expect([s.hand.t, s.film!.t, s.film!.b, s.card!.t], "the moves, the video and the question's own top stay").toEqual([was.hand.t, was.film!.t, was.film!.b, was.card!.t]); expect(s.card!.b - s.card!.t, "it is open").toBeGreaterThan(150); expect(clash(s)).toEqual([])
+    expect([s.hand.t, s.film!.t, s.film!.b, s.card!.t], "the moves, the video and the question's own top stay").toEqual([was.hand.t, was.film!.t, was.film!.b, was.card!.t]); expect(s.card!.b - s.card!.t, "it is open").toBeGreaterThan(150); expect(clash(s), "nothing lies on the open question").toEqual([])
     if (!phone) { const right = (q: typeof s) => Math.min(...q.tiles.filter((t) => t.l > size[0] / 2).map((t) => t.t)); expect(right(s), "the article beside it stays where it was").toBe(right(was)); expect(right(s), "...and is beside it").toBeLessThan(s.card!.b) }
   })
 
@@ -79,8 +79,9 @@ for (const size of SIZES) test.describe(`${size[0]}x${size[1]}`, () => {
     const j = await article(page, size, { stored: { bjj_fold: "moves" } })
     for (const ask of ["moves", "video", "off"]) for (const video of phone ? ["full"] : ["right", "mid", "full"]) for (const peek of [pick.peek, 120]) {
       const name = `${ask}, ${video}, ${peek}`; await page.evaluate((row) => { const a = (window as W).__neural; a._fold = () => row; a._reader.layoutNow() }, { peek, ask, video }); await j.readerLayoutSettled(); const s = await look(page)
-      expect(clash(s), name).toEqual([]); expect(s.film!.t, name + ": the video under the moves").toBeGreaterThanOrEqual(s.first.b)
+      expect(clash(s), name + ": nothing lies on anything").toEqual([]); expect(s.film!.t, name + ": the video under the moves").toBeGreaterThanOrEqual(s.first.b)
       if (ask === "off") expect(s.card, name + ": no question").toBe(null); else expect(ask === "moves" ? s.card!.b <= s.film!.t || video === "right" : s.card!.t >= s.film!.b, name + ": the question's place").toBe(true)
+      if (ask === "off" && video === "right") expect(Math.min(...s.tiles.map((t) => t.t)), name + ": the article begins beside the video").toBe(s.film!.t)
       if (ask !== "moves") expect(Math.abs(s.film!.t - (size[1] - peek)), name + ": the video's edge").toBeLessThanOrEqual(1)
       if (!phone) { const w = s.film!.r - s.film!.l, mid = (s.film!.r + s.film!.l) / 2; if (video === "right") expect(s.film!.l, name).toBeGreaterThan(size[0] / 2); else { expect(Math.abs(mid - size[0] / 2), name + ": in the middle").toBeLessThanOrEqual(1); expect(video === "mid" ? w : w > 800, name + ": its width").toBe(video === "mid" ? 640 : true) } }
     }
@@ -93,7 +94,7 @@ test("a question put away leaves its label, and nothing lies on it, whatever the
   for (const video of ["right", "mid", "full"]) {
     await page.evaluate((row) => { const a = (window as W).__neural; a._fold = () => row; a._reader.layoutNow() }, { peek: 46, ask: "video", video }); await j.readerLayoutSettled(); const s = await look(page)
     const label = await page.evaluate(() => { const q = (window as W).__neural._reader.gameSections.find((p: any) => p.part === "card").card.getBoundingClientRect(); return { l: Math.round(q.left), t: Math.round(q.top), r: Math.round(q.right), b: Math.round(q.bottom) } })
-    expect([s.card, label.b > label.t], video + ": premise, the question is away and its label is painted").toEqual([null, true]); expect(clash(s), video).toEqual([]); expect([s.film!, ...s.tiles].filter((t) => over(t, label)), video + ": on its label").toEqual([])
+    expect([s.card, label.b > label.t], video + ": premise, the question is away and its label is painted").toEqual([null, true]); expect(clash(s), video + ": nothing lies on anything").toEqual([]); expect([s.film!, ...s.tiles].filter((t) => over(t, label)), video + ": on its label").toEqual([])
   }
 })
 
@@ -123,11 +124,11 @@ for (const size of SIZES) test(`a live catch keeps today's page, its question on
     await page.evaluate(() => { const a = (window as W).__neural; a.aiSkill = 0.13; a.maxMoves = 11; for (const [tag, v] of Object.entries({ resolve: [0.999], outcome: [0], "opp-finish": [0], "opp-sub-pick": [0.75], "opp-pick": [0], escape: [0] })) a.rig(tag, v) })
     all.push([(await share()).band]); await j.pick("Half Guard to Back Take"); await j.advanceUntil("caught", 40_000); await expect(page.locator("[data-land-q]")).toBeVisible(); await j.readerLayoutSettled(); all.at(-1).push(await share())
   }
-  expect(all[1][0], "premise: before it, the two pages differ").toBeGreaterThan(all[0][0]); expect(all[0][1].catch, "premise: a live catch").toBe(true); expect(all[1][1]).toEqual(all[0][1]); expect(all[1][1].top, "its question begins on the first screen").toBeLessThan(size[1] - 100)
+  expect(all[1][0], "premise: before it, the two pages differ").toBeGreaterThan(all[0][0]); expect(all[0][1].catch, "premise: a live catch").toBe(true); expect(all[1][1], "the catch's own page is today's").toEqual(all[0][1]); expect(all[1][1].top, "its question begins on the first screen").toBeLessThan(size[1] - 100)
 })
 
 test("a story keeps today's page while it stands", async ({ page }) => {
   await open(page, SIZES[0], { path: "/", stored: { bjj_fold: "moves" }, intro: 0.6, keepTutorial: true }); const share = () => page.evaluate(() => { const a = (window as W).__neural; return [!!a._fold(), Math.round(a._readerBand().height)] })
-  await expect(page.locator("#ng-intro [data-words] h2")).toBeVisible({ timeout: 60_000 }); expect(await share()).toEqual([false, 186])
+  await expect(page.locator("#ng-intro [data-words] h2")).toBeVisible({ timeout: 60_000 }); expect(await share(), "today's page under a story").toEqual([false, 186])
   await page.getByRole("button", { name: "Skip the introduction" }).click(); await expect(page.locator("#ng-intro")).toHaveCount(0); await expect.poll(share).toEqual([true, 257])
 })
