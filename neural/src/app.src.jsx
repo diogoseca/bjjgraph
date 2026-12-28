@@ -23444,11 +23444,15 @@ class Component extends DCLogic {
       if (this.evRef.current) this.evRef.current.style.opacity = "0";
     }
   }
+  /** THE PLACE AN EXCHANGE IS AT: the move while it is played, then where it leads (after a miss that leaves you where you stood: that place).
+   *  Asked by the camera, which frames it, and by the resting glow, which no other place has meanwhile (`draw`). The light is there a frame
+   *  before `currentPos` is: until then its own way from the move says where (a staged move's way runs from itself to itself, and leads nowhere). */
+  _exchangeAt() {
+    const ex = this._execution, p = this.pulse;
+    return !ex ? this.currentPos : !ex.result ? ex.idx : p && (!p.done || p.path[0] === ex.idx && p.path[1] !== ex.idx) ? p.path[p.path.length - 1] : this.currentPos;
+  }
   executionCameraTarget() {
-    const ex = this._execution;
-    const p = this.pulse;
-    const idx = !ex.result ? ex.idx : p && !p.done ? p.path[p.path.length - 1] : this.currentPos;
-    const n = this.nodes[idx];
+    const idx = this._exchangeAt(), n = this.nodes[idx];
     const target = this.rollCamTarget(this.pairMid(n), false, idx, true);
     return this._reader ? this._reader.frameExecution(target, n) : target;
   }
@@ -27246,7 +27250,11 @@ class Component extends DCLogic {
         dep = pu.path && pu.path[0] === fi
           ? Math.max(0, 1 - (pu.seg + (pu.t || 0)) * 1.4)   // leg 1: stream it into the light
           : 0;                                              // later legs: the light has left
-      }
+      // ...AND IT DOES NOT COME BACK WITH THE LIGHT'S ARRIVAL: the place you left shone again for as long as the move was decided, and
+      // until the landing, though the light and the camera were elsewhere (under the cards, for a move that lies above it on the map).
+      // Asked while a light that has arrived stands in `pulse`, which the landing clears: the exchange is over before it, for as long as
+      // the landing's own choices take to load
+      } else if (fi === drawFocus && pu && !this._replay && this._exchangeAt() !== fi) dep = 0;
       if (dep > 0.01) {
         const kR = this.REST_GLOW * (0.86 + 0.14 * Math.sin(this._amb() * 1.6)) * dep * dim;
         const col2 = this._mapFocusColor(cur);
@@ -27936,7 +27944,9 @@ class Component extends DCLogic {
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
-            const up = still ? 1 : wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
+            // (never `still ? 1`: a move's card may lie over the place in the frame it lands, and every arrowhead came at once, for one to
+            // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
+            const up = wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
             g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
             g.beginPath();

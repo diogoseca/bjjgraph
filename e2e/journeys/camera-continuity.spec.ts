@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 import { seatsWithoutVideos } from "../decks";
+import { lightRule, movesOf, walk } from "../exchange-walk";
 
 /**
  * THE CAMERA GLIDES, AND IT FRAMES WHAT YOU CAN SEE (v1.219.0).
@@ -384,6 +385,29 @@ for (const viewport of VIEWPORTS) {
       expectClearOfRows(S, W, "exchange");
       const landed = S.findIndex((x, i) => i > 0 && x.fi !== S[0].fi && x.rows != null);
       expect(landed, "the exchange landed inside the sampled window").toBeGreaterThan(0);
+    });
+
+    // EVERY MOVE OF A HAND (v1.430.7). The test above plays one move, which leads the camera sideways. Most lie above or below the place they
+    // are played from, and no calm camera keeps both over the cards (at 1440 px it would have to pull back 3.7 times, in the middle of 129
+    // moves of ten hands): the place you leave slides under them. So the rule is asked of where the light is (`lightRule`): that lies above
+    // the cards, and the place you left is out. Until v1.430.7 its glow came back as the light arrived at the move, and shone until the
+    // landing, 2 s, for six of these ten moves under the cards.
+    test("every move of a hand: the camera keeps its bounds, where the light is lies above the cards, and the place left behind is out", async ({ page }) => {
+      test.setTimeout(300_000);
+      const j = journey(page);
+      await j.boot("/");
+      await j.land("Mount Top");
+      const moves = await movesOf(page, "Mount", "top"), wrong: string[] = [], read = { move: 0, end: 0, out: 0 };
+      expect(moves.length, "premise: a hand of moves").toBeGreaterThan(5);
+      for (const move of moves) {
+        const w = await walk(page, j, "Mount", "top", move), r = lightRule(w);
+        expectContinuous(w.frames as any, W, `${move}, to ${w.to}`);
+        for (const k of ["move", "end", "out"] as const) read[k] += r.read[k];
+        wrong.push(...r.wrong);
+      }
+      console.log(`[light] ${W}: ${moves.length} moves, frames read ${JSON.stringify(read)}; wrong: ${JSON.stringify(wrong)}`);
+      expect(Math.min(read.move, read.end, read.out), "premise: all three were read").toBeGreaterThan(300);
+      expect(wrong, "where the light is lies above the cards, and the place left behind is out").toEqual([]);
     });
 
     // D5-S3 (D-347): the same exchange from a node whose article has NO Videos section, the state the
