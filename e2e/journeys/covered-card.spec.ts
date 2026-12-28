@@ -104,7 +104,7 @@ for (const width of [1440, 390]) {
     await expect.poll(async () => (await state(page)).page).toBe(opened.page + 1)
     const next = await state(page)
     expect(next, 'the shown card stays shown across paging, with its own window').toMatchObject({ asking: false, grades: 0 })
-    expect(next.remaining, 'its clock begins with the press').toBeGreaterThan(0)
+    expect(next.remaining ?? 0, 'its clock begins with the press').toBeGreaterThan(0)
     expect((await face(page)).answers).toBe(3)
     await j.clickByMouse('[data-land-prev]', 'return to the partly used question')
     expect(await state(page)).toMatchObject({ asking: false, remaining: opened.remaining, q: opened.q })
