@@ -71,6 +71,12 @@ for (const [width, height] of [[1440, 900], [1920, 1080]] as const) {
       }))
     }
     expect(over, "what lies on the middle of the tease's ✕, by px scrolled").toEqual(ys.map(y => `${y}: its own`))
+    // and as it was where the question still stands right under the moves on a tall window (a live catch, a story; `_fold`, asked for by the app's own switch)
+    await page.evaluate(() => { const a = (window as any).__neural; a._fold = () => false; a._reader.root.scrollTop = 0; a._reader.layoutNow() }); await j.advance(100); await j.readerLayoutSettled()
+    const band = await box(page)
+    expect([band.asking, band.card!.top < band.film!.top], "premise: it asks over the film").toEqual([true, true])
+    expect(Math.abs(band.card!.left - label), `under the moves the tease starts at their label (${band.card!.left} / ${label})`).toBeLessThanOrEqual(2)
+    expect(Math.abs(band.card!.right - band.grid!.right), `under the moves the tease ends on the grid's right edge (${band.card!.right} / ${band.grid!.right})`).toBeLessThanOrEqual(2)
   })
 }
 

@@ -114,15 +114,15 @@ export const controls = [
   ['late-line-fitted-after-the-film', 'late-film.spec.ts', '390x631 a question.s line just built',
     [['_.clientWidth!==_._fitW&&h._fitAskLine(_,_._fitW=_.clientWidth)}return', '!h.isMobile()&&_.clientWidth!==_._fitW&&h._fitAskLine(_,_._fitW=_.clientWidth)}return']], 'the pass that places the film has the line at its one row', null, 'reader.js'],
   ['late-row-an-empty-card', 'late-film.spec.ts', '390x631, every frame .* the question late$',
-    [['this._landAsk&&!this._landQ&&(o||', '!1&&this._landAsk&&!this._landQ&&(o||']], 'every frame shows it in the same place'],
-  ['late-row-without-a-decks-step', 'late-film.spec.ts', '390x631, every frame .* the question late$',
-    [['"data-land-ask","row"),M.classList.add("ng-land-deck"),(this.__ngRoot||document.body).classList.add("ng-has-land-deck")', '"data-land-ask","row")']], 'every frame shows it in the same place'],
+    // (v1.435.0, this row and the next two: the film stands over the question, so what moves for a wrong row is the row itself)
+    [['this._landAsk&&!this._landQ&&(o||', '!1&&this._landAsk&&!this._landQ&&(o||']], "and the question's row in its own, in one size"],
+  // RETIRED (v1.435.0): late-row-without-a-decks-step (the row's deck class gave the parts their 16px step, which every page has by itself now) and
+  // late-row-link-over-the-cards (the link's 44px box reached up over the cards' feet from 6px below; the film stands between them now). Both still
+  // matter where the question stands under the moves, in a live catch, and nothing holds them there: UNGUARDED.
   ['late-row-grows-to-two-lines', 'late-film.spec.ts', '390x844, every frame .* the question late$',
-    [['&&!t.closest("[data-land-ask=row]")?2:1', '?2:1']], 'every frame shows it in the same place'],
+    [['&&!t.closest("[data-land-ask=row]")?2:1', '?2:1']], "and the question's row in its own, in one size"],
   ['late-row-gone-with-nothing-to-ask', 'late-film.spec.ts', '390x631, every frame .* with nothing left to ask',
-    [['(o||m&&(!this.flashcards', '(m&&(!this.flashcards']], 'every frame shows it in the same place'],
-  ['late-row-link-over-the-cards', 'late-film.spec.ts', '390x844, every frame .* the question late$', [], 'Answer for Points takes no press from the choices',
-    [['[data-land-ask=row] [data-land-ask-go]{position:relative;margin:-5px -6px -23px;padding:5px 6px 23px}', '']]],
+    [['(o||m&&(!this.flashcards', '(m&&(!this.flashcards']], "and the question's row in its own, in one size"],
   ['late-pin-measures-a-folded-film', 'late-film.spec.ts', '390x631 a landing held in its film.s first layout',
     [['&&!(s()>t.mh)', '&&!(s()>(t.mh??=s()))']], 'every pass after it shows the same film in the same place', null, 'reader.js'],
   ['late-film-told-by-the-article', 'late-film.spec.ts', '390x631 a move.s landing whose article opens after',
@@ -171,8 +171,8 @@ export const controls = [
   // v1.430.15: who has not scrolled reads nothing yet, wherever the article stands before the reader's first pass
   ['open-late-choices-before-the-first-pass', 'opening-once.spec.ts', "a submission's own page, .* FIRST: choices that come before the reader has placed anything",
     [['this._reader?.root.scrollTop&&(this._reader.late=1),', 'this._reader&&(this._reader.late=1),']], 'FIRST: px the page has scrolled by itself'],
-  ['ask-line-whole-grid', 'tease-width.spec.ts', "over a submission.s few moves the tease starts at their label",
-    [['u&&(a=Math.min(a,(a+f.offsetLeft+f.offsetWidth-u.offsetLeft)/2)),', '']], "the tease ends on the grid's right edge", null, 'reader.js'],
+  ['ask-line-whole-grid', 'tease-width.spec.ts', "over a submission.s few moves the tease has the page.s edges",
+    [['u&&(a=Math.min(a,(a+f.offsetLeft+f.offsetWidth-u.offsetLeft)/2)),', '']], "under the moves the tease ends on the grid's right edge", null, 'reader.js'],
   ['open-late-choices-one-column', 'opening-once.spec.ts', "a submission's own page, computer READ: choices that come while the article is being read",
     [['this.evened?-l:0', '0']], 'READ: px down and across', null, 'reader.js'],
   ['open-late-choices-held-at-once', 'opening-once.spec.ts', "a submission's own page, phone SEEN: choices that come after a scroll of a few pixels",
@@ -347,7 +347,8 @@ export const controls = [
   ['u16-scrolled-answer-inert', 'defending-landing.spec.ts', 'D-433: in a catch at 390x631',
     [["_mcAnswer(e,t,s,i,n,r,o){", "_mcAnswer(e,t,s,i,n,r,o){if(this._reader?.root.scrollTop>0&&this._mc?.surface===\"panic\")return;"]], 'the scrolled escape answer receives its real mouse click'],
   ['u16-band-restoration-lost', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
-    [['this.W<=640?this._phoneCatch()?i<700?80:144:186:Math.max(144,', 'this.W<=640?80:Math.max(144,']], 'the result transition restores the usual 186px band'],
+    // (v1.435.0: the page's usual band is `_fold`'s, so that is what must end with the catch; the 186 px are a story's alone)
+    [['this.H>500&&!(this._defensePressure&&', 'this.H>500&&!((this._caught||=!!this._defensePressure)&&']], 'the result transition restores the usual band'],
   ['u16-band-ends-at-pick', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
     [['this.isMobile()&&!!this._defensePressure&&this._layerOn("card")', 'this.isMobile()&&!!this._defensePressure&&this._landMode==="defense"&&this._layerOn("card")']],
     'at the pick the small band holds'],

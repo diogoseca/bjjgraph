@@ -986,5 +986,5 @@ test('U16 b: a calm phone defender landing keeps the usual band, not a catch\'s'
   const j = journey(page)
   await j.boot(LOOP + '/Defender', { beforeNavigate: realContent })
   await calm(page); await j.readerLayoutSettled()
-  expect(await page.evaluate(() => (window as any).__neural._reader.nodeBand.height), 'a calm phone defender keeps the usual band (470px at 390x844 since v1.435.0, 186 before; a catch\'s is 144)').toBe(470)
+  expect(await page.evaluate(() => { const a = (window as any).__neural; return [a._reader.nodeBand.height, a.wrapRef.current.hasAttribute('data-phone-catch')] }), 'a calm phone defender keeps the usual band (470px at 390x844 since v1.435.0, 186 before; a catch\'s is 144), and the page is not laid out as a catch\'s').toEqual([470, false])
 })

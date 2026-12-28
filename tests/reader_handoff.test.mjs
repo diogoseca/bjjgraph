@@ -96,13 +96,18 @@ function node(values = {}) {
     toggleAttribute(key, on) { if (on) attrs.add(key); else attrs.delete(key); },
     // U59 c: a grid-width change looks for the first text block at the reader's top; these fixtures hold none.
     querySelectorAll: () => [],
-    append(el) { el.parentElement = this; }, appendChild(el) { this.append(el); },
-    before(el) { el.parentElement = this.parentElement; },
+    // v1.435.0: the reader puts the page's parts in the order they stand in, so these know theirs: a box keeps its list, and one of them asks it.
+    kids: [],
+    put(el, at) { const from = el.parentElement?.kids; if (from?.includes(el)) from.splice(from.indexOf(el), 1); el.parentElement = this; this.kids.splice(at(), 0, el); },
+    append(el) { this.put(el, () => this.kids.length); }, appendChild(el) { this.append(el); },
+    before(el) { const box = this.parentElement; if (box?.kids) box.put(el, () => box.kids.indexOf(this)); else el.parentElement = box; },
+    after(el) { const box = this.parentElement; if (box?.kids) box.put(el, () => box.kids.indexOf(this) + 1); else el.parentElement = box; },
+    compareDocumentPosition(el) { const kids = this.parentElement?.kids || [], i = kids.indexOf(this), j = kids.indexOf(el); return i < 0 || j < 0 ? 1 : j > i ? 4 : 2; },
     remove() { this.isConnected = false; },
   };
 }
 function fixture(adopted = true) {
-  globalThis.window = { innerWidth: 390, innerHeight: 844 };
+  globalThis.window = { innerWidth: 390, innerHeight: 844 }; globalThis.innerHeight = 844;
   globalThis.getComputedStyle = el => el.style;
   const a = new Component({}), r = a._reader = Object.create(Reader.prototype);
   // HIDESEC2: noticeMap is a constructor field (a closed part's messages), so a reader built without its constructor names it, as gameHomes.
@@ -162,8 +167,8 @@ test("teardown and result display keep the same native row and article reservati
     f.r.layoutNow();
     assert.equal(f.row.style.top, "430.5px");
     // v1.253.0: the fixture lays out the article's flow, its only layout now (U114 a), which ends one 8px phone step under the
-    // hand: the reservation never shrinks below the snapshot (626.75), and the flow adds its step.
-    assert.equal(f.r.game.style.height, "634.75px");
+    // hand: the reservation never shrinks below the snapshot (626.75), and the flow adds its step (16px since v1.435.0, 634.75 before).
+    assert.equal(f.r.game.style.height, "642.75px");
     assert.equal(f.row.getBoundingClientRect().top, 448.5);
   }
 });
@@ -184,14 +189,16 @@ test("native layout leaves Inspect's horizontal animation to its own writer", ()
 // STALE CONTRACT (D-368, 2abde91be): layout C removed the lifted Videos section and gives Moves
 // the parts' 8px phone step below the band. Keep the exact band, hidden-label, end-gap and snapshot
 // claims; only the two zero-gap coordinates migrate (186 -> 194, 390.25 -> 398.25).
+// v1.435.0: the map has all but the moves and the video's edge (`NG_SPACE`: 844 - 302 = 542, from the reader's top at 68: 474, WAS 186), and the
+// parts' step is 16px at every width (WAS 8 on a phone): 474 + 16 = 490, and 490 + the row's 196.25 + 16 = 702.25.
 test("Book reserves its node band, with no part header, without changing an execution snapshot", () => {
   const f = fixture();
   f.r.on = () => true;
   f.r.layoutNow();
-  assert.deepEqual(f.r.nodeBand, { top: 68, bottom: 254, height: 186 }, "D-349: a phone band holds a move's execution box");
+  assert.deepEqual(f.r.nodeBand, { top: 68, bottom: 542, height: 474 }, "D-349: a phone band holds a move's execution box");
   assert.deepEqual(f.r.gameSections.map(s => s.card.hidden), [true, true], "an open part shows no label");
-  assert.equal(f.row.style.top, "194px", "Moves follows the node band at the 8px phone step");
-  assert.equal(f.r.game.style.height, "398.25px", "the flow ends one gap below the hand");
+  assert.equal(f.row.style.top, "490px", "Moves follows the node band at the parts' step");
+  assert.equal(f.r.game.style.height, "702.25px", "the flow ends one gap below the hand");
   choose(f);
   const snapshot = f.a._execution.card._ngDock.reader;
   f.r.gameTop = 6;
@@ -221,7 +228,7 @@ for (const height of [844, 631]) test(`a live phone catch at ${height} puts its 
   assert.equal(r.nodeBand.height, band, "the pick retains the small band");
   a._defensePressure = false;
   r.layoutNow();
-  assert.equal(r.nodeBand.height, 186, "the result restores the usual band");
+  assert.equal(r.nodeBand.height, height - 302 - 68, "the result restores the usual band");
   assert.equal(a.wrapRef.current.hasAttribute("data-phone-catch"), false, "the live-catch marker ends with the result");
 });
 
@@ -234,8 +241,8 @@ for (const release of ["resize", "reading", "arrival"]) {
     assert.equal(f.a._executionDock(), null);
     f.r.layoutNow();
     // v1.253.0: released into the article's flow (its only layout, U114 a): Moves under the node band, as "Book reserves its node band".
-    assert.equal(f.row.style.top, "194px");
-    assert.equal(f.r.game.style.height, "398.25px");
+    assert.equal(f.row.style.top, "490px");
+    assert.equal(f.r.game.style.height, "702.25px");
   });
 }
 
