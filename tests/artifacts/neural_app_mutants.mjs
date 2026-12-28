@@ -1198,7 +1198,7 @@ export const controls = [
   ['fold-told-by-the-tab-that-lost', 'fold.spec.ts', 'two tabs opened at once',
     [['localStorage.getItem("bjj_fold")===g&&', '']], 'nothing told', null, 'reader.js'],
   ['fold-told-without-moves', 'fold.spec.ts', 'the library still on its way',
-    [['&&Xt>99', '']], 'has no moves, and counts nobody', null, 'reader.js'],
+    [['if(h._foldNew&&Mt<=0&&Xt>99){', 'if(h._foldNew&&Mt<=0){']], 'has no moves, and counts nobody', null, 'reader.js'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
