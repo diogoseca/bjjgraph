@@ -197,6 +197,11 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     expect([before.filmOf, before.film], "its film is shown over the last place's article").toEqual(["its own", true])
     await opens(page)
     expect(await held(page), "its article opens, and neither the film nor the hand moves").toEqual({ ...before, article: "its own" })
+    // as the practice card's "Show article" asks (master-list.src.js): no intent, no landing, the landing's request still standing
+    const other = await page.evaluate(() => { const a = (window as any).__neural, p = a._nodeUrlPath(a.nodes.findIndex((n: any) => n.ty === "positions" && n.t === "Side Control Top")); a._readArticle(p, false, false); return p })
+    await expect.poll(() => page.evaluate(() => { const r = (window as any).__neural._reader; return [r.root.dataset.readerReady, r.path] }), { message: "premise: another place's article opens beside the board" }).toEqual(["true", other])
+    await j.readerLayoutSettled()
+    expect((await held(page)).film, "over another place's article the landing's film is folded away").toBe(false)
   })
 
   test("a roll's start whose article opens after the 0.8 s shows its film, also when an answer settles it first", async ({ page }) => {

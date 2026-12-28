@@ -18090,12 +18090,14 @@ class Component extends DCLogic {
    * THE HAND ON THE TABLE TAKES ITS NUMBERS AGAIN: an answer, a deck that came in, the momentum. The numbers change, the cards keep
    * their places; the slot then offers "Sort by win chance" if that is no longer the order they lie in.
    */
-  refreshChoiceValues() {
+  refreshChoiceValues(dealt) {
     if (this.__ngDestroyed || this._execution || !(this._optionCards || []).some(c => !c.opt.threat)) return;
     if (this._handOld()) return;
     // INSIDE A HYDRATION BURST (FGHYD1) the decks that are loaded keep changing: hold this for the burst's trailing restart.
-    // Explicit changes come through `_gameValueChanged` and are never held.
-    if (this._residencyHold && !this._valueRefreshForced) { this._residencyHold.dirty = true; return; }
+    // Explicit changes come through `_gameValueChanged` and are never held, and neither is a hand's own deal (`dealt`): its numbers are read
+    // already and stand on the cards, but "Suggested" is written by the paint alone, and a hand dealt just after a deck had come in went
+    // without it until the burst was over, a quarter of a second or more (winbar-retired.spec.ts, "while a deck comes in").
+    if (this._residencyHold && !this._valueRefreshForced && !dealt) { this._residencyHold.dirty = true; return; }
     // Grade transactions call several odds refreshers. One microtask reads the completed transaction, never a half-updated record.
     if (this._choiceValueQueued) return;
     const queued = this._choiceValueQueued = {};
@@ -18258,7 +18260,7 @@ class Component extends DCLogic {
     this.fitChoiceTitles();
     this._observeChoiceMedia();
     this._syncEdgeFade(el);
-    this.refreshChoiceValues();
+    this.refreshChoiceValues(1);
     return own;
   }
   /**
@@ -19192,9 +19194,9 @@ class Component extends DCLogic {
    *  The side is the node's own: a destination is already the player's orb of its pair (`_seatMember`), so the key is the landing's.
    *  Pinned by tests/landing_file_ahead.test.mjs, over every dealt move, against the file the landing reads. */
   _askOnTheWay(idx, caught) {
-    const i = this.canonicalState(idx), n = this.nodes[i];
-    if (n && this._layerOn("card")) caught ? this._prefetchDefendDeck(i) : this._prefetchLandDeck(i);   // its questions, of the half its card will show
-    if (n && (this._layerOn("card") || this._layerOn("film"))) this.ngContentFor(n);
+    const i = this.canonicalState(idx), n = this.nodes[i], card = this._layerOn("card");
+    if (n && card) caught ? this._prefetchDefendDeck(i) : this._prefetchLandDeck(i);   // its questions, of the half its card will show
+    if (n && (card || this._layerOn("film"))) this.ngContentFor(n);
   }
   ngContentFor(node) {
     return this._ngc(node.ty === "positions" ? this.deckKeyFor(node).key : node.t);
@@ -19911,8 +19913,8 @@ class Component extends DCLogic {
     }
     // A late film/question backfill preserves the current landing's reader.
     const sameLanding = this._landIdx === node.idx;
-    // Its row has been seen without words ("wait", then "row"), so it stays the row it is (below).
-    const old = sameLanding && this._landEl, waited = !!old && !old.hasAttribute("data-reader-pending") && !!old.getAttribute("data-land-ask");
+    // Its row has been seen without words ("row"), so it stays the row it is (below).
+    const old = sameLanding && this._landEl, waited = old && !old.hasAttribute("data-reader-pending") && old.getAttribute("data-land-ask");
     // APTS-R4: keyboard focus on the old card or its arrows is not dropped when the next landing asks (below).
     const kept = this._landSurfaces().some((s) => s.contains(document.activeElement));
     if (sameLanding) this.clearLandCard(true, this._landFilmEl?._ngMediaRole === (this._landPerspSide(node) || this.playerRole));
@@ -20095,10 +20097,10 @@ class Component extends DCLogic {
     // A ROW THAT WAITS FOR ITS QUESTION STANDS IN THE LINE'S OWN SIZE, without words (v1.430.8). It was an ordinary empty card, and the
     // film under it went 11px down as the words came, 0.3 s after the hand. One row; a question that comes once the row has been seen is
     // cut to that row (`_fitAskLine`), also on a phone tall enough for two, and one that never comes (a deck all proven) leaves it standing.
-    // ONE MARK, THREE STATES: "wait" (no words yet), "row" (the words came into it), "" (any other quiet line). A press takes it off whole
+    // ONE MARK, TWO STATES: "row" (it stood without words, and still does or they came into it), "" (any other quiet line). A press takes it off whole
     // (`_landReveal`), so nothing of the row stays on the opened card: a mark of its own had left the card a bottom edge of 7px.
     if (this._landAsk && !this._landQ && (waited || wantQ && (!this.flashcards || warmKind === "pool" || /ding$/.test(this.deckStatus(key))))) {
-      el.setAttribute("data-land-ask", "wait");
+      el.setAttribute("data-land-ask", "row");
       el.classList.add("ng-land-deck"); (this.__ngRoot || document.body).classList.add("ng-has-land-deck");   // the step above it is a deck's (reader.src.js), as every line's
       const w = document.createElement("div"); w.setAttribute("data-land-wait", ""); w.innerHTML = '<div style="cursor:auto"><span data-land-ask-text>&nbsp;</span></div>'; el.appendChild(w);
     } else if (waited && this._landAsk) el.setAttribute("data-land-ask", "row");
