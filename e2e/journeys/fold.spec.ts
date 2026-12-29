@@ -299,6 +299,33 @@ for (const size of [[390, 691], [1440, 900]] as const) test(`on a page come to b
   expect(Math.abs((await at()).q - was.q), "the question stands where it was read").toBeLessThanOrEqual(2)
 })
 
+// ...and where nobody has touched the page, the page keeps its top and the question goes down: with the moves put away it stands in the window at once.
+for (const size of [[390, 691], [1440, 900]] as const) test(`on a page come to by a link, nothing touched, the moves put away, the page keeps its top under its late video, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await article(page, size); let go = () => {}; const gate = new Promise<void>((r) => (go = r)); await page.route("**/static/neural/content/*.json", async (r) => { await gate; await r.continue() })
+  await j.openQuestion(); await j.tapGuardSettled(); await page.evaluate(() => (window as W).__neural.setLayer("hand", false, "x")); await came(page, j, await link(page, j, KNEE), false)
+  const at = () => page.evaluate(() => { const a = (window as W).__neural; return { q: Math.round(a._landEl.getBoundingClientRect().top), film: (a._landFilmEl?.getClientRects()[0]?.height || 0) > 200, scroll: Math.round(a._reader.root.scrollTop) } })
+  const was = await at(); expect([was.film, was.scroll, was.q < size[1] - 100], "premise: its question in the window, its video not there").toEqual([false, 0, true])
+  go(); for (let i = 0; i < 200 && !(await at()).film; i++) { await j.advance(40); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))) }
+  await j.readerLayoutSettled(); const now = await at(); expect(now.film, "premise: the video is there").toBe(true); expect(now.scroll, "the page keeps its top").toBe(0)
+})
+
+// A CARD THAT IS STILL BEING BUILT IS NO PLACE TO READ. It lies hidden 188px down the pane until the pass that publishes it. On a page that is scrolled already the
+// page went after it from there: to 720 and 1,019px, as the player's own place was pressed on the map again, and for a frame as a move was played.
+for (const size of [[390, 691], [1440, 900]] as const) for (const move of [false, true]) test(`a page scrolled a little ${move ? "never goes further down as a move is played" : "stays there as its own place is pressed on the map"}, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await article(page, size); await j.openQuestion(); await j.tapGuardSettled(); await page.evaluate(() => { const a = (window as W).__neural; a._reader.root.scrollTop = 150; a.rig("resolve", [0.001]); a.rig("outcome", [0.01]) }); await j.readerLayoutSettled(); await slow(page)
+  // every pass of the page's layout from here on, whether or not a frame shows it
+  await page.evaluate(() => { const w = window as W, r = w.__neural._reader, lay = r.layoutNow; w.__tops = [Math.round(r.root.scrollTop)]; w.__card = w.__neural._landEl; r.layoutNow = function (...x: any[]) { const o = lay.apply(r, x); w.__tops.push(Math.round(r.root.scrollTop)); return o } })
+  const tops = () => page.evaluate(() => (window as W).__tops as number[]); expect(await tops(), "premise: scrolled a little").toEqual([150])
+  if (move) { await j.pick("Americana from Side Control"); await came(page, j, "/Submissions/Americana/from-Side-Control") } else {
+    const p = await page.evaluate(() => { const a = (window as W).__neural, r = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes[a.currentPos], x = r.left + a.W / 2 + (n.x - a.cam.cx) * s, y = r.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s; return { x, y, bare: document.elementFromPoint(x, y) === a.canvas } })
+    expect(p.bare, "premise: the place is there to press").toBe(true); await page.mouse.click(p.x, p.y)
+    const dealt = () => page.evaluate(() => { const w = window as W, a = w.__neural; return a._landEl && a._landEl !== w.__card && !a._landEl.hasAttribute("data-reader-pending") && !!a._landFilmEl?.getClientRects().length })
+    for (let i = 0; i < 300 && !await dealt(); i++) { await j.advance(40); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))) }
+    expect(await dealt(), "premise: the place is dealt again").toBe(true); await j.readerLayoutSettled(); expect((await tops()).at(-1), "the page stands where it was").toBe(150)
+  }
+  expect(Math.max(...await tops()), "no pass took the page further down").toBeLessThanOrEqual(150)
+})
+
 // A LETTER ANSWERS WHAT STANDS OR HAS STOOD ON THE SCREEN. The same place as above: a letter pressed there answered a question nobody had seen, and wrote it.
 for (const size of SIZES) test(`a letter answers no question that has not stood on the screen, at ${size[0]}x${size[1]}`, async ({ page }) => {
   const press = async (right: boolean) => { const [c, n] = await page.evaluate(() => { const m = (window as W).__neural._mc; return [m.correct, m.n] }); await page.keyboard.press("abc"[right ? c : (c + 1) % n]); await j.advance(200) }
