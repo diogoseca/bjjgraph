@@ -92,6 +92,7 @@ const M = [
   ["handsoon", "intro", TWO, "come at most once", "await this.rest(); await t.hand(", 'this.show("hand"); await this.nap(300, true); this.hush("hand"); await this.rest(); await t.hand('],
   ["pressend", "intro", MISS, "the picture goes with the move", '"pointerup", "pointercancel", ', ""],
   ["band", "intro", PLACE, "the picture goes with the move", "bottom = Math.max(top + 48, this.low - 14 - y);", "bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y));"],
+  ["catchflies", "intro", CAUGHT, "the film's last flight goes to where the app itself frames the place, or the catch", "if (c) this.fly(c); else this.home();", "this.home();"],
   ["catchhold", "intro", CAUGHT, "no hold on the camera but a catch's own", "if (this.caught && a._dangerSet) a.frameNodes([...a._dangerSet]);", ""],
   ["catchframe", "intro", CAUGHT, "the place one is caught in lies clear of the line that says so", "a.frameNodes([...a._dangerSet]);", "{ a.frameNodes([...a._dangerSet]); a.camTarget.cy += 150; }"],
   ["twowords", "intro", WATCH, "the old words are gone before the new ones begin", "await t.picked(); this.mute = false;", "t.picked(); this.mute = false;"],

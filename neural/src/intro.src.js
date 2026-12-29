@@ -455,8 +455,8 @@ export class Intro {
   /** Both halves of the place round the point `x`, `y`, one 52 or 64 px over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
   both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
   into() { const s = this.teller.spot?.(); if (s) this.onto(this.here(), s.at, s.vw); else this.home(); }
-  /** The page's own layout again, still unseen, and the framing that goes with it: nothing moves once it is given back. */
-  back() { this.own = true; this.app._reader?.layoutNow(); this.home(); }
+  /** The page's own layout again, still unseen, and the framing that goes with it, for who is caught the app's picture of a catch: nothing moves once it is given back. */
+  back() { const a = this.app; this.own = true; a._reader?.layoutNow(); const c = this.caught && a._dangerSet && a._fitView([...a._dangerSet]); if (c) this.fly(c); else this.home(); }
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }
