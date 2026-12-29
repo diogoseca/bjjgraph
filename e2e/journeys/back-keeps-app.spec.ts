@@ -73,11 +73,12 @@ const stands = (page: Page) => page.evaluate(() => {
   return { up: r.root.dataset.readerReady === "true" && r.path === location.pathname && !!q && !q.hasAttribute("data-reader-pending"), path: r.path, open: !!q && !a._landAsk, answered: !!a._landQ?.answered, q: q ? Math.round(q.getBoundingClientRect().top) : 0,
     film: (a._landFilmEl?.getClientRects()[0]?.height || 0) > 200, made: !!a._landFilmEl, hand: Math.round(document.querySelector("#reader-hand-body [data-tech]")?.getBoundingClientRect().top ?? 0), scroll: Math.round(r.root.scrollTop), most: w.__most ?? 0, same: !!w.__one }
 })
-/** the page at `path` is there and at rest, its question with it, and its video too (or its video's file alone, or neither) */
+/** the page at `path` is there and at rest, its question with it, and its video too (or its video's file alone, or neither). Seen once is there: asked
+ *  a second time it was gone again in 3 of 300 runs, for with the moves put away a card file that comes late draws the question anew, held for its video as at first */
 async function brought(page: Page, j: ReturnType<typeof journey>, path: string, film: "film" | "made" | "none" = "film") {
   const there = async () => { const s = await stands(page); return s.up && s.path === path && (film === "none" || s[film]) }
-  for (let i = 0; i < 400 && !await there(); i++) { await j.advance(40); await frame(page) }
-  expect(await there(), `premise: ${path} is there, with its question (video: ${film})`).toBe(true); if (film !== "none") await j.readerLayoutSettled()
+  let is = await there(); for (let i = 0; i < 400 && !is; i++) { await j.advance(40); await frame(page); is = await there() }
+  expect(is, `premise: ${path} is there, with its question (video: ${film})`).toBe(true); if (film !== "none") await j.readerLayoutSettled()
 }
 /** The next page's win chances take 0.9 s, as they do for a player: on the tests' clock they are finished at once, and its question was laid out before its video came. */
 const slow = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, o = a._odds, { ready, finish } = o, wait = a._waitForOdds; o.ready = o.finish = () => false
