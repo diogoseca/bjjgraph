@@ -136,12 +136,22 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
+      # one second try for a hung checkout: the reason and the limit stand at e2e-full.yml's first checkout
       - name: Checkout repository
+        id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        continue-on-error: true
         with:
           # 2 commits so the ordinal gate can diff against HEAD^1 — on a PR that first
           # parent is the base-branch tip, which is exactly the baseline we must prove
           # append-only against.
+          fetch-depth: 2
+      - name: Checkout repository, second try
+        if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        with:
           fetch-depth: 2
 
       - name: Install actionlint (pinned release and checksum)

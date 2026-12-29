@@ -30,7 +30,18 @@ jobs:
       # the gate-time tripwire reads this run's own jobs API (scripts/deploy_gate.mjs)
       actions: read
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      # one second try for a hung checkout: the reason and the limit stand at e2e-full.yml's first checkout
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        continue-on-error: true
+        with:
+          fetch-depth: 0
+      - name: Checkout repository, second try
+        if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
         with:
           fetch-depth: 0
 
