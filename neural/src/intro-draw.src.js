@@ -4,7 +4,7 @@
 //
 // THE THREE GROUPS, equal shares: `today` (no story, the control: the app opens as it always has), `watch` and `pick`: one film, told by one
 // file, which differs in one thing: `watch` starts everybody on top, `pick` lets the player pick the side.
-// `light`, `film` AND `map` LEFT THE TEST in v1.436.3, three other tellings, and the names are new so that nobody of theirs is counted with these.
+// `light`, `film` AND `map` LEFT THE TEST in v1.436.5, three other tellings, and the names are new so that nobody of theirs is counted with these.
 // A device's key can still name one, in any state. Such a key is read as any other that names no group: over. `owed` says so in the key as well,
 // once, or this file would be fetched for an open one on every page. Nothing is sent of it, it is never drawn again, and Settings has no row for
 // it. What the library kept of its label stays, so its events are still known for what they are.

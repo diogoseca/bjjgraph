@@ -244,7 +244,7 @@ A device nobody has played on is given one of three openings, once, by chance an
 introduction), `watch` or `pick`. Both of these tell the same short film; in `pick` the visitor also picks the side they stand on.
 The group stands in the device's own key `bjj_onboarding` (`neural/src/intro-draw.src.js`). The opening of `today` waits for the same
 small file (`intro.js`) as that of the other two, so compare the three groups with each other, and not `today` with the weeks before the
-test. **The three belong together from v1.436.3 on.** Until then a device drew `today`, `light`, `film` or `map`: a device that holds one of
+test. **The three belong together from v1.436.5 on.** Until then a device drew `today`, `light`, `film` or `map`: a device that holds one of
 the last three is over and sends none of these events again, and `today` was drawn before too, so take its draws by `app_version` as well.
 
 | Event | When |

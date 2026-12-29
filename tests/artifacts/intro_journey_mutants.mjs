@@ -13,7 +13,7 @@
 // app plays no card of a hand that is held back).
 // NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (`_rowsPlaced` in `move`) and the loose row of
 // moves before the reader has taken it in (too short to be seen).
-// v1.436.3: the rows of `light` and `map` left with their files; those of what both groups still share look at the film now.
+// v1.436.5: the rows of `light` and `map` left with their files; those of what both groups still share look at the film now.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

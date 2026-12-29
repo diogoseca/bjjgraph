@@ -1,6 +1,6 @@
-// THE FILM, the one telling of the introduction (v1.430.0; one of three until v1.436.3): app/intro-film.js, fetched for both groups that have a
+// THE FILM, the one telling of the introduction (v1.430.0; one of three until v1.436.5): app/intro-film.js, fetched for both groups that have a
 // story. It plays by itself between two dark bars, with captions; the bars open for the player's turn, and with the last words, what came of the move,
-// they are in the game, where the roll has brought them (v1.435.9). IT ASKS FOR A PRESS ONLY WHERE THERE IS SOMETHING TO CHOOSE (v1.436.3): the move,
+// they are in the game, where the roll has brought them (v1.435.9). IT ASKS FOR A PRESS ONLY WHERE THERE IS SOMETHING TO CHOOSE (v1.436.5): the move,
 // and the side in the group `pick`; in `watch` the film says which side is theirs. When it begins, the steps, the camera and what is held back
 // is intro.src.js, handed in as `T`.
 const WORDS = {

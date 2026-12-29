@@ -14,7 +14,7 @@ import { journey } from "../dsl";
  * The rule the owner set, and what this pins:
  *   opponent acts -> announcer "Opponent goes for X",  graph verb "Defending"
  *   you act       -> announcer "You go for Y",         graph verb "Attacking" for a submission, "Attempting" for any
- *                    other move of yours (v1.436.3: a guard pass or an escape is no attack)
+ *                    other move of yours (v1.436.5: a guard pass or an escape is no attack)
  *
  * The announcer names WHO IS INITIATING. The graph verb names YOUR posture toward that move.
  * They can never contradict, because they are no longer answering the same question.

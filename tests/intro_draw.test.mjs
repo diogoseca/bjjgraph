@@ -13,7 +13,7 @@
 //   its page, and an end that cannot be written   18. the app taken down in the middle   19. two tabs, the library late in the first
 //   20. an account in the middle   21. a filter somebody else sets meanwhile   22. on which pages the file is fetched at all
 //   23. what Settings can show once more   24. `drawn` does not wait in the library   25. six steps passed is done
-//   26. a storage that has filled up since   30. a device that holds `light`, `film` or `map`, which left the test in v1.436.3: over in every state, without a word
+//   26. a storage that has filled up since   30. a device that holds `light`, `film` or `map`, which left the test in v1.436.5: over in every state, without a word
 //   28. somebody who has played since the story was left is told no more of it. That a try is counted before the telling's file is fetched is tests/intro_core.test.mjs
 // Mutants: tests/artifacts/intro_draw_mutants.mjs, each red at the claim it names.
 import { test } from "node:test";

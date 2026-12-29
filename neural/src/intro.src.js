@@ -5,7 +5,7 @@
 // everything back. Which group a device is in, and what is counted, is intro-draw.src.js, in the same file. HOW it is told, the look and the words, is
 // a file of its own (`intro-film.src.js`, app/intro-film.js), fetched only for a device that has a story: `tell(T)` there returns the teller, a set
 // of functions this file calls at each step.
-// TWO GROUPS HAVE A STORY, AND IT IS THE SAME ONE (v1.436.3) but for one thing: in `pick` the player picks the side they stand on, in `watch` the
+// TWO GROUPS HAVE A STORY, AND IT IS THE SAME ONE (v1.436.5) but for one thing: in `pick` the player picks the side they stand on, in `watch` the
 // story says it (`asks`). Everything else goes by itself; the one press asked for in both is the move.
 //
 // THE STORY PLAYS ON THE REAL APP. It waits, and opens and holds back what is there; it draws no picture of the app and fakes no result:
@@ -180,7 +180,7 @@ export class Intro {
     this.ask(false); this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
     let b = await this.beat("intro_needle", ...ENDS);
     // AN ATTACK IS ENTERED BEFORE IT IS FINISHED: a hand of its own is dealt there, with the one card of the finish. The story plays it, unseen, once
-    // the light has come to rest (v1.436.3; until then it was a second press)
+    // the light has come to rest (v1.436.5; until then it was a second press)
     if (b.beat === "land" && a.nodes[a.currentPos]?.ty === "submissions") {
       const next = this.beat("intro_needle", ...ENDS), end = () => a._optPick && a._optList?.find((o) => o.action === "finish"); await this.nap(900, true);
       while (!end()) await this.nap(100, true); a._optPick(end()); b = await next;

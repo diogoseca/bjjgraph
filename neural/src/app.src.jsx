@@ -2887,7 +2887,7 @@ class Component extends DCLogic {
    *   submissions  FINISHING / ESCAPING
    *   transitions  ATTEMPTING / DEFENDING
    *
-   * "ATTEMPTING", not "ATTACKING", is the owner's word for transitions, here and, since v1.436.3,
+   * "ATTEMPTING", not "ATTACKING", is the owner's word for transitions, here and, since v1.436.5,
    * for a move of yours on its way too (`activeMove.verb`, v1.104.1). The two stay two labels: that
    * one names YOUR POSTURE during travel, this one the half of a pair you are on.
    *
@@ -23569,7 +23569,7 @@ class Component extends DCLogic {
     // contradict each other on screen — "OPPONENT DEFENDS Crucifix Maintenance" over a graph
     // reading "DEFENDING Crucifix Maintenance", for a move the opponent was going FOR.
     //   opponent acts -> "Opponent goes for X"  + graph "DEFENDING X"
-    //   you act       -> "You go for Y"         + graph "ATTACKING Y" for a submission, "ATTEMPTING Y" for any other move (v1.436.3)
+    //   you act       -> "You go for Y"         + graph "ATTACKING Y" for a submission, "ATTEMPTING Y" for any other move (v1.436.5)
     this.executionEvent("You go for", act.t, "info", "executing");
     this.activeMove = { idx: opt.idx, verb: act.ty === "submissions" ? "Attacking" : "Attempting", col: { r: 94, g: 149, b: 255 } };
     if (this._studyRoll) this._askLanding(opt);   // it will land (`_studyLand`)

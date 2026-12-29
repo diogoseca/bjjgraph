@@ -10,7 +10,7 @@ import { openChoiceVideo } from "../fixtures/video-cards"
  *
  * The group is forced through the rig (`onboarding`, one draw), never by chance, and `__NG_INTRO__` lets the story come in test mode at
  * all: every other journey runs without it. The app's clock is the rails' (`advance`), so a pump in the page drives it while the story
- * waits in real time, as it does for a visitor. THE STORY ASKS FOR ONE PRESS, the move, and `pick` for one more, the side (v1.436.3): everything
+ * waits in real time, as it does for a visitor. THE STORY ASKS FOR ONE PRESS, the move, and `pick` for one more, the side (v1.436.5): everything
  * else goes by itself, and a press anywhere only makes it go sooner, which is what `press(page, "")` does here to save the time. The waits a slow
  * machine would read too late stand until such a press (`stay`); two journeys leave them alone and look at the clock. No question of the app's is
  * shown (`watch` looks for one in every frame), and there is no last screen (v1.435.9): five steps are told, the sixth is the game itself
@@ -490,7 +490,7 @@ test.describe("on a phone", () => {
     await page.waitForTimeout(3000); expect([await sent(page), await key(page), await files(page)]).toEqual([[], null, []])
   })
 
-  // THREE TELLINGS HAVE LEFT THE TEST (v1.436.3), and a device can still hold one of their names, in the middle of it or just drawn. tests/intro_draw.test.mjs has every state of the key
+  // THREE TELLINGS HAVE LEFT THE TEST (v1.436.5), and a device can still hold one of their names, in the middle of it or just drawn. tests/intro_draw.test.mjs has every state of the key
   test("a device that holds `light`, `film` or `map` is over: the app opens as always, nothing is told, and an old link shows nothing", async ({ page }) => {
     await arrive(page, "/", "today"); await expect.poll(() => key(page), { timeout: 60_000 }).toMatchObject({ g: "today" }); const p = (await key(page)).p, G = "bjj-neural-owner:guest:progress"
     const visit = async (path: string, put: string | null) => { await page.evaluate((put) => { const w = window as W; clearInterval(w.__pump); if (put) localStorage.setItem("bjj_onboarding", put); sessionStorage.setItem("__ng_keep", "1") }, put); await page.goto(path); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
