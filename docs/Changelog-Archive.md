@@ -30292,3 +30292,23 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 **Tests.** `tests/checkout_second_try.test.mjs` holds the form in all nine places, with eleven mutants on each of the four files: no limit on either try, a limit healthy fetches run into, a first try that ends the job, a second that always or never runs, a second hang excused, another version, other inputs, no second try, a job too short for two. `tests/ci_local.test.mjs` holds the replay. `tests/deploy_gate.test.mjs`, "nothing narrows the push-run", forbade any excused or conditional step in the shards and the generated suite; it knows this one pair now, blocking as the one step was. Still red there, each tried: the second try excused, taken away, not the next step or under another condition (in both jobs), another step excused, another step under the second try's condition.
 
 **Not covered.** The weekly bots, `e2e-gen.yml` and `share-pictures.yml` keep their single checkout: nobody waits for them.
+
+## v1.435.7 — The picture of the sleeping map is taken when nothing is due (SLEEP-READ, 29 Dec 2026)
+
+**A test's fault, not the app's.** `map-sleeps.spec.ts`, "camera: a flight started outside any frame runs to its end", was red in two whole runs of the day (52437311995, 52497351614) and green elsewhere on the same trees: "a frame drawn later differs from the map that slept". The question was whether the map falls asleep a step too early.
+
+**Measured** with every run's timeline and both pictures kept, 60 runs of each kind on GitHub, one worker:
+
+| kind | differ | |
+|---|---|---|
+| the flight, as the test took it | 5 of 60 | the camera came to rest 1.24 to 1.27 s after the flight began (else 1.9 to 2.9 s) |
+| the same on a processor three times slower | 0 of 60 | asleep after 2.5 to 3.6 s |
+| the comparison opened once nothing was due (`restsFor`) | 0 of 60 | 12 of them waited such a deadline out |
+
+In all five the camera stood still and 3,029 pixels differed, all in the boxes of two moves' names. A name with no room is not written, and may come back at rest half a second after it left (`_planNames`, v1.275.0). When the camera rested early, the map fell asleep 17 to 50 ms before that half second ended, with its own deadline set; it woke for it and wrote both names, between the test's two pictures. A player sees the names come in when they are due. The other suspect, the merged pairs' colours that load after the hand (`_mapPaint`), had landed about 5 s before every flight; held back until the map slept, they woke it by themselves 60 times in 60.
+
+The two reds themselves kept no first picture. Their times fit the early rest; that they were this case is likely, not proven.
+
+**The mend.** `fixedPoint` opens on `restsFor`, as every other window of the file does since v1.415.0: asleep, no deadline of the map's own within the next second, the hand settled. A mover that never said it moves has no deadline, and is red as before. The message now says what woke the map between the pictures.
+
+**A gap closed on the way.** No test held the app's own half: that a sleeping map wakes to write such a name again. New: "due: a name that had to go comes back half a second later, on a map asleep, and a picture asked for just before waits for it", with the row `map-sleeps-names-no-return` (the wait without its deadline).

@@ -667,6 +667,9 @@ export const controls = [
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
     [['this._zzTo=setTimeout(', 'this._zzTo=(()=>0)(']], 'the name goes'],
+  // a dealt move's name that had to go waits half a second with no deadline of its own: nothing wakes the sleeping map to write it again
+  ['map-sleeps-names-no-return', 'map-sleeps.spec.ts', 'due: a name that had to go comes back half a second later',
+    [['for(let p of d.values())this._before(p+.5);', '']], 'the names are back'],
   // the hover's pulse and the roll's, held to the browser's own frames (`browserFrames`): one that skips frames, one that stops short,
   // one that begins 0.3 s late with the map awake (so in its right place from then on: only its first frame tells).
   ...[['hover', 'hoverpulse: a resting mouse sends a pulse'], ['roll', 'rollpulse: over a roll']].flatMap(([k, title]) => [
