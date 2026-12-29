@@ -52,7 +52,7 @@ export const controls = [
   ['back-story-stays', 'introduction.spec.ts', 'Back while a story stands, onto a page that is slow',
     [['&&this._endStory?.()', '&&0']], "the story is over, the entry's address stands"],
   ['back-story-writes', 'introduction.spec.ts', 'Back while a story stands, onto a page that is slow',
-    [['t.__ngDestroyed||t._routed||(', 't.__ngDestroyed||(']], "the story is over, the entry's address stands", null, 'intro.js'],
+    [['t.__ngDestroyed||t._routed||(', 't.__ngDestroyed||(']], "the entry's address stands", null, 'intro.js'],
   ['back-map-mark-unread', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
     [['let l=history.state?.ngMap,h=this._routed', 'let l=0,h=this._routed']], 'Forward'],
   ['back-map-stays-lit', 'back-keeps-app.spec.ts', 'from a page of ideas Back',
