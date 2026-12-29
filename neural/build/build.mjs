@@ -496,10 +496,10 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/errors.js"), logLevel: "info",
 });
 
-// THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
-// newcomer's device (intro-ask.src.js), and one file per telling, of which a device fetches its own group's. No static import between them: the story's
-// file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
-for (const name of ["intro", "intro-light", "intro-film", "intro-map"]) await build({
+// THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, the steps), asked for at the start for a newcomer's device
+// (intro-ask.src.js), and the file that tells it, fetched only where the group has a story (two of the three, v1.436.3). No static import between
+// them: the story's file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
+for (const name of ["intro", "intro-film"]) await build({
   entryPoints: [R("src/" + name + ".src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/" + name + ".js"), logLevel: "info",
 });

@@ -2887,9 +2887,9 @@ class Component extends DCLogic {
    *   submissions  FINISHING / ESCAPING
    *   transitions  ATTEMPTING / DEFENDING
    *
-   * "ATTEMPTING", not "ATTACKING", remains the owner's word for transitions, and it keeps this
-   * clear of `activeMove.verb`, which names YOUR POSTURE during travel (v1.104.1) and must not
-   * start sharing vocabulary with a label about which half of a pair you are on.
+   * "ATTEMPTING", not "ATTACKING", is the owner's word for transitions, here and, since v1.436.3,
+   * for a move of yours on its way too (`activeMove.verb`, v1.104.1). The two stay two labels: that
+   * one names YOUR POSTURE during travel, this one the half of a pair you are on.
    *
    * @param kind    a node `ty` ("positions"/"submissions"/"transitions") OR a deck `cat`
    *                ("Position"/"Submission"/"Transition"). Both spellings reach this function from
@@ -22193,7 +22193,7 @@ class Component extends DCLogic {
       const kicker = s.kind === "finish"
         ? (s.outcome === "win" ? "Finished with" : "Tapped to")
         : (s.escape ? "You escaped" : (you ? "You went for" : "Opponent went for"));
-      const verb = s.escape ? "Escaping" : (you ? "Attacking" : "Defending");
+      const verb = s.escape ? "Escaping" : (!you ? "Defending" : this.nodes[s.via].ty === "submissions" ? "Attacking" : "Attempting");
       const col = s.escape ? { r: 126, g: 224, b: 168 } : (you ? { r: 94, g: 149, b: 255 } : { r: 255, g: 140, b: 100 });
       this.setEvent(kicker, s.name, s.kind === "finish" ? (s.outcome === "win" ? "good" : "bad") : (you ? "info" : "bad"));
       this.activeMove = { idx: s.via, verb: verb, col: col };
@@ -23569,9 +23569,9 @@ class Component extends DCLogic {
     // contradict each other on screen — "OPPONENT DEFENDS Crucifix Maintenance" over a graph
     // reading "DEFENDING Crucifix Maintenance", for a move the opponent was going FOR.
     //   opponent acts -> "Opponent goes for X"  + graph "DEFENDING X"
-    //   you act       -> "You go for Y"         + graph "ATTACKING Y"
+    //   you act       -> "You go for Y"         + graph "ATTACKING Y" for a submission, "ATTEMPTING Y" for any other move (v1.436.3)
     this.executionEvent("You go for", act.t, "info", "executing");
-    this.activeMove = { idx: opt.idx, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
+    this.activeMove = { idx: opt.idx, verb: act.ty === "submissions" ? "Attacking" : "Attempting", col: { r: 94, g: 149, b: 255 } };
     if (this._studyRoll) this._askLanding(opt);   // it will land (`_studyLand`)
     // v1.134.0 (owner): committing the technique you are already STANDING ON must not rewind the
     // camera to its origin and travel back — the execution happens here, in place.
