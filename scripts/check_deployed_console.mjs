@@ -22,6 +22,9 @@
 //      resources are also fetched at the address the app actually reached;
 //   4. console errors in the page.
 //
+// WHEN THE DOCUMENT ITSELF IS THE PLATFORM'S 404, the whole journey runs again, a few times at most and within a time line
+// (journeys(), below): there was no page of ours to judge. A pass still needs one full journey on our page.
+//
 // THREE NAMED EXCEPTIONS, each as narrow as its evidence; nothing else is discounted. The third, the platform's
 // not-ready answer on a fresh deployment, is discounted only after its URL is re-asked and serves our page: see NOT-READY.
 //
@@ -104,6 +107,8 @@ export function classify(log) {
       return false
     }
   }
+  if (platformNotReady(log.document))
+    offenders.push(`the journey ran ${log.runs ?? 1} time${log.runs > 1 ? "s" : ""} and each time the platform's own 404 came in place of the document: this site was not looked at`)
   if (!log.csp || !/script-src/.test(log.csp))
     offenders.push(`no CSP on the document: every violation check is vacuous (${log.csp ? "no script-src" : "header absent"})`)
   for (const v of log.violations ?? []) offenders.push(`CSP ${v.dir}: ${v.blocked}${v.src ? ` (loaded by ${v.src})` : ""}`)
@@ -144,11 +149,12 @@ export function classify(log) {
   return { offenders, discounted, playerPolicy, notReady, offProduction }
 }
 
-async function run(originArg) {
-  const { chromium } = await import("playwright")
+/** ONE journey in a browser of its own -> everything it saw. `launch` is injectable, so a test needs no browser. */
+export async function run(originArg, { launch } = {}) {
+  launch ??= async () => (await import("playwright")).chromium.launch({ headless: true })
   const origin = new URL(originArg).origin
   const log = { origin, violations: [], responses: [], failed: [], console: [], pageErrors: [] }
-  const browser = await chromium.launch({ headless: true })
+  const browser = await launch()
   try {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } })
     await ctx.addInitScript(() => {
@@ -186,6 +192,16 @@ async function run(originArg) {
 
     const doc = await page.goto(origin + "/", { waitUntil: "load", timeout: 60000 })
     log.csp = doc?.headers()["content-security-policy-report-only"] ?? doc?.headers()["content-security-policy"] ?? ""
+    // THE DOCUMENT IS THE PLATFORM'S 404 (journeys(), below): nothing of ours is on this page, so the journey ends here, not after
+    // 75 s of waiting on it. The body is read from the page the browser shows: the network's copy may never settle (BODY_TIMEOUT_MS).
+    if (doc && doc.status() >= 400) log.document = await describeAnswer({ status: doc.status(), url: doc.url() }, doc.headers(), () => page.content())
+    if (platformNotReady(log.document)) {
+      log.finalPath = new URL(page.url()).pathname
+      log.playError = "the document was the platform's own 404"
+      await Promise.allSettled(bodies)
+      log.hosts = hostsOf(log)
+      return log
+    }
     const loadUrl = page.url()
     for (let i = 0; i < 45 && new URL(page.url()).pathname === "/"; i++) await sleep(1000)
     log.navigated = new URL(page.url()).pathname !== "/"
@@ -233,12 +249,13 @@ async function run(originArg) {
     }
     await drain()
     await Promise.allSettled(bodies)
-    log.hosts = [...new Set(log.responses.map((r) => new URL(r.url).host))].sort()
+    log.hosts = hostsOf(log)
   } finally {
     await browser.close()
   }
   return log
 }
+const hostsOf = (log) => [...new Set(log.responses.map((r) => new URL(r.url).host))].sort()
 
 /** The PostHog proxy's host, from the same POSTHOG_API_HOST the build's PostHog snippet uses, in any
  *  form the secret takes ("https://h/", "h"); "" when unset. */
@@ -276,6 +293,8 @@ export function report(log, env = process.env) {
       `${log.headChecked} head resources fetched; CSP ${log.csp ? `present (${log.csp.split(";").length} directives)` : "ABSENT"}`,
   ]
   const err = []
+  if (log.runs > 1 && !platformNotReady(log.document))
+    out.push(`[deployed-console] the journey ran ${log.runs} times: the platform's own 404 came in place of the document ${log.runs - 1} time${log.runs > 2 ? "s" : ""}, and this verdict is the last journey's`)
   if (discounted.length)
     out.push(`[deployed-console] discounted ${discounted.length} console error(s): Cloudflare Web Analytics answers CORS only on ${ANALYTICS_SITE_HOST}, and this is ${new URL(log.origin).hostname}:\n  ${discounted.join("\n  ")}`)
   else if (offProduction) out.push("[deployed-console] the off-production RUM exception matched nothing")
@@ -426,6 +445,42 @@ export async function reaskNotReady(log, { timeoutMs = REASK_TIMEOUT_MS, ...opts
   return out
 }
 
+// THE PLATFORM'S 404 IN PLACE OF THE DOCUMENT (29 Dec 2026). Twice in an hour (runs 52462614860, the preview, and 52468243563,
+// production) `/` was READY three times in a row and the browser's own first request for it then got "Deployment Not Found". The
+// journey waited 75 s on that empty page and failed with four offenders; the re-ask after it found our page at once. The red was
+// right (nothing had been looked at) and said nothing about the site. So on that answer to the DOCUMENT, by the signature above and
+// on nothing else, the WHOLE journey runs again in a new browser, each time after the readiness rule has held once more, at most
+// JOURNEY_MAX_RUNS times; none starts later than JOURNEY_TIMEOUT_MS after the first one missed. The longest flap measured lasted
+// 41 s (run 46669612873); four waits of 10 s at least and their journeys reach past it.
+// The gate is as strict as it was: a pass is one full journey on our page (its CSP, the navigation, the move, the head resources).
+// Never run again: a journey on our page, whatever it found; our own 404; an answer whose body was not read; any other status. When
+// our page never comes it fails as before, and says how often it ran.
+export const JOURNEY_MAX_RUNS = 5
+export const JOURNEY_TIMEOUT_MS = 180_000
+
+/** Runs the journey, and again while its document is the platform's not-ready answer -> the last journey's log, with `runs`. */
+export async function journeys(origin, {
+  runImpl = run,
+  maxRuns = JOURNEY_MAX_RUNS,
+  timeoutMs = JOURNEY_TIMEOUT_MS,
+  now = () => Date.now(),
+  log = (line) => console.log(line),
+  ...opts
+} = {}) {
+  let first
+  for (let runs = 1; ; runs++) {
+    const seen = await runImpl(origin)
+    seen.runs = runs
+    if (!platformNotReady(seen.document)) return seen
+    first ??= now()
+    const left = timeoutMs - (now() - first)
+    log(`[deployed-console] journey ${runs} of at most ${maxRuns}: the document was the platform's own 404 (${answerTraits(seen.document)}); this site was not looked at`)
+    if (runs >= maxRuns || left <= 0) return seen
+    const ready = await waitForReady(origin + "/", { ...opts, now, log, timeoutMs: left, label: `before journey ${runs + 1}:` })
+    if (!ready.ready) return seen
+  }
+}
+
 async function main() {
   const r = redactor(proxyHost())
   const originArg = process.argv[2]
@@ -441,7 +496,7 @@ async function main() {
   }
   let log
   try {
-    log = await run(originArg)
+    log = await journeys(origin, { log: (line) => console.log(r(line)) })
   } catch (e) {
     console.error(r(`[deployed-console] could not run against ${originArg}: ${e?.message ?? e}`))
     process.exit(2)
