@@ -1,16 +1,12 @@
 import { test, expect, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
-// STALE TIMING — reading-back-race.md (fixbots, 2026-10-15): the unchanged
-// Back case failed 3/20 on dc72b958c, before escape, and 0/20 on f006d73b8.
-// Quartz remounts the app after the outgoing cached reader publishes its path;
-// the old path check and the next global state read could name different apps.
-// Holding HTML, then the new graph, reproduced it on both heads; all 6 traced
-// cases converged after the replacement reader became ready.
-// Observe real nav + replacement-reader publication, then assert that SAME
-// instance's state once. Intent and pause are never readiness predicates.
+// BACK KEEPS THE APP (v1.435.1). Until then Quartz mounted the app anew after the outgoing reader had already published its
+// path, so the old path check and the next global state read could name different apps (3 of 20 red, 2026-10-15), and this
+// spec waited for the replacement reader. Now the app that is up answers Back itself: no page is asked for, no second app
+// comes, and with the network held shut the article is there all the same. The state is read once, from that app.
 // D-318 U6a replaces the perspective link with a native tap on the other half;
-// content, Back ordering, replacement identity and stopped-clock assertions stay.
+// content, Back ordering, the app's identity and stopped-clock assertions stay.
 // D-338 (2026-10-20) retires Focus on reading, Browse and the View controls: the
 // m-series below that names them is history, not current coverage; the current
 // close/reopen and logo claims are migrated in place and listed in the PR body.
@@ -175,37 +171,19 @@ test("reading interaction waits past the question window without a miss", async 
 })
 
 async function observeReadingBack(page: Page) {
-  await page.evaluate(() => {
-    const w = window as any
-    const observation = w.__readingBack = { outgoing: w.__neural, outgoingRoot: w.__neural._readerEl, published: false, url: null }
-    document.addEventListener('nav', (event: any) => {
-      observation.published = true
-      observation.url = event.detail.url
-    }, { once: true })
+  await page.evaluate(() => { const w = window as any; w.__readingBack = { app: w.__neural, root: w.__neural._readerEl, navs: 0 }; document.addEventListener('nav', () => { w.__readingBack.navs++ }) })
+}
+async function readingSnapshotAfterBack(page: Page) {
+  await page.waitForFunction(path => { const r = (window as any).__neural?._reader?.root; return r?.isConnected && r.dataset.readerReady === 'true' && r.dataset.readerPath === path }, KNEE, { timeout: 5000 })
+  await page.waitForTimeout(1500) // (a second answer to the same step came within 250 ms, its app within 1.5 s)
+  return page.evaluate(() => {
+    const w = window as any, app = w.__neural, was = w.__readingBack, root = app._reader.root
+    return { sameApp: app === was.app, sameRoot: root === was.root && root === app._readerEl, connected: root.isConnected, navs: was.navs, path: root.dataset.readerPath, ready: root.dataset.readerReady,
+      intent: !!app._readerIntent, paused: app.paused, clock: app._decision?.remaining ?? null }
   })
 }
 
-async function replacementReadingSnapshot(page: Page) {
-  const ready = await page.waitForFunction(path => {
-    const w = window as any, nav = w.__readingBack, app = w.__neural, root = app?._readerEl
-    return nav?.published && '/' + nav.url === path && app !== nav.outgoing && !app?.__ngDestroyed &&
-      root?.isConnected && root === app._reader?.root && root.dataset.readerReady === 'true' && root.dataset.readerPath === path
-      ? { app, root } : false
-  }, KNEE, { timeout: 5000 }) // Same bound as the original toHaveAttribute assertion.
-  // Retain the app and root returned by readiness. A later global assignment
-  // cannot silently substitute a different generation in this single snapshot.
-  const snapshot = await ready.evaluate(({ app, root }: any) => ({
-    current: app === (window as any).__neural,
-    replacement: app !== (window as any).__readingBack.outgoing,
-    connected: root.isConnected && root === app._readerEl && root === app._reader.root,
-    path: root.dataset.readerPath, ready: root.dataset.readerReady,
-    intent: !!app._readerIntent, paused: app.paused, clock: app._decision?.remaining ?? null,
-  }))
-  await ready.dispose()
-  return snapshot
-}
-
-for (const forced of [false, true]) test("reading perspectives and Back retain canonical content without gameplay" + (forced ? " with HTML then graph held" : ""), async ({ page }) => {
+for (const forced of [false, true]) test("reading perspectives and Back retain canonical content without gameplay" + (forced ? " with the network held shut" : ""), async ({ page }) => {
   const j = journey(page)
   // A Focus saved before D-338 stays in storage and is inert: nothing reads it or its overrides
   // (§6.6), so the question and the moves it hid are shown as the game layers say.
@@ -233,42 +211,41 @@ for (const forced of [false, true]) test("reading perspectives and Back retain c
   }, KNEE + "/Defender")
   expect(missing, "navigation cannot reuse the previous page's HTML under a new path").toEqual([])
   expect(await state(page)).toMatchObject({ intent: true, paused: true, clock: null })
-  let releaseHTML!: () => void, releaseGraph!: () => void, htmlRequests = 0, graphRequests = 0
-  if (forced) {
-    const html = new Promise<void>(resolve => { releaseHTML = resolve })
-    const graph = new Promise<void>(resolve => { releaseGraph = resolve })
-    // Install only after the perspective/content assertions. These are Back's
-    // actual Quartz HTML request and the replacement app's actual graph fetch.
-    // Match paths, including Back's original boot query/seed URL.
-    await page.route(url => url.pathname === KNEE, async route => { htmlRequests++; await html; await route.fallback() })
-    await page.route(url => url.pathname.endsWith('/graph-data.json'), async route => { graphRequests++; await graph; await route.fallback() })
-  }
+  // the page's own HTML and the app's graph, held for good: Back asks for neither
+  let release!: () => void; const asked: string[] = [], held = new Promise<void>(resolve => { release = resolve })
+  if (forced) await page.route(url => url.pathname === KNEE || url.pathname.endsWith('/graph-data.json'), async route => { asked.push(route.request().url()); await held; await route.fallback() })
   await observeReadingBack(page)
   try {
     await page.goBack()
-    if (forced) {
-      await expect.poll(() => htmlRequests).toBe(1)
-      await page.waitForFunction(path => {
-        const w = window as any, old = w.__readingBack.outgoing, root = w.__readingBack.outgoingRoot
-        return w.__neural === old && root?.isConnected && root.dataset.readerReady === 'true' && root.dataset.readerPath === path
-      }, KNEE, { timeout: 5000 })
-      releaseHTML()
-      await expect.poll(() => graphRequests).toBe(1)
-      const loading = await page.evaluate(() => {
-        const w = window as any, app = w.__neural, oldRoot = w.__readingBack.outgoingRoot
-        return { nav: w.__readingBack.published, replacement: app !== w.__readingBack.outgoing,
-          oldPublished: oldRoot.dataset.readerReady === 'true' && oldRoot.dataset.readerPath === '/Transitions/Knee-Slice-Pass',
-          connected: !!app._readerEl?.isConnected, nodes: app.nodes?.length ?? 0 }
-      })
-      expect(loading, 'the outgoing article is not evidence that the replacement has loaded').toEqual({ nav: true, replacement: true, oldPublished: true, connected: false, nodes: 0 })
-      releaseGraph()
-    }
-    const restored = await replacementReadingSnapshot(page)
-    expect(restored).toMatchObject({ current: true, replacement: true, connected: true, path: KNEE, ready: 'true' })
-    expect(restored).toMatchObject({ intent: true, paused: true, clock: null })
-  } finally {
-    releaseHTML?.(); releaseGraph?.()
-  }
+    expect(await readingSnapshotAfterBack(page), 'the app that was up shows the entry again').toEqual({ sameApp: true, sameRoot: true, connected: true, navs: 0, path: KNEE, ready: 'true', intent: true, paused: true, clock: null })
+    expect(asked, 'nothing was asked for').toEqual([])
+  } finally { release() }
+})
+
+// THE RACE THIS FILE HELD UNTIL v1.435.1, WHERE IT CAN STILL BE MET: a step the app leaves to the router. An app that has given the router one step
+// (here onto a category's list) gives it every one after, so the second quick Back brings this article by the router, in a new app: its HTML
+// held, then that app's graph held. Neither the app that goes nor the one that has no graph yet may pass for the page having come.
+test("Back onto an article the router brings, with HTML then graph held: only the new app's own reader shows it", async ({ page }) => {
+  const j = journey(page), ready = (path: string) => expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", path, { timeout: 30_000 })
+  await j.boot(KNEE); await ready(KNEE)
+  await page.evaluate(() => { const w = window as any; w.__neural.__gone = true; w.spaNavigate(new URL("/Positions", location.href)) })
+  await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return !!a?.nodes?.length && !a.__gone && location.pathname }), { message: "premise: the category's list, in an app of its own", timeout: 30_000 }).toBe("/Positions")
+  await page.evaluate(() => (window as any).__neural._readArticle("/Positions/Mount/Top", true, true)); await ready("/Positions/Mount/Top")
+  let html!: () => void, graph!: () => void, htmlAsked = 0, graphAsked = 0; const h = new Promise<void>(r => { html = r }), g = new Promise<void>(r => { graph = r })
+  await page.route(url => url.pathname === "/Positions" || url.pathname === KNEE, async route => { if (new URL(route.request().url()).pathname === KNEE) htmlAsked++; await h; await route.fallback() })
+  await page.route(url => url.pathname.endsWith("/graph-data.json"), async route => { graphAsked++; await g; await route.fallback() })
+  await page.evaluate(() => { const w = window as any; w.__old = w.__neural })
+  const now = () => page.evaluate(() => { const w = window as any, a = w.__neural, r = a?._reader; return { address: location.pathname, old: a === w.__old, shows: r?.root.isConnected && r.root.dataset.readerReady === "true" ? r.root.dataset.readerPath : null, nodes: a?.nodes?.length || 0 } })
+  try {
+    await page.evaluate(() => history.back()); await expect.poll(async () => (await now()).address).toBe("/Positions")
+    await page.evaluate(() => history.back()); await expect.poll(() => htmlAsked, "the router asks for the article's page").toBe(1)
+    expect(await now(), "the page held: the app that was up stands, and does not pass for the entry").toMatchObject({ address: KNEE, old: true, shows: "/Positions/Mount/Top" })
+    html(); await expect.poll(() => graphAsked, "a new app asks for its graph").toBeGreaterThan(0); await expect.poll(async () => (await now()).old).toBe(false)
+    expect(await now(), "the graph held: the new app shows no article yet").toMatchObject({ address: KNEE, old: false, shows: null, nodes: 0 })
+    graph(); await ready(KNEE)
+    const at = await page.evaluate(() => { const w = window as any, a = w.__neural; return { new: a !== w.__old, one: document.querySelectorAll("[data-reader]").length, own: a._readerEl === a._reader.root, intent: !!a._readerIntent, paused: a.paused, clock: a._decision?.remaining ?? null } })
+    expect(at, "one reader, the new app's own, reading").toEqual({ new: true, one: 1, own: true, intent: true, paused: true, clock: null })
+  } finally { html(); graph() }
 })
 
 test("an automatic game article follows the bottom player's perspective", async ({ page }) => {

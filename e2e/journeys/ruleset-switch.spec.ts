@@ -103,6 +103,18 @@ test("a guard no-gi does not have: pressed back before closing nothing has happe
   expect(await page.evaluate(() => { const a = (window as any).__neural; return a.rsAllowsIdx(a.currentPos) }), "one that no-gi has").toBe(true)
 })
 
+// Settings closes with the step, but the seat is left by the step itself: no new roll begins on the way out (v1.435.1).
+test("Back with Settings still open on such a guard: the page is there, and no roll was begun", async ({ page }) => {
+  const j = journey(page); await j.boot("/"); await seated(page, j, "gi", "Lasso Guard Top")
+  await page.evaluate(() => { const at = location.href; history.replaceState({}, "", "/Positions/Mount/Top"); history.pushState({}, "", at) })   // (an entry before this one, in the same document)
+  await openGeneral(page, j); await press(page, "No-gi")
+  await page.evaluate(() => { const w = window as any, a = w.__neural, was = a.track; w.__begun = 0; w.__app = a; a.track = function (name: string, ...x: any[]) { if (name === "neural_roll_started") w.__begun++; return was.call(a, name, ...x) } })
+  await page.goBack(); await expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", "/Positions/Mount/Top", { timeout: 30_000 })
+  await expect(page.locator("[data-settings-gi]"), "Settings went with the step").toBeHidden(); await j.advance(3000)
+  expect(await page.evaluate(() => { const w = window as any; return { begun: w.__begun, same: w.__app === w.__neural, at: w.__neural.nodes[w.__neural.currentPos]?.t } }), "no roll begun on the way out").toEqual({ begun: 0, same: true, at: "Mount Top" })
+  expect(await rolls(page), "and none refused").toBe(0)
+})
+
 test("a belt test on such a guard: closing Settings in no-gi leaves it exactly as New roll does, and nothing is written", async ({ page }) => {
   const j = journey(page); await j.boot("/", { initialState: whiteReady() }); await seated(page, j, "gi", "Mount Top")
   await page.waitForFunction(() => !!(window as any).__neural?.curriculum, null, { timeout: 30_000 })

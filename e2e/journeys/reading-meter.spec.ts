@@ -582,14 +582,16 @@ test("a page a roll landed on is free for the rest of the month: its other side,
   const chosen = await pressPlace(page, j)
   expect((await shown(page)).wall, "control: a chosen new place past the allowance is walled").toBe(true)
   const step = async (go: () => Promise<unknown>, want: string, what: string) => {
-    // A history step mounts the next app. The one before it opens the article too, for the moment until it is replaced: only the new one is asked.
-    await page.evaluate(() => { (window as W).__neural.__left = true })
+    // The app that is up answers a history step itself (v1.435.1, back-keeps-app.spec.ts): it is marked, and only it is asked. (Until then the
+    // router mounted the next app for each step, while the one before it opened the article too, for the moment until it was replaced.)
+    await page.evaluate(() => { (window as W).__neural.__up = true })
     await go()
     await expect.poll(async () => {
       await page.waitForTimeout(100); await j.advance(150).catch(() => {})
-      return page.evaluate(() => { const a = (window as W).__neural, r = a?._reader; return !a?.__left && r?.root.dataset.readerReady === "true" ? r.path : null }).catch(() => null)
+      return page.evaluate(() => { const a = (window as W).__neural, r = a?._reader; return a && !a.__up ? "a new app" : r?.root.dataset.readerReady === "true" ? r.path : null }).catch(() => null)
     }, { timeout: 30_000, message: what }).toMatch(new RegExp("^" + want.replace(/[/-]/g, "\\$&")))
     await j.readerLayoutSettled()
+    expect(await page.evaluate(() => !!(window as W).__neural.__up), what + ", in the app that was up").toBe(true)
     return shown(page)
   }
   expect((await step(() => page.goBack(), site, "Back returns to the landed page")).wall, "Back onto a page a roll landed on: whole").toBe(false)
