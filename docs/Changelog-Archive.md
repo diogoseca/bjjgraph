@@ -30363,6 +30363,20 @@ Found by pressing today's app. From Mount to Reverse Mount and Back, the page of
 
 Found by pressing today's app. **The film** had a last screen of credits to press away: now its bars open on the cards. Step 6 and "done" count as before. A roll that was won has its next one at once. **The page** is laid out before a story gives it back (`back`, `_fold`): the hand stood 71 px too high for a frame on a phone, 212 at 1440. **Skip** has a light edge, 44 px, and the map's names keep clear of it. **The list of contents** hangs beside the reader, so `PARTS` had missed it; no test was wider than 1280 px. `introduction.spec.ts` now looks at every step (`inspect`): 11 of 14 tests red on the version before. First download as it was, later files smaller.
 
+## v1.436.4 — The opponent's threats do not look like your moves (29 Dec 2026)
+
+Found by playing today's game. Applying a Kimura you had one move, "Finish", and beside it four cards of the opponent that looked the same: the same ground, the same strong text, and a lower edge in blue, the colour of your own side.
+
+**Theirs stand back, in every row.** A veil lies over a threat's whole card, its picture too, so the map does not show through. Its lower edge is the red of the words "Opponent threats": an edge and no outline, because an outline in this row means the card you point at or are asked. The pointer, a finger or the keyboard's focus lifts the veil from that one card, at once. A card of yours is as it was, and so are the ways out when you are caught: they are yours.
+
+**Still to be read.** Measured on the cards' own pixels, a threat's title goes from 14.2 to 1 down to 5.2, and nothing on the card is under that. A veil alone would have taken the small labels and the red and blue of the numbers to about 3 to 1, so at rest all its texts are one light grey, and the numbers have their colours again under the pointer. (A red Win number stood at 3.9 before, with no veil.)
+
+**One move of your own** is headed "Your move", with nothing beside it. It read "Your moves · Shown  Sorted …", cut off at the width of one card, about an order that one card cannot have. With moves put away it reads "Your move · Hidden", and that word brings them back as ever.
+
+**A press on a threat** does what it did: nothing is played and nothing is lost, wherever on the card it lands. Its film's button opens the film, and a card that is face down turns up.
+
+**Tests.** `e2e/journeys/threats-step-back.spec.ts`, on a phone and a computer, reads each card from its own picture; rows `threat-*` and `one-move-*`. `submission-choices` told two threats apart by the colour of their lower edge, and reads it off their Win numbers now. A threat without a film is no stop of the keyboard, as before: it has nothing to press.
+
 ## v1.436.5 — The introduction is one film for two groups, and asks only for what there is to choose (29 Dec 2026)
 
 Found by playing today's introduction: it asked for up to eight presses, most of them only to go on. **The test** has three groups now: `today` (none), `watch` and `pick`. Both tell the same film; in `watch` it says which side is yours, in `pick` you press a dot or its button. The other press is the move: a finish follows its attack, the chance runs and the game begins by itself. **The two other tellings left**, their files with them; a device that holds an old name is over, without an event. **Step 4** points at the first card's two numbers; who is caught sees the ways out. Between the side and the move every part comes once (`flows`, looked at in every frame). **Your own move** that is no submission is "Attempting" on the map, not "Attacking".

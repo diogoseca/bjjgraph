@@ -371,8 +371,8 @@ compares only stamped values (EDGE desc → odds desc → attempt% desc → name
 never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
 deals the hand again; a place it lacks: a new roll on close.
 
-Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
-sits inside the same category shape used on the map. A threat card's colour is your win chance.
+Choice cards show a direct title, approved video, own chance and Win chance; the shortcut sits
+in the map's category shape. A threat's card is veiled, its edge red. One move reads "Your move".
 
 U47 d + U52 b: a landing, attempt or catch arrives **asking** — no card at all, only its question as a
 quiet line **immediately after the Your moves row** (`_landAsk`, `[data-land-ask]`; on a stacked
@@ -665,7 +665,7 @@ asked again as they show. A pan, pinch or drag takes the camera until the next m
 or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
 `tests/camera_opening.test.mjs`.
 
-**The introduction** (`intro*.src.js`) is the first landing on two in three new devices:
+**The introduction** (`intro*.src.js`) is the first landing on 2 in 3 new devices:
 a film of six steps, a move; one group picks its side; the game. The opening waits 1.5 s, then has none. The roll stands while words do;
 Skip or Esc ends it; left, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
 

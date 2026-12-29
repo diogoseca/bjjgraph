@@ -18198,7 +18198,7 @@ class Component extends DCLogic {
       text = n ? "Updating win chances…" : "Calculating win chances…";
       if (!this._odds) { act = "retry"; word = "Retry"; }   // a landing has waited in vain for the file (`_oddsMissed`)
     }
-    else if (n.order.every((o, i) => own[i]?.opt === o)) text = "Sorted by win chance";
+    else if (n.order.every((o, i) => own[i]?.opt === o)) text = own[1] ? "Sorted by win chance" : "";   // (one move has no order, v1.436.4)
     else { act = "sort"; word = "Sort by win chance"; }
     if (status.textContent !== text) status.textContent = text;
     press.innerHTML = word ? (text ? '<span aria-hidden="true">\u00a0·\u00a0</span>' : "") + '<span class="ng-value-press-word">' + word + "</span>" : "";
@@ -18282,8 +18282,10 @@ class Component extends DCLogic {
     };
     // The row's title (owner, 11 Nov: "'Your move' (which should become 'Your moves')", v1.256.7): it heads every
     // move you can make. A sentence that means "it is your move" (the settings' clock line, the map's YOUR MOVE tag on
-    // one orb) stays singular.
-    add("Your moves", own, false);
+    // one orb) stays singular. ONE MOVE IS "YOUR MOVE" (v1.436.4), and nothing beside it about an order or Shown: 174 px held neither, and
+    // it read "Your moves · Shown  Sorted …" (most finishes are one card). What is left there: a sum that still runs, Retry, and the way to
+    // bring a move back that is put away (`_paintHideSwitch`).
+    add(own[1] ? "Your moves" : "Your move", own, false);
     add("Opponent threats", threats, true);
     this.fitChoiceTitles();
     this._observeChoiceMedia();
@@ -18573,7 +18575,7 @@ class Component extends DCLogic {
       if (card.hasAttribute("data-hide") && this._hideTap(card, e)) return;
       this.activateOption(opt, onPick, card, undefined, key);
     });
-    (this._optionCards = this._optionCards || []).push({ node: n, card, bar: card.querySelector(".ngbar"), opt, num, esc: isEsc });
+    (this._optionCards = this._optionCards || []).push({ node: n, card, opt, num, esc: isEsc });
     return card;
   }
   // ═══ HIDDEN MOVES (v1.255.0, owner U115 b + U116, 10 Nov) ═══
@@ -18850,6 +18852,7 @@ class Component extends DCLogic {
     // In its place, words and no press; after Show and after the place closes the roll's own switch is back (`_czSync`).
     const cz = this._czHand();
     sw.disabled = cz; sw.style.cursor = cz ? "default" : "";
+    sw.style.display = cz || this._hideMoves() || this._choiceDealt.size > 1 ? "" : "none";   // one move that is shown needs no "Shown" (v1.436.4)
     if (cz) {
       sw.setAttribute("aria-label", "Moves face down while you answer"); sw.removeAttribute("title");
       sw.innerHTML = '<span aria-hidden="true">\u00b7</span><span data-cz-words>face down while you answer</span>';
@@ -19073,9 +19076,8 @@ class Component extends DCLogic {
     el.toggleAttribute("data-choice-stale", stale);
     if (stale) el.setAttribute("aria-label", tip); else el.removeAttribute("aria-label");
     el.textContent = this.choiceNumber(n ? n.value : "—"); el.title = tip;
-    const col = n ? this.hex(this.domColor(n.win * 2 - 1)) : "#b3c6ea";
-    el.style.color = col;
-    if (oc.bar) oc.bar.style.background = col;
+    // (seen under the pointer: at rest a threat's numbers are one quiet grey, and since v1.436.4 its lower edge is red, choice-value.css)
+    el.style.color = n ? this.hex(this.domColor(n.win * 2 - 1)) : "#b3c6ea";
   }
   // THE NUMBERS MOVE, THE CARDS DO NOT (v1.118.0). Grading during a decision raises this
   // move's odds, and EDGE is a function of those odds, so the corner number and its colour MUST
