@@ -112,6 +112,7 @@ const M = [
   ["finish", "intro", WATCH, "Every move has", "a._optPick(end());", ""],
   ["onecard", "intro", WATCH, "nothing of the page that is not the story's is seen", "await this.nap(900, true);\n", 'this.show("hand"); await this.nap(900, true);\n'],
   ["split", "intro", WATCH, "is broken in its middle", "display:inline-block;white-space:nowrap}", "display:inline;white-space:normal}"],
+  ["shortname", "intro-film", SIDE, "the map calls it by one name, in every frame", "Math.min(innerWidth * 0.5, innerWidth - 194)", "innerWidth * 0.5"],
   ["long", "intro-film", SIDE, "is broken in its middle, or cut", "if (p && k < 1) p.style", "if (0) p.style"],
   ["noline", "intro-film", SIDE, "Your turn", "if (p && k < 1) p.style", "if (k < 1) p.style"],
   ["short", "intro-film", WATCH, "two arrows, each at its own number", "tight = pointed && foot + 74 > last(24)", "tight = false"],

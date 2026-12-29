@@ -495,7 +495,7 @@ test.describe("on a phone", () => {
     const j = await arrive(page, "/", "pick", { loaded: true })
     for (const n of [1, 2]) { await title(page, TITLES[n - 1]); await press(page, "") } await title(page, TITLES[2])
     expect(await key(page)).toMatchObject({ g: "pick", s: 2, d: 0 })
-    const again = async () => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
+    const again = async () => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump); await page.evaluate(inspect); await page.evaluate(watch) }
     await again(); await title(page, TITLES[2]); expect(await files(page)).toEqual(["intro", "intro-film"]); expect(await landed(page), "after a reload too the story's place is the first thing that lands").toEqual(ALONE)
     const told = ["drawn", "step 1", "step 2", "left 3 closed"]; expect(await sent(page), "the page closed in the middle was told").toEqual(told)
     await press(page, ".ngi-side + .ngi-side"); await title(page, TITLES[3]); await again(); await title(page, TITLES[3]); expect(await seat(page), "the side picked is still theirs").toEqual(seated("bottom")); told.push("step 3 bottom")

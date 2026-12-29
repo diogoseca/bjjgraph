@@ -66,7 +66,8 @@ export function tell(T) {
     lay(); addEventListener("scroll", lay, true); T.undo.push(() => removeEventListener("scroll", lay, true));
   };
   const edge = innerHeight * (phone || innerHeight < 720 ? 0.69 : 0.76);   // where the lower bar begins
-  const mid = [innerWidth * 0.5, innerHeight * (phone ? 0.4 : 0.44)];
+  // the place in the middle; on a narrow phone as far left of it as its name, 134 px right of the dot, needs to be whole
+  const mid = [Math.min(innerWidth * 0.5, innerWidth - 194), innerHeight * (phone ? 0.4 : 0.44)];
   return {
     frame: { l: 0, r: innerWidth, t: innerHeight * 0.13, b: edge }, low: edge + 26,
     spot: () => ({ at: mid, vw: a.graphW * (phone ? 0.13 : 0.3) }),
