@@ -156,10 +156,11 @@ export const controls = [
   ['open-submission-landing-ends-it', 'opening-once.spec.ts', 'a submission.s own page, phone late choices',
     [['x&&(x.mine=!0),this.enterLand(t,e,s)', 'this.enterLand(t,e,s)']], 'the opening is still on'],
   // (v1.422.0, the reader's second look) an answer to a question nobody has seen; the section's focus, asked for while its heading was hidden
+  // (two conditions hold these since v1.435.0: behind the board the question is also under the window, where no letter answers it; one alone survives)
   ['open-answered-unseen-front', 'opening-once.spec.ts', 'the front page: UNSEEN',
-    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
+    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||'], ['this._landQ&&!this._landQ.seen&&!this._landView(0,1)?.up', '!1']], 'nothing is graded and nothing is stored'],
   ['open-answered-unseen-place', 'opening-once.spec.ts', 'place.s own page: UNSEEN',
-    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
+    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||'], ['this._landQ&&!this._landQ.seen&&!this._landView(0,1)?.up', '!1']], 'nothing is graded and nothing is stored'],
   ['open-focus-not-asked-again', 'opening-once.spec.ts', 'its article in before the board',
     [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
   ['open-hand-x-alone', 'opening-once.spec.ts', "a place.s own page, computer the hand, the film",

@@ -75,6 +75,9 @@ for (const width of [1440, 390]) {
       { asking: true, question: true, go: 1, answers: 0, inert: true, close: true, count: false, clock: false, backs: 0, guides: 0 })
     const before = await state(page)
     expect(before, 'an arriving question has no running clock').toMatchObject({ asking: true, remaining: null })
+    // (at arrival it is under the screen since v1.435.0, and no question's clock runs there: asked again with the line in sight)
+    await j.scrollTo('[data-land-ask-go]', { air: 160 }); await j.advance(300)
+    expect(await state(page), 'an arriving question has no running clock, in sight either').toMatchObject({ asking: true, remaining: null })
     // Letters are INERT while the question asks (they neither answer nor take it up); only
     // Answer for Points or a tap on the question does.
     await page.keyboard.press('a')

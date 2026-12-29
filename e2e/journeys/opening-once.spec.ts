@@ -315,6 +315,8 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
   })
   test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.428.0)
     let release!: () => void; const held = new Promise<void>((r) => { release = r })
+    // on a computer by somebody who has taken a question up: theirs comes open, at the head of one column (v1.435.0: the film, which did it, is over both now)
+    if (size.name === "computer") await page.addInitScript(() => sessionStorage.setItem("ng-land-opted-in", "1"))
     await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
     await page.goto(at + "Attacker", { waitUntil: "commit" })
     await expect(page.getByText("Loading submission choices"), "premise: the board is there without them").toBeVisible({ timeout: 30_000 })
