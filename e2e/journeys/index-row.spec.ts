@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * THE PLACE AFTER A PAGE OF IDEAS COMES, WHATEVER THE BROWSER SAYS OF A ROW THAT IS OUT OF THE PAGE (v1.435.6).
+ * THE PLACE AFTER A PAGE OF IDEAS COMES, WHATEVER THE BROWSER SAYS OF A ROW THAT IS OUT OF THE PAGE (v1.435.8).
  *
  * The layout that seats a place puts two rows of the index in the page's order (v1.435.0): the video's and the question's. A page of ideas or of a system has no
  * question, so its row is out of the page then, and for a node that is out of the page the browser names either order, as it likes (compareDocumentPosition: "implementation

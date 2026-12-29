@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
-// BACK KEEPS THE APP (v1.435.6). Until then Quartz mounted the app anew after the outgoing reader had already published its
+// BACK KEEPS THE APP (v1.435.8). Until then Quartz mounted the app anew after the outgoing reader had already published its
 // path, so the old path check and the next global state read could name different apps (3 of 20 red, 2026-10-15), and this
 // spec waited for the replacement reader. Now the app that is up answers Back itself: no page is asked for, no second app
 // comes, and with the network held shut the article is there all the same. The state is read once, from that app.
@@ -222,7 +222,7 @@ for (const forced of [false, true]) test("reading perspectives and Back retain c
   } finally { release() }
 })
 
-// THE RACE THIS FILE HELD UNTIL v1.435.6, WHERE IT CAN STILL BE MET: a step the app leaves to the router. An app that has given the router one step
+// THE RACE THIS FILE HELD UNTIL v1.435.8, WHERE IT CAN STILL BE MET: a step the app leaves to the router. An app that has given the router one step
 // (here onto a category's list) gives it every one after, so the second quick Back brings this article by the router, in a new app: its HTML
 // held, then that app's graph held. Neither the app that goes nor the one that has no graph yet may pass for the page having come.
 test("Back onto an article the router brings, with HTML then graph held: only the new app's own reader shows it", async ({ page }) => {

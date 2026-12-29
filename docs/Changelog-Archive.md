@@ -30293,7 +30293,7 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 
 **Not covered.** The weekly bots, `e2e-gen.yml` and `share-pictures.yml` keep their single checkout: nobody waits for them.
 
-## v1.435.6 — Back and Forward keep the app, and an address with a section keeps its section on the screen (29 Dec 2026)
+## v1.435.8 — Back and Forward keep the app, and an address with a section keeps its section on the screen (29 Dec 2026)
 
 Found by pressing today's app. From Mount to Reverse Mount and Back, the page of Mount stood after 3 to 34 ms. Then everything went: at 0.2 to 0.5 s there was no article, no hand and no map, the map built itself up as on a first visit, and the article was back after 1.4 to 2.7 s. On a phone and on a computer, on every kind of page, Forward the same.
 

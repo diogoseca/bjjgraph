@@ -536,7 +536,7 @@ test("@curated Explore lists every authored principle, and opening one opens con
     page,
     "a technique row pushes the technique's own path",
   ).toHaveURL(pathRe(clickedId!.startsWith('Positions/') && !/\/(Top|Bottom)$/.test(clickedId!) ? clickedId! + '/Top' : clickedId!));
-  // Back: the app opens the entry's page again itself (v1.435.6; until then Quartz's router
+  // Back: the app opens the entry's page again itself (v1.435.8; until then Quartz's router
   // answered and the app booted anew on the previous address). back-keeps-app.spec.ts owns the page.
   await page.goBack();
   await expect(page, "Back returns to the page the pane had open").toHaveURL(

@@ -42,7 +42,7 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
-  // BACK AND FORWARD KEEP THE APP (v1.435.6, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
+  // BACK AND FORWARD KEEP THE APP (v1.435.8, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
   ['back-both-answer', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
     [['p(this._reader?.cache.get(this._reader.path)))),!0}', 'p(this._reader?.cache.get(this._reader.path)))),!1}']], 'nothing goes away, no second answer'],
   ['back-router-late-page', 'back-keeps-app.spec.ts', 'a step the router is still fetching',
@@ -66,8 +66,9 @@ export const controls = [
     [['h){this._dropReading();return}', 'h)return;']], 'the entry gone back to is still it'],
   ['back-left-opening', 'back-keeps-app.spec.ts', 'the front page left in the middle of its opening',
     [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'no game begins on the page that was left'],
+  // (two ends stop the walk, the drawer's close and the roll's: without both, as when the hand-over came before them)
   ['back-left-walk', 'back-keeps-app.spec.ts', 'practice, and Back onto',
-    [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
+    [['this.setDeckOpen(!1),this._legalPushNext', 'h||this.setDeckOpen(!1),this._legalPushNext'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
   ['back-dialog-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
     [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closePlayConfirm(),this.setDeckOpen(!1),this._legalPushNext']], 'the dialog goes with the step'],
   ['back-question-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
@@ -81,7 +82,7 @@ export const controls = [
   ['back-older-router-unheard', 'back-keeps-app.spec.ts', 'a router that asks nobody',
     [['"popstate",()=>{o||this._step(),o=!1}', '"popstate",()=>{o=!1}']], 'one answer, and the roll filed'],
   ['back-router-files', 'map-press-closes-page.spec.ts', '390x631.*a roll played, then Back onto a category',
-    [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl();let l=history.state']], "the new app's Last rolls holds the roll, once"],
+    [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl();let l=history.state'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], "the new app's Last rolls holds the roll, once"],   // (the second: the end of what was left files it too)
   ['back-shelf', 'map-press-closes-page.spec.ts', '390x631.*a roll played, then Back onto a category',
     [['=this._pastRolls&&this._pastRolls.length?{owner:this._progressOwner', '=0&&this._pastRolls.length?{owner:this._progressOwner']], "the new app's Last rolls holds the roll, once"],
   // (what a step leaves lit, begun, scrolled and in the head, and what it adds)
@@ -100,7 +101,7 @@ export const controls = [
   ['back-head-arrival', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
     [['r.cache.forEach(l=>{l.head=o(document)}),', '']], "the arrival's own again"],
   ['back-head-map', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
-    [['this._closePage(),this._ownHead(),d?.page(f).then(p,()=>{}))', 'this._closePage())']], "the canonical link is the site's root"],
+    [['this._closePage(),this._ownHead(),d?.page(f).then(p,()=>{}))', 'this._closePage(),d?.page(f))']], "the canonical link is the site's root"],
   // (a question taken up earlier in the tab: the page a step brings, and a video that comes late over it; the hold is the reader's, v1.435.1)
   ['back-goes-after-its-question', 'back-keeps-app.spec.ts', 'after a question was taken up, Back and Forward',
     [['R&&et&&(et.seen||et.answered||t.scrollTop)&&', 'R&&et&&'], ['&&it.dataset.readerPending!==""?', '?']], 'the page stands at its top', null, 'reader.js'],
@@ -1427,7 +1428,7 @@ export const controls = [
     [['$?p.center-z/2:', '']], "it begins at the video's edge", null, 'reader.js'],
   ['fold-question-met-before-the-video', 'fold.spec.ts', 'Tab, a screen reader and the index.*390x631',
     [['h._landStackEl,h._landNavEl])m&&m.parentElement===i&&', 'h._landStackEl,h._landNavEl])!1&&m.parentElement===i&&']], 'as they stand', null, 'reader.js'],
-  // (v1.435.6: a row of the index that is out of the page has no order)
+  // (v1.435.8: a row of the index that is out of the page has no order)
   ['index-row-out-of-the-page', 'index-row.spec.ts', 'from the page of (an idea|a system) a link brings its place',
     [['if(Nt?.isConnected&&Lt?.isConnected&&R!==ke(Nt,Lt)', 'if(Nt&&Lt&&R!==ke(Nt,Lt)']], 'the place comes', null, 'reader.js'],
   ['fold-index-in-the-old-order', 'fold.spec.ts', 'Tab, a screen reader and the index.*1440x900',

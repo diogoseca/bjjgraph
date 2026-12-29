@@ -7,7 +7,7 @@
    "inputs": {
     "tree": "29b761420037a4f703812728ab351335902eab24"
    },
-   "package_version": "1.435.6",
+   "package_version": "1.435.8",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
