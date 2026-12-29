@@ -244,10 +244,10 @@ const WAYS: Record<string, (page: Page, j: ReturnType<typeof journey>) => Promis
   },
 }
 /** the page at `to` is there, its question and its video with it */
-async function came(page: Page, j: ReturnType<typeof journey>, to: string) {
-  const there = () => page.evaluate((to) => { const a = (window as W).__neural, r = a._reader; return r.root.dataset.readerReady === "true" && r.path.startsWith(to) && location.pathname.startsWith(to) && !!a._landEl && !a._landEl.hasAttribute("data-reader-pending") && !!document.querySelector("#reader-hand-body [data-tech]") && !!a._landFilmEl?.getClientRects().length }, to)
+async function came(page: Page, j: ReturnType<typeof journey>, to: string, film = true) {
+  const there = () => page.evaluate(({ to, film }) => { const a = (window as W).__neural, r = a._reader; return r.root.dataset.readerReady === "true" && r.path.startsWith(to) && location.pathname.startsWith(to) && !!a._landEl && !a._landEl.hasAttribute("data-reader-pending") && !!document.querySelector("#reader-hand-body [data-tech]") && (!film || !!a._landFilmEl?.getClientRects().length) }, { to, film })
   for (let i = 0; i < 400 && !await there(); i++) { await j.advance(40); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))) }
-  expect(await there(), "premise: the page at " + to + " is there, with its question and its video").toBe(true); await j.readerLayoutSettled()
+  expect(await there(), "premise: the page at " + to + " is there, with its question" + (film ? " and its video" : "")).toBe(true); await j.readerLayoutSettled()
 }
 for (const size of [[390, 691], [1440, 900]] as const) for (const [way, go] of Object.entries(WAYS)) test(`after a question was taken up, ${way} comes at its top, at ${size[0]}x${size[1]}`, async ({ page }) => {
   const j = await article(page, size); await j.openQuestion(); await j.tapGuardSettled(); await came(page, j, await go(page, j))
@@ -269,6 +269,34 @@ for (const size of [[390, 691], [1440, 900]] as const) for (const back of [false
   expect(s.was, "premise: a page without its video, the question not taken up").toEqual({ film: 0, ask: true, seen: false }); expect([s.open, s.film > 200], "premise: taken up, and the video is there").toEqual([true, true])
   if (back) { expect(size[1] - s.at, "premise: its edge looks out").toBe(PEEK); expect([s.scroll, s.now > size[1]], "the page stays at its top, the question goes under the window").toEqual([0, true]); return }
   expect(s.at > 100 && s.at < size[1] - 100, "premise: on the screen").toBe(true); expect(Math.abs(s.now - s.at), "the question stands where it was pressed").toBeLessThanOrEqual(1)
+})
+
+// The same on a page come to by a link, where no frame says that a question was seen: its video takes longer than the 0.8 s the page waits for it. Scrolled to and
+// answered, in a tab where one was taken up before (a video whose file comes before the answer gets its place with it); or at the top of the page with the moves put
+// away, where the question stands in the window: answered, or taken up there.
+const LATE = { "scrolled to and answered": [0, 1, 0], "scrolled to, answered with its video's file in,": [0, 1, 1], "answered at the top, the moves put away,": [1, 1, 0], "taken up at the top, the moves put away,": [1, 0, 0] }
+for (const size of [[390, 691], [1440, 900]] as const) for (const [how, [top, answer, first]] of Object.entries(LATE)) test(`on a page come to by a link, a question ${how} stands still under its late video, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await article(page, size); let go = () => {}; const gate = new Promise<void>((r) => (go = r)); await page.route("**/static/neural/content/*.json", async (r) => { await gate; await r.continue() })
+  if (answer) { await j.openQuestion(); await j.tapGuardSettled() }
+  if (top) await page.evaluate(() => (window as W).__neural.setLayer("hand", false, "x"))
+  await came(page, j, await link(page, j, KNEE), false); if (!top) await near(page); await j.readerLayoutSettled()
+  const at = () => page.evaluate(() => { const a = (window as W).__neural; return { q: Math.round(a._landEl.getBoundingClientRect().top), made: !!a._landFilmEl, film: Math.round(a._landFilmEl?.getClientRects()[0]?.height || 0), ask: !!a._landAsk, answered: !!a._landQ?.answered, scroll: Math.round(a._reader.root.scrollTop) } })
+  const come = async (what: "made" | "film") => { go(); for (let i = 0; i < 200 && !(await at())[what]; i++) { await j.advance(40); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))) } }
+  if (first) await come("made"); const was = await at()
+  expect([was.made, was.film, was.ask, was.answered, was.scroll > 0, was.q > 60 && was.q < size[1] - 100], "premise: a question on the screen, its video not there").toEqual([!!first, 0, !answer, false, !top, true])
+  await j.clickByMouse(answer ? "[data-land-mc-opt]" : "[data-land-ask-text]", "the question"); await come("film"); await j.readerLayoutSettled(); const now = await at()
+  expect([now.film > 200, now.ask, now.answered], "premise: pressed, and the video is there").toEqual([true, false, !!answer]); expect(Math.abs(now.q - was.q), `the question stands where it was pressed (${was.q}, now ${now.q})`).toBeLessThanOrEqual(2)
+})
+
+// ...and one that is only being read, nothing pressed: the video whose file is in gets its place with the next layout, here as a phone's bars go and the window grows.
+for (const size of [[390, 691], [1440, 900]] as const) test(`on a page come to by a link, a question scrolled to and read stands still as its late video gets its place, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await article(page, size); let go = () => {}; const gate = new Promise<void>((r) => (go = r)); await page.route("**/static/neural/content/*.json", async (r) => { await gate; await r.continue() })
+  await j.openQuestion(); await j.tapGuardSettled(); await came(page, j, await link(page, j, KNEE), false); await near(page); await j.readerLayoutSettled(); go()
+  const at = () => page.evaluate(() => { const a = (window as W).__neural; return { q: Math.round(a._landEl.getBoundingClientRect().top), made: !!a._landFilmEl, film: (a._landFilmEl?.getClientRects()[0]?.height || 0) > 200, answered: !!a._landQ?.answered } })
+  for (let i = 0; i < 200 && !(await at()).made; i++) { await j.advance(40); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))) }
+  const was = await at(); expect({ ...was, q: 0 }, "premise: the file is in, the video has no place yet").toEqual({ q: 0, made: true, film: false, answered: false })
+  await page.setViewportSize({ width: size[0], height: size[1] + 56 }); await expect.poll(async () => (await at()).film, "premise: the video is there").toBe(true); await j.readerLayoutSettled()
+  expect(Math.abs((await at()).q - was.q), "the question stands where it was read").toBeLessThanOrEqual(2)
 })
 
 // A LETTER ANSWERS WHAT STANDS OR HAS STOOD ON THE SCREEN. The same place as above: a letter pressed there answered a question nobody had seen, and wrote it.
